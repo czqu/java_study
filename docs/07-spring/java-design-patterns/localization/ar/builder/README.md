@@ -115,7 +115,7 @@ var mage = new Hero.Builder(Profession.MAGE, "Riobard").withHairColor(HairColor.
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/builder/etc/builder.urm.png "مخطط فئات Builder")
+![alt text](../../../../../_assets/b7e10cc3763d9cbedcf4b497.webp "مخطط فئات Builder")
 
 ## القابلية للتطبيق
 

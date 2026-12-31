@@ -14,13 +14,13 @@ Inspired greatly by [Gregor and Erik's great talk at TSSJS 2006](http://www.ente
 
 There is a `<connectionDotFilePlugin/>` broker plugin which generates a [DOT file](http://www.graphviz.org/) such as [this example](assets/ActiveMQConnections.dot) representing the connections, sessions, producers, consumers and the destinations they are using.
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/ActiveMQConnections.png)
+![](../../../../../../_assets/df5156247948e93310e83df4.webp)
 
 ### Destination visualisation
 
 There is a `<destinationDotFilePlugin/>` broker plugin which generates a [DOT file](http://www.graphviz.org/) such as [this example](assets/ActiveMQDestinations.dot) whenever a destination is created or destroyed in the broker. You can then turn this dot file into a nicely rendered image such as the one below.
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/ActiveMQDestinations.png)
+![](../../../../../../_assets/5b00e44ff353fd652b8497a8.webp)
 
 A note for OS X users
 ---------------------

@@ -118,11 +118,11 @@
 
 ### <a id="11SpringSpringBoot_9"></a>1.1、Spring程序与SpringBoot程序对比
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/43e3ba472de049f9a489b0773ecf88a7.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="12parent_13"></a>1.2、parent
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/51971e3edda741028356f6cd3947d4a2.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   starter
 
@@ -161,7 +161,7 @@
 
 ### <a id="14Tomcat_59"></a>1.4、内置Tomcat
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/17e3b9fb27e745dab90d4f73c4168c27.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   Jetty比Tomcat更轻量级，可扩展性更强（相较于Tomcat），谷歌应用引擎（GAE）已经全面切换为Jetty
 
@@ -225,12 +225,12 @@
 
 @RequestMapping(value=“/users”,method=RequestMethod.POST)
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/0a4ded7bb220415bbcd779c230f2d94f.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ②:设定请求参数(路径变量)
 
 使用`@PathVariable` 用于绑定 url 中的占位符。例如：请求 url 中 /delete/`{id}`，这个`{id}`就是 url 占位符。
-![在这里插入图片描述](https://img-blog.csdnimg.cn/fd8f1fc9f45b429ebabf148df521d3e0.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 @RequestMapping
 
@@ -241,16 +241,16 @@
 ![[外链图片转存失败,源站可能有防盗链机制,建议将图片保存下来直接上传(img-Yaepxdng-1657811363434)(SpringBoot.assets/image-20220312164552778.png)]](https://img-blog.csdnimg.cn/a9c22e3367a7480ea219baaa21de868e.png)
 
 @RequestBody @RequestParam @PathVariable
-![在这里插入图片描述](https://img-blog.csdnimg.cn/1ce13dc308fe4147981ce26622eec1ca.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="23Restful_153"></a>2.3、Restful快速开发
 
 使用 `@RestController` 注解开发 RESTful 风格
-![在这里插入图片描述](https://img-blog.csdnimg.cn/9e782ebc0c8b458ea30bd3132f9e7f57.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 使用 @GetMapping @PostMapping @PutMapping @DeleteMapping 简化 `@RequestMapping` 注解开发
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/4b55439a2e094dae84f37f2f59f7b0f2.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="3_163"></a>3、配置文档
 
@@ -281,7 +281,7 @@ logging.level.root=info</code>
 ### <a id="32_191"></a>3.2、配置文件类型
 
 *   配置文件格式
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/cf1d1024f92142d69b1b1e30038a9434.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   SpringBoot提供了多种属性配置方式
 
@@ -299,7 +299,7 @@ logging.level.root=info</code>
     <code class="prism language-yaml">server:
       port: 82</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/aa8415068c074278ad3085414efc96c8.png)
+![在这里插入图片描述](../../../../../_assets/395f02eb15d1670972c054d1.webp)
 
 ### <a id="33_221"></a>3.3、配置文件加载优先级
 
@@ -339,7 +339,7 @@ yaml语法规则
 ### <a id="_262"></a>数据类型
 
 *   字面值表示方式
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/8f1261fad4f842d8ab8e8bd591d4aaf6.png)
+    ![在这里插入图片描述](../../../../../_assets/4dc7340db9cf71b417eebe5f.webp)
 
 <code class="prism language-properties"># 字面值表示方式
 
@@ -354,7 +354,7 @@ datetime: 2018-02-17T15:02:31+08:00   # 时间和日期之间使用 T 连接，�
 
 *   数组表示方式：在属性名书写位置的下方使用减号作为数据开始符号，每行书写一个数据，减号与数据间空格分隔
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/450bae74c7904daf8c26854788698b18.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 <code class="prism language-yaml">subject:
   - Java
@@ -390,7 +390,7 @@ users3: [ { name:Tom , age:4 } , { name:Jerry , age:5 } ]</code>
 ### <a id="35yaml_321"></a>3.5、读取yaml单一属性数据
 
 *   使用@Value读取单个数据，属性名引用方式：${一级属性名.二级属性名……}
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/332e7c2fc82449e29984c7caaa3f8c31.png)
+    ![在这里插入图片描述](../../../../../_assets/7f2e7a2386d5839d8072cf27.webp)
 
  <code class="prism language-java">@Value("${country}")
     private String country1;
@@ -416,8 +416,8 @@ users3: [ { name:Tom , age:4 } , { name:Jerry , age:5 } ]</code>
 ### <a id="36yaml_353"></a>3.6、yaml文件中的变量应用
 
 *   在配置文件中可以使用属性名引用方式引用属性
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/519e7e02e15b4ae996a53faa03bfb44b.png)
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/d20085f899a84d9c81365897c8c01775.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   属性值中如果出现转移字符，需要使用双引号包裹
 
@@ -428,17 +428,17 @@ users3: [ { name:Tom , age:4 } , { name:Jerry , age:5 } ]</code>
 *   封装全部数据到Environment对象
 *   注意 要导这个 包
 *   **import org.springframework.core.env.Environment**
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/e8e576fdf9244d9692f6dd8d92c18602.png)
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/0d64b9e6621a424999400a063743cb6d.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+    ![在这里插入图片描述](../../../../../_assets/b25ea979576701563cf1386e.webp)
 
 ### <a id="38yaml_376"></a>3.8、读取yaml应用类型属性数据
 
 *   自定义对象封装指定数据
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/feb05e9432c0461e87474bde8cbf5db1.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   自定义对象封装指定数据的作用
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/4ffb01bae1ba4e088750c5882ca71094.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 <code class="prism language-yml"># 创建类，用于封装下面的数据
 # 由spring帮我们去加载数据到对象中，一定要告诉spring加载这组信息
@@ -506,7 +506,7 @@ public class MyDataSource {
 
 ### <a id="42JUnitclasses_473"></a>4.2、整合JUnit——classes属性
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/11b8072d4158454d829dfaece9287625.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 <code class="prism language-java">@SpringBootTest(classes = Springboot04JunitApplication.class)
 //@ContextConfiguration(classes = Springboot04JunitApplication.class)
@@ -1118,7 +1118,7 @@ public class BookServiceTestCase {
     Book get(Integer id);
 }</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/ac8db44e41344a03964803b29491c6a6.png)
+![在这里插入图片描述](../../../../../_assets/0f66384d8d2a7826281d444b.webp)
 
 *   实现类定义
 
@@ -1265,16 +1265,16 @@ public IPage<Book> getPage(int currentPage, int pageSize) {
     return page;
 }</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/6f1ad431b53e47229e88f1898ff062de.png)
-![在这里插入图片描述](https://img-blog.csdnimg.cn/2fc40d92ea0846c7b38142f9e755ed77.png)
-![在这里插入图片描述](https://img-blog.csdnimg.cn/f1c3c746038b49619af5de1b04e7935f.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="78R_1357"></a>7.8、表现层数据一致性处理（R对象）
 
 统一格式
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/a1ca89547dba4aeb9b164e195e572e6a.png)
-![在这里插入图片描述](https://img-blog.csdnimg.cn/ee0fa35fce3542b4991d3be29736a2bb.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   设计表现层返回结果的模型类，用于后端与前端进行数据格式统一，也称为**前后端数据协议**
 
@@ -1349,7 +1349,7 @@ public class BookController {
 
 }</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/c0c4ac51439b4d418abc0dcbbea2862c.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 **前端部分省略**
 
@@ -1358,7 +1358,7 @@ public class BookController {
 ### <a id="81_1450"></a>8.1、程序为什么要打包
 
 将程序部署在独立的服务器上
-![在这里插入图片描述](https://img-blog.csdnimg.cn/cf0d396d48bb49fa9c55847904a5f0b1.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="82SpringBootWindows_1456"></a>8.2、SpringBoot项目快速启动（Windows版）
 
@@ -1372,7 +1372,7 @@ public class BookController {
 ![[外链图片转存失败,源站可能有防盗链机制,建议将图片保存下来直接上传(img-Eg4DFXqd-1657811363451)(SpringBoot.assets/image-20220317212408717.png)]](https://img-blog.csdnimg.cn/a19f1b3a110349cd9e16dbbd229ded5e.png)
 
 打包完成 生成对应的 jar 文件
-![在这里插入图片描述](https://img-blog.csdnimg.cn/9b4a4c84a82a44328fced7242662b4b8.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 可能出现的问题: IDEA下 执行 Maven 命令控制台中文乱码
 Ctr+Alt+S 打开设置，在Build，Execution ，Deployment找到Build Tools下Maven项下的Runner ，在VM Options 添加
@@ -1395,22 +1395,22 @@ jar支持命令行启动需要依赖maven插件支持，请确认打包时是否
     </plugins>
 </build></code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/bbd941c93bed424e88de917ee0f8f406.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 地址栏输入 cmd 回车
-![在这里插入图片描述](https://img-blog.csdnimg.cn/db84686fb76149ce85ed43d38a91b783.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 执行 java -jar springboot_08_ssmp-0.0.1-SNAPSHOT.jar
-![在这里插入图片描述](https://img-blog.csdnimg.cn/e2c9fa1457f44b62affb67d232ae9bf4.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 打包优化：跳过 test 生命周期
-![在这里插入图片描述](https://img-blog.csdnimg.cn/3ab5f5b1493346c6876ae477f1930402.png)
-![在这里插入图片描述](https://img-blog.csdnimg.cn/1c91e19c0c1e4e57b8a313c93141249d.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="83_1511"></a>8.3、打包插件
 
 如果没有配制spring boot 打包插件可能遇到下面的问题:
-![在这里插入图片描述](https://img-blog.csdnimg.cn/7e7f2f26252240a5b0997570a230b3f1.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 使用SpringBoot提供的maven插件可以将工程打包成可执行jar包
 
@@ -1424,7 +1424,7 @@ jar支持命令行启动需要依赖maven插件支持，请确认打包时是否
 </build></code> 
 
 可执行jar包目录
-![在这里插入图片描述](https://img-blog.csdnimg.cn/ab51e088e01643a384a434f8961dde04.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ar包描述文件（MANIFEST.MF）
 
@@ -1467,7 +1467,7 @@ taskkill /F /PID "进程PID号"
 taskkill -f -t -im "进程名称"</code> 
 ### <a id="84Boot_1580"></a>8.4、Boot工程快速启动
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/a23a18d50a0246b89bf02a2ffeb549e2.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   基于Linux（CenterOS7）
 
@@ -1516,7 +1516,7 @@ root       7016   6021  0 14:52 pts/2    00:00:00 grep --color=auto java -jar
 
 #### <a id="861_1637"></a>8.6.1、临时属性
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/5b127fc48b0a44639d06f08bc0bd977c.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   带属性数启动SpringBoot
 
@@ -1527,15 +1527,15 @@ root       7016   6021  0 14:52 pts/2    00:00:00 grep --color=auto java -jar
 属性加载优先顺序
 
 1.  参看 https://docs.spring.io/spring-boot/docs/current/reference/html/spring-boot-features.html#boot-features-external-config
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/945e0efcbcad4926a418bdad28e1be08.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 #### <a id="862_1657"></a>8.6.2、开发环境
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/29a1d15b010747c0977800bea5d0e007.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   带属性启动SpringBoot程序，为程序添加运行属性
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/13411376a16645bf8bae8fbcf6fc4964.png)
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/57e571fe9ce641bba055af96dce44e5d.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 在启动类中 main 可以通过 System.out.println(Arrays.toString(args)); 查看配制的属性
 
@@ -1555,7 +1555,7 @@ root       7016   6021  0 14:52 pts/2    00:00:00 grep --color=auto java -jar
 }</code> 
 ### <a id="87_1688"></a>8.7、配置环境
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/205956af5f974a54a1e4c10015dae30d.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 #### <a id="871_1691"></a>8.7.1、配置文件分类
 
@@ -1577,15 +1577,15 @@ root       7016   6021  0 14:52 pts/2    00:00:00 grep --color=auto java -jar
 
 #### <a id="872_1711"></a>8.7.2、自定义配置文件
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/de7f3627fec54dd2852e44890f192b1d.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 通过启动参数加载配置文件（无需书写配置文件扩展名) --spring.config.name=eban
-![在这里插入图片描述](https://img-blog.csdnimg.cn/70cebcbbd6c84a8eac3f9e997dca9a38.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 properties与yml文件格式均支持
 
 *   通过启动参数加载指定文件路径下的配置文件 --spring.config.location=classpath:/ebank.yml
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/135c2375c371451e9bd86eee59f64668.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 properties与yml文件格式均支持
 
@@ -1593,7 +1593,7 @@ properties与yml文件格式均支持
 
 <code class="prism language-bash">--spring.config.location=classpath:/ebank.yml,classpath:/ebank-server.yml</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/dc8e74a2c8c74d379f0869260493e458.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 注意事项:
 多配置文件常用于将配置进行分类，进行独立管理，或将可选配置单独制作便于上线更新维护
@@ -1608,9 +1608,9 @@ properties与yml文件格式均支持
 
 #### <a id="873yaml_1745"></a>8.7.3、多环境开发（yaml）
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/6aa91cdd68fd4e74aefce1746f502c5c.png)
-![在这里插入图片描述](https://img-blog.csdnimg.cn/a286e356b075446e852abbaeea3b02bd.png)
-![在这里插入图片描述](https://img-blog.csdnimg.cn/f331e0b270dd4a23afe009c231694d9e.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 <code class="prism language-yml">#应用环境
 #公共配制
@@ -1643,7 +1643,7 @@ server:
   port: 82</code> 
 #### <a id="874yaml_1783"></a>8.7.4、多环境开发文件（yaml）
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/31e2fdc7804242488e594f9a04352d29.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 多环境开发（YAML版）多配置文件格式
 主启动配置文件application.yml
@@ -1707,7 +1707,7 @@ spring:
 <code>The following profiles are active: dev,devDB,devMVC</code> 
 #### <a id="876_1871"></a>8.7.6、多环境开发控制
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/7cac87f3998c403db8301a601178c9e8.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 Maven与SpringBoot多环境兼容
 ①：Maven中设置多环境属性
 
@@ -1746,14 +1746,14 @@ Maven与SpringBoot多环境兼容
       "dev": devDB,devMVC
       "pro": proDB,proMVC</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/706db57f170d4b42ab1c71e4fd02888e.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ③：执行Maven打包指令，并在生成的boot打包文件.jar文件中查看对应信息
 问题：**修改pom.xml 文件后，启动没有生效 手动 compile 即可**
-![在这里插入图片描述](https://img-blog.csdnimg.cn/41ea64df2c1b4e5393eaabfb1410ea4c.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 或者 设置 IDEA进行自动编译
-![在这里插入图片描述](https://img-blog.csdnimg.cn/281978a65c304f43a811da62b26ac626.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ## <a id="9_1923"></a>9、日志
 
@@ -1852,7 +1852,7 @@ logging:
 
 ### <a id="93_2034"></a>9.3、日志输出格式控制
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/7b1ae90e16854890af7661f94570bd5d.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   PID：进程ID，用于表明当前操作所处的进程，当多服务同时记录日志时，该值可用于协助程序员调试程序
 *   所属类/接口名：当前显示信息为SpringBoot重写后的信息，名称过长时，简化包名书写为首字母，甚至直接删除
@@ -1865,7 +1865,7 @@ logging:
 %d：日期
 %m：消息
 %n：换行
-![在这里插入图片描述](https://img-blog.csdnimg.cn/91223acd27344b03ace835d17d35dd95.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 <code class="prism language-yml">logging:
 pattern:
@@ -1889,7 +1889,7 @@ console: "%d %clr(%5p) --- [%16t] %clr(%-40.40c){cyan} : %m %n"</code>
       max-file-size: 4KB
       file-name-pattern: server.%d{yyyy-MM-dd}.%i.log</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/756bf00cf4f44ea286b6fac6f31ccf44.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ## <a id="10_2084"></a>10、热部署
 
@@ -2344,12 +2344,12 @@ spring:
 		path: /h2
 		enabled: true</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/cb7f9780f7884e9bb8b993ee2363dd6e.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="142MongoDB_2641"></a>14.2、MongoDB
 
 MongoDB是一个开源、高性能、无模式的文档型数据库。NoSQL数据库产品中的一种，是最像关系型数据库的非关系型数据库
-![在这里插入图片描述](https://img-blog.csdnimg.cn/bc3313adaf3a471da66e8a9a062f552b.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 #### <a id="1421MongoDB_2647"></a>14.2.1、MongoDB的使用
 
@@ -2375,7 +2375,7 @@ https://www.mongodb.com/try/download
 
 #### <a id="1422MongoDB_2671"></a>14.2.2、MongoDB可视化客户端
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/48f4a3f143be40cbaf09e018df91dc5e.png)
+![在这里插入图片描述](../../../../../_assets/ff4f47f743567b059cbd6fcf.webp)
 
 *   新增
 
@@ -2388,8 +2388,8 @@ https://www.mongodb.com/try/download
 *   删除
 
     `db.集合名称.update(条件，{操作种类:{文档}})`
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/349eb759436043b88ec23d8541c41340.png)
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/f5140aed83ee407db4a4652f81fe7d9a.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 #### <a id="1423SpringbootMongoDB_2689"></a>14.2.3、Springboot集成MongoDB
 
@@ -2427,9 +2427,9 @@ void testFind(@Autowired MongoTemplate mongoTemplate){
 
 Elasticsearch是一个分布式全文搜索引擎
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/a5bb0c141ef24ed8bfedf270201dae1e.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/a17cd8d3332d42c4a1161c8541f1fbbb.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 #### <a id="1431ES_2738"></a>14.3.1、ES下载
 
@@ -2699,14 +2699,14 @@ void testSearch() throws IOException {
 ### <a id="151_3059"></a>15.1、缓存简介
 
 缓存是一种介于数据永久存储介质与数据应用之间的数据临时存储介质
-![在这里插入图片描述](https://img-blog.csdnimg.cn/be3b3d385ea7423cb66544139b28591d.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   缓存是一种介于数据永久存储介质与数据应用之间的数据临时存储介质
 
 *   使用缓存可以有效的减少低速数据读取过程的次数（例如磁盘IO），提高系统性能
 
 *   缓存不仅可以用于提高永久性存储介质的数据读取效率，还可以提供临时的数据存储空间
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/340efee416e64d83957abf3c421c3575.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   SpringBoot提供了缓存技术，方便缓存使用
 
@@ -3083,7 +3083,7 @@ public Book getById(Integer id) {
     				maxIdle: 20
     				maxTotal: 50</code> 
 *   配置属性说明
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/bb8230091ee84b91828bf74555e8d64b.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   开启jetcache注解支持
 
@@ -3341,7 +3341,7 @@ public Book getById(Integer id) {
     		username: *********@qq.com
     		password: *********</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/8c4baf0029074afaaca6ff4c670edd56.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   开启定时任务功能
 
@@ -3390,7 +3390,7 @@ public Book getById(Integer id) {
 
 ## <a id="17_3925"></a>17、消息
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/fbb603a59b2b417fab3a7e26c48b2987.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   企业级应用中广泛使用的三种异步消息传递技术
     *   JMS
@@ -3692,7 +3692,7 @@ public Book getById(Integer id) {
     *   `*`(星号)： 用来表示一个单词 ，且该单词是必须出现的
     *   `#`(井号)： 用来表示任意数量
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/bcfc4cb557714c3da413337a052de3ff.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   生产与消费消息(topic)
 
@@ -3736,7 +3736,7 @@ public Book getById(Integer id) {
 *   NAMESRV_ADDR （建议）： 127.0.0.1:9876
 
 *   命名服务器与broker
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/c9ec39af08124eb7904e5cdc2abc3b43.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 *   启动命名服务器
 
@@ -3904,7 +3904,7 @@ public Book getById(Integer id) {
 
 *   显示监控信息的服务器：用于获取服务信息，并显示对应的信息
 *   运行的服务：启动时主动上报，告知监控服务器自己需要受到监控
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/394df97f929849a9ae91c4510b5f27ee.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="182_4545"></a>18.2、可视化监控平台
 
@@ -3997,7 +3997,7 @@ public Book getById(Integer id) {
     			exposure:
     				include: "*"</code> 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/7102e30a17524139b1bb8f20c1776756.png)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="183_4658"></a>18.3、监控原理
 
@@ -4008,12 +4008,12 @@ public Book getById(Integer id) {
 *   访问当前应用所有端点信息：**/actuator**
 
 *   访问端点详细信息：/actuator**/****端点名称**
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/342450058b5940738d2dfe692fa63a10.png)
+    ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/8c62c1bf3be0479d85f2ddcb18c34422.png)
+![在这里插入图片描述](../../../../../_assets/4c4fc48a68cfb1884d88fd0a.webp)
 
 *   Web程序专用端点
-    ![在这里插入图片描述](https://img-blog.csdnimg.cn/13dfbc9b4b3e4cd6b91cc22519c4e2a4.png)
+    ![在这里插入图片描述](../../../../../_assets/54964786cff767c80f32ab2b.webp)
 
 *   启用指定端点
 
@@ -4029,9 +4029,9 @@ public Book getById(Integer id) {
 *   暴露端点功能
 
     *   端点中包含的信息存在敏感信息，需要对外暴露端点功能时手动设定指定端点信息
-        ![在这里插入图片描述](https://img-blog.csdnimg.cn/cf157f09d9274dd68ffe9b83f6efc106.png)
-        ![在这里插入图片描述](https://img-blog.csdnimg.cn/1d82e3fd9f254fd381acc37c05dfc09f.png)
-        ![在这里插入图片描述](https://img-blog.csdnimg.cn/76cc94690520440fa27368ebb195eee9.png)
+        ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+        ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
+        ![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### <a id="184_4703"></a>18.4、自定义监控指标
 

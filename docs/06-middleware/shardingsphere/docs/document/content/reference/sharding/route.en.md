@@ -157,4 +157,4 @@ This command will not be executed in a real database because ShardingSphere uses
 
 The overall structure of the routing engine is as follows.
 
-![Route Engine](https://shardingsphere.apache.org/document/current/img/sharding/route_architecture_en.png)
+![Route Engine](../../../../../../../_assets/b4559a9e34a69799b72da68c.webp)

@@ -219,7 +219,7 @@ See xref:advisors/recursive.adoc[Recursive Advisors].
 
 `BaseAdvisor` handles streaming for you, as the following diagram shows:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-advisor-call-stream.svg[How BaseAdvisor runs before() and after(),860,opts=inline]
+image::../../../../../../../../../../_assets/50980e78e494cb00eda1a202.svg[How BaseAdvisor runs before() and after(),860,opts=inline]
 
 * `before(...)` runs on the scheduler returned by `getScheduler()`, `Schedulers.boundedElastic()` by default, so it may block.
 * `after(...)` runs only for the chunk that carries the finish reason, usually the last one.

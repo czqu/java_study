@@ -19,12 +19,12 @@
     在后端写模拟前端请求计算出不同的用户对应的token ， 在UserUtil类里面
     
     生成文件格式：
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter4.png)
+   ![整体流程](../../../_assets/6e1aa59543a175513f8ea5f0.png)
    
     代码类：
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter2.png)
+   ![整体流程](../../../_assets/f96f8d72bb17c850a61384f9.webp)
 
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter3.png)
+   ![整体流程](../../../_assets/9b569fda2f29c50c2198edc0.webp)
 
     利用这个类可以生成大数据量的userId和token当前也可以自己改装生成你想要的
 
@@ -32,17 +32,17 @@
  **利用jmeter进行接口压测**
  
     1.点击右键生成线程组一类的 
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter5.png)
+   ![整体流程](../../../_assets/16064c685b6abd8d5af098a0.webp)
    
     2.右键线程组选择配置原件并定义http默认值
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter6.png)
+   ![整体流程](../../../_assets/75cc6f1f89d099646d8ac509.webp)
    
     3.右键监听器可以生成聚合报告等一类的
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter7.png)
+   ![整体流程](../../../_assets/74fceff5c513eac3cfe4c5d3.webp)
    
     4.右键线程组添加sampler 添加请求http请求具体情况更具实际的来
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter9.png)
+   ![整体流程](../../../_assets/eb0c73dd9782556df06e4075.webp)
    
     5.右键线程组添加CSV DATA Set Config  设置用户参数和token 把生成的路径引进来
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/jmeter8.png)
+   ![整体流程](../../../_assets/e1b36a5c3dc73a438c446f5e.webp)
 

@@ -11,7 +11,7 @@ tags:
   - Use Cases
 ---
 
-![](https://assets.bytebytego.com/diagrams/0388-how-can-redis-be-used.png)
+![](../../../../_assets/528232f8e61f43a19e791b29.webp)
 
 There is more to Redis than just caching.
 

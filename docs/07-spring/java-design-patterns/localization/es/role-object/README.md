@@ -16,7 +16,7 @@ que el objeto debe desempeñar en el contexto de ese cliente. El objeto gestiona
 objetos individuales, los distintos contextos se mantienen separados y se simplifica la configuración del sistema.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/role-object/etc/role-object.urm.png "Role Object pattern class diagram")
+![alt text](../../../../../_assets/738720b23b77708f99db2d40.webp "Role Object pattern class diagram")
 
 ## Aplicabilidad
 Utiliza el patrón Objeto Rol, si:

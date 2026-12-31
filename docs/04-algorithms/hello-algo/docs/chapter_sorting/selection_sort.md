@@ -11,37 +11,37 @@
 5. 仅剩的一个元素必定是最大元素，无须排序，因此数组排序完成。
 
 === "<1>"
-    ![选择排序步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step1.svg)
+    ![选择排序步骤](../../../../_assets/6cd78ef079d0438c33993e3b.svg)
 
 === "<2>"
-    ![selection_sort_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step2.svg)
+    ![selection_sort_step2](../../../../_assets/44ff3615b99b4ef843ff47e5.svg)
 
 === "<3>"
-    ![selection_sort_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step3.svg)
+    ![selection_sort_step3](../../../../_assets/1c6311583b7be1c5a1f0891b.svg)
 
 === "<4>"
-    ![selection_sort_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step4.svg)
+    ![selection_sort_step4](../../../../_assets/fcf228093465b99be4ffb0f3.svg)
 
 === "<5>"
-    ![selection_sort_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step5.svg)
+    ![selection_sort_step5](../../../../_assets/28fd364bc64dae57a0727c47.svg)
 
 === "<6>"
-    ![selection_sort_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step6.svg)
+    ![selection_sort_step6](../../../../_assets/c2accb988411c5e436ee3614.svg)
 
 === "<7>"
-    ![selection_sort_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step7.svg)
+    ![selection_sort_step7](../../../../_assets/dd9eb5c1e2072e698bebdfac.svg)
 
 === "<8>"
-    ![selection_sort_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step8.svg)
+    ![selection_sort_step8](../../../../_assets/d943b9e2af7bd5380c42574b.svg)
 
 === "<9>"
-    ![selection_sort_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step9.svg)
+    ![selection_sort_step9](../../../../_assets/581b1fc09cdd88ed5bf6450e.svg)
 
 === "<10>"
-    ![selection_sort_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step10.svg)
+    ![selection_sort_step10](../../../../_assets/295f9d879d12aee895a47dab.svg)
 
 === "<11>"
-    ![selection_sort_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_step11.svg)
+    ![selection_sort_step11](../../../../_assets/29b408111e85a67b66382d79.svg)
 
 在代码中，我们用 $k$ 来记录未排序区间内的最小元素：
 
@@ -55,4 +55,4 @@
 - **空间复杂度为 $O(1)$、原地排序**：指针 $i$ 和 $j$ 使用常数大小的额外空间。
 - **非稳定排序**：如下图所示，元素 `nums[i]` 有可能被交换至与其相等的元素的右边，导致两者的相对顺序发生改变。
 
-![选择排序非稳定示例](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/selection_sort.assets/selection_sort_instability.svg)
+![选择排序非稳定示例](../../../../_assets/ca61f2e4c389a07bd53a20ac.svg)

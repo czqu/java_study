@@ -2,16 +2,16 @@
 
 <p align="center">
   <a href="https://icyfenix.cn" target="_blank">
-    <img width="180" src="https://icyfenix.cn/images/logo-color.png" alt="logo">
+    <img width="180" src="../../../../_assets/33ca097578c85e7107b12893.png" alt="logo">
   </a>
 </p>
 <p align="center">
-    <a href="https://icyfenix.cn"  style="display:inline-block"><img src="https://icyfenix.cn/images/Release-v1.svg"></a>
+    <a href="https://icyfenix.cn"  style="display:inline-block"><img src="../../../../_assets/03605792da5e40f70dc74859.svg"></a>
     <a href="https://travis-ci.com/fenixsoft/monolithic_arch_springboot" target="_blank"  style="display:inline-block"><img src="https://travis-ci.com/fenixsoft/monolithic_arch_springboot.svg?branch=master" alt="Travis-CI"></a>
     <a href='https://coveralls.io/github/fenixsoft/monolithic_arch_springboot?branch=master'><img src='https://coveralls.io/repos/github/fenixsoft/monolithic_arch_springboot/badge.svg?branch=master'  target="_blank"  style="display:inline-block" alt='Coverage Status' /></a>
-    <a href="https://www.apache.org/licenses/LICENSE-2.0"  target="_blank" style="display:inline-block"><img src="https://icyfenix.cn/images/License-Apache.svg" alt="License"></a>
-<a href="https://creativecommons.org/licenses/by/4.0/"  target="_blank" style="display:inline-block"><img src="https://icyfenix.cn/images/DocLicense-CC-red.svg" alt="Document License"></a>
-    <a href="https://icyfenix.cn/introduction/about-me.html" target="_blank" style="display:inline-block"><img src="https://icyfenix.cn/images/Author-IcyFenix-blue.svg" alt="About Author"></a>
+    <a href="https://www.apache.org/licenses/LICENSE-2.0"  target="_blank" style="display:inline-block"><img src="../../../../_assets/bebef1ce4825210ce0058385.svg" alt="License"></a>
+<a href="https://creativecommons.org/licenses/by/4.0/"  target="_blank" style="display:inline-block"><img src="../../../../_assets/fe8242baab7ae9dd2c9d006c.svg" alt="Document License"></a>
+    <a href="https://icyfenix.cn/introduction/about-me.html" target="_blank" style="display:inline-block"><img src="../../../../_assets/191c6fb1f12204810db79b5e.svg" alt="About Author"></a>
 </p>
 
 如果你此时并不曾了解过什么是“The Fenix Project”，建议先阅读<a href="https://icyfenix.cn/introduction/about-the-fenix-project.html">这部分内容</a>。
@@ -95,7 +95,7 @@ Fenix's Bookstore 单体架构后端参考（并未完全遵循）了 DDD 的分
 <GitHubWrapper>
 
 <p align="center">
-    <img  src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/ddd-arch.png" >
+    <img  src="../../../../_assets/681ee0f5bd2627a321f2a873.png" >
 </p>
 </GitHubWrapper>
 

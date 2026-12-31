@@ -91,7 +91,7 @@ If you need to use this feature, you can specify the runtime clusters by.
 1. via App Config
    * We can specify the runtime cluster by setting Apollo.Cluster in the App.config file (note the case)
    * For example, the following screenshot configuration specifies the runtime cluster as SomeCluster
-   * ![apollo-net-apollo-cluster](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-net-apollo-cluster.png)
+   * ![apollo-net-apollo-cluster](../../../../../_assets/66d46280d02d598a54ea7253.png)
 
 2. via configuration file
    * First make sure that `C:\opt\settings\server.properties` exists on the target machine
@@ -181,7 +181,7 @@ There is a sample client project in apollo.net project: `ApolloDemo`, you can re
 
 # IV. Client design
 
-![client-architecture](https://github.com/apolloconfig/apollo/raw/master/doc/images/client-architecture.png)
+![client-architecture](../../../../../_assets/939cac1c7ade6c1eea6d729f.webp)
 
 The above diagram briefly describes the principle of Apollo client implementation.
 
@@ -233,7 +233,7 @@ Local configuration files need to be placed in the local configuration directory
 * AppId is the application's own appId, such as 100004458
 * Cluster is the cluster used by the application, generally in local mode without configuration, it is default
 * Namespace is the configuration `namespace` used by the application, usually `application`
-  ![client-local-cache](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-net-config-cache.png)
+  ![client-local-cache](../../../../../_assets/1aef4933b712226937fda8fe.webp)
 
 The content of the file is stored in json format, for example, if there are two keys, one is request.timeout, the other is batch, then the content of the file is the following format.
 

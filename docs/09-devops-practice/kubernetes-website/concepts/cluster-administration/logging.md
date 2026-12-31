@@ -182,7 +182,7 @@ for more details.
 <!--
 ### How nodes handle container logs
 
-![Node level logging](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-node-level.png)
+![Node level logging](../../../../_assets/364014f69314b0a1926c4e0e.webp)
 
 A container runtime handles and redirects any output generated to a containerized
 application's `stdout` and `stderr` streams.
@@ -191,7 +191,7 @@ with the kubelet is standardized as the _CRI logging format_.
 -->
 ### 节点的容器日志处理方式   {#how-nodes-handle-container-logs}
 
-![节点级别的日志记录](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-node-level.png)
+![节点级别的日志记录](../../../../_assets/364014f69314b0a1926c4e0e.webp)
 
 容器运行时对写入到容器化应用程序的 `stdout` 和 `stderr` 流的所有输出进行处理和转发。
 不同的容器运行时以不同的方式实现这一点；不过它们与 kubelet 的集成都被标准化为 **CRI 日志格式**。
@@ -465,11 +465,11 @@ several common approaches you can consider. Here are some options:
 <!--
 ### Using a node logging agent
 
-![Using a node level logging agent](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-with-node-agent.png)
+![Using a node level logging agent](../../../../_assets/7a42f6c9a2cc0bab50ecae27.webp)
 -->
 ### 使用节点级日志代理   {#using-a-node-logging-agent}
 
-![使用节点级日志代理](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-with-node-agent.png)
+![使用节点级日志代理](../../../../_assets/7a42f6c9a2cc0bab50ecae27.webp)
 
 <!--
 You can implement cluster-level logging by including a _node-level logging agent_ on each node.
@@ -519,7 +519,7 @@ You can use a sidecar container in one of the following ways:
 <!--
 #### Streaming sidecar container
 
-![Sidecar container with a streaming container](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-with-streaming-sidecar.png)
+![Sidecar container with a streaming container](../../../../_assets/ab47c7c53b919898b7e4c42f.webp)
 
 By having your sidecar containers write to their own `stdout` and `stderr`
 streams, you can take advantage of the kubelet and the logging agent that
@@ -528,7 +528,7 @@ or journald. Each sidecar container prints a log to its own `stdout` or `stderr`
 -->
 #### 传输数据流的边车容器
 
-![带数据流容器的边车容器](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-with-streaming-sidecar.png)
+![带数据流容器的边车容器](../../../../_assets/ab47c7c53b919898b7e4c42f.webp)
 
 利用边车容器，写入到自己的 `stdout` 和 `stderr` 传输流，
 你就可以利用每个节点上的 kubelet 和日志代理来处理日志。
@@ -677,11 +677,11 @@ and retention policies to the kubelet.
 <!--
 #### Sidecar container with a logging agent
 
-![Sidecar container with a logging agent](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-with-sidecar-agent.png)
+![Sidecar container with a logging agent](../../../../_assets/0d5eace1da4d548047835ebf.webp)
 -->
 ### 具有日志代理功能的边车容器
 
-![含日志代理的边车容器](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-with-sidecar-agent.png)
+![含日志代理的边车容器](../../../../_assets/0d5eace1da4d548047835ebf.webp)
 
 <!--
 If the node-level logging agent is not flexible enough for your situation, you
@@ -733,11 +733,11 @@ The pod mounts a volume where fluentd can pick up its configuration data.
 <!--
 ### Exposing logs directly from the application
 
-![Exposing logs directly from the application](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-from-application.png)
+![Exposing logs directly from the application](../../../../_assets/761565d4b82670241553742f.webp)
 -->
 ### 从应用中直接暴露日志目录   {#exposing-logs-directly-from-the-application}
 
-![直接从应用程序暴露日志](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-from-application.png)
+![直接从应用程序暴露日志](../../../../_assets/761565d4b82670241553742f.webp)
 
 <!--
 Cluster-logging that exposes or pushes logs directly from every application is outside the scope

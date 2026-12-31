@@ -11,7 +11,7 @@ tags:
   - Git
 ---
 
-![](https://assets.bytebytego.com/diagrams/0204-git-vs-github.png)
+![](../../../../_assets/0a62f775675145836f6d2544.webp)
 
 Git and GitHub are popular tools for version control. They work together and complement each other to provide effective source control management.
 

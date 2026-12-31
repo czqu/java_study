@@ -104,7 +104,7 @@ Docker 除了包装来自 Linux 内核的特性之外，它的价值还在于：
 以上这段回答也同时被收录到了[Docker 官网的 FAQ](https://docs.docker.com/engine/faq/)上，从 Docker 开源至今从未改变。促使 Docker 的一问世就惊艳世间的，不是什么黑科技式的秘密武器，而是其符合历史潮流的创意与设计理念，还有充分开放的生态运营。可见，在正确的时候，正确的人手上有一个优秀的点子，确实有机会引爆一个时代。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/docker.jpg)
+![](../../../../_assets/1422948b90656a9dc9216dd2.webp)
 图 11-1 受到广泛认可的 Docker<br/>以上是 Docker 开源一年后（截至 2014 年 12 月）获得的成绩，图片来自[Docker 官网](https://www.docker.com/company/aboutus/)
 :::
 
@@ -117,7 +117,7 @@ Docker 除了包装来自 Linux 内核的特性之外，它的价值还在于：
 为了符合 OCI 标准，Docker 推动自身的架构继续向前演进，首先将 libcontainer 独立出来，封装重构成[runC 项目](https://github.com/opencontainers/runc)，并捐献给了 Linux 基金会管理。runC 是 OCI Runtime 的首个参考实现，提出了“让标准容器无所不在”（Make Standard Containers Available Everywhere）的口号。为了能够兼容所有符合标准的 OCI Runtime 实现，Docker 进一步重构了 Docker Daemon 子系统，将其中与运行时交互的部分抽象为[containerd 项目](https://containerd.io/)，这是一个负责管理容器执行、分发、监控、网络、构建、日志等功能的核心模块，内部会为每个容器运行时创建一个 containerd-shim 适配进程，默认与 runC 搭配工作，但也可以切换到其他 OCI Runtime 实现上（然而实际并没做到，最后 containerd 仍是紧密绑定于 runC）。2016 年，Docker 把 containerd 捐献给了 CNCF 管理，runC 与 containerd 两个项目的捐赠托管，即带有 Docker 对开源信念的追求，也带有 Docker 在众多云计算大厂夹击下自救的无奈，这两个项目将成为未来 Docker 消亡和存续的伏笔（看到本节末尾你就能理解这句矛盾的话了）。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/runc.png)
+![](../../../../_assets/cabe4f27de362696b8f3be3f.png)
 图 11-2 Docker、containerd 和 runC 的交互关系
 :::
 
@@ -136,7 +136,7 @@ Kubernetes 可谓出身名门，前身是 Google 内部已运行多年的集群�
 Kubernetes 的成功与 Docker 的成功并不相同，Docker 靠的是优秀的理念，以一个“好点子”引爆了一个时代。笔者相信就算没有 Docker 也会有 Cocker 或者 Eocker 的出现，但由成立仅三年的 DotCloud 公司（三年后又倒闭）做成了这样的产品确实有一定的偶然性。而 Kubernetes 的成功不仅有 Google 深厚的技术功底作支撑，有领先时代的设计理念，更加关键的是 Kubernetes 的出现符合所有云计算大厂的切身利益，有着业界巨头不遗余力的广泛支持，它的成功便是一种必然。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/kubernetes.png)
+![](../../../../_assets/0887d295cd7cc2ca64abcac9.png)
 图 11-3 Kubernetes 与容器引擎的调用关系
 :::
 

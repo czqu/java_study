@@ -1,6 +1,6 @@
 # 图
 
-![图](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_graph.jpg)
+![图](../../../../_assets/99a55f8ec62b27e085c07de5.webp)
 
 !!! abstract
 

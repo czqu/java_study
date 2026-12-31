@@ -186,7 +186,7 @@ singletonFactories 三级缓存，用于保存正在创建中的bean，以便于
 
 假设A类和B类相互依赖，A中有一个B类的属性，B中有一个A类的属性。那么在初始化A的Bean时，首先会依次去一级依赖，去二级依赖，三级依赖中去找，都没有就调用创建方法创建实例A，将A添加到三级依赖中，然后对A的属性进行依赖注入，填充属性时，发现B的Bean在各级依赖中都没有，就创建B的bean添加到三级依赖，然后对B的属性进行填充，填充B的属性A时，会从三级依赖中取出A，填充完放到二级依赖，然后对B进行初始化，初始化完成添加到一级依赖。B初始化完成后，将B从一级依赖中，填充到实例A，A可以进入到二级依赖，完全初始化完成后，A进入到一级依赖，供用户代码使用。
 
-![](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/d7687db8ecbd43a79d041badf07bbaf4~tplv-k3u1fbpfcp-watermark-20210316161015142.image)
+![](../../../_assets/8971a6c1cbc42094890e555e.webp)
 
 
 
@@ -295,7 +295,7 @@ https://www.cnblogs.com/aspirant/p/9082858.html
 
 2.然后去执行实例的run()方法，首先会创建一个StopWatch计时器器，来统计run()方法的启动耗时，在日志里面会显示启动时间，那个时间就是在这里统计的。然后处理环境参数，就是`java -jar ***.jar`启动命令中带的那些jvm参数。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/up-70a9e95e6c1208288334341bdb54bd59c17.png)
+![img](../../../_assets/33490de3bdd29f3481f6df68.webp)
 
 ##### 创建applicationContext
 

@@ -8,7 +8,7 @@ tags:
   - Metrics
 ---
 
-![Banner](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/banner.jpg)
+![Banner](../../../../../_assets/1a31930c0826eb93fd0b4d5b.webp)
 
 现代分布式应用程序工作的可观测性对于了解它们在各种条件下的行为方式以及在出现问题时进行故障排除和解决至关重要。追踪、指标和日志被视为可观测性堆栈的基本部分。Trace 是分布式系统执行的足迹，而 metric 则是用时间轴上的数字衡量系统性能。本质上，它们从两个维度衡量性能。能够快速可视化追踪和相应指标之间的联系，可以快速诊断哪些流程与潜在的异常相关。[SkyWalking 9.3.0](https://skywalking.apache.org/events/release-apache-skywalking-apm-9.3.0/) 现在提供了这一强大的新功能。
 
@@ -36,19 +36,19 @@ Trace 数据和可视化对于开发人员和运维人员来说都是至关重�
 
 成功率由返回码、RPC 响应码或进程异常决定。当成功率下降时，在这个服务或 Pod 的 trace 中寻找错误是第一个寻找线索的地方。
 
-![图 1：SkyWalking 9.3.0 仪表板的成功率图表，带有在特定时间查看相关追踪的选项。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f1.jpg)
+![图 1：SkyWalking 9.3.0 仪表板的成功率图表，带有在特定时间查看相关追踪的选项。](../../../../../_assets/389c1e829c2451382e7f0948.webp)
 
 *图 1：SkyWalking 9.3.0 仪表板的成功率图表，带有在特定时间查看相关 trace 的选项。*
 
 从成功率的峰值向下探索，SkyWalking 列出了在这一特定分钟内收集的所有 trace 及其错误状态（图 2）：
 
-![图 2：SkyWalking 显示具有错误状态的相关追踪。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f2.jpg)
+![图 2：SkyWalking 显示具有错误状态的相关追踪。](../../../../../_assets/9019b02bd6068cf66becac59.webp)
 
 *图 2：SkyWalking 显示具有错误状态的相关追踪。*
 
 可以从 trace 中找到对 `/test` 的请求，并且 span 的标记指示 HTTP 请求的 404 响应代码。
 
-![图 3：显示 URI 不存在的 http://frontend/test 请求的详细视图。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f3.jpg)
+![图 3：显示 URI 不存在的 http://frontend/test 请求的详细视图。](../../../../../_assets/71303f9cff232afb7e18e26a.webp)
 
 *图 3：显示 URI 不存在的 http://frontend/test 请求的详细视图。*
 
@@ -58,7 +58,7 @@ Trace 数据和可视化对于开发人员和运维人员来说都是至关重�
 
 平均响应时间指标提供了服务性能的一般概览。当平均响应时间不稳定时，这通常意味着系统面临严重的性能影响。
 
-![图 4：SkyWalking 用于搜索相关追踪的查询 UI，显示超过特定持续时间阈值的请求的追踪。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f4.jpg)
+![图 4：SkyWalking 用于搜索相关追踪的查询 UI，显示超过特定持续时间阈值的请求的追踪。](../../../../../_assets/39a9976384bd58873fc25e47.webp)
 
 *图 4：SkyWalking 用于搜索相关 trace 的查询 UI，显示超过特定持续时间阈值的请求的 trace。*
 
@@ -68,7 +68,7 @@ Trace 数据和可视化对于开发人员和运维人员来说都是至关重�
 
 Apdex（应用程序性能指数）是根据设定的阈值衡量响应时间的指标。它测量令人满意的响应时间与不令人满意的响应时间的比率（图 5）。响应时间是从资产请求到完成交付回请求者的时间。
 
-![图 5：Apdex 公式](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f5.jpg)
+![图 5：Apdex 公式](../../../../../_assets/fb1bd9e2fcee71480dec5f51.webp)
 
 *图 5：Apdex 公式*
 
@@ -78,7 +78,7 @@ Apdex（应用程序性能指数）是根据设定的阈值衡量响应时间的
 
 当 Apdex 分数下降时，我们需要从两个角度寻找相关的 trace：慢速和错误状态的 trace。SkyWalking 的新相关追踪功能提供了一种直接从 Apdex 图表查看两者（图 6）的快速方法。
 
-![图 6：显示 Apdex 图中的慢速追踪和错误状态追踪](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f6.jpg)
+![图 6：显示 Apdex 图中的慢速追踪和错误状态追踪](../../../../../_assets/552419f7534ba6df7aca8789.webp)
 
 *图 6：显示 Apdex 图中的慢速 trace 和错误状态 trace*
 
@@ -86,7 +86,7 @@ Apdex（应用程序性能指数）是根据设定的阈值衡量响应时间的
 
 百分位指标百分位图（图 7）提供 p50、p75、p90、p95 和 p99 延迟排名，以衡量服务性能的长尾问题。
 
-![图 7：服务响应时间百分位图有助于突出服务性能的长尾问题。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f7.jpg)
+![图 7：服务响应时间百分位图有助于突出服务性能的长尾问题。](../../../../../_assets/628c0abdcd0883bb5cb8da63.webp)
 
 *图 7：服务响应时间百分位图有助于突出服务性能的长尾问题。*
 
@@ -94,7 +94,7 @@ Apdex（应用程序性能指数）是根据设定的阈值衡量响应时间的
 
 造成这种长尾现象的请求 trace，就是从那里自动列出来的。
 
-![图 8：用于根据延迟搜索追踪的查询参数。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f8.jpg)
+![图 8：用于根据延迟搜索追踪的查询参数。](../../../../../_assets/669124519ce27511e64d7c0b.webp)
 
 *图 8：用于根据延迟搜索 trace 的查询参数。*
 
@@ -110,13 +110,13 @@ SkyWalking 提供的不仅仅是 trace 和 metric 之间的关联，还可以帮
 
 现在在 SkyWalking 9.3.0 中，当你点击一个图表的峰值时，弹出框可以让你看到相关的指标。
 
-![图 9：SkyWalking 用于查看相关指标的选项。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f9.jpg)
+![图 9：SkyWalking 用于查看相关指标的选项。](../../../../../_assets/529b378961881a0c375e2b95.webp)
 
 *图 9：SkyWalking 用于查看相关指标的选项。*
 
 当您选择该选项时，所有关联的指标图表将在所有关联的图表中显示轴指针（垂直虚线），如图 10 所示。这使得将不同图表中的峰值相互关联起来变得更加容易。通常，这些相关的峰值具有相同的根本原因。
 
-![图 10：轴指针（垂直虚线）显示多个指标图中峰值之间的关联。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f10.jpg)
+![图 10：轴指针（垂直虚线）显示多个指标图中峰值之间的关联。](../../../../../_assets/66fa42475f4d0817399000bc.webp)
 
 *图 10：轴指针（垂直虚线）显示多个指标图中峰值之间的关联。*
 
@@ -126,7 +126,7 @@ SkyWalking 提供了事件概念来关联可能受基础设施影响的服务性
 
 事件到指标的关联也是自动的，它可以覆盖指标图上事件的时间范围（蓝色区域）。如果事件区域和峰值匹配，则很可能该事件覆盖了该异常。 
 
-![图 11：SkyWalking 的事件与指标关联视图。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f11.jpg)
+![图 11：SkyWalking 的事件与指标关联视图。](../../../../../_assets/df27b6aec51bbc9c3e8cf807.webp)
 
 *图 11：SkyWalking 的事件与指标关联视图。*
 
@@ -134,7 +134,7 @@ SkyWalking 提供了事件概念来关联可能受基础设施影响的服务性
 
 SkyWalking 现在可以轻松找到指标、事件和追踪之间的关联，最终可以确定根本原因并快速解决问题。我们在本文中讨论的关联在 SkyWalking 9.3.0 版本中开箱即用。
 
-![图 12：只需单击圆点即可查看相关追踪和指标关联。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/boost-root-cause-analysis-quickly-with-skywalking-new-trace-metrics-association-feature/f12.jpg)
+![图 12：只需单击圆点即可查看相关追踪和指标关联。](../../../../../_assets/872a8bfbc0fae279adc6b34b.webp)
 
 *图 12：只需单击圆点即可查看相关 trace 和 metric 关联。*
 

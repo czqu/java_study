@@ -29,7 +29,7 @@ POP 的编程方式通常更为简单和直接，适合处理一些较简单的�
 
 POP 和 OOP 的性能差异主要取决于它们的运行机制，而不仅仅是编程范式本身。因此，简单地比较两者的性能是一个常见的误区（相关 issue : [面向过程：面向过程性能比面向对象高？？](https://github.com/Snailclimb/JavaGuide/issues/431)）。
 
-![ POP 和 OOP  性能比较不合适](https://oss.javaguide.cn/github/javaguide/java/basis/pop-vs-oop-performance.png)
+![ POP 和 OOP  性能比较不合适](../../../../../_assets/687cb09c2fd91224c470ff93.png)
 
 在选择编程范式时，性能并不是唯一的考虑因素。代码的可维护性、可扩展性和开发效率同样重要。
 
@@ -206,7 +206,7 @@ public class Student {
 - 多态不能调用“只在子类存在但在父类不存在”的方法；
 - 如果子类重写了父类的方法，真正执行的是子类重写的方法，如果子类没有重写父类的方法，执行的是父类的方法。
 
-![Student 封装私有字段并继承 Person，父类引用指向 Student 时会调用子类重写的方法](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-02/object-oriented-features.svg)
+![Student 封装私有字段并继承 Person，父类引用指向 Student 时会调用子类重写的方法](../../../../../_assets/df526e754085565859bbac6f.svg)
 
 ### ⭐️ 接口和抽象类有什么共同点和区别？
 
@@ -274,7 +274,7 @@ public interface MyInterface {
 
 ### 深拷贝和浅拷贝区别了解吗？什么是引用拷贝？
 
-![引用拷贝共享 Person，浅拷贝仅共享内部的 Address，深拷贝连 Address 也复制一份](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-02/person-copy.svg)
+![引用拷贝共享 Person，浅拷贝仅共享内部的 Address，深拷贝连 Address 也复制一份](../../../../../_assets/b6ccc7e714102f1d0f8cf87f.svg)
 
 关于深拷贝和浅拷贝区别，我这里先给结论：
 
@@ -483,7 +483,7 @@ public boolean equals(Object anObject) {
 
 `hashCode()` 的作用是获取哈希码（`int` 整数），也称为散列码。这个哈希码的作用是确定该对象在哈希表中的索引位置。
 
-![hashCode() 方法](https://oss.javaguide.cn/github/javaguide/java/basis/java-hashcode-method.png)
+![hashCode() 方法](../../../../../_assets/fbc18367c3402e70aa75a39e.png)
 
 `hashCode()` 定义在 JDK 的 `Object` 类中，这就意味着 Java 中的任何类都包含有 `hashCode()` 函数。另外需要注意的是：`Object` 的 `hashCode()` 方法是本地方法，也就是用 C 语言或 C++ 实现的。
 
@@ -543,7 +543,7 @@ public native int hashCode();
 
 假设 `a` 和 `b` 是两个不同的对象，`a.equals(b)` 和 `b.equals(a)` 都为 `true`。向空的 `HashMap` 写入 `map.put(a, v)`，再调用 `map.get(b)`，一定能拿到 `v` 吗？
 
-![两个相等的键若散列到不同桶，存入 a 后用 b 查不到值，修正 hashCode 后能命中同一条记录](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-02/hashmap-equal-key-buckets.svg)
+![两个相等的键若散列到不同桶，存入 a 后用 b 查不到值，修正 hashCode 后能命中同一条记录](../../../../../_assets/657a90282c7491ed60209053.svg)
 
 如果两个相等的键被分到不同的桶，`get(b)` 就找不到存放在另一个桶里的 `a`。
 
@@ -584,7 +584,7 @@ abstract class AbstractStringBuilder implements Appendable, CharSequence {
 
 `String` 中的对象是不可变的，也就可以理解为常量，线程安全。`AbstractStringBuilder` 是 `StringBuilder` 与 `StringBuffer` 的公共父类，定义了一些字符串的基本操作，如 `expandCapacity`、`append`、`insert`、`indexOf` 等公共方法。`StringBuffer` 对方法加了同步锁或者对调用的方法加了同步锁，所以是线程安全的。`StringBuilder` 并没有对方法进行加同步锁，所以是非线程安全的。
 
-<img src="https://oss.javaguide.cn/github/javaguide/java/basis/stringbuffer-methods.png" style="zoom:50%;" />
+<img src="../../../../../_assets/4767c9f5db8347a976fd54c3.png" style="zoom:50%;" />
 
 **性能**
 
@@ -642,7 +642,7 @@ public final class String implements java.io.Serializable, Comparable<String>, C
 >
 > JDK 官方就说了绝大部分字符串对象只包含 Latin-1 可表示的字符。
 >
-> ![](https://oss.javaguide.cn/github/javaguide/jdk9-string-latin1.png)
+> ![](../../../../../_assets/68f5dd2820551ca958aac67c.png)
 >
 > 如果字符串包含 Latin-1 无法表示的字符（例如汉字），内部会使用 UTF-16，每个代码单元使用两个字节。
 >
@@ -661,7 +661,7 @@ String str4 = str1 + str2 + str3;
 
 上面的代码对应的字节码如下：
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220422161637929.png)
+![](../../../../../_assets/e62145ba3c3294a7a152fb03.png)
 
 对于这里展示的 JDK 8 字节码，字符串“+”拼接被 `javac` 转换为 `StringBuilder.append()` 调用。JDK 9 起，`javac` 默认改用 `invokedynamic` 和 `StringConcatFactory`，因此不能把 `StringBuilder` 视为所有版本都必须采用的实现方式。
 
@@ -678,7 +678,7 @@ System.out.println(s);
 
 `StringBuilder` 对象是在循环内部被创建的，这意味着每循环一次就会创建一个 `StringBuilder` 对象。
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220422161320823.png)
+![](../../../../../_assets/26fbd7f45b3e3a9cdf49b1be.png)
 
 如果直接使用 `StringBuilder` 对象进行字符串拼接的话，就不会存在这个问题了。
 
@@ -691,7 +691,7 @@ for (String value : arr) {
 System.out.println(s);
 ```
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220422162327415.png)
+![](../../../../../_assets/d7d44fd8743ca74bd853b589.png)
 
 如果你使用 IDEA 的话，IDEA 自带的代码检查机制也会提示你修改代码。
 
@@ -714,7 +714,7 @@ String bb = "ab";
 System.out.println(aa==bb); // true
 ```
 
-![aa 和 bb 都引用字符串池中同一个 ab 对象，因此引用相等](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/string-intern-table.svg)
+![aa 和 bb 都引用字符串池中同一个 ab 对象，因此引用相等](../../../../../_assets/3c0c7f94f45e08c0e3b34602.svg)
 
 更多关于字符串常量池的介绍可以看一下 [Java 内存区域详解](https://javaguide.cn/java/jvm/memory-area.html) 这篇文章。
 
@@ -839,13 +839,13 @@ System.out.println(str4 == str5);//false
 
 > **注意**：比较 String 字符串的值是否相等，可以使用 `equals()` 方法。 `String` 中的 `equals` 方法是被重写过的。 `Object` 的 `equals` 方法判断两个引用是否指向同一个对象，而 `String` 的 `equals` 方法比较的是字符串的值是否相等。如果你使用 `==` 比较两个字符串是否相等的话，IDEA 还是提示你使用 `equals()` 方法替换。
 
-![](https://oss.javaguide.cn/java-guide-blog/image-20210817123252441.png)
+![](../../../../../_assets/da374047c145cb2c17d5b77a.webp)
 
 **对于编译期可以确定值的字符串表达式，编译器会进行常量折叠，并把结果作为字符串常量写入 class 文件的常量池；对应的字符串对象在运行时被创建并驻留到字符串池中。**
 
 在编译过程中，Javac 编译器（下文中统称为编译器）会进行一个叫做 **常量折叠(Constant Folding)** 的代码优化。《深入理解 Java 虚拟机》中是也有介绍到：
 
-![](https://oss.javaguide.cn/javaguide/image-20210817142715396.png)
+![](../../../../../_assets/a6332945485f12c0b91baf20.png)
 
 常量折叠会把常量表达式的值求出来作为常量嵌在最终生成的代码中，这是 Javac 编译器会对源代码做的极少量优化措施之一（代码优化几乎都在即时编译器中进行）。
 

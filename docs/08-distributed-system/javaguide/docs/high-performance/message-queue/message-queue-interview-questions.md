@@ -33,7 +33,7 @@ head:
 
 消息队列把生产者和消费者之间的同步调用改成异步消息传递。主链路可以更快返回，突发流量也能暂存在 Broker 中，但系统同时增加了消息中间件、异步状态和故障恢复流程。
 
-![通过异步处理提高系统性能](https://oss.javaguide.cn/github/javaguide/Asynchronous-message-queue.png)
+![通过异步处理提高系统性能](../../../../../_assets/0c44f0d03fccd781ee232eb7.png)
 
 相关内容：
 
@@ -55,7 +55,7 @@ head:
 
 消息可靠性可以沿着生产者、Broker、消费者和业务处理四段来回答。生产者要确认消息是否被接收，Broker 要考虑持久化与副本，消费者要在业务完成后确认，业务侧还要处理重复和结果不确定。
 
-![队列模型](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/message-queue-queue-model.png)
+![队列模型](../../../../../_assets/3aa809bf2a3d7d734a83d725.webp)
 
 相关内容：
 
@@ -80,7 +80,7 @@ head:
 
 Kafka 的高频题主要围绕分区、副本、消费组、可靠性和高吞吐设计展开。回答时要把 Producer、Broker、Partition、Replica、Consumer Group 和 Offset 放到同一条读写链路中。
 
-![Kafka Topic 分区布局](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/KafkaTopicPartionsLayout.png)
+![Kafka Topic 分区布局](../../../../../_assets/c2e8c396e295ac7f48248caf.webp)
 
 相关内容：[Kafka 常见问题总结](./kafka-questions-01.md)
 
@@ -116,13 +116,13 @@ RocketMQ 面试通常更贴近业务消息场景，事务消息、延时消息�
 
 事务消息解决本地事务与消息发送之间的协调，不能替消费者完成幂等和补偿。Broker 回查得到的仍然是生产者本地事务状态，消费者重复执行、下游失败和业务对账需要另行处理。
 
-![Broker 未收到事务结果时向生产者回查，本地事务确认提交后消息才可投递](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/transaction-message-check.svg)
+![Broker 未收到事务结果时向生产者回查，本地事务确认提交后消息才可投递](../../../../../_assets/ebc84ec9f7d64cc921e0ea0d.svg)
 
 ## RabbitMQ 高频问题
 
 RabbitMQ 重点考察 AMQP 路由模型、确认机制、死信与延迟队列，以及不同队列类型的可靠性。Exchange、Routing Key、Binding 和 Queue 的关系必须先讲清楚。
 
-![RabbitMQ 核心架构与消息生命周期](https://oss.javaguide.cn/github/javaguide/high-performance/rabbitmq/rabbitmq-core-architecture-and-message-lifecycle-flow.png)
+![RabbitMQ 核心架构与消息生命周期](../../../../../_assets/acac746d5ef8dd8a1be5b87c.png)
 
 相关内容：[RabbitMQ 常见问题总结](./rabbitmq-questions.md)
 

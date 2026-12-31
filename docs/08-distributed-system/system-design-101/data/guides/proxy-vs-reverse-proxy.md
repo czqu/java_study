@@ -11,7 +11,7 @@ tags:
   - Security
 ---
 
-![](https://assets.bytebytego.com/diagrams/0196-forward-proxy-vs-reverse-proxy.png)
+![](../../../../_assets/0f72173713c3c8ef79a66db6.webp)
 
 A forward proxy is a server that sits between user devices and the internet. A forward proxy is commonly used for:
 

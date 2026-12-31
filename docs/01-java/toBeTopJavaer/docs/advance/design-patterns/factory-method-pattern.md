@@ -30,7 +30,7 @@
 > 
 > ConcreteFactory：具体工厂(`AddFactory`)
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160412-0.png" alt="QQ20160412-0" width="798" height="518" class="alignnone size-full wp-image-1402" />][4]
+[<img src="../../../../../_assets/d457eaea9a5ae1baaed71161.webp" alt="QQ20160412-0" width="798" height="518" class="alignnone size-full wp-image-1402" />][4]
 
 这里还用计算器的例子。在保持`Operation`，`OperationAdd`，`OperationDiv`，`OperationSub`，`OperationMul`等几个方法不变的情况下，修改简单工厂模式中的工厂类（`OperationFactory`）。替代原有的那个"万能"的大工厂类，这里使用工厂方法来代替：
 
@@ -149,7 +149,7 @@
  [1]: http://www.hollischuang.com/archives/category/%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F
  [2]: http://www.hollischuang.com/archives/1391
  [3]: http://www.hollischuang.com/archives/220
- [4]: http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160412-0.png
+ [4]: ../../../../../_assets/d457eaea9a5ae1baaed71161.webp
  [5]: http://www.hollischuang.com/archives/220http://
  [6]: https://github.com/hollischuang/DesignPattern
  [7]: http://s.click.taobao.com/t?e=m=2&s=R5B/xd29JVMcQipKwQzePOeEDrYVVa64K7Vc7tFgwiHjf2vlNIV67jN2wQzI0ZBVHBMajAjK1gBpS4hLH/P02ckKYNRBWOBBey11vvWwHXSniyi5vWXIZkKWZZq7zWpCC8X3k5aQlui0qVGgqDL2o8YMXU3NNCg/&pvid=10_42.120.73.203_224_1460382841310

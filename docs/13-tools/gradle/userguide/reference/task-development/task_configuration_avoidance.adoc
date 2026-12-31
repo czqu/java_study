@@ -219,11 +219,11 @@ a. Execute the Gradle command using the --scan flag.
 
 b. Navigate to the configuration performance tab:
 +
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/taskConfigurationAvoidance-navigate-to-performance.png[]
+image::../../../../../_assets/1c43147287682cd6eff230f5.webp[]
 
 c. All the information required will be presented:
 +
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/taskConfigurationAvoidance-performance-annotated.png[]
+image::../../../../../_assets/20b1aac0e5fd10da6e569839.webp[]
 +
 1. Total tasks present when each task is created or not.
 ** *Created immediately* represents tasks created using the eager task APIs.

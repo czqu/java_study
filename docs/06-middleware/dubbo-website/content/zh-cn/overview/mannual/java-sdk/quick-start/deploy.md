@@ -10,7 +10,7 @@ weight: 3
 
 本文将以 Kubernetes 集群作为基础环境来讲解 Dubbo 应用的部署，部署架构如下图所示：
 
-<img alt="Dubbo+Kubernetes+Nacos 部署架构图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/quickstart/nacos-kubernetes-deployment.png" style="max-width:700px;">
+<img alt="Dubbo+Kubernetes+Nacos 部署架构图" src="../../../../../../../../_assets/ae5653b611b604ff4af243f0.webp" style="max-width:700px;">
 
 {{% alert title="注意" color="info" %}}
 在实际使用中可能会选择不同的部署环境与架构，如使用服务网格(Service Mesh)、虚拟机等多种部署模式，请参考 [部署文档](../../tasks/deploy/) 了解更多详细内容。
@@ -71,7 +71,7 @@ curl \
 
 对于云上托管的 Kubernetes 集群，您同样可以使用 port-forward 的方式进行本地访问。除此之外，您也可以通过配置负载均衡（Load Balancer）开放公网访问方式，如下图所示：
 
-<img alt="阿里云托管部署架构图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/quickstart/nacos-kubernetes-deployment.png" style="max-width:500px;">
+<img alt="阿里云托管部署架构图" src="../../../../../../../../_assets/ae5653b611b604ff4af243f0.webp" style="max-width:500px;">
 
 {{% /tab %}}
 {{< /tabpane >}}

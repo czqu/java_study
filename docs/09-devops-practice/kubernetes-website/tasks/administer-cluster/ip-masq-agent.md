@@ -113,7 +113,7 @@ Pod IP 地址。在某些环境中，去往"外部"地址的流量必须从已�
 代理程序配置为每隔 60 秒从 **/etc/config/ip-masq-agent** 重新加载其配置，
 这也是可修改的。
 
-![masq/non-masq example](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/ip-masq.png)
+![masq/non-masq example](../../../../_assets/cdf15f8e8da54a339c46421c.webp)
 
 <!--
 The agent configuration file must be written in YAML or JSON syntax, and may contain three

@@ -11,7 +11,7 @@ tags:
   - "SSO"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0342-how-does-sso-work.jpeg)
+![](../../../../_assets/c04271aa21b1a0f5c96d2acc.webp)
 
 A friend recently went through the irksome experience of being signed out from a number of websites they use daily. This event will be familiar to millions of web users, and it is a tedious process to fix. It can involve trying to remember multiple long-forgotten passwords, or typing in the names of pets from childhood to answer security questions. SSO removes this inconvenience and makes life online better. But how does it work?
 

@@ -11,7 +11,7 @@ tags:
   - Performance
 ---
 
-![](https://assets.bytebytego.com/diagrams/0421-why-http2-is-faster-than-http1.png)
+![](../../../../_assets/34143761b66d8d4377314c2c.webp)
 
 The key features of HTTP2 play a big role in this. Let’s look at them:
 

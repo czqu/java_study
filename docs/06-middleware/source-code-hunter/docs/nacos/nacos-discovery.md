@@ -128,7 +128,7 @@ public static void registerGlobalNacosProperties(AnnotationAttributes attributes
 
   ```
 
-![image-20200821111938485](https://fastly.jsdelivr.net/gh/doocs/source-code-hunter@main/images/nacos/image-20200821111938485.png)
+![image-20200821111938485](../../../../_assets/a5b6b4483d67dc7a1ffbb89c.png)
 
 ## registerNacosCommonBeans
 
@@ -168,7 +168,7 @@ public static void registerInfrastructureBean(BeanDefinitionRegistry registry,
 
 属性读取，从 application 配置文件中读取数据转换成 java 对象。
 
-![image-20200821132413628](https://fastly.jsdelivr.net/gh/doocs/source-code-hunter@main/images/nacos/image-20200821132413628.png)
+![image-20200821132413628](../../../../_assets/d12a54cdb105216e252a9466.png)
 
 ## NacosDiscoveryAutoRegister
 
@@ -228,11 +228,11 @@ public void onApplicationEvent(WebServerInitializedEvent event) {
 
 - 注册的参数
 
-  ![image-20200821133350982](https://fastly.jsdelivr.net/gh/doocs/source-code-hunter@main/images/nacos/image-20200821133350982.png)
+  ![image-20200821133350982](../../../../_assets/be4b5253adfc379150b9b9b0.png)
 
 ## 服务注册
 
-![image-20200821133445090](https://fastly.jsdelivr.net/gh/doocs/source-code-hunter@main/images/nacos/image-20200821133445090.png)
+![image-20200821133445090](../../../../_assets/c64e5277856e69c5cdf84e5f.png)
 
 - 注册一个实例
   1. 将 instance 对象转换成 BeatInfo 对象

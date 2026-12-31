@@ -11,7 +11,7 @@ tags:
   - Chat Application
 ---
 
-![](https://assets.bytebytego.com/diagrams/0314-redis-chat.jpg)
+![](../../../../_assets/71bfda81fdab5f6bd0bc5da1.webp)
 
 How do we build a simple chat application using Redis?
 

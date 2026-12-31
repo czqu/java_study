@@ -76,7 +76,7 @@ SHOW VARIABLES LIKE 'binlog_row_image';
 3.  选择对应的 MySQL 版本族，创建一个新的参数组。
 4.  编辑参数组，搜索 `binlog_format`，将值设置为 `ROW`：
 
-    ![MySQL Binlog Format Setting](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/mysql-binlog-setting.png)
+    ![MySQL Binlog Format Setting](../../../../../../../../_assets/1f07ded28a288ede4a32c2d6.webp)
 
 5.  同样搜索 `binlog_row_image`，将值设置为 `FULL`。
 6.  点击 **Save Changes** 保存。

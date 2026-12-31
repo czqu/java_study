@@ -27,64 +27,64 @@
 7.  显示所有成绩
 8.  退出管理系统
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/6e6f850a07b165e07cdd3301de62ec03.png)
+![](../../../../../_assets/7f7d5c09e4178fef05c3ebf2.webp)
 
 进入系统之后，我们应该有系统菜单，然后根据提示选择我们所要进行的操作。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/8df8f15688e8e60a2f37408e5e1b991e.png)
+![](../../../../../_assets/c2219424bdd1894f7d2bd28c.png)
 
 -   **录入学生成绩**
 
 该功能是每次录入学生的成绩信息，或者在当前数据的基础上添加录入新的学生成绩信息；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/ee773f66ab26c72d1e055c2a34726b80.png)
+![](../../../../../_assets/10d9af8c5a220c4966541b94.png)
 
 -   **统计学生成绩**
 
 主要是对学生的成绩进行统计，然后输出平均分，并打印出对应信息；
 
-![image-20210405133413661](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/ba9ba8e22d47559ff28a711ffeb7fdf6.png)
+![image-20210405133413661](../../../../../_assets/8d7ed1497d6500bb954f9660.png)
 
 -   **查找学生成绩**
 
 根据输入的学号来查找对应学生的相关成绩信息；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/4dc976ae64d0adcfc74643dd228c2972.png)
+![](../../../../../_assets/4e1264bba271651c6581687e.webp)
 
 -   **修改学生成绩**
 
 根据输入的学号来对对应学生的成绩进行修改；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/93a7e09af9d90a599bdb79b5de7c7c63.png)
+![](../../../../../_assets/42dcf5b80fbb21b8ae909704.png)
 
 -   **删除学生成绩**
 
 根据输入的学生学号，删除对应学生的成绩信息；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/4ba351b052ca1ea1abf42eda0f51811e.png)
+![](../../../../../_assets/cf2921000081f8e263aabb5b.png)
 
 -   **按平均分排序**
 
 按照平均分降序排序；
 
-![image-20210405135553488](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/f9b068d8d724f20ca54af69b5048245f.png)
+![image-20210405135553488](../../../../../_assets/a21e7115df7e14e86633f9bf.webp)
 
 -   **显示所有成绩**
 
 便利所有学生成绩，然后打印出来；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/776112ffa9b118db618a91e11030ce7f.png)
+![](../../../../../_assets/9b738191331bf757211b8dcc.webp)
 
 -   **退出管理系统**
 
 退出菜单；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/b079f26a81bdb5bb01132dff8c11cd72.png)
+![](../../../../../_assets/3c21f50e85bcfdd8f80ad8f7.png)
 
 - **注意**
 
 鉴于大家的留言说经常会报错找不到对应类，所以在这里也给出这个程序的包结构如下图所示。
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20210405-stu-manage-sys/20210619143254399.png)
+![](../../../../../_assets/f7728ccca7b342795978f2b6.png)
 
 
 ## 功能设计与实现

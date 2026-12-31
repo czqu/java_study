@@ -71,7 +71,7 @@ We have written a book named "The design principles and implementation of Apache
 Book link: https://item.jd.com/12924768.html
 
 Book cover:
-![book cover](https://raw.githubusercontent.com/JerryLead/ApacheSparkBook/master/figures/%E5%B0%81%E9%9D%A2/%E5%B0%81%E9%9D%A2.jpeg)
+![book cover](../../_assets/8445dd58d910c4ddf8e2dd32.webp)
 
 Book preface: https://github.com/JerryLead/ApacheSparkBook/blob/master/Preface.pdf
 

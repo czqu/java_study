@@ -18,7 +18,7 @@
 Task dependencies allow tasks to be executed in a specific order based on their dependencies.
 This ensures that tasks dependent on others are only executed after those dependencies have completed.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/writing-tasks-2.png[]
+image::../../../../../_assets/1c7ba51cafb376eb6aabcb1c.webp[]
 
 Task dependencies can be categorized as either *implicit* or *explicit*:
 

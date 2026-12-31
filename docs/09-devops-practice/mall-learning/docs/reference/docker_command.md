@@ -42,7 +42,7 @@ systemctl start docker
 docker search java
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_01.png)
+![](../../../../_assets/70575cac4c8e49c4f4eacc8f.png)
 
 ### 下载镜像
 
@@ -58,11 +58,11 @@ docker pull java:8
 
 - 然后搜索需要的镜像：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_02.png)
+![](../../../../_assets/946ae48a8ef538256627f019.webp)
 
 - 查看镜像支持的版本：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_03.png)
+![](../../../../_assets/3012a3401b264fe35fe81036.webp)
 
 - 进行镜像的下载操作：
 
@@ -76,7 +76,7 @@ docker pull nginx:1.17.0
 docker images
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_04.png)
+![](../../../../_assets/234ab2a5b288ef13a0dae281.png)
 
 ### 删除镜像
 
@@ -146,7 +146,7 @@ docker run -p 80:80 --name nginx \
 docker ps
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_05.png)
+![](../../../../_assets/31fddcd5f8066834e68b9790.png)
 
 - 列出所有容器：
 
@@ -154,7 +154,7 @@ docker ps
 docker ps -a
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_06.png)
+![](../../../../_assets/4b5fa4fcb6d61088d571775f.png)
 
 ### 停止容器
 
@@ -198,7 +198,7 @@ docker inspect --format "{{.State.Pid}}" $ContainerName
 nsenter --target "$pid" --mount --uts --ipc --net --pid
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_07.png)
+![](../../../../_assets/319b580d59d6a3c41be39375.png)
 
 ### 删除容器
 
@@ -228,7 +228,7 @@ docker rm -f $(docker ps -a -q)
 docker logs $ContainerName
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_08.png)
+![](../../../../_assets/775681cac66f208868b28fb1.png)
 
 - 动态查看容器产生的日志：
 
@@ -242,7 +242,7 @@ docker logs -f $ContainerName
 docker inspect --format '{{ .NetworkSettings.IPAddress }}' $ContainerName
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_09.png)
+![](../../../../_assets/40b8291b9fd5da791ff796ed.png)
 
 ### 修改容器的启动方式
 
@@ -273,7 +273,7 @@ docker run -p 80:80 --name nginx \
 docker stats $ContainerName
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_10.png)
+![](../../../../_assets/3f2058d6886eb85b93b8704e.png)
 
 - 查看所有容器资源占用情况：
 
@@ -281,7 +281,7 @@ docker stats $ContainerName
 docker stats -a
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_11.png)
+![](../../../../_assets/43f2f10be36252279c86256f.png)
 
 ### 查看容器磁盘使用情况
 
@@ -289,7 +289,7 @@ docker stats -a
 docker system df
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_16.png)
+![](../../../../_assets/dcbbacfeba665434f5675c72.png)
 
 ### 执行容器内部命令
 
@@ -297,7 +297,7 @@ docker system df
 docker exec -it $ContainerName /bin/bash
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_12.png)
+![](../../../../_assets/879b8c3afcb818ff0e0628eb.png)
 
 ### 指定账号进入容器内部
 
@@ -342,7 +342,7 @@ docker run -p 80:80 --name nginx \
 docker info | grep "Docker Root Dir"
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_13.png)
+![](../../../../_assets/ad1c2e8f344e580fdd697281.png)
 
 - 关闭Docker服务：
 
@@ -362,11 +362,11 @@ mv /var/lib/docker /mydata/docker
 ln -s /mydata/docker /var/lib/docker
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_14.png)
+![](../../../../_assets/7ed12cac8e5a31b6fe3817fa.png)
 
 - 再次查看可以发现镜像存放位置已经更改。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/docker_command_15.png)
+![](../../../../_assets/03abae7d388fb38abee65215.png)
 
 ## Docker容器清理
 

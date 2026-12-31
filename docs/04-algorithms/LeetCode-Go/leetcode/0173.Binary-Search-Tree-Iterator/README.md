@@ -9,7 +9,7 @@ Calling `next()` will return the next smallest number in the BST.
 
 **Example:**
 
-![](https://assets.leetcode.com/uploads/2018/12/25/bst-tree.png)
+![](../../../../_assets/d5f221176831d66bdd560847.png)
 
     BSTIterator iterator = new BSTIterator(root);
     iterator.next();    // return 3

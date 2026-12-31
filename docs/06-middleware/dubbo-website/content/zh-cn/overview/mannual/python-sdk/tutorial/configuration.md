@@ -12,7 +12,7 @@ weight: 6
 
 如果同一个配置项出现在多个位置，**以优先级高的为准**：
 
-![优先级从高到低：代码、环境变量、配置中心、文件、默认值。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/configuration-priority.svg)
+![优先级从高到低：代码、环境变量、配置中心、文件、默认值。](../../../../../../../../_assets/f5d22847d02b00a907c77a81.svg)
 
 例如，`server.yaml` 把端口设为 50051，而环境变量设为 50052，那么应用会使用 50052。文件中的其他配置仍然有效，因为每个来源只会覆盖它自己设置的键。
 

@@ -62,7 +62,7 @@ HTTP 桥接不支持实时双向交互、无限订阅、SSE、NDJSON、gRPC-Web�
 
 #### 选择器处理
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/grpc/selector_handle.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/5bb199c80826269d648ac08d.webp" width="80%" height="80%" />
 
 
 选择器处理，即`handle`字段，是网关匹配到流量以后，可进行的处理操作。
@@ -83,7 +83,7 @@ HTTP 桥接不支持实时双向交互、无限订阅、SSE、NDJSON、gRPC-Web�
 
 每一个`grpc`接口方法，都会对应一条元数据，当`gRPC`应用客户端接入到`Apache ShenYu`网关时，会自动注册，可以在 `shenyu-admin`后台管理系统的基础配置 `-->` 元数据管理中查看。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/grpc/metadata.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/5489161fdc95d4243e835566.webp" width="80%" height="80%" />
 
 
 * 应用名称：该条元数据所属的应用名称。

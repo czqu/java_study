@@ -37,7 +37,7 @@ working?
 While other VCSs exist, **Git** is the de facto standard for version control.
 This [XKCD comic](https://xkcd.com/1597/) captures Git's reputation:
 
-![xkcd 1597](https://imgs.xkcd.com/comics/git.png)
+![xkcd 1597](../../../_assets/5cfa73ca8325e0636dc9e934.webp)
 
 Because Git's interface is a leaky abstraction, learning Git top-down (starting
 with its interface / command-line interface) can lead to a lot of confusion.

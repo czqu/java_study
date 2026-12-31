@@ -123,7 +123,7 @@ Tag在生产者章节已经介绍过，用于对某个Topic下的消息进行分
 
 过滤示意图如下所示
 
-![Tag过滤](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/Tag%E8%BF%87%E6%BB%A4.png)
+![Tag过滤](../../../../_assets/e925f7d1889ce15f34343ab6.webp)
 
 对于物流系统和支付系统来说，它们都只订阅单个Tag，此时只需要在调用subscribe接口时明确标明Tag即可。
 
@@ -170,7 +170,7 @@ SQL92过滤是在消息发送时设置消息的Tag或自定义属性，消费者
 
 SQL92过滤示意图如下所示：
 
-![SQL92过滤](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/SQL92%E8%BF%87%E6%BB%A4.png)
+![SQL92过滤](../../../../_assets/e5bbd0e4179844676299f895.webp)
 
 地域将作为自定义属性设置在消息中。
 

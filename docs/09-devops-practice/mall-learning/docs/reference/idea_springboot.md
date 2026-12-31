@@ -12,15 +12,15 @@
 
 - 创建一个Eureka注册中心模块，并使用Spring Initializer初始化一个SpringBoot项目：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_01.png)
+![](../../../../_assets/1e92c459780bba47ca0b0416.webp)
 
 - 填写应用信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_02.png)
+![](../../../../_assets/24491ed88903c9a54a780348.webp)
 
 - 选择你需要的SpringBoot或SpringCloud组件进行创建：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_03.png)
+![](../../../../_assets/51af18eeba965b005ffcfb0b.webp)
 
 - 创建完成后会发现pom.xml文件中已经有了eureka-server的依赖：
 
@@ -33,7 +33,7 @@
 
 - 当然你也可以使用其他组件来创建SpringBoot应用，IDEA中提供了很多SpringBoot中常用的组件，比如：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_idea_01.png)
+![](../../../../_assets/dc03fd4889d348622128f1db.png)
 
 
 ## 启动SpringBoot应用
@@ -44,13 +44,13 @@
 
 默认情况下，当IDEA检查到你的项目中有SpringBoot应用时，会提示你开启，如果你没开启，可以用以下方法开启。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_04.png)
+![](../../../../_assets/a521546e2802da25628e3772.webp)
 
 ### 通过默认配置启动
 
 > 直接在Run Dashboard中右键应用，点击run即可启动。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_05.png)
+![](../../../../_assets/c68a0c6886b39b06855537d9.webp)
 
 ### 使用指定配置运行
 
@@ -58,15 +58,15 @@
 
 - 此时我们的eureka-client有三个不同的配置，默认配置为application.yml，我们将采用application-replica.yml来启动它；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_idea_02.png)
+![](../../../../_assets/be3e8cb31b6c035472290df8.png)
 
 - 首先我们复制eureka-client原来的启动配置：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_idea_03.png)
+![](../../../../_assets/1bd83b1bc56ef0841808dbc5.png)
 
 - 复制完后设置启动文件为application-replica.yml：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_idea_04.png)
+![](../../../../_assets/51d781c78b14173553247ff5.png)
 
 - 直接在Run Dashboard中运行即可。
 
@@ -76,13 +76,13 @@
 
 复制eureka-client原来的启动配置，然后直接修改运行端口号即可：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_idea_05.png)
+![](../../../../_assets/fd47f93f28533be26ce2ed73.png)
 
 ## 查看SpringBoot应用暴露的监控端点
 
 > 我们可以从IDEA的Run Dashboard中查看到所有暴露的Actuator监控端点，这里以hystrix-dashboard（断路器仪表盘服务）为例。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_idea_06.png)
+![](../../../../_assets/343f3d74c0326955c27ae99b.png)
 
 ## 公众号
 

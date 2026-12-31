@@ -110,11 +110,11 @@ Starting to serve on 127.0.0.1:8001
 
 通过 `http://localhost:8001/api/v1/namespaces/istio-system/services/grafana:3000/proxy/` 访问 Grafana 服务
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/grafana%20%2810%29.png)
+![](../../../../_assets/53792c54b3d54394e320aa9b.webp)
 
 通过 `http://localhost:8001/api/v1/namespaces/istio-system/services/servicegraph:8088/proxy/` 访问 ServiceGraph 服务，展示服务之间调用关系图
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/servicegraph%20%282%29.png)
+![](../../../../_assets/0bc80852c904d36b856cbfe0.webp)
 
 * `/force/forcegraph.html` As explored above, this is an interactive [D3.js](https://d3js.org/) visualization.
 * `/dotviz` is a static [Graphviz](https://www.graphviz.org/) visualization.
@@ -124,9 +124,9 @@ Starting to serve on 127.0.0.1:8001
 
 通过 `http://localhost:8001/api/v1/namespaces/istio-system/services/zipkin:9411/proxy/` 访问 Zipkin 跟踪页面
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/zipkin%20%283%29.png)
+![](../../../../_assets/6fea6ffa69def2055078af3d.webp)
 
 通过 `http://localhost:8001/api/v1/namespaces/istio-system/services/prometheus:9090/proxy/` 访问 Prometheus 页面
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/prometheus%20%288%29.png)
+![](../../../../_assets/e10e0c886a301a70f9c7033b.webp)
 

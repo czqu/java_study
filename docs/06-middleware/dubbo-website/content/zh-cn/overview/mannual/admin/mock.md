@@ -26,7 +26,7 @@ Dubbo Admin 服务 mock 是一种更为轻量和便捷实现方式，主要用�
 
 ## 架构设计
 
-![admin-mock-architecture.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console/mock-architecture.png)
+![admin-mock-architecture.png](../../../../../../../_assets/166f98dcd7874a6a4fa8f309.webp)
 
 **实现 Mock 能力，Dubbo 框架与 Admin 侧要支持的能力**
 
@@ -48,7 +48,7 @@ Dubbo Admin 服务 mock 是一种更为轻量和便捷实现方式，主要用�
 
 **Mock 请求原理时序图**
 
-![admin-mock-workflow.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console/mock-workflow.png)
+![admin-mock-workflow.png](../../../../../../../_assets/9ee3351da529d0850e64a8c9.webp)
 
 ## 使用方式
 
@@ -71,7 +71,7 @@ Dubbo Admin 服务 mock 是一种更为轻量和便捷实现方式，主要用�
 
     用户可以通过在控制台上指定需要被 mock 的消费端IP、服务名和方法和具体的 mock 行为，实现对调用结果的 mock。
 
-    ![admin-mock](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console/mock-rule-screenshot.png)
+    ![admin-mock](../../../../../../../_assets/142d7ef62b70a107aa7f88f8.webp)
 
     一些支持的规则类型与示例
 

@@ -1,4 +1,4 @@
-[![Word Art](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/images/wordArt.webp)](https://oi-wiki.org/)
+[![Word Art](../../_assets/024d1ad3d9940b08e60aa057.webp)](https://oi-wiki.org/)
 
 # 欢迎来到 **OI Wiki**！
 
@@ -102,7 +102,7 @@ python2 -m SimpleHTTPServer
 
 ## 版权声明
 
-<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />除特别注明外，项目中除了代码部分均采用<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh">(Creative Commons BY-SA 4.0) 知识共享署名 - 相同方式共享 4.0 国际许可协议</a>及附加的 [The Star And Thank Author License](https://github.com/zTrix/sata-license) 进行许可。
+<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="../../_assets/acde67df4b37d9df101d6555.png" /></a><br />除特别注明外，项目中除了代码部分均采用<a rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh">(Creative Commons BY-SA 4.0) 知识共享署名 - 相同方式共享 4.0 国际许可协议</a>及附加的 [The Star And Thank Author License](https://github.com/zTrix/sata-license) 进行许可。
 
 换言之，使用过程中您可以自由地共享、演绎，但是必须署名、以相同方式共享、分享时没有附加限制，
 
@@ -131,7 +131,7 @@ python2 -m SimpleHTTPServer
 
 特别感谢 [24OI](https://github.com/24OI) 的朋友们的大力支持！
 
-<!-- <img src='https://i.loli.net/2018/12/07/5c0a6e4c31b30.png' alt='QVQNetWork' width=233>
+<!-- <img src='../../_assets/5e72b1944ca1e829526d87bd.webp' alt='QVQNetWork' width=233>
 鸣谢 QVQNetwork 赞助的服务器。 -->
 
 感谢 北大算协 和 Hulu 的支持！

@@ -18,11 +18,11 @@
 
 - 访问登录页面进行登录操作，发现无法登录，`OPTIONS`请求返回状态码`403`，到此我们还看不来是啥问题；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_cors_01.png)
+![](../../../../_assets/e363d7b8822670d1ca4c28d1.png)
 
 - 我们点开`Console`来看看到底报了啥错，发现了`CORS`这个关键信息，可以确定是产生了跨域问题，网关没有支持跨域；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_cors_02.png)
+![](../../../../_assets/eaecc56b78b84870aa68a4e7.png)
 
 - 接下来只要让网关支持跨域就可以了，在`mall-gateway`中添加全局跨域配置即可：
 
@@ -53,7 +53,7 @@ public class GlobalCorsConfig {
 
 - 重启`mall-gateway`服务，再次进行登录操作，发现`OPTIONS`请求虽然通过了，但是`POST`请求在`Console`中却报错了：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_cors_03.png)
+![](../../../../_assets/1720cea33fa73836dccf2f36.png)
 
 - 分析下该问题，应该是`mall-admin`服务中重复设置了允许跨域的过滤器的问题，只要去除`mall-admin`的全局跨域配置即可；
 
@@ -89,7 +89,7 @@ public class GlobalCorsConfig {
 
 - 重新启动`mall-admin`服务后，发现已经可以正常登录了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_cors_04.png)
+![](../../../../_assets/855774d8d702fe1f49229aaf.png)
 
 ## 总结
 

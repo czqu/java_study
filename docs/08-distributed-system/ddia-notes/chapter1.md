@@ -1,11 +1,11 @@
 作者：负雪明烛
 时间：2021 年 9 月 3 日
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1630635934951-0b964d2d-fedf-4a04-8709-514b57bedc3e.png)
+![image.png](../../_assets/c315e344132be711819115d0.webp)
 
 # 关于数据系统的思考
 
 单个工具已经不能满足应用系统的需求，总体工作被拆分成一系列能被单个工具高效完成的任务，并通过**应用代码**将它们缝合起来。比如一个缓存、索引、数据库协作的例子：
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1630635449781-eccd8717-84aa-4d52-b8d7-98790e2c92c7.png)
+![image.png](../../_assets/7c6a4d0b46306c468f7a358e.webp)
 一个应用被称为数据密集型的，如果数据是其主要挑战（数据量，数据复杂度、数据变化速度)——与之相对的是计算密集型，即处理器速度是其瓶颈。
 软件系统中很重要的三个问题：
 
@@ -47,9 +47,9 @@
 1. 负载可以用负载参数的数字来描述，取决于系统架构
 1. 推特的发推设计：
    1. 推文放在全局推文集合中，查询的时候做 join
-      1. ![image.png](https://picture-bed-1251805293.file.myqcloud.com/1630635645347-1e1e5660-4229-42a2-9bf9-da9850ff944b.png)
+      1. ![image.png](../../_assets/01f3860aeaddd1b709033f65.webp)
    2. 推文插入到每个关注者的时间线中，「扇出」比较大，当有千万粉丝的大 V 发推压力大
-      1. ![image.png](https://picture-bed-1251805293.file.myqcloud.com/1630635669997-5d4951ae-5ec3-426d-9fc4-35a3cf579088.png)
+      1. ![image.png](../../_assets/c0d9414fcb8a95cec708f495.webp)
    3. 推特从方案一变成了方案二，然后变成了两者结合的方式
 
 ## 描述性能
@@ -59,10 +59,10 @@
    1. 增加负载参数并希望性能不变时，需要增加多少系统资源？
 2. 批处理系统，通常关心吞吐量（throughput）；在线系统，通常更关心响应时间（response time）
 3. 对于系统响应时间而言，最好用百分位点，比如中位数、p99 等标识。
-   1. ![image.png](https://picture-bed-1251805293.file.myqcloud.com/1630635717226-c218a4b8-b6f9-4e35-8f10-549d65cf3e23.png)
+   1. ![image.png](../../_assets/373d061d58c7f0cc2d8f6719.webp)
 4. 测量客户端的响应时间非常重要（而不是服务端），比如会出现头部阻塞、网络延迟等。
 5. 实践中的百分位点，可以用一个滑动的时间窗口（比如 10 分钟）进行统计。可以对列表进行排序，效率低的话，考虑一下前向衰减，t-digest 等方法近似计算。
-   1. ![image.png](https://picture-bed-1251805293.file.myqcloud.com/1630635787568-a7885c39-997f-4edb-8fb9-79eff18467a2.png)
+   1. ![image.png](../../_assets/d004c73fa579b51840482f6a.webp)
 
 ## 应对负载的方法
 

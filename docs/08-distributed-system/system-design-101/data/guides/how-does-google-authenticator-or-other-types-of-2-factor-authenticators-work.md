@@ -11,7 +11,7 @@ tags:
   - "Authentication"
 ---
 
-![Authenticator](https://assets.bytebytego.com/diagrams/0079-authenticator.jpg)
+![Authenticator](../../../../_assets/7191a3aa019a55b0fac84365.webp)
 
 Google Authenticator is commonly used for logging into our accounts when 2-factor authentication is enabled. How does it guarantee security?
 

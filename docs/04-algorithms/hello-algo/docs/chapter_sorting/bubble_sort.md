@@ -5,25 +5,25 @@
 如下图所示，冒泡过程可以利用元素交换操作来模拟：从数组最左端开始向右遍历，依次比较相邻元素大小，如果“左元素 > 右元素”就交换二者。遍历完成后，最大的元素会被移动到数组的最右端。
 
 === "<1>"
-    ![利用元素交换操作模拟冒泡](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_operation_step1.svg)
+    ![利用元素交换操作模拟冒泡](../../../../_assets/d5c63e820f3bf52d7e65d25a.svg)
 
 === "<2>"
-    ![bubble_operation_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_operation_step2.svg)
+    ![bubble_operation_step2](../../../../_assets/9a34ee41ca73081ba6a1d819.svg)
 
 === "<3>"
-    ![bubble_operation_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_operation_step3.svg)
+    ![bubble_operation_step3](../../../../_assets/f5cb1a948e45988870d1fc74.svg)
 
 === "<4>"
-    ![bubble_operation_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_operation_step4.svg)
+    ![bubble_operation_step4](../../../../_assets/e116a9e3156fd0d7a32665d4.svg)
 
 === "<5>"
-    ![bubble_operation_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_operation_step5.svg)
+    ![bubble_operation_step5](../../../../_assets/7c1b10771a68d41aeefc4d27.svg)
 
 === "<6>"
-    ![bubble_operation_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_operation_step6.svg)
+    ![bubble_operation_step6](../../../../_assets/5785ff0183b1aca9254527b8.svg)
 
 === "<7>"
-    ![bubble_operation_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_operation_step7.svg)
+    ![bubble_operation_step7](../../../../_assets/9946de582e33dc94e1abc6fa.svg)
 
 ## 算法流程
 
@@ -34,7 +34,7 @@
 3. 以此类推，经过 $n - 1$ 轮“冒泡”后，**前 $n - 1$ 大的元素都被交换至正确位置**。
 4. 仅剩的一个元素必定是最小元素，无须排序，因此数组排序完成。
 
-![冒泡排序流程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/bubble_sort.assets/bubble_sort_overview.svg)
+![冒泡排序流程](../../../../_assets/cbda2e96602f0ac783c8790b.svg)
 
 示例代码如下：
 

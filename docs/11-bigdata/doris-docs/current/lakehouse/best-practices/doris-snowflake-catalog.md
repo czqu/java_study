@@ -308,7 +308,7 @@ arn:aws:iam::<aws_account_id>:role/<open_catalog_role_name>
 
 创建 Open Catalog catalog。如果需要 Doris 创建和写入 Iceberg 表，请使用 **internal catalog**。
 
-![Create a Snowflake Open Catalog catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/snowflake/open-catalog-create-catalog.png)
+![Create a Snowflake Open Catalog catalog](../../../../../_assets/e6e84ac4fb482c06797bf453.webp)
 
 典型配置如下：
 
@@ -361,13 +361,13 @@ aws iam update-assume-role-policy \
 
 创建 catalog role，并授予所需权限。
 
-![Create a catalog role in Snowflake Open Catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/snowflake/open-catalog-create-catalog-role.png)
+![Create a catalog role in Snowflake Open Catalog](../../../../../_assets/5d65da32077c48a02af9c2d3.webp)
 
 快速测试时可以授予 `CATALOG_MANAGE_CONTENT`。生产环境中建议按实际工作负载配置最小权限。
 
 创建 Doris 使用的 service connection。
 
-![Create a Snowflake Open Catalog service connection](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/snowflake/open-catalog-service-connection.png)
+![Create a Snowflake Open Catalog service connection](../../../../../_assets/929c1afb682d46ce70ab07af.webp)
 
 典型配置如下：
 
@@ -379,7 +379,7 @@ principal role: <principal_role_name>
 
 创建完成后，复制 client credentials。Doris 使用的凭证格式为 `<client_id>:<client_secret>`。
 
-![Copy Snowflake Open Catalog service credentials](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/snowflake/open-catalog-service-credentials.png)
+![Copy Snowflake Open Catalog service credentials](../../../../../_assets/cfe5badfea58e8e93f8e7f2a.webp)
 
 不要将真实 client secret 写入公开文件或截图中。
 

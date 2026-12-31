@@ -4,7 +4,7 @@
 
 周末跟朋友讨论了一些 TCP 的问题，在查阅《Linux 服务器高性能编程》这本书的时候，发现书上写了这么一句话：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/65739ee668999bda02aa9236aad6437f.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 书上说，处于 TIME_WAIT 状态的连接，在收到相同四元组的 SYN 后，会回 RST 报文，对方收到后就会断开连接。
 
@@ -16,7 +16,7 @@
 
 问题现象如下图，左边是服务端，右边是客户端：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/74b53919396dcda634cfd5b5795cbf16.png)
+![图片](../../../../_assets/540e89d59d6bbadc836b5d05.webp)
 
 ## 先说结论
 
@@ -40,7 +40,7 @@
 
 用下图作为例子，双方都启用了 TCP 时间戳机制，TSval 是发送报文时的时间戳：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/39d0d04adf72fe3d37623acff9ae2507.png)
+![图片](../../../../_assets/f6888fe3de1d31bfbb625bdc.webp)
 
 上图中，在收到第三次挥手的 FIN 报文时，会记录该报文的 TSval（21），用 ts_recent 变量保存。然后会计算下一次期望收到的序列号，本次例子下一次期望收到的序列号就是 301，用 rcv_nxt 变量保存。
 
@@ -52,7 +52,7 @@
 
 用下图作为例子，双方都启用了 TCP 时间戳机制，TSval 是发送报文时的时间戳：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/tcp/tw收到不合法.png)
+![](../../../../_assets/e728e7ce8688109c0c99bed0.webp)
 
 上图中，在收到第三次挥手的 FIN 报文时，会记录该报文的 TSval（21），用 ts_recent 变量保存。然后会计算下一次期望收到的序列号，本次例子下一次期望收到的序列号就是 301，用 rcv_nxt 变量保存。
 
@@ -266,4 +266,4 @@ TIME_WAIT 状态之所以要持续 2MSL 时间，主要有两个目的：
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

@@ -51,7 +51,7 @@ public class DemoServiceImpl implements DemoService{}
 以上配置形式的优先级从高到低依次为：`方法级别配置 > 服务级别配置 > 全局配置 > 默认值`。
 
 ## Deadline 机制
-<img style="max-width:600px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/framework/timeout.png"/>
+<img style="max-width:600px;height:auto;" src="../../../../../../../../../_assets/a5bbd647179450d3a9ca237a.webp"/>
 
 我们来分析一下以上调用链路以及可能出现的超时情况：
 * A 调用 B 设置了超时时间 5s，因此 `B -> C -> D` 总计耗时不应该超过 5s，否则 A 就会收到超时异常
@@ -62,7 +62,7 @@ public class DemoServiceImpl implements DemoService{}
 
 因此 deadline 机制就是将 ` B -> C -> D` 当作一个整体看待，这一系列动作必须在 5s 之内完成。随着时间流逝 deadline 会从 5s 逐步扣减，后续每一次调用实际可用的超时时间即是当前 deadline 值，比如 `C` 收到请求时已经过去了 3s，则 `C -> D` 的超时时间只剩下 2s。
 
-<img style="max-width:600px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/framework/timeout-deadline.png"/>
+<img style="max-width:600px;height:auto;" src="../../../../../../../../../_assets/c8e5a5bfa495ee8d678e014f.webp"/>
 
 deadline 机制默认是关闭的，如果要启用 deadline 机制，需要配置以下参数：
 ```yaml

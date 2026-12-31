@@ -151,7 +151,7 @@ sun age: 10000000 years mass: 500000 tons
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/memento/etc/memento.png "Memento")
+![alt text](../../../../../_assets/b0f936943d54d247f31ccfdc.png "Memento")
 
 ## Aplicabilidad
 

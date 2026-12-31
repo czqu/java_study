@@ -28,7 +28,7 @@ Grafana 是在 ClickHouse 中可观测性数据的首选可视化工具。这是
 
 <div className="ch-image-sm">
   <Frame>
-    ![连接器配置](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-15.webp)
+    ![连接器配置](../../../../../../../_assets/00e277f493418bde9947bc47.webp)
   </Frame>
 </div>
 
@@ -44,7 +44,7 @@ SELECT Timestamp as timestamp, Body as body, SeverityText as level, TraceId as t
 
 <div className="ch-image-lg">
   <Frame>
-    ![连接器日志配置](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-16.webp)
+    ![连接器日志配置](../../../../../../../_assets/1b634428e334956db527d485.webp)
   </Frame>
 </div>
 
@@ -56,7 +56,7 @@ SELECT Timestamp as timestamp, Body as body, SeverityText as level, TraceId as t
 
 <div className="ch-image-lg">
   <Frame>
-    ![从日志跳转到链路追踪](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-17.webp)
+    ![从日志跳转到链路追踪](../../../../../../../_assets/1deb0809880eeab411df483e.webp)
   </Frame>
 </div>
 
@@ -81,7 +81,7 @@ WHERE ( Timestamp >= $__fromTime AND Timestamp <= $__toTime )
 
 <div className="ch-image-lg">
   <Frame>
-    ![链路追踪](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-18.webp)
+    ![链路追踪](../../../../../../../_assets/d07a518b95bd0490cf36cbbb.webp)
   </Frame>
 </div>
 
@@ -121,7 +121,7 @@ LIMIT 1000
 
 <div className="ch-image-lg">
   <Frame>
-    ![Trace 详情](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-19.webp)
+    ![Trace 详情](../../../../../../../_assets/443c61903e43ff4dc615150b.webp)
   </Frame>
 </div>
 
@@ -139,7 +139,7 @@ ORDER BY timestamp ASC LIMIT 1000
 
 <div className="ch-image-lg">
   <Frame>
-    ![从链路追踪跳转到日志](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-20.webp)
+    ![从链路追踪跳转到日志](../../../../../../../_assets/85527d5a0cb11635b815244d.webp)
   </Frame>
 </div>
 
@@ -151,7 +151,7 @@ ORDER BY timestamp ASC LIMIT 1000
 
 <div className="ch-image-lg">
   <Frame>
-    ![仪表盘](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-21.webp)
+    ![仪表盘](../../../../../../../_assets/4c0338ddd3d803a2c790682a.webp)
   </Frame>
 </div>
 
@@ -176,7 +176,7 @@ LIMIT 100000
 
 <div className="ch-image-lg">
   <Frame>
-    ![时间序列](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-22.webp)
+    ![时间序列](../../../../../../../_assets/4393ced64bb652e6f7595aec.webp)
   </Frame>
 </div>
 
@@ -205,7 +205,7 @@ LIMIT 100000
 
 <div className="ch-image-lg">
   <Frame>
-    ![多折线图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-23.webp)
+    ![多折线图](../../../../../../../_assets/4ca6d447cfbcad46b1b51894.webp)
   </Frame>
 </div>
 
@@ -233,6 +233,6 @@ GROUP BY hash
 
 <div className="ch-image-lg">
   <Frame>
-    ![地理数据可视化](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-24.webp)
+    ![地理数据可视化](../../../../../../../_assets/4a21e16796e5abd1c1bd892e.webp)
   </Frame>
 </div>

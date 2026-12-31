@@ -12,7 +12,7 @@ TCP **巨复杂**，它为了保证可靠性，用了巨多的机制来保证，
 
 今天，将重点介绍 TCP 的**重传机制、滑动窗口、流量控制、拥塞控制。**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/3.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![](../../../../_assets/acc5989966df1f0a83e7279a.webp)
 
 ---
 
@@ -22,7 +22,7 @@ TCP 实现可靠传输的方式之一，是通过序列号与确认应答。
 
 在 TCP 中，当发送端的数据到达接收主机时，接收端主机会返回一个确认应答消息，表示已收到消息。
 
-![正常的数据传输](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/4.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![正常的数据传输](../../../../_assets/dce86ffceb84aef6c5462c13.webp)
 
 但在错综复杂的网络，并不一定能如上图那么顺利能正常的数据传输，万一数据在传输过程中丢失了呢？
 
@@ -44,13 +44,13 @@ TCP 会在以下两种情况发生超时重传：
 - 数据包丢失
 - 确认应答丢失
 
-![超时重传的两种情况](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/5.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![超时重传的两种情况](../../../../_assets/f6cf4f7ae62e2336195c367f.webp)
 
 > 超时时间应该设置为多少呢？
 
 我们先来了解一下什么是 `RTT`（Round-Trip Time 往返时延），从下图我们就可以知道：
 
-![RTT](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/6.jpg?)
+![RTT](../../../../_assets/75ddde3cba9431448403df98.webp)
 
 `RTT` 指的是**数据发送时刻到接收到确认的时刻的差值**，也就是包的往返时间。
 
@@ -58,7 +58,7 @@ TCP 会在以下两种情况发生超时重传：
 
 假设在重传的情况下，超时时间 `RTO` 「较长或较短」时，会发生什么事情呢？
 
-![超时时间较长与较短](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/7.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![超时时间较长与较短](../../../../_assets/245d174a9378efce109c9edd.webp)
 
 上图中有两种超时时间不同的情况：
 
@@ -69,7 +69,7 @@ TCP 会在以下两种情况发生超时重传：
 
 根据上述的两种情况，我们可以得知，**超时重传时间 RTO 的值应该略大于报文往返  RTT 的值**。
 
-![RTO 应略大于 RTT](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/8.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![RTO 应略大于 RTT](../../../../_assets/262111fcd544cc6a660f1922.webp)
 
 至此，可能大家觉得超时重传时间 `RTO` 的值计算，也不是很复杂嘛。
 
@@ -86,7 +86,7 @@ TCP 会在以下两种情况发生超时重传：
 
 RFC6289 建议使用以下的公式计算 RTO：
 
-![RFC6289 建议的 RTO 计算 ](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/9.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![RFC6289 建议的 RTO 计算 ](../../../../_assets/73a6167555d4773de6b26c75.webp)
 
 其中 `SRTT` 是计算平滑的 RTT，`DevRTR` 是计算平滑的 RTT 与 最新 RTT 的差距。
 
@@ -106,7 +106,7 @@ TCP 还有另外一种**快速重传（Fast Retransmit）机制**，它**不以�
 
 快速重传机制，是如何工作的呢？其实很简单，一图胜千言。
 
-![快速重传机制](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/10.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![快速重传机制](../../../../_assets/831efc07c578b885592d8d37.webp)
 
 在上图，发送方发出了 1，2，3，4，5 份数据：
 
@@ -138,7 +138,7 @@ TCP 还有另外一种**快速重传（Fast Retransmit）机制**，它**不以�
 
 如下图，发送方收到了三次同样的 ACK 确认报文，于是就会触发快速重发机制，通过 `SACK` 信息发现只有 `200~299` 这段数据丢失，则重发时，就只选择了这个 TCP 段进行重复。
 
-![选择性确认](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/11.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![选择性确认](../../../../_assets/ebebcc30c19e06010585f516.webp)
 
 如果要支持 `SACK`，必须双方都要支持。在 Linux 下，可以通过 `net.ipv4.tcp_sack` 参数打开这个功能（Linux 2.4 后默认打开）。
 
@@ -150,7 +150,7 @@ Duplicate SACK 又称 `D-SACK`，其主要**使用了 SACK 来告诉「发送方
 
 *栗子一号：ACK 丢包*
 
-![ACK 丢包](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/12.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![ACK 丢包](../../../../_assets/dc92424639ca6b4f431df8f8.webp)
 
 - 「接收方」发给「发送方」的两个 ACK 确认应答都丢失了，所以发送方超时后，重传第一个数据包（3000 ~ 3499）
 - **于是「接收方」发现数据是重复收到的，于是回了一个 SACK = 3000~3500**，告诉「发送方」3000~3500 的数据早已被接收了，因为 ACK 都到了 4000 了，已经意味着 4000 之前的所有数据都已收到，所以这个 SACK 就代表着 `D-SACK`。
@@ -158,7 +158,7 @@ Duplicate SACK 又称 `D-SACK`，其主要**使用了 SACK 来告诉「发送方
 
 *栗子二号：网络延时*
 
-![网络延时](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/13.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![网络延时](../../../../_assets/fde8637188838ca7f3c2ada0.webp)
 
 - 数据包（1000~1499）被网络延迟了，导致「发送方」没有收到 Ack 1500 的确认报文。
 - 而后面报文到达的三个相同的 ACK 确认报文，就触发了快速重传机制，但是在重传后，被延迟的数据包（1000~1499）又到了「接收方」；
@@ -186,7 +186,7 @@ Duplicate SACK 又称 `D-SACK`，其主要**使用了 SACK 来告诉「发送方
 
 如果你说完一句话，我在处理其他事情，没有及时回复你，那你不是要干等着我做完其他事情后，我回复你，你才能说下一句话，很显然这不现实。
 
-![按数据包进行确认应答](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/14.jpg?)
+![按数据包进行确认应答](../../../../_assets/1675c0885cc4158c0a189cdb.webp)
 
 所以，这样的传输方式有一个缺点：数据包的**往返时间越长，通信的效率就越低**。
 
@@ -198,7 +198,7 @@ Duplicate SACK 又称 `D-SACK`，其主要**使用了 SACK 来告诉「发送方
 
 假设窗口大小为 `3` 个 TCP 段，那么发送方就可以「连续发送」 `3` 个 TCP 段，并且中途若有 ACK 丢失，可以通过「下一个确认应答进行确认」。如下图：
 
-![用滑动窗口方式并行处理](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/15.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![用滑动窗口方式并行处理](../../../../_assets/a4c95d29dd9651913a61b145.webp)
 
 图中的 ACK 600 确认应答报文丢失，也没关系，因为可以通过下一个确认应答进行确认，只要发送方收到了 ACK 700 确认应答，就意味着 700 之前的所有数据「接收方」都收到了。这个模式就叫**累计确认**或者**累计应答**。
 
@@ -217,7 +217,7 @@ TCP 头里有一个字段叫 `Window`，也就是窗口大小。
 
 我们先来看看发送方的窗口，下图就是发送方缓存的数据，根据处理的情况分成四个部分，其中深蓝色方框是发送窗口，紫色方框是可用窗口：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/16.jpg?)
+![](../../../../_assets/43de598541ccee684ddf23f5.webp)
 
 - #1 是已发送并收到 ACK 确认的数据：1~31 字节
 - #2 是已发送但未收到 ACK 确认的数据：32~45 字节
@@ -226,17 +226,17 @@ TCP 头里有一个字段叫 `Window`，也就是窗口大小。
 
 在下图，当发送方把数据「全部」都一下发送出去后，可用窗口的大小就为 0 了，表明可用窗口耗尽，在没收到 ACK 确认之前是无法继续发送数据了。
 
-![可用窗口耗尽](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/17.jpg?)
+![可用窗口耗尽](../../../../_assets/bc0d07fed9694da925bd18ee.webp)
 
 在下图，当收到之前发送的数据 `32~36` 字节的 ACK 确认应答后，如果发送窗口的大小没有变化，则**滑动窗口往右边移动 5 个字节，因为有 5 个字节的数据被应答确认**，接下来 `52~56` 字节又变成了可用窗口，那么后续也就可以发送 `52~56` 这 5 个字节的数据了。
 
-![32 ~ 36 字节已确认](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/18.jpg)
+![32 ~ 36 字节已确认](../../../../_assets/a210a8f685b924b44192c0d2.webp)
 
 > 程序是如何表示发送方的四个部分的呢？
 
 TCP 滑动窗口方案使用三个指针来跟踪在四个传输类别中的每一个类别中的字节。其中两个指针是绝对指针（指特定的序列号），一个是相对指针（需要做偏移）。
 
-![SND.WND, SND.UN, SND.NXT](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/19.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![SND.WND, SND.UN, SND.NXT](../../../../_assets/59ad273a00a09fdad829ef1c.webp)
 
 - `SND.WND`：表示发送窗口的大小（大小是由接收方指定的）；
 - `SND.UNA`（*Send Unacknoleged*）：是一个绝对指针，它指向的是已发送但未收到确认的第一个字节的序列号，也就是 #2 的第一个字节。
@@ -256,7 +256,7 @@ TCP 滑动窗口方案使用三个指针来跟踪在四个传输类别中的每�
 - #3 是未收到数据但可以接收的数据；
 - #4 未收到数据并不可以接收的数据；
 
-![接收窗口](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/20.jpg)
+![接收窗口](../../../../_assets/7bde00a1356ee2708b205d34.webp)
 
 其中三个接收部分，使用两个指针进行划分：
 
@@ -287,7 +287,7 @@ TCP 滑动窗口方案使用三个指针来跟踪在四个传输类别中的每�
 - 假设两个设备在整个传输过程中都保持相同的窗口大小，不受外界影响
 
 
-![流量控制](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/21.png?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![流量控制](../../../../_assets/4e15d9136ab10c79273efea8.webp)
 
 根据上图的流量控制，说明下每个过程：
 
@@ -319,7 +319,7 @@ TCP 滑动窗口方案使用三个指针来跟踪在四个传输类别中的每�
 - 客户端作为发送方，服务端作为接收方，发送窗口和接收窗口初始大小为 `360`；
 - 服务端非常的繁忙，当收到客户端的数据时，应用层不能及时读取数据。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/22.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![](../../../../_assets/eb93b5d4a8d57ab95d375c5e.webp)
 
 根据上图的流量控制，说明下每个过程：
 
@@ -339,7 +339,7 @@ TCP 滑动窗口方案使用三个指针来跟踪在四个传输类别中的每�
 
 当服务端系统资源非常紧张的时候，操作系统可能会直接减少了接收缓冲区大小，这时应用程序又无法及时读取缓存数据，那么这时候就有严重的事情发生了，会出现数据包丢失的现象。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/23.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![](../../../../_assets/acc215724c282b2992d66702.webp)
 
 说明下每个过程：
 
@@ -366,7 +366,7 @@ TCP 滑动窗口方案使用三个指针来跟踪在四个传输类别中的每�
 
 那么，当发生窗口关闭时，接收方处理完数据后，会向发送方通告一个窗口非 0 的 ACK 报文，如果这个通告窗口的 ACK 报文在网络中丢失了，那麻烦就大了。
 
-![窗口关闭潜在的危险](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/24.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![窗口关闭潜在的危险](../../../../_assets/1b8a6075519aebbe5b5a4a38.webp)
 
 这会导致发送方一直等待接收方的非 0 窗口通知，接收方也一直等待发送方的数据，如不采取措施，这种相互等待的过程，会造成了死锁的现象。
 
@@ -377,7 +377,7 @@ TCP 滑动窗口方案使用三个指针来跟踪在四个传输类别中的每�
 如果持续计时器超时，就会发送**窗口探测 ( Window
 probe ) 报文**，而对方在确认这个探测报文时，给出自己现在的接收窗口大小。
 
-![窗口探测](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/25.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![窗口探测](../../../../_assets/0227490e70e0d0f997021338.webp)
 
 - 如果接收窗口仍然为 0，那么收到这个报文的一方就会重新启动持续计时器；
 - 如果接收窗口不是 0，那么死锁的局面就可以被打破了。
@@ -401,7 +401,7 @@ probe ) 报文**，而对方在确认这个探测报文时，给出自己现在�
 - 接收方每接收 3 个字节，应用程序就只能从缓冲区中读取 1 个字节的数据；
 - 在下一个发送方的 TCP 段到达之前，应用程序还从缓冲区中读取了 40 个额外的字节；
 
-![糊涂窗口综合症](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/26.png?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![糊涂窗口综合症](../../../../_assets/2c7531fe561c063864b29c69.webp)
 
 每个过程的窗口大小的变化，在图中都描述的很清楚了，可以发现窗口不断减少了，并且发送的数据都是比较小的了。
 
@@ -521,7 +521,7 @@ TCP 在刚建立连接完成后，首先是有个慢启动的过程，这个慢�
 
 慢启动算法的变化过程如下图：
 
-![慢启动算法](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/27.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![慢启动算法](../../../../_assets/a2757096cd67a360d45ea186.webp)
 
 
 可以看出慢启动算法，发包的个数是**指数性的增长**。
@@ -547,7 +547,7 @@ TCP 在刚建立连接完成后，首先是有个慢启动的过程，这个慢�
 
 拥塞避免算法的变化过程如下图：
 
-![拥塞避免](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/28.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![拥塞避免](../../../../_assets/3a42190fa99f94f19c62d11c.webp)
 
 所以，我们可以发现，拥塞避免算法就是将原本慢启动算法的指数增长变成了线性增长，还是增长阶段，但是增长速度缓慢了一些。
 
@@ -577,11 +577,11 @@ TCP 在刚建立连接完成后，首先是有个慢启动的过程，这个慢�
 
 Linux 针对每一个 TCP 连接的 cwnd 初始化值是 10，也就是 10 个 MSS，我们可以用 ss -nli 命令查看每一个 TCP 连接的 cwnd 初始化值，如下图
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/cwnd.png)
+![](../../../../_assets/78cb1d0d8f9b1c19ede9a0d9.webp)
 
 拥塞发生算法的变化如下图：
 
-![拥塞发送 —— 超时重传](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/29.jpg?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![拥塞发送 —— 超时重传](../../../../_assets/5a19efc9c9a8541f8dd45f6e.webp)
 
 接着，就重新开始慢启动，慢启动是会突然减少数据流的。这真是一旦「超时重传」，马上回到解放前。但是这种方式太激进了，反应也很强烈，会造成网络卡顿。
 
@@ -615,7 +615,7 @@ TCP 认为这种情况不严重，因为大部分没丢，只丢了一小部分�
 
 快速恢复算法的变化过程如下图：
 
-![快速重传和快速恢复](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/拥塞发生-快速重传.drawio.png?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![快速重传和快速恢复](../../../../_assets/12d322d6afcecd0197da0190.webp)
 
 也就是没有像「超时重传」一夜回到解放前，而是还在比较高的值，后续呈线性增长。
 
@@ -684,6 +684,6 @@ https://coolshell.cn/articles/11564.html
 
 **小林是专为大家图解的工具人，Goodbye，我们下次见！**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png?image_process=watermark,text_5YWs5LyX5Y-377ya5bCP5p6XY29kaW5n,type_ZnpsdHpoaw,x_10,y_10,g_se,size_20,color_0000CD,t_70,fill_0)
+![](../../../../_assets/9ec508567419abfdb4e44b60.webp)
 
 

@@ -9,7 +9,7 @@ Spring AI supports both sides.
 Your application can use the tools of MCP servers as if they were its own, and it can offer its own tools, resources and prompts as an MCP server.
 
 [[mcp-architecture]]
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/mcp-architecture.svg[MCP clients and servers in a Spring AI application,900,opts=inline]
+image::../../../../../../../../../../_assets/06a81ad627aaef12b0ffaa93.svg[MCP clients and servers in a Spring AI application,900,opts=inline]
 
 Your application is the MCP _host_.
 It has one MCP client for each server it connects to, and its `ChatClient` uses the tools of all of them.

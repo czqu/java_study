@@ -287,7 +287,7 @@ The `xx.dot` is the result returned by the above statement.
 
 如果你的计算机上未安装 `dot` 程序，可将结果复制到[本网站](http://www.webgraphviz.com/)以获取树形图：
 
-![Explain Dot](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/explain_dot.png)
+![Explain Dot](../../../_assets/db80f1c2f4a61668d53ec2ac.webp)
 
 </div>
 

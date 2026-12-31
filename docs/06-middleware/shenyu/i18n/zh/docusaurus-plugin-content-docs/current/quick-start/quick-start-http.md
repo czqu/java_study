@@ -12,7 +12,7 @@ description: Http快速开始
 启动成功后，需要在基础配置`->`插件管理中，把`divide` 插件设置为开启。在`Apache ShenYu`网关中，`Http`请求是由`divide`插件进行处理。
 
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/http/http-plugin-enable.png" width="60%" height="50%" />
+<img src="../../../../../../../_assets/bee8c23beefb57f8aa9935f9.webp" width="60%" height="50%" />
 
 
 启动网关，如果是通过源码的方式，直接运行`shenyu-bootstrap`中的`ShenyuBootstrapApplication`。
@@ -66,16 +66,16 @@ description: Http快速开始
 打开`插件列表 -> Proxy -> divide`可以看到插件规则配置列表：
 
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/http/rule-list.png)
+![](../../../../../../../_assets/35bdedfc1ae6641c75a9b3e8.webp)
 
 下面使用`postman`模拟`http`的方式来请求你的`http`服务：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/http/postman-test.png)
+![](../../../../../../../_assets/9aafe1eda5aa080f110f3761.webp)
 
 下面使用`IDEA HTTP Client Plugin`模拟`http`的方式来请求你的`http`服务[本地访问，不使用`shenyu`代理]:
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/http/idea-http-test-local.png)
+![](../../../../../../../_assets/a6ea809531a22fbc80227595.webp)
 
 下面使用`IDEA HTTP Client Plugin`模拟`http`的方式来请求你的`http`服务[使用`shenyu`代理]:
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/http/idea-http-test-proxy.png)
+![](../../../../../../../_assets/3670cb31dfeb66b79f7557b1.webp)

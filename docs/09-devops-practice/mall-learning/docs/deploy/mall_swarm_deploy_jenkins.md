@@ -39,7 +39,7 @@
 
 - 将应用所有配置添加到Nacos注册中心中去，具体配置文件如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_01.png)
+![](../../../../_assets/e5c200bcb6f0b9847aeab473.png)
 
 ## 执行脚本准备
 
@@ -47,15 +47,15 @@
 
 - 脚本文件都存放在了`mall-swarm`项目的`/document/sh`目录下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_02.png)
+![](../../../../_assets/f059d34083ef26edb94a30e7.png)
 
 - 上传脚本前在IDEA中修改所有脚本文件的换行符格式为`LF`，否则脚本会无法执行；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_03.png)
+![](../../../../_assets/d212b31b29517404d340c55f.png)
 
 - 将所有脚本文件上传到指定目录，这里我们上传到`/mydata/sh`目录下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_04.png)
+![](../../../../_assets/a0b1dc23d77e9558b3406d2f.png)
 
 - 将所有脚本文件都修改为可执行文件:
 
@@ -63,7 +63,7 @@
 chmod +x ./mall-*
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_05.png)
+![](../../../../_assets/05ae8fe3ce2041a840da82ca.png)
 
 ## Jenkins中创建任务
 
@@ -75,7 +75,7 @@ chmod +x ./mall-*
 
 - 首先我们选择`构建一个自由风格的软件项目`，然后输入任务名称为`mall-admin`，配置其Git仓库地址，这里我直接使用了Gitee上面的地址：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_06.png)
+![](../../../../_assets/bb29e111136e8a186e245587.png)
 
 - 之后我们创建一个构建，构建`mall-swarm`项目中的依赖模块，否则当构建可运行的服务模块时会因为无法找到这些模块而构建失败；
 
@@ -86,15 +86,15 @@ clean install -pl mall-common,mall-mbg -am
 
 - 依赖模块构建示意图：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_07.png)
+![](../../../../_assets/24d511edd3ad0adf09ab83dd.png)
 
 - 再创建一个构建，单独构建并打包`mall-admin`模块：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_08.png)
+![](../../../../_assets/362b54093140e4bbe582be3b.png)
 
 - 再创建一个构建，通过SSH去执行`sh`脚本，这里执行的是`mall-admin`的运行脚本：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_09.png)
+![](../../../../_assets/9c1b9f5c7de936620877da89.png)
 
 - 点击保存，完成mall-admin的执行任务创建。
 
@@ -104,15 +104,15 @@ clean install -pl mall-common,mall-mbg -am
 
 - 我们可以直接从`mall-admin`模块的任务复制一个过来创建：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_10.png)
+![](../../../../_assets/e94b0ef2da75a09e933abd8f.png)
 
 - 修改第二个构建中的`pom.xml`文件位置，改为：`${WORKSPACE}/mall-gateway/pom.xml`
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_11.png)
+![](../../../../_assets/69f91cba4ffc05be612c4fcf.png)
 
 - 修改第三个构建中的SSH执行脚本文件位置，改为：`/mydata/sh/mall-gateway.sh`
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_12.png)
+![](../../../../_assets/bac74573ef3c4112032e7389.png)
 
 - 点击保存，完成mall-gateway的执行任务创建。
 
@@ -122,7 +122,7 @@ clean install -pl mall-common,mall-mbg -am
 
 ### 任务创建完成
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_21.png)
+![](../../../../_assets/3dcf5d60f8f866f39a10815f.png)
 
 ## Docker网络问题
 
@@ -130,7 +130,7 @@ clean install -pl mall-common,mall-mbg -am
 
 - 可以使用`docker inspect mysql`命令来查看mysql服务所在的网络；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_19.png)
+![](../../../../_assets/028c4e49bf7f50606b268bf0.png)
 
 - 也可以通过`docker network ls`来查看所有网络；
 
@@ -145,7 +145,7 @@ a65be030c632        none
 
 - 修改所有`sh`脚本，修改服务运行的网络，添加一行`--network deploy_default \`即可。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_20.png)
+![](../../../../_assets/64968d13e615b6702a738b05.png)
 
 ## 模块启动顺序问题
 
@@ -164,23 +164,23 @@ a65be030c632        none
 
 - 查看API文档信息，访问地址：http://192.168.3.101:8201/doc.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_13.png)
+![](../../../../_assets/fed37937228124ce8afe4850.png)
 
 - 查看注册中心注册服务信息，访问地址：http://192.168.3.101:8848/nacos/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_14.png)
+![](../../../../_assets/d98881326dcba0ec7c98eb2c.png)
 
 - 监控中心应用信息，访问地址：http://192.168.3.101:8101
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_15.png)
+![](../../../../_assets/ec4b91785aba36ecb6341efe.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_16.png)
+![](../../../../_assets/4da79bd3c33d4f02b9c8a47c.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_17.png)
+![](../../../../_assets/0b99159471ecc4f51e30356b.png)
 
 - 日志收集系统信息，访问地址：http://192.168.3.101:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_jks_18.png)
+![](../../../../_assets/9e0da61cd96f2526f3d1af5b.png)
 
 ## 总结
 

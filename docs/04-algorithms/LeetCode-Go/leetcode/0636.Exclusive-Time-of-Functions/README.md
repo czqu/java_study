@@ -15,7 +15,7 @@ Return the exclusive time of each function, sorted by their function id.
 
 Example 1:
 
-![](https://assets.leetcode.com/uploads/2019/04/05/diag1b.png)
+![](../../../../_assets/d3d491f33ac8076eb9b6d7c7.webp)
 
     Input:
     n = 2

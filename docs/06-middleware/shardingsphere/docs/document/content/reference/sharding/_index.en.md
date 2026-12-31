@@ -10,7 +10,7 @@ Simple Push Down process consists of `SQL parser => SQL binder => SQL router => 
 SQL Federation execution engine consists of `SQL parser => SQL binder => logical optimization => physical optimization => data fetcher => operator calculation`. 
 This process performs logical optimization and physical optimization internally, during which the standard kernel procedure is adopted to route, rewrite, execute and merge the optimized logical SQL.
 
-![Sharding Architecture Diagram](https://shardingsphere.apache.org/document/current/img/sharding/sharding_architecture_en_v3.png)
+![Sharding Architecture Diagram](../../../../../../../_assets/036e7fb8a8479f19b536f642.webp)
 
 ## SQL Parser
 

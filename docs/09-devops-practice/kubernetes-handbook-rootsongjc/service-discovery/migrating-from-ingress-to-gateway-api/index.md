@@ -143,7 +143,7 @@ spec:
 
 下图展示了从 Ingress 到 Gateway API 的推荐迁移流程：
 
-![从 Ingress 迁移到 Gateway API 的完整流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/migrating-from-ingress-to-gateway-api/ingress-to-gateway-migration-flow.svg)
+![从 Ingress 迁移到 Gateway API 的完整流程](../../../../_assets/8f48665da5128000a2289979.svg)
 
 ### 详细迁移步骤
 

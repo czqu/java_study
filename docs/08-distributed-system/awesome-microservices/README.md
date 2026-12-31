@@ -352,7 +352,7 @@ A curated list of Microservice Architecture related principles and technologies.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![CC0](../../_assets/6359bb0035823a3e9345d027.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 ## Contributing
 

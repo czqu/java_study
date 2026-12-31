@@ -11,7 +11,7 @@ tag:
 使用分离的构建器和工厂接口来定义一个不可变内容的工厂。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/factory-kit/etc/factory-kit.png "Factory Kit")
+![alt text](../../../../../_assets/5a7ca2f385289e243351ebb1.webp "Factory Kit")
 
 ## 适用场景
 工厂套件模式适用于与以下场景：

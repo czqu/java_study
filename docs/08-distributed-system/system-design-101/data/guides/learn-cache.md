@@ -13,7 +13,7 @@ tags:
 
 Made a simple visual guide to help everyone understand the key considerations when designing or using caching systems.
 
-![](https://assets.bytebytego.com/diagrams/0004-learn-cache.png)
+![](../../../../_assets/22ed07232d27488238e65d41.webp)
 
 *   What is a cache
 *   Why do we need cache

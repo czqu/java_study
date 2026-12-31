@@ -318,4 +318,4 @@ To check test results through the HdrHistogram Plotter, follow these steps:
 
 6. Check the test result through the Graphical User Interface of the HdrHistogram Plotter, as shown below.
 
-   ![HdrHistogram Plotter generated visual test results](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/perf-produce.png)
+   ![HdrHistogram Plotter generated visual test results](../../../_assets/bdd855d3a3150b5738c3aaa9.webp)

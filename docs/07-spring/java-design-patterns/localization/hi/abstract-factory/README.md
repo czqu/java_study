@@ -178,7 +178,7 @@ public static class FactoryMaker {
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/abstract-factory/etc/abstract-factory.urm.png "Abstract Factory class diagram")
+![alt text](../../../../../_assets/fe0340decdce83859ddba5f4.webp "Abstract Factory class diagram")
 
 
 ## प्रयोज्यता

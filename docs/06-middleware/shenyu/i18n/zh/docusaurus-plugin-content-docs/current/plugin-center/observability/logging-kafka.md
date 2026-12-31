@@ -34,7 +34,7 @@ description: Logging-kafka插件
 ## 1.6 技术方案
 
 * 架构图  
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-kafka/logging-kafka-arch.jpg)
+  ![](../../../../../../../../_assets/1bc46fad838b123334885c03.webp)
 
 * 在 `Apache ShenYu` 网关里面进行 `Logging` 全程异步采集、异步发送
 
@@ -44,7 +44,7 @@ description: Logging-kafka插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-console/loggingConsole-use-en.png)
+![](../../../../../../../../_assets/8e4f6e0a4b1f1533a338a095.webp)
 
 ## 2.2 导入pom
 
@@ -68,7 +68,7 @@ description: Logging-kafka插件
 
 ### 2.4.1 开启插件，并配置Kafka，配置如下
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-kafka/logging-kafka-config.jpg)
+![](../../../../../../../../_assets/b9a6a40b9fd8b090007fab45.webp)
 
 * 各个配置项说明如下：
 
@@ -89,7 +89,7 @@ description: Logging-kafka插件
 
 另外有时候一个大网关集群对应多个应用程序（业务），不同应用程序（业务）对应不同的主题，相关隔离，这时候可以按选择器配置不同的主题(可选)和采样率(可选)，配置项的含义如上表所示。  
 操作如下图：  
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-option-topic.png)
+![](../../../../../../../../_assets/f21c96393f427cd874544db2.webp)
 
 
 ## 2.5 Logging信息
@@ -126,7 +126,7 @@ description: Logging-kafka插件
 
 开启插件，并配置Kafka,配置如下：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-kafka/logging-config-cn.png)
+![](../../../../../../../../_assets/4c654eed326937e19f67efec.webp)
 
 #### 2.6.1.2 选择器配置
 
@@ -134,15 +134,15 @@ description: Logging-kafka插件
 
 另外有时候一个大网关集群对应多个应用程序（业务），不同应用程序（业务）对应不同的主题，相关隔离，这时候可以按选择器配置不同的主题(可选)和采样率(可选)，配置项的含义如上表所示。  
 操作如下图：  
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-kafka/logging-option-topic.png)
+![](../../../../../../../../_assets/7f7dc358d123b2a46037942f.webp)
 
 #### 2.6.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-kafka/log-rule-zh.png)
+![](../../../../../../../../_assets/301a6b2c3d8d61f25f2b0abd.webp)
 
 #### 2.6.1.4 请求服务
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-rocketmq/call-service.png)
+![](../../../../../../../../_assets/32995938fecb2c4153be4ebf.webp)
 
 #### 2.6.1.5 消费以及展示Logging
 

@@ -11,7 +11,7 @@ tags:
   - "Security"
 ---
 
-![diagram](https://assets.bytebytego.com/diagrams/0107-explaining-json-web-token-jwt-to-a-10-year-old-kid.png)
+![diagram](../../../../_assets/dfbab78d0029e2e6d02f6fe3.webp)
 
 Imagine you have a special box called a JWT. Inside this box, there are three parts: a header, a payload, and a signature.
 

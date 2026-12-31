@@ -40,7 +40,7 @@ Serverless，即无服务器架构，将大家从服务器中解放了出来，�
 
 很多商业产品也可以与 Kubernetes 进行无缝集成，即通过 [Virtual Kubelet](https://github.com/virtual-kubelet/virtual-kubelet) 将商业 Serverless 产品（如 ACI 和 Fargate等）作为 Kubernetes 集群的一个无限 Node 使用，这样就无需考虑 Node 数量的问题。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/virtual-kubelet%20%282%29.png)
+![](../../../_assets/16df411b5243e51815b1926d.webp)
 
 ## 参考文档
 

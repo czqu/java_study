@@ -19,12 +19,12 @@ comment: false
 收集了一些不错的简历模板，已经下载好了~
 
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202211290932798.png" style="zoom:100%;" /></div>
+<div align="center"><img src="../../../../../../../_assets/92519cbc0f41a34707618be0.webp" style="zoom:100%;" /></div>
 
 获取的方式如下，没有任何套路。
 
 阿秀个人的公众号“**拓跋阿秀**”后台回复 “**009**” 即可获取。
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202310061834557.jpg"" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp"" style="width: 300px; height: 300px;" /></div>
 
 
 

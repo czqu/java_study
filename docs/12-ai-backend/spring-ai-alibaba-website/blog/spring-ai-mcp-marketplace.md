@@ -14,7 +14,7 @@ Spring AI Alibaba 正式上线 MCP 市场：[**https://java2ai.com/mcp/**](https
 
 <!-- truncate -->
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-marketplace/marketplace-screenshot.png)
+![Image](../../../_assets/7c181f86c24b980882c0a23f.webp)
 
 ## MCP 市场是做什么的？
 Spring AI Alibaba MCP 当前主要提供 MCP Server 的查看与浏览能力，帮您省去了到处搜集 MCP 实现的负担，后续可通过接入 Higress 等 AI 网关体验在线接入。

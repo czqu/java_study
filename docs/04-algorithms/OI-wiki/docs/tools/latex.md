@@ -150,7 +150,7 @@ $\rightarrow$ 将 "A sentence of text." 替换为以下文本：
 
 $\rightarrow$ 点击 **Typeset** 按钮，核对 PDF 文档．应该是长这样的：
 
-![章节排版效果](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-1.svg)
+![章节排版效果](../../../../_assets/525f719be0d9ca5be278b0cb.svg)
 
 ### 创建标签
 
@@ -171,7 +171,7 @@ $\rightarrow$ 在 `\subsection{Stage 1}` 下面另起一行，输入 `\label{sec
 
 $\rightarrow$ 编译并检查 PDF 文档（你可能需要连续编译两次）：
 
-![章节和页码的交叉引用](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-2.svg)
+![章节和页码的交叉引用](../../../../_assets/bc4e076c5b940380c98c746b.svg)
 
 ### 生成目录（TOC）
 
@@ -199,11 +199,11 @@ $\rightarrow$ 编译并核对文档（可能需要多次编译，下文不赘述
 
 文档的第一页长这样：
 
-![目录页](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-3.svg)
+![目录页](../../../../_assets/6433b39abca229df99374741.svg)
 
 第二页：
 
-![目录后的正文页](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-4.svg)
+![目录后的正文页](../../../../_assets/b2c3f0fe1fc70ac5f05dbd40.svg)
 
 ## 文字处理
 
@@ -227,7 +227,7 @@ LaTeX 有多种不同的字体效果，在此列举一部分：
 
 效果如下：
 
-![字体效果](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-5.svg)
+![字体效果](../../../../_assets/ee1f03a629061419809d148c.svg)
 
 $\rightarrow$ 在你的文档中添加更多的文本并尝试各种字体效果．
 
@@ -237,7 +237,7 @@ $\rightarrow$ 在你的文档中添加更多的文本并尝试各种字体效果
 
 使用 `\usepackage{color}` 后，我们可以调用常见的颜色：
 
-![彩色字体和背景色](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-6.svg)
+![彩色字体和背景色](../../../../_assets/317e9c064457ee51ff6b438b.svg)
 
 使用彩色字体的代码为
 
@@ -267,7 +267,7 @@ $\rightarrow$ 在 `\begin{document}` 前输入 `\usepackage{color}`．$\rightarr
 
 效果如下：
 
-![字体大小](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-7.svg)
+![字体大小](../../../../_assets/e6c8667e4a70aa0e24db6a62.svg)
 
 $\rightarrow$ 尝试为你的文本调整字体大小．
 
@@ -289,7 +289,7 @@ $\rightarrow$ 编译并核对 PDF 文档．
 
 列表长这样：
 
-![有序列表中嵌套无序列表](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-8.svg)
+![有序列表中嵌套无序列表](../../../../_assets/9b85bf2d3084f0d93608ae09.svg)
 
 可以使用方括号参数来修改无序列表头的标志．例如，`\item[-]` 会使用一个杠作为标志，你甚至可以使用一个单词，比如 `\item[One]`．
 
@@ -301,7 +301,7 @@ $\rightarrow$ 编译并核对 PDF 文档．
 
 生成的效果为
 
-![自定义列表标志](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-9.svg)
+![自定义列表标志](../../../../_assets/a5483b0c0ae8d9b0a7adb453.svg)
 
 ### 注释和空格
 
@@ -315,7 +315,7 @@ $\rightarrow$ 编译并核对 PDF 文档．
 
 生成的结果为
 
-![注释和空格的处理效果](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-10.svg)
+![注释和空格的处理效果](../../../../_assets/2f3355ccb258653f12690b3c.svg)
 
 多个连续空格在 LaTeX 中被视为一个空格．多个连续空行被视为一个空行．空行的主要功能是开始一个新的段落．通常来说，LaTeX 忽略多余的空白字符，两个反斜杠（`\\`）可以换行．
 
@@ -339,13 +339,13 @@ $\rightarrow$ 尝试在你的文档中添加注释和空行．
 
 注意在使用 `^` 和 `~` 字符的时候需要在后面紧跟一对闭合的花括号，否则它们就会被解释为字母的重音符号，就像 `\^ e` 会变成 $\mathrm {\hat{e}}$．上面的代码生成的效果如下：
 
-![转义后的特殊字符](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-11.svg)
+![转义后的特殊字符](../../../../_assets/f54f2711f3430f96f22598ba.svg)
 
 注意，反斜杠不能通过反斜杠转义（不然就变成了换行了），使用 `\textbackslash` 命令代替．
 
 $\rightarrow$ 输入代码来在你的文档中生成下面内容：
 
-![特殊字符练习](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-12.svg)
+![特殊字符练习](../../../../_assets/fe8f274a1f09dbedb213ba23.svg)
 
 询问专家或者查看本例的 [TeX 源代码](images/latex-for-beginners-12.tex) 获取帮助．
 
@@ -385,13 +385,13 @@ $\rightarrow$ 输入代码来在你的文档中生成下面内容：
 
 效果如下：
 
-![表格的对齐和边框效果](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-13.svg)
+![表格的对齐和边框效果](../../../../_assets/44bda1f383cd66d3e8a672d8.svg)
 
 ### 实践
 
 尝试画出下列表格：
 
-![表格练习](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-14.svg)
+![表格练习](../../../../_assets/463e3f5a9aadbbb03fcd905c.svg)
 
 ## 图表
 
@@ -458,7 +458,7 @@ $$
 
 生成的效果为：
 
-![equation](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-equation.svg)
+![equation](../../../../_assets/9dc0693caf39e6bb52016861.svg)
 
 数字 6 代表的是章节的编号，仅当你的文档有设置章节时才会出现，比如 **report** 类型的文档．
 
@@ -473,7 +473,7 @@ $$
 
 生成的效果为
 
-![eqnarray](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-eqnarray.svg)
+![eqnarray](../../../../_assets/935c70e08c88ba000d629302.svg)
 
 要撰写不标号的公式就在环境标志的后面添加 `*` 字符，如 `{equation*}`，`{eqnarray*}`．
 
@@ -572,7 +572,7 @@ $$
 
 $\rightarrow$ 撰写代码来生成下列公式：
 
-![公式练习](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/latex-for-beginners-15.svg)
+![公式练习](../../../../_assets/006ec75b560e8881390c034d.svg)
 
 如果需要帮助，可以查看本例的 [TeX 源代码](images/latex-for-beginners-15.tex)．
 

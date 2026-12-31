@@ -10,5 +10,5 @@ description: SpringCloud接入ShenYu网关
 - 对 `springcloud 注册中心` 的功能集成到 `divide` 插件的 `discovery` 中，
 - 请参考 `shenyu-examples-springcloud` 来接入 `bootstrap`
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/springcloud/springCloud-dynamic-register-operate-v2.png)
+![](../../../../../../../../_assets/2e871dc85e3b21e6cb8d058e.webp)
 

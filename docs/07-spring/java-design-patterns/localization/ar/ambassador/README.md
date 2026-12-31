@@ -174,7 +174,7 @@ Service result: -1
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/ambassador/etc/ambassador.urm.png "مخطط فئات Ambassador")
+![alt text](../../../../../_assets/75077e88d50e62df49b823a5.webp "مخطط فئات Ambassador")
 
 ## التطبيقات
 

@@ -145,7 +145,7 @@ result: 8
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/interpreter/etc/interpreter_1.png "Interpreter")
+![alt text](../../../../../_assets/0995cd2a1436bd7c26622fcb.webp "Interpreter")
 
 ## Aplicabilidad
 

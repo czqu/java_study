@@ -9,15 +9,15 @@ Weave Net是一个多主机容器网络方案，支持去中心化的控制平�
 
 Sleeve Mode:
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/1%20%282%29.png)
+![](../../../../_assets/a41780a01a813a7530e9d7c2.webp)
 
 Fastpath Mode:
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/2%20%282%29.png)
+![](../../../../_assets/ccfcd2f21eae03f75b0aac54.webp)
 
 关于Service的发布，weave做的也比较完整。首先，wRouter集成了DNS功能，能够动态地进行服务发现和负载均衡，另外，与libnetwork 的overlay driver类似，weave要求每个POD有两个网卡，一个就连在lb/ovs上处理L2 流量，另一个则连在docker0上处理Service流量，docker0后面仍然是iptables作NAT。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/3%20%282%29.png)
+![](../../../../_assets/601b91f620aefba9789ebebb.webp)
 
 Weave已经集成了主流的容器系统
 
@@ -49,7 +49,7 @@ root     25669 25654  0 16:22 ?        00:00:00 /usr/bin/weave-npc
 * 跨主机容器通过openvswitch vxlan通信
 * policy controller通过配置iptables规则为容器设置网络策略
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/weave-flow%20%283%29.png)
+![](../../../../_assets/5b829e6927ea73f4caf81ffd.webp)
 
 ## Weave Scope
 

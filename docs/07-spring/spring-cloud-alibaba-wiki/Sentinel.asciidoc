@@ -94,7 +94,7 @@ Sentinel 控制台提供一个轻量级的控制台，它提供机器发现、�
 *注意*: 集群资源汇总仅支持 500 台以下的应用集群，有大概 1 - 2 秒的延时。
 
 .Sentinel Dashboard
-image::https://user-images.githubusercontent.com/9434884/50678855-aa6e9700-103b-11e9-83de-2a33e580325f.png[]
+image::../../_assets/2e10a9f89ba9e0ff3f84260d.webp[]
 
 开启该功能需要3个步骤：
 

@@ -11,7 +11,7 @@ tags:
   - "Database"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0009-steps-to-learn-the-fundamentals-of-redis-101.png)
+![](../../../../_assets/d5b2e8f049c48089b57c4b03.webp)
 
 Redis is one of the most popular data stores in the world and is packed with features.
 

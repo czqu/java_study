@@ -36,7 +36,7 @@
 Kubernetes 成为容器战争胜利者标志着后微服务时代的开端，但 Kubernetes 仍然没有能够完美解决全部的分布式问题——“不完美”的意思是，仅从功能上看，单纯的 Kubernetes 反而不如之前的 Spring Cloud 方案。这是因为有一些问题处于应用系统与基础设施的边缘，使得完全在基础设施层面中确实很难精细化地处理。举个例子，微服务 A 调用了微服务 B 的两个服务，称为 B~1~和 B~2~，假设 B~1~表现正常但 B~2~出现了持续的 500 错，那在达到一定阈值之后就应该对 B~2~进行熔断，以避免产生[雪崩效应](https://en.wikipedia.org/wiki/Snowball_effect)。如果仅在基础设施层面来处理，这会遇到一个两难问题，切断 A 到 B 的网络通路则会影响到 B~1~的正常调用，不切断的话则持续受 B~2~的错误影响。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architecture/architect-history/images/broke.png)
+![](../../../../_assets/42898361bfc8eaa2a78d475e.png)
 图 1-4 是否要熔断对服务 B 的访问？
 :::
 
@@ -45,7 +45,7 @@ Kubernetes 成为容器战争胜利者标志着后微服务时代的开端，但
 为了解决这一类问题，虚拟化的基础设施很快完成了第二次进化，引入了今天被称为“[服务网格](https://en.wikipedia.org/wiki/Service_mesh)”（Service Mesh）的“边车代理模式”（Sidecar Proxy），如图 1-5 所示。所谓的“边车”是一种带垮斗的三轮摩托，我小时候还算常见，现在基本就只在影视剧中才会看到了。这个场景里指的具体含义是由系统自动在服务容器（通常是指 Kubernetes 的 Pod）中注入一个通信代理服务器，相当于那个挎斗，以类似网络安全里中间人攻击的方式进行流量劫持，在应用毫无感知的情况下，悄然接管应用所有对外通信。这个代理除了实现正常的服务间通信外（称为数据平面通信），还接收来自控制器的指令（称为控制平面通信），根据控制平面中的配置，对数据平面通信的内容进行分析处理，以实现熔断、认证、度量、监控、负载均衡等各种附加功能。这样便实现了既不需要在应用层面加入额外的处理代码，也提供了几乎不亚于程序代码的精细管理能力。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architecture/architect-history/images/sidecar.png)
+![](../../../../_assets/6c6fa97a9889b3a8920a41c4.webp)
 图 1-5 边车代理流量示意<br/>
 图来自 Istio 的[配置文档](https://istio.io/docs/reference/config/policy-and-telemetry/mixer-overview/)，图中的 Mixer 在 Istio 1.5 之后已经取消，这里仅作示意
 :::

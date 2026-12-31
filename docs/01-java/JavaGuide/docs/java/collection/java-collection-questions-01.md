@@ -20,7 +20,7 @@ Java 集合，也叫作容器，主要是由两大接口派生而来：一个是
 
 Java 集合框架如下图所示：
 
-![List、Queue 和 Set 属于 Collection 体系，Deque 继承 Queue，LinkedList 同时实现 List 和 Deque。Map 独立管理键值对](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/java-collection-questions-01/collection-and-map-interfaces.svg)
+![List、Queue 和 Set 属于 Collection 体系，Deque 继承 Queue，LinkedList 同时实现 List 和 Deque。Map 独立管理键值对](../../../../../_assets/1b9e6675192efdea3d05b160.svg)
 
 图中只列举了常用接口和实现，省略了部分中间层次。例如，`LinkedList` 既实现了 `List`，也实现了 `Deque`。
 
@@ -192,7 +192,7 @@ System.out.println(listOfStrings);
 
 这里简单列举一个例子：假如我们要删除节点 9 的话，需要先遍历链表找到该节点。然后，再执行相应节点指针指向的更改，具体的源码可以参考：[LinkedList 源码分析](https://javaguide.cn/java/collection/linkedlist-source-code.html)。
 
-![unlink 方法逻辑](https://oss.javaguide.cn/github/javaguide/java/collection/linkedlist-unlink.jpg)
+![unlink 方法逻辑](../../../../../_assets/4f711b1663348962dc2cb619.webp)
 
 ### LinkedList 为什么不能实现 RandomAccess 接口？
 
@@ -210,7 +210,7 @@ System.out.println(listOfStrings);
 
 我们在项目中一般是不会使用到 `LinkedList` 的，需要用到 `LinkedList` 的场景几乎都可以使用 `ArrayList` 来代替，并且，性能通常会更好！就连 `LinkedList` 的作者约书亚 · 布洛克（Josh Bloch）自己都说从来不会使用 `LinkedList`。
 
-![](https://oss.javaguide.cn/github/javaguide/redisimage-20220412110853807.png)
+![](../../../../../_assets/2fc980d9176ba9e694075a3c.webp)
 
 另外，不要下意识地认为 `LinkedList` 作为链表就最适合元素增删的场景。我在上面也说了，`LinkedList` 仅仅在头尾插入或者删除元素的时候时间复杂度近似 O(1)，其他情况增删元素的平均时间复杂度都是 O(n)。
 
@@ -218,11 +218,11 @@ System.out.println(listOfStrings);
 
 **双向链表：** 包含两个指针，一个 prev 指向前一个节点，一个 next 指向后一个节点。
 
-![双向链表](https://oss.javaguide.cn/github/javaguide/cs-basics/data-structure/bidirectional-linkedlist.png)
+![双向链表](../../../../../_assets/a439bf6bc973a5aaf74f554e.png)
 
 **双向循环链表：** 最后一个节点的 next 指向 head，而 head 的 prev 指向最后一个节点，构成一个环。
 
-![双向循环链表](https://oss.javaguide.cn/github/javaguide/cs-basics/data-structure/bidirectional-circular-linkedlist.png)
+![双向循环链表](../../../../../_assets/7af526ce2b532d049bdb4c57.png)
 
 #### 补充内容:RandomAccess 接口
 
@@ -251,7 +251,7 @@ public interface RandomAccess {
 
 以 JDK 8 的无参构造为例，依次追加整数 1 到 11。`size` 记录已经放入的元素个数，容量是底层数组的长度。
 
-![无参构造后逐个追加，第 10 个元素填满数组，第 11 次追加时先复制 10 个引用，再写入新元素，容量变为 15](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/arraylist-source-code/arraylist-size-capacity.svg)
+![无参构造后逐个追加，第 10 个元素填满数组，第 11 次追加时先复制 10 个引用，再写入新元素，容量变为 15](../../../../../_assets/c3d32b37445dfc2c93c060c3.svg)
 
 第 10 次添加后数组刚好装满。第 11 次添加才触发下一次扩容，写入新元素后还有 4 个空位。
 
@@ -354,7 +354,7 @@ final void checkForComodification() {
 
 该思想常运用于并发容器，最经典的实现就是 `CopyOnWriteArrayList` 的实现，通过写时复制（Copy-On-Write）的思想保证在进行修改操作时复制出一份快照，基于这份快照完成添加或者删除操作后，将 `CopyOnWriteArrayList` 底层的数组引用指向这个新的数组空间，由此避免迭代时被并发修改所干扰所导致并发操作安全问题，当然这种做法也存在缺点，即进行遍历操作时无法获得实时结果：
 
-![CopyOnWriteArrayList 添加 C 时复制并发布新数组，旧迭代器仍引用只含 A、B 的原数组，之后创建的迭代器可以读到 C](https://oss.javaguide.cn/github/javaguide/java/collection/cow-iterator-snapshots.svg)
+![CopyOnWriteArrayList 添加 C 时复制并发布新数组，旧迭代器仍引用只含 A、B 的原数组，之后创建的迭代器可以读到 C](../../../../../_assets/8c7bb78048806ba8cd9faa45.svg)
 
 对应我们也给出 `CopyOnWriteArrayList` 实现 `fail-safe` 的核心代码，可以看到它的实现就是通过 `getArray` 获取数组引用然后通过 `Arrays.copyOf` 得到一个数组的快照，基于这个快照完成添加操作后，修改底层 `array` 变量指向的引用地址由此完成写时复制：
 
@@ -576,7 +576,7 @@ Output：
 - `PriorityQueue` 是非线程安全的，且不支持存储 `NULL`。未提供 `Comparator` 时，元素需要实现 `Comparable`；提供 `Comparator` 时，元素需要能够被该比较器相互比较。
 - `PriorityQueue` 默认是小顶堆，但可以接收一个 `Comparator` 作为构造参数，从而来自定义元素优先级的先后。
 
-![小顶堆只要求父节点不大于子节点，数组中相邻的元素未必有序](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/priorityqueue-source-code/priorityqueue-array-heap.svg)
+![小顶堆只要求父节点不大于子节点，数组中相邻的元素未必有序](../../../../../_assets/7f7904356e1984be11bd5885.svg)
 
 `PriorityQueue` 在面试中可能更多的会出现在手撕算法的时候，典型例题包括堆排序、求第 K 大的数、带权图的遍历等，所以需要会熟练使用才行。
 
@@ -594,11 +594,11 @@ public interface BlockingQueue<E> extends Queue<E> {
 
 `BlockingQueue` 常用于生产者-消费者模型中，生产者线程会向队列中添加数据，而消费者线程会从队列中取出数据进行处理。
 
-![BlockingQueue](https://oss.javaguide.cn/github/javaguide/java/collection/blocking-queue.png)
+![BlockingQueue](../../../../../_assets/96b25d354b6666428dfa841e.png)
 
 ### BlockingQueue 的实现类有哪些？
 
-![BlockingQueue 的实现类](https://oss.javaguide.cn/github/javaguide/java/collection/blocking-queue-hierarchy.png)
+![BlockingQueue 的实现类](../../../../../_assets/4cd62ec6562491f7335814d6.webp)
 
 Java 中常用的阻塞队列实现类有以下几种：
 

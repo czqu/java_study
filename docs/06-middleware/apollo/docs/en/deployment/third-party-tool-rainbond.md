@@ -41,13 +41,13 @@ Application template is a package manager for Rainbond cloud native application 
 
 Select the **App Store** on the left, switch to the **Open Source App Store**, and search **apollo** to find the Apollo application.
 
-![apollo-1](https://static.goodrain.com/wechat/apollo/apollo-1.png)
+![apollo-1](../../../../../_assets/453b06edec38ba5f3d85334d.webp)
 
 ## One-click install
 
 Click **Install** on the right of Apollo to enter the installation page. After filling in simple information, click **OK** to start the installation, and the page automatically jumps to the topology view.
 
-![apollo-2](https://static.goodrain.com/wechat/apollo/apollo-2.png)
+![apollo-2](../../../../../_assets/926b1189fdf2beb152456055.webp)
 
 Parameters：
 
@@ -61,13 +61,13 @@ Parameters：
 After a few minutes, the Apollo is installed and up and running.
 
 
-![apollo-3](https://static.goodrain.com/wechat/apollo/apollo-3.png)
+![apollo-3](../../../../../_assets/dc4f8b791ee59ce155157117.webp)
 
 ## Testing
 
 Access the default domain provided by component `Apollo-portal-1.9.2` to log into the Apollo console and verify in system information that the `PRO` environment is ready.
 
-![apollo-4](https://static.goodrain.com/wechat/apollo/apollo-4.png)
+![apollo-4](../../../../../_assets/f3ed8e0eb1e0a22ed4566919.webp)
 
 ## Configuration
 
@@ -91,7 +91,7 @@ The `Apollo-portal-1.9.2` `Apollo-config-1.9.2` `Apollo-admin-1.9.2` components 
 
 Take `Apollo-portal-1.9.2` as an example, click **scale**, modify the number of **instances**, and click **Set**.
 
-![apollo-5](https://static.goodrain.com/wechat/apollo/apollo-5.png)
+![apollo-5](../../../../../_assets/839ae482fb5dd5026e06e909.webp)
 
 ## Add envs
 
@@ -101,15 +101,15 @@ The Apollo configuration center supports multiple environments and manages them 
 
 > Note that this step will trigger a connection information environment variable conflict, remember to redefine your preferred name for the `Apollo-config-dev` `Apollo-admin-dev` component's internal port.
 
-![apollo-6](https://static.goodrain.com/wechat/apollo/apollo-6.png)
+![apollo-6](../../../../../_assets/2b623f95a9de96f536b69011.webp)
 
 2. In **environment configuration** page, modify `Apollo-config-Dev` configuration file `/apollo-configservice/config/application-github.properties`, Change the service addresses of config and admin to the expected values.
 
-![apollo-10](https://static.goodrain.com/wechat/apollo/apollo-10.png)
+![apollo-10](../../../../../_assets/dfe39fca3e77d5ba1c1cb7ac.webp)
 
 3. Go to the `Apollo-config-dev` `Apollo-portal-1.9.2` plugin page, modify the configuration for its `Egress Network Governance Plugin` , Rainbond built-in microservice framework, define the downstream service address by setting Domains. In the case of `Apollo-portal-1.9.2`, an access domain name to `apollo-config-dev` `apollo-admin-dev` needs to be configured.
 
-![apollo-7](https://static.goodrain.com/wechat/apollo/apollo-7.png)
+![apollo-7](../../../../../_assets/3d6cdd48a66c17666d834437.webp)
 
 After the configuration is complete, click **update configuration**, `Apollo-config-Dev` can be accessed through the domain name `apollo-config-dev`.
 
@@ -119,12 +119,12 @@ Similarly, `Apollo-config-dev` needs to be configured with an access domain name
 
 Modify the value of environment variable `APOLLO_PORTAL_ENVS` to add to the `dev` environment.
 
-![apollo-8](https://static.goodrain.com/wechat/apollo/apollo-8.png)
+![apollo-8](../../../../../_assets/1e9c1b5582e3ea22a6996402.webp)
 
 Modify the configuration file `/apollo-portal/config/apollo-env.properties` and write the meta address of the `dev` environment.
 
-![apollo-9](https://static.goodrain.com/wechat/apollo/apollo-9.png)
+![apollo-9](../../../../../_assets/59740dd11dfe9c88d5dac62d.webp)
 
 Update the `Apollo-portal-1.9.2` component to make all configurations take effect. View system information to verify that the environment is added.
 
-![apollo-11](https://static.goodrain.com/wechat/apollo/apollo-11.png)
+![apollo-11](../../../../../_assets/29e4b53843c808eea5fe0113.webp)

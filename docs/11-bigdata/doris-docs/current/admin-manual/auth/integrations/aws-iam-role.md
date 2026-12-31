@@ -67,7 +67,7 @@
 
 AWS Assume Role 是一种安全身份切换机制，允许一个可信实体（如 IAM 用户、EC2 实例或外部账号）通过 STS（安全令牌服务）临时获取目标角色的权限，其运作流程如下：
 
-![AWS IAM Assume Role 流程图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/aws_iam_role_flow.png)
+![AWS IAM Assume Role 流程图](../../../../../../_assets/2e789b7592cf6c7c4aa579b0.webp)
 
 ### 2.2 使用 AWS IAM Assume Role 方式访问的优点
 
@@ -81,7 +81,7 @@ AWS Assume Role 是一种安全身份切换机制，允许一个可信实体（�
 
 整体鉴权过程分为三个阶段：源用户身份验证 → 目标角色权限激活 → 资源操作执行。
 
-![IAM Role 访问 S3 Bucket 鉴权过程](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/iam_role_access_bucket.png)
+![IAM Role 访问 S3 Bucket 鉴权过程](../../../../../../_assets/3bd93cb4af1be562fda0fdf3.webp)
 
 #### 阶段 1：源用户身份验证
 
@@ -126,7 +126,7 @@ AWS Assume Role 是一种安全身份切换机制，允许一个可信实体（�
 
 Doris 通过将 FE、BE 进程所部署的 AWS EC2 Instances 绑定到 Source Account 来使用 AWS IAM Assume Role 功能，主要流程如下图所示：
 
-![Doris 集成 IAM Role 流程](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/doris_iam_role.png)
+![Doris 集成 IAM Role 流程](../../../../../../_assets/3d2950a638be901fe9a0efc8.webp)
 
 完成配置后，Doris FE/BE 进程会自动获取 EC2 Instance 的 Profile 执行 Assume Role 操作访问 Bucket。集群扩容时，BE 节点会自动检测新 EC2 Instance 是否成功绑定 IAM Role，防止漏配。
 

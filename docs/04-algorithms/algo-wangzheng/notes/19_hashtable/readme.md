@@ -13,7 +13,7 @@
 
 动态扩容。涉及到 rehash，效率可能很低。
 
-![](https://static001.geekbang.org/resource/image/67/43/67d12e07a7d673a9c1d14354ad029443.jpg)
+![](../../../../_assets/a0fa5d69d25c2e6fd03fb8f7.webp)
 
 如何避免低效扩容？
 
@@ -24,7 +24,7 @@
 * 每次来了新的数据，往新表插入数据
 * 同时，取出旧表的一个数据，插入新表
 
-![](https://static001.geekbang.org/resource/image/6d/cb/6d6736f986ec4b75dabc5472965fb9cb.jpg)
+![](../../../../_assets/a48517c822f04ef64974d6fd.webp)
 
 ## 解决冲突
 

@@ -46,7 +46,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Naked Objects Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/naked-objects/etc/naked-objects-architecture-diagram.png)
+![Naked Objects Architecture Diagram](../../../_assets/d007687bff563efd2263cc8f.webp)
 
 
 ## Programmatic Example of Naked Objects Pattern in Java

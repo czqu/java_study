@@ -11,7 +11,7 @@ tags:
   - Tracking
 ---
 
-![](https://assets.bytebytego.com/diagrams/0216-how-airtag-works.png)
+![](../../../../_assets/6dc7b866cca0cafd37c157b7.webp)
 
 AirTags work by leveraging a combination of Bluetooth technology and the vast network of Apple devices to help you locate your lost items.
 

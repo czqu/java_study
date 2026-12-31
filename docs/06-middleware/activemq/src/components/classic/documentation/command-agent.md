@@ -42,7 +42,7 @@ You can use the [XMPP](xmpp) support to talk with the broker. For example follow
 
 The following image shows the [Spark](http://jivesoftware.com/products/spark/) client in action talking to the broker
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/help.png)
+![](../../../../../../_assets/cce83d4d4fc11e35b13f3576.webp)
 
 ### Using the interactive console
 

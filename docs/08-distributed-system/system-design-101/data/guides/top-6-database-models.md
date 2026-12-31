@@ -11,7 +11,7 @@ tags:
   - "Data Structures"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0369-top-6-database-models.png)
+![](../../../../_assets/cf3901f6b1316b4cbddc2715.webp)
 
 The diagram above shows top 6 data models.
 

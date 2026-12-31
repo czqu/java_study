@@ -51,7 +51,7 @@ protected native Object clone() throws CloneNotSupportedException;
 
 JNI 一开始是为了本地已编译语言，尤其是 C 和 C++而设计的，但是它并不妨碍你使用其他语言，只要调用约定受支持就可以了。使用 Java 与本地已编译的代码交互，通常会丧失平台可移植性，但是，有些情况下这样做是可以接受的，甚至是必须的，比如，使用一些旧的库，与硬件、操作系统进行交互，或者为了提高程序的性能。JNI 标准至少保证本地代码能工作能在任何 Java 虚拟机实现下。
 
-![](http://cdn.paicoding.com/tobebetterjavaer/images/oo/native-method-2a6fd1da-8b64-4fe1-bf3b-fbb117774549.png)
+![](../../../../../_assets/6a3e932dfb98e58d3f38ae55.webp)
 
 通过 JNI，我们就可以通过 Java 程序（代码）调用到操作系统相关的技术实现的库函数，从而与其他技术和系统交互；同时其他技术和系统也可以通过 JNI 提供的相应原生接口调用 Java 应用系统内部实现的功能。
 
@@ -119,17 +119,17 @@ public class HelloJNI {
 
 在命令行通过 `javac HelloJNI.java` 来编译源代码。
 
-![](http://cdn.paicoding.com/tobebetterjavaer/images/oo/native-method-41e11e7f-31c1-4611-9b85-63ec211ff31b.png)
+![](../../../../../_assets/7e036168815694d27712035a.webp)
 
 #### 03）使用 `javah -jni HelloJNI` 生成扩展名为 h 的头文件
 
-![](http://cdn.paicoding.com/tobebetterjavaer/images/oo/native-method-0b08bf51-7bd9-4d06-a0dc-4262c1a71fd5.png)
+![](../../../../../_assets/9d9adc00b489a77cd0930c09.webp)
 
 >PS：Java 9 以后，javah 被弃用，取而代之的是使用 -h 选项来生成头文件，例如 `javac -h . ClassName.java`。
 
 执行完毕后，会在 HelloJNI.java 所在目录下生成一个名为 HelloJNI.h 的头文件。打开 HelloJNI.h 文件，可以看到如下代码。　　
 
-![](http://cdn.paicoding.com/tobebetterjavaer/images/oo/native-method-e5c34f63-84df-4a99-96e1-b45ea04929df.png)
+![](../../../../../_assets/660da4b1af716a778cfa149b.webp)
 
 看不懂没关系，无所谓，直到它是自动生成的就好。
 
@@ -179,17 +179,17 @@ sh compile.sh
 
 执行完毕后，会在当前目录下生成一个名为 libhello.dylib 的动态链接库。
 
-![](http://cdn.paicoding.com/tobebetterjavaer/images/oo/native-method-e93c8fa8-6e33-4374-81da-8bd9360d1bb4.png)
+![](../../../../../_assets/da9e4db03bd456eb18d0ef22.webp)
 
 #### 07）运行 HelloJNI
 
 执行`java HelloJNI`命令运行 HelloJNI，如果一切正常，就会在终端上输出 Hello, JNI!。
 
-![](http://cdn.paicoding.com/tobebetterjavaer/images/oo/native-method-34beba0f-8fe8-48d0-aa48-b25c1b504b59.png)
+![](../../../../../_assets/703d6ff540f1d69c6699729a.png)
 
 ### **3、JNI 调用 C 的流程图**
 
-![](http://cdn.paicoding.com/tobebetterjavaer/images/oo/native-method-6673cf73-c4dd-4434-b821-0d705f756a73.png)
+![](../../../../../_assets/7b30db98f80698bb95e74141.webp)
 
 
 ### **4、native 关键字**
@@ -218,4 +218,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

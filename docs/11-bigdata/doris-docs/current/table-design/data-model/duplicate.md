@@ -55,7 +55,7 @@ DISTRIBUTED BY HASH(log_type) BUCKETS 10;
 
 在明细表中，数据不进行去重与聚合，**插入即存储**，且 Key 列仅作为排序键使用。
 
-![columnar_storage](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/table-desigin/duplicate-table-insert.png)
+![columnar_storage](../../../../../_assets/2abec6a57ba07474d12f7b91.webp)
 
 如上图所示，表中原有 4 行数据，再插入 2 行后，全部数据采用追加（APPEND）方式存储，最终保留 6 行：
 

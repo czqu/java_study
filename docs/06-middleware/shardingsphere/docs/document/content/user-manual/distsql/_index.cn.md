@@ -44,7 +44,7 @@ Resource & Rule Utility Language，负责 SQL 解析、SQL 格式化、执行计
 
 在拥有 DistSQL 以前，用户一边使用 SQL 语句操作数据，一边使用 YAML 文件来管理 ShardingSphere 的配置，如下图：
 
-![Before](https://shardingsphere.apache.org/document/current/img/distsql/before.png)
+![Before](../../../../../../../_assets/d3a1083484eeaaf88e5877ce.webp)
 
 这时用户不得不面对以下几个问题：
 - 需要通过不同类型的客户端来操作数据和管理 ShardingSphere 规则；
@@ -56,7 +56,7 @@ Resource & Rule Utility Language，负责 SQL 解析、SQL 格式化、执行计
 
 随着 DistSQL 的出现，对 ShardingSphere 的操作方式也得到了改变：
 
-![After](https://shardingsphere.apache.org/document/current/img/distsql/after.png)
+![After](../../../../../../../_assets/4792d27454d3aaf6e536644f.webp)
 
 现在，用户的使用体验得到了巨大改善：
 - 使用相同的客户端来管理数据和 ShardingSphere 配置；
@@ -74,7 +74,7 @@ ShardingSphere-JDBC 的执行方式和使用限制请参见 [Java API：执行 D
 与标准 SQL 一样，DistSQL 由 ShardingSphere 的解析引擎进行识别，将输入语句转换为抽象语法树，进而生成各个语法对应的 `Statement`，最后由合适的 `Handler` 进行业务处理。
 整体流程如下图所示：
 
-![Overview](https://shardingsphere.apache.org/document/current/img/distsql/overview_v2.png)
+![Overview](../../../../../../../_assets/e7220a295a99bad1175ec2b7.webp)
 
 ## 相关参考
 

@@ -4,10 +4,10 @@
 
 （如果入群二维码过期了，也可以扫描下面我的微信二维码，加我微信，我拉你进群！）
 
-![](http://notfound9.github.io/interviewGuide/static/wdsfsdfsmaster.png)
+![](../../../_assets/91bb4fa7837280a5ad088fae.webp)
 
 
-<img src="http://notfound9.github.io/interviewGuide/static/image1.jpg" width="30%"/>
+<img src="../../../_assets/62b9c2d8aa03bdf077d9b31d.webp" width="30%"/>
 
 
 ## 目录：

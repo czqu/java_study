@@ -14,7 +14,7 @@ Collector 实例提供的统一 OTLP 端点，其中这些 Collector 以独立�
 
 在一般情况下，你可以使用现成的负载均衡器将负载分配到各个 Collector：
 
-![网关部署概念](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/otel-gateway-sdk.svg)
+![网关部署概念](../../../../../../../../_assets/3d213ff36b960a2722c5b6a2.svg)
 
 对于需要在特定 Collector 中处理遥测数据的用例，可以使用双层设置：第一层的
 Collector 配置了带有[基于链路 ID/服务名感知的负载均衡导出器][lb-exporter]的管道，
@@ -23,7 +23,7 @@ Collector 配置了带有[基于链路 ID/服务名感知的负载均衡导出�
 
 下面我们来看一个使用负载均衡导出器的示例：
 
-![带负载均衡导出器的网关部署](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/otel-gateway-lb-sdk.svg)
+![带负载均衡导出器的网关部署](../../../../../../../../_assets/2ada25394f971000cff9c2f2.svg)
 
 1. 在应用中，SDK 被配置为将 OTLP 数据发送到一个中心位置。
 2. 一个配置了负载均衡导出器的 Collector，将信号分发到一组 Collector。
@@ -192,7 +192,7 @@ service:
   从主机上运行的服务以及主机遥测（如主机指标和日志抓取）中收集遥测数据。
 - 使用网关部署模式运行的 Collector 来处理数据，如过滤、采样以及导出到后端等。
 
-![gateway](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/deploy/other/agent-to-gateway/otel-gateway-arch.svg)
+![gateway](../../../../../../../../_assets/3176f747bd260c74569eb03a.svg)
 
 这种组合部署模式在以下情况下是必要的：当 Collector 中使用的组件需要在每台主机上唯一，
 或者需要获取仅在应用运行的同一主机上可用的信息时：

@@ -58,31 +58,31 @@
 
 登录 Smartbi 后，点击数据连接。
 
-![进入数据连接页面](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/smartbi/bi-smartbi-en-1.png)
+![进入数据连接页面](../../../../../_assets/eba0d2ae7437e0d7974a37bf.webp)
 
 ### 第二步：选择 Doris 数据库
 
 在数据连接页面中查看可连接的数据库列表，并选择 Doris 数据库。
 
-![选择 Doris 数据库](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/smartbi/bi-smartbi-en-2.png)
+![选择 Doris 数据库](../../../../../_assets/062cf3128cf2b8cf2ed8b032.webp)
 
 ### 第三步：填写 Doris 连接信息
 
 选择 Doris 数据库后，填写 Doris 数据库的连接信息。
 
-![填写 Doris 连接信息](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/smartbi/bi-smartbi-en-3.png)
+![填写 Doris 连接信息](../../../../../_assets/58dd6de08ed1b69dc0c5cc3b.webp)
 
 ### 第四步：测试连接
 
 如果连接信息填写无误且连接成功，页面会显示测试通过。
 
-![测试连接通过](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/smartbi/bi-smartbi-en-4.png)
+![测试连接通过](../../../../../_assets/d8230af7a03a5acbb7e929ee.png)
 
 ### 第五步：配置数据分析报表
 
 连接成功后，进入数据分析模块的电子服务看板，并根据需要自定义设置报表信息。
 
-![配置数据分析报表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/smartbi/bi-smartbi-en-5.png)
+![配置数据分析报表](../../../../../_assets/0cdea63a8c1006c7e6cf9372.webp)
 
 ## 完成结果
 

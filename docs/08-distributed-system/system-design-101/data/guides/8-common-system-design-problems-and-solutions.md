@@ -11,7 +11,7 @@ tags:
   - Scalability
 ---
 
-![System Design](https://assets.bytebytego.com/diagrams/0010-common-system-design-problems-and-solutions.png)
+![System Design](../../../../_assets/19e6e41c6f45bfaadff482d7.webp)
 
 Do you know those 8 common problems in large-scale production systems and their solutions? Time to test your skills!!
 

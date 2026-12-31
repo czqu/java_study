@@ -10,7 +10,7 @@ type: classic
 
 ActiveMQ supports a wide range of different deployment topologies as well as [protocols](uri-protocols) & wire formats. The following diagram shows a federated network of brokers with a few different kinds of topology.
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/BrokerTopology-1.png)
+![](../../../../../../_assets/bfdceeba950a077efd75d2ac.webp)
 
 Which topology you choose is up to you. We'll now describe a few of these protocols in a little more detail.
 

@@ -45,7 +45,7 @@ custom=xxx.xxx.xxx.CustomLoadBalancer
 
 * 在`Apache ShenYu`网关管理系统 --> 基础配置 --> 字典管理， 找到字典编码为 `LOAD_BALANCE`，新增一条数据，注意字典名称要为: `${spi name}`，图中的示例是`custom`。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/custom_load_balancer_zh.png" width="80%" height="70%" />
+<img src="../../../../../../../../_assets/4f1a6f857c0b0b29829bf5c3.webp" width="80%" height="70%" />
 
 > 字典类型：`loadBalance`；
 >
@@ -61,4 +61,4 @@ custom=xxx.xxx.xxx.CustomLoadBalancer
 
 * 在添加选择器或规则时，就可以使用自定义的匹配方式：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/use_custom_load_balancer_zh.png" width="90%" height="80%" />
+<img src="../../../../../../../../_assets/91408b727ed9938aafd315fe.webp" width="90%" height="80%" />

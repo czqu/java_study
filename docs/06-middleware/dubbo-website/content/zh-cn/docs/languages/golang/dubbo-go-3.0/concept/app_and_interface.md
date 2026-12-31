@@ -19,7 +19,7 @@ Dubbo-go 服务层级为两个级别：分别是应用级别(App Level)和接口
 
 如下图所示，可以看到，应用级别的组件以浅红色标注，接建立如下文件目录口级别的组件以浅蓝色标注：
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/3.0/dubbogo-concept.png)
+![img](../../../../../../../../../_assets/dca2b77c26c974eeb6a643ea.webp)
 
 ## 1. 应用级别组件
 

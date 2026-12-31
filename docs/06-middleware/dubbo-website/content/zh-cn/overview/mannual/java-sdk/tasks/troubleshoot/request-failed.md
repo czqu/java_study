@@ -16,7 +16,7 @@ weight: 3
 ## 一句话总结
 全链路指标（消费端、网络、服务端、外部依赖等）分析瓶颈
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs3-v2/java-sdk/troubleshoot/1677487652373-fdc41dbd-0fe0-461f-b827-fa8db68ba2a2.jpeg)
+![img](../../../../../../../../../_assets/46719366df140efe245ab854.webp)
 
 ## 排查思路
 ### 1 消费端是否正常构造请求

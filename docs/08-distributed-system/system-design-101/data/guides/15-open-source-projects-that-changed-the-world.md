@@ -11,7 +11,7 @@ tags:
   - "Software Development"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0029-15-open-source-projects-that-changed-the-world.png)
+![](../../../../_assets/97a6e18c861c451196e8cc2b.webp)
 
 To come up with the list, we tried to look at the overall impact these projects have created on the industry and related technologies. Also, we’ve focused on projects that have led to a big change in the day-to-day lives of many software developers across the world.
 

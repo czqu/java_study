@@ -30,13 +30,13 @@ Kubernetes Operator 是一种扩展 Kubernetes API 的方法，用于自动化�
 
 下图展示了 Operator 的核心架构组成：
 
-![Operator 架构总览](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-architecture.svg)
+![Operator 架构总览](../../../../_assets/0c20e5a7db99a6f637e7c6aa.svg)
 
 ### 控制器模式详解
 
 Operator 本质上是实现了“控制循环”（Control Loop）的软件。下图展示了其典型工作流程：
 
-![Operator 控制循环时序图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-control-loop-sequence.svg)
+![Operator 控制循环时序图](../../../../_assets/f556d92a44980d52f99ae21d.svg)
 
 ### 工作流程
 
@@ -52,7 +52,7 @@ Operator 的工作流程遵循经典的“调谐循环”（Reconciliation Loop�
 
 Operator 适用于多种自动化运维场景。下图总结了典型用例与 Operator 能力的关系：
 
-![Operator 应用场景与能力映射](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-use-case-capability-map.svg)
+![Operator 应用场景与能力映射](../../../../_assets/79e3080c8ed3d4e94b1ceea8.svg)
 
 - 自动化部署：一键部署复杂的分布式应用栈
 - 数据备份恢复：自动化数据库备份、灾难恢复和跨区域复制
@@ -113,7 +113,7 @@ spec:
 
 下图展示了 PostgreSQL Operator 的自动化操作流程：
 
-![PostgreSQL Operator 生命周期流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/postgresql-operator-lifecycle.svg)
+![PostgreSQL Operator 生命周期流程](../../../../_assets/77edaa915eeab6f45c74822a.svg)
 
 ## 开发最佳实践
 
@@ -121,7 +121,7 @@ spec:
 
 ### 设计原则
 
-![Operator 设计原则](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-design-principles.svg)
+![Operator 设计原则](../../../../_assets/e3df8ed9a1c02aecd8b658c5.svg)
 
 - 单一职责：每个 Operator 专注于特定应用的生命周期管理
 - 向后兼容：确保新版本能处理旧版本创建的资源，支持渐进式迁移
@@ -135,7 +135,7 @@ spec:
 
 下图展示了主流 Operator 技术栈及其生态关系：
 
-![Operator 技术栈生态图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-tech-stack-ecosystem.svg)
+![Operator 技术栈生态图](../../../../_assets/0339cbaa7d960fd097ca452c.svg)
 
 {{< table title="主流 Operator 技术栈对比" >}}
 
@@ -154,7 +154,7 @@ spec:
 
 以下流程图展示了 Operator SDK 的现代化开发步骤：
 
-![Operator SDK 开发流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-sdk-dev-workflow.svg)
+![Operator SDK 开发流程](../../../../_assets/6a99979d739c20ffdcf54c01.svg)
 
 以下为主要命令及操作说明：
 
@@ -212,7 +212,7 @@ operator-sdk run bundle \
 
 下图展示了 Operator 测试金字塔及主流测试工具：
 
-![Operator 测试金字塔与工具](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-testing-pyramid.svg)
+![Operator 测试金字塔与工具](../../../../_assets/05737ec1253eedeefd96b194.svg)
 
 - 单元测试：使用 `envtest` 模拟 Kubernetes API，测试控制器逻辑
 - 集成测试：使用 `kind` 创建临时集群，验证组件间交互
@@ -225,7 +225,7 @@ operator-sdk run bundle \
 
 ### 知名 Operator 项目
 
-![主流 Operator 生态分布](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-ecosystem-landscape.svg)
+![主流 Operator 生态分布](../../../../_assets/b619d5bf7ecdfd31bb62936c.svg)
 
 **数据库系统**
 
@@ -265,7 +265,7 @@ operator-sdk run bundle \
 - **Capsule**：[Capsule](https://capsule.clastix.io/) - 多租户命名空间管理
 - **Gatekeeper**：[OPA Gatekeeper](https://open-policy-agent.github.io/gatekeeper/) - 策略准入控制器
 
-![资源获取与社区生态](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-community-resources.svg)
+![资源获取与社区生态](../../../../_assets/4e3264487c275a93324df3aa.svg)
 
 - **[OperatorHub.io](https://operatorhub.io/)** - Red Hat 官方认证 Operator 市场
 - **[Artifact Hub](https://artifacthub.io/)** - CNCF 项目聚合的云原生应用市场
@@ -282,7 +282,7 @@ operator-sdk run bundle \
 
 下图展示了 Operator 可观测性与调试工具体系：
 
-![Operator 可观测性与调试工具](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-observability-debug-tools.svg)
+![Operator 可观测性与调试工具](../../../../_assets/349596774cbb685593e90fb6.svg)
 
 #### 监控和诊断命令
 
@@ -307,7 +307,7 @@ kubectl get events --field-selector involvedObject.name=my-instance
 
 下图总结了 Operator 关键安全配置：
 
-![Operator 安全配置体系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/operator/operator-security-configuration.svg)
+![Operator 安全配置体系](../../../../_assets/47b16cb9945d9f9d9d44e03e.svg)
 
 - 最小权限原则：使用精确的 RBAC 规则，只授予必要权限
 - 网络隔离：实施 NetworkPolicy 限制 Operator 与其他服务的通信

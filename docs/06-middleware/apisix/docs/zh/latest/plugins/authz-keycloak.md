@@ -275,7 +275,7 @@ kubectl port-forward -n aic service/keycloak 8080:8080
 2. 将 **Client type** 保持为 **OpenID Connect**，输入 `apisix-authz` 作为客户端 ID，然后选择 **Next**。
 3. 开启 **Client authentication** 和 **Authorization**。保持交互式认证流程关闭，然后选择 **Save**。
 
-![在 Keycloak 中启用客户端认证和授权](https://static.api7.ai/uploads/2026/09/11/7FMltdQ3_authz-keycloak-client-capabilities.jpg)
+![在 Keycloak 中启用客户端认证和授权](../../../../../../_assets/c2611d76729f67c253d0a039.webp)
 
 启用 Authorization 也会启用客户端服务账号并为其分配 `uma_protection` 角色。启用动态路径加载时，APISIX 使用该服务账号查询 Protection API。
 
@@ -289,7 +289,7 @@ kubectl port-forward -n aic service/keycloak 8080:8080
 4. 打开 **Clients → apisix-authz → Client scopes**，然后选择 **Add client scope**。
 5. 选择 `httpbin-access` 和 **Add**，并将其添加为可选客户端作用域。
 
-![向 Keycloak 客户端分配可选客户端作用域](https://static.api7.ai/uploads/2026/09/11/0ZrLTeZM_authz-keycloak-client-scope.jpg)
+![向 Keycloak 客户端分配可选客户端作用域](../../../../../../_assets/fc9a572948ea4d75c438d66f.webp)
 
 后续令牌请求将包含 `scope=httpbin-access`。将该作用域设为可选后，无需修改 Keycloak 配置即可复现拒绝请求示例。
 
@@ -309,7 +309,7 @@ kubectl port-forward -n aic service/keycloak 8080:8080
 
 3. 选择 **Save**。
 
-![创建受保护的 Keycloak 资源](https://static.api7.ai/uploads/2026/09/11/Nqy4m40y_authz-keycloak-resources.jpg)
+![创建受保护的 Keycloak 资源](../../../../../../_assets/a3acc220b3e723cbacf5998c.webp)
 
 创建要求客户端作用域的策略：
 
@@ -318,7 +318,7 @@ kubectl port-forward -n aic service/keycloak 8080:8080
 3. 选择 `httpbin-access` 作为客户端作用域，并将其标记为必需。
 4. 选择 **Save**。
 
-![创建 Keycloak 客户端作用域策略](https://static.api7.ai/uploads/2026/09/11/26SlHPNl_authz-keycloak-policy.jpg)
+![创建 Keycloak 客户端作用域策略](../../../../../../_assets/430e4e8d8fcb62d5a0a8b48c.webp)
 
 将资源和授权作用域关联到策略：
 
@@ -327,7 +327,7 @@ kubectl port-forward -n aic service/keycloak 8080:8080
 3. 选择 `httpbin-anything` 作为资源、`access` 作为授权作用域，并选择 `httpbin-access-policy` 作为策略。
 4. 选择 **Save**。
 
-![创建 Keycloak 基于作用域的权限](https://static.api7.ai/uploads/2026/09/11/7uNxuJ79_authz-keycloak-permission.jpg)
+![创建 Keycloak 基于作用域的权限](../../../../../../_assets/446f14cc5c9215fb2d730a6b.webp)
 
 #### 保存客户端凭证
 

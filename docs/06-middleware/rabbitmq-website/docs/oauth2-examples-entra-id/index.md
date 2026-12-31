@@ -61,7 +61,7 @@ When using **Entra ID as OAuth 2.0 server**, your client app (in our case Rabbit
 
 5. Click on **Register**.
 
-   ![Entra ID OAuth 2.0 App](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/oauth2-examples-entra-id/entra-id-oauth-registered-app.png)
+   ![Entra ID OAuth 2.0 App](../../../../_assets/a4f9d16d7140b8950cfd4443.webp)
 
    Note the following values, as you will need it later to configure the `rabbitmq_auth_backend_oauth2` on RabbitMQ side:
 
@@ -123,7 +123,7 @@ Now that some roles have been created for your application, you still need to as
 
 2. In the new left-hand menu, select **Manage -> All applications**. Use the **Search Bar** and/or the available filters to find your application.
 
-    ![Entra ID Enterprise Applications](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/oauth2-examples-entra-id/entra-id-enterprise-application.png)
+    ![Entra ID Enterprise Applications](../../../../_assets/99db7feb203a6cdb8d41edda.webp)
 
 3. Click on the application you just created, for which you want to assign roles to users/groups, then, in the left-hand navigation menu, Select **Manage -> Users and groups**.
 

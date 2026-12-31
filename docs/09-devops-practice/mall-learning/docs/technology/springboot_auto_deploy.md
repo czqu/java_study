@@ -12,15 +12,15 @@
 
 - 这次我们不使用Docker的Maven插件来打包，先在`pom.xml`中注释掉它；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_01.png)
+![](../../../../_assets/984ca1cbb9a66c77150392fa.png)
 
 - 然后使用Maven的package命令直接将应用打成Jar包；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_02.png)
+![](../../../../_assets/89cbdd739f51db5a9b855f51.png)
 
 - 此时在`target`目录下就会生成一个Jar包，我们打包Docker镜像的时候会用到它。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_03.png)
+![](../../../../_assets/e06f5538c9312ec623e06294.png)
 
 ### DockerFile
 
@@ -84,7 +84,7 @@ echo '----start container----'
 
 - 直接上传我们的应用Jar包、DockerFile文件和自动化部署脚本到指定目录下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_04.png)
+![](../../../../_assets/e394e24dda49477a4387ee0b.png)
 
 - 将自动化脚本修改为可执行；
 
@@ -94,7 +94,7 @@ chmod +x run.sh
 
 - 使用`./run.sh`命令直接运行脚本即可。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_05.png)
+![](../../../../_assets/56fadcef0ae8c133939655ad.png)
 
 ## 结合Jenkins自动化部署
 
@@ -110,23 +110,23 @@ chmod +x run.sh
 
 - 首先我们可以在`系统管理->插件管理`中找到该插件，然后进行安装；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_06.png)
+![](../../../../_assets/2ae0e8b2e5d270324dfaf2a1.png)
 
 - 然后在`系统管理->插件管理`中添加相应的SSH配置；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_07.png)
+![](../../../../_assets/eb844c51bb545d8e710fb197.png)
 
 - 配置完成后创建一个应用的构建任务，`源码管理`和`构建`中的Maven打包配置和之前的Jenkins教程中一样，只有最后一步不同，添加构建步骤为`通过SSH发送文件并执行命令`;
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_08.png)
+![](../../../../_assets/4a9579a65f7a0390fffc7dc8.png)
 
 - 配置好我们的`SSH Publisher`，主要是源文件路径和目标文件路径，以及需要执行的脚本；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_09.png)
+![](../../../../_assets/b55fcbdfa962fe53f246d7f2.png)
 
 - 之后执行构建任务即可实现自动化部署了，此方法在两台不同服务器之间同样适用！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_auto_deploy_10.png)
+![](../../../../_assets/0f3c08de894469f7bd6dcdcb.png)
 
 ## 总结
 

@@ -163,6 +163,6 @@ aliases: ['/zh/tidb/dev/replicate-incremental-data-to-kafka/']
 
     执行成功后，可以观察到有数据输出，如下图：
 
-    ![SQL query result](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/sql-query-result.png)
+    ![SQL query result](../../_assets/b6f0b9f22c47e8c7698de7df.webp)
 
 至此，就完成了 TiDB 与 Flink 的数据集成。

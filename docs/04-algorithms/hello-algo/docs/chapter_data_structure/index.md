@@ -1,6 +1,6 @@
 # 数据结构
 
-![数据结构](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_data_structure.jpg)
+![数据结构](../../../../_assets/14b9a39211e6de70e2ba6213.webp)
 
 !!! abstract
 

@@ -55,7 +55,7 @@ Doris 凭借高性能 MPP 架构，在面向 Agent 的分析场景中具备以�
 <!-- 知识类型: 能力定义 / 架构选型决策 -->
 <!-- 适用场景: 混合检索与多维分析 -->
 
-![Hybrid Search and Analytics Processing 架构示意图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/image-5.png)
+![Hybrid Search and Analytics Processing 架构示意图](../../../../_assets/33327887074eb9d17b0e33df.webp)
 
 半结构化、非结构化数据正成为数据分析的一等公民。客户评论、聊天记录、生产日志、车机信号等数据已深度融入业务决策流程。传统结构化分析方案需要融合全文检索与向量检索能力，在同一平台上既支持语义搜索，又能进行多维分析与聚合统计。典型场景包括：
 

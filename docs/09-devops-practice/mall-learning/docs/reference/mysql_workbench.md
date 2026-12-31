@@ -10,23 +10,23 @@
 
 - 首先我们需要下载`MySQL Workbench`的安装包，下载地址：https://dev.mysql.com/downloads/workbench/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_01.png)
+![](../../../../_assets/b4a166bf24d00c359c20653c.webp)
 
 - 下载完成后我们双击安装会遇到一个问题，`MySQL Workbench 8.0`版本安装需要先安装`Visual C++ 2019 Redistributable Package`依赖；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_02.png)
+![](../../../../_assets/107afa99bd64aff021e7a08e.png)
 
 - 下载`Visual C++ 2019 Redistributable Package`，下载地址：https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_03.png)
+![](../../../../_assets/73be6c1f151652cfe8ebb1e3.png)
 
 - 下载完成后安装`Visual C++ 2019 Redistributable Package`，一直点击下一步即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_04.png)
+![](../../../../_assets/c98ba174d38ecd16f29b1ef0.png)
 
 - 之后重新双击`MySQL Workbench`的安装包，一路点击下一步即可顺利安装了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_05.png)
+![](../../../../_assets/195c16c63e325d3f9bca5ef7.png)
 
 ## 使用
 
@@ -36,77 +36,77 @@
 
 双击打开`MySQL Workbench`，然后输入数据库连接信息即可建立新连接。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_06.png)
+![](../../../../_assets/05b7fb158f1e9153138aa64d.png)
 
 ### 外观设置
 
 由于默认的编辑器字体比较小，可以改大一些，通过`Edit->Preferences`选项来修改，不过这里只能通过输入字体名称和大小来改变，有点不太方便！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_07.png)
+![](../../../../_assets/afb81fb7501be6dd87667e53.png)
 
 ### 表管理
 
 - 查看数据库表结构，通过右击表选择`Table Inspector`来查看；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_08.png)
+![](../../../../_assets/7782f6742f9771d158801b74.png)
 
 - 修改数据库表结构，通过右击表选择`Alter Table`来修改。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_09.png)
+![](../../../../_assets/fcfc498828c94f514489b5db.png)
 
 ### 数据管理
 
 - 查看表数据，通过右击表选择`Select Rows`来查看，我们可以发现在SQL编辑器中自动生成了SELECT语句；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_10.png)
+![](../../../../_assets/57f5174bf1be73c3fb5a8786.png)
 
 - 修改表数据，我们需要双击需要修改的表字段，然后点击`Apply`来应用；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_11.png)
+![](../../../../_assets/66165f667a0b3338aa2d6ecc.png)
 
 - 我们可以发现最后工具中的修改被转化为了UPDATE语句，可见`MySQL Workbench`中的数据操作最终会转化为语句来执行。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_12.png)
+![](../../../../_assets/401c399622baab599236d31c.webp)
 
 ### SQL操作
 
 - 我们可以使用SQL编辑器来执行SQL语句，使用左上角的按钮可以创建一个SQL编辑器；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_13.png)
+![](../../../../_assets/080079a53cda6549a96ac7f4.png)
 
 - `MySQL Workbench`的SQL提示还是挺全的，来写个SQL试试，基本能够满足平时编辑SQL的需求。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_14.gif)
+![](../../../../_assets/d9aa84cc16028aa2791f30d1.gif)
 
 ### 实例管理
 
 - 查看MySQL服务状态信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_15.png)
+![](../../../../_assets/ecee33f7a04ad95a1b770561.png)
 
 - 管理MySQL用户和权限；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_16.png)
+![](../../../../_assets/4cbf6b835351c536423c7bfa.png)
 
 - 管理MySQL实例，实现启动和关闭；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_17.png)
+![](../../../../_assets/721132eb70d134e6f04e480f.png)
 
 - 查看展示MySQL服务性能信息的仪表盘。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_18.png)
+![](../../../../_assets/c1b5f14c29b783463a852099.png)
 
 ## 对比Navicat
 
 - Navicat中有个非常好用的数据库设计功能，为此我抛弃了笨重的PowerDesigner，很显然`MySQL Workbench`并不支持该功能。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_19.png)
+![](../../../../_assets/099fdc82b3bd5e9c218fca44.png)
 
 - 使用Navicat设计数据库，具体可以参考[《我用起来顺手的数据库设计工具，这次推荐给大家！》](https://mp.weixin.qq.com/s/SJI0x7qQw5JkCvDWou7XaQ)。
 
 - Navicat具有强大的数据备份和结构同步功能，平时用来数据备份，同步测试环境的数据库结构到生产环境很好用，如果使用`MySQL Workbench`估计就只能将SQL进行导入导出了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_workbench_20.png)
+![](../../../../_assets/0ee03bb543b8086fc2cb04a4.png)
 
 - 使用Navicat实现数据备份和结构同步，具体可以参考[《Navicat实用功能：数据备份与结构同步》](https://mp.weixin.qq.com/s/Km7lg-T0p9Kzb_WeyHVaqw)。
 

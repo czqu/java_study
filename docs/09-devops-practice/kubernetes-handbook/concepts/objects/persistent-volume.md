@@ -666,7 +666,7 @@ spec:
 * [Ceph RBD CSI Driver](https://github.com/ceph/ceph-csi)
 * [Portworx CSI Driver](https://docs.portworx.com/portworx-csi-driver/)
 
-![image-20181014215558480](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/image-20181014215558480.png)
+![image-20181014215558480](../../../../_assets/677e0a645e6d87cb3527bf49.webp)
 
 在使用前需要开启特性开关 VolumeSnapshotDataSource。
 

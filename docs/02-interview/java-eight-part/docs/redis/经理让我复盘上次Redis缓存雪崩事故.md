@@ -26,14 +26,14 @@
 
 抢购开始的瞬间流量非常大，按计划是通过Redis承担大部分用户查询请求，避免请求全部落在数据库上。
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504214027-2021-05-04-21-40-28.png" alt="">
+<img src="../../../../_assets/b952b5dc5f3b5402efcb0c9d.webp" alt="">
 
 
 如上图预期大部分请求会命中缓存，但是由于后台小哥预热缓存的时候将所有商品的缓存时间都设置为2小时过期，所有的商品在同一个时间点全部失效，瞬间所有的请求都落在数据库上，导致数据库扛不住压力崩溃，用户所有的请求都超时报错。
 
 实际上所有的请求都直接落到数据库，如下图：
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504214134-2021-05-04-21-41-35.png" alt="">
+<img src="../../../../_assets/14254087447468f944fafaf8.webp" alt="">
 
 
 ## 什么时候发现的？
@@ -66,20 +66,20 @@
 
 设置不同的过期时间，让缓存失效的时间点尽量均匀。通常可以为有效期增加随机值或者统一规划有效期。
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504214354-2021-05-04-21-43-54.png" alt="">
+<img src="../../../../_assets/32ef7158f4591cc8d92dd0f0.webp" alt="">
 
 **（2）加互斥锁**
 
 跟缓存击穿解决思路一致，同一时间只让一个线程构建缓存，其他线程阻塞排队。
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504214415-2021-05-04-21-44-15.png" alt="">
+<img src="../../../../_assets/c78479d2b96cee348ac2da68.webp" alt="">
 
 
 **（3）缓存永不过期**
 
 跟缓存击穿解决思路一致，缓存在物理上永远不过期，用一个异步的线程更新缓存。
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504214430-2021-05-04-21-44-31.png" alt="">
+<img src="../../../../_assets/d9f5ef47cf72d92618a89e2d.webp" alt="">
 
 ## **复盘总结**
 

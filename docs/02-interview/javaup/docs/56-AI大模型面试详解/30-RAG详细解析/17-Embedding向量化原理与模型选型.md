@@ -89,15 +89,15 @@ Embedding（向量化）是将文字转换为高维数值向量的过程。其�
 
 在这种表示下，语义相近的内容会在向量空间中聚集（距离更近）。例如，"猫""狗"等词的向量在空间中会聚在一起，因为它们都是"动物"相关词；而与车辆相关的词则聚成另一簇。
 
-![向量空间聚类示意图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/1.png)
+![向量空间聚类示意图](../../../../../_assets/38ec229d67c35b74f7c9a95f.webp)
 
 下图展示了更多词汇在向量空间中的分布，可以看到同类概念自然聚集：
 
-![词汇向量分布](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/3.jpg)
+![词汇向量分布](../../../../../_assets/c44e0c9e6b6be9038c44551c.webp)
 
 通过向量表示，模型可以量化语义相似度——两个内容的向量越接近，它们的含义就越相近。下图展示了"Animals"（动物类：Wolf、Dog、Cat）和"Fruits"（水果类：Banana、Apple）两个语义簇，当查询"Kitten"时，它会自动落在动物类聚簇附近：
 
-![语义聚类与查询匹配](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/4.jpg)
+![语义聚类与查询匹配](../../../../../_assets/674cae20d3d617ffa127b524.webp)
 
 ## Embedding：把文字变成向量
 
@@ -223,7 +223,7 @@ end note
 
 下图直观展示了四种常见的向量距离度量方式，其中余弦相似度关注的是向量夹角：
 
-![距离度量对比](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/5.jpg)
+![距离度量对比](../../../../../_assets/c6bac89fe78e9d46d56b6934.webp)
 
 计算公式：
 

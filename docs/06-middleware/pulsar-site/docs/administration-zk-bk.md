@@ -17,7 +17,7 @@ Pulsar relies on two external systems for essential tasks:
 
 This diagram illustrates the role of the metadata store and BookKeeper in a Pulsar cluster:
 
-![Role of the metadata store and BookKeeper in a Pulsar cluster](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-system-architecture.svg)
+![Role of the metadata store and BookKeeper in a Pulsar cluster](../../../_assets/a6a4d288edaa7578027bc416.svg)
 
 Each Pulsar cluster consists of one or more message brokers. Each broker relies on an ensemble of bookies.
 
@@ -156,7 +156,7 @@ Using the batching operations reduces the remote procedure call (RPC) traffic be
 
 The following figure demonstrates a basic benchmark of batching read/write operations that can be requested to ZooKeeper in one second:
 
-![Zookeeper batching benchmark](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/zookeeper-batching.png)
+![Zookeeper batching benchmark](../../../_assets/5cd63bf15e57b250406da82a.webp)
 
 To enable batching operations, set the [`metadataStoreBatchingEnabled`](reference-configuration.md#broker) parameter to `true` on the broker side.
 

@@ -74,7 +74,7 @@ LOGGER.info("Is statA and statC equal : {}", statA.equals(statC));
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/value-object/etc/value-object.png "Value Object")
+![alt text](../../../../../_assets/ba333b290788cb1fd4a464e1.png "Value Object")
 
 ## 应用
 

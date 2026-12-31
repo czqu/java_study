@@ -1,6 +1,6 @@
 # Spark+AI Summit 资源 (2019 最新)
 
-![spark_ai summit_2019](https://raw.githubusercontent.com/lw-lin/CoolplaySpark/d4880cfb051d3e03ba8d8189eb3699000628ebdc/Spark%20%E8%B5%84%E6%BA%90%E9%9B%86%E5%90%88/resources/spark_ai_summit_2019_san_francisco.png)
+![spark_ai summit_2019](../../../_assets/464a47a7cdde722e6175447d.webp)
 - [2019.04.23~25] 官方日程 => [官方日程](https://databricks.com/sparkaisummit/north-america/schedule-static)
 - [2019.04.23~25] PPT 合集 => [PPT 合集 from 示说网](https://mp.weixin.qq.com/s/CSTqXHCpJPvlkVAeaY1mIw)
 - [2019.04.23~25] 视频集合 => [墙内地址@百度云](https://pan.baidu.com/s/10HmEy1zbVnfsZQrllTwl8A)
@@ -8,7 +8,7 @@
 
 # Spark 中文微信交流群
 
-![wechat_spark_streaming_small](https://raw.githubusercontent.com/lw-lin/CoolplaySpark/d4880cfb051d3e03ba8d8189eb3699000628ebdc/Spark%20%E8%B5%84%E6%BA%90%E9%9B%86%E5%90%88/resources/wechat_spark_streaming_small_.PNG)
+![wechat_spark_streaming_small](../../../_assets/e1bd41658ac075e46aaf7e54.webp)
 <br/>
 
 # Spark 资源

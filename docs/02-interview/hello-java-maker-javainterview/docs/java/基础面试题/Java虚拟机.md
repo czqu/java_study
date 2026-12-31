@@ -18,7 +18,7 @@
 
 `（这是一个大概的观念 抽象画的概念）`
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fc7554d11b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/ecdb6623e3ab0e925518994d.webp)
 ### 为什么说java是跨平台语言
 
 *   这个夸平台是中间语言（JVM）实现的夸平台
@@ -38,11 +38,11 @@
 
 *   看Java官方的图片，Jdk中包括了Jre，Jre中包括了JVM
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fc8693d47b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    ![在这里插入图片描述](../../../../../_assets/fdb959403456ec8ab08a2b35.webp)
 
 ### 说一下 JVM由那些部分组成，运行流程是什么？
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fc868d44b7~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/88a341e8ad1605c83902e522.webp)
 
 *   JVM包含两个子系统和两个组件: 两个子系统为Class loader(类装载)、Execution engine(执行引擎)； 两个组件为Runtime data area(运行时数据区)、Native Interface(本地接口)。
 
@@ -62,7 +62,7 @@
 
 `简单的说就是我们java运行时的东西是放在那里的`
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fc8784541e~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/7f5b035c82086e5c3c9a1751.webp)
 
 *   程序计数器（Program Counter Register）：当前线程所执行的字节码的行号指示器，字节码解析器的工作是通过改变这个计数器的值，来选取下一条需要执行的字节码指令，分支、循环、跳转、异常处理、线程恢复等基础功能，都需要依赖这个计数器来完成；
 
@@ -94,11 +94,11 @@
 
 *   **假如**：
 
-    *   线程A在看直播 ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fc9acf8957~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    *   线程A在看直播 ![在这里插入图片描述](../../../../../_assets/2ce970bc3301df18b7b4112f.webp)
 
-    *   突然，线程B来了一个视频电话，就会抢夺线程A的时间片，就会打断了线程A，线程A就会挂起 ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fcc70da181~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    *   突然，线程B来了一个视频电话，就会抢夺线程A的时间片，就会打断了线程A，线程A就会挂起 ![在这里插入图片描述](../../../../../_assets/223665e9608dd0b2803f573f.webp)
 
-    *   然后，视频电话结束，这时线程A究竟该干什么？ （线程是最小的执行单位，他不具备记忆功能，他只负责去干，那这个记忆就由：**程序计数器来记录**） ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fcc90c8a88~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    *   然后，视频电话结束，这时线程A究竟该干什么？ （线程是最小的执行单位，他不具备记忆功能，他只负责去干，那这个记忆就由：**程序计数器来记录**） ![在这里插入图片描述](../../../../../_assets/ac55a6a3db6e4b6d2fa545db.webp)
 
 ### 详细介绍下Java虚拟机栈?（重点理解）
 
@@ -107,7 +107,7 @@
 
 *   **解释**：虚拟机栈中是有单位的，单位就是**栈帧**，一个方法一个**栈帧**。一个**栈帧**中他又要存储，局部变量，操作数栈，动态链接，出口等。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fccadd7f8b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**解析栈帧：**
+![在这里插入图片描述](../../../../../_assets/608598c5489137267e1ff986.webp)**解析栈帧：**
 
 1.  局部变量表：是用来存储我们临时8个基本数据类型、对象引用地址、returnAddress类型。（returnAddress中保存的是return后要执行的字节码的指令地址。）
 2.  操作数栈：操作数栈就是用来操作的，例如代码中有个 i = 6*6，他在一开始的时候就会进行操作，读取我们的代码，进行计算后再放入局部变量表中去
@@ -266,7 +266,7 @@
 
 *   标记-清除算法的执行的过程如下图所示
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fce4d05e44~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/4f6a1273989ae7342ffbf157.webp)
 #### 复制算法
 
 *   为了解决标记-清除算法的效率不高的问题，产生了复制算法。它把内存空间划为两个相等的区域，每次只使用其中一个区域。垃圾收集时，遍历当前使用的区域，把存活对象复制到另外一个区域中，最后将当前使用的区域的可回收的对象进行回收。
@@ -277,7 +277,7 @@
 
 *   复制算法的执行过程如下图所示
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fcd22194ad~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/f7911038871c15288632cb1e.webp)
 #### 标记-整理算法
 
 *   在新生代中可以使用复制算法，但是在老年代就不能选择复制算法了，因为老年代的对象存活率会较高，这样会有较多的复制操作，导致效率变低。标记-清除算法可以应用在老年代中，但是它效率不高，在内存回收后容易产生大量内存碎片。因此就出现了一种标记-整理算法（Mark-Compact）算法，与标记-整理算法不同的是，在标记可回收的对象后将所有存活的对象压缩到内存的一端，使他们紧凑的排列在一起，然后对端边界以外的内存进行回收。回收后，已用和未用的内存都各自一边。
@@ -288,12 +288,12 @@
 
 *   标记-整理算法的执行过程如下图所示
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fce7bb60b1~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/c607cb97a383616ad762899b.webp)
 #### 分代收集算法
 
 *   当前商业虚拟机都采用 `分代收集`的垃圾收集算法。分代收集算法，顾名思义是根据对象的`存活周期`将内存划分为几块。一般包括`年轻代`、`老年代`和 `永久代`，如图所示：`（后面有重点讲解）`
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fcf6f94e92~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/107848e5487919cfd175d1bf.webp)
 ### JVM中的永久代中会发生垃圾回收吗
 
 *   垃圾回收不会发生在永久代，如果永久代满了或者是超过了临界值，会触发完全垃圾回收(Full GC)。如果你仔细查看垃圾收集器的输出信息，就会发现永久代也是被回收的。这就是为什么正确的永久代大小对避免Full GC是非常重要的原因。请参考下Java8：从永久代到元数据区
@@ -303,7 +303,7 @@
 
 ### 讲一下新生代、老年代、永久代的区别
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fd069db773~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/107848e5487919cfd175d1bf.webp)
 
 *   在 Java 中，堆被划分成两个不同的区域：新生代 ( Young )、老年代 ( Old )。而新生代 ( Young ) 又被划分为三个区域：Eden、From Survivor、To Survivor。这样划分的目的是为了使 JVM 能够更好的管理堆内存中的对象，包括内存的分配以及回收。
 
@@ -371,7 +371,7 @@
 
 *   如果说垃圾收集算法是内存回收的方法论，那么垃圾收集器就是内存回收的具体实现。下图展示了7种作用于不同分代的收集器，其中用于回收新生代的收集器包括Serial、PraNew、Parallel Scavenge，回收老年代的收集器包括Serial Old、Parallel Old、CMS，还有用于回收整个Java堆的G1收集器。不同收集器之间的连线表示它们可以搭配使用。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fd022875b5~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/548c0ec8d4222b7fd4a569e3.webp)
 
 > | 垃圾回收器 | 工作区域 | 回收算法 | 工作线程 | 用户线程并行 | 描述 |
 > | --- | --- | --- | --- | --- | --- |
@@ -457,7 +457,7 @@ G1
 
 *   程序主动使用某个类时，如果该类还未被加载到内存中，则JVM会通过加载、连接、初始化3个步骤来对该类进行初始化。如果没有意外，JVM将会连续完成3个步骤，所以有时也把这个3个步骤统称为类加载或类初始化。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fd24770998~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/96cc56000d7c0c7c2fe74c8f.webp)
 ##### 1、加载
 
 *   加载指的是将类的class文件读入到内存，并将这些静态数据转换成方法区中的运行时数据结构，并在堆中生成一个代表这个类的java.lang.Class对象，作为方法区类数据的访问入口，这个过程需要类加载器参与。
@@ -502,7 +502,7 @@ G1
 
 ### 什么是类加载器，类加载器有哪些?
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fd30195e5b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/c071741c0ad1cc20772dbdf2.webp)
 
 *   实现通过类的权限定名获取该类的二进制字节流的代码块叫做类加载器。
 
@@ -526,7 +526,7 @@ G1
 
 *   在介绍双亲委派模型之前先说下类加载器。对于任意一个类，都需要由加载它的类加载器和这个类本身一同确立在 JVM 中的唯一性，每一个类加载器，都有一个独立的类名称空间。类加载器就是根据指定全限定名称将 class 文件加载到 JVM 内存，然后再转化为 class 对象。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fd30195e5b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/c071741c0ad1cc20772dbdf2.webp)
 
 *   类加载器分类：
 
@@ -555,9 +555,9 @@ G1
 
 *   JDK 自带了很多监控工具，都位于 JDK 的 bin 目录下，其中最常用的是 jconsole 和 jvisualvm 这两款视图监控工具。
 
-    *   jconsole：用于对 JVM 中的内存、线程和类等进行监控； ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fd4667d98b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    *   jconsole：用于对 JVM 中的内存、线程和类等进行监控； ![在这里插入图片描述](../../../../../_assets/346c2fd0cc657a35c874e094.webp)
 
-    *   jvisualvm：JDK 自带的全能分析工具，可以分析：内存快照、线程快照、程序死锁、监控内存的变化、gc 变化等。 ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171729fd4d2a3018~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    *   jvisualvm：JDK 自带的全能分析工具，可以分析：内存快照、线程快照、程序死锁、监控内存的变化、gc 变化等。 ![在这里插入图片描述](../../../../../_assets/8b10c3da1b7aa0ad8eddc096.webp)
 
 ### 常用的 JVM 调优的参数都有哪些？
 

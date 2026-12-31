@@ -94,5 +94,5 @@
 下一篇我们深入分析。
 
 
- [1]: http://www.hollischuang.com/wp-content/uploads/2020/04/15865905252659.jpg
- [2]: http://www.hollischuang.com/wp-content/uploads/2020/04/pass-by-reference-vs-pass-by-value-animation.gif
+ [1]: ../../../../../_assets/e9cf0bcd15388d4687c2d0c1.webp
+ [2]: ../../../../../_assets/2dae74d031158bd353e8cef3.gif

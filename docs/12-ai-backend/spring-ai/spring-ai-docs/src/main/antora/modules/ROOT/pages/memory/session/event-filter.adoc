@@ -65,7 +65,7 @@ An empty set means every type.
 
 The criteria apply first, the view before them, and the window last, to the events that matched.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-event-filter-activity.svg[How a read is answered, width=600, align="center"]
+image::../../../../../../../../../../../_assets/df9a9e3ec5a583177bdad0c7.svg[How a read is answered, width=600, align="center"]
 
 [[session-event-filter-turns]]
 == Windows keep turns whole

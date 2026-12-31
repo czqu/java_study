@@ -18,7 +18,7 @@ head:
 
 举个例子：新娘找来了自己的姨妈来代替自己处理新郎的提问，新娘收到的提问都是经过姨妈处理过滤之后的。姨妈在这里就可以看作是代理你的代理对象，代理的行为（方法）是接收和回复新郎的提问。
 
-![Understanding the Proxy Design Pattern | by Mithun Sasidharan | Medium](https://oss.javaguide.cn/2020-8/1*DjWCgTFm-xqbhbNQVsaWQw.png)
+![Understanding the Proxy Design Pattern | by Mithun Sasidharan | Medium](../../../../../_assets/e0d73675e3a6c68a268f7b35.webp)
 
 <p style="text-align:right;font-size:13px;color:gray">https://medium.com/@mithunsasidharan/understanding-the-proxy-design-pattern-5e63fe38052a</p>
 
@@ -397,7 +397,7 @@ after method send
 
 以 Spring AOP 为例，先看代理类和目标类型的关系，再看一次调用如何经过拦截器。
 
-![以 Spring AOP 为例，JDK 代理实现接口，CGLIB 代理继承目标类，调用都可经过拦截器](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/proxy-types-and-invocation.svg)
+![以 Spring AOP 为例，JDK 代理实现接口，CGLIB 代理继承目标类，调用都可经过拦截器](../../../../../_assets/e9c4cdcf73530d07a790c55a.svg)
 
 ## 4. 静态代理和动态代理的对比
 

@@ -33,7 +33,7 @@ description: This tutorial explains how to manage your single or multiple API co
 
 如今，[API](https://en.wikipedia.org/wiki/API) 使得多个系统、内部服务以及第三方应用能够轻松且安全地互联。API 消费者（API consumers）对于 API 提供方来说是最重要的利益相关者之一，因为他们与 API 及开发者门户的交互最为频繁。本文将介绍如何使用开源 API 管理解决方案 [Apache APISIX](https://apisix.apache.org/) 来管理单个或多个 API 消费者。
 
-![Manage API Consumers](https://static.apiseven.com/2022/11/29/6385b565b4c11.png)
+![Manage API Consumers](../../../../../../_assets/fc308c44ec28f3d27cb2184a.png)
 
 ## API 消费者（API Consumers）
 

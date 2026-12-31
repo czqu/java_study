@@ -25,7 +25,7 @@ URI 条件为 `startWith /mcp` 时，服务路径为 `/mcp`。构造服务路径
 | SSE | `GET /mcp/sse` | 向 `endpoint` 事件中的地址发送 POST，例如 `/mcp/message?sessionId=...` | 保持 GET 连接，在事件流中读取结果。 |
 | Streamable HTTP | 向 `/mcp/streamablehttp` 发送 `initialize` POST 请求 | 携带 `Mcp-Session-Id` 向同一地址发送 POST | 每个请求独立返回 JSON。通知成功时返回空的 202 响应。GET 返回 405。 |
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/mcpServer/selector_new.png" alt="MCP 选择器的路径匹配条件" width="80%" />
+<img src="../../../../../../../../_assets/caab9b65a21c5be0d8e0c4af.webp" alt="MCP 选择器的路径匹配条件" width="80%" />
 
 ## 配置工具
 
@@ -33,7 +33,7 @@ URI 条件为 `startWith /mcp` 时，服务路径为 `/mcp`。构造服务路径
 
 填写工具名、描述和参数类型。在规则的 `requestConfig` 编辑器中，每个工具填写一个 JSON 对象。序列化后的规则 `handle` 将 `requestConfig` 存为 JSON 字符串。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/mcpServer/tool_config.png" alt="工具描述和参数类型" width="80%" />
+<img src="../../../../../../../../_assets/b069642095590c87911a12e9.webp" alt="工具描述和参数类型" width="80%" />
 
 ### 上游请求
 
@@ -48,7 +48,7 @@ URI 条件为 `startWith /mcp` 时，服务路径为 `/mcp`。构造服务路径
 | `requestTemplate.timeout` | 仅供日志记录。回调等待代理结果的上限为 60 秒。 |
 | `responseTemplate` | 可选。SSE 使用 `body`，Streamable HTTP 使用 `content`。省略时返回捕获的文本。 |
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/mcpServer/request_config.png" alt="工具的上游请求配置" width="80%" />
+<img src="../../../../../../../../_assets/68c451c04a5c852b328bb3e2.webp" alt="工具的上游请求配置" width="80%" />
 
 ## 请求示例 {#request-examples}
 
@@ -164,4 +164,4 @@ call_tool 14 upload '{"note":"sample","tag":["red","blue"],"file":{"filename":"h
 
 在 ShenYu Admin 的“基础配置 → 插件管理”中停用 `mcpServer`。
 
-![停用 mcpServer 插件](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/mcpServer/disable.png)
+![停用 mcpServer 插件](../../../../../../../../_assets/64f6f190b224e6783eccc095.webp)

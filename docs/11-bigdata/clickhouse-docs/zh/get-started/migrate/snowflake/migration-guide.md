@@ -16,7 +16,7 @@ doc_type: 'guide'
   <Step title="从 Snowflake 导出数据" id="1-exporting-data-from-snowflake">
     <div className="ch-image-md">
       <Frame>
-        ![从 Snowflake 迁移到 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/migrate_snowflake_clickhouse.webp)
+        ![从 Snowflake 迁移到 ClickHouse](../../../../../../_assets/6059139911ee63b798bcb623.webp)
       </Frame>
     </div>
 

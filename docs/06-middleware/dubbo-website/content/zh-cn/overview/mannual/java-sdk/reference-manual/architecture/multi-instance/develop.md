@@ -11,7 +11,7 @@ weight: 3
 ### 层次模型
 
 从只有ApplicationModel，新增 ScopeModel/FrameworkModel/ModuleModel 表达多实例的层次模型。
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/2391732/1630663265196-0c9e3746-3f62-406b-93d6-7d971ee3e96a.png#clientId=u53624b84-1e3c-4&from=paste&height=302&id=udc7e6f69&originHeight=604&originWidth=1378&originalType=binary&ratio=1&size=132247&status=done&style=none&taskId=u06713196-e7be-483c-8762-6bbc756f336&width=689)
+![image.png](../../../../../../../../../../_assets/21ad3cb3dd49dc2fd37a9064.webp)
 每个ScopeModel实例都会创建并绑定属于自己的重要成员：
 
 - ExtensionDirector
@@ -23,7 +23,7 @@ ScopeModel 作为最基础的模型，可以在SPI/Bean/URL 等持有和传递�
 ### SPI扩展
 #### ExtensionScope
 SPI 注解添加scope属性，标记其所属的作用域。
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/2391732/1630664482020-9d35e6de-17f7-4334-8506-3af362c03de0.png#clientId=u53624b84-1e3c-4&from=paste&height=249&id=u6c288d3d&originHeight=498&originWidth=930&originalType=binary&ratio=1&size=197493&status=done&style=none&taskId=u56167d63-ab53-4cdb-bb10-723d0c97663&width=465)
+![image.png](../../../../../../../../../../_assets/0633db6861a4cb4336a3f75b.webp)
 ExtensionScope 与层次模型对应关系：
 
 - FRAMEWORK
@@ -35,7 +35,7 @@ ExtensionScope 与层次模型对应关系：
 新增ExtensionDirector用于实现多层级的spi管理及依赖注入。
 
 ExtensionDirector spi extension 创建流程如下：
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/2391732/1630664388603-d12d4002-65ea-43b9-b5c9-c0d7204b22b1.png#clientId=u53624b84-1e3c-4&from=paste&height=303&id=uf804edd7&originHeight=606&originWidth=616&originalType=binary&ratio=1&size=71595&status=done&style=none&taskId=u4944881d-0195-4a23-bdfe-346819db997&width=308)
+![image.png](../../../../../../../../../../_assets/085aceb1ec1db80c82ceccb6.webp)
 
 - 每个SPI 只能在匹配的Scope的ExtensionDirector上创建，目的是实现层级之间共享实例和正确注入依赖对象。即APPLICATION scope的SPI必定在ApplicationModel绑定的ExtensionDirector上创建，FRAMEWORK scope的SPI必定在FrameworkModel绑定的ExtensionDirector上创建。
 - 可见性与scope作用范围相关，这里的可见性是是否能直接注入依赖。即FRAMEWORK scope的SPI可以在FRAMEWORK/APPLICATION/MODULE 都可见，而 APPLICATION scope的SPI只能在APPLICATION/MODULE 可见。
@@ -43,7 +43,7 @@ ExtensionDirector spi extension 创建流程如下：
 
 Scope 作用范围如下图：
 上层对象可以注入本层及下层的SPI/Bean对象，下层对象不能注入上层的SPI/Bean对象。
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/2391732/1630665762212-fcc5e99d-2966-46cd-84ae-9257c4a216c9.png#clientId=u53624b84-1e3c-4&from=paste&height=188&id=u6c2bf0b8&originHeight=376&originWidth=1290&originalType=binary&ratio=1&size=68138&status=done&style=none&taskId=ub349222b-17af-4734-b744-dfd2f297930&width=645)
+![image.png](../../../../../../../../../../_assets/9171ddd2b25e1142f86a63b0.webp)
 ### Bean托管
 新增ScopeBeanFactory用于内部Bean托管，支持在多个不同模块中共享一个实例对象。
 ScopeBeanFactory 也支持scope，注入规则与ExtensionDirector相同。

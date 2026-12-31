@@ -13,7 +13,7 @@ description: Websocket快速开始
 
 - 启动成功后，需要在页面的基础配置`->`插件管理中，把`Websocket` 插件设置为开启。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/enable_websocket_zh.png" width="60%" height="50%" />
+<img src="../../../../../../../_assets/798fbcd3ef0c2b39a00e9518.webp" width="60%" height="50%" />
 
 2. 部署 `shenyu-bootstrap` 服务
 
@@ -52,11 +52,11 @@ description: Websocket快速开始
 
 1. `shenyu-examples-websocket`项目成功启动之后会自动把加 `@ShenyuSpringWebSocketClient` 注解的接口方法注册到网关，并添加选择器和规则，可以通过访问 `shenyu-admin` 页面 -> 插件列表 -> Proxy -> Websocket 看到 `shenyu-examples-websocket` 服务注册的信息，如果没有，可以参考[Websocket插件](../plugin-center/proxy/websocket-plugin.md)手动添加配置。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/auto_register_zh.png" width="60%" height="50%" />
+<img src="../../../../../../../_assets/194b07356dfc8601b3ea4ef5.webp" width="60%" height="50%" />
 
 2. 下面使用测试代码(见附件)模拟 `Websocket` 协议的请求方式来请求你的`Websocket`服务。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/test_result_en.png" width="60%" height="50%" />
+<img src="../../../../../../../_assets/c305e302378aa6fc500b8cab.webp" width="60%" height="50%" />
 
 ## 附件
 

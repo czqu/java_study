@@ -34,7 +34,7 @@ In plain words
 
 Sequence diagram
 
-![Factory Kit sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/factory-kit/etc/factory-kit-sequence-diagram.png)
+![Factory Kit sequence diagram](../../../_assets/c5bd09d6f2802ffe2db52b36.webp)
 
 ## Programmatic Example of Factory Kit Pattern in Java
 

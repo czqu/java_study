@@ -39,7 +39,7 @@ Wikipedia says
 
 Class diagram
 
-![Data Access Object Factory class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/dao-factory/etc/dao-factory.png "Data Access Object Factory class diagram")
+![Data Access Object Factory class diagram](../../../_assets/a222b7561a8bb4ce5d455232.webp "Data Access Object Factory class diagram")
 
 ## Programmatic Example of Data Access Object Factory in Java
 

@@ -1,13 +1,13 @@
 [简体中文](./README.md) | [繁體中文](./README_zh_TW.md) | [English](./README_en.md) | [日本語](./README_ja.md) | [한국어](./README_ko.md) | Русский
 
 <p align="center">
-	<img alt="logo" src="https://sa-token.com/logo.png" width="150" height="150">
+	<img alt="logo" src="../../_assets/bf21213e15674e1c3407b7f3.png" width="150" height="150">
 </p>
 <h1 align="center" style="margin: 30px 0 30px; font-weight: bold;">Sa-Token v1.46.0</h1>
 <h4 align="center">✨ Бесплатная универсальная платформа аутентификации Java-разрешений с открытым исходным кодом, делающая аутентификацию простой и элегантной! </h4>
 <p align="center">
-	<a href="https://gitee.com/dromara/sa-token/stargazers"><img src="https://gitee.com/dromara/sa-token/badge/star.svg?theme=gvp"></a>
-	<a href="https://gitee.com/dromara/sa-token/members"><img src="https://gitee.com/dromara/sa-token/badge/fork.svg?theme=gvp"></a>
+	<a href="https://gitee.com/dromara/sa-token/stargazers"><img src="../../_assets/f7a06c518b4cdad7eeb01881.svg"></a>
+	<a href="https://gitee.com/dromara/sa-token/members"><img src="../../_assets/d5c1a8be97a85c1be4aade2b.svg"></a>
 	<a href="https://atomgit.com/dromara/sa-token/stargazers"><img src="https://atomgit.com/dromara/Sa-Token/star/badge.svg"></a>
 	<a href="https://github.com/dromara/sa-token/stargazers"><img src="https://img.shields.io/github/stars/dromara/sa-token?style=flat-square&logo=GitHub"></a>
 	<a href="https://github.com/dromara/sa-token/network/members"><img src="https://img.shields.io/github/forks/dromara/sa-token?style=flat-square&logo=GitHub"></a>
@@ -40,7 +40,7 @@ Sa-Token — это облегченная платформа аутентифи
 
 Вы всё ещё пишете эти функции вручную? **Stop, пусть поможет Sa-Token!**
 
-![sa-token-jss](https://sa-token.com/big-file/index/intro/sa-token-jss--tran.png)
+![sa-token-jss](../../_assets/9a841581a1b776dabcb9eca6.webp)
 
 Чтобы использовать Sa-Token в проекте SpringBoot, вам нужно всего лишь ввести зависимости в pom.xml:
 
@@ -165,7 +165,7 @@ registry.addInterceptor(new SaInterceptor(handler -> {
 
 Единый вход Sa-Token разделен на три режима, которые могут удовлетворить требования аутентификации единого входа в `同域、跨域、共享Redis、跨Redis、前后端一体、前后端分离、纯 js、vue2、vue3、java 项目、非 java 项目` и других архитектурах:
 
-![sa-token-jss](https://sa-token.com/big-file/doc/sso/sa-token-sso--white.png)
+![sa-token-jss](../../_assets/00e2d6881f92ea3ac3f0e9e5.webp)
 
 
 | Системная архитектура | Модели принятия | Введение | Ссылки на документацию |
@@ -245,17 +245,17 @@ Sa-Token использует протокол с открытым исходн�
 
 <table align="center">
  <tr>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/gvp.jpg" title="GVP - Gitee 最有价值开源项目" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/g-star.jpg" title="GitCode G-Star 优质开源项目" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/osc-2021.jpg" title="OSCHINA 2021 人气指数 TOP 30 开源项目" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/osc-2022--chang.jpg" title="OSCHINA 2022 年度最火热中国开源项目社区" /></td>
+    <td align="center" width="330"><img src="../../_assets/562c43f07904d7ed402294c0.webp" title="GVP - Gitee 最有价值开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/c27afa440a526b6027be0f47.webp" title="GitCode G-Star 优质开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/322c32afa01e4620e8dbdc28.webp" title="OSCHINA 2021 人气指数 TOP 30 开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/784d58189874c6bb506792df.webp" title="OSCHINA 2022 年度最火热中国开源项目社区" /></td>
     <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/kexin.jpg" title="可信开源社区共同体预备成员" /></td>
  </tr>
  <tr>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/gitee-star-5000.jpg" title="Gitee 5000 star 专属奖杯" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/gitee-2025--chang.jpg" title="Gitee 2025年度开源项目 Web应用开发 Top 2" /></td>
+    <td align="center" width="330"><img src="../../_assets/b134238ad07e3460393ddb51.webp" title="Gitee 5000 star 专属奖杯" /></td>
+    <td align="center" width="330"><img src="../../_assets/c566165c7f3604c309955f08.webp" title="Gitee 2025年度开源项目 Web应用开发 Top 2" /></td>
     <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/dromara.jpg" title="Dromara 组织顶尖项目（之一）" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/kaifangyuanzi2--chang.jpg" title="开放原子基金会2023快速成长开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/a219c21eb0e1968308702ea5.webp" title="开放原子基金会2023快速成长开源项目" /></td>
     <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/dromara-2024-tzds.jpg" title="Dromara 荣获《2024中国互联网发展创新与投资大赛（开源）》二等奖" /></td>
  </tr>
 </table>
@@ -314,7 +314,7 @@ Sa-Token использует протокол с открытым исходн�
 
 Адрес загрузки: [https://sa-token.com/doc.html#/more/download-demos](https://sa-token.com/doc.html#/more/download-demos)
 
-<img class="s-w" src="https://sa-token.com/big-file/contact/show/sa-token-demos-pre-liubai.png" />
+<img class="s-w" src="../../_assets/016d07c206f21d8e07be172c.webp" />
 
 
 
@@ -334,7 +334,7 @@ PS: Отсканируйте QR-код, чтобы добавить WeChat (пр
 
 <br>
 
-<img class="s-w" src="https://sa-token.com/big-file/contact/show/wx-group-show3--liubai.png" style="max-width: 50%;" alt="微信群" />
+<img class="s-w" src="../../_assets/7f6d03d57d3fe0af58bdf890.webp" style="max-width: 50%;" alt="微信群" />
 
 
 Преимущества присоединения к групповому чату:

@@ -21,7 +21,7 @@ weight: 9
 
 本任务我们将以 User 服务作为示例，将商城中 Frontend 应用对用户详情方法的调用 `UserService#getInfo` 全部导流到一台固定实例上去。
 
-![host1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/host/host1.png)
+![host1.png](../../../../../../../../../_assets/28e33f07b9a7977d54111d54.webp)
 
 ### 将用户详情服务调用导流到一台固定机器
 
@@ -39,9 +39,9 @@ $ kubectl get pods -n dubbo-demo
 2. 在左侧导航栏选择【流量管控】>【条件路由】；
 3. 点击「新增条件路由规则」，选择服务粒度并输入 `org.apache.dubbo.samples.UserService`，在表单中配置请求匹配与路由分发条件后保存（详见 [条件路由](/zh-cn/overview/mannual/admin/tutorial/condition-rule/)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 指定机器导流基础信息截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/condition-rule/host-routing-meta.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 指定机器导流基础信息截图" src="../../../../../../../../../_assets/1acb92b27577b92817462b8e.webp"/>
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 指定机器导流路由规则截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/condition-rule/host-routing.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 指定机器导流路由规则截图" src="../../../../../../../../../_assets/0ff681edc2d8eaa8688cff32.webp"/>
 
 打开机器日志，刷新页面多触发机器用户详情服务调用，可以看到只有规则中指定的实例中在持续刷新以下日志：
 ```text

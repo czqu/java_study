@@ -11,7 +11,7 @@ tag:
 给定一种语言，请定义其语法的表示形式，以及使用该表示形式来解释该语言中的句子的解释器。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/interpreter/etc/interpreter_1.png "Interpreter")
+![alt text](../../../../../_assets/0995cd2a1436bd7c26622fcb.webp "Interpreter")
 
 ## 适用性
 有一种要解释的语言时，请使用解释器模式，并且可以将语言中的语句表示为抽象语法树。解释器模式在以下情况下效果最佳

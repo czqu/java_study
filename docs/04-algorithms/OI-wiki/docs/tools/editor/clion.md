@@ -2,7 +2,7 @@
 
 CLion 是一款由 JetBrains 公司开发的功能丰富且强大的跨平台 C/C++ 集成开发环境（IDE）．
 
-![Clion](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/clion.png)
+![Clion](../../../../../_assets/0e7f8bc8ea52bd87d3077506.webp)
 
 ## 官方教程
 
@@ -60,7 +60,7 @@ sudo dnf install clang clang++ llvm lldb # you can also choose to use clang tool
 
 新安装的 CLion 会自动检测系统中的 C/C++ 开发工具链，如果已安装的工具链无法自动检测到，可在 `Settings` 中找到 `Build, Execution, Deployment`>`Toolchains` 进行手动配置．
 
-![Config Toolchains](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/clion-toolchain.png)
+![Config Toolchains](../../../../../_assets/be9dbbf47ff5e319c6e1d757.webp)
 
 ### 编译、运行和调试
 
@@ -72,7 +72,7 @@ sudo dnf install clang clang++ llvm lldb # you can also choose to use clang tool
 2.  打开项目，此时的项目目录下应当存在一个 `cmake-build-debug` 目录、一个 `CMakeLists.txt` 文件和一个 `main.cpp` 文件．因为不需要用 CMake 管理项目，我们可以删去 `CMakeLists.txt` 文件和 `cmake-build-debug` 目录及其内所有文件．
 3.  点击打开 `main.cpp` 文件，并在编辑区右键单击，可以看到 `Run 'main.cpp'` 选项．选择此选项后，CLion 可以自动创建一个运行配置并运行程序．
 
-![C++ Single File Execution](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/clion-single-file-execution.png)
+![C++ Single File Execution](../../../../../_assets/9596937e1c71b3710d50d27e.webp)
 
 如需调试程序，可以在编辑区打好断点，在编辑区右键单击，选择 `Debug 'main.cpp'` 选项．
 
@@ -82,7 +82,7 @@ sudo dnf install clang clang++ llvm lldb # you can also choose to use clang tool
 
 CLion 也可使用 [CMake](https://cmake.org/) 作为构建工具，关于 CMake 的设置可以在 `Build, Execution, Deployment -> Toolchains -> CMake` 中修改．
 
-![CMake Settings](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/clion-cmake.png)
+![CMake Settings](../../../../../_assets/cf0d692d790ef26ae3c0ad0e.webp)
 
 #### 编译选项
 
@@ -107,7 +107,7 @@ CLion 为付费产品，但是可以通过教育邮箱或开源项目申请特�
 
 进入官网的 [Free Educational Licenses 页面](https://www.jetbrains.com/community/education/#students), 点击 `Apply` 按钮，填写相关信息即可申请．
 
-![Educational Licenses](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/clion-edu.png)
+![Educational Licenses](../../../../../_assets/6a20c804a2d0338b291eb30b.webp)
 
 注意：在注册时于邮箱选项请填如 @edu.cn 后缀的教育邮箱，特殊许可证需要邮箱验证后方可拿到．
 
@@ -117,4 +117,4 @@ CLion 为付费产品，但是可以通过教育邮箱或开源项目申请特�
 
 如果您是某个开源项目的核心开发者或维护者之一，您可以尝试申请开源开发许可证 (Open Source Development License). 申请流程与教育许可证类似，但需要填写开源项目的仓库地址．
 
-![Open Source Development License](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/clion-oss.png)
+![Open Source Development License](../../../../../_assets/f6ae9356fed08737d5ab8b2b.webp)

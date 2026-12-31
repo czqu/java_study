@@ -64,7 +64,7 @@ Automated Testing :: Automated testing includes unit, integration, and functiona
 
 The testing pyramid introduced by Mike Cohen in his book link:https://www.mountaingoatsoftware.com/books/succeeding-with-agile-software-development-using-scrum[Succeeding with Agile: Software Development Using Scrum] describes three types of automated tests:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/testing-pyramid.png[]
+image::../../../../../_assets/d6a6c76bd4b9e97f17663260.webp[]
 
 1. *Unit Testing:* Verifies the smallest units of code, typically methods, in isolation. It uses Stubs or Mocks to isolate code from external dependencies.
 2. *Integration Testing:* Validates that multiple units or components work together, often with external systems like file I/O or HTTP.

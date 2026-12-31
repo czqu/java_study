@@ -234,7 +234,7 @@ doc_type: 'guide'
 
     <div className="ch-image-lg">
       <Frame>
-        ![ClickHouse 智能体聊天界面，展示为德国构建蜂窝基站密度网格所执行的步骤](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/get-started/sample-datasets/clickhouse-agents-cell-towers.webp)
+        ![ClickHouse 智能体聊天界面，展示为德国构建蜂窝基站密度网格所执行的步骤](../../../../../_assets/0b940bf09a4f76df70dcf5c9.webp)
       </Frame>
     </div>
 
@@ -247,7 +247,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![德国蜂窝基站密度热力图，采用 0.1 度网格和对数色标](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/get-started/sample-datasets/clickhouse-agents-cell-towers-visualization.webp)
+        ![德国蜂窝基站密度热力图，采用 0.1 度网格和对数色标](../../../../../_assets/d347c176d7de0a5276d0e81f.webp)
       </Frame>
     </div>
   </Step>

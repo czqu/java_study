@@ -478,11 +478,11 @@ Hello World!
 
 5. 我们可以在 web 浏览器中输入 `http://127.0.0.1:8090` 来访问探针采集到的数据。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-19-How-to-use-the-java-agent-injector/dashboard.png)
+![](../../../../../_assets/93848c6313daac296a224219.webp)
 
 6. 所有服务的拓扑图如下所示。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-19-How-to-use-the-java-agent-injector/topology.png)
+![](../../../../../_assets/3bb9c3d952f6e4fef10bbc71.webp)
 
 7. 查看 `gateway-service` 网关服务的 trace 信息。
 

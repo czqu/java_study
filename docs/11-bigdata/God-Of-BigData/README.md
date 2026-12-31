@@ -38,13 +38,13 @@
 
 <table>
     <tr>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/hadoop.jpg"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/hive.jpg"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/spark.jpg"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/flink.png"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/hbase.png"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/kafka.png"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/zookeeper.jpg"></th>
+      <th><img width="50px" src="../../_assets/06abfe55d499c9cbab42f492.jpg"></th>
+      <th><img width="50px" src="../../_assets/61d61af59e8dc1fe6f738fd3.jpg"></th>
+      <th><img width="50px" src="../../_assets/9a75f23873c90a2b3950d7c3.jpg"></th>
+      <th><img width="50px" src="../../_assets/56e431c255f604c744c17330.png"></th>
+      <th><img width="50px" src="../../_assets/e147a0adab8723a5a047557c.webp"></th>
+      <th><img width="50px" src="../../_assets/db506b5ccc4f3d9f2397d9bb.webp"></th>
+      <th><img width="50px" src="../../_assets/a638ee8759401864062533f3.webp"></th>
     </tr>
     <tr>
       <td align="center"><a href="#一hadoop">Hadoop</a></td>
@@ -65,10 +65,10 @@
 
 <table>
     <tr>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/flink.png"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/spark.jpg"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/kafka.png"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/olap.jpg"></th>
+      <th><img width="50px" src="../../_assets/56e431c255f604c744c17330.png"></th>
+      <th><img width="50px" src="../../_assets/9a75f23873c90a2b3950d7c3.jpg"></th>
+      <th><img width="50px" src="../../_assets/db506b5ccc4f3d9f2397d9bb.webp"></th>
+      <th><img width="50px" src="../../_assets/30de7d8b50af65b0487dfa79.webp"></th>
     </tr>
     <tr>
       <td align="center"><a href="#Flink实战合集">Flink实战进阶</a></td>
@@ -84,8 +84,8 @@
 
 <table>
     <tr>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/olap.jpg"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/olap.jpg"></th>
+      <th><img width="50px" src="../../_assets/30de7d8b50af65b0487dfa79.webp"></th>
+      <th><img width="50px" src="../../_assets/30de7d8b50af65b0487dfa79.webp"></th>
     </tr>
     <tr>
       <td align="center"><a href="#面试系列合集">面试系列合集</a></td>
@@ -99,9 +99,9 @@
 
 <table>
     <tr>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/bg.jpg"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/bg.jpg"></th>
-      <th><img width="50px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/pictures/bg.jpg"></th>
+      <th><img width="50px" src="../../_assets/b0ce19b307c1b15de7bfca42.webp"></th>
+      <th><img width="50px" src="../../_assets/b0ce19b307c1b15de7bfca42.webp"></th>
+      <th><img width="50px" src="../../_assets/b0ce19b307c1b15de7bfca42.webp"></th>
     </tr>
     <tr>
       <td align="center"><a href="#2020精品文章合集">2020精品文章合集</a></td>
@@ -987,23 +987,23 @@
 
 关注公众号：每天定时推送Hadoop/Spark/Flink等最新的**大数据领域最新动态和精品技术文章**!
 
-<div align="center"> <img width="350px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/qrcodes/wechat01.png"/> </div>
+<div align="center"> <img width="350px" src="../../_assets/5287574bc04f22d784b5b0dd.webp"/> </div>
 
 **扫我加我好友,打造高质量、高知识密度朋友圈!**
 
-<div align="center"> <img width="350px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/qrcodes/%E4%B8%AA%E4%BA%BA%E5%BE%AE%E4%BF%A1.jpg"/> </div>
+<div align="center"> <img width="350px" src="../../_assets/16aa1e7d8e154de7bff9eeb3.webp"/> </div>
 
 ## 扫我加群
 
 备注**来自GitHub加群**，小助手会拉你进大数据讨论组，一起学习交流，期待你的到来~
 
-<div align="center"> <img width="350px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/qrcodes/%E4%B8%AA%E4%BA%BA%E5%BE%AE%E4%BF%A1.jpg"/> </div>
+<div align="center"> <img width="350px" src="../../_assets/16aa1e7d8e154de7bff9eeb3.webp"/> </div>
 
 ## 如果对你有用，欢迎请我喝杯咖啡
 
 备注Github，感谢您～
 
-<div align="center"> <img width="350px" src="https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/qrcodes/wechat02.jpeg"/> </div>
+<div align="center"> <img width="350px" src="../../_assets/e3d0ee14f47dece1f07fc9e8.webp"/> </div>
 
 ## 言而总之
 

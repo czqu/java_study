@@ -2,7 +2,7 @@
 # 从源码分析如何优雅的使用 Kafka 生产者
 
 
-![](https://i.loli.net/2019/06/26/5d13945f3952999092.jpg)
+![](../../../../_assets/43f053f25809c874551dea23.webp)
 
 # 前言
 
@@ -23,7 +23,7 @@
 
 首先创建一个 `org.apache.kafka.clients.producer.Producer` 的 bean。
 
-![](https://i.loli.net/2019/06/26/5d13945fedfe948763.jpg)
+![](../../../../_assets/462f288cfb6c3714bb2fa282.webp)
 
 主要关注 `bootstrap.servers`，它是必填参数。指的是 Kafka 集群中的 broker 地址，例如 `127.0.0.1:9094`。
 
@@ -31,7 +31,7 @@
 
 接着注入这个 bean 即可调用它的发送函数发送消息。
 
-![](https://i.loli.net/2019/06/26/5d1394607779261290.jpg)
+![](../../../../_assets/6f55fb86bf1c081d3889f1ba.webp)
 
 这里我给某一个 Topic 发送了 10W 条数据，运行程序消息正常发送。
 
@@ -43,11 +43,11 @@
 
 其实 `Producer` 的 `API` 已经帮我们考虑到了，发送之后只需要调用它的 `get()` 方法即可同步获取发送结果。
 
-![](https://i.loli.net/2019/06/26/5d139460ec48465745.jpg)
+![](../../../../_assets/18236add129d5585f34cae24.webp)
 
 发送结果：
 
-![](https://i.loli.net/2019/06/26/5d1394624bd1b33069.jpg)
+![](../../../../_assets/3c136269998b60337aef5e14.webp)
 
 这样的发送效率其实是比较低下的，因为每次都需要同步等待消息发送的结果。 
 
@@ -65,11 +65,11 @@ Future<RecordMetadata> send(ProducerRecord<K, V> producer, Callback callback);
 
 `Callback` 是一个回调接口，在消息发送完成之后可以回调我们自定义的实现。
 
-![](https://i.loli.net/2019/06/26/5d139467efab428313.jpg)
+![](../../../../_assets/1cba7a826845c35a425bc154.webp)
 
 执行之后的结果：
 
-![](https://i.loli.net/2019/06/26/5d139468a896053832.jpg)
+![](../../../../_assets/893ee2d4b995a0381a7ae740.webp)
 
 同样的也能获取结果，同时发现回调的线程并不是上文同步时的`主线程`，这样也能证明是异步回调的。
 
@@ -82,7 +82,7 @@ Future<RecordMetadata> send(ProducerRecord<K, V> producer, Callback callback);
 
 所以正确的写法应当是：
 
-![](https://i.loli.net/2019/06/26/5d13946a0678117891.jpg)
+![](../../../../_assets/a76e4b107519f7e624d5e5f3.webp)
 
 > 至于为什么会只有参数一个有值，在下文的源码分析中会一一解释。
 
@@ -97,7 +97,7 @@ Future<RecordMetadata> send(ProducerRecord<K, V> producer, Callback callback);
 
 为了直观的了解发送的流程，简单的画了几个在发送过程中关键的步骤。
 
-![](https://i.loli.net/2019/06/26/5d13946b61a1015175.jpg)
+![](../../../../_assets/3b32f2f576550aad04d59c8b.webp)
 
 从上至下依次是：
 
@@ -114,13 +114,13 @@ Future<RecordMetadata> send(ProducerRecord<K, V> producer, Callback callback);
 ### 初始化
 
 
-![](https://i.loli.net/2019/06/26/5d13946bef0f188816.jpg)
+![](../../../../_assets/c06c0a865717494a30d6154c.webp)
 
 调用该构造方法进行初始化时，不止是简单的将基本参数写入 `KafkaProducer`。比较麻烦的是初始化 `Sender` 线程进行缓冲区消费。
 
 初始化 IO 线程处：
 
-![kafka-product.md---006tNbRwly1fw3jh4xtt2j31fo02pgms.jpg](https://i.loli.net/2019/06/26/5d1395b88cb5d97051.jpg)
+![kafka-product.md---006tNbRwly1fw3jh4xtt2j31fo02pgms.jpg](../../../../_assets/a458cd434df90c3f84a48a4d.webp)
 
 
 可以看到 Sender 线程有需要成员变量，比如：
@@ -135,11 +135,11 @@ acks,retries,requestTimeout
 
 在调用 `send()` 函数后其实第一步就是序列化，毕竟我们的消息需要通过网络才能发送到 Kafka。
 
-![](https://i.loli.net/2019/06/26/5d139473088b949912.jpg)
+![](../../../../_assets/2d0921d38740d8f44361295f.webp)
 
 其中的 `valueSerializer.serialize(record.topic(), record.value());` 是一个接口，我们需要在初始化时候指定序列化实现类。
 
-![](https://i.loli.net/2019/06/26/5d139473ac2a494720.jpg)
+![](../../../../_assets/7463750b3adaf63033db8530.webp)
 
 我们也可以自己实现序列化，只需要实现 `org.apache.kafka.common.serialization.Serializer` 接口即可。
 
@@ -157,23 +157,23 @@ acks,retries,requestTimeout
 
 可以在构建 `ProducerRecord` 为每条消息指定分区。
 
-![](https://i.loli.net/2019/06/26/5d139474258e055711.jpg)
+![](../../../../_assets/f101e122e4ebaae612f1634e.webp)
 
 这样在路由时会判断是否有指定，有就直接使用该分区。
 
-![](https://i.loli.net/2019/06/26/5d13947490e3c51457.jpg)
+![](../../../../_assets/80b0ab330d78eb416729f60e.webp)
 
 这种一般在特殊场景下会使用。
 
 #### 自定义路由策略
 
-![](https://i.loli.net/2019/06/26/5d13947582be674626.jpg)
+![](../../../../_assets/298395aa76b9d64248dc8d1c.webp)
 
 如果没有指定分区，则会调用 `partitioner.partition` 接口执行自定义分区策略。
 
 而我们也只需要自定义一个类实现 `org.apache.kafka.clients.producer.Partitioner` 接口，同时在创建 `KafkaProducer` 实例时配置 `partitioner.class` 参数。
 
-![](https://i.loli.net/2019/06/26/5d13947a8e98b39707.jpg)
+![](../../../../_assets/bab5eef30d39e46288b84bdd.webp)
 
 通常需要自定义分区一般是在想尽量的保证消息的顺序性。
 
@@ -187,7 +187,7 @@ acks,retries,requestTimeout
 
 来看看它的实现：
 
-![](https://i.loli.net/2019/06/26/5d13947b2fbb155310.jpg)
+![](../../../../_assets/51707aef7a4862c79e72e575.webp)
 
 简单的来说分为以下几步：
 
@@ -201,26 +201,26 @@ acks,retries,requestTimeout
 
 在 `send()` 方法拿到分区后会调用一个 `append()` 函数：
 
-![](https://i.loli.net/2019/06/26/5d13947c189cf45913.jpg)
+![](../../../../_assets/9480a9329d297ae761175d61.webp)
 
 该函数中会调用一个 `getOrCreateDeque()` 写入到一个内部缓存中 `batches`。
 
-![](https://i.loli.net/2019/06/26/5d13947c8cf8b64631.jpg)
+![](../../../../_assets/cc1514ad86bec1a20b4eaff6.webp)
 
 
 ### 消费缓存
 
 在最开始初始化的 IO 线程其实是一个守护线程，它会一直消费这些数据。
 
-![](https://i.loli.net/2019/06/26/5d13947e0f60822234.jpg)
+![](../../../../_assets/cf70ffaa885cf4d7c476d645.webp)
 
 通过图中的几个函数会获取到之前写入的数据。这块内容可以不必深究，但其中有个 `completeBatch` 方法却非常关键。
 
-![](https://i.loli.net/2019/06/26/5d139483ba47613836.jpg)
+![](../../../../_assets/eb050e2b988393e0db561ac9.webp)
 
 调用该方法时候肯定已经是消息发送完毕了，所以会调用 `batch.done()` 来完成之前我们在 `send()` 方法中定义的回调接口。
 
-![](https://i.loli.net/2019/06/26/5d13948a61cbc31617.jpg)
+![](../../../../_assets/5597aaf41fd5473aeda627d6.webp)
 
  > 从这里也可以看出为什么之前说发送完成后元数据和异常信息只会出现一个。
 
@@ -232,7 +232,7 @@ acks,retries,requestTimeout
 
 `acks` 是一个影响消息吞吐量的一个关键参数。
 
-![](https://i.loli.net/2019/06/26/5d13948ae180b18955.jpg)
+![](../../../../_assets/1dd3730ada6e98e3c09c660b.webp)
 
 主要有 `[all、-1, 0, 1]` 这几个选项，默认为 1。
 
@@ -265,9 +265,9 @@ producer 不会等待副本的任何响应，这样最容易丢失消息但同�
 
 但也不能极端，调太大会浪费内存。小了也发挥不了作用，也是一个典型的时间和空间的权衡。
 
-![](https://i.loli.net/2019/06/26/5d13948bbdf5832883.jpg)
+![](../../../../_assets/3e5ad5417b70b4fb79821b8b.webp)
 
-![](https://i.loli.net/2019/06/26/5d13948d0d86f22526.jpg)
+![](../../../../_assets/1fbff1f510188e1827850a36.webp)
 
 上图是几个使用的体现。
 
@@ -300,7 +300,7 @@ producer 不会等待副本的任何响应，这样最容易丢失消息但同�
 最后则是 `Producer` 的关闭，Producer 在使用过程中消耗了不少资源（线程、内存、网络等）因此需要显式的关闭从而回收这些资源。
 
 
-![](https://i.loli.net/2019/06/26/5d13948e08f3a58866.jpg)
+![](../../../../_assets/2397836abdbc1f821abe30ad.webp)
 
 默认的 `close()` 方法和带有超时时间的方法都是在一定的时间后强制关闭。
 
@@ -321,4 +321,4 @@ producer 不会等待副本的任何响应，这样最容易丢失消息但同�
 
 **欢迎关注公众号一起交流：**
 
-<img src="https://i.loli.net/2019/06/26/5d13948f1407378164.jpg" width="300"/> 
+<img src="../../../../_assets/f1bd498b9c602336b77d1099.webp" width="300"/> 

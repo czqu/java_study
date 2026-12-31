@@ -8,7 +8,7 @@ Kubernetes 从 1.5 开始，通过 `kops` 或者 `kube-up.sh` 部署的集群会
 
 如下图所示
 
-![ha](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/ha%20%285%29.png)
+![ha](../../../_assets/a4d7e30f35f4304e05b239e8.webp)
 
 注意：以下步骤假设每台机器上 Kubelet 和 Docker 已配置并处于正常运行状态。
 

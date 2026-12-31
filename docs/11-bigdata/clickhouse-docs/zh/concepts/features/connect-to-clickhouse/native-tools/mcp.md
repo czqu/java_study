@@ -23,7 +23,7 @@ MCP 采用客户端-服务器架构：
 
 <div className="ch-image-lg">
   <Frame>
-    ![MCP 客户端-服务器架构](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/mcp_overview.webp)
+    ![MCP 客户端-服务器架构](../../../../../../../_assets/a567aa57d28b3a8b8741e36f.webp)
   </Frame>
 </div>
 

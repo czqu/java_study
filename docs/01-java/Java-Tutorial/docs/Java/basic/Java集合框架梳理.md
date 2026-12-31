@@ -62,7 +62,7 @@ tags:
 ![](https://java-tutorial.oss-cn-shanghai.aliyuncs.com/20230403214433.png)
 java中集合大家族的成员实在是太丰富了，有常用的ArrayList、HashMap、HashSet，也有不常用的Stack、Queue，有线程安全的Vector、HashTable，也有线程不安全的LinkedList、TreeMap等等！
 
-![](https://images0.cnblogs.com/blog/381060/201312/28124707-3a873160808e457686d67c118af6fa70.png)
+![](../../../../../_assets/b5ceb3a14cacecb8169b9d9c.webp)
 
 上面的图展示了整个集合大家族的成员以及他们之间的关系。下面就上面的各个接口、基类做一些简单的介绍(主要介绍各个集合的特点。区别)。
 

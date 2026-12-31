@@ -21,7 +21,7 @@ This page lists the known books about Apache ActiveMQ. If you happen to know a b
 
 [ActiveMQ in Action](https://www.manning.com/books/activemq-in-action) by [Bruce Snyder](http://bruceblog.org/), [Dejan Bosanac](http://www.nighttale.net/) and [Rob Davies](http://rajdavies.blogspot.com/). Published by [Manning](http://www.manning.com).
 
-[![](http://www.manning.com/snyder/snyder_cover150.jpg)](https://www.manning.com/books/activemq-in-action)
+[![](../../../../../../_assets/d299c4f93128decb7fe1efa7.jpg)](https://www.manning.com/books/activemq-in-action)
 
 Apache ActiveMQ in Action is a thorough, practical guide to implementing message-oriented systems in Java using ActiveMQ. The book lays out the core of ActiveMQ in clear language, starting with the anatomy of a JMS message and moving quickly through connectors, message persistence, authentication and authorization. With the basics well in hand, you move into interesting examples of ActiveMQ at work, following a running Stock Portfolio application. You'll integrate ActiveMQ with containers like Geronimo and JBoss and learn to tie into popular Java-based technologies like Spring Framework.
 
@@ -31,7 +31,7 @@ Along the way, you'll pick up best practices forged out of the deep experience t
 
 [Instant Apache ActiveMQ Messaging Application Development](https://subscription.packtpub.com/book/application-development/9781782169413) by [Timothy Bish](http://timbish.blogspot.com/). Published by [Packt Publishing](http://www.packtpub.com/).
 
-[![](https://static.packt-cdn.com/products/9781782169413/cover/smaller)](https://subscription.packtpub.com/book/application-development/9781782169413)
+[![](../../../../../../_assets/93a834a882f65a7d8a2aa718.webp)](https://subscription.packtpub.com/book/application-development/9781782169413)
 
 Instant ActiveMQ Application Development How-to is for the developers who are new to Java Message Service application development or new to JMS development using ActiveMQ. Readers will come away ready to solve complicated messaging related problems using the JMS API and ActiveMQ.
 

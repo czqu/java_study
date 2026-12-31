@@ -5,7 +5,7 @@
 - <u>小顶堆（min heap）</u>：任意节点的值 $\leq$ 其子节点的值。
 - <u>大顶堆（max heap）</u>：任意节点的值 $\geq$ 其子节点的值。
 
-![小顶堆与大顶堆](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/min_heap_and_max_heap.svg)
+![小顶堆与大顶堆](../../../../_assets/c11c162413e4aba947f08343.svg)
 
 堆作为完全二叉树的一个特例，具有以下特性。
 
@@ -55,7 +55,7 @@ heap_operations
 
 如下图所示，给定索引 $i$ ，其左子节点的索引为 $2i + 1$ ，右子节点的索引为 $2i + 2$ ，父节点的索引为 $(i - 1) / 2$（向下整除）。当索引越界时，表示空节点或节点不存在。
 
-![堆的表示与存储](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/representation_of_heap.svg)
+![堆的表示与存储](../../../../_assets/b44e968b512c7d124fc8d19f.svg)
 
 我们可以将索引映射公式封装成函数，方便后续使用：
 
@@ -78,31 +78,31 @@ heap_operations
 考虑从入堆节点开始，**从底至顶执行堆化**。如下图所示，我们比较插入节点与其父节点的值，如果插入节点更大，则将它们交换。然后继续执行此操作，从底至顶修复堆中的各个节点，直至越过根节点或遇到无须交换的节点时结束。
 
 === "<1>"
-    ![元素入堆步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step1.svg)
+    ![元素入堆步骤](../../../../_assets/090fa395cb379dc3cba21762.svg)
 
 === "<2>"
-    ![heap_push_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step2.svg)
+    ![heap_push_step2](../../../../_assets/57e074a10aaa1ba4632ab036.svg)
 
 === "<3>"
-    ![heap_push_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step3.svg)
+    ![heap_push_step3](../../../../_assets/4f0cd92b396c5abed8b035c9.svg)
 
 === "<4>"
-    ![heap_push_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step4.svg)
+    ![heap_push_step4](../../../../_assets/c2208bf50e6158f4e7dab826.svg)
 
 === "<5>"
-    ![heap_push_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step5.svg)
+    ![heap_push_step5](../../../../_assets/f27a092bd4309e9ee701b07c.svg)
 
 === "<6>"
-    ![heap_push_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step6.svg)
+    ![heap_push_step6](../../../../_assets/97bc13cc69dd019fd32c5bad.svg)
 
 === "<7>"
-    ![heap_push_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step7.svg)
+    ![heap_push_step7](../../../../_assets/cd18bf64543343a0b1e0655d.svg)
 
 === "<8>"
-    ![heap_push_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step8.svg)
+    ![heap_push_step8](../../../../_assets/d51f0a047ae3792e9cc4dfd1.svg)
 
 === "<9>"
-    ![heap_push_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_push_step9.svg)
+    ![heap_push_step9](../../../../_assets/a023ed86b94a9164bc94e5a1.svg)
 
 设节点总数为 $n$ ，则树的高度为 $O(\log n)$ 。由此可知，堆化操作的循环轮数最多为 $O(\log n)$ ，**元素入堆操作的时间复杂度为 $O(\log n)$** 。代码如下所示：
 
@@ -121,34 +121,34 @@ heap_operations
 如下图所示，**“从顶至底堆化”的操作方向与“从底至顶堆化”相反**，我们将根节点的值与其两个子节点的值进行比较，将最大的子节点与根节点交换。然后循环执行此操作，直到越过叶节点或遇到无须交换的节点时结束。
 
 === "<1>"
-    ![堆顶元素出堆步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step1.svg)
+    ![堆顶元素出堆步骤](../../../../_assets/c4e6ae8e3bd7b4c001616dbe.svg)
 
 === "<2>"
-    ![heap_pop_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step2.svg)
+    ![heap_pop_step2](../../../../_assets/92465383543fbd7fec1268db.svg)
 
 === "<3>"
-    ![heap_pop_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step3.svg)
+    ![heap_pop_step3](../../../../_assets/b2a51ddd026becbb21e4e6d4.svg)
 
 === "<4>"
-    ![heap_pop_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step4.svg)
+    ![heap_pop_step4](../../../../_assets/1375c1f13ec590699542caaf.svg)
 
 === "<5>"
-    ![heap_pop_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step5.svg)
+    ![heap_pop_step5](../../../../_assets/309f0c9289e5b4f5afe672b3.svg)
 
 === "<6>"
-    ![heap_pop_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step6.svg)
+    ![heap_pop_step6](../../../../_assets/90c8322d6ef795f466f5bdd7.svg)
 
 === "<7>"
-    ![heap_pop_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step7.svg)
+    ![heap_pop_step7](../../../../_assets/2e09d130c10a8a7847419476.svg)
 
 === "<8>"
-    ![heap_pop_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step8.svg)
+    ![heap_pop_step8](../../../../_assets/6e8028e793214754680be909.svg)
 
 === "<9>"
-    ![heap_pop_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step9.svg)
+    ![heap_pop_step9](../../../../_assets/90d079c1b9fbf722183f5c73.svg)
 
 === "<10>"
-    ![heap_pop_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/heap.assets/heap_pop_step10.svg)
+    ![heap_pop_step10](../../../../_assets/3440b72947385ed2ecf45b8b.svg)
 
 与元素入堆操作相似，堆顶元素出堆操作的时间复杂度也为 $O(\log n)$ 。代码如下所示：
 

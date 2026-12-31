@@ -10,4 +10,4 @@ weight = 11
 
 Apache ShardingSphere 5.x 版本开始致力于可插拔架构，项目的功能组件能够灵活的以可插拔的方式进行扩展。 目前，数据分片、读写分离、数据库高可用、数据加密、影子库压测等功能，以及对 MySQL、PostgreSQL、SQLServer、Oracle 等 SQL 与协议的支持，均通过插件的方式织入项目。 Apache ShardingSphere 目前已提供数十个  [SPI（Service Provider Interface）](https://docs.oracle.com/javase/tutorial/sound/SPI-intro.html) 作为系统的扩展点，而且仍在不断增加中。
 
-![ShardingSphere Architecture](https://shardingsphere.apache.org/document/current/img/pluggable_platform.png)
+![ShardingSphere Architecture](../../../../../../../_assets/6942abb61c767198d7747533.webp)

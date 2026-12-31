@@ -17,7 +17,7 @@ Hello，各位小伙伴。
 先按主题快速浏览 100 题；第二遍只看自己回答不准的题目；第三遍可以尝试把答案改成自己项目的内容。当面试官问到“你做过吗”时，可以优先讲真实做过的部分，没做过就说明调研过什么、准备怎样验证。
 :::
 
-![](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/interview-experience/interview-experience.png)
+![](../../../../../_assets/cf3656c1f4511acb280e4288.webp)
 
 ## 一、关于项目的介绍
 

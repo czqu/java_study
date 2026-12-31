@@ -12,7 +12,7 @@ working_in_progress: true
 
 下图是使用 Nacos、Zookeeper 作为注册中心的典型 Dubbo 微服务部署架构。
 
-<img src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/tutorial/kubernetes/kubernetes.png" style="max-width:650px;height:auto;" />
+<img src="../../../../../../../../../_assets/6cbd1a5d0965fe0691cf0d0f.webp" style="max-width:650px;height:auto;" />
 
 ## 安装 Nacos
 请参考以下文档了解如何在本地 `安装 Nacos`。

@@ -37,7 +37,7 @@ System.out.println(ctx.channel().id() + " " + Thread.currentThread().getName());
 
 这就是 Reactor 模型在 Netty 中的一种常见用法。**同一个 NioEventLoop 上，多条连接的 I/O 事件由同一个线程依次处理。** 如果在这个线程里同步查数据库，哪怕 B 的心跳包早就到了，也得等 A 的查询返回。
 
-![A 和 B 共用一个 EventLoop，把 A 的耗时查询交给业务线程后，EventLoop 就能继续处理 B 的心跳](https://oss.javaguide.cn/projects/shared/netty-eventloop-blocking.webp)
+![A 和 B 共用一个 EventLoop，把 A 的耗时查询交给业务线程后，EventLoop 就能继续处理 B 的心跳](../../../../../_assets/009eb0fd7fef99b193305893.webp)
 
 可以把查订单的任务交给专门的业务线程池，查完再写回结果。这里有个容易忽略的细节。把任务提交给线程池之后，如果马上在原线程里调用 `Future.get()` 等结果，B 还是得等。
 
@@ -49,7 +49,7 @@ System.out.println(ctx.channel().id() + " " + Thread.currentThread().getName());
 
 收发双方得先约定消息的边界。可以约定每条消息占多少字节，用换行符标记结尾，也可以在正文前面写上长度。
 
-![应用层可以用固定长度、分隔符或长度头来区分一条条消息](https://oss.javaguide.cn/github/javaguide/cs-basics/network/tcp-udp-byte-stream-tcp-message-boundary-solutions.png)
+![应用层可以用固定长度、分隔符或长度头来区分一条条消息](../../../../../_assets/30243e57cc74baf6ca001a85.png)
 
 这里用图里最右边的办法。每条消息前加 4 个字节，按大端序记录正文的字节数。假设服务端分两次读到了下面这些数据。
 
@@ -80,6 +80,6 @@ new LengthFieldBasedFrameDecoder(65536, 0, 4, 0, 4);
 
 想看请求 ID 在客户端怎么用，可以接着读[手写 RPC 框架](../../zhuanlan/handwritten-rpc-framework.md)。如果你正在准备面试，我在[《Java 面试指北》](../../zhuanlan/java-mian-shi-zhi-bei.md)的 Netty 专题里还整理了 I/O 模型、零拷贝、心跳机制等常见问题。比如讲心跳时，可以再回头看看开头的例子。服务端一直没处理心跳，客户端怎么区分是网络断了，还是对方一时忙不过来？
 
-![Netty 面试题预览](https://oss.javaguide.cn/javamianshizhibei/netty-questisons.png)
+![Netty 面试题预览](../../../../../_assets/241b2f294050b1d5d4ad1f14.webp)
 
 <!-- @include: @original-column.snippet.md -->

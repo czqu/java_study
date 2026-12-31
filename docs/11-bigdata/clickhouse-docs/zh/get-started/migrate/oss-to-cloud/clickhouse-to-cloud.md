@@ -13,7 +13,7 @@ import CompatibilityNote from '/snippets/zh/compatibility.mdx';
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/self-managed-01.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/53866a0126d9b8862ad4928c.webp)
   </Frame>
 </div>
 
@@ -24,7 +24,7 @@ import CompatibilityNote from '/snippets/zh/compatibility.mdx';
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/self-managed-02.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/57cb1a1945e9c385baabce0c.webp)
   </Frame>
 </div>
 
@@ -100,7 +100,7 @@ CREATE TABLE db.table ...
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/self-managed-03.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/ccc9f869ea682cecfaeef97b.webp)
   </Frame>
 </div>
 
@@ -117,7 +117,7 @@ remoteSecure('source-hostname', db, table, 'exporter', 'password-here')
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/self-managed-04.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/69ae75c35a11729e823fae1d.webp)
   </Frame>
 </div>
 
@@ -139,7 +139,7 @@ remoteSecure('HOSTNAME.clickhouse.cloud:9440', 'db.table',
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/self-managed-05.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/fae9303b4191afaebf3891e1.webp)
   </Frame>
 </div>
 
@@ -152,7 +152,7 @@ remoteSecure('HOSTNAME.clickhouse.cloud:9440', 'db.table',
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/self-managed-06.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/3ec6c5eb0f7a92cb9e88f5a8.webp)
   </Frame>
 </div>
 

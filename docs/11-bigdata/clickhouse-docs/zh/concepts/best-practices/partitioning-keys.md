@@ -34,7 +34,7 @@ PARTITION BY toStartOfMonth(date)
 
 <div className="ch-image-lg">
   <Frame>
-    ![分区](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/partitions.webp)
+    ![分区](../../../../../_assets/09eed174a4729dad4b269d25.webp)
   </Frame>
 </div>
 
@@ -46,7 +46,7 @@ PARTITION BY toStartOfMonth(date)
 
 <div className="ch-image-md">
   <Frame>
-    ![分区](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/merges_with_partitions.webp)
+    ![分区](../../../../../_assets/89f6b6e2445001aa54414e36.webp)
   </Frame>
 </div>
 

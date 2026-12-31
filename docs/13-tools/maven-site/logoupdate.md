@@ -31,7 +31,7 @@ This page lists all affected logos, which need recreated by a professional.
 | 2.2    |  SVG   | <div style = "background:grey">![maven-logo-black-on-white.purevec.svg](https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/markdown/images/maven-logo-black-on-white.purevec.svg)</div> | `https://github.com/apache/maven-site/blob/master/content/resources/images/maven-logo-black-on-white.purevec.svg` |
 | 3.1    |  PNG   | <div style = "background:grey">![maven-logo-white-on-black.png](https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/markdown/images/maven-logo-white-on-black.png)</div> |     `https://github.com/apache/maven-site/blob/master/content/resources/images/maven-logo-white-on-black.png`     |
 | 3.2    |  SVG   | <div style = "background:grey">![maven-logo-white-on-black.purevec.svg](https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/markdown/images/maven-logo-white-on-black.purevec.svg)</div> | `https://github.com/apache/maven-site/blob/master/content/resources/images/maven-logo-white-on-black.purevec.svg` |
-| 4      |  PNG   | <div style = "background:grey">![maven-feather.png](https://maven.apache.org/images/logos/maven-feather.png)</div> |    `https://github.com/apache/maven-fluido-skin/blob/master/src/main/resources/images/logos/maven-feather.png`    |
+| 4      |  PNG   | <div style = "background:grey">![maven-feather.png](../../_assets/1864b96567cd9dff43b9f5c2.png)</div> |    `https://github.com/apache/maven-fluido-skin/blob/master/src/main/resources/images/logos/maven-feather.png`    |
 
 *Note*: For 1 and 4 no SVG is available.
 

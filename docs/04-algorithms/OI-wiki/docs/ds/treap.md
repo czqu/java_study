@@ -21,7 +21,7 @@ Treap 的结点除了需要维护的 **权值**（$\textit{val}$）之外，还�
 
 下图就是一个 Treap 的例子（这里使用的是小根堆，即根节点的优先级最小）．
 
-![一个 Treap 的例子](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/treap-treap-example.svg)
+![一个 Treap 的例子](../../../../_assets/6d9930d2fe1bce6ef4dca98f.svg)
 
 那我们为什么需要大费周章地去让这个数据结构符合树和堆的性质，并且随机给出堆的值呢？
 
@@ -39,7 +39,7 @@ Treap 的结点除了需要维护的 **权值**（$\textit{val}$）之外，还�
 
 那么这棵树将会退化成链，即变得非常「瘦长」（每次插入的节点都比前面的大，所以都被安排到右子节点了）：
 
-![退化成链的例子](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/treap-search-tree-chain.svg)
+![退化成链的例子](../../../../_assets/1300661e59ca7db43b857f63.svg)
 
 不难看出，查询的复杂度也从 $O(\log n)$ 变成了 $O(n)$.
 
@@ -154,7 +154,7 @@ $$
 
 左旋和右旋操作是相互的，如下图．
 
-![旋转操作](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/treap-rotate.svg)
+![旋转操作](../../../../_assets/82880ad004d3fb147731085c.svg)
 
 ```cpp
 --8<-- "docs/ds/code/treap/treap_1.cpp:example179"
@@ -251,7 +251,7 @@ $$
 
 下图展示了 $\textit{cur}$ 的值小于等于 $\textit{key}$ 时按值分裂的情况．[^ref1]
 
-![按值分裂](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/treap-none-rot-split-by-val.svg)
+![按值分裂](../../../../_assets/76b9b3867d5a5f26686f74cc.svg)
 
 ```cpp
 --8<-- "docs/ds/code/treap/treap_2.cpp:example186"
@@ -426,7 +426,7 @@ $$
 
 下图是一个 treap 根据递增顺序插入 $1 \sim 5$ 号节点时，插入 $5$ 号节点时的变化，可以用这张图更好地理解按照增序插入的过程．
 
-![插入结点](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/treap-none-rot-seg-build.svg)
+![插入结点](../../../../_assets/6962df53855688cc82661e41.svg)
 
 #### 区间翻转
 
@@ -434,7 +434,7 @@ $$
 
 翻转的具体操作是把区间内的子树的每一个左，右子节点交换位置．如下图就展示了翻转上图中 treap 的 $[3, 4]$ 和 $[3, 5]$ 区间后的 treap．
 
-![区间翻转](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/treap-none-rot-seg-flip-ex.svg)
+![区间翻转](../../../../_assets/930bf608eb9fcae511a8e603.svg)
 
 注意如果按照这个方法翻转，那么每次翻转 $[l, r]$ 区间时，就需要交换 $r - l$ 个节点的位置，这样频繁的操作显然不能满足 $10^5$ 的数据范围，其 $O(n \times \log_2 n)$ 的单次翻转复杂度甚至不如暴力（因为我们除了需要花线性时间交换节点外，还需要在树中花费 $O(\log_2 n)$ 的时间找到需要交换的节点）．
 

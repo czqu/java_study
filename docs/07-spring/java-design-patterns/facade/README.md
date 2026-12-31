@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Facade sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/facade/etc/facade-sequence-diagram.png)
+![Facade sequence diagram](../../../_assets/c5518e83bdc59faecba3a471.webp)
 
 ## Programmatic Example of Facade Pattern in Java
 

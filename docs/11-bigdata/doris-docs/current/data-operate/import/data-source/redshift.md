@@ -135,9 +135,9 @@ PARTITION BY (order_date) INCLUDE
 
 导出后，S3 会按分区生成子目录，每个目录对应一个分区的数据：
 
-![redshift_out](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/data-operate/redshift_out.png)
+![redshift_out](../../../../../../_assets/af2063a27a625eb2517c2220.webp)
 
-![redshift_out2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/data-operate/redshift_out2.png)
+![redshift_out2](../../../../../../_assets/b8a32732c1945dad15a4ceb8.webp)
 
 ### 3. 将数据导入到 Doris
 

@@ -11,7 +11,7 @@ tags:
   - "UPI"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0400-upi-2.png)
+![](../../../../_assets/588853b06e09657ba8c591dc.webp)
 
 The Unified Payments Interface (UPI) for real-time transactions in India is a good case study for other nations in the payment space.
 

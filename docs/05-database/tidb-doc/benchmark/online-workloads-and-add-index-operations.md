@@ -112,7 +112,7 @@ sysbench $testname \
 | 32    | 54 |   229.2 |           4583 |
 | 48    | 57 |   230.1 |           4601 |
 
-![add-index-load-1-b32](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b32.png)
+![add-index-load-1-b32](../../../_assets/0e39b7aa6f532c4f9bb703a1.webp)
 
 #### `tidb_ddl_reorg_batch_size = 64`
 
@@ -126,7 +126,7 @@ sysbench $testname \
 | 32    | 42 |   185.2 |           3715 |
 | 48    | 45 |   189.2 |           3794 |
 
-![add-index-load-1-b64](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b64.png)
+![add-index-load-1-b64](../../../_assets/53f7c32970318b28d96c35ad.webp)
 
 #### `tidb_ddl_reorg_batch_size = 128`
 
@@ -140,7 +140,7 @@ sysbench $testname \
 | 32    | 35 |   130.8 |           2629 |
 | 48    | 35 |   120.5 |           2425 |
 
-![add-index-load-1-b128](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b128.png)
+![add-index-load-1-b128](../../../_assets/d22bd45fe4eedc5138208f85.webp)
 
 #### `tidb_ddl_reorg_batch_size = 256`
 
@@ -154,7 +154,7 @@ sysbench $testname \
 | 32    | 36 |   113.5 |           2268 |
 | 48    | 33 |   86.2 |           1715 |
 
-![add-index-load-1-b256](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b256.png)
+![add-index-load-1-b256](../../../_assets/70b598770b167223ae05677f.webp)
 
 #### `tidb_ddl_reorg_batch_size = 512`
 
@@ -168,7 +168,7 @@ sysbench $testname \
 | 32    | 33 |   72.5 |           1503 |
 | 48    | 33 |   54.2 |           1318 |
 
-![add-index-load-1-b512](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b512.png)
+![add-index-load-1-b512](../../../_assets/5eee293a631187c18ed62bf3.webp)
 
 #### `tidb_ddl_reorg_batch_size = 1024`
 
@@ -182,7 +182,7 @@ sysbench $testname \
 | 32    | 42 |   93.2 |           1835 |
 | 48    | 51 |   115.7 |           2261 |
 
-![add-index-load-1-b1024](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b1024.png)
+![add-index-load-1-b1024](../../../_assets/e35252979dceb7e58561e88d.webp)
 
 #### `tidb_ddl_reorg_batch_size = 2048`
 
@@ -196,7 +196,7 @@ sysbench $testname \
 | 32    | 1130 |   26.69 |           547 |
 | 48    | 893 |   27.5 |           552 |
 
-![add-index-load-1-b2048](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b2048.png)
+![add-index-load-1-b2048](../../../_assets/b97317ff0c74f33c0492df77.webp)
 
 #### `tidb_ddl_reorg_batch_size = 4096`
 
@@ -210,7 +210,7 @@ sysbench $testname \
 | 32    | 942 |   114 |           2267 |
 | 48    | 187 |   54.2 |           1416 |
 
-![add-index-load-1-b4096](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-1-b4096.png)
+![add-index-load-1-b4096](../../../_assets/5f41737cd0aad96a08ebcd6b.webp)
 
 ### 测试结论
 
@@ -247,7 +247,7 @@ sysbench $testname \
 | 32    | 46 |   533.4 |           8103 |
 | 48    | 46 |   532.2 |           8074 |
 
-![add-index-load-2-b32](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-2-b32.png)
+![add-index-load-2-b32](../../../_assets/f86c1e13aedce59e14a96b0c.webp)
 
 #### `tidb_ddl_reorg_batch_size = 1024`
 
@@ -261,7 +261,7 @@ sysbench $testname \
 | 32    | 31 |   467.5 |           7516 |
 | 48    | 30 |   562.1 |           7442 |
 
-![add-index-load-2-b1024](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-2-b1024.png)
+![add-index-load-2-b1024](../../../_assets/43f6cbc0e03f75e71fb3fb2d.webp)
 
 #### `tidb_ddl_reorg_batch_size = 4096`
 
@@ -275,7 +275,7 @@ sysbench $testname \
 | 32    | 30 |   441.9 |           7057 |
 | 48    | 30 |   440.1 |           7004 |
 
-![add-index-load-2-b4096](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-2-b4096.png)
+![add-index-load-2-b4096](../../../_assets/dababfd9849884b4b4bb158c.webp)
 
 ### 测试结论
 
@@ -309,7 +309,7 @@ sysbench $testname \
 | 32    | 42 |   343.1 |           6695 |
 | 48    | 42 |   333.4 |           6454 |
 
-![add-index-load-3-b32](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-3-b32.png)
+![add-index-load-3-b32](../../../_assets/e1ed75285f468dfd80b2e4df.webp)
 
 #### `tidb_ddl_reorg_batch_size = 1024`
 
@@ -323,7 +323,7 @@ sysbench $testname \
 | 32    | 32 |   300.6 |           6017 |
 | 48    | 31 |   279.5 |           5612 |
 
-![add-index-load-3-b1024](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-3-b1024.png)
+![add-index-load-3-b1024](../../../_assets/cce06bf915269cfba38e00aa.webp)
 
 #### `tidb_ddl_reorg_batch_size = 4096`
 
@@ -337,7 +337,7 @@ sysbench $testname \
 | 32    | 32 |   220.2 |           4924 |
 | 48    | 33 |   214.8 |           4544 |
 
-![add-index-load-3-b4096](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/add-index-load-3-b4096.png)
+![add-index-load-3-b4096](../../../_assets/80abde230454142907a75836.webp)
 
 ### 测试结论
 

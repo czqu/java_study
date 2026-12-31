@@ -18,7 +18,7 @@
 Knowing when and where a particular value is configured is difficult to track as a build grows in complexity.
 Gradle provides several ways to manage this using *lazy configuration*.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/writing-tasks-4.png[]
+image::../../../../../_assets/8358a691eee4ea6c65187c69.webp[]
 
 [[lazy_properties]]
 == Understanding Lazy properties

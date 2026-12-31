@@ -20,7 +20,7 @@
 
 在分析一段程序的空间复杂度时，**我们通常统计暂存数据、栈帧空间和输出数据三部分**，如下图所示。
 
-![算法使用的相关空间](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_computational_complexity/space_complexity.assets/space_types.svg)
+![算法使用的相关空间](../../../../_assets/314a753a3860db7f1b8bc110.svg)
 
 相关代码如下：
 
@@ -65,7 +65,7 @@ $$
 \end{aligned}
 $$
 
-![常见的空间复杂度类型](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_computational_complexity/space_complexity.assets/space_complexity_common_types.svg)
+![常见的空间复杂度类型](../../../../_assets/f5f4394c5dca9ac5b47898e1.svg)
 
 ### 常数阶 $O(1)$
 
@@ -91,7 +91,7 @@ $$
 [file]{space_complexity}-[class]{}-[func]{linear_recur}
 ```
 
-![递归函数产生的线性阶空间复杂度](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_computational_complexity/space_complexity.assets/space_complexity_recursive_linear.svg)
+![递归函数产生的线性阶空间复杂度](../../../../_assets/60e7a85d5367350da0c279e1.svg)
 
 ### 平方阶 $O(n^2)$
 
@@ -107,7 +107,7 @@ $$
 [file]{space_complexity}-[class]{}-[func]{quadratic_recur}
 ```
 
-![递归函数产生的平方阶空间复杂度](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_computational_complexity/space_complexity.assets/space_complexity_recursive_quadratic.svg)
+![递归函数产生的平方阶空间复杂度](../../../../_assets/b4aa2172950aeaf748ddc7f2.svg)
 
 ### 指数阶 $O(2^n)$
 
@@ -117,7 +117,7 @@ $$
 [file]{space_complexity}-[class]{}-[func]{build_tree}
 ```
 
-![满二叉树产生的指数阶空间复杂度](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_computational_complexity/space_complexity.assets/space_complexity_exponential.svg)
+![满二叉树产生的指数阶空间复杂度](../../../../_assets/05a8ccce629234f9e7e4a3f4.svg)
 
 ### 对数阶 $O(\log n)$
 

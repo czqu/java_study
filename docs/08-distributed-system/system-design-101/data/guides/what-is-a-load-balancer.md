@@ -11,7 +11,7 @@ tags:
   - Networking
 ---
 
-![](https://assets.bytebytego.com/diagrams/0261-what-is-a-load-balancer.png)
+![](../../../../_assets/c30423870935a8cfc639750d.webp)
 
 A load balancer is a device or software application that distributes network or application traffic across multiple servers.
 

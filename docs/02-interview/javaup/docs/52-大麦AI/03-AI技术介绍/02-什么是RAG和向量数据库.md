@@ -67,20 +67,20 @@ Query 向量: [0.12, -0.07, ...]
 
 在这种表示下，语义相近的内容会在向量空间中聚集（距离更近）。例如，“猫”“狗”等词的向量在空间中会聚在一起，因为它们都是“动物”相关词；而与车辆相关的词则聚成另一簇。
 
-![向量表示示意图 1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/1.png)
+![向量表示示意图 1](../../../../../_assets/38ec229d67c35b74f7c9a95f.webp)
 
 
 通过向量表示，模型可以量化语义相似度——两个内容的向量越接近，它们的含义就越相近。
 
-![向量表示示意图 2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/2.png)
+![向量表示示意图 2](../../../../../_assets/42468fdd7bb9d97f78dea266.webp)
 
-![向量表示示意图 3](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/3.jpg)
+![向量表示示意图 3](../../../../../_assets/c44e0c9e6b6be9038c44551c.webp)
 
-![向量表示示意图 4](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/4.jpg)
+![向量表示示意图 4](../../../../../_assets/674cae20d3d617ffa127b524.webp)
 
 
 #### 度量：常用余弦相似度（Cosine Similarity）、欧氏距离（Euclidean Distance）
-![度量：常用余弦相似度（Cosine Similarity）、欧氏距离（Euclidean Distance）示意图 5](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/5.jpg)
+![度量：常用余弦相似度（Cosine Similarity）、欧氏距离（Euclidean Distance）示意图 5](../../../../../_assets/c6bac89fe78e9d46d56b6934.webp)
 
 常用的向量模型包括 OpenAI 的文本嵌入模型、Sentence-BERT 及各种预训练语言模型的嵌入层等，它们能将句子或段落转换为数百至上千维的向量。向量模型使得复杂的语义信息能被机器理解和计算，为后续的相似度检索打下基础。
 
@@ -101,11 +101,11 @@ Query 向量: [0.12, -0.07, ...]
 ## RAG 工作流程示意图
 系统首先将原始文档或数据拆分并嵌入向量数据库，然后接收用户查询，将其转换为向量并检索相关文档片段，最后将检索到的信息与原始问题一同输入 LLM，生成最终回答。通过这种方式，生成模型不仅依赖自身“记忆”，还能实时参考外部知识，从而获得更准确、更可信的答案。
 
-![RAG 工作流程示意图 6](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/6.webp)
+![RAG 工作流程示意图 6](../../../../../_assets/fd6f91f2c32f911fc686f132.webp)
 
 _用户问题经过嵌入检索模块，从向量数据库中获取相关内容，然后与问题一同传递给生成模型（LLM），得到最终回答。图中展示了文档拆分、向量化、检索、重排序等步骤_
 
-![RAG 工作流程示意图 7](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BB%80%E4%B9%88%E6%98%AFRAG%E5%92%8C%E5%90%91%E9%87%8F%E6%95%B0%E6%8D%AE%E5%BA%93/7.png)
+![RAG 工作流程示意图 7](../../../../../_assets/7a6251f5bb457812dd8fa78b.webp)
 
 ## 代码示例
 下面用 Python 演示一个简单的 RAG 应用示例（采用 LangChain 库）。该示例首先将文本数据转换为向量并存入 FAISS 向量数据库，然后利用 `RetrievalQA` 组件执行检索问答。具体代码如下：

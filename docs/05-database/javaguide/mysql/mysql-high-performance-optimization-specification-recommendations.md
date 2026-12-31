@@ -223,7 +223,7 @@ InnoDB 是按照主键索引的顺序来组织表的。
 
 以 InnoDB 为例，`id` 是主键，`score` 是二级索引列。按分数查询时，能否直接从索引返回结果，取决于还要读取哪些列。
 
-![按 score 查询 id 可直接从二级索引返回，查询 name 则要用主键回表](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index/innodb-covering-index.svg)
+![按 score 查询 id 可直接从二级索引返回，查询 name 则要用主键回表](../../../_assets/bdc13de09c2dd5143cd19fe1.svg)
 
 ---
 

@@ -5,13 +5,13 @@ description: 用户角色管理
 ---
 
 本篇主要是讲述 `admin` 控制台通过用户关联的角色，角色赋予菜单和按钮等资源的权限来管理 `admin` 的操作权限。
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/roleManagement/role-profile.jpg" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/f9908c810b8b405cdcafc43a.webp" width="80%" height="50%" />
 
 ## 资源管理
 
 在菜单栏中 ”系统管理 >> 资源管理“ 中增加菜单和按钮。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/roleManagement/resource_dashboard.jpg" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/fe6d0f5aea930cd432c93e20.webp" width="80%" height="50%" />
 
 admin 用户显示了 shenyu 网关所有的菜单和按钮。如果需要自定义增加和删除，先增加菜单，在相应的菜单下，增加按钮。通过点击菜单中右侧的编辑小图标进行菜单的编辑
 
@@ -20,7 +20,7 @@ admin 用户显示了 shenyu 网关所有的菜单和按钮。如果需要自定
 
 通过菜单栏 ”系统管理 >> 角色管理“ 来关联角色和资源的权限。 默认会生成两个角色，一个超级管理员，一个普通用户。超级管理员为 admin 用户，不可更改，普通用户的角色可以更改其资源属性。 通过编辑相应的角色，赋予角色相应的菜单和按钮权限。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/roleManagement/role_management.jpg" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/b924e857f20d762e5a38a35b.webp" width="80%" height="50%" />
 
 
 ## 用户管理
@@ -32,16 +32,16 @@ admin 用户显示了 shenyu 网关所有的菜单和按钮。如果需要自定
 
 - 更改默认角色的权限
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/roleManagement/default-role-permission.jpg" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/f470907d6f858bb7375b4076.webp" width="80%" height="50%" />
 
 - 新增角色并赋予相应的资源权限
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/roleManagement/default2-role-permission.jpg" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/a1f85f7135743ab30b66961d.webp" width="80%" height="50%" />
 
 - 新建用户，并赋予相应的角色
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/roleManagement/add-new-user.jpg" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/5a3a3f97e5383748ef04179d.webp" width="80%" height="50%" />
 
 - 用户登录后查看自身的菜单和按钮权限
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/roleManagement/new-login.jpg" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/1bcf0f2a5d4e5550f08c294b.webp" width="80%" height="50%" />

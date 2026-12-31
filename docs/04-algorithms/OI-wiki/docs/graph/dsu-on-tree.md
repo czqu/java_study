@@ -29,7 +29,7 @@ author: abc1763613206, cesonic, Ir1d, MingqiHuang, xinchengo, xiaofu-15191, hsef
     
     $n\le 2\times 10^5$．
 
-![dsu-on-tree-1.png](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/dsu-on-tree-1.svg)
+![dsu-on-tree-1.png](../../../../_assets/6db9f42f6b35f938d8d961bf.svg)
 
 对于这种问题解决方式大多是运用大量的数据结构（树套树等），如果可以离线，是不是有更简单的方法？
 
@@ -51,7 +51,7 @@ author: abc1763613206, cesonic, Ir1d, MingqiHuang, xinchengo, xiaofu-15191, hsef
 2.  遍历它的重儿子，**保留它对 $cnt$ 数组的影响**；
 3.  再次遍历 $u$ 的轻儿子的子树结点，加入这些结点的贡献，以得到 $u$ 的答案．
 
-![dsu-on-tree-2.png](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/dsu-on-tree-2.svg)
+![dsu-on-tree-2.png](../../../../_assets/5f4dbeaee9ef338d4f0be292.svg)
 
 上图是一个例子．
 
@@ -73,7 +73,7 @@ author: abc1763613206, cesonic, Ir1d, MingqiHuang, xinchengo, xiaofu-15191, hsef
 
 又因为如果一个节点是其父亲的重儿子，则它的子树必定在它的兄弟之中最多，所以任意节点到根的路径上所有重边连接的父节点在计算答案时必定不会遍历到这个节点，所以遍历一个节点的次数等于它到根节点路径上的轻边数 $+1$（之所以要 $+1$ 是因为它本身要被遍历到），所以遍历一个节点的次数 $\le\log n+1$, 总时间复杂度则为 $O(n(\log n+1))=O(n\log n)$，输出答案花费 $O(m)$．
 
-![dsu-on-tree-3.png](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/dsu-on-tree-3.svg)
+![dsu-on-tree-3.png](../../../../_assets/53d3032e7691b0a8a5213653.svg)
 
 *图中标粗的即为重边，重边连向的子节点为重儿子*
 

@@ -66,7 +66,7 @@ $$
 
 前面干讲这么多的定义，不来点图怎么行．考虑排列 $P=\{9,1,10,3,2,5,7,6,8,4\}$. 它的本原段构成的析合树如下：
 
-![p1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/div-com-1.svg)
+![p1](../../../../_assets/9305307e96ce78f61daaa661.svg)
 
 在图中我们没有标明本原段．而图中 **每个结点都代表一个本原段**．我们只标明了每个本原段的值域．举个例子，结点 $[5,8]$ 代表的本原段就是 $(P,[6,9])=\{5,7,6,8\}$．于是这里就有一个问题：**什么是析点合点？**
 
@@ -161,7 +161,7 @@ $$
 
 讲这么多干巴巴的想必小伙伴也听得云里雾里的，那么我们就先上图吧．长图警告！
 
-![p2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/div-com-2.svg)
+![p2](../../../../_assets/3767000fcdd8726ccda1ba8c.svg)
 
 ### 实现
 

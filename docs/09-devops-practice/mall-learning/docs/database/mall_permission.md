@@ -21,15 +21,15 @@
 
 - 查看菜单列表，可以控制隐藏显示及删除；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_01.png)
+![](../../../../_assets/38780fd850a8d2c9090e6bd0.png)
 
 - 添加及编辑菜单，可以更改菜单的基本属性，不过只能添加前端项目`路由中定义`的菜单，并且`前端名称`要与前端项目中定义的`路由名称`一致；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_02.png)
+![](../../../../_assets/54aba6bdcb78b1c909ed9197.png)
 
 - 菜单排序，给菜单设置排序后，菜单将按照设置的排序降序进行显示。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_03.png)
+![](../../../../_assets/362a50912a505d95862ef039.png)
 
 
 ### 资源管理
@@ -38,11 +38,11 @@
 
 - 查看资源列表，目前的资源是按控制器级别配置的，即一个控制器中所有的接口定义为一个资源，也可以配置到接口级别；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_04.png)
+![](../../../../_assets/0b5fffa59f7ac323df0dd149.png)
 
 - 添加及编辑资源，这里我们添加了一个资源分类的概念，便于以后的资源分配；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_05.png)
+![](../../../../_assets/7ee47ec33f3fb4ab0081ae48.webp)
 
 
 ### 角色管理
@@ -51,19 +51,19 @@
 
 - 查看角色列表，这里我们需要注意下这三个角色`商品管理员`、`订单管理员`及`超级管理员`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_06.png)
+![](../../../../_assets/641584520c952d18655e2f88.png)
 
 - 添加及编辑角色用于管理角色的基本属性；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_07.png)
+![](../../../../_assets/237094e9f054a8ee3bbddc5d.webp)
 
 - 分配菜单，可以给角色分配允许访问的菜单；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_08.png)
+![](../../../../_assets/594c24969d7b190746ac1c84.png)
 
 - 分配资源，可以给角色分配允许访问的后台资源；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_09.png)
+![](../../../../_assets/665289e8d1f69e4023450bd0.png)
 
 ### 后台用户管理
 
@@ -71,15 +71,15 @@
 
 - 查看用户列表，可以控制帐号的启用状态及删除帐号；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_10.png)
+![](../../../../_assets/c1066957a5787b015b6a3805.png)
 
 - 添加及编辑用户，可以管理用户的基本信息及修改密码；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_11.png)
+![](../../../../_assets/f70ff1c38894b0c19f247f25.webp)
 
 - 分配角色，可以为用户分配角色，指定角色用户可以访问指定菜单和资源。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_12.png)
+![](../../../../_assets/eb108d03f009b2fb364f9ba6.webp)
 
 
 ### 动态菜单控制
@@ -88,11 +88,11 @@
 
 - 使用系统管理员帐号登录，左侧显示了所有菜单：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_13.png)
+![](../../../../_assets/4228a9c20540c174c52b7641.png)
 
 - 使用商品管理员帐号登录，左侧仅显示商品相关菜单：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_14.png)
+![](../../../../_assets/a702223bd915dbbb7d7baa20.png)
 
 
 ### 动态资源控制
@@ -101,11 +101,11 @@
 
 - 将订单相关菜单开放给商品管理员，但是并没有给他分配订单相关的资源；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_15.png)
+![](../../../../_assets/65de5d922dd3fa74d8474835.png)
 
 - 由于没有给商品管理员分配订单模块相关后台资源，所以当商品管理员访问订单模块时会提示没有相关权限。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_16.png)
+![](../../../../_assets/81e2c6473622df8901c9256e.png)
 
 
 ## 项目源码地址

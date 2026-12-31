@@ -51,7 +51,7 @@ LangChain4j offers two levels of abstraction:
   You declare what you need, for example as a Java interface, and LangChain4j does the work behind it.
   You can still adjust every part of the behavior.
 
-![LangChain4j at two levels: AI Services and Agents on top of low-level building blocks for basics and RAG](https://raw.githubusercontent.com/langchain4j/langchain4j/68c40fcf15f731665588ce838c5dc97bb56c7583/docs/static/img/langchain4j-components.svg)
+![LangChain4j at two levels: AI Services and Agents on top of low-level building blocks for basics and RAG](../../../../_assets/5c24cb25fa7eaa73da768aa1.svg)
 
 Not sure which level to use? See [When to Use What](when-to-use-what.md).
 

@@ -28,7 +28,7 @@ In plain words
 
 Sequence diagram
 
-![Service to Worker sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/service-to-worker/etc/service-to-worker-sequence-diagram.png)
+![Service to Worker sequence diagram](../../../_assets/40a7979aabd75472783e9c4c.webp)
 
 ## Programmatic Example of Service to Worker Pattern in Java
 

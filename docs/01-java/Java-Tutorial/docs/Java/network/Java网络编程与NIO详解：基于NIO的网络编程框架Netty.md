@@ -207,7 +207,7 @@ NIO可以称为New IO也可以称为Non-blocking IO，它比Java旧的阻塞IO�
 
 *   Selector：选择器是NIO实现的关键，NIO采用的是I/O多路复用的方式来实现非阻塞，Selector通过在**一个线程中监听每个Channel的IO事件来确定有哪些已经准备好进行IO操作的Channel**，因此可**以在任何时间检查任意的读操作或写操作的完成状态**。这种方式**避免了等待IO操作准备数据时的阻塞**，使用较少的线程便可以处理许多连接，减少了线程切换与维护的开销。
 
-[![](http://wx2.sinaimg.cn/large/63503acbly1flys7n7hvaj20h90doglj.jpg)](http://wx2.sinaimg.cn/large/63503acbly1flys7n7hvaj20h90doglj.jpg)
+[![](../../../../../_assets/2076fe7a7d42050966b4e216.png)](http://wx2.sinaimg.cn/large/63503acbly1flys7n7hvaj20h90doglj.jpg)
 
 了解了NIO的实现思想之后，我觉得还很有必要了解一下Unix中的I/O模型，Unix中拥有以下5种I/O模型：
 
@@ -221,19 +221,19 @@ NIO可以称为New IO也可以称为Non-blocking IO，它比Java旧的阻塞IO�
 
 *   异步I/O（asynchronous I/O (the POSIX aio_functions)）
 
-[![](http://wx3.sinaimg.cn/large/63503acbly1flz1e7kzblj20wb0ftq3l.jpg)](http://wx3.sinaimg.cn/large/63503acbly1flz1e7kzblj20wb0ftq3l.jpg)
+[![](../../../../../_assets/d0cfefe292a86f73effdfaa4.webp)](http://wx3.sinaimg.cn/large/63503acbly1flz1e7kzblj20wb0ftq3l.jpg)
 
 阻塞I/O模型是最常见的I/O模型，通常我们使用的InputStream/OutputStream都是基于阻塞I/O模型。在上图中，我们使用UDP作为例子，recvfrom()函数是UDP协议用于接收数据的函数，它需要**使用系统调用并一直阻塞到内核将数据准备好**，之后再由内核缓冲区复制数据到用户态（即是recvfrom()接收到数据），所谓**阻塞就是在等待内核准备数据的这段时间内什么也不干**。
 
 举个生活中的例子，阻塞I/O就像是你去餐厅吃饭，在等待饭做好的时间段中，你只能在餐厅中坐着干等（如果你在玩手机那么这就是非阻塞I/O了）。
 
-[![](http://wx2.sinaimg.cn/large/63503acbly1flz1e8lh7rj20wb0ft0ty.jpg)](http://wx2.sinaimg.cn/large/63503acbly1flz1e8lh7rj20wb0ft0ty.jpg)
+[![](../../../../../_assets/528402a51bfffb778cb7428b.webp)](http://wx2.sinaimg.cn/large/63503acbly1flz1e8lh7rj20wb0ft0ty.jpg)
 
 > 在非阻塞I/O模型中，内核在**数据尚未准备好**的情况下回**返回一个错误码`EWOULDBLOCK`**，而**recvfrom**并没有在失败的情况下选择阻塞休眠，而是**不断地向内核询问是否已经准备完毕**，在上图中，前三次内核都返回了`EWOULDBLOCK`，直到第四次询问时，内核数据准备完毕，然后开始将内核中缓存的数据复制到用户态。这种不断询问内核以查看某种状态是否完成的方式被称为**polling（轮询）**。
 
 非阻塞I/O就像是你在点外卖，只不过你非常心急，**每隔一段时间就要打电话问外卖小哥有没有到**。
 
-[![](http://wx3.sinaimg.cn/large/63503acbly1flz1e989dfj20wh0g80tw.jpg)](http://wx3.sinaimg.cn/large/63503acbly1flz1e989dfj20wh0g80tw.jpg)
+[![](../../../../../_assets/7a39b54f6a8e917dbbf8b74c.webp)](http://wx3.sinaimg.cn/large/63503acbly1flz1e989dfj20wh0g80tw.jpg)
 
 
 I/O多路复用的思想跟非阻塞I/O是一样的，只不过在**非阻塞I/O**中，是在**recvfrom的用户态（或一个线程）中去轮询内核**，这种方式会**消耗大量的CPU时间**。而**I/O多路复用**则是通过select()或poll()**系统调用来负责进行轮询**，以实现监听I/O读写事件的状态。如上图中，select监听到一个datagram可读时，就交由recvfrom去发送系统调用将内核中的数据复制到用户态。
@@ -288,13 +288,13 @@ return new sun.nio.ch.PollSelectorProvider();
 }
 ````
 
-[![](http://wx3.sinaimg.cn/large/63503acbly1flz1e9uk8aj20wb0ft3zn.jpg)](http://wx3.sinaimg.cn/large/63503acbly1flz1e9uk8aj20wb0ft3zn.jpg)
+[![](../../../../../_assets/0b65ed8425d9bda97014cc6b.webp)](http://wx3.sinaimg.cn/large/63503acbly1flz1e9uk8aj20wb0ft3zn.jpg)
 
 信号驱动I/O模型使用到了**信号**，内核在数据**准备就绪**时会**通过信号来进行通知**。我们首先**开启**了一个信号驱动I/O套接字，并使用sigaction系统调用来安装信号处理程序，内核直接返回，不会阻塞用户态。当datagram准备好时，内核会发送SIGIN信号，recvfrom接收到信号后会发送系统调用开始进行I/O操作。
 
 这种模型的优点是**主进程（线程）不会被阻塞**，当数据准备就绪时，**通过信号处理程序**来通知主进程（线程）准备进行I/O操作与对数据的处理。
 
-[![](http://wx2.sinaimg.cn/large/63503acbly1flz1eai66rj20wb0g8aau.jpg)](http://wx2.sinaimg.cn/large/63503acbly1flz1eai66rj20wb0g8aau.jpg)
+[![](../../../../../_assets/e97d9b8d8819b10337ab8131.webp)](http://wx2.sinaimg.cn/large/63503acbly1flz1eai66rj20wb0g8aau.jpg)
 
 我们之前讨论的各种I/O模型无论是阻塞还是非阻塞，它们所说的**阻塞都是指的数据准备阶段**。**异步I/O**模型**同样依赖**于**信号**处理程序来进行通知，但与以上I/O模型都不相同的是，异步I/O模型通知的是**I/O操作**已经完成，而不是**数据准备**完成。
 
@@ -303,7 +303,7 @@ return new sun.nio.ch.PollSelectorProvider();
 闲扯了这么多，想必大家已经对I/O模型有了一个深刻的认识。之后，我们将会结合部分源码（Netty4.X）来探讨Netty中的各大核心组件，以及如何使用Netty，你会发现实现一个Netty程序是多么简单（而且还伴随了高性能与可维护性）。
 
 
-![](https://netty.io/images/components.png)
+![](../../../../../_assets/4de4964d4ce748d2396943f3.webp)
 
 ### ByteBuf
 
@@ -595,7 +595,7 @@ protected abstract void deallocate();
 
 Netty中的Channel与Java NIO的概念一样，都是对**一个实体或连接的抽象**，但**Netty提供了一套更加通用的API**。就以网络套接字为例，在Java中OIO与NIO是截然不同的两套API，假设你之前使用的是OIO而又想更改为NIO实现，那么几乎需要重写所有代码。而在Netty中，只需要更改短短几行代码（更改Channel与EventLoop的实现类，如把OioServerSocketChannel替换为NioServerSocketChannel），就可以完成OIO与NIO（或其他）之间的转换。
 
-[![](http://wx2.sinaimg.cn/large/63503acbly1fm103i127ej20xe0f074y.jpg)](http://wx2.sinaimg.cn/large/63503acbly1fm103i127ej20xe0f074y.jpg)
+[![](../../../../../_assets/e6921765115851b9d408af5b.webp)](http://wx2.sinaimg.cn/large/63503acbly1fm103i127ej20xe0f074y.jpg)
 
 每个Channel最终都会被分配一个**ChannelPipeline**和**ChannelConfig**，前者持有所有负责**处理入站与出站数据**以及**事件**的ChannelHandler，后者包含了该Channel的**所有配置设置**，并且**支持热更新**，由于不同的传输类型可能具有其特别的配置，所以该类可能会实现为ChannelConfig的不同子类。
 
@@ -950,7 +950,7 @@ return msg instanceof ReferenceCounted?((ReferenceCounted)msg).release():false;
 
 每一个新创建的Channel都将会被分配一个新的ChannelPipeline，这种**关联关系是永久**性的，一个Channel一生只能对应一个ChannelPipeline。
 
-[![](http://wx3.sinaimg.cn/large/63503acbly1fm1er9l4jfj213h0fcq3d.jpg)](http://wx3.sinaimg.cn/large/63503acbly1fm1er9l4jfj213h0fcq3d.jpg)
+[![](../../../../../_assets/6f06e72d29fc8d7a07ccbd78.webp)](http://wx3.sinaimg.cn/large/63503acbly1fm1er9l4jfj213h0fcq3d.jpg)
 
 一个入站事件被触发时，它会先从ChannelPipeline的最左端（头部）开始一直传播到ChannelPipeline的最右端（尾部），而出站事件正好与入站事件顺序相反（从最右端一直传播到最左端）。这个**顺序是定死**的，Netty总是将ChannelPipeline的**入站口作为头部**，而将**出站口作为尾部**。在事件传播的过程中，ChannelPipeline会判断下一个ChannelHandler的类型是否和事件的运动方向相匹配，如果不匹配，就跳过该ChannelHandler并继续检查下一个（保证入站事件只会被ChannelInboundHandler处理），**一个**ChannelHandler也可以**同时实现**ChannelInboundHandler与ChannelOutboundHandler，它在**入站事件与出站事件中都会被调用。**
 
@@ -1074,7 +1074,7 @@ return ctx;
 
 如果是经常用Java进行多线程开发的童鞋想必经常会使用到线程池，也就是Executor这套API。Netty就是从Executor（java.util.concurrent）之上扩展了自己的EventExecutorGroup（io.netty.util.concurrent），同时为了与Channel的事件进行交互，还扩展了EventLoopGroup接口（io.netty.channel）。在io.netty.util.concurrent包下的EventExecutorXXX负责实现**线程并发**相关的工作，而在io.netty.channel包下的EventLoopXXX负责**实现网络编程**相关的工作（处理Channel中的事件）。
 
-[![](http://wx3.sinaimg.cn/large/63503acbly1fm296hz0p9j20ff0kc3z2.jpg)](http://wx3.sinaimg.cn/large/63503acbly1fm296hz0p9j20ff0kc3z2.jpg)
+[![](../../../../../_assets/5faeba0cd149749ff51545dc.webp)](http://wx3.sinaimg.cn/large/63503acbly1fm296hz0p9j20ff0kc3z2.jpg)
 
 在Netty的线程模型中，一个EventLoop将由一个永远不会改变的Thread驱动，而一个Channel一生只会使用一个EventLoop（但是一个EventLoop可能会被指派用于服务多个Channel），在Channel中的所有I/O操作和事件都由EventLoop中的线程处理，也就是说**一个Channel的一生之中都只会使用到一个线程**。不过在Netty3，只有入站事件会被EventLoop处理，所有出站事件都会由调用线程处理，这种设计导致了ChannelHandler的线程安全问题。Netty4简化了线程模型，通过在同一个线程处理所有事件，既解决了这个问题，还提供了一个更加简单的架构。
 ````

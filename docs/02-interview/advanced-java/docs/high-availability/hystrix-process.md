@@ -12,7 +12,7 @@
 
 这里是整个 8 大步骤的流程图，我会对每个步骤进行细致的讲解。学习的过程中，对照着这个流程图，相信思路会比较清晰。
 
-![hystrix-process](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-availability/images/new-hystrix-process.jpg)
+![hystrix-process](../../../../_assets/0230c5552e2531e771be579a.webp)
 
 ## 步骤一：创建 command
 

@@ -39,7 +39,7 @@ In plain words
 
 Architecture diagram
 
-![Model-View-Intent Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/model-view-intent/etc/mvi-architecture-diagram.png)
+![Model-View-Intent Architecture Diagram](../../../_assets/31e1f5b78ddcdb1102c730d4.webp)
 
 
 ## Programmatic Example of Model-View-Intent Pattern in Java

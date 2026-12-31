@@ -48,13 +48,13 @@ weight: 13
 
 zookeeper提供了一个树状的存储模型，其实现原理如下：
 
-![image-20190127225608553](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/configcenter_zk_model.jpg)
+![image-20190127225608553](../../../../../../../../../../_assets/37b642fd9e1f6307934ebfea.webp)
 
 namespace, group, key 等分别对应不同层级的 ZNode 节点，而 value 则作为根 ZNode 节点的值存储。
 
 1. 外部化配置中心 dubbo.properties
 
-   ![image-20190127225608553](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/configcenter_zk_properties.jpg)
+   ![image-20190127225608553](../../../../../../../../../../_assets/45bfc998c01b6d33b3716fb4.webp)
    
    上图展示了两个不同作用域的 dubbo.properties 文件在 zookeeper 中的存储结构：
    - 命名空间namespace都为：dubbo
@@ -63,7 +63,7 @@ namespace, group, key 等分别对应不同层级的 ZNode 节点，而 value �
    
 2. 单个配置项
 
-   ![image-20190127225608553](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/configcenter_zk_singleitem.jpg)
+   ![image-20190127225608553](../../../../../../../../../../_assets/a60047c05adae908c3017577.webp)
    
    设置优雅停机事件为15000：
    - 命名空间 namespace：dubbo
@@ -73,7 +73,7 @@ namespace, group, key 等分别对应不同层级的 ZNode 节点，而 value �
      
 3. 服务治理规则
 
-    ![image-20190127225608553](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/configcenter_zk_rule.jpg)
+    ![image-20190127225608553](../../../../../../../../../../_assets/2cd2aace835ba5456b96be15.webp)
     
     上图展示了一条应用级别的条件路由规则：
     
@@ -99,7 +99,7 @@ Nacos 作为一个专业的第三方配置中心，拥有专门为配置中心�
 
 与 Zookeeper 实现的对应关系如下：
 
-![image-20190127225608553](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/configcenter_nacos_model.jpg)
+![image-20190127225608553](../../../../../../../../../../_assets/fc11f51878f760888f795cc5.webp)
 
 参考上文关于 zookeeper 实现中描述的示例，这里的 dataid 可能为：
 * 外部化配置中心：dubbo.properties

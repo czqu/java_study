@@ -25,7 +25,7 @@ Kubernetes 需要复杂的系统来决定工作负载的运行位置及资源分
 
 下图展示了调度与资源管理的主要组件关系：
 
-![调度与资源管理核心组件](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/scheduling-core-components.svg)
+![调度与资源管理核心组件](../../../../_assets/eca7a6d7a3653388bab71a2a.svg)
 
 ## Kubernetes 调度器原理
 
@@ -38,13 +38,13 @@ Kubernetes 调度器（kube-scheduler）负责为新建 Pod 分配节点。它�
 1. **过滤（Filtering）**：筛选出可运行 Pod 的节点集合
 2. **打分（Scoring）**：对候选节点评分，选出最优节点
 
-![调度流程：调度周期与绑定周期](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/scheduling-cycle-and-binding.svg)
+![调度流程：调度周期与绑定周期](../../../../_assets/ac6b90fcc3d40e4f3b4737d0.svg)
 
 ### 调度框架与插件机制
 
 调度器采用可插拔架构（Scheduling Framework），支持多种扩展点，便于自定义调度逻辑。
 
-![调度框架扩展点](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/scheduling-framework-extension-points.svg)
+![调度框架扩展点](../../../../_assets/916006eeb4edbc2c04420f7f.svg)
 
 ### 默认调度插件
 
@@ -92,7 +92,7 @@ Kubernetes 支持为 Pod 中的容器指定资源请求（requests）与限制�
 
 每个容器可指定资源请求与限制。下图展示了 Pod 内多容器资源汇总关系：
 
-![Pod 资源请求与限制示意](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/pod-requests-limits-rollup.svg)
+![Pod 资源请求与限制示意](../../../../_assets/ec7ccf89c44981ba42b7d227.svg)
 
 - **Requests**：调度时保证的最小资源
 - **Limits**：运行时允许的最大资源
@@ -116,7 +116,7 @@ Kubernetes 提供多种机制控制 Pod 在节点间的分布。
 
 拓扑分布约束可控制 Pod 在不同故障域（如区域、可用区、节点）间的分布。
 
-![拓扑分布约束示意](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/topology-spread-constraints.svg)
+![拓扑分布约束示意](../../../../_assets/b67ddcf26499e569c2c72d2c.svg)
 
 常用字段包括：
 
@@ -129,7 +129,7 @@ Kubernetes 提供多种机制控制 Pod 在节点间的分布。
 
 污点与容忍机制确保 Pod 不会被调度到不合适的节点。
 
-![污点与容忍调度示意](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/taints-and-tolerations.svg)
+![污点与容忍调度示意](../../../../_assets/cbb6d4f91002bf0a6eceb96d.svg)
 
 常见场景包括专用节点、特殊硬件节点、节点压力驱逐等。
 
@@ -141,7 +141,7 @@ Kubernetes 支持通过优先级（Priority）指定 Pod 重要性。高优先�
 
 通过 PriorityClass 对象和 `priorityClassName` 字段指定。优先级值越高，Pod 越重要。
 
-![Pod 优先级示意](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/pod-priority-classes.svg)
+![Pod 优先级示意](../../../../_assets/89a5e38f6a541dbd70f0cb03.svg)
 
 内置优先级类包括 `system-cluster-critical` 和 `system-node-critical`。
 
@@ -180,7 +180,7 @@ kubelet 依据多种信号判断资源压力：
 
 Pod Disruption Budget（PDB）用于限制自愿中断（如节点维护、升级）时可同时中断的 Pod 数量。
 
-![PDB 保护机制示意](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/pdb-protection.svg)
+![PDB 保护机制示意](../../../../_assets/6a7fd583909c8a4a217ac8dd.svg)
 
 PDB 可指定 `minAvailable` 或 `maxUnavailable`，仅保护自愿中断，不防止节点故障或资源驱逐。
 
@@ -192,7 +192,7 @@ Kubernetes 支持基于指标的自动扩缩容，提升资源利用率。
 
 HPA 控制器根据指标自动调整副本数。下图展示了 HPA 工作流程：
 
-![HPA 工作流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/hpa-workflow.svg)
+![HPA 工作流程](../../../../_assets/757d0a8dcd1d7f0e74557e6c.svg)
 
 HPA 支持 CPU、内存、自定义与外部指标。核心算法如下：
 
@@ -266,7 +266,7 @@ profiles:
 
 Kubernetes 支持同时运行多个调度器，满足特殊调度需求。
 
-![多调度器调度示意](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/overview/multi-scheduler.svg)
+![多调度器调度示意](../../../../_assets/d97764b2dc8a38768d9002fd.svg)
 
 通过 Pod 的 `schedulerName` 字段指定调度器。
 

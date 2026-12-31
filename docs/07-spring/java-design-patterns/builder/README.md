@@ -42,7 +42,7 @@ As you can see, the number of constructor parameters can quickly become overwhel
 
 Sequence diagram
 
-![Builder sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/builder/etc/builder-sequence-diagram.png)
+![Builder sequence diagram](../../../_assets/25973b1df536629720356493.webp)
 
 ## Programmatic Example of Builder Pattern in Java
 

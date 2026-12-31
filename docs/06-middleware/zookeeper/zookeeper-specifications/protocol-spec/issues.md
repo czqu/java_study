@@ -25,7 +25,7 @@ Because the Leader will only accept the client request when it reaches the *Broa
 
 On this basis, the model checking found that there was an error in the protocol. After analyzing the execution path and the violated invariant, we located the error in the action *FollowerProcessCommit*. The Follower received an illegal *COMMIT* message, as shown in the figure below. In the *COMMIT* message, the log entry corresponding to the *zxid* does not exist in the local log.  
 
-![protocol-spec-mck-bug1](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-specifications/protocol-spec/pic/protocol-spec-mck-bug1.png)
+![protocol-spec-mck-bug1](../../../../_assets/38bb80669de225e14b7921b1.webp)
 
 A quorum of nodes including node *A* and node *B* completed the log recovery, and entered the *Broadcast* stage. Leader node *B* sent *NEWLEADER*(1, <[1, 1, v1]>) to node *C*, which joined the cluster. Then Leader *B* received client request and broadcast *PROPOSE*([1, 2, v2]). But node *C* did not receive the message because *C* is not in *B*'s *ackldRecv*. Later, the Leader firstly processes *ACK-LD* from *C* and then *ACK* from *A*. So, the object of Leader *B*'s broadcast *COMMIT*([1, 2]) contains *C*, and there is no log entry with *zxid* [1, 2] locally in *C*.
 
@@ -40,7 +40,7 @@ In our original specification, when Follower receives the message *PROPOSE*, the
 
 On this basis, model checking told us that there was an error in the model, as shown in the figure below, where Follower receives redundant *PROPOSE* from the same log entry. 
 
-![protocol-spec-mck-bug2](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-specifications/protocol-spec/pic/protocol-spec-mck-bug2.png)
+![protocol-spec-mck-bug2](../../../../_assets/a47cba3b8d9a2b9d22ae18ef.webp)
 
 A quorum of nodes including node *A* and *B* completed log recovery first and entered the *Broadcast* stage. When receiving a client request, Leader B encapsulated the request as a log entry [1, 1, v1]. Before B broadcast the proposal of the log entry, node *C* that joined the cluster later sent *ACKEPOCH* to *B*, and *B* replied with *NEWLEADER*(1, <[1, 1, v1]>), and added *C* to the set *ackeRecv*. So the *PROPOSE*([1, 1, v1]) broadcast by *B* was also sent to *C*, so *C* received the redundant proposal for the log entry [1, 1, v1].
 
@@ -51,7 +51,7 @@ When the Leader sends *COMMIT-LD*, the paper does not express the specific value
 
 Therefore, the model checking found an invariant violation, as shown in the figure below, the Follower received an illegal message *COMMIT*.
 
-![protocol-spec-mck-bug3](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-specifications/protocol-spec/pic/protocol-spec-mck-bug3.png)
+![protocol-spec-mck-bug3](../../../../_assets/b2dccde437ab7600d9a7022d.webp)
 
 A quorum of nodes including node *A* and *B* completed log recovery first and entered the *Broadcast* stage. When the node *C* that joined the cluster later sent *ACKEPOCH* to Leader *B*, *B* sent *NEWLEADER*(1, <[1, 1, v1]>) to *C*, and then received the client request to broadcast *PROPOSE*([1, 2, v2]). Then, *B* received the message *ACK*([1, 2]) from *A* before receiving *ACK-LD* from *C*, so Leader *B* committed the log entry [1, 2, v2] and broadcasts *COMMIT*([1, 2]). Because the object set when broadcasting *COMMIT* is *ackldRecv*, *C* did not receive the commit message. Afterwards, *B* processed the *ACK-LD*([1, 1]) from *C*, and replied with *COMMIT-LD*([1, 1]). Therefore, when Leader *B* reached a consensus on the new log entry [1, 3, v3], it sendt *COMMIT*([1, 3]) to *C*, and *C* found that entry [1, 2, v2] in the local log has not been committed yet, which was treated as an illegal *COMMIT*.
 

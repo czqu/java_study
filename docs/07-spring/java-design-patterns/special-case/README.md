@@ -39,7 +39,7 @@ In [Patterns of Enterprise Application Architecture](https://amzn.to/3WfKBPR) Ma
 
 Sequnce diagram
 
-![Special Case sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/special-case/etc/special-case-sequence-diagram.png)
+![Special Case sequence diagram](../../../_assets/68cd36b47a243832cb402ec0.webp)
 
 ## Programmatic Example of Special Case Pattern in Java
 

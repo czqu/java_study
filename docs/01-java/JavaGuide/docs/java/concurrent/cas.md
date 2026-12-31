@@ -49,7 +49,7 @@ boolean compareAndSwapLong(Object o, long offset, long expected, long x);
 
 `java.util.concurrent.atomic` 包提供了一些用于原子操作的类。
 
-![JUC原子类概览](https://oss.javaguide.cn/github/javaguide/java/JUC%E5%8E%9F%E5%AD%90%E7%B1%BB%E6%A6%82%E8%A7%88.png)
+![JUC原子类概览](../../../../../_assets/7c168fa336611cbf43e0c3ae.png)
 
 关于这些 Atomic 原子类的介绍和使用，可以阅读这篇文章：[Atomic 原子类总结](https://javaguide.cn/java/concurrent/atomic-classes.html)。
 
@@ -128,7 +128,7 @@ ABA 问题是 CAS 算法最常见的问题。
 
 ABA 问题的解决思路是在变量前面追加上**版本号或者时间戳**。JDK 1.5 以后的 `AtomicStampedReference` 类就是用来解决 ABA 问题的，其中的 `compareAndSet()` 方法就是首先检查当前引用是否等于预期引用，并且当前标志是否等于预期标志，如果全部相等，则以原子方式将该引用和该标志的值设置为给定的更新值。
 
-![引用从 A 变为 B 又改回 A，普通 CAS 仍能匹配，带版本号的 CAS 因版本从 1 增至 3 而失败](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/cas/cas-stamp-check.svg)
+![引用从 A 变为 B 又改回 A，普通 CAS 仍能匹配，带版本号的 CAS 因版本从 1 增至 3 而失败](../../../../../_assets/7ec11a18d1333931dcf815f1.svg)
 
 ```java
 public boolean compareAndSet(V   expectedReference,

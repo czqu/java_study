@@ -193,7 +193,7 @@ public static class FactoryMaker {
 ```
 
 ## Диаграмма классов
-![Диаграмма классов паттерна проектирования абстрактная фабрика](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/abstract-factory/etc/abstract-factory.urm.png)
+![Диаграмма классов паттерна проектирования абстрактная фабрика](../../../../../_assets/fe0340decdce83859ddba5f4.webp)
 
 ## Применимость
 Используйте шаблон проектирования абстрактная фабрика, когда:

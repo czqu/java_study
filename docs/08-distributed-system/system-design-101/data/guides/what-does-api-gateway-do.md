@@ -11,7 +11,7 @@ tags:
   - Microservices
 ---
 
-![](https://assets.bytebytego.com/diagrams/0072-what-does-api-gateway-do.png)
+![](../../../../_assets/04290743a3b9c0b2080a8d9b.webp)
 
 The diagram above shows the details.
 

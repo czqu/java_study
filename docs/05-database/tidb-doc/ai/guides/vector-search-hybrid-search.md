@@ -13,7 +13,7 @@ aliases: ['/zh/tidbcloud/vector-search-hybrid-search/']
 1. 使用 TiDB 进行**全文搜索**和**向量搜索**。
 2. 使用**重排序器**（reranker）将两种搜索的结果进行融合。
 
-![Hybrid Search](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/vector-search/hybrid-search-overview.svg)
+![Hybrid Search](../../../../_assets/f4fb941105ea4a356974ae35.svg)
 
 本教程演示如何在 TiDB 中使用 [pytidb](https://github.com/pingcap/pytidb) Python SDK 实现混合搜索，该 SDK 内置了 embedding 和重排序支持。使用 pytidb 并非强制要求——你也可以直接使用 SQL 进行搜索，并根据需要使用自定义的重排序模型。
 

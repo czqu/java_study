@@ -103,7 +103,7 @@ Java I/O 使用了装饰者模式来实现。以 InputStream 为例，
 - FileInputStream 是 InputStream 的子类，属于具体组件，提供了字节流的输入操作；
 - FilterInputStream 属于抽象装饰者，装饰者用于装饰组件，为组件提供额外的功能。例如 BufferedInputStream 为 FileInputStream 提供缓冲的功能。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-decorator.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/845a1dcc1501464851b223c5.webp" width="760px"/> </div><br>
 
 实例化一个具有缓冲功能的字节流对象时，只需要在 FileInputStream 对象上再套一层 BufferedInputStream 对象即可。
 
@@ -280,7 +280,7 @@ public static void main(String[] args) throws IOException {
 
 这些读写都是[阻塞式 I/O](Socket.md#阻塞式-io)，服务器通常为每个连接分配一个线程；连接很多时改用 NIO 的[选择器](#选择器)。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-socket.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/9996bcd2cd76e147e117ae47.webp" width="760px"/> </div><br>
 
 ### Datagram
 
@@ -352,7 +352,7 @@ java.io 与 NIO 有部分实现是共用的，例如 JDK 13 起 Socket 改用 NI
 
 在 JDK 21 上按这五步执行，写入的 5 个字节为 hello，打印出的 position 和 limit 与下图一致：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-buffer.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/b4bb6b9b514cd577986a0ab7.webp" width="760px"/> </div><br>
 
 ### 文件 NIO 实例
 
@@ -409,7 +409,7 @@ NIO 的选择器 Selector 基于操作系统的 I/O 复用（Linux 上为 epoll�
 
 需要注意的是，只有 SelectableChannel（套接字通道和管道 Pipe 的通道）才能配置为非阻塞并注册到选择器上，而 FileChannel 不能，为 FileChannel 配置非阻塞也没有意义。这些通道创建后默认也是阻塞的，需要调用 configureBlocking(false)。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-selector.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/8654da5c2e9d3979de267de9.webp" width="760px"/> </div><br>
 
 #### 1. 创建选择器
 

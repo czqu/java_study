@@ -153,7 +153,7 @@ if __name__ == "__main__":
 ### 在Nacos中动态变更工具开关和描述
 MCP Server 自动注册到 Nacos 之后，可以在控制台上动态变更 MCP Server Tools 的描述和开关，相关修改将会在运行时中动态应用到 MCP Server 中，无需重启服务
 
-![](https://intranetproxy.alipay.com/skylark/lark/0/2025/png/101856292/1749782951969-a4ce544c-55ac-4013-a135-10994ceebbdf.png)
+![](../../../../../../../../../../_assets/7a4c0a4d8c42bf348f0c1fdb.webp)
 
 
 

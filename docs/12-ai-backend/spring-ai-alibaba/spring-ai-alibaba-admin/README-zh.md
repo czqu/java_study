@@ -52,7 +52,7 @@ Spring AI Alibaba Admin 是一个基于 Spring AI Alibaba 的 AI Agent 开发与
 
 ### 整体架构
 
-![整体架构](https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/spring-ai-alibaba-admin/docs/imgs/arch.png)
+![整体架构](../../../_assets/a75710f0e738f7aaef31f5aa.webp)
 
 ## 🚀 快速开始
 

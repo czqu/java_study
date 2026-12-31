@@ -34,7 +34,7 @@ description: 本文档介绍了如何在 API 网关 Apache APISIX 控制面通�
 
 Apache APISIX 在早期已经支持了数据面服务发现，现在 APISIX 也通过 [APISIX-Seed](https://github.com/api7/apisix-seed) 项目实现了控制面服务发现，下图为 APISIX-Seed 架构图。
 
-![control-plane-service-discovery](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/control-plane-service-discovery.png)
+![control-plane-service-discovery](../../../../../../_assets/14a92632cb66e014d8ccffde.webp)
 
 图中的数字代表的具体信息如下：
 

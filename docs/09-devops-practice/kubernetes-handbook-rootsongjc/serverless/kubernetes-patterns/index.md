@@ -16,7 +16,7 @@ Kubernetes 虽非为 Serverless 场景而生，但凭借其强大的控制器和
 
 HPA（Horizontal Pod Autoscaler）是 Kubernetes 内置的自动扩缩容控制器，能够根据资源利用率或自定义指标自动调整 Pod 副本数量，实现弹性伸缩。
 
-![HPA 工作原理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/kubernetes-patterns/hpa-how-it-works.svg)
+![HPA 工作原理](../../../../_assets/6f3f10837c9c719355db5f06.svg)
 
 ### 基于 CPU 的扩缩容
 
@@ -133,7 +133,7 @@ spec:
 
 KEDA（Kubernetes Event-driven Autoscaling）是基于事件的自动扩缩容解决方案，支持 50+ 种事件源，能实现 Pod 从 0 到 N 的弹性伸缩。
 
-![KEDA 事件驱动扩缩容架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/kubernetes-patterns/keda-architecture.svg)
+![KEDA 事件驱动扩缩容架构](../../../../_assets/3c3af645f36442970bca9aa8.svg)
 
 ### KEDA 安装与配置
 

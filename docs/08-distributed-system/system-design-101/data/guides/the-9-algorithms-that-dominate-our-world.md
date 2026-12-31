@@ -11,7 +11,7 @@ tags:
   - "Data Science"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0018-9-algorithms-that-dominate-our-world.png)
+![](../../../../_assets/3898091520eeecc9f20fa370.webp)
 
 The diagram below shows the most commonly used algorithms in our daily lives. They are used in internet search engines, social networks, WiFi, cell phones, and even satellites.
 

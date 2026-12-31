@@ -24,13 +24,13 @@ A pure Java multi-agent collaboration implementation that provides a complete se
 
 Allows you to precisely control every execution detail, providing extremely high execution determinism and completing complex repetitive processes and functions. For specific examples, see [JManus Use Cases - FuncAgent Use Case](https://github.com/talk-flow/public-usecase/blob/main/eng/query-plan.md)
 
-![Image](https://github.com/user-attachments/assets/0075b210-feed-4c67-97e1-e79756493e4e)
+![Image](../../../../_assets/1bd08b9d8eb9fd4a41d50124.webp)
 
 ### 🔗 **MCP Integration**:
 
 Natively supports the Model Context Protocol (MCP) for seamless integration with external services and tools.
 
-![Image](https://github.com/user-attachments/assets/231b05e5-9c72-43ac-85b2-fd7d0b500be8)
+![Image](../../../../_assets/88e2c3f83a3b9a56c979989c.webp)
 
 ## 🚀 Quick Start
 

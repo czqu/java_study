@@ -113,7 +113,7 @@ public interface MediaContent extends Content {
 
 The `Message` interface has various implementations that correspond to the categories of messages that an AI model can process:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-message-api.svg[The Message API,900,opts=inline]
+image::../../../../../../../../../../_assets/0de199a5453cc8843c1a0dd5.svg[The Message API,900,opts=inline]
 
 The chat completion endpoint, distinguish between message categories based on conversational roles, effectively mapped by the `MessageType`.
 
@@ -164,7 +164,7 @@ See xref:chatclient/defaults.adoc#_other_defaults[Other defaults].
 
 Following flow diagram illustrates how Spring AI handles the configuration and execution of Chat Models:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/chat-model-conversions.png[align="center", width="800px"]
+image::../../../../../../../../../../_assets/2d686e411d0a2dd757b7c6b2.webp[align="center", width="800px"]
 
 1. Start-up Configuration - The ChatModel/StreamingChatModel is initialized with "Start-Up" Chat Options.
 These options are set during the ChatModel initialization and are meant to provide default configurations.
@@ -280,7 +280,7 @@ The Spring AI Chat Model API is built on top of the Spring AI `Generic Model API
 This allows an easy integration and switching between different AI services while maintaining a consistent API for the client application.
 The following class diagram illustrates the main classes and interfaces of the Spring AI Chat Model API.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-chat-api.svg[The Chat Model API and the generic Model API,900,opts=inline]
+image::../../../../../../../../../../_assets/24a2f96f183532a4fb4326c7.svg[The Chat Model API and the generic Model API,900,opts=inline]
 
 // == Best Practices
 //

@@ -11,7 +11,7 @@ tags:
   - "Security"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0078-authentication-mechanisms.png)
+![](../../../../_assets/25c2324e0603f6941d398245.webp)
 
 ## 1. SSH Keys
 

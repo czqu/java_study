@@ -186,7 +186,7 @@ Query Cache 依赖内部 OLAP 表的三个特有属性：
 
 默认情况下，版本落后的缓存条目（例如按小时导入的表的当前分区）会被直接作废，对应的 Pipeline 实例回到全量扫描重算。开启**增量合并**后，BE 会复用这条过期条目：只扫描 `(缓存版本, 当前版本]` 区间的增量 rowset，把增量的聚合中间状态与缓存的中间状态**并排**交给上游合并聚合（两者本就是同构的可合并输入），并以新版本回写合并后的条目。对小时级导入场景，热分区的扫描成本从“每小时扫整个分区”降为“只扫最近一小时的新数据”。
 
-![全量重算与增量合并对比](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-cache/incremental-merge-architecture.svg)
+![全量重算与增量合并对比](../../../../_assets/4ff3f2ae51cfeee77162a290.svg)
 
 ```sql
 SET enable_query_cache = true;
@@ -204,7 +204,7 @@ SET enable_query_cache_incremental = true;  -- SHOW VARIABLES 中显示为 exper
 
 写时合并表的 delete bitmap 窗口检查方式如下：
 
-![写时合并表的 delete bitmap 窗口检查](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-cache/incremental-merge-mow-bitmap.svg)
+![写时合并表的 delete bitmap 窗口检查](../../../../_assets/1493257d71da083bdc80e514.svg)
 
 :::note
 存算分离（cloud）形态下，有两个以版本精确性换取速度的会话变量：`query_freshness_tolerance_ms` 允许扫描停在低于查询版本的已预热版本上，`enable_prefer_cached_rowset` 允许扫描沿已预热的 rowset 布局读取；两者的版本走线都可能越过查询版本（一个跨越查询版本的已预热 compaction rowset 会把路径带到其后）。开启任一变量的查询因此可能读取版本不精确的视图，所以不走增量合并：增量捕获必须精确对准查询版本，这与两个开关的目的相悖。此外（这一点与增量合并无关），BE 在存算分离形态下也不会把这类查询的结果写回 Query Cache，保证缓存中不会出现内容与版本戳不符的条目；这类查询仍可消费由普通查询灌入的精确命中（HIT）条目。增量合并的排除本身在所有部署形态下都生效（有意做成与形态无关的门禁）；存算一体形态下这两个变量本身不生效，因此这只是让一个开启了 cloud 专属开关的查询放弃增量优化，两种形态下结果都正确。
@@ -216,7 +216,7 @@ SET enable_query_cache_incremental = true;  -- SHOW VARIABLES 中显示为 exper
 
 单个实例内的增量执行数据流（含回写与两道熵控制）：
 
-![单实例内的增量执行数据流](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-cache/incremental-merge-dataflow.svg)
+![单实例内的增量执行数据流](../../../../_assets/ad349a0e61c8a1a3809bf95d.svg)
 
 ### 可观测性
 
@@ -225,11 +225,11 @@ SET enable_query_cache_incremental = true;  -- SHOW VARIABLES 中显示为 exper
 
 BE 如何在 HIT、INCREMENTAL、MISS 三态间决策，以及每种回退原因的来源：
 
-![决策流程与主要回退原因](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-cache/incremental-merge-decision-flow.svg)
+![决策流程与主要回退原因](../../../../_assets/108fda1ffaa0ba6c046626b8.svg)
 
 从 FE 授权到存储层防线的全景视图：
 
-![增量合并全景：FE、BE 与存储层](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-cache/incremental-merge-overview.svg)
+![增量合并全景：FE、BE 与存储层](../../../../_assets/82a034caf0b4d4526c619256.svg)
 
 ## 配置参数
 

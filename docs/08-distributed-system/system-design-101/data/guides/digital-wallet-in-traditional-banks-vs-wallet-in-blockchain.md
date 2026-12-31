@@ -13,7 +13,7 @@ tags:
 
 How does blockchain change the design of digital wallets? Why do VISA and PayPal invest in blockchains?
 
-![](https://assets.bytebytego.com/diagrams/0087-blockchains.png)
+![](../../../../_assets/3822d6b91313395d8d4e63ce.webp)
 
 ## In banking systems
 

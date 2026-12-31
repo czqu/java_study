@@ -12,7 +12,7 @@ Flink Doris Connector 可以把 Doris 表作为 Flink 作业的数据源。默�
 
 ## 读取原理 {#how-it-works}
 
-![FlinkConnectorPrinciples-JDBC-Doris](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/flink-doris-connector.jpg)
+![FlinkConnectorPrinciples-JDBC-Doris](../../../../../../_assets/c724e1b8fadca599867ccf56.webp)
 
 相较于 Flink JDBC Connector，Flink Doris Connector 在读取数据时具备更高的性能，推荐优先使用：
 

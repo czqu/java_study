@@ -37,7 +37,7 @@ Pulsar's [admin interface](admin-get-started.md) enables you to manage both rete
 By default, when a Pulsar message arrives at a broker, the message is stored until it has been acknowledged on all subscriptions, at which point it is marked for deletion. You can override this behavior and retain messages that have already been acknowledged on all subscriptions by setting a *retention policy* for all topics in a given namespace. Retention is based on both a *size limit* and a *time limit*.
 
 The diagram below illustrates the concept of message retention.
-![Concept of message retention in Pulsar.](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/retention-new.svg)
+![Concept of message retention in Pulsar.](../../../_assets/66e453a68b95d5e55fa63a94.svg)
 
 Retention policies are useful when you use the Reader interface. The Reader interface does not use acknowledgments, and messages do not exist within backlogs. It is required to configure retention for Reader-only use cases.
 
@@ -189,7 +189,7 @@ admin.namespaces().getRetention(namespace);
 You can control the allowable size and/or time of backlogs, at the namespace level, using *backlog quotas*. Pulsar uses a quota to enforce a hard limit on the logical size of the backlogs in a topic. Backlog quota triggers an alert policy (for example, producer exception) once the quota limit is reached.
 
 The diagram below illustrates the concept of backlog quota.
-![Concept of backlog quota in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/backlog-quota-new.svg)
+![Concept of backlog quota in Pulsar](../../../_assets/2b785fca58e292ffa91c4aae.svg)
 
 Setting a backlog quota involves setting:
 
@@ -360,7 +360,7 @@ Automatic TTL expiry advances durable subscription cursors. It does not advance 
 Changing TTL to a positive value schedules the expiry check in the background. Completion of the policy update does not mean all newly expired messages have already been acknowledged; the periodic expiry monitor also checks them.
 
 The diagram below illustrates the concept of TTL.
-![Concept of TTL in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/ttl.svg)
+![Concept of TTL in Pulsar](../../../_assets/96c4751b75373a6a65a0f214.svg)
 
 ### Set the TTL for a namespace
 
@@ -481,6 +481,6 @@ The entry log rollover period is configurable but is purely based on the entry l
 - **Garbage collection interval**: because entry logs have interleaved ledgers, to free up space, the entry logs need to be rewritten. The garbage collection interval is how often BookKeeper performs garbage collection. which is related to minor compaction and major compaction of entry logs. For details, see [here](https://bookkeeper.apache.org/docs/4.11.1/reference/config/#entry-log-compaction-settings).
 
 The diagram below illustrates one of the cases that the consumed storage size is larger than the given limits for backlog and retention. Messages over the retention limit are kept because other messages in the same segment are still within retention period.
-![Message expiry and retention in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/retention-storage-size.svg)
+![Message expiry and retention in Pulsar](../../../_assets/4452a087c538dc64d285b375.svg)
 
 If you do not have any retention period and you never have much of a backlog, the upper limit for retained messages, which are acknowledged, equals the Pulsar segment rollover period + entry log rollover period + (garbage collection interval * garbage collection ratios).

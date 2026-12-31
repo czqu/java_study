@@ -14,7 +14,7 @@ A converter takes part before and after the model call.
 Before the call, it supplies format instructions that are added to the prompt.
 After the call, it turns the text of the answer into an instance of the target type:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-structured-output.svg[Structured output with format instructions,860,opts=inline]
+image::../../../../../../../../../../_assets/f67374509cdceacdb9e1f6da.svg[Structured output with format instructions,860,opts=inline]
 
 TIP: Format instructions ask the model for a format, but cannot force it.
 Combine converters with xref:structured-output/validation.adoc[schema validation], or use xref:structured-output/native.adoc[provider-native structured output] where the model supports it.
@@ -57,7 +57,7 @@ Remove the ```json markdown surrounding the output including the trailing "```".
 
 With the low-level `ChatModel` API, you add the format instructions to the prompt yourself, usually through a xref:prompts/index.adoc#_prompttemplate[PromptTemplate] with a `+{format}+` placeholder:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-converter-flow.svg[How a converter takes part in a ChatModel call,900,opts=inline]
+image::../../../../../../../../../../_assets/265460a9f7a58be5d24b1864.svg[How a converter takes part in a ChatModel call,900,opts=inline]
 
 [source,java]
 ----
@@ -87,7 +87,7 @@ If you leave it at the default, which returns no schema, `useProviderStructuredO
 
 === Available Converters
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-converter-hierarchy.svg[The structured output converters,860,opts=inline]
+image::../../../../../../../../../../_assets/b016e8472b7b42812238437a.svg[The structured output converters,860,opts=inline]
 
 * `BeanOutputConverter<T>` converts the answer into a Java class, a record or a generic type given as a link:https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/core/ParameterizedTypeReference.html[`ParameterizedTypeReference`].
 Its format instructions contain a JSON schema of the type, generated according to JSON Schema draft 2020-12.

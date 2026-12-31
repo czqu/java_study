@@ -155,8 +155,8 @@ tiup update playground
 
     以 Chrome 为例：
 
-    ![打开开发者工具](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-faq-devtools.png)
+    ![打开开发者工具](../../../_assets/e1920ad813ab1d699ce1939d.webp)
 
 3. 选中 **Application** 面板，展开 **Local Storage** 菜单并选中 **TiDB Dashboard 页面的域名**，点击 **Clear All**。
 
-    ![清理 Local Storage](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-faq-devtools-application.png)
+    ![清理 Local Storage](../../../_assets/a95770a6a95360b69dd2ef0f.webp)

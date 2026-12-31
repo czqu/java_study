@@ -20,7 +20,7 @@ Redis 不同于 Memcached 的很重要一点就是，Redis 支持持久化，而
 
 官方文档地址：<https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/> 。
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/redis4.0-persitence.png)
+![](../../../_assets/e5332e2182c91b37430897fe.png)
 
 **本文基于 Redis 7.0+ 版本**。不同版本的持久化机制有重要差异，使用前请确认你的 Redis 版本：
 
@@ -45,7 +45,7 @@ redis-cli INFO server | grep redis_version
 
 下图对照了 Redis 7.0 及以上版本的 RDB 后台快照、AOF 日常追加和重写过程。
 
-![RDB 将内存快照写入文件。开启 AOF 后写命令追加到 INCR，重写时子进程生成新 BASE，父进程向新 INCR 追加后续写入，最后原子切换清单](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/redis/images/redis-persistence/redis-persistence-paths.svg)
+![RDB 将内存快照写入文件。开启 AOF 后写命令追加到 INCR，重写时子进程生成新 BASE，父进程向新 INCR 追加后续写入，最后原子切换清单](../../../_assets/c0d082ef81477936a884d2c2.svg)
 
 ## RDB 持久化
 
@@ -100,7 +100,7 @@ Redis 提供了两个命令来生成 RDB 快照文件：
 
 假设父进程只修改了 A 页，子进程仍在读取原来的数据。
 
-![父进程修改 A 页后得到新页，子进程仍读到旧值，双方继续共享 B 页](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/redis/images/redis-persistence/fork-private-page-copy.svg)
+![父进程修改 A 页后得到新页，子进程仍读到旧值，双方继续共享 B 页](../../../_assets/c974bec663f82bb2d44e33c6.svg)
 
 在 Redis 生成 RDB 快照的过程中，子进程仍能从原来的 A 页读到旧值。B 页没有被修改，父子进程继续共享它。
 
@@ -194,7 +194,7 @@ AOF 持久化功能的实现可以简单分为 5 步：
 
 AOF 工作流程图如下：
 
-![AOF 工作基本流程](https://oss.javaguide.cn/github/javaguide/database/redis/aof-work-process.png)
+![AOF 工作基本流程](../../../_assets/26bd028d6e50ca8f4104294d.png)
 
 ### AOF 持久化方式有哪些？
 
@@ -233,7 +233,7 @@ Multi Part AOF 不是重点，了解即可，详细介绍可以看看阿里开�
 
 关系型数据库（如 MySQL）通常都是执行命令之前记录日志（方便故障恢复），而 Redis AOF 持久化机制是在执行完命令之后再记录日志。
 
-![AOF 记录日志过程](https://oss.javaguide.cn/github/javaguide/database/redis/redis-aof-write-log-disc.png)
+![AOF 记录日志过程](../../../_assets/ca22bd65fe9694e77be9397d.png)
 
 **为什么是在执行完命令之后记录日志呢？**
 
@@ -251,7 +251,7 @@ Multi Part AOF 不是重点，了解即可，详细介绍可以看看阿里开�
 
 **重写期间，新的写命令放在哪里？** 从 Redis 7.0 开始，AOF 采用多文件结构（Multi-Part AOF）。子进程生成新的基础文件（BASE），父进程同时把后续写命令追加到新的增量文件（INCR）。
 
-![Redis 7 及以上版本的 AOF 重写，子进程生成 BASE，父进程追加 INCR，最后切换文件清单](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/redis/images/redis-persistence/aof-manifest-switch.svg)
+![Redis 7 及以上版本的 AOF 重写，子进程生成 BASE，父进程追加 INCR，最后切换文件清单](../../../_assets/207089e8f55fe4d667dfe057.svg)
 
 新 BASE 写好后，父进程原子替换清单（manifest），让它指向新 BASE 和重写期间生成的 INCR，再清理不再使用的旧文件。如果子进程重写失败，原有文件和新增的 INCR 仍能用于恢复。
 
@@ -544,7 +544,7 @@ no-appendfsync-on-rewrite no        # 重写期间仍执行 fsync，可能阻塞
 
 官方文档地址：<https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/>
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/redis4.0-persitence.png)
+![](../../../_assets/e5332e2182c91b37430897fe.png)
 
 ### Redis 7.0 对于持久化机制做了什么优化？
 

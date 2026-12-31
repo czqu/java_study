@@ -10,9 +10,9 @@
 
 先奉上几张书照片：（封面最终选定为梵高的画作，阿姆斯特丹,圣马迪拉莫,1888,海景）
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20220926101859.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/588437921fb290b1316956e0.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20220926101946.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/0d6fcb58936659978804af5b.webp' width=500 alt=''> </img></div>
 
 其实在去年，也就是2020年我就已经将这本书的内容写好了，本以为可以很快出版，但我还是严重低估了写书的工作量。
 
@@ -24,7 +24,7 @@
 
 这是我自己平时书桌的场景：
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211210175809.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/100e150982f4dbf971bcb0d2.webp' width=500 alt=''> </img></div>
 
 这两年可以说我没有什么娱乐活动，业余生活极其枯燥，都花费在这本书上了，其中艰辛只有自己知道。
 
@@ -32,7 +32,7 @@
 
 写这本书用了两年，**而真正消化、理解、研究这些算法知识，我用了整整十年**，十年前我就开始写算法文章，妄图闯进算法的大门，这一写就是十年。
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209181522.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/177997b373d78b7fd275a1ed.webp' width=500 alt=''> </img></div>
 
 **真的是十年所学，两年打磨，终成《代码随想录》！**
 
@@ -48,37 +48,37 @@
 
 与此同时，也几乎每天都会有录友来专门私信我来表达自己的感激：
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209182433.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/46e018c90c8bcc55867f077f.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209182703.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/e18ad39ddce9ad9c80f673f2.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209182735.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/1cc793af0c8ea91e8d43d897.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183109.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/8a6af9f86d854c1df9dbb1a1.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183144.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/11acd68ca976d0c41a864ef4.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183638.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/d601aa6140e7ef825d44f966.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183233.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/ada94292a2d72e7e350a892d.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183324.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/171cf3521e5bb3594ca6256f.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183356.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/61085175fa099d3d81f74675.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183431.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/1abe23d8277354c694e764e5.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183003.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/447d64b2aba4f42466935343.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209182519.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/bd9bd709de7e227cf2192c32.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183451.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/c951e12ae72966ed37e94f7d.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209183524.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/06531b4b83747d160081a2d9.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209182638.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/ade510f1b1370e13aac3c823.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209182809.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/064ff70b6d40bfb35b7ea026.webp' width=500 alt=''> </img></div>
 
 这些都是大家与“代码随想录”之间的故事，也欢迎大家在文章留言，说一说自己和 “代码随想录”之间的故事。
 
@@ -136,14 +136,14 @@
 
 购买方式，可以扫下方二维码，也可以直接[点击这里，京东直达](https://union-click.jd.com/jdc?e=&p=JF8BAMQJK1olXg8EUVhVCkkWAV8IGV8WVAICU24ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYAUF1UDEsQHDZNRwYlGFh6NVkPcRdyHWwMZRlLHlQDUj02eEcbM244GFIXWQYAUV5VOHsXBF9edVsUXAcDVVtdDUgnAl8IHFkdXw4BU1lfCkoRM2gIEmtIFVpKAxVtOHsUM184G2sWbURsUVpcCEMVAjgIHAxBWFYAAVdfXE8QBGkBGQsdCQEFVgttCkoWB2Y4) 
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211213180559.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/68cc0940294f9524f172ac48.webp' width=500 alt=''> </img></div>
 
 
 ## 目录
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211211092942.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/58d60614618be353d5280d37.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/海报.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/9183d89b6ef3d2ab5c996728.webp' width=500 alt=''> </img></div>
 
 这里不少录友会问，书的内容和Github:https://github.com/youngyangyang04/leetcode-master，和网站:programmercarl.com 有什么区别呢？
 
@@ -153,11 +153,11 @@
 
 **《代码随想录》的排版看起来非常舒服，会让你发现 原来学算法 会上瘾！**
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211210211416.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/d15adfa7ff7d60876a0a5453.webp' width=500 alt=''> </img></div>
 
 《代码随想录》的推荐语，我都是颇为用心，不是随随便便找个人写一写推荐语来凑数的。
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211210155922.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/2c18fd134ed60bbede31bb3d.webp' width=500 alt=''> </img></div>
 
 哈工大计算机王院长，百度杰出架构师猛哥，腾讯专家工程师强哥，王道论坛创始人风华哥，**他们是在我学习工作的不同阶段里对我影响非常大的顶级巨佬**。
 
@@ -175,13 +175,13 @@
 
 《代码随想录》这就要和大家见面了，其实很多录友已经迫不及待：
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211204121717.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/9779af2641b60681945b6085.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211204215908.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/e79959764f3d4522908c8254.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211205164800.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/a2b0baa9892ae3c4d90e4a25.webp' width=500 alt=''> </img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211209100401.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/ded534aa5f025fe4e102ade3.webp' width=500 alt=''> </img></div>
 
 这本书原价还挺贵的（毕竟比较厚），但这里申请到了京东五折优惠，大家可以速度下手了。
 
@@ -191,7 +191,7 @@
 
 购买方式，可以扫下方二维码，也可以直接[点击这里，京东直达](https://union-click.jd.com/jdc?e=&p=JF8BAMQJK1olXg8EUVhVCkkWAV8IGV8WVAICU24ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYAUF1UDEsQHDZNRwYlGFh6NVkPcRdyHWwMZRlLHlQDUj02eEcbM244GFIXWQYAUV5VOHsXBF9edVsUXAcDVVtdDUgnAl8IHFkdXw4BU1lfCkoRM2gIEmtIFVpKAxVtOHsUM184G2sWbURsUVpcCEMVAjgIHAxBWFYAAVdfXE8QBGkBGQsdCQEFVgttCkoWB2Y4) 
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20211213180559.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/68cc0940294f9524f172ac48.webp' width=500 alt=''> </img></div>
 
 最后也感谢录友们的陪伴，真心希望大家都有一个好的前程！
 

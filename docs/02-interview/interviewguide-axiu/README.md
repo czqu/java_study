@@ -22,7 +22,7 @@
   		<tbody>
             <tr>
                <td align="center" valign="middle">
-                <a href="https://interviewguide.cn/notes/01-guide/web-guide-reading.html"><img src="http://oss.interviewguide.cn/img/202403211649868.png" width="900px"></a>
+                <a href="https://interviewguide.cn/notes/01-guide/web-guide-reading.html"><img src="../../_assets/e9fb0be727c783e18c6570a2.webp" width="900px"></a>
               </td>       
             </tr>
   		</tbody>
@@ -369,8 +369,8 @@
   </p>
 </div>
 <figure align="center">
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/picture/202205212323495.png" alt="校招一群" style="zoom: 60%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/picture/202205212323662.png" alt="校招二群" style="zoom: 60%;" /></figure>
+<img src="../../_assets/ee118f90af27524fafb9c229.webp" alt="校招一群" style="zoom: 60%;" />
+  <img src="../../_assets/bd10379cd042cfbbbddfee77.webp" alt="校招二群" style="zoom: 60%;" /></figure>
 
 
 
@@ -380,7 +380,7 @@
 如果您是校招生，比如大三大四或者研究生想要跟千人交流求职，您可以扫描**下方二维码**或者微信搜索：**coderxiu2**，添加阿秀个人微信，备注：个人简短介绍+校招（无备注不通过哦），我拉你入群！
 
 <div align="center">
-    <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/picture/202205211838580.png" width="180px" />
+    <img src="../../_assets/cb15185492494748e40ca405.png" width="180px" />
 </div>
 
 
@@ -394,7 +394,7 @@
 
 没有什么成功是一蹴而就的，有的只是有些人在无声处默默，**来看看就知道了，我想你肯定会觉得相见恨晚的！**
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/picture/202205212015036.jpg" width="180px"></div>
+<div align="center"><img src="../../_assets/b43efc498e1020f1430af0fe.webp" width="180px"></div>
 
 
 
@@ -408,22 +408,22 @@
 **:seedling: 衷心感谢大家对仓库建设的贡献**
 
 <a href="https://github.com/forthespadat">
-    <img src="https://avatars.githubusercontent.com/u/44971298?v=4" style="border-radius:5px" width="50px">
+    <img src="../../_assets/6ace0657dcb75ea0e69cab14.webp" style="border-radius:5px" width="50px">
 </a>
 
 <a href="https://github.com/GrindGold">
-    <img src="https://avatars.githubusercontent.com/u/95928655?v=4" style="border-radius:5px" width="50px">
+    <img src="../../_assets/c2432d3013b7f784df290198.jpg" style="border-radius:5px" width="50px">
 </a>
 
 <a href="https://github.com/stream1080">
-    <img src="https://avatars.githubusercontent.com/u/77672403?v=4)" style="border-radius:5px" width="50px">
+    <img src="../../_assets/b915a0bd4b6b8a5016af9b34.png" style="border-radius:5px" width="50px">
 </a> 
 <a href="https://github.com/lttzz">
-    <img src="https://avatars.githubusercontent.com/u/29999217?v=4" style="border-radius:5px" width="50px">
+    <img src="../../_assets/fa39c083d8ae768aa7f570e5.jpg" style="border-radius:5px" width="50px">
 </a> 
 
 <a href="https://github.com/iazyt">
-    <img src="https://avatars.githubusercontent.com/u/93831006?v=4" style="border-radius:5px" width="50px">
+    <img src="../../_assets/7e0f639fdc705b89772c0452.webp" style="border-radius:5px" width="50px">
 </a>
 
 

@@ -11,7 +11,7 @@ tags:
   - "Performance"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0422-why-is-redis-so-fast.png)
+![](../../../../_assets/d6f627596347ad3ad58149c1.webp)
 
 There are 3 main reasons as shown in the diagram above.
 

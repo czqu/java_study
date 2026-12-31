@@ -13,7 +13,7 @@ tags:
 
 Below is a diagram showing the evolution of architecture and processes since the 1980s.
 
-![Cloud Native](https://assets.bytebytego.com/diagrams/0413-what-is-cloud-native.png)
+![Cloud Native](../../../../_assets/8b1b0170289ed909235656d6.webp)
 
 Organizations can build and run scalable applications on public, private, and hybrid clouds using cloud native technologies.
 

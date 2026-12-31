@@ -18,7 +18,7 @@
 
  十进制数转二进制采用的是**除 2 取余法**，比如数字 8 转二进制的过程如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/十进制转二进制.png)
+![](../../../../_assets/5ab8ccb3697e3350cd95cf27.webp)
 
 
 接着，我们看看「整数类型」的数字在计算机的存储方式，这其实很简单，也很直观，就是将十进制的数字转换成二进制即可。
@@ -27,21 +27,21 @@
 
 那么，对于 int 类型的数字 1 的二进制数表示如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/int1.png)
+![](../../../../_assets/cbfed14a8cab4c851736e0b9.webp)
 
 而负数就比较特殊了点，负数在计算机中是以「补码」表示的，**所谓的补码就是把正数的二进制全部取反再加 1**，比如 -1 的二进制是把数字 1 的二进制取反后再加 1，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/反码.png)
+![](../../../../_assets/8097fb0fa1c42a04b35f80af.webp)
 
 
 不知道你有没有想过，为什么计算机要用补码的方式来表示负数？在回答这个问题前，我们假设不用补码的方式来表示负数，而只是把最高位的符号标志位变为 1 表示负数，如下图过程：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/非反码.png)
+![](../../../../_assets/f87b0496891990e8bea3341f.webp)
 
 
 如果采用这种方式来表示负数的二进制的话，试想一下 `-2 + 1` 的运算过程，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/非反码运算.png)
+![](../../../../_assets/08870eaa2a24b613572f663d.webp)
 
 
 按道理，`-2 + 1 = -1`，但是上面的运算过程中得到结果却是 `-3`，所可以发现，这种负数的表示方式是不能用常规的加法来计算了，就需要特殊处理，要先判断数字是否为负数，如果是负数就要把加法操作变成减法操作才可以得到正确对结果。
@@ -55,7 +55,7 @@
 
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/补码运算过程.png)
+![](../../../../_assets/9ce55ea27c6f8b977434dc29.webp)
 
 ---
 
@@ -66,7 +66,7 @@
 
 话不多说，我们就以 `8.625` 转二进制作为例子，直接上图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/十进制小数转二进制.png)
+![](../../../../_assets/ce552990e1e3ca8fffa4d956.webp)
 
 
 最后把「整数部分 + 小数部分」结合在一起后，其结果就是 `1000.101`。
@@ -75,7 +75,7 @@
 
 如果我们用相同的方式，来把 `0.1` 转换成二进制，过程如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/无限小数.png)
+![](../../../../_assets/56fa4034e3538ccba345bacc.webp)
 
 可以发现，`0.1` 的二进制表示是无限循环的。
 
@@ -87,7 +87,7 @@
 
 举个例子，二进制 `1010.101` 转十进制的过程，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/小数转二进制2.png)
+![](../../../../_assets/73ed096cd735a20ba831767e.webp)
 
 
 ---
@@ -118,7 +118,7 @@
 现在绝大多数计算机使用的浮点数，一般采用的是 IEEE 制定的国际标准，这种标准形式如下图：
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/IEEE标准.png)
+![](../../../../_assets/39caeefa0c337cd9b617ef31.webp)
 
 
 这三个重要部分的意义如下：
@@ -132,7 +132,7 @@
 用 `32` 位来表示的浮点数，则称为**单精度浮点数**，也就是我们编程语言中的 `float` 变量，而用 `64` 位来表示的浮点数，称为**双精度浮点数**，也就是 `double`  变量，它们的结构如下：
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/float.png)
+![](../../../../_assets/3c4ebd12e929be6a0565865d.webp)
 
 
 可以看到：
@@ -145,7 +145,7 @@
 
 我们就以 `10.625` 作为例子，看看这个数字在 float 里是如何存储的。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/float存储.png)
+![](../../../../_assets/fe29e537a11928290c8a2ba8.webp)
 
 首先，我们计算出 10.625 的二进制小数为 1010.101。
 
@@ -173,12 +173,12 @@ float 的指数部分是 8 位，IEEE 标准规定单精度浮点的指数取值
 
 那么，对于我们在从 float 的二进制浮点数转换成十进制时，要考虑到这个隐含的 1，转换公式如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/float公式.png)
+![](../../../../_assets/47241ab441f55b00b2b8176f.webp)
 
 举个例子，我们把下图这个 float 的数据转换成十进制，过程如下：
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/float转二进制例子.png)
+![](../../../../_assets/fcde428c80c9f654eaa012cd.webp)
 
 ---
 
@@ -195,7 +195,7 @@ float 的指数部分是 8 位，IEEE 标准规定单精度浮点的指数取值
 偷个懒，我就不自己手动算了，可以使用 binaryconvert 这个工具，将十进制 0.1 小数转换成 float 浮点数：
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/0.1工具.png)
+![](../../../../_assets/c61c5983d17bad0454a9b4e3.webp)
 
 
 可以看到，8 位指数部分是 `01111011`，23 位的尾数部分是 `10011001100110011001101`，可以看到尾数部分是 `0011` 是一直循环的，只不过尾数是有长度限制的，所以只会显示一部分，所以是一个近似值，精度十分有限。
@@ -203,7 +203,7 @@ float 的指数部分是 8 位，IEEE 标准规定单精度浮点的指数取值
 
 接下来，我们看看 0.2 的 float 浮点数：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/0.2工具.png)
+![](../../../../_assets/75a29e677f6be69b29a1f947.webp)
 
 
 可以看到，8 位指数部分是 `01111100`，稍微和 0.1 的指数不同，23 位的尾数部分是 `10011001100110011001101` 和 0.1 的尾数部分是相同的，也是一个近似值。
@@ -212,15 +212,15 @@ float 的指数部分是 8 位，IEEE 标准规定单精度浮点的指数取值
 
  0.1 的二进制浮点数转换成十进制的结果是 `0.100000001490116119384765625`：
 
-  ![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/0.1浮点数转二进制小数.png)
+  ![](../../../../_assets/dc178d9800e2ceebbf3c449b.webp)
 
  0.2 的二进制浮点数转换成十进制的结果是 `0.20000000298023223876953125`：
 
- ![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/0.2浮点数转换.png)
+ ![](../../../../_assets/f560f3a60af5c3e80147581a.webp)
 
  这两个结果相加就是 `0.300000004470348358154296875`：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/0.1%2B0.2.png)
+![](../../../../_assets/896a7fff4119ccda2f1c4623.webp)
 
 
 所以，你会看到**在计算机中 0.1 + 0.2 并不等于完整的 0.3**。
@@ -230,7 +230,7 @@ float 的指数部分是 8 位，IEEE 标准规定单精度浮点的指数取值
 
 我们在 JavaScript 里执行 0.1 + 0.2，你会得到下面这个结果：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/js0.1%2B0.2.png)
+![](../../../../_assets/8789bd26b5edb30383fbb892.webp)
 
 结果和我们前面推到的类似，因为 JavaScript 对于数字都是使用 IEEE 754 标准下的双精度浮点类型来存储的。
 

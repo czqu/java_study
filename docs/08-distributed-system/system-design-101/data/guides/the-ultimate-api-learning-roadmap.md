@@ -11,7 +11,7 @@ tags:
   - Roadmap
 ---
 
-![](https://assets.bytebytego.com/diagrams/0361-the-ultimate-api-learning-roadmap.png)
+![](../../../../_assets/f741f37bc1c0f5603bd2936f.webp)
 
 APIs are the backbone of communication over the Internet. Every developer needs to learn about APIs. Here’s a roadmap that covers the most important topics:
 

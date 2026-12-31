@@ -11,7 +11,7 @@ tags:
   - "operating-systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0253-learn-linux.png)
+![](../../../../_assets/29c31d4c8c8f08fb10a68f33.webp)
 
 Here are the five important components of Linux:
 

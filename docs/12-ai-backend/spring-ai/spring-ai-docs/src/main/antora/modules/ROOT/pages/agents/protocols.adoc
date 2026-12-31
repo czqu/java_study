@@ -4,7 +4,7 @@
 An agent rarely works alone.
 Three open protocols connect it to the rest of the system: to its tools, to other agents, and to the editor or command line that a person works in.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-agentic-protocols.svg[An agent client talks ACP to several agents; the agents talk A2A to each other and MCP to their MCP servers,760]
+image::../../../../../../../../../../_assets/51a0fc1b2cadc4395840b6cf.svg[An agent client talks ACP to several agents; the agents talk A2A to each other and MCP to their MCP servers,760]
 
 [cols="1,2,3", options="header"]
 |===

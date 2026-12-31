@@ -15,7 +15,7 @@
 
 持久化（Persistence），即把数据（如内存中的对象）保存到可永久保存的存储设备中（如磁盘）。持久化的主要应用是将内存中的对象存储在数据库中，或者存储在磁盘文件中、XML数据文件中等等。
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025211500.png" width=""/> </div><br>
+<div align="center">  <img src="../../../../_assets/d5e29e0e9c87689b5af4de71.png" width=""/> </div><br>
 
 还可以从如下两个层面简单的理解持久化 ：
 
@@ -65,7 +65,7 @@ save ""
 
 **bgsave工作机制**
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025211619.png" width="300"/> </div><br>
+<div align="center">  <img src="../../../../_assets/4fddaf427afe4b48f239deca.webp" width="300"/> </div><br>
 
 （1）执行bgsave命令，Redis父进程判断当前是否存在正在执行的子进 程，如RDB/AOF子进程，如果存在，bgsave命令直接返回。
 
@@ -89,7 +89,7 @@ AOF文件名 通过appendfilename配置设置，默认文件名是appendonly.aof
 
 AOF的工作流程操作：命令写入 （append）、文件同步（sync）、文件重写（rewrite）、重启加载 （load）。
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025211644.png" width="200"/> </div><br>
+<div align="center">  <img src="../../../../_assets/7fb7a4f9179d3d4145266edd.webp" width="200"/> </div><br>
 
 （1）所有的写入命令会追加到aof_buf（缓冲区）中。
 
@@ -123,7 +123,7 @@ auto-aof-rewrite-percentage：代表当前AOF文件空间 （aof_current_size）
 
 其中aof_current_size和aof_base_size可以在info Persistence统计信息中查看。
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025211707.png" width="300"/> </div><br>
+<div align="center">  <img src="../../../../_assets/2c2cdfe42242db141b0ca25b.webp" width="300"/> </div><br>
 
 AOF文件重写后为什么会变小？
 
@@ -133,7 +133,7 @@ AOF文件重写后为什么会变小？
 
 **AOF文件数据恢复**
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025211835.png" width="300"/> </div><br>
+<div align="center">  <img src="../../../../_assets/fd57f9b9db7c308ae6c3482d.webp" width="300"/> </div><br>
 
 数据恢复流程说明：
 

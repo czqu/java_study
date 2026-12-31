@@ -167,7 +167,7 @@ public class App {
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/collecting-parameter/etc/collecting-parameter.urm.png "معامل الجمع")
+![alt text](../../../../../_assets/bfe57461192b180fb5700d15.webp "معامل الجمع")
 
 ## قابلية التطبيق
 

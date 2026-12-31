@@ -82,8 +82,8 @@
                  </plugin>
  
                  
-![使用](https://raw.githubusercontent.com/qiurunze123/imageall/master/mybatis1.png)
-![使用](https://raw.githubusercontent.com/qiurunze123/imageall/master/mybatis2.png)
+![使用](../../../_assets/ec1dd6407f03db8a5b6f15d2.png)
+![使用](../../../_assets/d3cd4991d18687e9101a8593.webp)
 
 ### generatorConfig.xml 内容解析?
     已在其中备注,详细内容请见generatorConfig.xml

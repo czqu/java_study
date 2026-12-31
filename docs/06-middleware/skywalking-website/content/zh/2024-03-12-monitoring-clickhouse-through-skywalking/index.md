@@ -194,11 +194,11 @@ service:
 
 服务仪表盘主要展示整个集群相关的指标。
 
-![clickhouse-service-monitoring](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-03-12-monitoring-clickhouse-through-skywalking/clickhouse-service-monitoring.png)
+![clickhouse-service-monitoring](../../../../../_assets/dd1d55031f3efc95ce1a9b9b.webp)
 
 实例仪表盘主要展示单个实例相关的指标。
 
-![clickhouse-instance-monitoring](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-03-12-monitoring-clickhouse-through-skywalking/clickhouse-instance-monitoring.png)
+![clickhouse-instance-monitoring](../../../../../_assets/3eff8ae21396170406486f1e.webp)
 
 ### 关于指标
 

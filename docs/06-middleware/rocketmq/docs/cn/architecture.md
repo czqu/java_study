@@ -1,7 +1,7 @@
 # 架构设计
 ---
 ## 1 技术架构
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_architecture_1.png)
+![](../../../../_assets/30920edd4e2216a3edf8e4ed.webp)
 
 RocketMQ架构上主要分为四部分，如上图所示：
 
@@ -18,12 +18,12 @@ RocketMQ架构上主要分为四部分，如上图所示：
     4. HA Service：高可用服务，提供Master Broker 和 Slave Broker之间的数据同步功能。
     5. Index Service：根据特定的Message key对投递到Broker的消息进行索引服务，以提供消息的快速查询。
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_architecture_2.png)
+![](../../../../_assets/50f71a79dcbe8e579c7b2c4a.webp)
 
 ## 2 部署架构
 
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_architecture_3.png)
+![](../../../../_assets/c389b30a90ba22e026187c45.webp)
 
 
 ### RocketMQ 网络部署特点

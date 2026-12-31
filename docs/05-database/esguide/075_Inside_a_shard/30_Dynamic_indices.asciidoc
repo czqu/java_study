@@ -13,7 +13,7 @@ Elasticsearch 基于 Lucene, 这个 java 库引入了 _按段搜索_ 的概念�
 
 [[img-index-segments]]
 .一个 Lucene 索引包含一个提交点和三个段
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1101.png["A Lucene index with a commit point and three segments"]
+image::../../../_assets/701e27279d4586b666699174.webp["A Lucene index with a commit point and three segments"]
 
 .索引与分片的比较
 ***************************************
@@ -41,11 +41,11 @@ image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definiti
 
 [[img-memory-buffer]]
 .一个在内存缓存中包含新文档的 Lucene 索引
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1102.png["A Lucene index with new documents in the in-memory buffer, ready to commit"]
+image::../../../_assets/eab22342f6eddf75db70d33a.webp["A Lucene index with new documents in the in-memory buffer, ready to commit"]
 
 [[img-post-commit]]
 .在一次提交后，一个新的段被添加到提交点而且缓存被清空。
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1103.png["After a commit, a new segment is added to the index and the buffer is cleared"]
+image::../../../_assets/0f44fefd8c80c20bee9ba425.webp["After a commit, a new segment is added to the index and the buffer is cleared"]
 
 当一个查询被触发，所有已知的段按顺序被查询。词项统计会对所有段的结果进行聚合，以保证每个词和每个文档的关联都被准确计算。
 这种方式可以用相对较低的成本将新文档添加到索引。

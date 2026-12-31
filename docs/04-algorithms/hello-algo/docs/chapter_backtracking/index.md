@@ -1,6 +1,6 @@
 # 回溯
 
-![回溯](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_backtracking.jpg)
+![回溯](../../../../_assets/2f305370b17834eaecb9cbd0.webp)
 
 !!! abstract
 

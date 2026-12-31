@@ -138,7 +138,7 @@ Pool available=0 inUse=3
 
 ## Diagrama de Clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/object-pool/etc/object-pool.png "Object Pool")
+![alt text](../../../../../_assets/df015e96d013da63cd8c1be5.png "Object Pool")
 
 ## Aplicabilidad
 

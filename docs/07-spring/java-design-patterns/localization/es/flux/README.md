@@ -14,7 +14,7 @@ central, a los distintos almacenes que contienen los datos de la aplicación y l
 que actualiza todas las vistas afectadas.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/flux/etc/flux.png "Flux")
+![alt text](../../../../../_assets/79feda109e9aaadf69273ef9.png "Flux")
 
 ## Aplicabilidad
 Utilice el patrón Flux cuando

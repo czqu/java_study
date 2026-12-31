@@ -6,7 +6,7 @@
 
 在 Linux 上，Docker 启动时会创建默认网桥 `docker0`，未指定网络的容器都连接到它：
 
-![容器 A 和容器 B 通过 veth 对连接宿主机的 docker0 网桥，访问互联网的流量经宿主机转发，从物理网卡 eth0 发出](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/09_network/_images/bridge-overview.svg)
+![容器 A 和容器 B 通过 veth 对连接宿主机的 docker0 网桥，访问互联网的流量经宿主机转发，从物理网卡 eth0 发出](../../../_assets/e87cc124231e1d0245aa5a84.svg)
 
 ## 本章内容
 

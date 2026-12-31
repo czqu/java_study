@@ -31,7 +31,7 @@ TCP/IP 网络模型共有 4 层，分别是应用层、传输层、网络层和�
 
 TCP/IP 网络模型相比 OSI 网络模型简化了不少，也更加易记，它们之间的关系如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/OSI与TCP.png)
+![](../../../../_assets/7b2ede021c287b0ba0bb39d3.webp)
 
 不过，我们常说的七层和四层负载均衡，是用 OSI 网络模型来描述的，七层对应的是应用层，四层对应的是传输层。
 
@@ -46,7 +46,7 @@ TCP/IP 网络模型相比 OSI 网络模型简化了不少，也更加易记，�
 
 你从下面这张图可以看到，应用层数据在每一层的封装格式。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/封装.png)
+![](../../../../_assets/c06a66dbf5545d339bae2a8b.webp)
 
 其中：
 
@@ -60,7 +60,7 @@ TCP/IP 网络模型相比 OSI 网络模型简化了不少，也更加易记，�
 
 知道了 TCP/IP 网络模型，以及网络包的封装原理后，那么 Linux 网络协议栈的样子，你想必猜到了大概，它其实就类似于 TCP/IP 的四层结构：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/协议栈.png)
+![](../../../../_assets/257a38df4a9c682e3f5efcb4.webp)
 
 
 从上图的的网络协议栈，你可以看到：
@@ -112,7 +112,7 @@ ksoftirqd 线程会从 Ring Buffer 中获取一个数据帧，用 sk_buff 表示
 
 至此，一个网络包的接收过程就已经结束了，你也可以从下图左边部分看到网络包接收的流程，右边部分刚好反过来，它是网络包发送的流程。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/收发流程.png)
+![](../../../../_assets/8524f83e01e29aba1889b73c.webp)
 
 ## Linux 发送网络包的流程
 
@@ -136,7 +136,7 @@ ksoftirqd 线程会从 Ring Buffer 中获取一个数据帧，用 sk_buff 表示
 
 你可以从下面这张图看到，当发送报文时，data 指针的移动过程。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E5%A4%9A%E8%B7%AF%E5%A4%8D%E7%94%A8/sk_buff.jpg)
+![](../../../../_assets/55d90bbf7166bf7ffb6ee275.webp)
 
 至此，传输层的工作也就都完成了。
 
@@ -180,5 +180,5 @@ TCP/IP 模型主要分为应用层、传输层、网络层、网络接口层四�
 
 哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，别忘记关注我哦！
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 

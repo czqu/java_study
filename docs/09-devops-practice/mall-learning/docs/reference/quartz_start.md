@@ -55,7 +55,7 @@ Seconds Minutes Hours DayofMonth Month DayofWeek
 
 其实CRON表达式无需多记，需要使用的时候直接使用在线生成器就可以了，地址：https://cron.qqe2.com/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/quartz_start_01.png)
+![](../../../../_assets/5bcc973a40c793fbcb1064b8.png)
 
 ## 整合SpringBoot使用
 
@@ -63,7 +63,7 @@ Seconds Minutes Hours DayofMonth Month DayofWeek
 
 - Quartz存储任务信息有两种方式，使用内存或者使用数据库来存储，这里我们采用数据库存储的方式，首先需要新建Quartz的相关表，建表脚本在项目的`resources`目录下，名称为`tables_mysql.sql`，创建成功后数据库中多出11张表；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/quartz_start_02.png)
+![](../../../../_assets/a86c018309b7f32a0eac4fb1.png)
 
 - 接下来在`pom.xml`中添加Quartz的相关依赖即可，SpringBoot官方已经给我们提供好了相关Starter；
 
@@ -312,7 +312,7 @@ public class ScheduleController {
 
 - 调用定时发送邮件接口测试；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/quartz_start_03.png)
+![](../../../../_assets/a4195062b51cfcad09be88af.png)
 
 - 到点之后发现控制台已经打印任务执行信息；
 
@@ -322,7 +322,7 @@ public class ScheduleController {
 
 - 使用CRON表达式来启动一个定时任务，从0s开始，每隔10s执行一次；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/quartz_start_04.png)
+![](../../../../_assets/8e619ee29d3a8c223d39fab1.png)
 
 - 控制台每隔10s打印任务执行信息；
 
@@ -336,7 +336,7 @@ public class ScheduleController {
 
 - 我们可以通过启动任务返回的`jobName`，调用取消定时任务的接口来取消任务，调用成功后定时任务不在执行。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/quartz_start_05.png)
+![](../../../../_assets/9c489080255a589129816b55.png)
 
 ## 参考资料
 

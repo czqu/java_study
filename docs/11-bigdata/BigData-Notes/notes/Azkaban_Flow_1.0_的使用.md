@@ -27,7 +27,7 @@ Azkaban 主要通过界面上传配置文件来进行任务的调度。它有两
 
 在 Azkaban 主界面可以创建对应的项目：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-create-project.png"/> </div>
+<div align="center"> <img  src="../../../_assets/0a221007b71e6615a2593082.webp"/> </div>
 
 ### 2.2 任务配置
 
@@ -43,29 +43,29 @@ command=echo 'Hello Azkaban!'
 
 将 `Hello-Azkaban.job ` 打包为 `zip` 压缩文件：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-zip.png"/> </div>
+<div align="center"> <img  src="../../../_assets/8cb3fd7c24a5415ee4788320.png"/> </div>
 
 通过 Web UI 界面上传：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-upload.png"/> </div>
+<div align="center"> <img  src="../../../_assets/59ebe6efabea3fe4e618427a.webp"/> </div>
 
 上传成功后可以看到对应的 Flows：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-flows.png"/> </div>
+<div align="center"> <img  src="../../../_assets/3e65f6aa0df2d69de766eef8.webp"/> </div>
 
 ### 2.4 执行任务
 
 点击页面上的 `Execute Flow` 执行任务：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-execute.png"/> </div>
+<div align="center"> <img  src="../../../_assets/13efacb855784fbc1b50384e.webp"/> </div>
 
 ### 2.5 执行结果
 
 点击 `detail` 可以查看到任务的执行日志：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-successed.png"/> </div>
+<div align="center"> <img  src="../../../_assets/dcf8ca8b1683adf6efbb0962.webp"/> </div>
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-log.png"/> </div>
+<div align="center"> <img  src="../../../_assets/f0a77fe27c79f613300c55ec.webp"/> </div>
 
 ## 三、多任务调度
 
@@ -114,17 +114,17 @@ dependencies=Task-D
 
 压缩后进行上传，这里需要注意的是一个 Project 只能接收一个压缩包，这里我还沿用上面的 Project，默认后面的压缩包会覆盖前面的压缩包：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-task-abcde-zip.png"/> </div>
+<div align="center"> <img  src="../../../_assets/7124ff7a260330adc7c92d4f.png"/> </div>
 
 ### 3.3 依赖关系
 
 多个任务存在依赖时，默认采用最后一个任务的文件名作为 Flow 的名称，其依赖关系如图：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-dependencies.png"/> </div>
+<div align="center"> <img  src="../../../_assets/ba5c146721f9a3f9c94b327b.webp"/> </div>
 
 ### 3.4 执行结果
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-task-abcde.png"/> </div>
+<div align="center"> <img  src="../../../_assets/0aba05f22b8f83c849f10548.webp"/> </div>
 
 从这个案例可以看出，Flow1.0 无法通过一个 job 文件来完成多个任务的配置，但是 Flow 2.0 就很好的解决了这个问题。
 
@@ -139,7 +139,7 @@ command=/usr/app/hadoop-2.6.0-cdh5.15.2/bin/hadoop fs -ls /
 
 执行结果：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-hdfs.png"/> </div>
+<div align="center"> <img  src="../../../_assets/d6cf4b08d8e5f864a9139fb8.webp"/> </div>
 
 ## 五、调度MR作业
 
@@ -152,7 +152,7 @@ command=/usr/app/hadoop-2.6.0-cdh5.15.2/bin/hadoop jar /usr/app/hadoop-2.6.0-cdh
 
 执行结果：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-mr.png"/> </div>
+<div align="center"> <img  src="../../../_assets/e318067b59bffd474266a1fd.webp"/> </div>
 
 ## 六、调度Hive作业
 
@@ -185,25 +185,25 @@ desc emp;
 
 打包的时候将 `job` 文件与 `sql` 文件一并进行打包：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-hive.png"/> </div>
+<div align="center"> <img  src="../../../_assets/780ff63e6a21068afcf4d556.png"/> </div>
 
 执行结果如下：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-hive-result.png"/> </div>
+<div align="center"> <img  src="../../../_assets/22ad2ba3f5c3ad26b5de2379.webp"/> </div>
 
 ## 七、在线修改作业配置
 
 在测试时，我们可能需要频繁修改配置，如果每次修改都要重新打包上传，这会比较麻烦。所以 Azkaban 支持配置的在线修改，点击需要修改的 Flow，就可以进入详情页面：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-project-edit.png"/> </div>
+<div align="center"> <img  src="../../../_assets/2e9fdb19d38ebc6e3fadcbe6.webp"/> </div>
 
 在详情页面点击 `Eidt` 按钮可以进入编辑页面：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-edit.png"/> </div>
+<div align="center"> <img  src="../../../_assets/39e4e359ce9aee7cd59a732c.webp"/> </div>
 
 在编辑页面可以新增配置或者修改配置：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-click-edit.png"/> </div>
+<div align="center"> <img  src="../../../_assets/1f6dac01ae3eb8a68eed7212.webp"/> </div>
 
 ## 附：可能出现的问题
 
@@ -213,7 +213,7 @@ desc emp;
 Cannot request memory (Xms 0 kb, Xmx 0 kb) from system for job
 ```
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-memory.png"/> </div>
+<div align="center"> <img  src="../../../_assets/7541f7baba28b6638ec7c099.webp"/> </div>
 
 如果你的执行主机没办法增大内存，那么可以通过修改 `plugins/jobtypes/` 目录下的 `commonprivate.properties` 文件来关闭内存检查，配置如下：
 
@@ -225,4 +225,4 @@ memCheck.enabled=false
 
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

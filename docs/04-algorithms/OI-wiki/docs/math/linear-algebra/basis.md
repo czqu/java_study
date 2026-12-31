@@ -75,25 +75,25 @@ OI 中有关线性基的应用一般只涉及两类线性空间：$n$ 维实线�
 
 1.  如图
 
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/linear-algebra/images/basis-1.svg)
+    ![](../../../../../_assets/58764343a065ac20293e7791.svg)
 
     $u,v$ 是一组基．
 
 2.  如图
 
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/linear-algebra/images/basis-2.svg)
+    ![](../../../../../_assets/fa39d12cd1ca5063ff2d16e8.svg)
 
     $u,v$ 是一组基．
 
 3.  如图
 
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/linear-algebra/images/basis-3.svg)
+    ![](../../../../../_assets/e3ffb70b4aed1353be90f47f.svg)
 
     $u,v$ 不是一组基，因为 $u=-v$.
 
 4.  如图
 
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/linear-algebra/images/basis-4.svg)
+    ![](../../../../../_assets/765a541e77876bba92c389b0.svg)
 
     $u,v,w$ 不是一组基，因为 $u+4v+6w=\theta$.
 

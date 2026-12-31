@@ -9,7 +9,7 @@ description: Apache ShenYu 是一个异步的，高性能的，跨语言的，�
 
 # 架构图
 
- ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/architecture/shenyu-architecture-3d.png)
+ ![](../../../../../../_assets/36c3aa38b42da9bc79feed63.webp)
 
 # 什么是 Apache ShenYu
 
@@ -38,7 +38,7 @@ description: Apache ShenYu 是一个异步的，高性能的，跨语言的，�
 
 # 脑图
 
-![](https://shenyu.apache.org/img/shenyu/activite/shenyu-xmind.png)
+![](../../../../../../_assets/16879bec46adb177f56feaa6.webp)
 
 # 快速开始 (docker)
 
@@ -142,9 +142,9 @@ curl --location --request POST 'http://localhost:9195/shenyu/plugin/selectorAndR
 
   Apache ShenYu通过监听ZooKeeper节点(或WebSocket push，HTTP long polling)，在后台管理中用户更改配置信息时动态更新缓存。
   
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-config-processor-en.png)
+  ![](../../../../../../_assets/1f7bcaa7d98e4a3f875fb5e5.webp)
   
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/config-strategy-processor-en.png)
+  ![](../../../../../../_assets/e52966011755485ee51a4fda.webp)
 
 ---
 
@@ -156,7 +156,7 @@ curl --location --request POST 'http://localhost:9195/shenyu/plugin/selectorAndR
 
 # Stargazers over time
 
-<a href="https://starchart.cc/apache/incubator-shenyu.svg"><img src="https://starchart.cc/apache/incubator-shenyu.svg"/></a>
+<a href="https://starchart.cc/apache/incubator-shenyu.svg"><img src="../../../../../../_assets/f3c470606ed746955bd9b4ca.svg"/></a>
 
 ---
 

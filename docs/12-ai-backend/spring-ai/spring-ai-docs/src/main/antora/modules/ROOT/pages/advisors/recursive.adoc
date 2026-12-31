@@ -10,7 +10,7 @@ It is the pattern for any loop around the model:
 * evaluating an answer and asking for a better one;
 * retrying with a changed request.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-advisor-recursive.svg[A recursive advisor,560,opts=inline]
+image::../../../../../../../../../../_assets/667d31d7355098ee0aaf469f.svg[A recursive advisor,560,opts=inline]
 
 == How It Works
 

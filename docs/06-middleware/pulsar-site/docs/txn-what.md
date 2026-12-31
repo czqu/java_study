@@ -43,7 +43,7 @@ Stream processing on Pulsar is a `consume-process-produce` operation on Pulsar t
 
 * `Produce`: a sink operator that runs a Pulsar producer writes the resulting messages to one or multiple Pulsar topics.
 
-![Stream processing on Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-2.png)
+![Stream processing on Pulsar](../../../_assets/15308a0086df84dbed3c1486.webp)
 
 Pulsar transactions support end-to-end exactly-once stream processing, which means messages are not lost from a source operator and messages are not duplicated to a sink operator.
 

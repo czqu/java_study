@@ -24,7 +24,7 @@ Gossip 最早由[施乐公司](https://en.wikipedia.org/wiki/Xerox)（Xerox，�
 
 :::center
 
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/consensus/images/gossip.gif)
+![](../../../../_assets/9e80a4ed336bad9e75c9802e.webp)
 
 Gossip 传播示意图（[图片来源](https://managementfromscratch.wordpress.com/2016/04/01/introduction-to-gossip/)）
 

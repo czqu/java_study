@@ -38,7 +38,7 @@ description: sofa插件
 
 ## 2.1 插件使用流程图
 
-![image-20220827001111840](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/procedure_chart_zh.png)
+![image-20220827001111840](../../../../../../../../_assets/a15fb3ab81d844688c40e276.webp)
 
 ## 2.2 导入pom
 
@@ -127,14 +127,14 @@ public class SofaClientMultiParamServiceImpl implements SofaClientMultiParamServ
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理-> `sofa` ，设置为开启。
 
-  ![image-20220827003924276](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/enable_sofa_zh.png)
+  ![image-20220827003924276](../../../../../../../../_assets/09e1cfdd35bd91c480d27cea.webp)
 
 
 ## 2.5 配置插件
 
 ### 2.5.1 配置注册中心参数
 
-![image-20220827004626827](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/sofa_registry_config_zh.png)
+![image-20220827004626827](../../../../../../../../_assets/86f68799ef69081cf209ec15.webp)
 
 - `protocol`: 注册中心协议，目前支持 zookeeper、consul、nacos。
 - `register`: 注册中心的服务 IP 和 PORT。
@@ -147,7 +147,7 @@ public class SofaClientMultiParamServiceImpl implements SofaClientMultiParamServ
 
 > 流量需要经过选择器匹配。
 
-![image-20220827004904249](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/selector_config_zh.png)
+![image-20220827004904249](../../../../../../../../_assets/5503c4ee819335d11a0e4a66.webp)
 
 - 通过`@ShenyuSofaClient`注解自动配置选择器。
 
@@ -155,7 +155,7 @@ public class SofaClientMultiParamServiceImpl implements SofaClientMultiParamServ
 
 > 流量经过选择器匹配成功之后，会进入规则来进行最终的流量匹配。
 
-![image-20220827004945226](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/rule_config_zh.png)
+![image-20220827004945226](../../../../../../../../_assets/f9e6b385078f64c593d516f7.webp)
 
 - 通过`@ShenyuSofaClient`注解自动配置选择器。
 
@@ -163,7 +163,7 @@ public class SofaClientMultiParamServiceImpl implements SofaClientMultiParamServ
 
 > 当`sofa` 应用客户端接入到`Apache ShenYu`网关时，会自动注册，可以在 `shenyu-admin`后台管理系统的基础配置 `-->` 元数据管理中查看，每一个`sofa`接口方法，都会对应一条元数据。
 
-![image-20220827005042417](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/metadata_config_zh.png)
+![image-20220827005042417](../../../../../../../../_assets/487358803aee56337755464c.webp)
 
 - 应用名称：该条元数据所属的应用名称。
 
@@ -203,10 +203,10 @@ public class SofaClientMultiParamServiceImpl implements SofaClientMultiParamServ
 
 #### 2.6.2.6 请求服务并且验证结果
 
-![image-20220828012420068](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/check_request_zh.png)
+![image-20220828012420068](../../../../../../../../_assets/17d912b97da08c1ec9e022a6.webp)
 
 # 3. 如何禁用插件
 
 - 在 shenyu-admin --> 基础配置 --> 插件管理 --> 关闭 sofa 插件状态
 
-![image-20220827010106265](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sofa/close_sofa_zh.png)
+![image-20220827010106265](../../../../../../../../_assets/7b8b02b622ebdeb9e65ec2cf.webp)

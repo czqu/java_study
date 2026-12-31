@@ -17,7 +17,7 @@
 
 Much of Gradle's functionality is delivered via plugins, including core plugins distributed with Gradle, third-party plugins, and custom plugins defined within builds.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-15.png[]
+image::../../../../../_assets/c2749a7d9f7ca0052c917580.webp[]
 
 [[sec:what_plugins_do]]
 Plugins introduce new tasks (e.g., `JavaCompile`), domain objects (e.g., `SourceSet`), conventions (e.g., locating Java source at `src/main/java`), and extend core or other plugin objects.
@@ -475,7 +475,7 @@ include::sample[dir="snippets/fundamentals/authoring-builds/publishing/groovy", 
 
 Running `gradle publish` in the sample directory creates the following Maven repository layout (the Ivy layout is similar):
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-markers.png[]
+image::../../../../../_assets/7cfebff287fb271f2cf7125e.webp[]
 
 [[sec:plugin_manager]]
 == Applying and Detecting Plugins Programmatically

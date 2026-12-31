@@ -113,7 +113,7 @@ public static Trampoline<Integer> loop(int times, int prod) {
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/trampoline/etc/trampoline_urm.png "Trampoline pattern class diagram")
+![alt text](../../../../../_assets/50488f444abda2bba7a6652f.webp "Trampoline pattern class diagram")
 
 ## 适用场景
 

@@ -1,4 +1,6 @@
 # 12 · AI 后端与 LLM 应用开发（Java 生态为主 · 开源文字资料合集）
+> **图片说明（2027-01-01 更新）**：本目录文档引用的图片现已全部下载、压缩并集中存放在仓库根目录的 `docs/_assets/`，正文中的图片链接已改写为本地相对路径（离线可看图）。本文件及 `SOURCES.md` 中早先关于“图片外链 / 未落盘 / 需联网看图”的描述属于历史记录，不再适用；详情见根目录 `README.md`。
+
 
 本目录收录 **AI 后端 / LLM 应用开发** 方向的开源文字资料，以 **Java 生态**为主：**Spring AI**（官方英文参考文档）、**Spring AI Alibaba**（官方中文文档站 + 主仓库文档）、**LangChain4j**（官方英文文档 + 示例）、**MCP for Java**（Model Context Protocol Java SDK 与 Spring AI MCP 章节），并补充 **RAG / 向量库 / Agent / 工作流** 专题、两个中文 **Spring AI 实战教程**仓库，以及一份中文 **通用 LLM 应用开发教程**（Python 为主，用于理解 RAG / 知识库 / 评测的通用方法论）。适合 Java 后端开发者从「会调大模型 API」进阶到「能把 RAG / Agent / MCP 做成生产级后端服务」。
 

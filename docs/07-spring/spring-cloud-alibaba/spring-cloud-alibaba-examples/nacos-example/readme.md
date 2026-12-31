@@ -236,7 +236,7 @@ spring.cloud.nacos.config.namespace=NAMESPACE
 
 Enter `http://127.0.0.1:18084/nacos/bean` in the browser address bar and click turn around to see that the data is successfully obtained from the Nacos Server.
 
-![get](https://tva1.sinaimg.cn/large/e6c9d24ely1h2gbowleyrj20o40bo753.jpg)
+![get](../../../../_assets/a3b1ad9793f789a92291c6e9.webp)
 
 ##### Verify dynamic refresh
 
@@ -248,7 +248,7 @@ Enter `http://127.0.0.1:18084/nacos/bean` in the browser address bar and click t
 
 2. Type `http://127.0.0.1:18084/nacos/bean` in the address bar of the browser and click Turn, and you can see that the application obtains the latest data from the Nacos Server, and the group becomes the DEFAULT _ GROUP.
 
-![refresh](https://tva1.sinaimg.cn/large/e6c9d24ely1h2gbpram9rj20nq0ccmxz.jpg)
+![refresh](../../../../_assets/4d11351ea5a81651543de0ec.webp)
 
 #### Principle
 
@@ -299,7 +299,7 @@ Before using it, you need to add `spring-boot-starter-actuator` a dependency in 
 
 Spring Boot 3.x can be accessed by visiting http://127.0.0.1:18084/actuator/nacosconfig .
 
-![actuator](https://cdn.nlark.com/lark/0/2018/png/54319/1536986344822-279e1edc-ebca-4201-8362-0ddeff240b85.png)
+![actuator](../../../../_assets/99e07ab5eb7781bd8a62f743.webp)
 
 As shown in the figure above, Sources indicates which Nacos Config configuration items the client has obtained information from, and RefreshHistory indicates the history of dynamic refresh, with a maximum of 20 entries saved. NacosConfig Properties is the configuration of the Nacos Config Starter itself.
 
@@ -388,7 +388,7 @@ Before launching the Nacos Discovery sample for demonstration, take a look at ho
 
 Enter this address `http://127.0.0.1:8848/nacos/v1/ns/catalog/instances?accessToken=XXXXXXXXXXXXXXXXXXXXXXXXXXX&serviceName=service-provider&clusterName=DEFAULT&pageSize=10&pageNo=1&namespaceId=` in the browser and click Jump to see that the service node has been successfully registered to the Nacos Server.
 
-![查询服务](https://cdn.nlark.com/lark/0/2018/png/54319/1536986288092-5cf96af9-9a26-466b-85f6-39ad1d92dfdc.png)
+![查询服务](../../../../_assets/42776cadbf03af142dec6fd5.webp)
 
 #### Service discovery integration Spring Cloud Loadbalancer.
 
@@ -512,11 +512,11 @@ Here's a look at the code for the nacos-discovery-consumer-example project to sh
 
 1. Enter [http://127.0.0.1:18083/echo-rest/1234](http://127.0.0.1:18083/echo-rest/1234) and click Go, you can see that the message "hello Nacos Discovery 1234" returned by nacos-discovery-provider-example in the browser address bar to prove that the service discovery is valid.
 
-![rest](https://cdn.nlark.com/lark/0/2018/png/54319/1536986302124-ee27670d-bdcc-4210-9f5d-875acec6d3ea.png)
+![rest](../../../../_assets/dc39e8233bfd72e963a4d019.webp)
 
 2. Enter [http://127.0.0.1:18083/echo-feign/12345](http://127.0.0.1:18083/echo-feign/12345) and click Go, you can see that the message "hello Nacos Discovery 12345" returned by nacos-discovery-provider-example in the browser address bar to prove that the service discovery is effective.
 
-![feign](https://cdn.nlark.com/lark/0/2018/png/54319/1536986311685-6d0c1f9b-a453-4ec3-88ab-f7922d210f65.png)
+![feign](../../../../_assets/8ec3ceb72590db18f177a2dd.webp)
 
 #### Principle
 
@@ -534,7 +534,7 @@ Before using it, you need to add `spring-boot-starter-actuator` a dependency in 
 
 Spring Boot 3.x can be accessed by visiting http://127.0.0.1:18083/actuator/nacos-discovery .
 
-![actuator](https://cdn.nlark.com/lark/0/2018/png/54319/1536986319285-d542dc5f-5dff-462a-9f52-7254776bcd99.png)
+![actuator](../../../../_assets/3d0941cce58608ce222db7ab.webp)
 
 As shown in the figure above, NacosDiscovery Properties refers to the configuration of the Spring Cloud Alibaba Nacos Discovery itself, including the content registered by the local machine, and subscribe refers to the subscribed service information of the local machine.
 

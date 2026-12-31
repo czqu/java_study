@@ -82,7 +82,7 @@ CBO 部分基于先进的 Cascades 框架，充分利用以下三类信息：
 
 ### 整体流程
 
-![优化器工作原理](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/cost-based-optimizer.jpg)
+![优化器工作原理](../../../../../_assets/0035e3e8a1537180ea54ca7d.webp)
 
 优化器的执行流程大致分为以下四个步骤：
 

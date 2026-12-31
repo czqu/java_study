@@ -41,7 +41,7 @@ Wikipedia says
 
 Flowchart
 
-![Microservices Messaging flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-messaging/etc/microservices-messaging-flowchart.png)
+![Microservices Messaging flowchart](../../../_assets/258d772b6e667ead695605be.webp)
 
 
 
@@ -168,7 +168,7 @@ Processing payment...
 
 Sequence Diagram
 
-![Microservices Messaging sequence_diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-messaging/etc/microservices-messaging-sequence-diagram.png)
+![Microservices Messaging sequence_diagram](../../../_assets/bca0f978c56685b2b62f00fe.webp)
 
 ## How to Run the Application
 

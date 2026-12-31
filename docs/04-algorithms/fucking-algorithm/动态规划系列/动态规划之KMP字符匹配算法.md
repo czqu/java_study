@@ -7,7 +7,7 @@
 <a href="https://space.bilibili.com/14089380"><img src="https://img.shields.io/badge/B站-@labuladong-000000.svg?style=flat-square&logo=Bilibili"></a>
 </p>
 
-![](https://labuladong.online/algo/images/souyisou1.png)
+![](../../../_assets/d910a2369d0b43aa8b79cfe4.webp)
 
 **通知：[新版网站会员](https://labuladong.online/algo/intro/site-vip/) 即将涨价；已支持老用户续费~另外，建议你在我的 [网站](https://labuladong.online/algo/) 学习文章，体验更好。**
 
@@ -73,17 +73,17 @@ int search(String pat, String txt) {
 
 比如 `txt = "aaacaaab", pat = "aaab"`：
 
-![](https://labuladong.online/algo/images/kmp/1.gif)
+![](../../../_assets/4b44e9902b8737f6a67aad93.gif)
 
 很明显，`pat` 中根本没有字符 c，根本没必要回退指针 `i`，暴力解法明显多做了很多不必要的操作。
 
 KMP 算法的不同之处在于，它会花费空间来记录一些信息，在上述情况中就会显得很聪明：
 
-![](https://labuladong.online/algo/images/kmp/2.gif)
+![](../../../_assets/84e516cb06ebea9ce732629a.gif)
 
 再比如类似的 `txt = "aaaaaaab", pat = "aaab"`，暴力解法还会和上面那个例子一样蠢蠢地回退指针 `i`，而 KMP 算法又会耍聪明：
 
-![](https://labuladong.online/algo/images/kmp/3.gif)
+![](../../../_assets/fc3d8971a98d6010abc2bf97.gif)
 
 因为 KMP 算法知道字符 b 之前的字符 a 都是匹配的，所以每次只需要比较字符 b 是否被匹配就行了。
 
@@ -106,11 +106,11 @@ pat = "aaab"
 
 只不过对于 `txt1` 的下面这个即将出现的未匹配情况：
 
-![](https://labuladong.online/algo/images/kmp/txt1.jpg)
+![](../../../_assets/5ffcd32a157c813395499aea.webp)
 
 `dp` 数组指示 `pat` 这样移动：
 
-![](https://labuladong.online/algo/images/kmp/txt2.jpg)
+![](../../../_assets/fcad34b50d681e694dabf26f.webp)
 
 ::: note
 
@@ -120,11 +120,11 @@ pat = "aaab"
 
 而对于 `txt2` 的下面这个即将出现的未匹配情况：
 
-![](https://labuladong.online/algo/images/kmp/txt3.jpg)
+![](../../../_assets/46afc5d86ad4f0b130948d55.webp)
 
 `dp` 数组指示 `pat` 这样移动：
 
-![](https://labuladong.online/algo/images/kmp/txt4.jpg)
+![](../../../_assets/eec11802fcf6030496171d73.webp)
 
 明白了 `dp` 数组只和 `pat` 有关，那么我们这样设计 KMP 算法就会比较漂亮：
 
@@ -159,45 +159,45 @@ int pos2 = kmp.search("aaaaaaab"); //4
 
 为什么说 KMP 算法和状态机有关呢？是这样的，我们可以认为 `pat` 的匹配就是状态的转移。比如当 pat = "ABABC"：
 
-![](https://labuladong.online/algo/images/kmp/state.jpg)
+![](../../../_assets/9aac9cb988f90e8f8ab3c61f.webp)
 
 如上图，圆圈内的数字就是状态，状态 0 是起始状态，状态 5（`pat.length`）是终止状态。开始匹配时 `pat` 处于起始状态，一旦转移到终止状态，就说明在 `txt` 中找到了 `pat`。比如说当前处于状态 2，就说明字符 "AB" 被匹配：
 
-![](https://labuladong.online/algo/images/kmp/state2.jpg)
+![](../../../_assets/885e5731b6b13b73638b9a75.webp)
 
 另外，处于不同状态时，`pat` 状态转移的行为也不同。比如说假设现在匹配到了状态 4，如果遇到字符 A 就应该转移到状态 3，遇到字符 C 就应该转移到状态 5，如果遇到字符 B 就应该转移到状态 0：
 
-![](https://labuladong.online/algo/images/kmp/state4.jpg)
+![](../../../_assets/cb2bc21618c5b0eaefd39bbc.webp)
 
 具体什么意思呢，我们来一个个举例看看。用变量 `j` 表示指向当前状态的指针，当前 `pat` 匹配到了状态 4：
 
-![](https://labuladong.online/algo/images/kmp/exp1.jpg)
+![](../../../_assets/a9f37957fef4553ba68022bf.webp)
 
 如果遇到了字符 "A"，根据箭头指示，转移到状态 3 是最聪明的：
 
-![](https://labuladong.online/algo/images/kmp/exp3.jpg)
+![](../../../_assets/6e52263bdef66c11c58cfe0d.webp)
 
 如果遇到了字符 "B"，根据箭头指示，只能转移到状态 0（一夜回到解放前）：
 
-![](https://labuladong.online/algo/images/kmp/exp5.jpg)
+![](../../../_assets/97e7eebccb92005a1c8f577f.webp)
 
 如果遇到了字符 "C"，根据箭头指示，应该转移到终止状态 5，这也就意味着匹配完成：
 
-![](https://labuladong.online/algo/images/kmp/exp7.jpg)
+![](../../../_assets/88fc83a7f17ce739605ebe70.webp)
 
 当然了，还可能遇到其他字符，比如 Z，但是显然应该转移到起始状态 0，因为 `pat` 中根本都没有字符 Z：
 
-![](https://labuladong.online/algo/images/kmp/z.jpg)
+![](../../../_assets/efd15e2a27700b7afe21b464.webp)
 
 这里为了清晰起见，我们画状态图时就把其他字符转移到状态 0 的箭头省略，只画 `pat` 中出现的字符的状态转移：
 
-![](https://labuladong.online/algo/images/kmp/allstate.jpg)
+![](../../../_assets/ce4ad8aed06916d2567a5be1.webp)
 
 KMP 算法最关键的步骤就是构造这个状态转移图。**要确定状态转移的行为，得明确两个变量，一个是当前的匹配状态，另一个是遇到的字符**；确定了这两个变量后，就可以知道这个情况下应该转移到哪个状态。
 
 下面看一下 KMP 算法根据这幅状态转移图匹配字符串 `txt` 的过程：
 
-![](https://labuladong.online/algo/images/kmp/kmp.gif)
+![](../../../_assets/2aaaf91e35af0576de47a14f.gif)
 
 **请记住这个 GIF 的匹配过程，这就是 KMP 算法的核心逻辑**！
 
@@ -253,29 +253,29 @@ for 0 <= j < M: # 状态
 
 这个 next 状态应该怎么求呢？显然，**如果遇到的字符 `c` 和 `pat[j]` 匹配的话**，状态就应该向前推进一个，也就是说 `next = j + 1`，我们不妨称这种情况为**状态推进**：
 
-![](https://labuladong.online/algo/images/kmp/forward.jpg)
+![](../../../_assets/3557ce404e61062547ea425b.webp)
 
 **如果字符 `c` 和 `pat[j]` 不匹配的话**，状态就要回退（或者原地不动），我们不妨称这种情况为**状态重启**：
 
-![](https://labuladong.online/algo/images/kmp/back.jpg)
+![](../../../_assets/64f7a1e2b1f25ddf7a9bef5f.webp)
 
 那么，如何得知在哪个状态重启呢？解答这个问题之前，我们再定义一个名字：**影子状态**（我编的名字），用变量 `X` 表示。**所谓影子状态，就是和当前状态具有相同的前缀**。比如下面这种情况：
 
-![](https://labuladong.online/algo/images/kmp/shadow.jpg)
+![](../../../_assets/76a43e02f8323e0d305cf718.webp)
 
 当前状态 `j = 4`，其影子状态为 `X = 2`，它们都有相同的前缀 "AB"。因为状态 `X` 和状态 `j` 存在相同的前缀，所以当状态 `j` 准备进行状态重启的时候（遇到的字符 `c` 和 `pat[j]` 不匹配），可以通过 `X` 的状态转移图来获得**最近的重启位置**。
 
 比如说刚才的情况，如果状态 `j` 遇到一个字符 "A"，应该转移到哪里呢？首先只有遇到 "C" 才能推进状态，遇到 "A" 显然只能进行状态重启。**状态 `j` 会把这个字符委托给状态 `X` 处理，也就是 `dp[j]['A'] = dp[X]['A']`**：
 
-![](https://labuladong.online/algo/images/kmp/shadow1.jpg)
+![](../../../_assets/3491145e4773c5e81076f741.webp)
 
 为什么这样可以呢？因为：既然 `j` 这边已经确定字符 "A" 无法推进状态，**只能回退**，而且 KMP 就是要**尽可能少的回退**，以免多余的计算。那么 `j` 就可以去问问和自己具有相同前缀的 `X`，如果 `X` 遇见 "A" 可以进行「状态推进」，那就转移过去，因为这样回退最少。
 
-![](https://labuladong.online/algo/images/kmp/A.gif)
+![](../../../_assets/61cdee21f3ad546c6ab31b56.gif)
 
 当然，如果遇到的字符是 "B"，状态 `X` 也不能进行「状态推进」，只能回退，`j` 只要跟着 `X` 指引的方向回退就行了：
 
-![](https://labuladong.online/algo/images/kmp/shadow2.jpg)
+![](../../../_assets/1c17b3fdfb21d29b130ed809.webp)
 
 你也许会问，这个 `X` 怎么知道遇到字符 "B" 要回退到状态 0 呢？因为 `X` 永远跟在 `j` 的身后，状态 `X` 如何转移，在之前就已经算出来了。动态规划算法不就是利用过去的结果解决现在的问题吗？
 
@@ -370,7 +370,7 @@ for (int i = 0; i < N; i++) {
 
 下面来看一下状态转移图的完整构造过程，你就能理解状态 `X` 作用之精妙了：
 
-![](https://labuladong.online/algo/images/kmp/dfa.gif)
+![](../../../_assets/b094bad7d472b745574158d1.gif)
 
 至此，KMP 算法的核心终于写完啦啦啦啦！看下 KMP 算法的完整代码吧：
 
@@ -457,7 +457,7 @@ KMP 算法也就是动态规划那点事，我们的公众号文章目录有一�
 
 **《labuladong 的算法笔记》已经出版，关注公众号查看详情；后台回复「**全家桶**」可下载配套 PDF 和刷题全家桶**：
 
-![](https://labuladong.online/algo/images/souyisou2.png)
+![](../../../_assets/3d660ab7c2d8ba036d680927.webp)
 
 ======其他语言代码======
 

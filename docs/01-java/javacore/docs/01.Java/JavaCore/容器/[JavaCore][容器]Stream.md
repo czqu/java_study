@@ -239,7 +239,7 @@ permalink: /pages/c7769e0d/
 
 ## Stream 源码实现
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/12/785746c6d9674defb06b342cdf7340b7.jpg)
+![](../../../../../../_assets/a313f77417aafb9aeb0e8e32.webp)
 
 `BaseStream` 和 `Stream` 是最顶层的接口类。`BaseStream` 主要定义了流的基本接口方法，例如，spliterator、isParallel 等；`Stream` 则定义了一些流的常用操作方法，例如，map、filter 等。
 

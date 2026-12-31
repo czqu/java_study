@@ -53,7 +53,7 @@ Pod 作为部署单元，通常由一个或多个紧密协作的容器组成，�
 
 下图展示了单容器与多容器 Pod 的结构关系：
 
-![Pod 结构模式](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/overview/pod-container-patterns.svg)
+![Pod 结构模式](../../../../_assets/3dd1bbb07f4faf0ed7e0f0ce.svg)
 
 ### 学习资源
 
@@ -82,7 +82,7 @@ Pod 内的多个容器可以共享以下资源，实现高效协作。
 
 下图展示了典型的多容器 Pod 架构：
 
-![多容器 Pod 通过共享卷协作](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/overview/pod-shared-volume.svg)
+![多容器 Pod 通过共享卷协作](../../../../_assets/3e654257308b77ac43b3a9f3.svg)
 
 ## Pod 的生命周期管理
 

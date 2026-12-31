@@ -15,7 +15,7 @@ NGram BloomFilter 索引是一种**跳数索引（Skip Index）**，专门用于
 
 ## 索引原理
 
-![Ngram Bloomfilter](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/ngram-bloomfilter.jpg)
+![Ngram Bloomfilter](../../../../../_assets/4f035a47dc973ca9fac8139e.webp)
 
 N-Gram 分词将一句话或一段文字拆分为多个相邻字符构成的词组。例如对字符串 `'This is a simple ngram example'` 在 `N = 3` 时进行分词，会得到以下 4 个词：
 

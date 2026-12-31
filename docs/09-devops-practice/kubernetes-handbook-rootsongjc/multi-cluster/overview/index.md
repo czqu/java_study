@@ -44,7 +44,7 @@ Kubernetes 最初设计用于管理单个集群内的容器化工作负载。然
 
 不同组织会根据业务需求采用不同的多集群架构模式。以下是几种典型模式及其适用场景：
 
-![四种典型的多集群架构模式：独立集群、主控集群、联邦与混合](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/overview/multi-cluster-architecture-patterns.svg)
+![四种典型的多集群架构模式：独立集群、主控集群、联邦与混合](../../../../_assets/c4f85d4801cdec047b570289.svg)
 
 ### 独立集群模式（Isolated Clusters）
 

@@ -54,7 +54,7 @@ traefik   LoadBalancer   10.0.206.26   172.20.0.115    80:31662/TCP,443:32618/TC
 
 通过配置 DNS 解析（CNAME 记录域名到 Ingress Controller 服务的外网IP）、修改 `/etc/hosts` 添加域名映射（见下述测试部分）或者使用 `xip.io` （参考 [minikube ingress 使用方法](minikube-ingress.md)）等方法，就可以通过配置的域名直接访问所需服务了。比如上述的 Dashboard 服务可以通过域名 `ui.ingress.feisky.xyz` 来访问：
 
-![kubernetes-dashboard](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/traefik-dashboard%20%283%29.jpg)
+![kubernetes-dashboard](../../../../_assets/4c34fa2f3abbbf567ef3f2fa.webp)
 
 上图中，左侧黄色部分部分列出的是所有的rule，右侧绿色部分是所有的backend。
 
@@ -137,9 +137,9 @@ Commercial support is available at
 
 所有访问这些地址的流量都会发送给 `172.20.0.115` 这台主机，就是我们启动traefik的主机。Traefik会解析http请求header里的Host参数将流量转发给Ingress配置里的相应service。
 
-![traefik-nginx](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/traefik-nginx%20%281%29.jpg)
+![traefik-nginx](../../../../_assets/9638b3d1d779a6ff60d28004.webp)
 
-![traefik-guestbook](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/traefik-guestbook.jpg)
+![traefik-guestbook](../../../../_assets/e4e8a3729901110888e480dd.webp)
 
 ## 参考文档
 

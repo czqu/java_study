@@ -42,7 +42,7 @@ systemctl start docker
 docker search java
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_51.png)
+![](../../../../_assets/70575cac4c8e49c4f4eacc8f.png)
 
 ### 下载镜像
 
@@ -57,11 +57,11 @@ docker pull java:8
 
 - 然后搜索需要的镜像：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_52.png)
+![](../../../../_assets/946ae48a8ef538256627f019.webp)
 
 - 查看镜像支持的版本：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_53.png)
+![](../../../../_assets/3012a3401b264fe35fe81036.webp)
 
 
 - 进行镜像的下载操作：
@@ -76,7 +76,7 @@ docker pull nginx:1.17.0
 docker images
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_54.png)
+![](../../../../_assets/234ab2a5b288ef13a0dae281.png)
 
 ### 删除镜像
 
@@ -124,7 +124,7 @@ docker run -p 80:80 --name nginx -d nginx:1.17.0
 docker ps
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_55.png)
+![](../../../../_assets/31fddcd5f8066834e68b9790.png)
 
 - 列出所有容器
 
@@ -132,7 +132,7 @@ docker ps
 docker ps -a
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_56.png)
+![](../../../../_assets/4b5fa4fcb6d61088d571775f.png)
 
 ### 停止容器
 
@@ -175,7 +175,7 @@ docker inspect --format "{{.State.Pid}}" $ContainerName(或者$ContainerId)
 nsenter --target "$pid" --mount --uts --ipc --net --pid
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_57.png)
+![](../../../../_assets/319b580d59d6a3c41be39375.png)
 
 ### 删除容器
 
@@ -211,7 +211,7 @@ docker logs $ContainerName(或者$ContainerId)
 docker logs $ContainerName(或者$ContainerId) -f
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_58.png)
+![](../../../../_assets/775681cac66f208868b28fb1.png)
 
 ### 查看容器的IP地址
 
@@ -219,7 +219,7 @@ docker logs $ContainerName(或者$ContainerId) -f
 docker inspect --format '{{ .NetworkSettings.IPAddress }}' $ContainerName(或者$ContainerId)
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_59.png)
+![](../../../../_assets/40b8291b9fd5da791ff796ed.png)
 
 ### 修改容器的启动方式
 
@@ -249,7 +249,7 @@ docker run -p 80:80 --name nginx \
 docker stats $ContainerName(或者$ContainerId)
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_60.png)
+![](../../../../_assets/3f2058d6886eb85b93b8704e.png)
 
 - 查看所有容器情况：
 
@@ -257,7 +257,7 @@ docker stats $ContainerName(或者$ContainerId)
 docker stats -a
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_61.png)
+![](../../../../_assets/43f2f10be36252279c86256f.png)
 
 ### 查看Docker磁盘使用情况
 
@@ -265,7 +265,7 @@ docker stats -a
 docker system df
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_108.png)
+![](../../../../_assets/dcbbacfeba665434f5675c72.png)
 
 ### 进入Docker容器内部的bash
 
@@ -273,7 +273,7 @@ docker system df
 docker exec -it $ContainerName /bin/bash
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_62.png)
+![](../../../../_assets/879b8c3afcb818ff0e0628eb.png)
 
 ### 使用root帐号进入Docker容器内部
 
@@ -295,7 +295,7 @@ docker network create -d bridge my-bridge-network
 docker info | grep "Docker Root Dir"
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_63.png)
+![](../../../../_assets/ad1c2e8f344e580fdd697281.png)
 
 - 关闭Docker服务：
 
@@ -315,9 +315,9 @@ mv /var/lib/docker /mydata/docker
 ln -s /mydata/docker /var/lib/docker
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_64.png)
+![](../../../../_assets/7ed12cac8e5a31b6fe3817fa.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_65.png)
+![](../../../../_assets/03abae7d388fb38abee65215.png)
 
 ## 公众号
 

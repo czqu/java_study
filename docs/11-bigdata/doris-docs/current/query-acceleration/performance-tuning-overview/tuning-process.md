@@ -21,7 +21,7 @@ Doris 性能调优是系统工程，需要方法论指导。Doris 提供[诊断�
 
 完整的调优四步流程如下：
 
-![性能调优流程](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/query-tuning-steps.jpg)
+![性能调优流程](../../../../../_assets/12927cc87b8b63130092dd15.webp)
 
 | 步骤 | 阶段 | 核心目标 | 主要工具 |
 | --- | --- | --- | --- |

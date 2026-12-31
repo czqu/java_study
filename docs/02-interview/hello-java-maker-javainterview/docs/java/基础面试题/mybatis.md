@@ -107,7 +107,7 @@
 
 ### 请说说MyBatis的工作原理
 
-*   在学习 MyBatis 程序之前，需要了解一下 MyBatis 工作原理，以便于理解程序。MyBatis 的工作原理如下图 ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717343a66d9566c~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   在学习 MyBatis 程序之前，需要了解一下 MyBatis 工作原理，以便于理解程序。MyBatis 的工作原理如下图 ![](../../../../../_assets/19bbf29dda3d768a27a4ee47.webp)
 
 1.  读取 MyBatis 配置文件：mybatis-config.xml 为 MyBatis 的全局配置文件，配置了 MyBatis 的运行环境等信息，例如数据库连接信息。
 2.  加载映射文件。映射文件即 SQL 映射文件，该文件中配置了操作数据库的 SQL 语句，需要在 MyBatis 配置文件 mybatis-config.xml 中加载。mybatis-config.xml 文件可以加载多个映射文件，每个文件对应数据库中的一张表。
@@ -120,7 +120,7 @@
 
 ### MyBatis的功能架构是怎样的
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717343a5a426a4d~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/71b9929c528a44656995d643.webp)
 
 *   我们把Mybatis的功能架构分为三层：
     *   API接口层：提供给外部使用的接口API，开发人员通过这些本地API来操纵数据库。接口层一接收到调用请求就会调用数据处理层来完成具体的数据处理。
@@ -129,7 +129,7 @@
 
 ### MyBatis的框架架构设计是怎么样的
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717343a5ab904a6~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/6dbab90b602df258788ab75e.webp)
 
 *   这张图从上往下看。MyBatis的初始化，会从mybatis-config.xml配置文件，解析构造成Configuration这个类，就是图中的红框。
 
@@ -363,7 +363,7 @@
 
     复制代码</code>
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717343a5d83efe4~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/be2a9b30c1fb598c0cef21c1.webp)
 ### 当实体类中的属性名和表中的字段名不一样 ，怎么办
 
 *   第1种： 通过在查询的SQL语句中定义字段名的别名，让字段名的别名和实体类的属性名一致。

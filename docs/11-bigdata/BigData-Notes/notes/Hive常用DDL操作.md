@@ -38,7 +38,7 @@
 show databases;
 ```
 
-<div align="center"> <img width='700px' src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hive-show-database.png"/> </div>
+<div align="center"> <img width='700px' src="../../../_assets/b8c62a945f3b4d5978a3da20.png"/> </div>
 
 ### 1.2 使用数据库
 
@@ -161,7 +161,7 @@ CREATE [TEMPORARY] [EXTERNAL] TABLE [IF NOT EXISTS] [db_name.]table_name     --�
 
 使用 `desc format  emp_external` 命令可以查看表的详细信息如下：
 
-<div align="center"> <img width='700px' src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hive-external-table.png"/> </div>
+<div align="center"> <img width='700px' src="../../../_assets/15b446c7a805fd2025798ee3.png"/> </div>
 
 ### 2.4 分区表
 
@@ -292,7 +292,7 @@ load data local inpath "/usr/file/emp.txt" into table emp;
 
 加载后可查询表中数据：
 
-<div align="center"> <img width='700px' src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hive-select-emp.png"/> </div>
+<div align="center"> <img width='700px' src="../../../_assets/53fa28978249b099793fd838.png"/> </div>
 
 
 
@@ -450,4 +450,4 @@ SHOW CREATE TABLE ([db_name.]table_name|view_name);
 [LanguageManual DDL](https://cwiki.apache.org/confluence/display/Hive/LanguageManual+DDL)
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

@@ -13,7 +13,7 @@ tags:
 
 By being aware of these anti-patterns and following cloud-native best practices, you can design, build, and operate more robust, scalable, and cost-efficient cloud-native applications.
 
-![](https://assets.bytebytego.com/diagrams/0070-cloud-native-anti-patterns.png)
+![](../../../../_assets/9804d3f9208a05336ae9de0f.webp)
 
 ## Monolithic Architecture
 

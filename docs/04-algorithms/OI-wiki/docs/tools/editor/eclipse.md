@@ -24,13 +24,13 @@ Eclipse 最初是由 IBM 公司开发的替代商业软件 Visual Age for Java �
 
 安装后如图填写目录信息以建造项目：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/eclipse4.png)
+![](../../../../../_assets/9f33af284fa49e07e37bc668.png)
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/eclipse5.png)
+![](../../../../../_assets/2bd138fe15611440c88fc3c3.webp)
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/eclipse6.png)
+![](../../../../../_assets/bc04602b53394cc3a8df17a9.webp)
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/eclipse7.png)
+![](../../../../../_assets/98ff5f54d218ced59a16f319.webp)
 
 ## 拓展
 

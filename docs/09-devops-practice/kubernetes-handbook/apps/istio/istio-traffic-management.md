@@ -2,16 +2,16 @@
 
 Istio 提供了强大的流量管理功能，如智能路由、服务发现与负载均衡、故障恢复、故障注入等。
 
-![istio-traffic-management](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-traffic%20%282%29.png)
+![istio-traffic-management](../../../../_assets/6df8ba9ae0707dd56762889d.webp)
 
 流量管理的功能由 Pilot 配合 Envoy 负责，并接管进入和离开容器的所有流量：
 
 * 流量管理的核心组件是 Pilot，负责管理和配置服务网格中的所有 Envoy 实例
 * 而 Envoy 实例则负责维护负载均衡以及健康检查信息，从而允许其在目标实例之间智能分配流量，同时遵循其指定的路由规则
 
-![pilot](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/pilot-arch.png)
+![pilot](../../../../_assets/788cb1a868cb6bdd94c435ac.webp)
 
-![request-flow](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-request-flow.png)
+![request-flow](../../../../_assets/7d04b63a8a88c778117e4110.webp)
 
 ## API 版本
 
@@ -26,7 +26,7 @@ Istio 0.7.X 及以前版本仅支持 `config.istio.io/v1alpha2`，0.8.0 将其�
 
 为了接管流量，Istio 假设所有容器在启动时自动将自己注册到 Istio 中（通过自动或手动给 Pod 注入 Envoy sidecar 容器）。Envoy 收到外部请求后，会对请求作负载均衡，并支持轮询、随机和加权最少请求等负载均衡算法。除此之外，Envoy 还会以熔断机制定期检查服务后端容器的健康状态，自动移除不健康的容器和加回恢复正常的容器。容器内也可以返回 HTTP 503 显示将自己从负载均衡中移除。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-service-discovery%20%282%29.png)
+![](../../../../_assets/391c80adebfe9d0bb4b0b63f.webp)
 
 ### 流量接管
 
@@ -149,7 +149,7 @@ spec:
 
 ## 金丝雀部署
 
-![service-versions](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-service-versions%20%281%29.png)
+![service-versions](../../../../_assets/5a36980a4f791c07f30bb7b0.webp)
 
 首先部署 bookinfo，并配置默认路由为 v1 版本：
 

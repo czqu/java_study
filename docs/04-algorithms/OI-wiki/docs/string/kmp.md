@@ -120,7 +120,7 @@ $$
 
 在第一个优化中，我们讨论了计算 $\pi[i+1]$ 时的最好情况：$s[i+1]=s[\pi[i]]$，此时 $\pi[i+1] = \pi[i]+1$．现在让我们沿着这个思路走得更远一点：讨论当 $s[i+1] \neq s[\pi[i]]$ 时如何跳转．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/prefix_str_1.svg)
+![](../../../../_assets/9780b070739da76841a48cf8.svg)
 
 如上图所示，失配时，我们希望找到对于子串 $s[0\dots i]$，仅次于 $\pi[i]$ 的第二长度 $j$，使得在位置 $i$ 的前缀性质仍得以保持，也即 $s[0 \dots j - 1] = s[i - j + 1 \dots i]$：
 
@@ -130,7 +130,7 @@ $$
 
 如果我们找到了这样的长度 $j$，那么仅需要再次比较 $s[i + 1]$ 和 $s[j]$．如果它们相等，那么就有 $\pi[i + 1] = j + 1$．否则，我们需要找到子串 $s[0\dots i]$ 仅次于 $j$ 的第二长度 $j^{(2)}$，使得前缀性质得以保持，如此反复，直到 $j = 0$．如果 $s[i + 1] \neq s[0]$，则 $\pi[i + 1] = 0$．第二次比较的示意图如下所示
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/prefix_str_2.svg)
+![](../../../../_assets/15539d048248be2b1e6f7cb2.svg)
 
 观察上图可以发现，因为 $s[0\dots \pi[i]-1] = s[i-\pi[i]+1\dots i]$，所以对于 $s[0\dots i]$ 的第二长度 $j$，有这样的性质：
 
@@ -140,7 +140,7 @@ $$
 
 该公式的示意图如下所示：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/prefix_str_3.svg)
+![](../../../../_assets/c6169c0dea334eaccd950a5b.svg)
 
 也就是说 $j$ 等价于子串 $s[\pi[i]-1]$ 的前缀函数值，对应于上图下半部分，即 $j=\pi[\pi[i]-1]$．同理，次于 $j$ 的第二长度等价于 $s[j-1]$ 的前缀函数值，$j^{(2)}=\pi[j-1]$.
 
@@ -186,7 +186,7 @@ $$
 
 因此如果在某一位置 $i$ 有 $\pi[i] = n$ 成立，则字符串 $s$ 在字符串 $t$ 的 $i - (n - 1) - (n + 1) = i - 2n$ 处出现．下图所示为索引的示意图．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/strstr_kmp_indices.svg)
+![](../../../../_assets/f158eaf7201898d4209fb360.svg)
 
 正如在前缀函数的计算中已经提到的那样，如果我们知道前缀函数的值永远不超过一特定值，那么我们不需要存储整个字符串以及整个前缀函数，而只需要二者开头的一部分．在我们这种情况下这意味着只需要存储字符串 $s + \#$ 以及相应的前缀函数值即可．我们可以一次读入字符串 $t$ 的一个字符并计算当前位置的前缀函数值．
 

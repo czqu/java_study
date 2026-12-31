@@ -23,7 +23,7 @@ Tool工具允许模型与一组API或工具进行交互，增强模型功能，�
 
 ## 理论部分
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/toolcalling-overall.png)
+![Image](../../../_assets/8050a8d7666b9f0b6c3134a4.webp)
 
 1. 在聊天请求中包含工具的定义，包括工具名称、描述、输入模式
 2. 当AI模型决定调用一个工具时，会发送一个响应，包含工具名称和输入参数（大模型提取文本根据输入模式转化而得）
@@ -36,7 +36,7 @@ Tool工具允许模型与一组API或工具进行交互，增强模型功能，�
 
 下图以ChatClient调用tools(String... toolNames)方法全链路流程展示
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/flow.png)
+![Image](../../../_assets/0c905f9bf3af9067822b282d.webp)
 
 ```Java
 public class DefaultChatClient implements ChatClient {
@@ -1265,15 +1265,15 @@ public class TimeController {
 
 无工具版
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/time.png)
+![Image](../../../_assets/77fde2787cd4e986f066b6f9.webp)
 
 工具版 - function
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/time-function.png)
+![Image](../../../_assets/977a5c1c9e11e9408c9a2ccf.webp)
 
 工具版 - method
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/time-method.png)
+![Image](../../../_assets/2a72a54cd4946bb8470e9071.webp)
 
 ### 天气预测
 
@@ -1578,15 +1578,15 @@ public class WeatherController {
 
 无工具版
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/weather.png)
+![Image](../../../_assets/9238a23ad5bfc6f86c38189e.webp)
 
 工具版 - function
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/weather-function.png)
+![Image](../../../_assets/f31ffbf4b286dec90d9390bd.webp)
 
 工具版 - method
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/weather-method.png)
+![Image](../../../_assets/22c872a72960d286be807cd0.webp)
 
 ### 百度翻译
 
@@ -1988,15 +1988,15 @@ public class TranslateController {
 
 无工具版
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/translate.png)
+![Image](../../../_assets/8ab5be32a178c109839cea5c.webp)
 
 工具版 - function
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/translate-function.png)
+![Image](../../../_assets/9d069a639e74925714c275a3.webp)
 
 工具版 - method
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-tool-calling/translate-method.png)
+![Image](../../../_assets/4f3b4c8c6a4736aeb501c2ed.webp)
 
 ## 参考资料
 

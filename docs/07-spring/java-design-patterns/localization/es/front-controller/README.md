@@ -13,7 +13,7 @@ manera podemos encapsular funcionalidad común como la seguridad,
 internacionalización, enrutamiento y registro en un solo lugar.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/front-controller/etc/front-controller.png "Front Controller")
+![alt text](../../../../../_assets/a814dfbda302843d61a2be7e.png "Front Controller")
 
 ## Aplicabilidad
 Utilice el patrón del controlador frontal cuando

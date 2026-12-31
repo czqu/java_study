@@ -383,7 +383,7 @@ Your IDE should assist with refactoring to the new package locations.
 The project has undergone significant changes to its module and artifact structure.
 Previously, `spring-ai-core` contained all central interfaces, but this has now been split into specialized domain modules to reduce unnecessary dependencies in your applications.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-dependencies.png[Spring AI Dependencies, width=1000, align="center"]
+image::../../../../../../../../../../_assets/a1e997bc080b3bf2e9415c19.webp[Spring AI Dependencies, width=1000, align="center"]
 
 ==== spring-ai-commons
 

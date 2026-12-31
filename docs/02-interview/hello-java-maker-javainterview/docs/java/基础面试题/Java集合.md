@@ -50,7 +50,7 @@ ConcurrentHashMap 和 Hashtable 的区别，需要你详细的回答，对底层
 
 ### List，Set，Map三者的区别？
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173551e70de4bd~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/22d9a7cbd086b3b65b849267.webp)
 
 *   Java 容器分为 Collection 和 Map 两大类，Collection集合的子接口有Set、List、Queue三种子接口。我们比较常用的是Set、List，Map接口不是collection的子接口。
 
@@ -129,7 +129,7 @@ ConcurrentHashMap 和 Hashtable 的区别，需要你详细的回答，对底层
 *   Iterator 接口提供遍历任何 Collection 的接口。我们可以从一个 Collection 中使用迭代器方法来获取迭代器实例。迭代器取代了 Java 集合框架中的 Enumeration，迭代器允许调用者在迭代过程中移除元素。
 *   因为所有Collection接继承了Iterator迭代器
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173551e6f6342b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/90edfb38d528d38d2f6ce22b.webp)
 #### Iterator 怎么使用？有什么特点？
 
 *   Iterator 使用代码如下：
@@ -368,10 +368,10 @@ ConcurrentHashMap 和 Hashtable 的区别，需要你详细的回答，对底层
 
     1.  单链表:每个节点包含两部分,一部分存放数据变量的data,另一部分是指向下一节点的next指针
 
-        ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173551e72891e5~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+        ![在这里插入图片描述](../../../../../_assets/6e74eac0fb45697128e42b8c.webp)
     2.  双向链表:除了包含单链表的部分,还增加的pre前一个节点的指针
 
-        ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173551e73f80b0~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+        ![在这里插入图片描述](../../../../../_assets/0642bb30da48d0cea2b88e8d.webp)
 *   链表的优点
 
     *   插入删除速度快（因为有next指针指向其下一个节点，通过改变指针的指向可以方便的增加删除元素）
@@ -411,12 +411,12 @@ ConcurrentHashMap 和 Hashtable 的区别，需要你详细的回答，对底层
 
 *   JDK1.8之前采用的是拉链法。**拉链法**：将链表和数组相结合。也就是说创建一个链表数组，数组中每一格就是一个链表。若遇到哈希冲突，则将冲突的值加到链表中即可。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173551e78f59a7~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/8861c3dd6adf512f558ece11.webp)
 #### HashMap JDK1.8之后
 
 *   相比于之前的版本，jdk1.8在解决哈希冲突时有了较大的变化，当链表长度大于阈值（默认为8）时，将链表转化为红黑树，以减少搜索时间。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173551e7c6af15~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/859870eb6433f14e2c278b31.webp)
 #### JDK1.7 VS JDK1.8 比较
 
 *   JDK1.8主要解决或优化了一下问题：
@@ -451,7 +451,7 @@ ConcurrentHashMap 和 Hashtable 的区别，需要你详细的回答，对底层
 
 #### 红黑树
 
-*   红黑树是一种特殊的二叉查找树。红黑树的每个结点上都有存储位表示结点的颜色，可以是红(Red)或黑(Black)。 ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173552173a8a0c~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   红黑树是一种特殊的二叉查找树。红黑树的每个结点上都有存储位表示结点的颜色，可以是红(Red)或黑(Black)。 ![](../../../../../_assets/8d8202dadafd1b7490ac7814.webp)
 
 *   红黑树的每个结点是黑色或者红色。当是不管怎么样他的根结点是黑色。每个叶子结点（叶子结点代表终结、结尾的节点）也是黑色 [注意：这里叶子结点，是指为空(NIL或NULL)的叶子结点！]。
 
@@ -467,7 +467,7 @@ ConcurrentHashMap 和 Hashtable 的区别，需要你详细的回答，对底层
 
 *   putVal方法执行流程图
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717355218a84ee7~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)<code class="copyable" lang="java">public V put(K key, V value) {
+![在这里插入图片描述](../../../../../_assets/65db55a911c2128f5018a100.webp)<code class="copyable" lang="java">public V put(K key, V value) {
     return putVal(hash(key), key, value, false, true);
 }
 
@@ -691,7 +691,7 @@ final V putVal(int hash, K key, V value, boolean onlyIfAbsent,
     *   链表的特点是：寻址困难，但插入和删除容易；
 *   所以我们将数组和链表结合在一起，发挥两者各自的优势，就可以使用俩种方式：链地址法和开放地址法可以解决哈希冲突：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171735521c92dc84~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/8861c3dd6adf512f558ece11.webp)
 
 *   链表法就是将相同hash值的对象组织成一个链表放在hash值对应的槽位；
 *   开放地址法是通过一个探测算法，当某个槽位已经被占据的情况下继续查找下一个可以使用的槽位。
@@ -797,13 +797,13 @@ final V putVal(int hash, K key, V value, boolean onlyIfAbsent,
 
 ##### 1、HashTable:
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171735521ca71b79~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/2a995c83243ecad8dadfa1fd.webp)
 ##### 2、 JDK1.7的ConcurrentHashMap：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171735521de4886d~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/3509c2ed7199083459349d64.webp)
 ##### 3、JDK1.8的ConcurrentHashMap（TreeBin: 红黑二叉树节点 Node: 链表节点）：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171735522b19186a~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/e31370730950df9235eb853a.webp)
 
 *   答：ConcurrentHashMap 结合了 HashMap 和 HashTable 二者的优势。HashMap 没有考虑同步，HashTable 考虑了同步的问题使用了synchronized 关键字，所以 HashTable 在每次同步执行时都要锁住整个结构。 ConcurrentHashMap 锁的方式是稍微细粒度的。
 
@@ -817,7 +817,7 @@ final V putVal(int hash, K key, V value, boolean onlyIfAbsent,
 
 *   一个 ConcurrentHashMap 里包含一个 Segment 数组。Segment 的结构和HashMap类似，是一种数组和链表结构，一个 Segment 包含一个 HashEntry 数组，每个 HashEntry 是一个链表结构的元素，每个 Segment 守护着一个HashEntry数组里的元素，当对 HashEntry 数组的数据进行修改时，必须首先获得对应的 Segment的锁。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/171735524c5089b8~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/197ecc90eee3b0c1082ee322.webp)
 
 1.  该类包含两个静态内部类 HashEntry 和 Segment ；前者用来封装映射表的键值对，后者用来充当锁的角色；
 2.  Segment 是一种可重入的锁 ReentrantLock，每个 Segment 守护一个HashEntry 数组里得元素，当对 HashEntry 数组的数据进行修改时，必须首先获得对应的 Segment 锁。
@@ -828,7 +828,7 @@ final V putVal(int hash, K key, V value, boolean onlyIfAbsent,
 
 *   结构如下：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17173552564c22be~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/0ce78324ad941bd0615d0d0c.webp)
 
 *   **附加源码，有需要的可以看看**
 

@@ -6,7 +6,7 @@
 
 <p align="center">
     <a href="https://github.com/AobingJava/JavaFamily" target="_blank">
-        <img src="https://tva1.sinaimg.cn/large/006y8mN6ly1g98588lrx2j305k05kgm0.jpg" width=""/>
+        <img src="../../_assets/8516db674345d4b466e433ae.jpg" width=""/>
     </a>
 </p>
 
@@ -256,7 +256,7 @@ ao_bing@foxmail.com
 
   <a name="微信"></a>  <a name="公众号"></a>
   
- ![](https://tva1.sinaimg.cn/large/00831rSTly1gck2pplt8ej315u0u0k1b.jpg)
+ ![](../../_assets/7fdbc322b37cb3f3cc11cede.webp)
 
 ## Star History
 
@@ -264,7 +264,7 @@ ao_bing@foxmail.com
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=AobingJava/JavaFamily&type=Date&theme=dark" />
     <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=AobingJava/JavaFamily&type=Date" />
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=AobingJava/JavaFamily&type=Date" />
+    <img alt="Star History Chart" src="../../_assets/ad13985282dea61f23e6a6d3.svg" />
   </picture>
 </a>
 

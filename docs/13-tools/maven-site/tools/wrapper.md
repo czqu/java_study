@@ -17,7 +17,7 @@ specific language governing permissions and limitations
 under the License.
 -->
 
-# <img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/history-icon.svg" alt="History" width="50"/> Maven Wrapper Documentation History
+# <img src="../../../_assets/b3f74ce8628eb679b65e5a0f.svg" alt="History" width="50"/> Maven Wrapper Documentation History
 
 - [LATEST](/tools-archives/wrapper-LATEST/)
 - **[current](/tools/wrapper/)**

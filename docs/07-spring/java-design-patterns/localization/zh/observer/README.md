@@ -127,7 +127,7 @@ public class Weather {
 ```
 
 ## Class diagram
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/observer/etc/observer.png "Observer")
+![alt text](../../../../../_assets/991851d5f736ced1a36c17ac.png "Observer")
 
 ## 应用
 在下面任何一种情况下都可以使用观察者模式

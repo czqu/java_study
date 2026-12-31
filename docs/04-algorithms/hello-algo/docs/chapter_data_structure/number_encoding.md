@@ -16,7 +16,7 @@
 
 下图展示了原码、反码和补码之间的转换方法。
 
-![原码、反码与补码之间的相互转换](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_data_structure/number_encoding.assets/1s_2s_complement.svg)
+![原码、反码与补码之间的相互转换](../../../../_assets/3d1dd73190d552ad4e590383.svg)
 
 <u>原码（sign-magnitude）</u>虽然最直观，但存在一些局限性。一方面，**负数的原码不能直接用于运算**。例如在原码下计算 $1 + (-2)$ ，得到的结果是 $-3$ ，这显然是不对的。
 
@@ -123,7 +123,7 @@ $$
 \end{aligned}
 $$
 
-![IEEE 754 标准下的 float 的计算示例](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_data_structure/number_encoding.assets/ieee_754_float.svg)
+![IEEE 754 标准下的 float 的计算示例](../../../../_assets/f4882e73ae43012e58c56ceb.svg)
 
 观察上图，给定一个示例数据 $\mathrm{S} = 0$ ， $\mathrm{E} = 124$ ，$\mathrm{N} = 2^{-2} + 2^{-3} = 0.375$ ，则有：
 

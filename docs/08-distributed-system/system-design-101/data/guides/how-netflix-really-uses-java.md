@@ -11,7 +11,7 @@ tags:
   - Microservices
 ---
 
-![](https://assets.bytebytego.com/diagrams/0102-how-netflix-really-uses-java.png)
+![](../../../../_assets/fa3a2ce0407ce03cadf74111.webp)
 
 Netflix is predominantly a Java shop.
 

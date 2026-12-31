@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Client Session sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/client-session/etc/client-session-sequence-diagram.png)
+![Client Session sequence diagram](../../../_assets/436ab0856d1d2dfa811fe8c9.webp)
 
 ## Programmatic Example of Client Session Pattern in Java
 

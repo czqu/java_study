@@ -3,7 +3,7 @@
 “Phoenix”这个词东方人不常用，但在西方的软件工程读物——尤其是关于 Agile、DevOps 话题的作品中时常出现。软件工程小说《[The Phoenix Project](https://book.douban.com/subject/20644908/)》讲述了徘徊在死亡边缘的 Phoenix 项目在精益方法下浴火重生的故事；马丁·福勒（Martin Fowler）对《[Continuous Delivery](https://book.douban.com/subject/4327796/)》的诠释里，曾多次提到“[Phoenix Server](https://martinfowler.com/bliki/PhoenixServer.html)”（取其能够“涅槃重生”之意）与“[Snowflake Server](https://martinfowler.com/bliki/SnowflakeServer.html)”（取其“世界上没有相同的两片雪花”之意）的优劣比对。也许是东西方的文化的差异，尽管有“失败是成功之母”这样的谚语，但我们东方人的骨子里更注重的还是一次把事做对做好，尽量别出乱子；而西方人则要“更看得开”一些，把出错看做正常甚至是必须的发展过程，只要出了问题能够兜底使其重回正轨便好。
 
 <center>
-<img src='https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/the-phoenix-project.png' ></img>
+<img src='../../../_assets/ba4bc855178c40fa96cba1e0.webp' ></img>
 The Phoenix Project
 </center>
 
@@ -30,7 +30,7 @@ Anything that can go wrong will go wrong.<br/>如果事情可能出错就总会�
 这个问题也并非杞人忧天庸人自扰式的瞎操心，计算机之父冯·诺依曼（John von Neumann）在 1940 年代末期，曾经花费了大约两年时间，研究这个问题并且得出了一门理论《[自复制自动机](https://en.wikipedia.org/wiki/Self-replicating_machine)》（Theory of Self-Reproducing Automata），这个理论以机器应该如何从基本的部件中构造出与自身相同的另一台机器引出，其目的并不是想单纯地模拟或者理解生物体的自我复制，也并不是简单想制造自我复制的计算机，他的最终目的就是想回答一个理论问题：如何用一些不可靠的部件来构造出一个可靠的系统。
 
 <center>
-<img src='https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/self-reproducing-automata.png' ></img>
+<img src='../../../_assets/4cefb3b84fb20cc02fba3a2d.webp' ></img>
 当时自复制机的艺术表示（<a href="https://en.wikipedia.org/wiki/Self-replicating_machine" target="_blank">图片来自维基百科</a>）
 </center>
 

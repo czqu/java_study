@@ -8,7 +8,7 @@ Calico 在每一个计算节点利用 Linux Kernel 实现了一个高效的 vRou
 
 ## Calico 架构
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/calico%20%281%29.png)
+![](../../../../_assets/a5030d95bf8f982a5cda3e51.webp)
 
 Calico 主要由 Felix、etcd、BGP client 以及 BGP Route Reflector 组成
 
@@ -18,7 +18,7 @@ Calico 主要由 Felix、etcd、BGP client 以及 BGP Route Reflector 组成
 4. BGP Route Reflector（BIRD），大规模部署时使用，摒弃所有节点互联的 mesh 模式，通过一个或者多个 BGP Route Reflector 来完成集中式的路由分发。
 5. calico/calico-ipam，主要用作 Kubernetes 的 CNI 插件
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/calico2.png)
+![](../../../../_assets/1516ea59a626f2a729a6fd53.webp)
 
 ## IP-in-IP
 
@@ -55,7 +55,7 @@ kubectl apply -f https://docs.projectcalico.org/v3.1/getting-started/kubernetes/
 
 这会在 Pod 中启动 Calico-etcd，在所有 Node 上启动 bird6、felix 以及 confd，并配置 CNI 网络为 calico 插件：
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/calico-components%20%281%29.png)
+![](../../../../_assets/54e00026c92b7b05f96a7e08.webp)
 
 ```bash
 # Calico 相关进程
@@ -108,7 +108,7 @@ contexts:
 current-context: calico-context
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/calico-flow%20%283%29.png)
+![](../../../../_assets/18ffdfe18c6e03dad31f8102.webp)
 
 ## Calico 的不足
 

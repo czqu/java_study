@@ -5,7 +5,7 @@
 在学术界，虽然“可观测性”这个名词是近几年才从控制理论中借用的舶来概念，不过其内容实际在计算机科学中已有多年的实践积累。学术界一般会将可观测性分解为三个更具体方向进行研究，分别是：[事件日志](/distribution/observability/logging.html)、[链路追踪](/distribution/observability/tracing.html)和[聚合度量](/distribution/observability/metrics.html)，这三个方向各有侧重，又不是完全独立，它们天然就有重合或者可以结合之处，2017 年的分布式追踪峰会（2017 Distributed Tracing Summit）结束后，Peter Bourgon 撰写了总结文章《[Metrics, Tracing, and Logging](https://peter.bourgon.org/blog/2017/02/21/metrics-tracing-and-logging.html)》系统地阐述了这三者的定义、特征，以及它们之间的关系与差异，受到了业界的广泛认可。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/observability/images/mtl.png)
+![](../../../../_assets/220bb5618d5bd4cfcd10ff58.webp)
 图 10-1 日志、追踪、度量的目标与结合（[图片来源](https://peter.bourgon.org/blog/2017/02/21/metrics-tracing-and-logging.html)）
 :::
 
@@ -28,7 +28,7 @@ Kubernetes 是 CNCF 第一个孵化成功的项目，Prometheus 是 CNCF 第二�
 追踪方面的情况与日志、度量有所不同，追踪是与具体网络协议、程序语言密切相关的，收集日志不必关心这段日志是由 Java 程序输出的还是由 Golang 程序输出的，对程序来说它们就只是一段非结构化文本而已，同理，度量对程序来说也只是一个个聚合的数据指标而已。但链路追踪就不一样，各个服务之间是使用 HTTP 还是 gRPC 来进行通信会直接影响追踪的实现，各个服务是使用 Java、Golang 还是 Node.js 来编写，也会直接影响到进程内调用栈的追踪方式。这决定了追踪工具本身有较强的侵入性，通常是以插件式的探针来实现；也决定了追踪领域很难出现一家独大的情况，通常要有多种产品来针对不同的语言和网络。近年来各种链路追踪产品层出不穷，市面上主流的工具既有像 Datadog 这样的一揽子商业方案，也有 AWS X-Ray 和 Google Stackdriver Trace 这样的云计算厂商产品，还有像 SkyWalking、Zipkin、Jaeger 这样来自开源社区的优秀产品。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/observability/images/cncf.png)
+![](../../../../_assets/822cfd82d57e8ca0a90533aa.webp)
 图 10-2 日志、追踪、度量的相关产品（[图片来源](https://landscape.cncf.io/)）
 :::
 

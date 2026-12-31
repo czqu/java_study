@@ -26,7 +26,7 @@ MySQL 擅长事务处理，Elasticsearch 擅长全文检索和复杂搜索。很
 
 同步延迟还要算到搜索能查出新数据的时刻。一次变更会经过捕获、消息排队、数据处理和 ES 写入；写入成功后，也可能需要等待 `refresh` 才对搜索可见。Elasticsearch 官方将这种搜索可见性称为[近实时搜索](https://www.elastic.co/docs/manage-data/data-store/near-real-time-search)。
 
-![MySQL 到 ES 全量与增量衔接](https://oss.javaguide.cn/github/javaguide/database/es/mysql-es-full-incremental-sync.webp)
+![MySQL 到 ES 全量与增量衔接](../../../_assets/bab00a19a3302fc2f64c00a1.webp)
 
 ## 选型前先定义同步契约
 
@@ -64,7 +64,7 @@ MySQL 擅长事务处理，Elasticsearch 擅长全文检索和复杂搜索。很
 
 应用层双写是在业务代码更新 MySQL 后，再调用 Elasticsearch API 更新索引。
 
-![应用层同步双写](https://oss.javaguide.cn/github/javaguide/database/es/es-mq-synchronization-synchronous-double-write.png)
+![应用层同步双写](../../../_assets/d0e29a2df85df7967cc618d8.png)
 
 假设写入顺序是“先 MySQL，后 ES”，常见结果如下：
 
@@ -94,13 +94,13 @@ MySQL 事务无法回滚已经提交到 Elasticsearch 的写入，Elasticsearch 
 
 事件随业务事务一起落库后，投递程序就有了可恢复的发送依据。后续的重复消费、同一业务主键的消息顺序、全量初始化和数据对账，仍要分别处理。
 
-![业务数据与待发事件一起提交，发送前退出可以补发，发送后未标记成功则可能重复投递](https://oss.javaguide.cn/projects/shared/transactional-outbox-recovery.webp)
+![业务数据与待发事件一起提交，发送前退出可以补发，发送后未标记成功则可能重复投递](../../../_assets/8a914687c02f1c56b854641d.webp)
 
 ## 定时同步
 
 如果数据量不大、更新频率低，并且业务可以接受分钟级甚至天级延迟，定时任务往往已经够用。个人博客、内部知识库、小型后台搜索都是比较典型的场景。
 
-![定时同步](https://oss.javaguide.cn/github/javaguide/database/es/es-mq-synchronization-scheduled-task.png)
+![定时同步](../../../_assets/2c26f29440e3cc9ee4da85e0.png)
 
 定时同步不一定每次都要全量扫描，也可以按更新时间做增量查询：
 
@@ -145,7 +145,7 @@ public void rebuildArticleIndex() {
 
 下图中的 `prod_index` 对应示例中的业务别名 `articles`。重建期间，线上查询仍然指向旧索引。
 
-![线上查询在重建期间仍走旧索引，增量追平并验证后才把别名切换到新索引](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/ai/rag/images/rag-knowledge-update/index-alias-swap.svg)
+![线上查询在重建期间仍走旧索引，增量追平并验证后才把别名切换到新索引](../../../_assets/2f28b049ae0b47f14f94c250.svg)
 
 ```http
 POST /_aliases
@@ -178,11 +178,11 @@ CDC（Change Data Capture，变更数据捕获）方案会读取 MySQL binlog，
 
 [Canal](https://github.com/alibaba/canal) 会模拟 MySQL Replica 的交互协议，向 MySQL 请求 binlog 并解析为结构化变更事件。
 
-![Canal 工作原理](https://oss.javaguide.cn/github/javaguide/open-source-project/canal-overview.png)
+![Canal 工作原理](../../../_assets/00b9dc8c0c443921b899c88f.webp)
 
 Canal Server 的核心职责是增量日志订阅和解析。下游可以使用 Canal Client 直接消费，也可以让 Canal 把消息投递到 Kafka、RocketMQ 等 MQ，再由同步服务更新 ES。
 
-![Canal 通过 MQ 同步数据](https://oss.javaguide.cn/github/javaguide/database/es/es-mq-synchronization-canal-with-mq.png)
+![Canal 通过 MQ 同步数据](../../../_assets/305c75d52f014e22d2dc28a4.png)
 
 ES 短暂不可用时，Canal 捕获的变更可以先积压在 MQ，消费端恢复后再继续处理。消息保留一段时间，也为失败重放和下游重建提供了数据来源。
 
@@ -198,7 +198,7 @@ Flink CDC 的 MySQL Source 可以先读取表快照，再继续消费 binlog。�
 
 快照以 Chunk 为粒度执行 Checkpoint，任务失败后可以从已完成的进度恢复，不需要在整个快照阶段持有 `FLUSH TABLES WITH READ LOCK` 获取的全局读锁。全量快照结束后，任务自动继续读取 binlog，省去了手工衔接位点的工作。
 
-![Flink CDC 增量快照衔接 binlog](https://oss.javaguide.cn/github/javaguide/database/es/flink-cdc-incremental-snapshot.webp)
+![Flink CDC 增量快照衔接 binlog](../../../_assets/9c08a95f9c6d8a80ed8edba9.webp)
 
 截至 Flink CDC 3.6，官方提供了 [MySQL Pipeline Connector](https://nightlies.apache.org/flink/flink-cdc-docs-release-3.6/docs/connectors/pipeline-connectors/mysql/) 和 [Elasticsearch Pipeline Connector](https://nightlies.apache.org/flink/flink-cdc-docs-release-3.6/docs/connectors/pipeline-connectors/elasticsearch/)，可以直接描述 MySQL 到 ES 的 Pipeline。ES Sink 不会自动创建索引，使用前仍要准备索引、mapping 和相关模板。
 
@@ -218,7 +218,7 @@ Debezium 的 MySQL Connector 通常运行在 Kafka Connect 上。首次启动时
 
 变更事件到达消费端后，还要找到对应的 ES 文档、判断版本、执行写入并处理失败。重复消息、乱序和删除遗漏，往往就出现在这些环节。
 
-![MySQL 同步 ES 的一致性保障](https://oss.javaguide.cn/github/javaguide/database/es/mysql-es-consistency-guardrails.webp)
+![MySQL 同步 ES 的一致性保障](../../../_assets/9fd0dde2cacfcb5120eb5009.webp)
 
 ### 1. 把 MySQL 主键作为 ES 文档 ID
 
@@ -250,7 +250,7 @@ binlog 记录的是表中行的变化，而 ES 常用的是反范式文档。一
 
 品牌名称变了，CDC 事件里记录的是品牌表的变化，消费端还得找到引用这个品牌的商品，再更新它们的文档。
 
-![品牌 7 更名后，需要更新 Elasticsearch 中商品 A 和 B 的品牌名，品牌 8 的商品 C 不受影响](https://oss.javaguide.cn/github/javaguide/database/mysql/brand-change-es-documents.webp)
+![品牌 7 更名后，需要更新 Elasticsearch 中商品 A 和 B 的品牌名，品牌 8 的商品 C 不受影响](../../../_assets/4a0cf7c5843defc6758ee1b0.webp)
 
 直接的做法是根据事件回查 MySQL，重新组装受影响的完整文档，但要控制回查并发和缓存。也可以先在 MySQL 中维护适合搜索的宽表，再同步宽表，代价是多了一份宽表需要维护。数据量和关联逻辑较复杂时，可以用 Flink 等流处理引擎维护关联状态、生成文档，不过状态、Checkpoint 和作业升级都需要专门运维。
 

@@ -2,7 +2,7 @@
 
 EasyExcel
 ======================
-[![Build Status](https://github.com/alibaba/easyexcel/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/alibaba/easyexcel/actions/workflows/ci.yml?query=branch%3Amaster)
+[![Build Status](../../_assets/539e2519ef910128fbc43c68.svg)](https://github.com/alibaba/easyexcel/actions/workflows/ci.yml?query=branch%3Amaster)
 [![Maven central](https://maven-badges.herokuapp.com/maven-central/com.alibaba/easyexcel/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.alibaba/easyexcel)
 [![License](http://img.shields.io/:license-apache-brightgreen.svg)](http://www.apache.org/licenses/LICENSE-2.0.html)
 [![](https://img.shields.io/badge/EasyExcel-%E6%9F%A5%E7%9C%8B%E8%B4%A1%E7%8C%AE%E6%8E%92%E8%A1%8C%E6%A6%9C-orange)](https://opensource.alibaba.com/contribution_leaderboard/details?projectValue=easyexcel)
@@ -38,7 +38,7 @@ easyexcel重写了poi对07版Excel的解析，一个3M的excel用POI sax解析�
 
 当然还有[极速模式](https://easyexcel.opensource.alibaba.com/qa/read#%E5%BC%80%E5%90%AF%E6%80%A5%E9%80%9F%E6%A8%A1%E5%BC%8F)
 能更快，但是内存占用会在100M多一点
-![img](https://raw.githubusercontent.com/alibaba/easyexcel/aae9c61ab603c04331333782eedd2896d7bc5386/img/readme/large.png)
+![img](../../_assets/095156a9c0e2c7e01b35c5f9.webp)
 
 # 最新版本
 

@@ -21,7 +21,7 @@ Envoy 配置的根节点称为**引导配置**（Bootstrap Configuration）。�
 
 下图展示了请求在 Envoy 各个构建模块中的流转过程：
 
-![请求在 Envoy 构建块中的流转](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-mesh/envoy-building-blocks/envoy-building-blocks.svg)
+![请求在 Envoy 构建块中的流转](../../../../_assets/f1c7dabea5b3080f3366efb3.svg)
 
 ## 监听器（Listener）
 
@@ -60,7 +60,7 @@ Envoy 定义了三类过滤器：
 
 每个通过监听器的请求可以流经多个过滤器。我们还可以根据传入请求或连接属性选择不同的过滤器链。
 
-![监听器按匹配条件选择过滤器链](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-mesh/envoy-building-blocks/envoy-filter-chain-match.svg)
+![监听器按匹配条件选择过滤器链](../../../../_assets/e629ae9f7c9d5f693acfcabe.svg)
 
 ### HTTP 连接管理器
 
@@ -74,7 +74,7 @@ Envoy 定义了三类过滤器：
 
 就像我们可以为每个监听器定义多个网络过滤器一样，Envoy 也支持在 HCM 过滤器中定义多个 HTTP 级过滤器。这些 HTTP 过滤器在 `http_filters` 字段下定义。
 
-![HCM 过滤器内部的 HTTP 过滤器链](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-mesh/envoy-building-blocks/envoy-hcm-filter.svg)
+![HCM 过滤器内部的 HTTP 过滤器链](../../../../_assets/a6a667f31df25c9174a85243.svg)
 
 **重要提示**：HTTP 过滤器链中的最后一个过滤器必须是路由器过滤器（`envoy.filters.http.router`），它负责执行实际的路由任务。
 

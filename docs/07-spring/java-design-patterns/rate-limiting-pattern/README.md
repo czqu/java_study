@@ -47,7 +47,7 @@ Regulate the number of requests a system handles within a time frame to protect 
 
 ## Architecture Diagram
 
-![UML Class Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/rate-limiting-pattern/etc/UMLClassDiagram.png)
+![UML Class Diagram](../../../_assets/0bac34686ae08adf67a635d8.webp)
 
 This UML shows the key components:
 - `RateLimiter` interface
@@ -61,15 +61,15 @@ This UML shows the key components:
 
 ### 1. Token Bucket Strategy
 
-![Token Bucket Rate Limiter](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/rate-limiting-pattern/etc/TokenBucketRateLimiter.png)
+![Token Bucket Rate Limiter](../../../_assets/f3208a13f93225a541991f56.webp)
 
 ### 2. Fixed Window Strategy
 
-![Fixed Window Rate Limiter](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/rate-limiting-pattern/etc/FixedWindowRateLimiter.png)
+![Fixed Window Rate Limiter](../../../_assets/f68d3d7e7f00121f284c8592.webp)
 
 ### 3. Adaptive Rate Limiting Strategy
 
-![Adaptive Rate Limiter](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/rate-limiting-pattern/etc/AdaptiveRateLimiter.png)
+![Adaptive Rate Limiter](../../../_assets/a98c88e1d81c64a44dae510d.webp)
 
 ---
 

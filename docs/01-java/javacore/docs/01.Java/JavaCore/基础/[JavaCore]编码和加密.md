@@ -283,7 +283,7 @@ HmacSHA512: 6n77htTZ_atc04-SsmxhSK3wzh1sAmdudCl0Cb_RZp4DpienG4LZkhXMbq8lcK7XSnz6
 
 签名时要使用私钥和待签名数据，验证时则需要公钥、签名值和待签名数据，其核心算法主要是消息摘要算法。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/advanced/java-message-digest-process.jpg)
+![](../../../../../../_assets/debe104a75e390def65f2695.webp)
 
 数字签名常用算法：**RSA**、**DSA**、**ECDSA**
 
@@ -403,11 +403,11 @@ public class DsaCoder {
 
 一种是把明文信息划分为不同的组（或块）结构，分别对每个组（或块）进行加密、解密，称为分组密码。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/advanced/symmetric-encryption.png)
+![](../../../../../../_assets/62545cc6220eecae1e9658e6.webp)
 
 假设甲乙方作为通信双方。假定甲乙双方在消息传递前已商定加密算法，欲完成一次消息传递需要经过如下步骤。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/advanced/symmetric-encryption-progress.png)
+![](../../../../../../_assets/40da77942ddc15c7559a3727.webp)
 
 #### 对称加密工作模式
 
@@ -653,7 +653,7 @@ PBE 没有密钥概念，密钥在其他对称加密算法中是经过计算得�
 
 流程：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/advanced/password-based-encryption-progress.png)
+![](../../../../../../_assets/b8449d1250ca5b420b52307b.webp)
 
 步骤如下：
 
@@ -795,7 +795,7 @@ public class PBECoder {
 - 优点：非对称加密算法解决了对称加密算法的密钥分配问题，并极大地提高了算法安全性。
 - 缺点：算法比对称算法更复杂，因此加密、解密速度都比对称算法慢很多。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/advanced/asymmetric-encryption.png)
+![](../../../../../../_assets/0595fffe9d5456d60487f876.webp)
 
 非对称加密算法实现机密信息交换的基本过程是：甲方生成一对密钥并将其中的一把作为公用密钥向其它方公开；得到该公用密钥的乙方使用该密钥对机密信息进行加密后再发送给甲方；甲方再用自己保存的另一把专用密钥对加密后的信息进行解密。
 

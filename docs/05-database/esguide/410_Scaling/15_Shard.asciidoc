@@ -35,7 +35,7 @@ PUT /my_index
 
 [[img-one-shard]]
 .一个只有一个分片的索引无扩容因子
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_4401.png["一个只有一个分片的索引无扩容因子"]
+image::../../../_assets/6f1c880ce1d692b691f3513b.png["一个只有一个分片的索引无扩容因子"]
 
 答案是：什么都不会发生。因为我们只有一个分片，已经没有什么可以放在第二个节点上的了。
 我们不能增加索引的分片数因为它是 <<routing-value,route documents to shards>> 算法中的重要元素：

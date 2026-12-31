@@ -20,7 +20,7 @@ Storm 官方对 Kafka 的整合分为两个版本，官方说明文档分别如�
 
 ### 2.1 项目结构
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/writetokafka.png"/> </div>
+<div align="center"> <img  src="../../../_assets/d5adbb3c85ddbdd965bff7df.webp"/> </div>
 
 ### 2.2 项目主要依赖
 
@@ -214,7 +214,7 @@ bin/kafka-topics.sh --create --bootstrap-server hadoop001:9092 --replication-fac
 
 启动后，消费者监听情况如下：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/strom-kafka-consumer.png"/> </div>
+<div align="center"> <img  src="../../../_assets/04d681f84dbd3211e9578345.png"/> </div>
 
 
 
@@ -222,7 +222,7 @@ bin/kafka-topics.sh --create --bootstrap-server hadoop001:9092 --replication-fac
 
 ### 3.1 项目结构
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/readfromkafka.png"/> </div>
+<div align="center"> <img  src="../../../_assets/56284547915088045fe8f70a.webp"/> </div>
 
 ### 3.2  ReadingFromKafkaApp
 
@@ -348,11 +348,11 @@ public class DefaultRecordTranslator<K, V> implements RecordTranslator<K, V> {
 # bin/kafka-console-producer.sh --broker-list hadoop001:9092 --topic storm-topic
 ```
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/storm-kafka-producer.png"/> </div>
+<div align="center"> <img  src="../../../_assets/4c2baf79650c330becb0475f.png"/> </div>
 
 本地运行的项目接收到从 Kafka 发送过来的数据：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/storm-kafka-receiver.png"/> </div>
+<div align="center"> <img  src="../../../_assets/7f6ab05ef626741ce5e418b8.png"/> </div>
 
 
 
@@ -367,4 +367,4 @@ public class DefaultRecordTranslator<K, V> implements RecordTranslator<K, V> {
 1. [Storm Kafka Integration (0.10.x+)](http://storm.apache.org/releases/2.0.0-SNAPSHOT/storm-kafka-client.html)
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

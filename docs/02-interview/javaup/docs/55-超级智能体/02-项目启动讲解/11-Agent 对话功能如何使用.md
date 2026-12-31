@@ -12,65 +12,65 @@ keywords: ["项目使用", "文档上传", "知识路由", "父子块切分", "A
 项目的功能非常的多，这里先介绍最为常用的 Agent 对话功能的使用流程，其他功能后续会陆续介绍
 
 ### 1. 先进入右上角管理后台界面
-<img alt="1. 先进入右上角管理后台界面示意图 1" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/1.png" width="100%" />
+<img alt="1. 先进入右上角管理后台界面示意图 1" src="../../../../../_assets/ebde22cc6bf951ab528842a3.webp" width="100%" />
 
 ### 2. 点击 文档接入，选择文件进行上传
-<img alt="2. 点击 文档接入，选择文件进行上传示意图 2" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/2.png" width="100%" />
+<img alt="2. 点击 文档接入，选择文件进行上传示意图 2" src="../../../../../_assets/c750834295401a442a8ae858.webp" width="100%" />
 
 ### 3. 选择文件后，填写对应的知识路由相关的信息，点击上传并解析
 知识路由相关的信息可以不填，但是建议填写，方便后续的知识路由使用
-<img alt="3. 选择文件后，填写对应的知识路由相关的信息，点击上传并解析示意图 3" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/3.png" width="100%" />
+<img alt="3. 选择文件后，填写对应的知识路由相关的信息，点击上传并解析示意图 3" src="../../../../../_assets/89e4e32226a4eb66c5151831.webp" width="100%" />
 
 ### 4. 点击 文档预览，这里显示上传后的文档信息
-<img alt="4. 点击 文档预览，这里显示上传后的文档信息示意图 4" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/4.png" width="100%" />
+<img alt="4. 点击 文档预览，这里显示上传后的文档信息示意图 4" src="../../../../../_assets/80c53c75c42026b277245ffd.webp" width="100%" />
 
 ### 5. 点击 配置策略，进行父子块双流水线的配置
-<img alt="5. 点击 配置策略，进行父子块双流水线的配置示意图 5" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/5.png" width="100%" />
+<img alt="5. 点击 配置策略，进行父子块双流水线的配置示意图 5" src="../../../../../_assets/b5747c1cf020bae3fcb2c4b8.webp" width="100%" />
 
 #### 5.1 先配置父块流水线
 这里是调整父块的切分方式，有图中的四种拆分方式，系统会根据文档内容自动推荐，一般用推荐就可以了。当然也可以根据自己的需求进行额外调整
-<img alt="5.1 先配置父块流水线：5 1" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/5-1.png" width="100%" />
+<img alt="5.1 先配置父块流水线：5 1" src="../../../../../_assets/2727315387173f3ed1c1ebfa.webp" width="100%" />
 
 #### 5.2 再配置子块流水线
 这里是调整子块的切分方式，同样也有图中的四种拆分方式，系统会根据文档内容自动推荐，一般用推荐就可以了。当然也可以根据自己的需求进行额外调整
-<img alt="5.2 再配置子块流水线：5 2" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/5-2.png" width="100%" />
+<img alt="5.2 再配置子块流水线：5 2" src="../../../../../_assets/0e869739a7eefa911d46fef3.webp" width="100%" />
 
 ### 6. 确认了父子块的切分方式后，就可以点击 确认并构建
 #### 6.1 首先点击 确认策略方案
-<img alt="6.1 首先点击 确认策略方案示意图 7" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/7.png" width="100%" />
+<img alt="6.1 首先点击 确认策略方案示意图 7" src="../../../../../_assets/4fcc83a6e24568dd0e823e90.webp" width="100%" />
 
 #### 6.2 然后点击 构建索引执行
-<img alt="6.2 然后点击 构建索引执行示意图 8" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/8.png" width="100%" />
+<img alt="6.2 然后点击 构建索引执行示意图 8" src="../../../../../_assets/632d96ba90aea4dd4decba59.webp" width="100%" />
 
 在构建执行中，会实时显示执行的进度
-<img alt="6.2 然后点击 构建索引执行示意图 9" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/9.png" width="100%" />
+<img alt="6.2 然后点击 构建索引执行示意图 9" src="../../../../../_assets/2687c743fb4481519cbe0322.webp" width="100%" />
 
 ### 7. 构建完后，点击 验证 Chunk 结果，查看切分后的内容
 拆分后的内容非常多，可以向下滑动看到每个父子块的切分结果
-<img alt="7. 构建完后，点击 验证 Chunk 结果，查看切分后的内容示意图 10" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/10.png" width="100%" />
+<img alt="7. 构建完后，点击 验证 Chunk 结果，查看切分后的内容示意图 10" src="../../../../../_assets/793e747aad8f6c66d06e0428.webp" width="100%" />
 
 #### 7.1 在验证 Chunk 结果中，可以点击对应的父块和子块，查看切分后的内容
-<img alt="7.1 在验证 Chunk 结果中，可以点击对应的父块和子块，查看切分后的内容：10 1" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/10-1.png" width="100%" />
+<img alt="7.1 在验证 Chunk 结果中，可以点击对应的父块和子块，查看切分后的内容：10 1" src="../../../../../_assets/619e2787fc33b4adeb365fc5.webp" width="100%" />
 
 #### 7.2 这里显示具体拆分后的父块和子块的内容以及联系关系
-<img alt="7.2 这里显示具体拆分后的父块和子块的内容以及联系关系：10 2" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/10-2.png" width="100%" />
+<img alt="7.2 这里显示具体拆分后的父块和子块的内容以及联系关系：10 2" src="../../../../../_assets/3ac5021d5d4aa7066f844e62.webp" width="100%" />
 
 ### 8. 点击 查看任务记录，可以查看到之前的构建过程记录
-<img alt="8. 点击 查看任务记录，可以查看到之前的构建过程记录示意图 11" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/11.png" width="100%" />
+<img alt="8. 点击 查看任务记录，可以查看到之前的构建过程记录示意图 11" src="../../../../../_assets/b2235ecc7f7efe19001c42dd.webp" width="100%" />
 
 ### 9. 点进 Agent 智能体对话界面
 智能体提供了三种对话模式，分别是当前文档问答、自动知识问答、开放式提问
 
 #### 9.1 当前文档问答 模式
 用户需要先选择某个文档后，进行对话，这样是可以最为精确的检索和智能联想整个文档中的内容
-<img alt="9.1 当前文档问答 模式：12 1" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/12-1.png" width="100%" />
+<img alt="9.1 当前文档问答 模式：12 1" src="../../../../../_assets/d095327610bbde21820ac3b3.webp" width="100%" />
 
 #### 9.2 自动知识问答 模式
 用户无需选择文档，系统会自动根据用户的提问进行相关文档的检索和联想，来回答用户的问题。
 
 如果在之前的上传文档中，填写了知识路由相关的信息，那么在此模式中，系统会优先根据用户的问题匹配相关的知识路由来进行文档的检索和联想，这样可以更高效的找到相关的内容来回答用户的问题。
-<img alt="9.2 自动知识问答 模式：12 2" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/12-2.png" width="100%" />
+<img alt="9.2 自动知识问答 模式：12 2" src="../../../../../_assets/2aa549e300f4d8f6e04e8d9e.webp" width="100%" />
 
 #### 9.3 开放式提问 模式
 有时用户并不想检索内部资料，而是需要联网搜索一些外部的信息来回答用户的问题，这时就可以使用开放式提问模式，系统会自动调用外部的搜索引擎来获取相关的信息来回答用户的问题。
-<img alt="9.3 开放式提问 模式：12 3" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E4%BD%BF%E7%94%A8%E8%AE%B2%E8%A7%A3/12-3.png" width="100%" />
+<img alt="9.3 开放式提问 模式：12 3" src="../../../../../_assets/da7b2990d1d19207015f6b4b.webp" width="100%" />

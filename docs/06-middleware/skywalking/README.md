@@ -1,7 +1,7 @@
 Apache SkyWalking
 ==========
 
-<img src="http://skywalking.apache.org/assets/logo.svg" alt="Sky Walking logo" height="90px" align="right" />
+<img src="../../_assets/125c7edc5d8fe4a174234440.svg" alt="Sky Walking logo" height="90px" align="right" />
 
 **SkyWalking**: an APM (Application Performance Monitoring) system, especially designed for
 microservices, cloud native and container-based architectures.
@@ -38,7 +38,7 @@ microservices, cloud native and container-based architectures.
 
 # Try SkyWalking
 
-[<img src="https://skywalking.apache.org/images/home/horizon-3d-map.png" alt="SkyWalking 3D Infrastructure Map"/>](https://skywalking.apache.org/3d-map-app/#/3d/map)
+[<img src="../../_assets/ecb55f8fa0f93ae8f0ab2667.webp" alt="SkyWalking 3D Infrastructure Map"/>](https://skywalking.apache.org/3d-map-app/#/3d/map)
 
 - Explore the [SkyWalking 3D Infrastructure Map interactive demo](https://skywalking.apache.org/3d-map-app/#/3d/map), a 3D visualization of the service topology powered by [Horizon UI](https://github.com/apache/skywalking-horizon-ui).
 - Run the SkyWalking Showcase on your own machine with your AI coding agent: the [Showcase skill](https://skywalking.apache.org/get-started/#showcase-skill) deploys it with Docker or Kubernetes and walks you through its live data. To deploy it yourself, follow the [showcase documentation](https://skywalking.apache.org/docs/skywalking-showcase/next/readme/).

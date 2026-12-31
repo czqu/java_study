@@ -16,7 +16,7 @@ description: resilience4j插件
 
 * 在 基础配置 `-->`  插件管理 `-->` `resilience4j`，设置为开启。 如果用户不使用，可以将其关闭。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/resilience4j/resilience4j-1.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/cc52257f94f0592cc4c22daf.webp" width="80%" height="80%" />
 
 
 ## 在网关中引入 resilience4j 插件
@@ -41,13 +41,13 @@ description: resilience4j插件
 
 用于对流量第一次筛选，不需要特殊处理字段。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/resilience4j/resilience4j-2.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/bb44ca0bddb765435848480c.webp" width="80%" height="80%" />
 
 #### 规则配置
 
 用于对流量最终筛选，有规则处理逻辑。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/resilience4j/resilience4j-3.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/2117df398b3a9ca308d5f0f3.webp" width="80%" height="80%" />
 
 
 * `resilience4j`处理详解：

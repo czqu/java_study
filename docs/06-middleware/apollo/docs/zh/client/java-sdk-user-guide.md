@@ -53,7 +53,7 @@ app.id=YOUR-APP-ID
 
 文件位置参考如下：
 
-![app-id-location](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-id-location.png)
+![app-id-location](../../../../../_assets/6bec78a17462569c9fe9bc19.png)
 
 > 注：app.id是用来标识应用身份的唯一id，格式为string。
 
@@ -155,7 +155,7 @@ Apollo客户端会把从服务端获取到的配置在本地文件系统缓存�
 * appId就是应用自己的appId，如100004458
 * cluster就是应用使用的集群，一般在本地模式下没有做过配置的话，就是default
 * namespace就是应用使用的配置namespace，一般是application
-![client-local-cache](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/client-local-cache.png)
+![client-local-cache](../../../../../_assets/1742e7b8f3f71fdc1c31d1f5.webp)
 
 文件内容以properties格式存储，比如如果有两个key，一个是request.timeout，另一个是batch，那么文件内容就是如下格式：
 ```properties
@@ -379,7 +379,7 @@ apollo.label=YOUR-APOLLO-LABEL
 
 文件位置参考如下：
 
-![app-id-location](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-id-location.png)
+![app-id-location](../../../../../_assets/6bec78a17462569c9fe9bc19.png)
 
 > 注：apollo.label是用来标识应用身份的标签，格式为string。
 
@@ -656,7 +656,7 @@ apollo.client.monitor.jmx.enabled = true
 
 启动应用后，开启J-console或类似工具即可查看，这里用J-console做例子
 
-![showing Apollo client monitoring metrics in JMX](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-client-monitor-jmx.jpg)
+![showing Apollo client monitoring metrics in JMX](../../../../../_assets/8a3f5cc9e1d27c49857429f3.webp)
 
 #### 3.1.6.3 客户端导出指标上报到外部监控系统
 
@@ -1281,7 +1281,7 @@ eureka.client.eureka-service-url-poll-interval-seconds = 60
 eureka.instance.prefer-ip-address = true
 ```
 
-![text-mode-spring-boot-config-sample](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-spring-boot-config-sample.png)
+![text-mode-spring-boot-config-sample](../../../../../_assets/57e1be156499f240bf235ad2.webp)
 
 ## 3.3 Demo
 项目中有一个样例客户端的项目：`apollo-demo`，具体信息可以参考[Apollo开发指南](zh/contribution/apollo-development-guide)中的[2.3 Java样例客户端启动](zh/contribution/apollo-development-guide?id=_23-java样例客户端启动)部分。
@@ -1289,7 +1289,7 @@ eureka.instance.prefer-ip-address = true
 更多使用案例Demo可以参考[Apollo使用场景和示例代码](https://github.com/ctripcorp/apollo-use-cases)。
 
 # 四、客户端设计
-![client-architecture](https://github.com/apolloconfig/apollo/raw/master/doc/images/client-architecture.png)
+![client-architecture](../../../../../_assets/939cac1c7ade6c1eea6d729f.webp)
 
 上图简要描述了Apollo客户端的实现原理：
 
@@ -1341,7 +1341,7 @@ appId就是应用的appId，如100004458。
 * appId就是应用自己的appId，如100004458
 * cluster就是应用使用的集群，一般在本地模式下没有做过配置的话，就是default
 * namespace就是应用使用的配置namespace，一般是application
-![client-local-cache](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/client-local-cache.png)
+![client-local-cache](../../../../../_assets/1742e7b8f3f71fdc1c31d1f5.webp)
 
 文件内容以properties格式存储，比如如果有两个key，一个是request.timeout，另一个是batch，那么文件内容就是如下格式：
 ```properties
@@ -1370,7 +1370,7 @@ batch=2000
 
 文件名格式约定为`mockdata-{namespace}.properties`
 
-![image](https://user-images.githubusercontent.com/17842829/44515526-5e0e6480-a6f5-11e8-9c3c-4ff2ec737c8d.png)
+![image](../../../../../_assets/a1ad615c4908a3f7e69e2031.webp)
 
 ## 6.3 写测试类
 
@@ -1563,7 +1563,7 @@ apollo_client_thread_pool_completed_task_count{thread_pool_name="AbstractConfig"
 
 同时查看Prometheus控制台也能看到如下信息
 
-![Prometheus console showing Apollo client metrics](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-client-monitor-prometheus.png)
+![Prometheus console showing Apollo client metrics](../../../../../_assets/3166e50243c740469ba7bd77.webp)
 
 ## 7.3 指标输出到自定义监控系统
 > 适用于2.4.0及以上版本

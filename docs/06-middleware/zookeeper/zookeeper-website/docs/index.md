@@ -43,7 +43,7 @@ be implemented at the client.
 distributed processes it coordinates, ZooKeeper itself is intended to be
 replicated over a set of hosts called an ensemble.
 
-![ZooKeeper Service](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/zkservice.jpg)
+![ZooKeeper Service](../../../../_assets/792aab5be01c5bc76a38d296.webp)
 
 The servers that make up the ZooKeeper service must all know about
 each other. They maintain an in-memory image of state, along with a
@@ -76,7 +76,7 @@ path.
 
 #### ZooKeeper's Hierarchical Namespace
 
-![ZooKeeper's Hierarchical Namespace](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/zknamespace.jpg)
+![ZooKeeper's Hierarchical Namespace](../../../../_assets/cb5fb143fc0f044fc670db40.webp)
 
 ### Nodes and ephemeral nodes
 
@@ -159,7 +159,7 @@ each of
 the servers that make up the ZooKeeper service replicates its own copy
 of each of the components.
 
-![ZooKeeper Components](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/zkcomponents.jpg)
+![ZooKeeper Components](../../../../_assets/d27ca2d7cd5ec2ae92009587.webp)
 
 The replicated database is an in-memory database containing the
 entire data tree. Updates are logged to disk for recoverability, and
@@ -202,7 +202,7 @@ performance in applications where reads outnumber writes, since writes
 involve synchronizing the state of all servers. (Reads outnumbering
 writes is typically the case for a coordination service.)
 
-![ZooKeeper Throughput as the Read-Write Ratio Varies](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/zkperfRW-3.2.jpg)
+![ZooKeeper Throughput as the Read-Write Ratio Varies](../../../../_assets/e6dd502b043412e17cb6cfea.webp)
 
 The "ZooKeeper Throughput as the Read-Write Ratio Varies" is a throughput
 graph of ZooKeeper release 3.2 running on servers with dual 2Ghz
@@ -240,7 +240,7 @@ but this time we kept the write percentage at a constant
 30%, which is a conservative ratio of our expected
 workloads.
 
-![Reliability in the Presence of Errors](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/zkperfreliability.jpg)
+![Reliability in the Presence of Errors](../../../../_assets/7a074ea2d4159f4c6205ba49.webp)
 
 There are a few important observations from this graph. First, if
 followers fail and recover quickly, then ZooKeeper is able to sustain a

@@ -4,7 +4,7 @@ https://juejin.cn/post/6844904032083902471
 
  ElasticSearch是一个基于Lucene的搜索服务器。它提供了一个分布式多用户能力的全文搜索引擎，基于RESTful web接口。Elasticsearch是用Java语言开发的，并作为Apache许可条款下的开放源码发布，是一种流行的企业级搜索引擎。ElasticSearch用于云计算中，能够达到实时搜索，稳定，可靠，快速，安装使用方便。官方客户端在Java、.NET（C#）、PHP、Python、Apache Groovy、Ruby和许多其他语言中都是可用的。根据DB-Engines的排名显示，Elasticsearch是最受欢迎的企业搜索引擎，其次是Apache Solr，也是基于Lucene。
 
- ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2019/12/25/16f3cd47cdfa683a~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+ ![](../../../../../_assets/3a424ea0743ebf47804a56a3.webp)
 
 ## Elasticsearch 面试题
 
@@ -32,7 +32,7 @@ https://juejin.cn/post/6844904032083902471
 
  12、详细描述一下 Elasticsearch 索引文档的过程。
 
- ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2019/12/25/16f3cd47cb162405~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+ ![](../../../../../_assets/4bc1cea0ab67d8cdedcaa843.webp)
 
 ## 1、elasticsearch 了解多少，说说你们公司 es 的集群架构，索引数据大小，分片有多少，以及一些调优手段 。
 
@@ -100,7 +100,7 @@ https://juejin.cn/post/6844904032083902471
 
  而倒排索引，是通过分词策略，形成了词和文章的映射关系表，这种词典+映射表即为倒排索引。有了倒排索引，就能实现 o（1）时间复杂度的效率检索文章了，极大的提高了检索效率。
 
- ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2019/12/25/16f3cd47d11e0d11~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+ ![](../../../../../_assets/1b9d88c3bccfe6e4e9bd90a0.webp)
 
  学术的解答方式：
 
@@ -179,7 +179,7 @@ https://juejin.cn/post/6844904032083902471
 
  记住官方文档中的这个图。
 
- ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2019/12/25/16f3cd47d2b0df73~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+ ![](../../../../../_assets/5add857ccb04377d87d79945.webp)
 
  第一步：客户写集群某节点写入数据，发送请求。（如果没有指定路由/协调节点，请求的节点扮演路由节点的角色。）
 
@@ -214,7 +214,7 @@ https://juejin.cn/post/6844904032083902471
 
  路由节点获取所有文档，返回给客户端。
 
- ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2019/12/25/16f3cd47d2edca5f~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+ ![](../../../../../_assets/85991513ba200f72b90e5fdf.webp)
 
 ## 7、Elasticsearch 在部署时，对 Linux 的设置有哪些优化方法
 
@@ -238,7 +238,7 @@ https://juejin.cn/post/6844904032083902471
 
  解答：
 
- ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2019/12/25/16f3cd47d3590ee5~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+ ![](../../../../../_assets/60b1e627f3d3f0d916e4fcfe.webp)
 
  Lucene 是有索引和搜索的两个过程，包含索引创建，索引，搜索三个要点。可以基于这个脉络展开一些。
 
@@ -278,7 +278,7 @@ https://juejin.cn/post/6844904032083902471
 
  （4）flush 触发的时机是定时触发（默认 30 分钟）或者 translog 变得太大（默认为 512M）时；
 
- ![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2019/12/25/16f3cd48799304d6~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+ ![](../../../../../_assets/41aceee203116f5dac7cef07.webp)
 
  补充：关于 Lucene 的 Segement：
 

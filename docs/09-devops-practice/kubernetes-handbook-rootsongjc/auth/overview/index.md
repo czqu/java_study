@@ -25,7 +25,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 RBAC 是 Kubernetes 最核心的权限管理机制，以下是其核心组件关系图：
 
-![RBAC 组件关系图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/overview/rbac-components.svg)
+![RBAC 组件关系图](../../../../_assets/740f9e58ce2d896e9f88eaa7.svg)
 
 - **角色（Role）**：定义命名空间内的权限集合
 - **集群角色（ClusterRole）**：定义集群范围的权限
@@ -54,7 +54,7 @@ spiffe://trust-domain/path
 
 SPIRE 是 SPIFFE 规范的开源实现，提供身份管理和凭证分发：
 
-![SPIRE 架构图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/overview/spire-architecture.svg)
+![SPIRE 架构图](../../../../_assets/ccb2df5eaf04985e925cc45c.svg)
 
 **SPIRE 组件**
 
@@ -85,7 +85,7 @@ SPIRE 可以与 Kubernetes 深度集成：
 
 **典型部署架构**
 
-![SPIRE + Kubernetes 部署架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/overview/spire-kubernetes-deployment.svg)
+![SPIRE + Kubernetes 部署架构](../../../../_assets/7c71fed6616a4dc273b98492.svg)
 
 ## RBAC 与 SPIFFE/SPIRE 的结合
 

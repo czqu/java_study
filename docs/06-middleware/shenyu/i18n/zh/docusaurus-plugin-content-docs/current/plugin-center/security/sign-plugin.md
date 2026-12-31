@@ -34,7 +34,7 @@ description: sign插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -67,11 +67,11 @@ description: sign插件
 
 第一步，我们可以直接在 `基础配置` --> `认证管理` 新增一条认证信息 。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/authorityManagement/auth_manages_add_zh.jpg" width="100%" height="70%" />
+<img src="../../../../../../../../_assets/0d7bc7dd641a9bdbd078962e.webp" width="100%" height="70%" />
 
 第二步，配置这条认证信息 。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/authorityManagement/auth_param_zh.jpg" width="50%" height="40%"/>
+<img src="../../../../../../../../_assets/4d30a36e5938f7e53432b4f9.webp" width="50%" height="40%"/>
 
 - 应用名称：这个账号关联的应用名称，可手动填写或下拉选择（数据来自元数据管理中配置的应用名称）。
 - 手机号：仅作为信息记录，在shenyu中无实际使用逻辑。
@@ -87,7 +87,7 @@ description: sign插件
 
 对已创建的认证信息，可以在认证信息列表的末尾进行 `路径操作` 。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/authorityManagement/auth_manage_modifyPath_zh.jpg" width="90%" height="80%"/>
+<img src="../../../../../../../../_assets/2904bc455496c2cf4c25bf55.webp" width="90%" height="80%"/>
 
 - 左侧为可配置的路径列表，右侧为允许该账号访问的路径列表 。
 - 勾选资源路径，点击中间的 `>` 或  `<` 将勾选的数据移动到对应列表中 。
@@ -218,11 +218,11 @@ DigestUtils.md5DigestAsHex(sign.getBytes()).toUpperCase()
 
 ### 2.4.5 插件配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/sign_open_zh.jpg)
+![](../../../../../../../../_assets/99367a7bb473ac67d7e5b4d3.webp)
 
 ### 2.4.6 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/selector-zh.png)
+![](../../../../../../../../_assets/39d8c6951102185312035ac6.webp)
 
 * 只有匹配的请求，才会进行签名认证。
 
@@ -230,7 +230,7 @@ DigestUtils.md5DigestAsHex(sign.getBytes()).toUpperCase()
 
 ### 2.4.7 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/rule-en.png)
+![](../../../../../../../../_assets/a817660312bde3137806e581.webp)
 
 * close(signRequestBody): 仅使用请求头生成签名
 * open(signRequestBody): 使用请求头、请求体共同生成签名
@@ -321,19 +321,19 @@ DigestUtils.md5DigestAsHex(sign.getBytes()).toUpperCase()
 
 #### 2.6.1.1 插件配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/sign_open_zh.jpg)
+![](../../../../../../../../_assets/99367a7bb473ac67d7e5b4d3.webp)
 
 #### 2.6.1.2 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/example-selector-zh.png)
+![](../../../../../../../../_assets/29803d6b348e25b044892852.webp)
 
 #### 2.6.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/example-rule-zh.png)
+![](../../../../../../../../_assets/dce2300a2e7c74db972a8c3c.webp)
 
 #### 2.6.1.4 添加AppKey/SecretKey
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/example-sign-auth-zh.png)
+![](../../../../../../../../_assets/cac87467a2c768109285e045.webp)
 
 #### 2.6.1.5 Request Service and check result
 
@@ -366,7 +366,7 @@ public class Test1 {
 * 无请求体签名: `path/http/order/savetimestamp1571711067186version1.0.02D47C325AE5B4A4C926C23FD4395C719`
 * 无请求体签名结果: `9696D3E549A6AEBE763CCC2C7952DDC1`
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/result.png)
+![](../../../../../../../../_assets/9f35b69828951f5c5ee5ce58.webp)
 
 ```java
 public class Test2 {
@@ -397,7 +397,7 @@ public class Test2 {
 * 有请求体签名为:`id123nameorderpath/http/order/savetimestamp1660659201000version1.0.02D47C325AE5B4A4C926C23FD4395C719`
 * 附带请求体签名结果:`35FE61C21F73E9AAFC46954C14F299D7`
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/result-with-body.png)
+![](../../../../../../../../_assets/4f20115bd8d9e68d3fa0fe1b.webp)
 
 
 
@@ -467,7 +467,7 @@ public class Test2 {
 
   发送请求：
 
-  ![image-20230114230500887](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/version2_sign_request.png)
+  ![image-20230114230500887](../../../../../../../../_assets/e7d7cbb6cd001ad0ae67a8e8.webp)
 
   
 
@@ -510,9 +510,9 @@ public class Test2 {
 
   
 
-  ![image-20230114231032837](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/request_body.png)
+  ![image-20230114231032837](../../../../../../../../_assets/f7e1ce47dd1c144fc3cd4a5e.webp)
 
-  ![image-20230114230922598](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sign/version2_sign_request_with_body.png)
+  ![image-20230114230922598](../../../../../../../../_assets/8fe4d7bfd1b7bb2dd40817a1.webp)
 
 
 

@@ -553,7 +553,7 @@ Let's say we have points in the space, which represent our data samples, where `
 
 In the next figure, the blue box represents our query. We want all the points where `x` is between 50 and 100, and where `y` is between 100 and 300.
 
-![Points in the space](https://raw.githubusercontent.com/redis/redis-doc/1044224477fceacc5af56a636b0a7495d19e533c/docs/manual/patterns/indexes/2idx_0.png)
+![Points in the space](../../../../../../_assets/1f8c59482bb0f5ef92fa2e0f.png)
 
 In order to represent data that makes these kinds of queries fast to perform,
 we start by padding our numbers with 0. So for example imagine we want to
@@ -591,7 +591,7 @@ What this maps to is to a square representing all values where the `x`
 variable is between 70 and 79, and the `y` variable is between 200 and 209.
 To identify this specific area, we can write random points in that interval.
 
-![Small area](https://raw.githubusercontent.com/redis/redis-doc/1044224477fceacc5af56a636b0a7495d19e533c/docs/manual/patterns/indexes/2idx_1.png)
+![Small area](../../../../../../_assets/2f6778f5012c732995b29fcd.png)
 
 So the above lexicographic query allows us to easily query for points in
 a specific square in the picture. However the square may be too small for
@@ -606,7 +606,7 @@ This time the range represents all the points where `x` is between 0 and 99
 and `y` is between 200 and 299. Drawing random points in this interval
 shows us this larger area.
 
-![Large area](https://raw.githubusercontent.com/redis/redis-doc/1044224477fceacc5af56a636b0a7495d19e533c/docs/manual/patterns/indexes/2idx_2.png)
+![Large area](../../../../../../_assets/7705ed3f18990a11b438ae54.png)
 
 So now our area is too big for our query, and still our search box is
 not completely included. We need more granularity, but we can easily obtain

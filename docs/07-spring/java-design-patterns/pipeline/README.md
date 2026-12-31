@@ -48,7 +48,7 @@ Wikipedia says
 
 Flowchart
 
-![Pipeline flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/pipeline/etc/pipeline-flowchart.png)
+![Pipeline flowchart](../../../_assets/ce5146fefd7de7873e5b40ba.webp)
 
 ## Programmatic Example of Pipeline Pattern in Java
 

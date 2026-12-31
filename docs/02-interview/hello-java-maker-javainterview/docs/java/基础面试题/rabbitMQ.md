@@ -73,7 +73,7 @@
 
 ## Kafka、ActiveMQ、RabbitMQ、RocketMQ 有什么优缺点？
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d49883657~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/d2d4079bbcc4a3d866292656.webp)
 
 *   综上，各种对比之后，有如下建议：
 
@@ -99,12 +99,12 @@
 
 *   假如生产者产生了 2 条消息：M1、M2，假定 M1 发送到 S1，M2 发送到 S2，如果要保证 M1 先于 M2 被消费，怎么做？
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d4996c042~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/e85efe68d16b61c51e0393d4.webp)
 
 *   解决方案：
     1.  保证生产者 - MQServer - 消费者是一对一对一的关系
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d49baaae7~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/ed9773c76667de3b3b36d0a0.webp)
 
 *   缺陷：
     *   并行度就会成为消息系统的瓶颈（吞吐量不够）
@@ -152,7 +152,7 @@
 
 **一.simple模式（即最简单的收发模式）**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d49b7ccb7~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/b47ffb19e0a5a35610c81f6e.webp)
 
 1.  消息产生消息，将消息放入队列
 
@@ -160,13 +160,13 @@
 
 **二.work工作模式(资源的竞争)**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d4a6f6be6~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/b47ffb19e0a5a35610c81f6e.webp)
 
 1.  消息产生者将消息放入队列消费者可以有多个,消费者1,消费者2同时监听同一个队列,消息被消费。C1 C2共同争抢当前的消息队列内容,谁先拿到谁负责消费消息(隐患：高并发情况下,默认会产生某一个消息被多个消费者共同使用,可以设置一个开关(syncronize) 保证一条消息只能被一个消费者使用)。
 
 **三.publish/subscribe发布订阅(共享资源)**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d4a57e741~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/9447ebee083c540737fc456b.webp)
 
 1.  每个消费者监听自己的队列；
 
@@ -174,7 +174,7 @@
 
 **四.routing路由模式**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d7605829e~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/d21ea697bcad385efeb8bc2f.webp)
 
 1.  消息生产者将消息发送给交换机按照路由判断,路由是字符串(info) 当前产生的消息携带路由字符(对象的方法),交换机根据路由的key,只能匹配上路由key对应的消息队列,对应的消费者才能消费消息;
 
@@ -186,7 +186,7 @@
 
 **五.topic 主题模式(路由模式的一种)**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717348d779d8b8d~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/9c1eadb47720fe9ba28db883.webp)
 
 1.  星号井号代表通配符
 

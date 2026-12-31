@@ -7,14 +7,14 @@ examples and guides.</p>
 
 <div align="center">
 
-[![CI](https://github.com/prometheus/prometheus/actions/workflows/ci.yml/badge.svg)](https://github.com/prometheus/prometheus/actions/workflows/ci.yml)
-[![Docker Repository on Quay](https://quay.io/repository/prometheus/prometheus/status)][quay]
+[![CI](../../../_assets/ad5834178f7599af9fdda116.svg)](https://github.com/prometheus/prometheus/actions/workflows/ci.yml)
+[![Docker Repository on Quay](../../../_assets/e5b61303fbe013a7bb4bfc35.svg)][quay]
 [![Docker Pulls](https://img.shields.io/docker/pulls/prom/prometheus.svg?maxAge=604800)][hub]
-[![CII Best Practices](https://bestpractices.coreinfrastructure.org/projects/486/badge)](https://bestpractices.coreinfrastructure.org/projects/486)
-[![govulncheck](https://github.com/prometheus/prometheus/actions/workflows/govulncheck.yml/badge.svg?event=schedule)](https://github.com/prometheus/prometheus/actions/workflows/govulncheck.yml)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/prometheus/prometheus/badge)](https://securityscorecards.dev/viewer/?uri=github.com/prometheus/prometheus)
+[![CII Best Practices](../../../_assets/4d26a51ecd7a6289979656f5.svg)](https://bestpractices.coreinfrastructure.org/projects/486)
+[![govulncheck](../../../_assets/0b82f432143272a036313c78.svg)](https://github.com/prometheus/prometheus/actions/workflows/govulncheck.yml)
+[![OpenSSF Scorecard](../../../_assets/eb1af48d915e6320ca1052d3.svg)](https://securityscorecards.dev/viewer/?uri=github.com/prometheus/prometheus)
 [![CLOMonitor](https://img.shields.io/endpoint?url=https://clomonitor.io/api/projects/cncf/prometheus/badge)](https://clomonitor.io/projects/cncf/prometheus)
-[![Fuzzing Status](https://oss-fuzz-build-logs.storage.googleapis.com/badges/prometheus.svg)](https://bugs.chromium.org/p/oss-fuzz/issues/list?sort=-opened&can=1&q=proj:prometheus)
+[![Fuzzing Status](../../../_assets/0e7a11b6080cdb6d9709f985.svg)](https://bugs.chromium.org/p/oss-fuzz/issues/list?sort=-opened&can=1&q=proj:prometheus)
 
 </div>
 

@@ -36,7 +36,7 @@ Ford–Fulkerson 增广是计算最大流的一类算法的总称．该方法运
 -   我们注意到，如果进行中图上的增广，这个局部的最大流量不是 $1$ 而是 $2$．但由于指向 $u$ 的边和从 $v$ 出发的边在第一次增广中耗尽了容量，此时我们无法进行中图上的增广．这意味着我们当前的流是不够优的，但局部可能已经没有其他（只经过原图中的边而不经过反向边的）增广路了．
 -   现在引入退流操作．第一次增广后，退流意味着 $c_f(v, u)$ 增加了 $1$ 剩余容量，即相当于新增 $(v, u)$ 这条边，因此我们可以再进行一次先后经过 $p, v, u, q$ 的增广（如右图橙色路径所示）．无向边 $(u, v)$ 上的流量在两次增广中抵消，我们惊奇地发现两次增广叠加得到的结果实际上和中图是等价的．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/flow/images/max-flow-augment.svg)
+![](../../../../../_assets/7bb2581d4682c3bc993035f8.svg)
 
 以上案例说明，退流的「抵消」效果使我们无需担心按「错误」的顺序选择增广路．
 
@@ -425,15 +425,15 @@ $$
 
 如图，源点为 $0$，汇点为 $6$，共有 $7$ 个结点．每个结点中间表示编号，左下表示高度值 $h(u)$，右下表示超额流 $e(u)$，结点颜色的深度也表示结点的高度；边权表示剩余容量 $c_f(u,v)$，图中只画出剩余容量为正的边，其中绿色的边满足推送时的高度条件 $h(u)=h(v)+1$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/flow/images/push-relabel-initial.svg)
+![](../../../../../_assets/09940f9c6a0dbc215eb22d8d.svg)
 
 整个算法我们大致浏览一下过程，这里笔者使用的是一个暴力算法，即暴力扫描是否有溢出的结点，有就更新
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/flow/images/push-relabel.svg)
+![](../../../../../_assets/b25abcf3f33b112b67be608e.svg)
 
 最后的结果
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/flow/images/push-relabel-final.svg)
+![](../../../../../_assets/1181a42918fb8e4971ddd765.svg)
 
 可以发现，最后的超额流一部分回到了 $s$，且除了源点汇点，其他结点都没有溢出；这时的流函数 $f$ 满足流守恒性，为最大流，流量即为 $e(t)$．
 
@@ -485,7 +485,7 @@ HLPP 推送的条件是 $h(u)=h(v)+1$，而如果在算法的某一时刻，存�
 
 感受一下运行过程
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/flow/images/hlpp.svg)
+![](../../../../../_assets/9508e326cc0a13a2bb189e01.svg)
 
 其中 pic13 到 pic14 执行了 Relabel(4)，并应用了 GAP 优化．
 

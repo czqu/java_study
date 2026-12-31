@@ -17,7 +17,7 @@ weight: 5
 
 先看一下 Dubbo 现有的设计：
 
-![design-step-1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/design-step1.png)
+![design-step-1](../../../../../../../_assets/2e69a8666213ff329e3f87cb.webp)
 
 这里面虽然有部分扩展接口，但并不能很好的协作，而且扩展点的加载和配置都没有统一处理，所以下面对它进行重构。
 
@@ -41,7 +41,7 @@ weight: 5
 
 拆分后，设计如下：
 
-![design-step-2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/design-step2.png)
+![design-step-2](../../../../../../../_assets/7a3cb22159a99c76d31c49be.webp)
 
 
 ## 第三步，全管道式设计，框架自身逻辑，均使用截面拦截实现 
@@ -134,10 +134,10 @@ createExporter(URL url);
 上面的设计，不自觉的就将 Dubbo 现有功能都当成了核心功能。上面的概念包含了 Dubbo 现有 RPC 的所有功能，包括：Proxy, Router, Failover, LoadBalance, Subscriber, Publisher, Invoker, Exporter, Filter 等， 
 但这些都是核心吗？踢掉哪些，RPC 一样可以 Run？而哪些又是不能踢掉的？基于这样考虑，可以将 RPC 分解成两个层次，只是 Protocol 和 Invoker 才是 RPC 的核心。其它，包括 Router, Failover, Loadbalance, Subscriber, Publisher 都不核心，而是 Routing。所以，将 Routing 作为 Rpc 核心的一个扩展，设计如下：
 
-![design-step-3](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/design-step3.png)
+![design-step-3](../../../../../../../_assets/e4f527ed492ca06214a9e489.webp)
 
 ## 第六步，整理，梳理关系
 
 整理后，设计如下：
 
-![design-step-4](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/design-step4.png)
+![design-step-4](../../../../../../../_assets/a8a36abd464f579a2a436109.webp)

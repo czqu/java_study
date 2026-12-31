@@ -1,6 +1,6 @@
 作者：负雪明烛
 时间：2021 年 11 月 3 日
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1635908564567-7091b52d-bf31-410e-8f1f-30a9aba9459a.png)
+![image.png](../../_assets/9905cb475b1eee255067fdb2.webp)
 分布式系统面临哪些挑战？
 
 - 前面几章讨论的副本故障切换、复制延迟、事务控制；
@@ -57,7 +57,7 @@
 - 远程节点可能已经处理了请求，但是网络上的响应已经丢失（可能是网络交换机配置错误）。
 - 远程节点可能已经处理了请求，但是响应已经被延迟，并且稍后将被传递（可能是网络或者你自己的机器过载）。
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1635910777472-d7da3bdf-9902-4d1a-9d0a-7fedcfc30c1b.png)
+![image.png](../../_assets/794a81a63a070cbab97adc54.webp)
 怎么处理网络错误？
 
 - 通常方法是**超时（Timeout）**：在一段时间之后放弃等待，并且认为响应不会到达。
@@ -111,7 +111,7 @@
 
 计算机网络上数据包延迟的可变性通常是由于排队：
 
-- 交换机队列填满![image.png](https://picture-bed-1251805293.file.myqcloud.com/1635912468449-6512f794-25e5-4e32-b687-cad6103b6796.png)
+- 交换机队列填满![image.png](../../_assets/18bd4dff95c200f6deca7b3f.webp)
 - 目标机器的 CPU 繁忙
 - 多个虚拟机争抢 CPU
 - TCP执行**流量控制（flow control）**
@@ -239,7 +239,7 @@
 - 当依赖时钟对多个节点事件排序时，时钟尤其主要。
 - 下图显示了在具有多领导者复制的数据库中对时钟的危险使用：**客户端B的写入比客户端A的写入要晚，但是B的写入具有较早的时间戳。**
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1635997376465-0fb45516-45b5-407e-a02b-91dde701d860.png)
+![image.png](../../_assets/e45cd917265c1df40dbc8844.webp)
 
 **最后写入胜利（LWW）**
 
@@ -363,13 +363,13 @@
 - 当该节点继续表现为『唯一的节点』，那么可能导致系统异常。
 
 **图8-4 分布式锁的实现不正确：客户端1认为它仍然具有有效的租约，即使它已经过期，从而破坏了存储中的文件**
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1636339243473-480cbd30-0ca1-4dc0-90ae-dacaa08af0a6.png)
+![image.png](../../_assets/ed8daa8b5d7757a77d9b90dc.webp)
 
 #### 防护令牌
 
 确保一个被误认为自己是「唯一的节点」，不能扰乱系统的其它部分。实现这一目标的一个相当简单的技术就是**防护（fencing）。**
 **图8-5 只允许以增加防护令牌的顺序进行写操作，从而保证存储安全**
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1636339345383-4c507c26-2ceb-4222-88db-4efa7f830df7.png)
+![image.png](../../_assets/705c73d30a6fb023e9a70c0e.webp)
 具体做法：
 
 - 每次锁定服务器授予锁或租约时，它还会返回一个**防护令牌（fencing token）**，这个数字在每次授予锁定时都会增加。

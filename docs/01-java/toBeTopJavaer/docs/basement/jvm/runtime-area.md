@@ -1,6 +1,6 @@
 Java虚拟机在执行Java程序的过程中会把他所管理的内存划分为若干个不同的数据区域。《Java虚拟机规范》中规定了JVM所管理的内存需要包括一下几个运行时区域：
 
-![](http://www.hollischuang.com/wp-content/uploads/2019/08/15643074729916.jpg)
+![](../../../../../_assets/a1ee0944c9dfe0c2f2aff315.webp)
 
 主要包含了PC寄存器（程序计数器）、Java虚拟机栈、本地方法栈、Java堆、方法区以及运行时常量池。
 

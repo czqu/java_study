@@ -559,7 +559,7 @@ in the management UI.
 
 By default, `management.oauth_disable_basic_auth` has the value `true`, meaning that when OAuth 2 is
 enabled, the management UI only accepts OAuth 2 authentication. The management UI shows a button with the label **Click here to login** like shown in the screenshot below:
-![Single OAuth 2.0 resource, with oauth_disable_basic_auth = true](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/management/management-oauth.png)
+![Single OAuth 2.0 resource, with oauth_disable_basic_auth = true](../../../../_assets/b5e95bcbdd908a9005bb9f97.webp)
 
 To support OAuth 2.0 and Basic Authentication, set the
  `management.oauth_disable_basic_auth` configuration key to `false`:
@@ -571,7 +571,7 @@ management.oauth_disable_basic_auth = false
 ```
 The management UI shows now a username/password login form for Basic Authentication in addition to the **Click here to login** button for OAuth 2 authentication:
 
-![Single OAuth 2.0 resource, with oauth_disable_basic_auth = false](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/management/management-oauth-with-basic-auth.png)
+![Single OAuth 2.0 resource, with oauth_disable_basic_auth = false](../../../../_assets/23a6c5475f03dce75626638f.webp)
 
 
 ### Logging out of the management UI {#about-logout-workflow}
@@ -749,13 +749,13 @@ management.oauth_resource_servers.4.disabled = true
 
 This is the management UI layout for the previous configuration with basic authentication deactivated in the management UI (`management.oauth_disable_basic_auth = true`).
 
-![More than one OAuth 2.0 resource, with oauth_disable_basic_auth = true](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/management/management-oauth-many.png)
+![More than one OAuth 2.0 resource, with oauth_disable_basic_auth = true](../../../../_assets/73936bba0ff5f1143dd59322.webp)
 
 #### Management UI screenshot with Basic Authentication
 
 And this is the management UI with Basic Authentication activated (`management.oauth_disable_basic_auth = false`).
 
-![More than one OAuth 2.0 resource, with oauth_disable_basic_auth = false](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/management/management-oauth-many-with-basic-auth.png)
+![More than one OAuth 2.0 resource, with oauth_disable_basic_auth = false](../../../../_assets/770d7a8b1f03e115dae256ab.webp)
 
 ### Preselect or predetermine authentication mechanism {#preselect-auth-mechanism}
 

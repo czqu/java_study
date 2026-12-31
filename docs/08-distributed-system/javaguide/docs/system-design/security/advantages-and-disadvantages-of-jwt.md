@@ -147,7 +147,7 @@ JWT 认证的话，我们应该如何解决续签问题呢？查阅了很多资�
 
 以 OAuth 2.0 为例，假设访问令牌已过期，刷新令牌仍然有效。客户端把刷新令牌发给授权服务的令牌端点，拿到新的访问令牌后再重试资源请求。
 
-![客户端将刷新令牌发往授权服务的令牌端点，得到新访问令牌后再请求资源服务](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/security/images/advantages-and-disadvantages-of-jwt/access-refresh-token-routing.svg)
+![客户端将刷新令牌发往授权服务的令牌端点，得到新访问令牌后再请求资源服务](../../../../../_assets/1b880a51b3974eabdb713527.svg)
 
 这种方案的不足是：
 
@@ -162,7 +162,7 @@ JWT 结构复杂（Header、Payload 和 Signature），包含了更多额外的�
 
 JWT 组成:
 
-![JWT 组成](https://oss.javaguide.cn/javaguide/system-design/jwt/jwt-composition.png)
+![JWT 组成](../../../../../_assets/81cb1eb7c1100ad6ebf44f9a.webp)
 
 JWT 示例：
 

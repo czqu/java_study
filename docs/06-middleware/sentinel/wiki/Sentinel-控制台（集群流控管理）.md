@@ -13,7 +13,7 @@
 
 > 注：应用维度推送流控规则页面的默认实现仅仅是对旧版 API 的兼容（批量推送有效的机器/拉取最近有效的机器的规则），对集群规则无效。生产环境下不推荐使用默认实现，建议对接动态规则源。
 
-![flow-rule-v2](https://user-images.githubusercontent.com/9434884/49981148-77336d80-ff91-11e8-88af-343cd2fe3f8a.png)
+![flow-rule-v2](../../../_assets/c1c9f19934f76ff9beef7481.webp)
 
 我们提供了 Nacos、ZooKeeper 和 Apollo 的推送和拉取规则实现示例（位于 `test` 目录下）。以 Nacos 为例，若希望使用 Nacos 作为动态规则配置中心，用户可以提取出相关的类，然后只需在 `FlowControllerV2` 中指定对应的 bean 即可开启 Nacos 适配。前端页面需要手动切换，或者修改前端路由配置（`sidebar.html` 流控规则路由从 `dashboard.flowV1` 改成 `dashboard.flow` 即可，注意簇点链路页面对话框需要自行改造）。
 
@@ -41,12 +41,12 @@ private DynamicRulePublisher<List<FlowRuleEntity>> rulePublisher;
 
 Sentinel 1.4.1 版本的控制台引入了应用维度的集群流控管理页面，可以方便地从应用维度分配 token server、查看相关状态。我们可以在侧边栏点击“集群流控”，进入 Token Server 列表页面，可以查看当前应用下所有的 token server 列表及相关状态：
 
-![image](https://user-images.githubusercontent.com/9434884/50681555-e529fc80-1046-11e9-99e4-6f1bc2ea3bb1.png)
+![image](../../../_assets/10863733596d1eee26441e78.webp)
 
 我们可以点击右上角的“添加 Token Server”按钮来添加新的 token server 并分配 client：
 
-![image](https://user-images.githubusercontent.com/9434884/50681583-0985d900-1047-11e9-8e99-73e43ff78098.png)
+![image](../../../_assets/fca292be97138a76ee2beb3f.webp)
 
 ## Token Client 列表
 
-![image](https://user-images.githubusercontent.com/9434884/50681769-a2b4ef80-1047-11e9-9139-34cf5c40b511.png)
+![image](../../../_assets/aed6e67ecf16254d13d66a09.webp)

@@ -24,7 +24,7 @@ head:
 
 先看下面这套一主两从的部署。上面 3 个哨兵负责监控，下面的主节点把购物车数据异步复制给两个从节点。
 
-![3 个哨兵监控 Redis 主节点，主节点向两个从节点异步复制数据](https://oss.javaguide.cn/github/javaguide/high-availability/redundancy-optimized-redis-sentinel.png)
+![3 个哨兵监控 Redis 主节点，主节点向两个从节点异步复制数据](../../../_assets/10dacfbc8f685713b0563dcc.png)
 
 现在把哨兵从 3 个增加到 **5 个**，主节点 A 和两个从节点 B、C 保持不变。哨兵配置里有这么一行。
 
@@ -38,7 +38,7 @@ sentinel monitor cart-master 10.0.0.1 6379 2
 
 接下来还要选出一个哨兵来执行故障转移。它拿到的票数既要达到 `quorum`，又要超过哨兵总数的一半。上面的拓扑图中只有 3 个哨兵，2 票就过半了。换成下面的 5 个哨兵后，至少需要 3 票。能互相通信的这两个哨兵最多拿到 2 票，无法完成切换。
 
-![5 个哨兵中，S1 和 S2 能判定主节点客观下线，但仅靠它们拿不到故障转移所需的 3 票](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/redis/images/redis-cluster/sentinel-quorum-majority.svg)
+![5 个哨兵中，S1 和 S2 能判定主节点客观下线，但仅靠它们拿不到故障转移所需的 3 票](../../../_assets/431eeb130d5df094f67ae5f2.svg)
 
 如果网络恢复后 A 仍然下线，拿到至少 3 票的哨兵就可以从 B、C 中选出新主节点。假设两者都符合晋升条件，优先级相同，B 的复制偏移量更大，说明 B 比 C 多复制了一部分数据。哨兵就会把 B 提升为主节点，让 C 改为复制 B。支持 Sentinel 的客户端可以向哨兵查询新主节点的地址，再连上 B。
 
@@ -72,6 +72,6 @@ Redis 默认采用异步复制。A 把商品写进缓存，就可以回复客户
 
 我把 Redis 集群相关的面试题整理在了[《Java 面试指北》](../../zhuanlan/java-mian-shi-zhi-bei.md)的「技术面试题篇」里。大家可以对照下面的目录，挑和自己项目有关的题目练习。比如讲脑裂时，把客户端也画在主从架构图上，标出断网后谁还能连上 A，谁已经连上 B，哪几笔写入可能丢失就很清楚了。
 
-![《Java 面试指北》数据库面试题](https://oss.javaguide.cn/xingqiu/mianshizhibei-database.png)
+![《Java 面试指北》数据库面试题](../../../_assets/d99f9258c2f00c583d45f43a.webp)
 
 <!-- @include: @original-column.snippet.md -->

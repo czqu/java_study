@@ -31,7 +31,7 @@ docker run -p 8080:8080 -p 50000:5000 --name jenkins \
 
 - 运行成功后访问该地址登录Jenkins，第一次登录需要输入管理员密码：http://192.168.6.132:8080/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_23.png)
+![](../../../../_assets/2b2db839f59c567e7ef930bb.webp)
 
 - 使用管理员密码进行登录，可以使用以下命令从容器启动日志中获取管理密码：
 
@@ -41,27 +41,27 @@ docker logs jenkins
 
 - 从日志中获取管理员密码：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_24.png)
+![](../../../../_assets/630d2ec5262ea6cbc1cacc7c.png)
 
 - 选择安装插件方式，这里我们直接安装推荐的插件：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_25.png)
+![](../../../../_assets/31f316a441b66796344e5a9b.webp)
 
 - 进入插件安装界面，联网等待插件安装：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_26.png)
+![](../../../../_assets/cc3cbc65e08f6a1b61b16746.webp)
 
 - 安装完成后，创建管理员账号：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_27.png)
+![](../../../../_assets/b21d08332d40a3a7473c280d.webp)
 
 - 进行实例配置，配置Jenkins的URL：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_28.png)
+![](../../../../_assets/496808428d12b1da6de7984b.webp)
 
 - 点击系统管理->插件管理，进行一些自定义的插件安装：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_14.png)
+![](../../../../_assets/4f0fe6d347868fb9ceba8b1f.png)
 
 - 确保以下插件被正确安装：
     - 根据角色管理权限的插件：Role-based Authorization Strategy
@@ -69,15 +69,15 @@ docker logs jenkins
 
 - 通过系统管理->全局工具配置来进行全局工具的配置，比如maven的配置：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_15.png)
+![](../../../../_assets/f003e992a48c271f1ccf515a.png)
 
 - 新增maven的安装配置：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_16.png)
+![](../../../../_assets/3210ce975b1eef9e39d1e28d.png)
 
 - 在系统管理->系统配置中添加全局ssh的配置，这样Jenkins使用ssh就可以执行远程的linux脚本了：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_17.png)
+![](../../../../_assets/9a2c37daf06708c9d8905269.png)
 
 ### 角色权限管理
 
@@ -85,19 +85,19 @@ docker logs jenkins
 
 - 在系统管理->全局安全配置中启用基于角色的权限管理：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_18.png)
+![](../../../../_assets/dc6897dbe5e4fb2e9a98b276.png)
 
 - 进入系统管理->Manage and Assign Roles界面：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_19.png)
+![](../../../../_assets/5fbb75a832603292938fb119.png)
 
 - 添加角色与权限的关系：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_20.png)
+![](../../../../_assets/a7113fcc306745b48a932752.png)
 
 - 给用户分配角色：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_21.png)
+![](../../../../_assets/85a0130135ac010b482008a5.png)
 
 ## 打包部署SpringBoot应用
 
@@ -111,11 +111,11 @@ docker logs jenkins
 
 - 上传完成后Gitlab中的展示效果如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_01.png)
+![](../../../../_assets/6fb8567f3f1236e248af046d.png)
 
 - 有一点需要`注意`，要将pom.xml中的dockerHost地址改成你自己的Docker镜像仓库地址：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_22.png)
+![](../../../../_assets/c75296f7b3850d165f24f5b3.png)
 
 ### 执行脚本准备
 
@@ -164,51 +164,51 @@ vi mall-tiny-jenkins.sh
 
 - 首先我们需要新建一个任务：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_02.png)
+![](../../../../_assets/df9ab42a55cfd4a27f6957b1.png)
 
 - 设置任务名称后选择构建一个自由风格的软件项目：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_03.png)
+![](../../../../_assets/4dafa6fff688feaf9e864fd1.png)
 
 - 然后在源码管理中添加我们的git仓库地址：http://192.168.6.132:1080/macrozheng/mall-tiny-jenkins
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_04.png)
+![](../../../../_assets/1c7040fc2a5fc13e0a9e9c75.png)
 
 - 此时需要添加一个凭据，也就是我们git仓库的账号密码：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_05.png)
+![](../../../../_assets/ff520ac2175e4c54ff6c7583.png)
 
 - 填写完成后选择该凭据，就可以正常连接git仓库了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_06.png)
+![](../../../../_assets/1ff0b780077fcd1545bd0bd9.png)
 
 - 之后我们需要添加一个构建，选择调用顶层maven目标，该构建主要用于把我们的源码打包成Docker镜像并上传到我们的Docker镜像仓库去：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_07.png)
+![](../../../../_assets/f0d4378c98fc808ab1b59042.png)
 
 - 选择我们的maven版本，然后设置maven命令和指定pom文件位置：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_08.png)
+![](../../../../_assets/c66846eecb0243aa4c7dece6.png)
 
 - 之后添加一个执行远程shell脚本的构建，用于在我们的镜像打包完成后执行启动Docker容器的.sh脚本：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_09.png)
+![](../../../../_assets/7bf44083a326050525df8bba.png)
 
 - 需要设置执行的shell命令如下：/mydata/sh/mall-tiny-jenkins.sh
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_10.png)
+![](../../../../_assets/4edc29c1f332a97c6721e157.png)
 
 - 之后点击保存操作，我们的任务就创建完成了，在任务列表中我们可以点击运行来执行该任务；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_11.png)
+![](../../../../_assets/951ca97d5cf3857631a95395.png)
 
 - 我们可以通过控制台输出来查看整个任务的执行过程：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_12.png)
+![](../../../../_assets/ea9046e4f92028f24b9cf344.png)
 
 - 运行成功后，访问该地址即可查看API文档：http://192.168.6.132:8088/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_use_13.png)
+![](../../../../_assets/e83c3f5a800246d42baa0ed6.png)
 
 ## 项目源码地址
 

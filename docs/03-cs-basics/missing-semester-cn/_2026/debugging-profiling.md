@@ -335,7 +335,7 @@ Profiler output for real world programs will contain large amounts of informatio
 
 A flame graph displays a hierarchy of function calls across the Y axis and time taken proportional to the X axis. They're interactive—you can click to zoom into specific parts of the program.
 
-[![FlameGraph](https://www.brendangregg.com/FlameGraphs/cpu-bash-flamegraph.svg)](https://www.brendangregg.com/FlameGraphs/cpu-bash-flamegraph.svg)
+[![FlameGraph](../../../_assets/f4dfc06383db8fb2b2c10cea.svg)](https://www.brendangregg.com/FlameGraphs/cpu-bash-flamegraph.svg)
 
 To generate a flame graph from `perf` data:
 

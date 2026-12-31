@@ -35,7 +35,7 @@ In plain words
 
 Sequence diagram
 
-![Commander sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/commander/etc/commander-sequence-diagram.png)
+![Commander sequence diagram](../../../_assets/7dacfc940386305ad438df1f.webp)
 
 ## Programmatic Example of Commander Pattern in Java
 

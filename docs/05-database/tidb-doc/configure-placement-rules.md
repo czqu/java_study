@@ -24,7 +24,7 @@ Placement Rules 特性在 TiDB v5.0 及以上的版本中默认开启。如需�
 
 Placement Rules 示意图如下所示：
 
-![Placement rules overview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/placement-rules-1.png)
+![Placement rules overview](../../_assets/c5a04c24eaa1965732ff1d44.webp)
 
 ### 规则字段
 

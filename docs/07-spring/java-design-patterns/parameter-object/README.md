@@ -42,11 +42,11 @@ wiki.c2.com says
 
 Mind map
 
-![Parameter Object mind map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/parameter-object/etc/parameter-object-mind-map.png)
+![Parameter Object mind map](../../../_assets/c41060b97995ee16862601ee.webp)
 
 Flowchart
 
-![Parameter Object flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/parameter-object/etc/parameter-object-flowchart.png)
+![Parameter Object flowchart](../../../_assets/0aadceb9f50a170ebfd76806.webp)
 
 ## Programmatic Example of Parameter Object Pattern in Java
 

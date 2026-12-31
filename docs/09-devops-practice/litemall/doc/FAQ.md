@@ -275,4 +275,4 @@ node_modules是litemall-admin和litemall-vue模块所依赖的项目库，可能
 2. 然后分别创建空的node_modules文件夹；
 3. 重新打开IDEA，分别设置litemall-admin模块和litemall-vue模块的node_modules文件夹Excluded状态。
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/faq/excluded.png)
+![](../../../_assets/b4be4e9eb47b50a97d9c697e.png)

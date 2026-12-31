@@ -127,7 +127,7 @@ Clusters and their workloads keep growing, and since the scheduler’s workload 
 针对以上问题，Google 在论文《[Omega: Flexible, Scalable Schedulers for Large Compute Clusters](https://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/41684.pdf)》里总结了自身的经验，并参考了当时[Apache Mesos](https://en.wikipedia.org/wiki/Apache_Mesos)和[Hadoop on Demand](https://hadoop.apache.org/docs/r1.0.4/cn/hod.html)（HOD）的实现，提出了一种共享状态（Shared State）的双循环调度机制。这种调度机制后来不仅应用在 Google 的 Omega 系统（Borg 的下一代集群管理系统）中，也同样被 Kubernetes 继承了下来，它整体的工作流程如图 14-1 所示：
 
 :::center
-![context](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/schedule/images/2loop.png)
+![context](../../../../_assets/73ae8f8affc48a71c00997c0.png)
 图 14-1 状态共享的双循环
 :::
 
@@ -162,6 +162,6 @@ score = 10 - variance(cpuFraction,memoryFraction,volumeFraction)×10
 最后，请注意笔者在这一个部分的小标题用的是“**默认**调度器”，这是强调以上行为仅是 Kubernetes 默认的行为。对调度过程的大部分行为，你都可以通过 Scheduler Framework 暴露的接口来进行扩展和自定义，如下图所示，绿色的部分就是 Scheduler Framework 暴露的扩展点。由于 Scheduler Framework 属于 Kubernetes 内部的扩展机制（通过 Golang 的 Plugin 机制来实现的，需静态编译），通用性与本章提到的其他扩展机制（CRI、CNI、CSI 那些）无法相提并论，属于较为高级的 Kubernetes 管理技能了，这里笔者仅在这里简单地提一下，就不多做介绍了。
 
 :::center
-![context](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/schedule/images/context.png)
+![context](../../../../_assets/a4aca764d2c8fa8bce168518.png)
 图 14-2 Scheduler Framework 的可扩展性（[图片来源](https://medium.com/dev-genius/kubernetes-scheduling-system-f8705e7ee226)）
 :::

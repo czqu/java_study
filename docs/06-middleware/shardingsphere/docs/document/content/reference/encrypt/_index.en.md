@@ -10,7 +10,7 @@ When a user queries data, it only retrieves ciphertext data from the database, d
 
 ### Overall Architecture
 
-![1](https://shardingsphere.apache.org/document/current/img/encrypt/1_en.png)
+![1](../../../../../../../_assets/2afc6f094029bea6f5e174fa.webp)
 
 The encrypted module intercepts the SQL initiated by the user and parses and understands the SQL behavior through the SQL syntactic parser. Then it finds out the fields to be encrypted and the encryption and decryption algorithm according to the encryption rules introduced by the user and interacts with the underlying database. 
 
@@ -20,7 +20,7 @@ Apache ShardingSphere will encrypt the plaintext requested by users and store it
 
 Before explaining the whole process, we need to understand the encryption rules and configuration. Encryption configuration is mainly divided into three parts: data source configuration, encryptor configuration, encryption table configuration, as shown in the figure below:
 
-![2](https://shardingsphere.apache.org/document/current/img/encrypt/2_en_v3.png)
+![2](../../../../../../../_assets/5b79f34db164423e1eec4e02.webp)
 
 Data source configuration: the configuration of the data source.
 
@@ -40,7 +40,7 @@ For example, if there is a table named `t_user` in the database, and they're two
 
 Apache ShardingSphere transforms the column names and data encryption mapping between the logical columns facing users and cipher columns facing the underlying database. As shown in the figure below:
 
-![3](https://shardingsphere.apache.org/document/current/img/encrypt/3_en.png)
+![3](../../../../../../../_assets/db3062ca0db4c2605cbbc467.webp)
 
 The user's SQL is separated from the underlying data table structure according to the encryption rules provided by the user so that the user's SQL writing does not depend on the real database table structure. 
 
@@ -48,7 +48,7 @@ The connection, mapping, and transformation between the user and the underlying 
 
 The picture below shows the processing flow and conversion logic when the encryption module is used to add, delete, change and check, as shown in the figure below.
 
-![4](https://shardingsphere.apache.org/document/current/img/encrypt/4_en.png)
+![4](../../../../../../../_assets/a62cad15cd35f8997afee9a3.png)
 
 ## Detailed Solution
 
@@ -82,7 +82,7 @@ With the above configuration, Apache ShardingSphere only needs to convert `logic
 
 The underlying data table does not store plaintext, and only ciphertext is stored, which is also the requirement of the security audit. The overall processing flow is shown in the figure below:
 
-![5](https://shardingsphere.apache.org/document/current/img/encrypt/5_en.png)
+![5](../../../../../../../_assets/66f79c85c06ab112dbc86e8e.webp)
 
 ## The advantages of Middleware encryption service
 

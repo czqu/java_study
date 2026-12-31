@@ -1,6 +1,6 @@
 author: HeRaNO, JuicyMio, Xeonacid, sailordiary, ouuan, Pig-Eat-Earth
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/disjoint-set.svg)
+![](../../../../_assets/eda4a4c024143d514a5d2550.svg)
 
 ## 引入
 
@@ -36,7 +36,7 @@ author: HeRaNO, JuicyMio, Xeonacid, sailordiary, ouuan, Pig-Eat-Earth
 
 我们需要沿着树向上移动，直至找到根节点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/disjoint-set-find.svg)
+![](../../../../_assets/313a2b3a2d679a036f926d5f.svg)
 
 ???+ example "实现"
     === "C++"
@@ -53,7 +53,7 @@ author: HeRaNO, JuicyMio, Xeonacid, sailordiary, ouuan, Pig-Eat-Earth
 
 查询过程中经过的每个元素都属于该集合，我们可以将其直接连到根节点以加快后续查询．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/disjoint-set-compress.svg)
+![](../../../../_assets/22e9419ddfd9d40fbe9e0264.svg)
 
 ???+ example "实现"
     === "C++"
@@ -70,7 +70,7 @@ author: HeRaNO, JuicyMio, Xeonacid, sailordiary, ouuan, Pig-Eat-Earth
 
 要合并两棵树，我们只需要将一棵树的根节点连到另一棵树的根节点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/disjoint-set-merge.svg)
+![](../../../../_assets/63ea83b7dd265aed676466b0.svg)
 
 ???+ example "实现"
     === "C++"

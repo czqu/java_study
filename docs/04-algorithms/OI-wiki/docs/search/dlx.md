@@ -270,11 +270,11 @@ Donald E. Knuth 想到了用双向十字链表来维护这些操作．
 
 双向十字链表中存在四个指针域，分别指向上、下、左、右的元素；且每个元素 $i$ 在整个双向十字链表中都对应着一个格子，因此还要表示 $i$ 所在的列和所在的行，如图所示：
 
-![dlx-1.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/search/images/dlx-1.svg)
+![dlx-1.svg](../../../../_assets/6235cffd2781aa9fa16d6e12.svg)
 
 大型的双向链表则更为复杂：
 
-![dlx-2.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/search/images/dlx-2.svg)
+![dlx-2.svg](../../../../_assets/3501c96c821e931a98349e8e.svg)
 
 每一行都有一个行首指示，每一列都有一个列指示．
 
@@ -301,7 +301,7 @@ Donald E. Knuth 想到了用双向十字链表来维护这些操作．
 
 即 `L[R[c]] = L[c], R[L[c]] = R[c];`．
 
-![dlx-3.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/search/images/dlx-3.svg)
+![dlx-3.svg](../../../../_assets/db00aa5210b8bfb1853c1c4f.svg)
 
 然后顺着这一列往下走，把走过的每一行都删掉．
 
@@ -314,7 +314,7 @@ Donald E. Knuth 想到了用双向十字链表来维护这些操作．
 
 即 `U[D[j]] = U[j], D[U[j]] = D[j], --siz[col[j]];`．
 
-![dlx-4.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/search/images/dlx-4.svg)
+![dlx-4.svg](../../../../_assets/f088cf65218b6181e3c1ca6f.svg)
 
 `remove` 函数的代码实现如下：
 
@@ -348,7 +348,7 @@ Donald E. Knuth 想到了用双向十字链表来维护这些操作．
 
 于是我们得到了一个环状双向链表：
 
-![dlx-5.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/search/images/dlx-5.svg)
+![dlx-5.svg](../../../../_assets/709d15b14359b61653036cab.svg)
 
 这样就初始化了一个 Dancing Links．
 
@@ -403,7 +403,7 @@ Donald E. Knuth 想到了用双向十字链表来维护这些操作．
 
 `insert(r, c)` 操作可参考下图理解：
 
-![dlx-6.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/search/images/dlx-6.svg)
+![dlx-6.svg](../../../../_assets/38c9fa231002e85470b668cb.svg)
 
 留心曲线箭头的方向．
 

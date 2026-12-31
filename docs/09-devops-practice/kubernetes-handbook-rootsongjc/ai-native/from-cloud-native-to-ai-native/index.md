@@ -32,7 +32,7 @@ Kubernetes 之所以能成为现代云计算的基础设施，不仅因为它“
 
 Kubernetes 的扩展机制为平台的可编程性和生态繁荣奠定了基础。下图展示了各扩展机制的关系和典型实现。
 
-![Kubernetes 扩展机制思维导图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/from-cloud-native-to-ai-native/extension-mechanisms-tree.svg)
+![Kubernetes 扩展机制思维导图](../../../../_assets/232dafeaf31f7ee5ac7aa9c0.svg)
 
 ### API 扩展
 
@@ -68,7 +68,7 @@ API 扩展让 Kubernetes 支持任意自定义资源（CRD），无需修改 API
 
 下图展示了从 Cloud-Native 到 AI-Native 的技术演进路径。
 
-![从 Cloud-Native 到 AI-Native 演进时间线](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/from-cloud-native-to-ai-native/cloud-native-to-ai-native-timeline.svg)
+![从 Cloud-Native 到 AI-Native 演进时间线](../../../../_assets/6ed8f1fac9777cc7b067c03b.svg)
 
 ## AI-Native 扩展模式的崛起
 
@@ -91,7 +91,7 @@ LLM Workflow Controller 负责 orchestrate 智能体 / Chain / Graph 的执行�
 
 下图展示了三者之间的协同关系。
 
-![AI-Native 扩展模式协同关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/from-cloud-native-to-ai-native/ai-native-extension-patterns.svg)
+![AI-Native 扩展模式协同关系](../../../../_assets/5c2206157ce3bdf764b5469e.svg)
 
 ## AI 原生调度的愿景
 
@@ -105,7 +105,7 @@ AI 调度不再只是资源分配，而是决策优化。未来的调度器需�
 
 下图展示了 AI-Native Scheduler 的核心发展方向。
 
-![AI-Native Scheduler 发展方向](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/from-cloud-native-to-ai-native/ai-native-scheduler-directions.svg)
+![AI-Native Scheduler 发展方向](../../../../_assets/cf7aa5ab39cbe758034e8f03.svg)
 
 这将使调度器从“静态分配系统”进化为“智能决策中枢”。
 

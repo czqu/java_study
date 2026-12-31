@@ -35,7 +35,7 @@ is important, applications should prefer not to specify a PhysicalNamingStrategy
 When a mapping omits a table or column name,
 `org.hibernate.boot.model.naming.ImplicitNamingStrategy` determines the implicit logical name.
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/userguide/images/domain/naming/implicit_naming_strategy_diagram.svg[Implicit Naming Strategy Diagram,align="center"]
+image::../../../../../../../../../_assets/7f4836e6b675c586288b68f8.svg[Implicit Naming Strategy Diagram,align="center"]
 
 Hibernate defines multiple ImplicitNamingStrategy implementations out-of-the-box.  Applications
 are also free to plug in custom implementations.

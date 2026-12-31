@@ -226,7 +226,7 @@ System.out.println("分片后Document数量: " + result.size());
 分片后Document数量: 76
 ```
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/rag/OverlapParagraphTextSplit%E6%89%A7%E8%A1%8C%E7%BB%93%E6%9E%9C.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/133aee5627fe52bc712acab3.webp" alt="讲解" width="100%" />
 
 我们可以看到调用结果中，相邻文本块之间都有一段overlap重叠，这样就可以一定程度上保证了文本块的延续性。
 
@@ -409,7 +409,7 @@ public List<Document> process(File file) {
 
 ### 执行结果
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/rag/SpringAiAlibabaRecursiveTextSplit%E6%89%A7%E8%A1%8C%E7%BB%93%E6%9E%9C.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/23a3975e4f7d1dd8f0b6406e.webp" alt="讲解" width="100%" />
 
 :::caution 使用递归分片的注意事项
 **文档不能先把空格、换行等符号清洗掉！**

@@ -163,7 +163,7 @@ hello, world
 ```
 
 * 查看阿里云日志服务上传记录
-![sls logger view](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/plugin/sls-logger-1.png "阿里云日志服务预览")
+![sls logger view](../../../../../../_assets/7e2e9571da1cd47ea20c8738.webp "阿里云日志服务预览")
 
 ## 删除插件
 

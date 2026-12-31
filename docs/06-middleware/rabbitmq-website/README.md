@@ -145,7 +145,7 @@ npm run docusaurus docs:version 5.0
 © 2007-2025 Broadcom. All Rights Reserved. The term "Broadcom" refers to
 Broadcom Inc. and/or its subsidiaries.
 
-<img align="right" width="180" src="http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-nc-nd.eu.svg">
+<img align="right" width="180" src="../../_assets/378c1971425c93996ec6fa28.svg">
 
 The RabbitMQ documentation is dual-licensed under the Apache License 2.0 and
 the Mozilla Public License 2.0. Users can choose any of these licenses

@@ -154,5 +154,5 @@ StringJoiner其实是通过StringBuilder实现的，所以他的性能和StringB
 3、如果是通过一个`List`进行字符串拼接，则考虑使用`StringJoiner`。
 
  [1]: http://www.hollischuang.com/archives/3186
- [2]: http://www.hollischuang.com/wp-content/uploads/2019/02/15508994967943.jpg
+ [2]: ../../../../../_assets/44c8993f0c7df7291105fcbb.webp
  [3]: https://docs.oracle.com/javase/8/docs/api/java/util/StringJoiner.html

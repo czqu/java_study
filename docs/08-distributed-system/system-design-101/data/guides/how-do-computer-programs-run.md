@@ -11,7 +11,7 @@ tags:
   - execution
 ---
 
-![](https://assets.bytebytego.com/diagrams/0218-how-do-computer-programs-run.png)
+![](../../../../_assets/cb61ea79da23b2233070a324.webp)
 
 The diagram shows the steps.
 

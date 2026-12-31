@@ -16,7 +16,7 @@ Pulsar Functions and connectors execute user-provided code by design. This inten
 
 The following diagram illustrates how function workers run as a separate process in separate machines.
 
-![Function workers run separately in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-workers-separated.svg)
+![Function workers run separately in Pulsar](../../../_assets/35bc0fa28b1fdb4168ec2f6b.svg)
 
 :::note
 
@@ -221,7 +221,7 @@ Before starting function workers, make sure [function runtime](functions-runtime
 
 When you are running function workers in a separate cluster, the admin rest endpoints are split into two clusters as shown in the following figure. The `functions`, `function-worker`, `source`, and `sink` endpoints are now served by the worker cluster, while all the other remaining endpoints are served by the broker cluster. This requires you to use the right service URL accordingly in the `pulsar-admin` CLI. To address this inconvenience, you can start a proxy cluster that serves as the central entry point of the admin service for routing admin rest requests.
 
-![assets/functions-worker-separated-proxy.svg](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-workers-separated-with-proxy.svg)
+![assets/functions-worker-separated-proxy.svg](../../../_assets/9fecee380fe02fb8d7bd131a.svg)
 
 :::tip
 

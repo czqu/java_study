@@ -22,7 +22,7 @@ description: "- nacos:2.0.3。内容进一步围绕SpringBoot客户端服务注�
     <version>2.2.7.RELEASE</version>
 </dependency>
 ```
-![根据springboot自动装配原理：spring cloud starter alibaba nacos discovery](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/spring-cloud-starter-alibaba-nacos-discovery.png)
+![根据springboot自动装配原理：spring cloud starter alibaba nacos discovery](../../../../../_assets/a0b7fc6764a7fed7dc59dc9b.webp)
 
 **spring.factories**
 
@@ -179,7 +179,7 @@ public abstract class AbstractAutoServiceRegistration<R extends Registration>
 ```
 
 可以看到结构：
-![AbstractAutoServiceRegistration:：结构](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/%E7%BB%93%E6%9E%84.png)
+![AbstractAutoServiceRegistration:：结构](../../../../../_assets/ada367dc317daab141c1e844.webp)
 
 1. 可见`NacosAutoServiceRegistration`的父类`AbstractAutoServiceRegistration`实现了`ApplicationListener`接口。
 2. 所以要找`onApplicationEvent`方法，spring容器启动后会执行这个方法。

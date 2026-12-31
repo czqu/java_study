@@ -497,4 +497,4 @@ private RootBeanDefinition parseAttributeSource(Element attrEle, ParserContext p
 6. BeanDefinitionHolder包含AbstractBeanDefinition 标签元素tx:advice的bean
 
 ### 到目前位置beanFactory中的beanDefinitionMap中所有注册的元素
-![beanFactory中的beanDefinitionMap中所有注册的元素](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/beanFactory%E4%B8%AD%E7%9A%84beanDefinitionMap%E4%B8%AD%E6%89%80%E6%9C%89%E6%B3%A8%E5%86%8C%E7%9A%84%E5%85%83%E7%B4%A0.png)
+![beanFactory中的beanDefinitionMap中所有注册的元素](../../../../../_assets/b30b8302ded83923d95c69c4.webp)

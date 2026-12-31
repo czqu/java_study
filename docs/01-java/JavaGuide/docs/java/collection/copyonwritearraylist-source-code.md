@@ -34,7 +34,7 @@ JDK1.5 引入了 `Java.util.concurrent`（JUC）包，其中提供了很多线�
 
 这里再以 `CopyOnWriteArrayList` 为例介绍：当需要修改（`add`，`set`、`remove` 等操作） `CopyOnWriteArrayList` 的内容时，不会直接修改原数组，而是会先创建底层数组的副本，对副本数组进行修改，修改完之后再将修改后的数组赋值回去，这样就可以保证写操作不会影响读操作了。
 
-![写入 C 后列表指向新数组，旧迭代器仍然读取只含 A 和 B 的数组](https://oss.javaguide.cn/github/javaguide/java/collection/cow-iterator-snapshots.svg)
+![写入 C 后列表指向新数组，旧迭代器仍然读取只含 A 和 B 的数组](../../../../../_assets/8c7bb78048806ba8cd9faa45.svg)
 
 可以看出，写时复制机制非常适合读多写少的并发场景，能够极大地提高系统的并发性能。
 
@@ -67,7 +67,7 @@ implements List<E>, RandomAccess, Cloneable, Serializable
 - `Cloneable`：表明它支持通过 `clone()` 方法进行拷贝，`CopyOnWriteArrayList#clone()` 返回的是浅拷贝。
 - `Serializable` : 表明它可以进行序列化操作，也就是可以将对象转换为字节流进行持久化存储或网络传输，非常方便。
 
-![CopyOnWriteArrayList 类图](https://oss.javaguide.cn/github/javaguide/java/collection/copyonwritearraylist-class-diagram.png)
+![CopyOnWriteArrayList 类图](../../../../../_assets/ae8f538f850bad9353bf58f1.webp)
 
 ### 初始化
 

@@ -76,7 +76,7 @@ Doris 支持四种异步物化视图刷新方式。IVM 对应 `INCREMENTAL`，�
 
 IVM 复用 Doris 的 Changelog 和 Table Stream 能力：
 
-![IVM 工作原理：基表变化依次进入 Changelog 和内部 Table Stream，增量计划结合未消费变化与一致性快照更新物化视图，并在同一事务中推进消费位点](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/ivm-workflow.jpg)
+![IVM 工作原理：基表变化依次进入 Changelog 和内部 Table Stream，增量计划结合未消费变化与一致性快照更新物化视图，并在同一事务中推进消费位点](../../../../../../_assets/589de946e6a3835e6b7ff666.webp)
 
 创建支持 IVM 的物化视图时，Doris 为每张参与增量维护的基表创建一个内部 Table Stream。内部 Stream 的名称以 `__doris_ivm_stream_` 开头。用户不需要创建、消费或删除这些 Stream。
 

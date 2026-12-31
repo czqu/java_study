@@ -87,7 +87,7 @@ var user = userConverter.convertFromDto(dtoUser);
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/converter/etc/converter.png "نمط المحول")
+![alt text](../../../../../_assets/a9fd48b20e83469833fe0f00.png "نمط المحول")
 
 ## القابلية للتطبيق
 

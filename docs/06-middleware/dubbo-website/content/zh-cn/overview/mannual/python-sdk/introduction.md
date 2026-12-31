@@ -15,7 +15,7 @@ Dubbo Python 是 Apache Dubbo 的 Python 实现，用于构建相互调用的服
 - **符合 Python 习惯。** 基于 asyncio，API 带有类型注解；没有全局单例，应用通过 `async with` 启动和停止。
 - **可扩展。** 支持自定义过滤器，协议、注册中心、序列化方式和负载均衡都可以替换或新增。
 
-![Python、Java 和 Go 应用共用注册中心。Python 与 Java 通过 Triple 或 Dubbo 协议互相调用，与 Go 通过 Triple 互相调用。gRPC 应用与 Python 应用直接互相调用，浏览器通过 HTTP 访问 Python 应用。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/ecosystem.svg)
+![Python、Java 和 Go 应用共用注册中心。Python 与 Java 通过 Triple 或 Dubbo 协议互相调用，与 Go 通过 Triple 互相调用。gRPC 应用与 Python 应用直接互相调用，浏览器通过 HTTP 访问 Python 应用。](../../../../../../../_assets/7b54152c457c37c6ac46811d.svg)
 
 ## 使用场景 {#scenarios}
 

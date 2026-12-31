@@ -62,7 +62,7 @@ List 实现消息队列功能太简单，像消息确认机制等功能还需要
 
 **Redis 2.0 引入了发布订阅 (Pub/Sub) 功能，解决了 List 实现消息队列没有广播机制的问题。**
 
-![Redis 发布订阅 (Pub/Sub) 功能](https://oss.javaguide.cn/github/javaguide/database/redis/redis-pub-sub.png)
+![Redis 发布订阅 (Pub/Sub) 功能](../../../_assets/425da24112b67127466e63dc.png)
 
 Pub/Sub 中引入了一个概念叫 **Channel（频道）**，发布订阅机制的实现就是基于这个 Channel 来做的。
 
@@ -75,7 +75,7 @@ Pub/Sub 涉及发布者（Publisher）和订阅者（Subscriber，也叫消费�
 
 我们这里启动 3 个 Redis 客户端来简单演示一下：
 
-![Pub/Sub 实现消息队列演示](https://oss.javaguide.cn/github/javaguide/database/redis/redis-pubsub-message-queue.png)
+![Pub/Sub 实现消息队列演示](../../../_assets/62f461b1257fdf971fe36c20.webp)
 
 Pub/Sub 既能单播又能广播，还支持 Channel 的简单正则匹配。
 
@@ -105,7 +105,7 @@ Redis 5.0 新增了 `Stream` 数据结构。这是一个基于 Radix Tree（基�
 
 `Stream` 的结构如下：
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/redis-stream-structure.png)
+![](../../../_assets/e431b4a4760fcd92149090d0.webp)
 
 这是一个有序的消息链表，每个消息都有一个唯一的 ID 和对应的内容。ID 是一个时间戳和序列号的组合，用来保证消息的唯一性和递增性。内容是一个或多个键值对（类似 Hash 基本数据类型），用来存储消息的数据。
 
@@ -117,7 +117,7 @@ Redis 5.0 新增了 `Stream` 数据结构。这是一个基于 Radix Tree（基�
 
 图中两个信封上的 `600519` 是消息内容，A 和 B 的消息 ID 不同。消费组只收到了 A。执行 `XACK` 确认 A 后，待确认数 `pending` 从 1 降到 0。B 仍未投递，`lag` 仍为 1。`XACK` 不删除消息，Stream 中仍有两条记录。
 
-![确认消息 A 后待确认数降为 0，消息 B 尚未投递，Stream 仍保留两条消息](https://oss.javaguide.cn/projects/shared/redis-stream-ack-pending-lag.webp)
+![确认消息 A 后待确认数降为 0，消息 B 尚未投递，Stream 仍保留两条消息](../../../_assets/759d6175bfd2f45144b97249.webp)
 
 下面是`Stream` 用作消息队列时常用的命令：
 
@@ -140,7 +140,7 @@ Redis 5.0 新增了 `Stream` 数据结构。这是一个基于 Radix Tree（基�
 
 下面这张时序图展示了 Stream 消费者组消息流转与 ACK 机制：
 
-![消息 1001 交给 consumer-1 后进入待确认列表。若它崩溃，consumer-2 可以认领并处理，再用 XACK 确认](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/redis/images/redis-stream-mq/stream-pending-claim.svg)
+![消息 1001 交给 consumer-1 后进入待确认列表。若它崩溃，consumer-2 可以认领并处理，再用 XACK 确认](../../../_assets/21ec468aa2b05eccfc86b3cc.svg)
 
 总的来说，`Stream` 已经可以满足一个消息队列的基本要求了。不过，`Stream` 在实际使用中需要注意以下几点：
 
@@ -182,6 +182,6 @@ Redis 5.0 新增了 `Stream` 数据结构。这是一个基于 Radix Tree（基�
 
 在 AI 模拟面试项目里，我用 Redis Stream 投递简历评分任务。用户上传简历后不用一直等着模型返回结果，消费者会从队列里取出任务，完成评分后再把报告写入数据库。
 
-![系统架构图](https://oss.javaguide.cn/xingqiu/pratical-project/interview-guide/interview-guide-architecture-diagram.png)
+![系统架构图](../../../_assets/527ad58e7b6c1b285e0857ef.webp)
 
-![AI 模拟面试 2.0 的简历分析记录](https://oss.javaguide.cn/xingqiu/pratical-project/interview-guide/page-resume-history.png)
+![AI 模拟面试 2.0 的简历分析记录](../../../_assets/97f1312b375f1048338ab016.webp)

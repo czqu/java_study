@@ -34,7 +34,7 @@ description: sentinel插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -62,13 +62,13 @@ description: sentinel插件
 
 用于对流量第一次筛选，不需要特殊处理字段。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/selector_zh.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/e71bb89c6e36ae7f9b46d1a7.webp" width="80%" height="80%" />
 
 ### 2.4.3 规则配置
 
 用于对流量最终筛选，有规则处理逻辑。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/rule_zh.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/2e671babba0b89969185a855.webp" width="80%" height="80%" />
 
 | field                                               | default value      | field type | desc                                                                                                                       |
 |-----------------------------------------------------|--------------------|------------|----------------------------------------------------------------------------------------------------------------------------|
@@ -101,13 +101,13 @@ description: sentinel插件
 
 #### 2.5.1.2 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/example-selector-zh.png)
+![](../../../../../../../../_assets/a63fc11993c7c9145061d4bc.webp)
 
 #### 2.5.1.3 规则配置
 
 关于选择器和规则配置的更多说明，请参考：[选择器和规则管理](../../user-guide/admin-usage/selector-and-rule)， 这里只对部分字段进行了介绍。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/example-rule-zh.png)
+![](../../../../../../../../_assets/2c3cd90086d3405e1158864b.webp)
 
 使用qps限流策略，并且qps为10，拒绝策略为直接拒绝。
 
@@ -138,15 +138,15 @@ public class OrderController {
 
 * Jmeter线程组配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/sentinel-flow-control-config.png)
+![](../../../../../../../../_assets/035dd2d47eac32a8c103fd92.webp)
 
 * Jmeter http请求配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/sentinel-flow-control-http.png)
+![](../../../../../../../../_assets/1a7d924d94929dfd435d46f7.webp)
 
 #### 2.5.1.5 验证结果
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/sentinel-flow-control.png)
+![](../../../../../../../../_assets/3c07a7b200aeb61ee9be628d.webp)
 
 ### 2.5.2 使用sentinel进行熔断降级控制
 
@@ -156,11 +156,11 @@ public class OrderController {
 
 #### 2.5.2.2 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/example-selector-zh.png)
+![](../../../../../../../../_assets/a63fc11993c7c9145061d4bc.webp)
 
 #### 2.5.2.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/example-circuitbreaker-rule.png)
+![](../../../../../../../../_assets/927de4e43193a79216a7746d.webp)
 
 当degrade strategy为`exception number`时，`degradeRuleSlowRatioThreshold`无效。 当单位时间内的最小请求数为 5，且请求发生的异常大于 3 时，将触发断路器。
 
@@ -201,15 +201,15 @@ public class OrderController {
 
 * Jmeter线程组配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/sentinel-flow-control-config.png)
+![](../../../../../../../../_assets/035dd2d47eac32a8c103fd92.webp)
 
 * Jmeter http请求配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/sentinel-flow-control-http.png)
+![](../../../../../../../../_assets/1a7d924d94929dfd435d46f7.webp)
 
 #### 2.5.2.5 验证结果
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/sentinel/example-circuitbreaker.png)
+![](../../../../../../../../_assets/e8e5235ef799be49bf202825.webp)
 
 # 3. 如何禁用插件
 

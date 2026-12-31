@@ -41,7 +41,7 @@ Helm 3 系列（v3.22+）仍在维护并接收安全修复，升级到 Helm 4 �
 
 Helm 主要由三部分组成：Helm CLI、Chart Repository 和 Kubernetes API Server。下图展示了 Helm 的工作流程：
 
-![Helm 工作流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/helm/helm-workflow.svg)
+![Helm 工作流程](../../../../_assets/c312319bb437df890cef5635.svg)
 
 当执行 `helm install` 时，CLI 会从仓库下载 Chart，使用 values.yaml 参数进行模板渲染，并通过 Kubernetes API 创建资源对象。
 
@@ -163,7 +163,7 @@ helm template mychart/ --values values.yaml
 
 Helm 常被集成到 GitOps 工具链（如 Argo CD、FluxCD）中，实现声明式部署。下图展示了 Helm 与 GitOps 的协作流程：
 
-![Helm 与 GitOps 集成流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/helm/helm-gitops-flow.svg)
+![Helm 与 GitOps 集成流程](../../../../_assets/1ad063b8ee42c2285f805f88.svg)
 
 在该模式下，Helm 负责打包与模板化，GitOps 控制器负责同步与回滚，发布过程完全可追溯。
 

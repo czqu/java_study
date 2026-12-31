@@ -18,7 +18,7 @@
 
 - 我们先来看看默认的返回结果，访问Oauth2登录认证接口：http://localhost:9201/auth/oauth/token
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_01.png)
+![](../../../../_assets/50ed7bf80a94d12105b51e39.png)
 
 - 我们之前使用的都是统一的通用返回结果`CommonResult`，Oauth2的这个结果显然不符合，需要统一下，通用返回结果格式如下；
 
@@ -160,14 +160,14 @@ public class AuthController {
 
 - 再次调用登录认证接口，我们可以发现返回结果已经变成了符合我们通用返回结果的格式了！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_02.png)
+![](../../../../_assets/35eccde148d5bcec290d1a99.png)
 
 
 ### 认证失败返回结果
 
 - 认证成功的结果统一了，认证失败的结果我们也得统一下吧，先来看下原来认证失败的结果；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_03.png)
+![](../../../../_assets/8e72613ae87c467873c6afe2.png)
 
 - 我们仔细查看下登录认证的默认实现可以发现，很多认证失败的操作都会直接抛出`OAuth2Exception`异常，对于在`Controller`中抛出的异常，我们可以使用`@ControllerAdvice`注解来进行全局处理；
 
@@ -188,14 +188,14 @@ public class Oauth2ExceptionHandler {
 
 - 当我们输错密码，再次调用登录认证接口时，发现认证失败的结果也统一了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_04.png)
+![](../../../../_assets/6f5787f9fa18a303022cc5cb.png)
 
 
 ## 自定义网关鉴权失败结果
 
 - 当我们使用过期或签名不正确的JWT令牌访问需要权限的接口时，会直接返回状态码`401`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_05.png)
+![](../../../../_assets/44c99a809a7ee8c6f9e570d4.png)
 
 - 这个返回结果不符合我们的通用结果格式，其实我们想要的是返回状态码为`200`，然后返回如下格式信息；
 
@@ -243,18 +243,18 @@ public class ResourceServerConfig {
 
 - 添加完成后，再次访问需要权限的接口，就会返回我们想要的结果了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_06.png)
+![](../../../../_assets/b14a4408fcd07a1a584ffac6.png)
 
 
 ## 兼容白名单接口
 
 - 其实对于白名单接口一直有个问题，当携带过期或签名不正确的JWT令牌访问时，会直接返回token过期的结果，我们可以访问下登录认证接口试试；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_07.png)
+![](../../../../_assets/8c6d1cc4c831677aa8480a0b.png)
 
 - 明明就是个白名单接口，只不过携带的token不对就不让访问了，显然有点不合理。如何解决呢，我们先看看不带token访问怎么样；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_08.png)
+![](../../../../_assets/a19df2f41c1d660e7ff85ac1.png)
 
 - 其实我们只要在Oauth2默认的认证过滤器前面再加个过滤器，如果是白名单接口，直接移除认证头即可，首先定义好我们的过滤器；
 
@@ -326,7 +326,7 @@ public class ResourceServerConfig {
 
 - 携带过期请求头再次访问，发现已经可以正常访问了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/oauth2_custom_09.png)
+![](../../../../_assets/5628594bdb61feef69387cb3.png)
 
 ## 总结
 

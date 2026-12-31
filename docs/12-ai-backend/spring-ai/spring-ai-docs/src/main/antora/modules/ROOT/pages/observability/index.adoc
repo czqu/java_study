@@ -48,7 +48,7 @@ The model call is the `gen_ai.client.operation` span inside the last advisor, `C
 The following trace is a call with a xref:rag/index.adoc#_questionansweradvisor[`QuestionAnswerAdvisor`] and one tool call.
 The advisors after `ToolCallingAdvisor` run once for each round of the tool loop, so the vector store query and the model call appear twice:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-trace.svg[The spans of a ChatClient call,900,opts=inline]
+image::../../../../../../../../../../_assets/6dcce5badbc9cd9b79e611fb.svg[The spans of a ChatClient call,900,opts=inline]
 
 == Enabling Metrics and Tracing
 

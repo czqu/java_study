@@ -60,7 +60,7 @@ ES 底层使用 Lucene 建立**倒排索引**，记录每个词项出现在哪�
 
 如果运营在后台要按完整标题查商品，可以在建索引时给 `title` 加一个 `keyword` 类型的子字段 `title.raw`，保留标题原文。对这个子字段用 `term` 查询 `Wireless Mouse`，就只会查到 1 号商品。商品编号通常只需要精确匹配，直接用 `keyword` 就可以了。
 
-![搜索 Wireless Mouse 时，默认并集包含键盘，交集去掉键盘，只有完整标题字段精确命中商品 1](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/elasticsearch/images/elasticsearch-questions-01/es-title-query-terms.svg)
+![搜索 Wireless Mouse 时，默认并集包含键盘，交集去掉键盘，只有完整标题字段精确命中商品 1](../../../_assets/1394903045157f6931b9b9e6.svg)
 
 ## 3 个主分片，每个有 1 个副本，一次搜索要查几个分片？
 
@@ -72,7 +72,7 @@ ES 底层使用 Lucene 建立**倒排索引**，记录每个词项出现在哪�
 
 假设评分最高的 10 件商品都在分片 A 上，它只返回前 4 件，剩下 6 件就没机会出现在首页了。
 
-![三个分片各提交本地前 10 名，协调节点从最多 30 个候选中选出全局前 10 名](https://oss.javaguide.cn/github/javaguide/database/elasticsearch/elasticsearch-shard-top-k.webp)
+![三个分片各提交本地前 10 名，协调节点从最多 30 个候选中选出全局前 10 名](../../../_assets/1ee333ea5124b823d9c10883.webp)
 
 所以，即使首页只展示 10 件商品，每个分片也得先选出自己的前 10 名，把文档编号和评分等信息发给协调节点。某个分片没凑够 10 件，有几件就返回几件。协调节点从**最多 30 个候选**中选出全局前 10 名，再去相应分片取回商品详情。
 
@@ -94,6 +94,6 @@ GET 接口默认支持实时读取。全文搜索要等 ES 刷新（`refresh`）
 
 我在[《Java 面试指北》](../../zhuanlan/java-mian-shi-zhi-bei.md)的「技术面试题篇」里，还整理了分词器、Mapping、索引和集群相关的常见问题。复习时可以挑一个自己用过的搜索框，从建索引、写入一件商品，一直讲到用户在首页看到它，看看哪个环节还说不清楚。
 
-![Elasticsearch 面试题预览](https://oss.javaguide.cn/javamianshizhibei/elasticsearch-questions.png)
+![Elasticsearch 面试题预览](../../../_assets/b31b86c18938a2e1a86fc17f.webp)
 
 <!-- @include: @original-column.snippet.md -->

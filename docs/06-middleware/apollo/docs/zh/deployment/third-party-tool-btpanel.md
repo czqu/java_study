@@ -8,13 +8,13 @@
 ## 部署
 
 1. 登录宝塔面板，在左侧菜单栏中点击 `Docker`
-![Docker](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/zh/images/deployment/btpanel/docker-menu.png)
+![Docker](../../../../../_assets/596bab613f5d2b503329e238.webp)
 
 2. 首次会提示安装`Docker`和`Docker Compose`服务，点击立即安装，若已安装请忽略。
-![安装环境](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/zh/images/deployment/btpanel/install-docker.png)
+![安装环境](../../../../../_assets/707fa7dcc01cfd7103c5a717.webp)
 
 3. 安装完成后在`Docker-应用商店`中找到 `Apollo`，点击`安装`
-![安装](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/zh/images/deployment/btpanel/search-apollo.png)
+![安装](../../../../../_assets/f819890a7f2e5a50e18d4147.webp)
 
 4. 设置域名等基本信息，点击`确定`
 - 名称：应用名称，默认`apollo_随机字符`
@@ -34,7 +34,7 @@
 
 ## 访问 Apollo
 - 请在浏览器地址栏中输入域名访问 `http://<宝塔面板IP>:8070`，即可访问 `Apollo` 控制台。
-![控制台](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/zh/images/deployment/btpanel/console.png)
+![控制台](../../../../../_assets/ce9dc8f2f3dc6b4c891a8e73.webp)
 
 > 默认登录信息: username `apollo`, password `admin`，为了服务器安全，请在登陆后立即修改密码。
 

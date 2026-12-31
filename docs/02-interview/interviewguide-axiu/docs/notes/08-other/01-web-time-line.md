@@ -36,15 +36,15 @@ comment: false
 调整前：
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202205130207949.png" style="zoom:30%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202205130207959.png" style="zoom:30%;" />
+  <img src="../../../../../_assets/bc704c7fdcca5a4a6924cde0.webp" style="zoom:30%;" />
+  <img src="../../../../../_assets/d952ae36359a223766db945f.webp" style="zoom:30%;" />
 </div>
 
 调整后：
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202205130210658.png" style="zoom:30%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202205130210038.png" style="zoom:30%;" />
+  <img src="../../../../../_assets/4eef32db9499c7196b8f849b.webp" style="zoom:30%;" />
+  <img src="../../../../../_assets/5bf1a93e74624fb742ddeae7.webp" style="zoom:30%;" />
 </div>
 
 - **2021.09.03** - 整理网友通过github、微信私聊、邮箱等方式进行的勘误

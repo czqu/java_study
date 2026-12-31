@@ -106,7 +106,7 @@ This is a gold coin.
 
 ## المخطط البياني للفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/factory/etc/factory.urm.png "Factory pattern diagrama de clases")
+![alt text](../../../../../_assets/84cd2df40de242674b4180fc.webp "Factory pattern diagrama de clases")
 
 ## قابلية الاستخدام
 

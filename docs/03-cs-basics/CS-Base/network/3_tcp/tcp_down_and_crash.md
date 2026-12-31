@@ -2,13 +2,13 @@
 
 有位读者找我说，他在面试腾讯的时候，遇到了这么个问题：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/2021061513401120.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../_assets/0824a0435f5fba57e3e74201.webp)
 
 
 
 这个属于 **TCP 异常断开连接**的场景，这部分内容在我的「图解网络」还没有详细介绍过，这次就乘着这次机会补一补。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615134020994.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../_assets/96cee808379da6f94d3aabf4.webp)
 
 这个问题有几个关键词：
 
@@ -22,7 +22,7 @@
 
 这东西其实就是 **TCP 的保活机制**，它的工作原理我之前的文章写过，这里就直接贴下以前的内容。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615134028909.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../_assets/06d0ab5c34b43d8c13914d84.webp)
 
 
 
@@ -33,7 +33,7 @@
 
 所以，TCP 保活机制可以在双方没有数据交互的情况，通过探测报文，来确定对方的 TCP 连接是否存活。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615134036676.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../_assets/4c3475a8450a1a92f5962035.webp)
 
 注意，应用程序若想使用 TCP 保活机制需要通过 socket 接口设置 `SO_KEEPALIVE` 选项才能够生效，如果没有设置，那么就无法使用 TCP 保活机制。
 
@@ -60,7 +60,7 @@ TCP 的连接信息是由内核维护的，所以当服务端的进程崩溃后�
 
 所以，即使没有开启 TCP keepalive，且双方也没有数据交互的情况下，如果其中一方的进程发生了崩溃，这个过程操作系统是可以感知的到的，于是就会发送 FIN 报文给对方，然后与对方进行 TCP 四次挥手。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/2021061513405211.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../_assets/06dfbbf33161d8a556ca4740.webp)
 
 
 ---
@@ -87,13 +87,13 @@ TCP 的连接信息是由内核维护的，所以当服务端的进程崩溃后�
 
 这种情况，服务端超时重传报文的次数达到一定阈值后，内核就会判定出该 TCP 有问题，然后通过 Socket 接口告诉应用程序该 TCP 连接出问题了，于是服务端的 TCP 连接就会断开。
 
-![](https://img-blog.csdnimg.cn/20210615134110763.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/aef4a7393c8c7d6f15c7471d.webp)
 
 > 那 TCP 的数据报文具体重传几次呢？
 
 在 Linux 系统中，提供一个叫 tcp_retries2 配置项，默认值是 15，如下图：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20210615134059647.png)
+![在这里插入图片描述](../../../../_assets/d53f857a63aaff3e1eb72f43.png)
 
 
 这个内核参数是控制，在 TCP 连接建立的情况下，超时重传的最大次数。
@@ -120,7 +120,7 @@ Linux 2.6+ 使用 1000 毫秒的 HZ，因此`TCP_RTO_MIN`约为 200 毫秒，`TC
 
 如果`tcp_retries`设置为`15`，且  RTT 比较小，那么 RTO 初始值就约等于下限 200ms，这意味着**它需要 924.6 秒**才能将断开的 TCP 连接通知给上层（即应用程序），每一轮的 RTO 增长关系如下表格：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/2021061513410645.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../_assets/894a05f4b9cc3ac1cf17adcd.webp)
 
 
 ---
@@ -140,4 +140,4 @@ Linux 2.6+ 使用 1000 毫秒的 HZ，因此`TCP_RTO_MIN`约为 200 毫秒，`TC
 
 **小林是专为大家图解的工具人，Goodbye，我们下次见！**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

@@ -10,7 +10,7 @@ Return *the **maximum height** of the stacked* `cuboids`.
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2019/10/21/image.jpg](https://assets.leetcode.com/uploads/2019/10/21/image.jpg)
+![https://assets.leetcode.com/uploads/2019/10/21/image.jpg](../../../../_assets/69d1be62f8d017b1cc9ff8ad.webp)
 
 ```
 Input: cuboids = [[50,45,20],[95,37,53],[45,23,12]]

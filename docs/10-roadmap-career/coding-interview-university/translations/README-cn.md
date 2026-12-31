@@ -12,7 +12,7 @@
 
 ## 这是？
 
-![白板上编程 ———— 来自 HBO 频道的剧集，“硅谷”](https://d3j2pkmjtin6ou.cloudfront.net/coding-at-the-whiteboard-silicon-valley.png)
+![白板上编程 ———— 来自 HBO 频道的剧集，“硅谷”](../../../_assets/fc8e61e78197ba35119e4233.webp)
 
 这是我为成为一家大公司的软件工程师制定的多月学习计划。
 
@@ -182,7 +182,7 @@
 
 如果你打开一个代码编辑器，你会看到所有格式都很好。
 
-![How to download the repo as a zip file](https://d3j2pkmjtin6ou.cloudfront.net/how-to-download-as-zip.png)
+![How to download the repo as a zip file](../../../_assets/936e99f316a29c4230bd3115.webp)
 
 ### 如果你不介意 Git
 
@@ -190,7 +190,7 @@
 
 1. 在 GitHub 上 Fork 该仓库： 点击 Fork 按钮，将 `https://github.com/jwasham/coding-interview-university` 仓库复制到你的 GitHub 账号中。
 
-    ![Fork the GitHub repo](https://d3j2pkmjtin6ou.cloudfront.net/fork-button.png)
+    ![Fork the GitHub repo](../../../_assets/1753a7cddcdca5e35a4e5d85.webp)
 
 2. 克隆项目到本地：
 
@@ -462,7 +462,7 @@
 你可以坐在沙发上练习。这就是我的"沙发白板"。照片中我加了一支笔来衡量尺寸。如果你使用钢笔，你会希望能擦除。
 会很快变得凌乱， **我用铅笔和橡皮擦。**
 
-![my sofa whiteboard](https://d3j2pkmjtin6ou.cloudfront.net/art_board_sm_2.jpg)
+![my sofa whiteboard](../../../_assets/9d5bab7e9e3e721e0ddf9a35.webp)
 
 **编程问题练习并不是为了记住解决编程问题的答案。**
 

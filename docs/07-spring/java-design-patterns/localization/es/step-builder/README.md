@@ -117,7 +117,7 @@ el objeto que se construye cuando en el proceso de construcción el orden es imp
 
 ## Otro ejemplo con diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/step-builder/etc/step-builder.png "Step Builder pattern")
+![alt text](../../../../../_assets/ffc62db6fdfce0edd273383c.webp "Step Builder pattern")
 
 ## Créditos
 

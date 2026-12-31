@@ -16,11 +16,11 @@
 
 - 上传脚本前在IDEA中修改所有脚本文件的换行符格式为`LF`，否则脚本会无法执行；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_01.png)
+![](../../../../_assets/3cadfc2c9b589fb7016a7f56.png)
 
 - 将所有脚本文件上传到指定目录，这里我们上传到`/mydata/sh`目录下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_02.png)
+![](../../../../_assets/02014fb1c0b1c6454a8e730b.png)
 
 - 将所有脚本文件都修改为可执行文件:
 
@@ -28,7 +28,7 @@
 chmod +x ./mall-*
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_03.png)
+![](../../../../_assets/97ed7894f4cd9234a85b9c2b.png)
 
 ## Jenkins中创建任务
 
@@ -40,7 +40,7 @@ chmod +x ./mall-*
 
 - 首先我们选择`构建一个自由风格的软件项目`mall-admin，然后配置其Git仓库地址，这里我直接使用了Gitee上面的地址：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_04.png)
+![](../../../../_assets/0474fd987228f83903ae165f.webp)
 
 - 之后我们创建一个构建，构建`mall`项目中的依赖模块，否则当构建可运行的服务模块时会因为无法找到这些模块而构建失败；
 
@@ -51,15 +51,15 @@ clean install -pl mall-common,mall-mbg,mall-security -am
 
 - 依赖项目构建示意图：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_05.png)
+![](../../../../_assets/65126c43ce14b2d7253b1679.png)
 
 - 再创建一个构建，单独构建并打包mall-admin模块：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_06.png)
+![](../../../../_assets/e59e783f9c79a5a28b61e0bf.png)
 
 - 添加一个远程SSH执行任务，去执行mall-admin的运行脚本：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_07.png)
+![](../../../../_assets/d1dcbf8ecad1ec342997d113.png)
 
 - 点击保存，完成mall-admin的执行任务创建。
 
@@ -69,15 +69,15 @@ clean install -pl mall-common,mall-mbg,mall-security -am
 
 - 我们可以直接从mall-admin模块的任务复制一个过来创建：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_08.png)
+![](../../../../_assets/f3b0c90569f0a9944aee3e89.png)
 
 - 修改第二个构建中的pom.xml文件位置，改为：${WORKSPACE}/mall-portal/pom.xml
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_09.png)
+![](../../../../_assets/85ca35413fecfa7dfffa28fe.png)
 
 - 修改第三个构建中的SSH执行脚本文件位置，改为：/mydata/sh/mall-portal.sh
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_10.png)
+![](../../../../_assets/a8ec583eb93d90645682b33a.png)
 
 - 点击保存，完成mall-portal的执行任务创建。
 
@@ -87,7 +87,7 @@ clean install -pl mall-common,mall-mbg,mall-security -am
 
 ### 任务创建完成
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_deploy_jenkins_11.png)
+![](../../../../_assets/b49cd0582d8322122f27d62b.png)
 
 ## 项目地址
 

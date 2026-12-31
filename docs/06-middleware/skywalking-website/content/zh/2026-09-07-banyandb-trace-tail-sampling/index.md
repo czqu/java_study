@@ -325,7 +325,7 @@ SkyWalking 监控 BanyanDB 的方式和监控其他一切一样。部署好
 OpenTelemetry Collector 抓取集群指标并转发给 OAP——之后，UI 中的 **BanyanDB** 层会多出一个 **Trace Sampling**
 页面，把整条 pipeline 和集群的写入、查询速率放在一起：
 
-![图 1：SkyWalking 中 BanyanDB 层的 Trace Sampling 页面——按 group 的 Trace 结果、活跃采样器、丢弃比例、插件加载失败和判定时延。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-09-07-banyandb-trace-tail-sampling/trace-sampling-skywalking-ui.png)
+![图 1：SkyWalking 中 BanyanDB 层的 Trace Sampling 页面——按 group 的 Trace 结果、活跃采样器、丢弃比例、插件加载失败和判定时延。](../../../../../_assets/25e84c0cdc2c8d51ecc132ac.webp)
 
 这些面板回答的正是你真正关心的问题：
 

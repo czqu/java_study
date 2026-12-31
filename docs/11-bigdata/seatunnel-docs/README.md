@@ -1,11 +1,11 @@
 # Apache SeaTunnel
 
-<img src="https://seatunnel.apache.org/image/logo.png" alt="SeaTunnel Logo" height="200px" align="right" />
+<img src="../../_assets/4aa61a5d3bec0451a44c6420.webp" alt="SeaTunnel Logo" height="200px" align="right" />
 
-[![Build Workflow](https://github.com/apache/seatunnel/actions/workflows/build_main.yml/badge.svg?branch=dev)](https://github.com/apache/seatunnel/actions/workflows/build_main.yml)
-[![Join Slack](https://img.shields.io/badge/slack-%23seatunnel-4f8eba?logo=slack)](https://s.apache.org/seatunnel-slack)
-[![Twitter Follow](https://img.shields.io/twitter/follow/ASFSeaTunnel.svg?label=Follow&logo=twitter)](https://twitter.com/ASFSeaTunnel)
-[![Ask DeepWiki](https://raw.githubusercontent.com/apache/seatunnel/e7252a27ff5174d9060369b6855605ccfe477935/docs/images/deepwiki-badge.svg)](https://deepwiki.com/apache/seatunnel)
+[![Build Workflow](../../_assets/3b39c55110f11a97d10cda63.svg)](https://github.com/apache/seatunnel/actions/workflows/build_main.yml)
+[![Join Slack](../../_assets/8fc2a4114032e3dbcb2d9be2.svg)](https://s.apache.org/seatunnel-slack)
+[![Twitter Follow](../../_assets/38ebaed6b715e9f138bdc6b6.svg)](https://twitter.com/ASFSeaTunnel)
+[![Ask DeepWiki](../../_assets/b05b874976fb5adc1d366417.svg)](https://deepwiki.com/apache/seatunnel)
 
 ## Overview
 SeaTunnel is a multimodal, high-performance, distributed data integration tool, capable of synchronizing vast amounts of data daily. It's trusted by numerous companies for its efficiency and stability.
@@ -28,7 +28,7 @@ SeaTunnel addresses common data integration challenges:
 - **Real-Time Monitoring**: Offers detailed insights during synchronization.
 
 ## SeaTunnel Workflow
-![SeaTunnel Workflow](https://raw.githubusercontent.com/apache/seatunnel/e7252a27ff5174d9060369b6855605ccfe477935/docs/images/architecture_diagram.png)
+![SeaTunnel Workflow](../../_assets/a9e8c39fa5a2004b87c5bda0.webp)
 
 Configure jobs, select execution engines, and parallelize data using Source Connectors. Easily develop and extend connectors to meet your needs.
 

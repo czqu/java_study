@@ -11,7 +11,7 @@ tags:
   - Case Study
 ---
 
-![](https://assets.bytebytego.com/diagrams/0266-mcdonald-s-event-driven-architecture.png)
+![](../../../../_assets/f24452c55f5c2b1ab8dd95a9.webp)
 
 Think you know everything about McDonald's? What about its event-driven architecture?
 

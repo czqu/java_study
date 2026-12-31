@@ -1,6 +1,6 @@
 
 面试突击第二季
-![distributed-lock](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/redis-distribute-lock.png)
+![distributed-lock](../../../../_assets/ab131eda3d193b3e001b35b0.webp)
 Redis分布式锁，很少自己撸，Redisson框架，他基于Redis实现了一系列的开箱即用的高级功能，比如说分布式锁
 
 引入maven依赖，他示例代码就几行

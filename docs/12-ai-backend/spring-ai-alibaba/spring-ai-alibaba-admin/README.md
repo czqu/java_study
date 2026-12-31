@@ -52,7 +52,7 @@ Agent Studio is an AI Agent development and evaluation platform based on Spring 
 
 ### Overall Architecture
 
-![Overall Architecture](https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/spring-ai-alibaba-admin/docs/imgs/arch.png)
+![Overall Architecture](../../../_assets/a75710f0e738f7aaef31f5aa.webp)
 
 ## 🚀 Quick Start
 

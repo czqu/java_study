@@ -204,7 +204,7 @@ Un extracto de la salida de consola del ejemplo:
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/throttling/etc/throttling_urm.png "Throttling pattern class diagram")
+![alt text](../../../../../_assets/3f595c79f107856ce16946f2.webp "Throttling pattern class diagram")
 
 ## Aplicabilidad
 

@@ -14,7 +14,7 @@ head:
 
 ### 前言
 
-![同一个 ThreadLocal 在两个线程各自的 ThreadLocalMap 中分别保存了 11 和 27](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/threadlocal-overview.svg)
+![同一个 ThreadLocal 在两个线程各自的 ThreadLocalMap 中分别保存了 11 和 27](../../../../../_assets/e2f27fc26ef718de243b7a16.svg)
 
 **全文共 10000+字，31 张图，这篇文章同样耗费了不少的时间和精力才创作完成，原创不易，请大家点点关注+在看，感谢。**
 
@@ -78,7 +78,7 @@ size: 0
 
 ### `ThreadLocal` 的数据结构
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/2.png)
+![](../../../../../_assets/84686f10b4b39b7971a13efc.png)
 
 `Thread` 类有一个类型为 `ThreadLocal.ThreadLocalMap` 的实例变量 `threadLocals`，也就是说每个线程有一个自己的 `ThreadLocalMap`。
 
@@ -167,7 +167,7 @@ public class ThreadLocalDemo {
 new ThreadLocal<>().set(s);
 ```
 
-![调试器中 Entry 的 referent 已为 null，value 仍为 def](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/threadlocal-cleared.png)
+![调试器中 Entry 的 referent 已为 null，value 仍为 def](../../../../../_assets/cf25c03fd41ace12749e47cd.webp)
 
 这次调试中，`referent` 已变为 `null`，但 `value` 仍是 `"def"`。垃圾收集器清除了弱引用，`Entry` 仍然持有这个值。调用 `System.gc()` 并不能保证每次都看到这个结果。
 
@@ -183,17 +183,17 @@ System.gc();
 threadLocal.get();
 ```
 
-![调试器中 Entry 的 referent 仍指向 ThreadLocal 对象，value 为 def](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/threadlocal-retained.png)
+![调试器中 Entry 的 referent 仍指向 ThreadLocal 对象，value 为 def](../../../../../_assets/9f867ed098a18a0868d5aaa3.webp)
 
 这次 `value` 仍为 `"def"`，而 `referent` 指向 `ThreadLocal@767`。后面还要调用 `threadLocal.get()`，所以此时仍有强引用指向这个对象。下图展示了此时的引用关系。
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/5.png)
+![](../../../../../_assets/deed12c8af2ca6c7565d800b.png)
 
 如果我们的**强引用**不存在，垃圾收集器就可以清除弱引用中的 `key`。此时 `Entry` 仍然强引用着 `value`，直到该过期条目被 `ThreadLocalMap` 后续操作清理，或者所属线程终止、整个 Map 不再可达；在线程池等长生命周期线程中，这段滞留时间可能很长，因而存在内存泄漏风险。
 
 ### `ThreadLocal.set()` 方法源码详解
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/6.png)
+![](../../../../../_assets/1b89e085eb23aa1ada96e004.png)
 
 `ThreadLocal` 中的 `set` 方法原理如上图所示，很简单，主要是判断 `ThreadLocalMap` 是否存在，然后使用 `ThreadLocal` 中的 `set` 方法进行数据处理。
 
@@ -295,7 +295,7 @@ class ThreadLocalSlots {
 
 而 `ThreadLocalMap` 中并没有链表结构，所以这里不能使用 `HashMap` 解决冲突的方式了。
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/7.png)
+![](../../../../../_assets/5b9136ff008a08a72d257afc.png)
 
 如上图所示，如果我们插入一个 `value=27` 的数据，通过 `hash` 计算后应该落入槽位 4 中，而槽位 4 已经有了 `Entry` 数据。
 
@@ -313,25 +313,25 @@ class ThreadLocalSlots {
 
 **第一种情况：** 通过 `hash` 计算后的槽位对应的 `Entry` 数据为空：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/9.png)
+![](../../../../../_assets/3269651cb30a874f8bdc47ab.png)
 
 这里直接将数据放到该槽位即可。
 
 **第二种情况：** 槽位数据不为空，`key` 值与当前 `ThreadLocal` 通过 `hash` 计算获取的 `key` 值一致：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/10.png)
+![](../../../../../_assets/706954d10288a5c84b5f219f.png)
 
 这里直接更新该槽位的数据。
 
 **第三种情况：** 槽位数据不为空，往后遍历过程中，在找到 `Entry` 为 `null` 的槽位之前，没有遇到 `key` 过期的 `Entry`：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/11.png)
+![](../../../../../_assets/bb4e150497f5c0a570a4a8e8.png)
 
 遍历散列数组，线性往后查找，如果找到 `Entry` 为 `null` 的槽位，则将数据放入该槽位中，或者往后遍历过程中，遇到了**key 值相等**的数据，直接更新即可。
 
 **第四种情况：** 槽位数据不为空，往后遍历过程中，在找到 `Entry` 为 `null` 的槽位之前，遇到 `key` 过期的 `Entry`，如下图，往后遍历过程中，遇到了 `index=7` 的槽位数据 `Entry` 的 `key=null`：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/12.png)
+![](../../../../../_assets/7f27602303cc391acf07bfed.png)
 
 散列数组下标为 7 位置对应的 `Entry` 数据 `key` 为 `null`，表明此数据 `key` 值已经被垃圾回收掉了，此时就会执行 `replaceStaleEntry()` 方法，该方法含义是**替换过期数据的逻辑**，以**index=7**位起点开始遍历，进行探测式数据清理工作。
 
@@ -341,7 +341,7 @@ class ThreadLocalSlots {
 
 如果找到了过期的数据，继续向前迭代，直到遇到 `Entry=null` 的槽位才停止迭代，如下图所示，**slotToExpunge 被更新为 0**：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/13.png)
+![](../../../../../_assets/130fe75c63bc75e892e7ce1c.png)
 
 以当前节点(`index=7`)向前迭代，检测是否有过期的 `Entry` 数据，如果有则更新 `slotToExpunge` 值。碰到 `null` 则结束探测。以上图为例 `slotToExpunge` 被更新为 0。
 
@@ -349,19 +349,19 @@ class ThreadLocalSlots {
 
 接着开始以 `staleSlot` 位置(`index=7`)向后迭代，**如果找到了相同 key 值的 Entry 数据：**
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/14.png)
+![](../../../../../_assets/282059307c79b363ac1f131c.png)
 
 从当前节点 `staleSlot` 向后查找 `key` 值相等的 `Entry` 元素，找到后更新 `Entry` 的值并交换 `staleSlot` 元素的位置(`staleSlot` 位置为过期元素)，更新 `Entry` 数据，然后开始进行过期 `Entry` 的清理工作，如下图所示：
 
-![](https://oss.javaguide.cn/java-guide-blog/view.png)向后遍历过程中，如果没有找到相同 key 值的 Entry 数据：
+![](../../../../../_assets/4e099e30575df7639baadf90.png)向后遍历过程中，如果没有找到相同 key 值的 Entry 数据：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/15.png)
+![](../../../../../_assets/e6795086482380ab9c1c3265.png)
 
 从当前节点 `staleSlot` 向后查找 `key` 值相等的 `Entry` 元素，直到 `Entry` 为 `null` 则停止寻找。通过上图可知，此时 `table` 中没有 `key` 值相同的 `Entry`。
 
 创建新的 `Entry`，替换 `table[stableSlot]` 位置：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/16.png)
+![](../../../../../_assets/480ba6bd9f62d5e52b726818.png)
 
 替换完成后也是进行过期元素清理工作，清理工作主要是有两个方法：`expungeStaleEntry()` 和 `cleanSomeSlots()`，具体细节后面会讲到，请继续往后看。
 
@@ -416,7 +416,7 @@ int i = key.threadLocalHashCode & (len-1);
 
 接着就是执行 `for` 循环遍历，向后查找，我们先看下 `nextIndex()`、`prevIndex()` 方法实现：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/17.png)
+![](../../../../../_assets/ce02241d2e581ce9789fbe2d.png)
 
 ```java
 private static int nextIndex(int i, int len) {
@@ -550,11 +550,11 @@ if (slotToExpunge != staleSlot)
 
 我们先讲下探测式清理，也就是 `expungeStaleEntry` 方法，遍历散列数组，从开始位置向后探测清理过期数据，将过期数据的 `Entry` 设置为 `null`，沿途中碰到未过期的数据则将此数据 `rehash` 后重新在 `table` 数组中定位，如果定位的位置已经有了数据，则会将未过期的数据放到最靠近此位置的 `Entry=null` 的桶中，使 `rehash` 后的 `Entry` 数据距离正确的桶的位置更近一些。操作逻辑如下：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/18.png)
+![](../../../../../_assets/4ae47cc389968efee913bb93.png)
 
 如上图，`set(27)` 经过 hash 计算后应该落到 `index=4` 的桶中，由于 `index=4` 桶已经有了数据，所以往后迭代最终数据放入到 `index=7` 的桶中，放入后一段时间后 `index=5` 中的 `Entry` 数据 `key` 变为了 `null`
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/19.png)
+![](../../../../../_assets/a9cb9d213ca8724d04e6e84c.png)
 
 如果再有其他数据 `set` 到 `map` 中，就会触发**探测式清理**操作。
 
@@ -564,21 +564,21 @@ if (slotToExpunge != staleSlot)
 
 接着看下 `expungeStaleEntry()` 具体流程，我们还是以先原理图后源码讲解的方式来一步步梳理：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/20.png)
+![](../../../../../_assets/3496015a06bd8dddf72bcf45.png)
 
 我们假设 `expungeStaleEntry(3)` 来调用此方法，如上图所示，我们可以看到 `ThreadLocalMap` 中 `table` 的数据情况，接着执行清理操作：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/21.png)
+![](../../../../../_assets/92541b1a13e9369d09951f3e.png)
 
 第一步是清空当前 `staleSlot` 位置的数据，`index=3` 位置的 `Entry` 变成了 `null`。然后接着往后探测：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/22.png)
+![](../../../../../_assets/d1509b917a92892968505680.png)
 
 执行完第二步后，index=4 的元素挪到 index=3 的槽位中。
 
 继续往后迭代检查，碰到正常数据，计算该数据位置是否偏移，如果被偏移，则重新计算 `slot` 位置，目的是让正常数据尽可能存放在正确位置或离正确位置更近的位置
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/23.png)
+![](../../../../../_assets/8099628e165d1d283a204914.png)
 
 在往后迭代的过程中碰到空的槽位，终止探测，这样一轮探测式清理工作就完成了，接着我们继续看看具体**实现源代码**：
 
@@ -679,11 +679,11 @@ private void expungeStaleEntries() {
 
 我们还记得上面进行 `rehash()` 的阈值是 `size >= threshold`，所以当面试官套路我们 `ThreadLocalMap` 扩容机制的时候 我们一定要说清楚这两个步骤：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/24.png)
+![](../../../../../_assets/ec7f761044c5c70199771d14.png)
 
 接着看看具体的 `resize()` 方法，为了方便演示，我们以 `oldTab.len=8` 来举例：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/25.png)
+![](../../../../../_assets/5e3dc5250771bbf63d4852f1.png)
 
 扩容后的 `tab` 的大小为 `oldLen * 2`，然后遍历老的散列表，重新计算 `hash` 位置，然后放到新的 `tab` 数组中，如果出现 `hash` 冲突则往后寻找最近的 `entry` 为 `null` 的槽位，遍历完成之后，`oldTab` 中所有的 `entry` 数据都已经放入到新的 `tab` 中了。重新计算 `tab` 下次扩容的**阈值**，具体代码如下：
 
@@ -725,17 +725,17 @@ private void resize() {
 
 **第一种情况：** 通过查找 `key` 值计算出散列表中 `slot` 位置，然后该 `slot` 位置中的 `Entry.key` 和查找的 `key` 一致，则直接返回：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/26.png)
+![](../../../../../_assets/ff0553de21508f231bcfc034.png)
 
 **第二种情况：** `slot` 位置中的 `Entry.key` 和要查找的 `key` 不一致：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/27.png)
+![](../../../../../_assets/9c78c2a2206df1af5b685f17.png)
 
 我们以 `get(ThreadLocal1)` 为例，通过 `hash` 计算后，正确的 `slot` 位置应该是 4，而 `index=4` 的槽位已经有了数据，且 `key` 值不等于 `ThreadLocal1`，所以需要继续往后迭代查找。
 
 迭代到 `index=5` 的数据时，此时 `Entry.key=null`，触发一次探测式数据回收操作，执行 `expungeStaleEntry()` 方法，执行完后，`index 5,8` 的数据都会被回收，而 `index 6,7` 的数据都会前移。`index 6,7` 前移之后，继续从 `index=5` 往后迭代，于是就在 `index=6` 找到了 `key` 值相等的 `Entry` 数据，如下图所示：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/28.png)
+![](../../../../../_assets/ea7d5196675e905eabd0213a.png)
 
 #### `ThreadLocalMap.get()` 源码详解
 
@@ -777,7 +777,7 @@ private Entry getEntryAfterMiss(ThreadLocal<?> key, int i, Entry e) {
 
 而启发式清理被作者定义为：**Heuristically scan some cells looking for stale entries**.
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/29.png)
+![](../../../../../_assets/c87cfab8b6810c13308e9605.png)
 
 具体代码如下：
 
@@ -865,13 +865,13 @@ private void init(ThreadGroup g, Runnable target, String name,
 
 当前端发送请求到**服务 A**时，**服务 A**会生成一个类似 `UUID` 的 `traceId` 字符串，将此字符串放入当前线程的 `ThreadLocal` 中，在调用**服务 B**的时候，将 `traceId` 写入到请求的 `Header` 中，**服务 B**在接收请求时会先判断请求的 `Header` 中是否有 `traceId`，如果存在则写入自己线程的 `ThreadLocal` 中。
 
-![Kibana 日志详情中红框标出的 requestId 字段](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/kibana-request-id.png)
+![Kibana 日志详情中红框标出的 requestId 字段](../../../../../_assets/712b1b3dac2ed3deb041b99a.png)
 
 这套系统把链路标识 `traceId` 记在日志的 `requestId` 字段里。用红框中的值检索，就能找到各个服务为同一次请求记录的日志。
 
 如果请求经过消息队列、线程池或 Feign 远程调用，怎样把 `traceId` 传到下一步？
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/31.png)
+![](../../../../../_assets/742c0f94cfcf5ff34fc03b32.png)
 
 针对于这些场景，我们都可以有相应的解决方案，如下所示
 

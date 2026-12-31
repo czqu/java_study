@@ -59,7 +59,7 @@
 
 ## 3. 数据类型
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/redis-data-structure-types.jpeg" width="650"/></div><br/>
+<div align="center"><img src="../../../_assets/2ba79b9f929b0ab3d3b6978a.webp" width="650"/></div><br/>
 
 | 结构类型 | 结构存储的值                                                 | 结构的读写能力                                               |
 | -------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -73,7 +73,7 @@
 
 ### STRING
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/redis-string.png" width="450"/></div>
+<div align="center"><img src="../../../_assets/53bfdb090e4617ec4d1a8194.webp" width="450"/></div>
 
 **设置语法**
 
@@ -154,7 +154,7 @@ n次get/set时间 = n次网络时间 + n次命令时间
 
 ### LIST
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/1536026733016.png" width="450"/></div>
+<div align="center"><img src="../../../_assets/68ec62b1260918f345a4c4e1.webp" width="450"/></div>
 
 ```shell
 > rpush list-key item
@@ -184,7 +184,7 @@ n次get/set时间 = n次网络时间 + n次命令时间
 
 
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/1536026799672.png" width="450"/></div>
+<div align="center"><img src="../../../_assets/5970df8041e6d2a2c34397f7.webp" width="450"/></div>
 
 ```shell
 > sadd set-key item
@@ -216,7 +216,7 @@ n次get/set时间 = n次网络时间 + n次命令时间
 
 ### HASH
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/1536026823413.png" width="450"/></div>
+<div align="center"><img src="../../../_assets/7a01cec665e598dc8cab7199.webp" width="450"/></div>
 
 **创建哈希类型的键值**
 
@@ -338,7 +338,7 @@ OK
 
 ### ZSET
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/1536026839475.png" width="450"/></div>
+<div align="center"><img src="../../../_assets/288b81135274a86851202a98.webp" width="450"/></div>
 
 
 

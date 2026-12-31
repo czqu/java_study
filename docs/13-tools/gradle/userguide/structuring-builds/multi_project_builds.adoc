@@ -25,7 +25,7 @@ Gradle supports this through multi-project builds, allowing you to organize rela
 A multi-project build consists of a root project and one or more subprojects, all defined in a single `settings.gradle(.kts)` file.
 This structure supports modularization, parallel execution, and code reuse.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/structuring-builds-6.png[]
+image::../../../../_assets/c812bb2e4297896c2c6cad6e.webp[]
 
 A typical multi-project structure looks like this:
 
@@ -238,7 +238,7 @@ The name will be generated randomly if the root project name is not set and chec
 What if one subproject depends on another?
 What if one subproject depends on the artifact produced by another?
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/structuring-builds-7.png[]
+image::../../../../_assets/e333b7b479006ebb17807a7f.png[]
 
 This is a common use case in multi-project builds.
 Gradle supports this scenario with <<declaring_dependencies_basics.adoc#sec:project-dependencies,project dependencies>>.

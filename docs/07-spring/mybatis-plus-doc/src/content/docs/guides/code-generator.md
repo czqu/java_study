@@ -12,7 +12,7 @@ AutoGenerator 是 MyBatis-Plus 的代码生成器，通过 AutoGenerator 可以�
 
 演示效果图：
 
-![relationship](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/generator.gif)
+![relationship](../../../../../../_assets/1d403ddb9e315f7d1e1ffb1b.webp)
 
 ```java
 // 演示例子，执行 main 方法控制台输入模块表名回车自动生成对应项目目录中
@@ -283,7 +283,7 @@ entity2.java.vm
 
 ## 字段其他信息查询注入
 
-![relationship](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/custom-fields.webp)
+![relationship](../../../../../../_assets/7b2bb46d41e6bbfec2dfedaf.webp)
 
 ```java
 new DataSourceConfig().setDbQuery(new MySqlQuery() {

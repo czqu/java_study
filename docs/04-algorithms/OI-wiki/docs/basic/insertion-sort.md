@@ -6,7 +6,7 @@
 
 一个与插入排序相同的操作是打扑克牌时，从牌桌上抓一张牌，按牌面大小插到手牌后，再抓下一张牌．
 
-![insertion sort animate example](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/insertion-sort-animate.svg)
+![insertion sort animate example](../../../../_assets/9e5502121e10973a06801a45.svg)
 
 ## 性质
 

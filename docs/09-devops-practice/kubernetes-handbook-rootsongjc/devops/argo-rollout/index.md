@@ -33,7 +33,7 @@ Argo Rollout 是 Kubernetes 的渐进式交付控制器和自定义资源定义�
 
 Argo Rollout 遵循 Kubernetes 生态系统中常见的基于控制器的架构模式。下图展示了主要组件及其交互关系，便于理解整体系统设计。
 
-![Argo Rollout 核心架构：客户端、Rollout CRD、Rollout Controller 及其管理的对象](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argo-rollout/core-architecture.svg)
+![Argo Rollout 核心架构：客户端、Rollout CRD、Rollout Controller 及其管理的对象](../../../../_assets/3b6aa103603007bbc9d17b6a.svg)
 
 Argo Rollout 的核心组成部分包括自定义资源定义（CRDs）、控制器、流量管理和分析系统，各组件协同实现渐进式交付。
 
@@ -41,7 +41,7 @@ Argo Rollout 的核心组成部分包括自定义资源定义（CRDs）、控制
 
 Argo Rollout 控制器由多个子控制器组成，分别负责渐进式交付的不同方面。下图展示了控制器的整体结构与职责分工。
 
-![控制器实现结构：Controller Manager 管理六个子控制器并操作 Kubernetes API 资源](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argo-rollout/controller-manager-structure.svg)
+![控制器实现结构：Controller Manager 管理六个子控制器并操作 Kubernetes API 资源](../../../../_assets/b62776846099a082d15d0d4f.svg)
 
 控制器负责监控 Rollout 资源变化、管理 ReplicaSets、更新 Services、创建分析与实验对象，并与流量路由机制集成，实现渐进式流量转移。
 
@@ -49,7 +49,7 @@ Argo Rollout 控制器由多个子控制器组成，分别负责渐进式交付�
 
 Argo Rollout 支持两种主要的部署策略：BlueGreen 和 Canary。下图展示了策略结构及关键配置项。
 
-![部署策略结构：BlueGreen 与 Canary 的配置项及 steps 类型](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argo-rollout/deployment-strategy-structure.svg)
+![部署策略结构：BlueGreen 与 Canary 的配置项及 steps 类型](../../../../_assets/83e9f9f8d52f8b51f8034181.svg)
 
 ### BlueGreen 部署
 
@@ -63,7 +63,7 @@ Canary 部署通过逐步增加新版本流量，监控性能和健康状况，�
 
 Argo Rollout 的分析系统自动化部署验证，支持多种指标提供商。下图展示了分析流程及关键组件。
 
-![分析系统结构：Rollout 触发 Analysis，创建 AnalysisRun 并查询指标提供商](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argo-rollout/analysis-system-structure.svg)
+![分析系统结构：Rollout 触发 Analysis，创建 AnalysisRun 并查询指标提供商](../../../../_assets/0075ff10bb931e471497a651.svg)
 
 分析系统通过定义指标、查询外部数据、评估成功条件，实现自动提升或回滚。支持 Prometheus、Datadog 等主流监控平台。
 

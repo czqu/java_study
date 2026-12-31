@@ -25,23 +25,23 @@ sidebar:
   * Consul数据同步到Nacos
 <a name="d384971e"></a>
 ## 系统模块架构:
-![image.png](https://img.alicdn.com/tfs/TB12VPaJVzqK1RjSZSgXXcpAVXa-886-752.png)<br />控制台<br />提供了精简Web操作控制台,支持国际化:<br />
+![image.png](../../../../../../../../_assets/baa31fe432cd6932e621fe24.png)<br />控制台<br />提供了精简Web操作控制台,支持国际化:<br />
 <a name="b3408d06"></a>
 ### 同步任务管理页面
-![](https://img.alicdn.com/tfs/TB1eSYyJ5LaK1RjSZFxXXamPFXa-2866-1064.png)
+![](../../../../../../../../_assets/794c19789fd4dff415eb5c87.webp)
 <a name="091bc34b"></a>
 ### 注册中心管理页面
 <a name="53fdb015"></a>
-## ![image.png](https://img.alicdn.com/tfs/TB1e_rdJ7voK1RjSZFNXXcxMVXa-2876-1124.png)
+## ![image.png](../../../../../../../../_assets/ef2baf93a733981cf8901fc0.webp)
 <a name="f6a633db"></a>
 ## 使用场景:
 * 多个网络互通的Region之间服务共享,打破Region之间的服务调用限制
 
-![image.png](https://img.alicdn.com/tfs/TB1Mo6yJ4jaK1RjSZKzXXXVwXXa-1136-798.png)
+![image.png](../../../../../../../../_assets/53e36a23851a056675fd39b4.png)
 
 * 双向同步功能,支持Dubbo+Zookeeper服务平滑迁移到Dubbo+Nacos,享受Nacos更加优质的服务
 
-![image.png](https://img.alicdn.com/tfs/TB1Dza8J9zqK1RjSZPxXXc4tVXa-1728-838.png)
+![image.png](../../../../../../../../_assets/48d74cb202a20f4400a82303.png)
 
 # 使用流程
 
@@ -128,15 +128,15 @@ tcp        0      0 0.0.0.0:8081                0.0.0.0:*                   LIST
 ```
 http://127.0.0.1:8081/#/serviceSync
 ```
-![image.png](https://img.alicdn.com/tfs/TB1EKbkJ3HqK1RjSZFEXXcGMXXa-2866-606.png)
+![image.png](../../../../../../../../_assets/3be2489a9911788a7ec8ee41.webp)
 
-如果检查没有问题，NacosSync 已经正常启动了，NacosSync 的部署结构：![image.png](https://img.alicdn.com/tfs/TB107nfJ9zqK1RjSZFjXXblCFXa-1412-342.png)
+如果检查没有问题，NacosSync 已经正常启动了，NacosSync 的部署结构：![image.png](../../../../../../../../_assets/80466a4e06cf0318063b31b9.png)
 
 ## 开始迁移
 
 ### 迁移信息
 
-Dubbo服务的部署信息：![image.png](https://img.alicdn.com/tfs/TB1Ci_eJ4TpK1RjSZR0XXbEwXXa-938-700.png)
+Dubbo服务的部署信息：![image.png](../../../../../../../../_assets/a9d2e1f20bb980e64a7ba69b.png)
 
 迁移的服务：
 
@@ -147,29 +147,29 @@ Dubbo服务的部署信息：![image.png](https://img.alicdn.com/tfs/TB1Ci_eJ4Tp
 ### 添加注册中心集群信息
 
 1.点击左侧导航栏中的“集群配置”按钮，新增加一个集群，先增加一个Zookeeper集群，选择集群类型为ZK。
-![image.png](https://img.alicdn.com/tfs/TB1oJDnJ7voK1RjSZFwXXciCFXa-2870-1130.png)
+![image.png](../../../../../../../../_assets/b44187b3318aeede7cf3b476.webp)
 
 > 注意：集群名字可以自定义，但是一旦确认，不能被修改，否则基于此集群增加的任务，在 NacosSync 重启后，将不会恢复成功。
 
 2.同样的步骤，增加Nacos集群。
-![image.png](https://img.alicdn.com/tfs/TB1HQPhJVzqK1RjSZFCXXbbxVXa-2846-1042.png)
+![image.png](../../../../../../../../_assets/82b88ad85fa66fb00b452f5c.webp)
 
 3.添加完成后，可以在列表中查询到：
-![image.png](https://img.alicdn.com/tfs/TB1AX6fJVYqK1RjSZLeXXbXppXa-2864-824.png)
+![image.png](../../../../../../../../_assets/d32e68166c0669de5d5ac7b9.webp)
 
 ### 添加同步任务
 
 1.增加一个同步任务，从Zookeeper集群同步到Nacos集群，同步的粒度是服务，Zookeeper集群则称为源集群，Nacos集群称为目标集群。
-![imagesd.png](https://img.alicdn.com/tfs/TB1tF_fJVYqK1RjSZLeXXbXppXa-2838-1138.png)
+![imagesd.png](../../../../../../../../_assets/11fb6217c2003f7c8484528a.webp)
 
 添加完成之后，可以在服务同步列表中，查看已添加的同步任务：
-![image.png](https://img.alicdn.com/tfs/TB1l6uJJ9zqK1RjSZPcXXbTepXa-2824-570.png)
+![image.png](../../../../../../../../_assets/3d91b82b595ab1395e977df3.webp)
 
 2.同步完成之后，检查下数据是否同步成功到Nacos集群，可以通过Nacos的控制台进行查询。
-![image.png](https://img.alicdn.com/tfs/TB1tPneJ4TpK1RjSZR0XXbEwXXa-2872-828.png)
+![image.png](../../../../../../../../_assets/6ba76b7ca5442318d4ca2d9a.webp)
 
 3.此刻，数据已经成功从Zookeeper集群同步到了Nacos集群，部署结构如下：
-![image.png](https://img.alicdn.com/tfs/TB14kriJ6TpK1RjSZKPXXa3UpXa-1724-772.png)
+![image.png](../../../../../../../../_assets/27f10b958ece7218ee1284a6.png)
 
 ### Dubbo 客户端连接到 Nacos 注册中心
 
@@ -210,14 +210,14 @@ dubbo:
 不需要修改代码，配置更新完毕之后，你就可以重启你的应用，使之生效了。
 
 Consumer发布完成之后，目前的部署结构如下：
-![image.png](https://img.alicdn.com/tfs/TB181fkJ3HqK1RjSZFEXXcGMXXa-1734-878.png)
+![image.png](../../../../../../../../_assets/d37e9618dd7a2c054ff98b58.png)
 
 #### Dubbo Provider迁移
 
 在升级Provider之前，你需要确保该Provider发布的服务，都已经配置在 NacosSync 中，同步的方式为从Nacos同步到Zookeeper，因为Provider升级连接到Nacos之后，需要确保老的Dubbo Consumer客户端能够在Zookeeper上订阅到该Provider的地址，现在，我们增加一个同步任务：
-![image.png](https://img.alicdn.com/tfs/TB1pdDnJ7voK1RjSZFwXXciCFXa-2872-1060.png)
+![image.png](../../../../../../../../_assets/56b2895c5dbe3d0b3f56e407.webp)
 
-![image.png](https://img.alicdn.com/tfs/TB19Ey_J6DpK1RjSZFrXXa78VXa-2842-660.png)
+![image.png](../../../../../../../../_assets/971247b8b842bc0496b7298f.webp)
 
 > 注意：Nacos服务同步到Zookeeper，不需要填写版本号，你在选择源集群的时候，版本号的输入框会自动隐藏掉。
 
@@ -226,11 +226,11 @@ Consumer发布完成之后，目前的部署结构如下：
 ### 新的部署结构
 * 在升级的过程中，会有新老版本的客户端同时存在，部署结构如下：
 
-![image.png](https://img.alicdn.com/tfs/TB14Y_iJ3HqK1RjSZFPXXcwapXa-1728-838.png)
+![image.png](../../../../../../../../_assets/48d74cb202a20f4400a82303.png)
 
 * 所有的客户端迁移完成之后，部署结构如下：
 
-![image.png](https://img.alicdn.com/tfs/TB1Cg2dJYvpK1RjSZPiXXbmwXXa-1466-864.png)
+![image.png](../../../../../../../../_assets/5e94c046110eccb14c255b15.png)
 
 现在，Zookeeper集群，NacosSync集群就可以下线了。
 

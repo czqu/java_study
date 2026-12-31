@@ -15,7 +15,7 @@ ClickHouse 中的字典提供了一种以内存中的[键值](https://en.wikiped
 
 <div className="ch-image-lg">
   <Frame>
-    ![ClickHouse 中字典的用例](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/dictionary/dictionary-use-cases.webp)
+    ![ClickHouse 中字典的用例](../../../../../../_assets/0557e5706c96c4d81ae31a00.webp)
   </Frame>
 </div>
 
@@ -25,7 +25,7 @@ ClickHouse 中的字典提供了一种以内存中的[键值](https://en.wikiped
 
 <div className="ch-image-sm">
   <Frame>
-    ![将字典与 LEFT ANY JOIN 结合使用](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/dictionary/dictionary-left-any-join.webp)
+    ![将字典与 LEFT ANY JOIN 结合使用](../../../../../../_assets/3ac8f168ac325a8134c9438e.webp)
   </Frame>
 </div>
 

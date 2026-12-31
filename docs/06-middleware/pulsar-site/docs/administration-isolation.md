@@ -17,7 +17,7 @@ Pulsar supports isolation at either of the following two levels or both.
 * [Broker-level isolation](administration-isolation-broker.md) divides brokers into different groups and assigns broker groups to different namespaces. In this way, you can bind topics in a namespace to a set of brokers that belong to specific groups.
 * [Bookie-level isolation](administration-isolation-bookie.md) divides bookies into different racks/regions and assigns data replicas to bookies based on a specified data placement policy for disaster tolerance.
 
-![Broker-level isolation and bookie-level isolation in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/admin-isolation.svg)
+![Broker-level isolation and bookie-level isolation in Pulsar](../../../_assets/52cc699c820368e9b0d6891c.svg)
 
 :::tip
 
@@ -32,7 +32,7 @@ On top of [broker-level isolation](administration-isolation-broker.md) and [book
 
 The following illustration demonstrates the deployment of separate Pulsar clusters to achieve the highest-level isolation.
 
-![Deployment of separate Pulsar clusters](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/isolation-1.png)
+![Deployment of separate Pulsar clusters](../../../_assets/10d2e3d2d824727d72672ddf.webp)
 
 Here are some key points for understanding how it works:
 - Separate Pulsar clusters use a shared [configuration store](concepts-architecture-overview.md#configuration-store).
@@ -50,7 +50,7 @@ When using this approach, if you want to achieve namespace isolation, you need t
 
 The following illustration demonstrates the deployment of shared BookKeeper clusters to achieve isolation.
 
-![Deployment of shared BookKeeper cluster](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/isolation-2.png)
+![Deployment of shared BookKeeper cluster](../../../_assets/99066c54688218d14ebf7fd5.webp)
 
 Here are some key points for understanding how it works:
 - Separate Pulsar clusters share a BookKeeper cluster and a [configuration store](concepts-architecture-overview.md#configuration-store).
@@ -60,13 +60,13 @@ Here are some key points for understanding how it works:
 
 As illustrated below, all bookie groups use a shared BookKeeper cluster and a metadata store, and each [bookie affinity group](administration-isolation-bookie.md#configure-bookie-affinity-groups) has one or several bookies. You can specify one or multiple primary/secondary groups for a namespace. Topics under the namespace are created on the bookies in the primary group first and then created on the bookies in the secondary group.
 
-![Storage isolation achieved by bookie affinity groups](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/isolation-3.png)
+![Storage isolation achieved by bookie affinity groups](../../../_assets/b60391dc0eeabf42b83bfca3.webp)
 
 ### Single Pulsar cluster
 
 The following illustration demonstrates how to achieve isolation inside a single Pulsar cluster.
 
-![Deployment of a single Pulsar cluster](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/isolation-4.png)
+![Deployment of a single Pulsar cluster](../../../_assets/4d1241841f01457cefccd8fd.webp)
 
 Here are some key points for understanding how it works:
 - Each cluster exposes its service through a DNS entry point and makes sure a client can access the cluster through the DNS entry point. Clients can use one or multiple Pulsar URLs that the Pulsar cluster exposes as the service URL.

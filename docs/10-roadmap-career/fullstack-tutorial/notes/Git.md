@@ -104,7 +104,7 @@
 
 一图胜千言
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/TQDj8Uo1pj3YkMSoeSitYC1QB4a019V68N6GZFBE.png)
+![img](../../../_assets/5a2371f61618b1cf4e1789f0.webp)
 
 
 
@@ -424,7 +424,7 @@ origin https://github.com/someaccount/someproject.git (push)
 
 你可以登陆你的github，就像本文开头的图例，你在上面可以看到你的ssh协议相应的url，类似：
 
- ![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/1160195-20170512120555144-795931549.png)
+ ![img](../../../_assets/908b9e80b01a8c17c5954156.webp)
 
 复制此ssh链接，然后使用命令 git remote set-url 来调整你的url。
 

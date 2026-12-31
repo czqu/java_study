@@ -41,7 +41,7 @@ Route（也称为路由）是 APISIX 中最基础和最核心的资源对象，A
 
 下图示例是一些 Route 规则的实例，当某些属性值相同时，图中用相同颜色标识。
 
-![路由示例](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/routes-example.png)
+![路由示例](../../../../../../_assets/e93664ed69f796fc8c44f1a8.webp)
 
 你可以在路由中完成所有参数的配置，该方式设置容易设置，每个路由的相对独立自由度比较高。示例如下：
 

@@ -17,7 +17,7 @@ head:
 
 “注释的种类确实不多，但还是挺有意思的，且听哥来给你说道说道。”
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-01.png)
+![](../../../../../_assets/964fe9556675559a314f4de2.webp)
 
 ### 01、单行注释
 
@@ -31,7 +31,7 @@ public void method() {
 
 **但如果写在行尾的话，其实是不符合阿里巴巴的开发规约的**。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-02.png)
+![](../../../../../_assets/235c8f560c1964dfd582c32c.webp)
 
 正确的单行注释如上图中所说，在被注释语句上方另起一行，使用 `//` 注释。
 
@@ -95,23 +95,23 @@ PS：在 Intellij IDEA 中，按下 `/**` 后敲下回车键就可以自动添�
 
 **第一步**，在该类文件上右键，找到「Open in Terminal」 可以打开命令行窗口。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-03.png)
+![](../../../../../_assets/a9edb817608d7acbd80086c0.webp)
 
 **第二步**，执行 javadoc 命令 `javadoc Demo.java -encoding utf-8`。`-encoding utf-8` 可以保证中文不发生乱码。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-04.png)
+![](../../../../../_assets/7b462dedc9a93005c8834fc4.webp)
 
 **第三步，**执行 `ls -l` 命令就可以看到生成代码文档时产生的文件，主要是一些可以组成网页的 html、js 和 css 文件。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-05.png)
+![](../../../../../_assets/69a10a2bb61caa007467f422.webp)
 
 **第四步**，执行 `open index.html` 命令可以通过默认的浏览器打开文档注释。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-06.png)
+![](../../../../../_assets/791a2c56c4fb2222e0b9a544.webp)
 
 点击「Demo」，可以查看到该类更具体的注释文档。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-07.png)
+![](../../../../../_assets/9f4d5cbb65d695b45cd014c0.webp)
 
 ### 04、文档注释的注意事项
 
@@ -121,7 +121,7 @@ default 和 private 修饰的字段和方法的注释将会被忽略掉。因为
 
 如果类不是 public 的话，javadoc 会执行失败。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-08.png)
+![](../../../../../_assets/ba879fe3a7d173cb8c385ab7.png)
 
 2）文档注释中可以嵌入一些 HTML 标记，比如说段落标记 `<p>`，超链接标记 `<a></a>` 等等，但不要使用标题标记，比如说 `<h1>`，因为 javadoc 会插入自己的标题，容易发生冲突。
 
@@ -133,7 +133,7 @@ default 和 private 修饰的字段和方法的注释将会被忽略掉。因为
 
 比如说，在使用 [String 类](https://javabetter.cn/string/immutable.html)的时候，鼠标悬停在 String 上时可以得到以下提示。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-09.png)
+![](../../../../../_assets/4c95c92b45e242d29b3078e9.webp)
 
 2）所有的[抽象方法](https://javabetter.cn/oo/abstract.html)(包括接口中的方法)必须要用 Javadoc 注释、除了返回值、参数、 异常说明外，还必须指出该方法做什么事情，实现什么功能。
 
@@ -141,7 +141,7 @@ default 和 private 修饰的字段和方法的注释将会被忽略掉。因为
 
 Intellij IDEA 中可以在「File and Code Templates」中设置。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/fourteen-10.png)
+![](../../../../../_assets/6d217a5493678e2a7c7f396c.webp)
 
 语法如下所示：
 
@@ -183,4 +183,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

@@ -42,7 +42,7 @@ scrape_configs:
 
 ### 第一行：速度面板
 
-![第一行速度面板](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-grafana-row-1.png)
+![第一行速度面板](../../../_assets/d0add0d1fc48be2ec59740ba.webp)
 
 | 面板名称 | 序列 | 描述 |
 |:-----|:-----|:-----|
@@ -54,7 +54,7 @@ scrape_configs:
 
 ### 第二行：进度面板
 
-![第二行进度面板](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-grafana-row-2.png)
+![第二行进度面板](../../../_assets/b17b4ef3e0aafcf85562e517.png)
 
 | 面板名称 | 描述 |
 |:-----|:-----|
@@ -64,7 +64,7 @@ scrape_configs:
 
 ### 第三行：资源使用面板
 
-![第三行资源使用面板](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-grafana-row-3.png)
+![第三行资源使用面板](../../../_assets/be4bcdc074c6b4f8c9ea5e81.webp)
 
 | 面板名称 | 描述 |
 |:-----|:-----|
@@ -74,7 +74,7 @@ scrape_configs:
 
 ### 第四行：配额使用面板
 
-![第四行配额使用面板](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-grafana-row-4.png)
+![第四行配额使用面板](../../../_assets/2922b11fc3e9cf09a532fcf4.png)
 
 | 面板名称 | 序列 | 描述 |
 |:-----|:-----|:-----|
@@ -88,7 +88,7 @@ scrape_configs:
 
 ### 第五行：读取速度面板
 
-![第五行读取速度面板](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-grafana-row-5.png)
+![第五行读取速度面板](../../../_assets/4799d25040ee87605c90753b.webp)
 
 | 面板名称 | 序列 | 描述 |
 |:-----|:-----|:-----|
@@ -101,7 +101,7 @@ scrape_configs:
 
 ### 第六行：存储空间面板
 
-![第六行存储空间面板](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-grafana-row-6.png)
+![第六行存储空间面板](../../../_assets/f813ddd68ef9fe29208c234f.webp)
 
 | 面板名称 | 序列 |描述 |
 |:-----|:-----|:-----|
@@ -115,7 +115,7 @@ scrape_configs:
 
 ### 第七行：导入速度面板
 
-![第七行导入速度面板](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-grafana-row-7.png)
+![第七行导入速度面板](../../../_assets/d62752d89da70da9c102f6c3.webp)
 
 | 面板名称 | 序列 | 描述 |
 |:-----|:-----|:-----|

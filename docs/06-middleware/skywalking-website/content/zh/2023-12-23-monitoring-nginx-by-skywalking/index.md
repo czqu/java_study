@@ -144,7 +144,7 @@ service:
 ```
 如果一切顺利，你将在 skywalking-ui 的网关菜单下看到 nginx 上报的指标数据：
 
-![nginx-metric](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-12-23-monitoring-nginx-by-skywalking/nginx-metric.png)
+![nginx-metric](../../../../../_assets/01ef834608edcd744fdd84ea.webp)
 
 ### Access & Error Log 采集
 SkyWalking Nginx 监控提供了日志采集及错误日志统计功能，我们可以借助 [fluent-bit](https://fluentbit.io/) 采集并上报 access log、error log 给 SkyWalking 分析存储。
@@ -211,7 +211,7 @@ end
 ```
 启动 fluent-it 后，我们便可以在监控面板的 Log tab 看到采集到的日志信息：
 
-![nginx-log](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-12-23-monitoring-nginx-by-skywalking/nginx-log.png)
+![nginx-log](../../../../../_assets/692cd72eaea807ccf882b09a.webp)
 
 ## 面板指标含义
 

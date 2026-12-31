@@ -72,7 +72,7 @@ my-project/     // <1>
 [[sec:creating_single_project_builds]]
 == Single-Project Build
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/structuring-builds-1.png[]
+image::../../../../_assets/a80e73600035bec3ee9fe7c6.png[]
 
 Let's look at a _basic_ multi-project build example that contains a root project and a single subproject.
 
@@ -161,7 +161,7 @@ include::{snippetsPath}/structuring-builds/basic-multiproject/tests/run.out[]
 [[sec:creating_multi_project_builds]]
 == Multi-Project Build (`include()`)
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/structuring-builds-2.png[]
+image::../../../../_assets/2bcd3229225c54a9085cd79f.webp[]
 
 In the settings file, you can use the `include` method to add another subproject to the root project:
 
@@ -225,7 +225,7 @@ You can learn more about multi-project builds in <<multi_project_builds.adoc#mul
 [[sec:build_sources]]
 == Sharing Build Logic (`buildSrc`)
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/structuring-builds-3.png[]
+image::../../../../_assets/b47126e4d72930e582f72022.webp[]
 
 When projects grow in size and complexity, it's common to see the same logic repeated across multiple subprojects—like applying the same plugins, configuring the same tasks, or declaring the same dependencies.
 
@@ -346,7 +346,7 @@ This is one of the reasons to <<best_practices_structuring_builds.adoc#favor_com
 [[sec:composite_builds]]
 == Composite Builds (`includeBuild()`)
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/structuring-builds-4.png[]
+image::../../../../_assets/681885d36dc466e8efa07244.webp[]
 
 In Gradle, composite builds (or included builds) are ways to compose multiple builds together.
 

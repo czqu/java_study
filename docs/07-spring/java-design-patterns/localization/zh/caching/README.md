@@ -12,7 +12,7 @@ tag:
 为了避免昂贵的资源重新获取，方法是在资源使用后不立即释放资源。资源保留其身份，保留在某些快速访问的存储中，并被重新使用，以避免再次获取它们。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/caching/etc/caching.png "Caching")
+![alt text](../../../../../_assets/8d7da3aacfeeff9afc544b1a.webp "Caching")
 
 ## 适用性
 在以下情况下使用缓存模式

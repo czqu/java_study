@@ -17,7 +17,7 @@ Arthas 是阿里开源的一款线上 Java 诊断神器，通过全局的视角�
 
 Arthas 的官方网站是 [https://arthas.aliyun.com/doc/](https://arthas.aliyun.com/doc/)，目前最新的版本是 3.7.2。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109102105.png)
+![](../../../../../_assets/aff39e41f9d80a07c43b7495.webp)
 
 比我们前面介绍的[命令行工具](https://javabetter.cn/jvm/console-tools.html)和[可视化工具](https://javabetter.cn/jvm/view-tools.html)，都要强大得多，如果你再遇到下面这些问题，就可以迎刃而解了。
 
@@ -40,7 +40,7 @@ Arthas 的官方网站是 [https://arthas.aliyun.com/doc/](https://arthas.aliyun
 
 我本机已经启动了[技术派](https://paicoding.com/)项目，我们就以技术派为例，来看看 Arthas 的使用。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109104013.png)
+![](../../../../../_assets/db6becead20c908a2fa849d0.webp)
 
 官方推荐的方式是通过 arthas-boot 来安装，那我们就按照这种来：
 
@@ -51,7 +51,7 @@ java -jar arthas-boot.jar
 
 执行完上述命令后，Arthas 会列出可以进行监控的 Java 进程，比如说下图中的第 2 个 `[2]: 79209 com.github.paicoding.forum.web.QuickForumApplication` 就是技术派的进程，直接输入 `2`，然后回车。Arthas 会连接到技术派的进程上，并输出带有 Arthas 的日志，进入 Arthas 的命令交互界面。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109104757.png)
+![](../../../../../_assets/b0abb89a11ef2ec5103085ed.webp)
 
 ### Linux 安装
 
@@ -63,7 +63,7 @@ curl -O https://arthas.aliyun.com/arthas-boot.jar
 
 然后执行 `java -jar arthas-boot.jar`，Arthas 会列出可以进行监控的 Java 进程，我们输入 `1`，然后回车，Arthas 就会连接到技术派的进程上，并输出带有 Arthas 的日志，进入 Arthas 的命令交互界面。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109105744.png)
+![](../../../../../_assets/0ebe2c414e0f92d2e57f5345.webp)
 
 OK，非常简单，相信大家都能搞定。
 
@@ -71,7 +71,7 @@ OK，非常简单，相信大家都能搞定。
 
 Arthas 也提供了 IDEA 插件，可以直接在 IDEA 中使用 Arthas，非常方便，我们来看看怎么安装。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109110348.png)
+![](../../../../../_assets/a063cd5cf969288b0de6ac54.webp)
 
 官方文档：
 
@@ -105,13 +105,13 @@ Arthas 提供了非常多的命令供我们使用，比如说和 JVM 相关的�
 
 dashboard 命令可以查看 JVM 的实时数据，包括线程、内存、线程、运行时参数等。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109112718.png)
+![](../../../../../_assets/3ee21fb9d75f10c105945b77.webp)
 
 ### thread 命令
 
 thread 命令可以查看线程的信息，包括线程的状态、线程的堆栈等。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109113001.png)
+![](../../../../../_assets/7cc49a1291a71e6a0489009b.webp)
 
 thread 命令的参数如下：
 
@@ -130,7 +130,7 @@ thread -state WAITING
 
 sysprop 命令可以查看和修改 JVM 的系统属性。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109113252.png)
+![](../../../../../_assets/4214f1307f6eedabf44287c4.webp)
 
 支持 TAB 键补全命令哈~
 
@@ -142,11 +142,11 @@ logger 命令可以查看和修改日志的级别，这个命令非常有用。
 
 第一步，先用 logger 命令查看默认使用的日志级别：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109113942.png)
+![](../../../../../_assets/c733c358463236e056a0de41.webp)
 
 第二步，使用这个命令`logger --name ROOT --level DEBUG`，将日志级别修改为 DEBUG，再次查看日志级别，发现已经修改成功了：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109114316.png)
+![](../../../../../_assets/4b02a94037d80f3af64b18e9.webp)
 
 ### sc 命令
 
@@ -154,15 +154,15 @@ sc 命令可以查看类的信息，包括类的结构、方法、字段等。
 
 示例 1：通过 `sc com.github.paicoding.forum.web.front.*` 查看包下的所有类：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109114902.png)
+![](../../../../../_assets/c3b2f5748b654f42fb2ee1b0.webp)
 
 示例 2：通过 `sc -d com.github.paicoding.forum.web.front.home.IndexController` 查看类的详细信息：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109115043.png)
+![](../../../../../_assets/e04eb4116dfb14778bef5fea.webp)
 
 示例 3：通过 `sc -d -f com.github.paicoding.forum.web.front.home.vo.IndexVo` 查看类的字段信息：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109115332.png)
+![](../../../../../_assets/df40273a887a035883cc1468.webp)
 
 ### jad 命令
 
@@ -170,7 +170,7 @@ jad 命令可以反编译类的字节码，如果觉得线上代码和预期的�
 
 示例 1：通过 `jad com.github.paicoding.forum.web.front.home.IndexController` 反编译类的字节码：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109115544.png)
+![](../../../../../_assets/fc7cc6a32e5004c679f0aced.webp)
 
 ### monitor 命令
 
@@ -178,7 +178,7 @@ monitor 命令可以监控方法的执行信息，包括执行耗时等信息。
 
 示例 1：通过 `monitor -c 3 com.github.paicoding.forum.web.front.home.IndexController index` 监控方法的执行信息，`-c` 参数表示监控的次数：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109115828.png)
+![](../../../../../_assets/d1be442ce58f7b82838101d7.webp)
 
 ### watch 命令
 
@@ -186,7 +186,7 @@ watch 命令可以观察方法执行过程中的参数和返回值。
 
 示例 1：通过 `watch com.github.paicoding.forum.web.front.home.IndexController index` 观察方法的执行过程中的参数和返回值：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109124522.png)
+![](../../../../../_assets/326675cb25215491aad2d296.webp)
 
 
 
@@ -194,11 +194,11 @@ watch 命令可以观察方法执行过程中的参数和返回值。
 
 Arthas 非常强大，还有很多插件可以配合使用，比如我们前面提到的 Arthas IDEA 插件，支持的命令还有以下这些：
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109140000.png)
+![](../../../../../_assets/67a7efd025fe16db29dc235d.webp)
 
 文档写得也非常完整，我就不再赘述了，这篇内容也权当一个抛砖引玉。
 
-![](https://cdn.paicoding.com/stutymore/arthas-20240109140405.png)
+![](../../../../../_assets/75b4e30471c0b2ca77c8edbd.webp)
 
 等后面遇到线上问题了，再用 Arthas 来实战一把，给大家讲一讲。
 
@@ -216,4 +216,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

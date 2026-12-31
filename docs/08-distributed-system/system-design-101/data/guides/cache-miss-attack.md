@@ -11,7 +11,7 @@ tags:
   - "Security"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0128-cache-miss-attack.png)
+![](../../../../_assets/dd576de44a045b089cf394d5.webp)
 
 Caching is awesome but it doesn’t come without a cost, just like many things in life.
 

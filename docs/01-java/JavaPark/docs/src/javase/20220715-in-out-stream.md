@@ -59,7 +59,7 @@ public class FileObject {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/path.png)
+![](../../../../../_assets/f7888fda196c141cf7baed9d.png)
 
 对于我们传入文件的路径，既可以使用绝对路径，也可以使用相对路径。
 
@@ -88,7 +88,7 @@ public class FilePath {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/relative-path.png)
+![](../../../../../_assets/e1d6ccb61e96ac483adcc8da.png)
 
 ### 文件和目录操作
 
@@ -147,7 +147,7 @@ public class CreateAndDelete {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/create-del.png)
+![](../../../../../_assets/9984d8c553231ad6a7d9c9d6.png)
 
 **注意**：
 
@@ -203,7 +203,7 @@ public class Main {
 
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/path-attr.png)
+![](../../../../../_assets/2482d7e9327dd987b6503a3e.png)
 
 #### 判断和获取
 
@@ -255,7 +255,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/file-attr.png)
+![](../../../../../_assets/c96e44510a547ee5d86b6168.png)
 
 ### 练习
 
@@ -284,7 +284,7 @@ public class Test {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/exercise.png)
+![](../../../../../_assets/567fcef37d2766f15e2b54e1.png)
 
 ## 流
 
@@ -301,11 +301,11 @@ public class Test {
 
 下图描述了字节流和字符流的类层次图，注意：**无论是字节流还是字符流，其子类名都是以其父类名作为子类名的后缀的**。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/io-stream.png)
+![](../../../../../_assets/ba1b69122989c2f4de71543c.png)
 
 ### InputStream
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/inputstream.png)
+![](../../../../../_assets/237a323b97d54d2643d9f1e9.png)
 
 注意，`InputStream` 并非是并不是一个接口，而是所有字节输入流所有类的父类。下面我们主要以 `FileInputStream` 来举例，所谓 `FileInputStream`，就是从文件流中读取数据，然后将数据从文件中读取到内存，常用方法如下：
 
@@ -317,7 +317,7 @@ public class Test {
 
 下面是一个从文件中读取数据到内存中的实例，文件内容如下：
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/output-file.png)
+![](../../../../../_assets/886ebdf57257462f292026a0.png)
 
 ```java
 import java.io.File;
@@ -361,11 +361,11 @@ public class TestInputStream {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/file-demo1.png)
+![](../../../../../_assets/8cd201bc10233e5719ee5099.png)
 
 ### OutputStream
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/outputstream.png)
+![](../../../../../_assets/4b9298583db2e294e6f9396d.png)
 
 `OutputStream` 并非是并不是一个接口，而是所有输出字节流的所有类的父类。下面我们主要以 `FileOutputStream` 来举例，所谓 `FileOutputStream`，就是从内存中读取数据，然后将数据从内存存放到文件中，常用方法如下：
 
@@ -404,9 +404,9 @@ public class TestOutputStream {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/write-success.png)
+![](../../../../../_assets/0d97346dcd23ea5c9465e2df.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/file-text.png)
+![](../../../../../_assets/e78b7dc4530b9794f6e546a0.png)
 
 需要注意的点：
 
@@ -466,11 +466,11 @@ public class EncodeAndDecode {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/encode-decode.png)
+![](../../../../../_assets/646f47931582ed3a1c922212.png)
 
 ### Writer
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/writer.png)
+![](../../../../../_assets/866e37190b0f1d971fdd2ae6.png)
 
 当我们要写入基于字符的数据到数据源中时，需要使用写入器 `Writer`. 以其中的 `FileWriter` 具体展开，其常用方法如下：
 
@@ -512,11 +512,11 @@ public class TestWriter {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/write-demo.png)
+![](../../../../../_assets/7780c92dd5aaf2af1f1a538a.png)
 
 ### Reader
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/reader.png)
+![](../../../../../_assets/05dc51b5fa38a68d1d6c905a.png)
 
 当我们要从数据源读取基于字符的数据时，需要使用读取器 `Reader`. 我们以 `FileReader` 实践，其常用的方法有：
 
@@ -556,7 +556,7 @@ public class TestReader {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220715-in-out-stream/reader-demo.png)
+![](../../../../../_assets/64696a283c62351f7af5e1fb.png)
 
 ## 总结
 

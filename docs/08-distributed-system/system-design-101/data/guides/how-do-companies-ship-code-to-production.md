@@ -11,7 +11,7 @@ tags:
   - deployment
 ---
 
-![](https://assets.bytebytego.com/diagrams/0334-ship-to-prod.png)
+![](../../../../_assets/a557a435719d09fcd7848402.webp)
 
 The diagram below illustrates the typical workflow.
 

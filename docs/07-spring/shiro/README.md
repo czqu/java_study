@@ -1,4 +1,4 @@
-[<img src="https://shiro.apache.org/images/apache-shiro-logo.png" align="right" alt="Apache Shiro" />](https://shiro.apache.org)
+[<img src="../../_assets/28fd7c7f45bc1fff4a279eb9.webp" align="right" alt="Apache Shiro" />](https://shiro.apache.org)
 
 [![Maven Central](https://img.shields.io/maven-central/v/org.apache.shiro/shiro-core?filter=!*alpha*&style=plastic)](https://central.sonatype.com/artifact/org.apache.shiro/shiro-core/)
 [![Build Status](https://img.shields.io/jenkins/build?jobUrl=https%3A%2F%2Fci-builds.apache.org%2Fjob%2FShiro%2Fjob%2FShiro-all%2Fjob%2Fmain%2F&style=plastic)](https://ci-builds.apache.org/job/Shiro/job/Shiro-all/job/main/)
@@ -27,7 +27,7 @@ Tutorials
 Credentials
 -----------
 
-<a href="https://www.credly.com/badges/56f64713-d104-4720-8afe-b7b5d083f47b"><img src="https://images.credly.com/images/cda2302b-7758-428e-a02b-62d1428481be/twitter_thumb_201604_blob"
+<a href="https://www.credly.com/badges/56f64713-d104-4720-8afe-b7b5d083f47b"><img src="../../_assets/a66d870f96b4b1923a6b4f43.webp"
 alt="Security Slam 2026 CRA Readiness Badge" width="150"></a>
 
 [Security Slam 2026 CRA Readiness Badge](https://www.credly.com/badges/56f64713-d104-4720-8afe-b7b5d083f47b) issued by The Linux Foundation to Apache Shiro.
@@ -37,4 +37,4 @@ License
 
 [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt)
 
-![X](https://static.scarf.sh/a.png?x-pxid=8bc6f7e7-015b-4c3f-bc99-12802081d969&page=README.md)
+![X](../../_assets/93ae7d494fad0fb30cbf3ae7.png)

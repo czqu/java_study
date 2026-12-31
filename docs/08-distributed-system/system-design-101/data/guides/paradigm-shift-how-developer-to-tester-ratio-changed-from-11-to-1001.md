@@ -11,7 +11,7 @@ tags:
   - "DevOps"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0170-dev-tester-ratio.png)
+![](../../../../_assets/0ba07cbc2b614cba4558d2fc.webp)
 
 This post is inspired by the article "The Paradigm Shifts with Different Dev:Test Ratios" by [Carlos Arguelles](https://www.linkedin.com/in/ACoAAABj60kByWwNDRyWLdeCCmaKZYUHd4LynqQ). I highly recommend that you read the original article [here](https://lnkd.in/ehbZzZck).
 

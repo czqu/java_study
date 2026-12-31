@@ -29,7 +29,7 @@ By default, the call is repeated up to 3 times, so the model is called at most 4
 
 The model sees the _specific_ error on each retry, so the second attempt is not a blind re-try: the model knows what was wrong and can correct it.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/structured-output-self-correction.png[Structured Output Self-Correction Loop, width=800, align="center"]
+image::../../../../../../../../../../_assets/d96446c7c3dc4cd5a650a1a5.webp[Structured Output Self-Correction Loop, width=800, align="center"]
 
 This is powered by `StructuredOutputValidationAdvisor`, a xref:advisors/recursive.adoc[recursive advisor] that is auto-registered when you call `validateSchema()`.
 You do not have to wire anything; the switch is the entire configuration.

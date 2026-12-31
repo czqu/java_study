@@ -21,7 +21,7 @@ Paxos 是由[Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport)（就
 Lamport 最初在 1990 年首次发表了 Paxos 算法，选的论文题目就是“[The Part-Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)”。由于算法本身极为复杂，用希腊城邦作为比喻反而使得描述更为晦涩，论文的三个审稿人一致要求他把希腊城邦的故事删除掉，这令 Lamport 感觉颇为不爽，然后干脆就撤稿不发了，所以 Paxos 刚刚被提出的时候并没有引起什么反响。八年之后（1998 年），Lamport 再次将此文章重新整理后投到《[ACM Transactions on Computer Systems](https://dl.acm.org/journal/tocs)》，这次论文成功发表，Lamport 的名气确实吸引了一些人去研究，结果是并没有多少人能弄懂他在说什么。时间又过去了三年（2001 年），Lamport 认为前两次是同行们无法理解他以“希腊城邦”来讲故事的幽默感，第三次以“[Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)”为题，在《[SIGACT News](https://www.sigact.org/SIGACT_News/)》杂志上发表文章，终于放弃了“希腊城邦”的比喻，尽可能用（他认为）简单直接、（他认为）可读性较强的方式去介绍 Paxos 算法，情况虽然比前两次要好上一些，但以 Paxos 本应获得的重视程度来说，这次依然只能算是应者寥寥。这一段听起来跟网络段子一般的经历被 Lamport 以自嘲的形式放到了[他自己的个人网站](http://lamport.azurewebsites.net/pubs/pubs.html#lamport-paxos)上。尽管我们作为后辈应该尊重 Lamport 老爷子，但当笔者翻开“Paxos Made Simple”的论文，见到只有“The Paxos algorithm, when presented in plain English, is very simple.”这一句话的“摘要”时，心里实在是不得不怀疑 Lamport 这样写论文是不是在恶搞审稿人和读者，在嘲讽“你们这些愚蠢的人类！”。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/consensus/images/abstract.png)
+![](../../../../_assets/a74346d58927384236e64ba4.png)
 [Paxos Made Simple](https://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
 :::
 
@@ -92,22 +92,22 @@ sequenceDiagram
 
 - 情况一：譬如，S<sub>1</sub>选定的提案 ID 是 3.1（全局唯一 ID 加上节点编号），先取得了多数派决策节点的 Promise 和 Accepted 应答，此时 S<sub>5</sub>选定提案 ID 是 4.5，发起 Prepare 请求，收到的多数派应答中至少会包含 1 个此前应答过 S<sub>1</sub>的决策节点，假设是 S<sub>3</sub>，那么 S<sub>3</sub>提供的 Promise 中必将包含 S<sub>1</sub>已设定好的值 X，S<sub>5</sub>就必须无条件地用 X 代替 Y 作为自己提案的值，由此整个系统对“取值为 X”这个事实达成一致，如图 6-2 所示。
   :::center
-  ![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/consensus/images/paxos1.png)
+  ![](../../../../_assets/e9fc111cd7b0e3c416cbcd1c.webp)
   图 6-2 整个系统对“取值为 X”达成一致
   :::
 - 情况二：事实上，对于情况一，X 被选定为最终值是必然结果，但从图 6-2 中可以看出，X 被选定为最终值并不是必定需要多数派的共同批准，只取决于 S<sub>5</sub>提案时 Promise 应答中是否已包含了批准过 X 的决策节点，譬如图 6-3 所示，S<sub>5</sub>发起提案的 Prepare 请求时，X 并未获得多数派批准，但由于 S<sub>3</sub>已经批准的关系，最终共识的结果仍然是 X。
   :::center
-  ![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/consensus/images/paxos2.png)
+  ![](../../../../_assets/f3d6d7a1c0857509543c2a80.webp)
   图 6-3 X 被选定只取决于 Promise 应答中是否已批准
   :::
 - 情况三：当然，另外一种可能的结果是 S<sub>5</sub>提案时 Promise 应答中并未包含批准过 X 的决策节点，譬如应答 S<sub>5</sub>提案时，节点 S<sub>1</sub>已经批准了 X，节点 S<sub>2</sub>、S<sub>3</sub>未批准但返回了 Promise 应答，此时 S<sub>5</sub>以更大的提案 ID 获得了 S<sub>3</sub>、S<sub>4</sub>、S<sub>5</sub>的 Promise，这三个节点均未批准过任何值，那么 S<sub>3</sub>将不会再接收来自 S<sub>1</sub>的 Accept 请求，因为它的提案 ID 已经不是最大的了，这三个节点将批准 Y 的取值，整个系统最终会对“取值为 Y”达成一致，如图 6-4 所示。
   :::center
-  ![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/consensus/images/paxos3.png)
+  ![](../../../../_assets/8fef1ee8aec7dd55f9db0d84.webp)
   图 6-4 整个系统最终会对“取值为 Y”达成一致
   :::
 - 情况四：从情况三可以推导出另一种极端的情况，如果两个提案节点交替使用更大的提案 ID 使得准备阶段成功，但是批准阶段失败的话，这个过程理论上可以无限持续下去，形成活锁（Live Lock），如图 6-5 所示。在算法实现中会引入随机超时时间来避免活锁的产生。
   :::center
-  ![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/consensus/images/paxos4.png)
+  ![](../../../../_assets/06c8ece855e315d8f5591d7d.webp)
   图 6-5 批准阶段失败，形成活锁
   :::
 

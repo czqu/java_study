@@ -72,7 +72,7 @@ $f(n)=o(g(n))$，当且仅当对于任意给定的正数 $c$，$\exists n_0$，�
 
 $f(n)=\omega(g(n))$，当且仅当对于任意给定的正数 $c$，$\exists n_0$，使得 $\forall n \ge n_0,0\le c\cdot g(n)< f(n)$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/order.svg)
+![](../../../../_assets/8c97c85821feff0e9803af2e.svg)
 
 ### 常见性质
 
@@ -162,7 +162,7 @@ $$
     
     逐层递推，可画出如下递归树：
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/master-theorem-proof.svg)
+    ![](../../../../_assets/a140dbf9772093545c037331.svg)
     
     这棵树在第 $L=\log_b n$ 层到达终点，共有 $a^L=n^{\log_b a}$ 个叶子．非叶层的编号为 $0,\ldots,L-1$，从而 $T(n) = \Theta(n^{\log_b a}) + g(n)$，其中 $g(n) = \sum_{j = 0}^{L-1} a^{j} f(n / b^{j})$．
     

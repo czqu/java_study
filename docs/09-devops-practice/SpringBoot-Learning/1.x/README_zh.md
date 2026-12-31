@@ -119,6 +119,6 @@ Spring Boot 2.x版本的教程可在`2.x`目录下查看。
 
 ## 我的公众号
 
-<img src="https://github.com/dyc87112/SpringBoot-Learning/blob/master/images/weixin.jpg?raw=true" style="width:150px;height:150px;" />
+<img src="../../../_assets/a9a5686ac79ea54bf0598488.webp" style="width:150px;height:150px;" />
 
 

@@ -31,7 +31,7 @@ That service has two methods:
 - StreamingCall – a streaming RPC that allows repeated ping-pongs of request and
   response messages akin to the UnaryCall.
 
-![gRPC performance testing worker diagram](https://raw.githubusercontent.com/grpc/grpc.io/e27153c2c6dc2fcb3e6e5711a5cbec6f26ace805/static/img/testing_framework.png)
+![gRPC performance testing worker diagram](../../../../../../_assets/9662f04d2908a7b12d8c3701.webp)
 
 These workers are controlled by a
 [driver](https://github.com/grpc/grpc/blob/master/test/cpp/qps/qps_json_driver.cc)

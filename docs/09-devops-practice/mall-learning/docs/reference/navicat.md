@@ -21,33 +21,33 @@
 #### mall-test中的数据概览
 > 目前数据库中只有商品模块的数据库表，pms_product表中有一定的数据。
 
-![../images/arch_screen_86.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_86.png)
+![../images/arch_screen_86.png](../../../../_assets/dfed1276af9fd9c7cae413f1.webp)
 
-![../images/arch_screen_87.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_87.png)
+![../images/arch_screen_87.png](../../../../_assets/124f130a2dd436f1afb83f96.webp)
 
 #### 进行数据备份
 
 - 先点击顶部工具栏的备份图标，再点击新建备份按钮
 
-![../images/arch_screen_88.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_88.png)
+![../images/arch_screen_88.png](../../../../_assets/39154a0bf33a22655755f189.webp)
 
 - 点击开始按钮开始备份
 
-![../images/arch_screen_89.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_89.png)
+![../images/arch_screen_89.png](../../../../_assets/26c475412ee92543b7afa088.webp)
 
 - 备份完成后会生成一个备份文件
 
-![../images/arch_screen_90.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_90.png)
+![../images/arch_screen_90.png](../../../../_assets/17d93f88964581366dfc8382.webp)
 
 #### 清空pms_product表的数据
 
-![../images/arch_screen_91.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_91.png)
+![../images/arch_screen_91.png](../../../../_assets/985505f30e4a5805a4587236.png)
 
 #### 从备份中还原数据
 
-![../images/arch_screen_92.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_92.png)
+![../images/arch_screen_92.png](../../../../_assets/a01ce75a1c9310320f30d801.webp)
 
-![../images/arch_screen_93.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_93.png)
+![../images/arch_screen_93.png](../../../../_assets/d2af55056354a331da287c7f.webp)
 
 ### 结构同步
 
@@ -55,31 +55,31 @@
 
 原来的mall-test模块中只有商品模块的表，现在我们经过了一段时间的开发，新增了订单模块，同时删除和修改了商品模块的一些表，而mall-prod表中还是原来的商品模块表，我们现在要做的是把mall-test的数据库表结构同步到mall-prod。
 
-![../images/arch_screen_94.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_94.png)
+![../images/arch_screen_94.png](../../../../_assets/a5963d44da997ceaf7899106.webp)
 
-![../images/arch_screen_95.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_95.png)
+![../images/arch_screen_95.png](../../../../_assets/81d61296a9e4aa3c2c28b546.webp)
 
 #### 进行结构同步
 
 - 选择结构同步功能
 
-![../images/arch_screen_96.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_96.png)
+![../images/arch_screen_96.png](../../../../_assets/9e18374ef74aeab92b6a92fe.webp)
 
 - 选择源数据库和目标数据库，点击比对按钮
 
-![../images/arch_screen_97.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_97.png)
+![../images/arch_screen_97.png](../../../../_assets/0282d4296de3f482ea6d3f07.webp)
 
 - 可以看到修改、新增和删除的表信息，点击部署会出现sql脚本的预览
 
-![../images/arch_screen_98.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_98.png)
+![../images/arch_screen_98.png](../../../../_assets/58e355410761ff5a6609f310.webp)
 
 - 确认了部署脚本信息后，点击运行会进行数据结构的同步
 
-![../images/arch_screen_99.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_99.png)
+![../images/arch_screen_99.png](../../../../_assets/91f831906da58cc256bedc90.webp)
 
 - 再次进行结构同步时，已经发现两个数据库结构已经完全一致
 
-![../images/arch_screen_100.png](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_100.png)
+![../images/arch_screen_100.png](../../../../_assets/b7a7cd31f8a1ac5dd8f13594.webp)
 
 ## 公众号
 

@@ -17,14 +17,14 @@ The basic information is as follows.
 
 Apollo administrator creates the third-party application at `http://{portal_address}/open/add-consumer.html`. It is better to check whether this AppId has been created before creating it. After successful creation, a token will be generated as follows.
 
-![Open Platform Management](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-open-manage.png)
+![Open Platform Management](../../../../../_assets/b574ced9a5775635336d2999.webp)
 
 #### 2.2 View third-party apps
 Apollo administrator in `http://{portal_address}/open/manage.html` The HTML page allows you to view the list of third-party applications. It also provides management operations such as [View token and empower] and [delete], as shown in the following figure:
-![第三方应用列表](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-open-manage-list.png)
+![第三方应用列表](../../../../../_assets/9bc6c98dced17245c412ed58.webp)
 
 The modal box page of [View token and empower] is shown in the following figure:
-![查看Token并赋权](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-open-manage-token.png)
+![查看Token并赋权](../../../../../_assets/1de66bba5e0f7d974cd9d818.webp)
 
 
 #### 2.3 Authorization for registered third-party apps

@@ -50,7 +50,7 @@ HDFS正是Hadoop中负责分布式文件系统的。HDFS采用master/slave架构
 
 网络上有很多关于hdfs的安装配置手册，本文就不再复述。只提供一个以前项目中应用过的部署架构仅供大家参考。
 
-![d5ca565f7d2f845320da67b0b90fb62e](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/Hadoop%E6%9E%81%E7%AE%80%E5%85%A5%E9%97%A8.resources/1558787234954.jpg)
+![d5ca565f7d2f845320da67b0b90fb62e](../../../_assets/ce951a799a68f7bb6a46e1fd.webp)
 
 
 这个高可用的HDFS架构是由3台zookeeper设备、2台域名服务(DNS)和时间服务(NTP)设备、2台Namenode设备(如果必要Standby可以更多)、一个共享存储设备(NFS)和N个DataNode组成。
@@ -72,7 +72,7 @@ MapReduce框架由一个单独的master JobTracker 和每个集群设备一个sl
 
 用户编写的MapReduce应用程序应该指明输入/输出的文件位置(路径)，并通过实现合适的接口或抽象类提供map和reduce函数。再加上其他作业的参数，就构成了作业配置(job configuration)。然后，job client提交作业(jar包/可执行程序等)和配置信息给JobTracker，后者负责分发这些软件和配置信息给slave、调度任务并监控它们的执行，同时提供状态和诊断信息给job-client。
 
-![cd1528eceb1199009fdb11b1e8432a5b](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/Hadoop%E6%9E%81%E7%AE%80%E5%85%A5%E9%97%A8.resources/1558787253396.jpg)
+![cd1528eceb1199009fdb11b1e8432a5b](../../../_assets/374103e3cac612c2a9e32f5f.webp)
 
 
 
@@ -142,7 +142,7 @@ YARN(Yet Another Resource Negotiator)是Hadoop的设备资源管理器，它是�
 
 Yarn由ResourceManager、NodeManager、ApplicationMaster和Containe四个概念构成。
 
-![b8685cf68532773d51876a447537fdef](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/Hadoop%E6%9E%81%E7%AE%80%E5%85%A5%E9%97%A8.resources/1558787271436.jpg)
+![b8685cf68532773d51876a447537fdef](../../../_assets/2d87f29ba8870921695aa149.webp)
 
 ResourceManager是一个全局的资源管理器，负责整个系统的资源管理和分配。它主要由两个组件构成:调度器(Scheduler)和应用程序管理器(Applications Manager)。调度器根据容量、队列等限制条件，将系统中的资源分配给各个正在运行的MapReduce程序。应用程序管理器负责管理整个系统中所有MapReduce程序，包括提交、与调度器协商资源以启动ApplicationMaster、监控ApplicationMaster运行状态并在失败时重新启动它等。
 

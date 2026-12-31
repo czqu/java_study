@@ -145,7 +145,7 @@ Authentication is not valid : /hive  # 当前主机已经不能访问
 "-Dzookeeper.DigestAuthenticationProvider.superDigest=heibai:sCxtVJ1gPG8UW/jzFHR0A1ZKY5s=" 
 ```
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/zookeeper-super.png"/> </div>
+<div align="center"> <img  src="../../../_assets/1cadc58a9cb80525d8878fe9.png"/> </div>
 
 修改完成后需要使用 `zkServer.sh restart` 重启服务，此时再次访问限制 IP 的节点：
 
@@ -283,4 +283,4 @@ public class AclOperation {
 > 完整源码见本仓库： https://github.com/heibaiying/BigData-Notes/tree/master/code/Zookeeper/curator
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

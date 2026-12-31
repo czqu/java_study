@@ -441,7 +441,7 @@ PROPERTIES (
 
 量化会带来额外构建开销：构建阶段需要大量距离计算，且每次计算需对量化值解码。以 128 维向量为例，随着行数增长构建时间上升，SQ 相比 FLAT 可能引入约 10 倍构建成本。
 
-![ANN-SQ-BUILD_COSTS](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ann-index-quantization-build-time.jpg)
+![ANN-SQ-BUILD_COSTS](../../../../../../_assets/befc2563ebee5fbad6671188.webp)
 
 ---
 

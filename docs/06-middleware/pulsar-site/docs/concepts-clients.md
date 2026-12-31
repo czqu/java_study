@@ -67,7 +67,7 @@ You can set producer access mode through [Java Client API](@pulsar:javadoc:clien
 
 A consumer is a process that attaches to a topic via a subscription and then receives messages.
 
-![Message processing workflow of a consumer in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/consumer.svg)
+![Message processing workflow of a consumer in Pulsar](../../../_assets/35d32fcac841f684d694d56e.svg)
 
 A consumer sends a [flow permit request](developing-binary-protocol.md#flow-control) to a broker to get messages. There is a queue at the consumer side to receive messages pushed from the broker. You can configure the queue size with the [`receiverQueueSize`](/reference/#/@pulsar:version_reference@/client/client-configuration-consumer?id=receiverqueuesize) parameter. The default size is `1000`). Each time `consumer.receive()` is called, a message is dequeued from the buffer.
 
@@ -106,7 +106,7 @@ Please also note that a reader can have a "backlog", but the metric is only used
 
 :::
 
-![Consumer and reader interfaces in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-reader-consumer-interfaces.png)
+![Consumer and reader interfaces in Pulsar](../../../_assets/b37171c8710aa9594045ca78.webp)
 
 ## TableView
 
@@ -122,7 +122,7 @@ Each TableView uses one Reader instance per partition, and reads the topic start
 
 The following figure illustrates the dynamic construction of a TableView updated with newer values of each key.
 
-![Dynamic construction of a TableView in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/tableview.png)
+![Dynamic construction of a TableView in Pulsar](../../../_assets/6beb1b6631f1ba2af417c886.webp)
 
 ## Transactions
 

@@ -11,7 +11,7 @@ tags:
   - DeepSeek
 ---
 
-![No alt text provided for this image](https://assets.bytebytego.com/diagrams/0164-deepseek.png)
+![No alt text provided for this image](../../../../_assets/8d95f43854793ced0ed6f126.webp)
 
 It is said to have developed a powerful AI model at a remarkably low cost, approximately $6 million for the final training run. In January 2025, it is said to have released its latest reasoning-focused model known as DeepSeek R1.
 

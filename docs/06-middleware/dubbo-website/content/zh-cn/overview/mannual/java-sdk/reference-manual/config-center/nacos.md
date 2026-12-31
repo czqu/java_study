@@ -67,7 +67,7 @@ dubbo
 
 **2. Nacos Server 增加配置**
 
-![nacos-configcenter-global-properties.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-configcenter-global-properties.png)
+![nacos-configcenter-global-properties.png](../../../../../../../../../_assets/315205129d383f8e937f3c06.webp)
 
 dataId 是 `dubbo.properties`，group 分组与 config-center 保持一致，如未设置则默认填 `dubbo`。
 
@@ -85,7 +85,7 @@ dubbo
 
 **2. Nacos Server 增加配置**
 
-![nacos-configcenter-application-properties.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-configcenter-application-properties.png)
+![nacos-configcenter-application-properties.png](../../../../../../../../../_assets/abac8bcbc05853135c1cd14a.webp)
 
 dataId 是 `dubbo.properties`，group 分组设置为应用名即 `demo-provider`。
 
@@ -108,7 +108,7 @@ dubbo
 
 流量治理规则的增删改建议通过 dubbo-admin 完成，更多内容可查看 Dubbo 支持的流量治理能力。
 
-![nacos-configcenter-governance.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-configcenter-governance.png)
+![nacos-configcenter-governance.jpg](../../../../../../../../../_assets/599ad25ebbed61b3d749606e.webp)
 
 流量治理规则有多种类型，不同类型的规则 dataId 的后缀是不同的：
 

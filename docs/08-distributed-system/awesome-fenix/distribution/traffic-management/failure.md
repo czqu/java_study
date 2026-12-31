@@ -89,7 +89,7 @@ sequenceDiagram
 这些状态的转换逻辑与条件如图 8-2 所示：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/traffic-management/images/state_diagram.png)
+![](../../../../_assets/826d2c4ab4879d8f550d593a.png)
 图 8-2 断路器的状态转换逻辑（[图片来源](https://tech.ebayinc.com/engineering/application-resiliency-using-netflix-hystrix/)）
 :::
 
@@ -113,14 +113,14 @@ OPEN 和 CLOSED 状态的含义是十分清晰的，与我们日常生活中电�
 我们来看一个更具体的场景，当分布式系统所依赖的某个服务，譬如下图中的“服务 I”发生了超时，那在高流量的访问下——或者更具体点，假设平均 1 秒钟内对该服务的调用会发生 50 次，这就意味着该服务如果长时间不结束的话，每秒会有 50 条用户线程被阻塞。如果这样的访问量一直持续，我们按 Tomcat 默认的 HTTP 超时时间 20 秒来计算，20 秒内将会阻塞掉 1000 条用户线程，此后才陆续会有用户线程因超时被释放出来，回归 Tomcat 的全局线程池中。一般 Java 应用的线程池最大只会设置到 200 至 400 之间，这意味着此时系统在外部将表现为所有服务的全面瘫痪，而不仅仅是只有涉及到“服务 I”的功能不可用，因为 Tomcat 已经没有任何空余的线程来为其他请求提供服务了。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/traffic-management/images/isolation-none.png)
+![](../../../../_assets/3059241ba998a955a6960eaf.webp)
 图 8-3 由于某个外部服务导致的阻塞（[图片来自 Hystrix 使用文档](https://github.com/Netflix/Hystrix/wiki)）
 :::
 
 对于这类情况，一种可行的解决办法是为每个服务单独设立线程池，这些线程池默认不预置活动线程，只用来控制单个服务的最大连接数。譬如，对出问题的“服务 I”设置了一个最大线程数为 5 的线程池，这时候它的超时故障就只会最多阻塞 5 条用户线程，而不至于影响全局。此时，其他不依赖“服务 I”的用户线程依然能够正常对外提供服务，如图 8-4 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/traffic-management/images/isolation-tp.png)
+![](../../../../_assets/7ed419a1fcfc0d7ab50ea77f.webp)
 图 8-4 通过线程池将阻塞限制在一定范围内（[图片来自 Hystrix 使用文档](https://github.com/Netflix/Hystrix/wiki)）
 
 :::

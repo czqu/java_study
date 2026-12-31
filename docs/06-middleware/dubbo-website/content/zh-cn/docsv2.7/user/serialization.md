@@ -213,9 +213,9 @@ double[]
 | Dubbo: hessian2 | 1.49 | 6701 |
 | Dubbo: fastjson | 1.572 | 6352 |
 
-![rt](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/rt.png)
+![rt](../../../../../../_assets/8e0ea1c1533d163120454139.webp)
 
-![tps](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/tps.png)
+![tps](../../../../../../_assets/76b50a7c59e877e6aa02552e.webp)
 
 ### 测试总结
 

@@ -8,7 +8,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/object-storage-01.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/912bc710373e7b0bc15c2897.webp)
   </Frame>
 </div>
 

@@ -13,7 +13,7 @@ Architecture
 
 The following section walks through the main parts of Apache ActiveMQ and links to the code to help you understand the layout
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/BrokerDiagram.png)
+![](../../../../../../_assets/2c1140caa6929bfa2a259b5f.webp)
 
 JMS Client
 ----------

@@ -69,7 +69,7 @@ Init 容器适用于多种初始化和依赖准备场景。常见用例如下：
 
 下图展示了 Init 容器在 Pod 启动流程中的作用：
 
-![Init 容器执行流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/init-containers/init-container-startup-flow.svg)
+![Init 容器执行流程](../../../../_assets/b5f758a5b169c2fa223e55f2.svg)
 
 ## 使用示例
 

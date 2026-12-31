@@ -1,6 +1,6 @@
 # 分治
 
-![分治](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_divide_and_conquer.jpg)
+![分治](../../../../_assets/3e74b1b501e764ee5fc657bb.webp)
 
 !!! abstract
 

@@ -18,11 +18,11 @@ Doris Operator 通过 Reconcile 循环管理 Doris 集群生命周期。用户�
 
 对存算一体集群，通常先创建 FE：
 
-![Cluster creation flow for DorisCluster](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-operator/mermaid/11-lifecycle-doriscluster-creation.jpg)
+![Cluster creation flow for DorisCluster](../../../../../../_assets/8761c464586bb54925d9b283.webp)
 
 对存算分离集群，通常先创建 MetaService：
 
-![Cluster creation flow for DorisDisaggregatedCluster](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-operator/mermaid/12-lifecycle-decoupled-cluster-creation.jpg)
+![Cluster creation flow for DorisDisaggregatedCluster](../../../../../../_assets/b95703010f9fe3cffedf81b4.webp)
 
 如果依赖组件未就绪，Operator 会持续等待，并在后续 Reconcile 中重试。
 
@@ -84,7 +84,7 @@ spec:
 | `enableDecommission: true` | 缩容前先执行 decommission，并等待安全下线 |
 | `enableDecommission: false` | 直接 drop 对应节点 |
 
-![ComputeGroup scale-in flow](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-operator/mermaid/13-lifecycle-computegroup-scale-in.jpg)
+![ComputeGroup scale-in flow](../../../../../../_assets/b5898bfc771a23d0f381dcbb.webp)
 
 执行缩容前，建议先确认当前数据分布和业务流量。
 

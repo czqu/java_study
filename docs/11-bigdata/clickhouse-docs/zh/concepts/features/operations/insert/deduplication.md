@@ -18,7 +18,7 @@ ClickHouse 在数据插入方面是为高速度而设计的。存储文件是不
 <div class="transparent-table">
   |                                                                                                           |                                                                                                                                                     |
   | --------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-  | <span className="ch-image-sm"><Frame>![去重标志](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/developer/de_duplication.webp)</Frame></span> | ClickHouse 提供关于去重及许多其他主题的免费培训。[Deleting and Updating Data 培训模块](https://learn.clickhouse.com/real-time-analytics-with-clickhouse/550461)是一个很好的入门起点。 |
+  | <span className="ch-image-sm"><Frame>![去重标志](../../../../../../../_assets/6a7394c39326686cd24cb941.webp)</Frame></span> | ClickHouse 提供关于去重及许多其他主题的免费培训。[Deleting and Updating Data 培训模块](https://learn.clickhouse.com/real-time-analytics-with-clickhouse/550461)是一个很好的入门起点。 |
 </div>
 
 <div id="options-for-deduplication">

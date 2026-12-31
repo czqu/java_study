@@ -52,28 +52,28 @@ Now given a string representing n, you should return the smallest good base of n
 - 这一题等价于求最小的正整数 k，满足存在一个正整数 m 使得
 
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_483_1.png'>
+<img src='../../../../_assets/5763c068f7301294d2b3a7bd.gif'>
 </p>
 
 
 - 这一题需要确定 k 和 m 两个数的值。m 和 k 是有关系的，确定了一个值，另外一个值也确定了。由
 
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_483_2.png'>
+<img src='../../../../_assets/13002eea71c4ce41ff0e9e2b.gif'>
 </p>
 
 
 可得：
 
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_483_3.png'>
+<img src='../../../../_assets/879ecef1703a280e375f748b.gif'>
 </p>
 
 
 根据题意，可以知道 k ≥2，m ≥1 ，所以有:
 
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_483_4.png'>
+<img src='../../../../_assets/ab7239cfa4f3b767bcae4494.gif'>
 </p>
 
 
@@ -82,14 +82,14 @@ Now given a string representing n, you should return the smallest good base of n
 可以用二分搜索来逼近找到最小的 k。先找到 k 的取值范围。由 
 
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_483_5.png'>
+<img src='../../../../_assets/13002eea71c4ce41ff0e9e2b.gif'>
 </p>
 
 
 可得，
 
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_483_6.png'>
+<img src='../../../../_assets/917c084f3a32f6dfd09516a7.gif'>
 </p>
 
 所以 k 的取值范围是 [2, n*(1/m) ]。再利用二分搜索逼近找到最小的 k 即为答案。

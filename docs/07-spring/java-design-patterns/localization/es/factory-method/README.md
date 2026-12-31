@@ -87,7 +87,7 @@ The elf blacksmith manufactured an elven axe
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/factory-method/etc/factory-method.urm.png "Factory Method pattern diagrama de clases")
+![alt text](../../../../../_assets/50c19de5ec2e82ef63ea59b1.webp "Factory Method pattern diagrama de clases")
 
 ## Aplicabilidad
 

@@ -22,7 +22,7 @@ Gradle uses two main directories to perform and manage its work and stores sever
 - <<#dir:project_root>>
 - <<#dir:caches>>
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/author-gradle-2.png[]
+image::../../../../../_assets/c1204316099c05b68ceeb707.webp[]
 
 [[dir:gradle_user_home]]
 == 1. Gradle User Home directory

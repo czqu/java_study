@@ -18,7 +18,7 @@ keywords: [Nexus Agent Pro, 会话记忆, 用户偏好, 连续对话, 回答质�
 
 这篇就带小伙伴看看 Pro 版在这两方面做了什么：**用会话记忆承接长期交流，用质量评测检查真实回答。**
 
-![一次对话背后](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/%E4%B8%80%E6%AC%A1%E5%AF%B9%E8%AF%9D%E8%83%8C%E5%90%8E.png)
+![一次对话背后](../../../../../_assets/8165de36e345f3de1a768395.webp)
 
 ## 会话记忆：减少反复交代背景
 
@@ -41,7 +41,7 @@ Nexus Agent Pro 会保留同一会话中的近期对话，并把较早的讨论�
 
 项目还提供摘要查看和重新整理的能力。需要检查系统保留了哪些重点时，有具体内容可以核对。
 
-![会话记忆流程图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/%E4%BC%9A%E8%AF%9D%E8%AE%B0%E5%BF%86%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+![会话记忆流程图](../../../../../_assets/8b942dd6c9ab8586057e5c95.webp)
 
 ### 记下的是对话重点，不只是聊天的大概意思
 
@@ -93,7 +93,7 @@ Nexus Agent Pro 配套提供了独立的评测工程，可以保存真实问答�
 
 **小伙伴不仅能学习怎样让系统回答，还能学习怎样判断它回答得怎么样。**
 
-![会话记忆流程图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/%E5%9B%9E%E7%AD%94%E8%AF%84%E6%B5%8B%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+![会话记忆流程图](../../../../../_assets/ed79bff88d571d79a098bf78.webp)
 
 ### 先留下这一次回答真正用过的材料
 
@@ -121,7 +121,7 @@ Nexus Agent Pro 配套提供了独立的评测工程，可以保存真实问答�
 
 把这些结果分开看，比只报一个总分更容易定位问题。出处正确，仍然可能答非所问；回答看起来合理，也需要核对它究竟用了什么依据。
 
-![ragas评分结果](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/ragas%E8%AF%84%E5%88%86%E7%BB%93%E6%9E%9C.png)
+![ragas评分结果](../../../../../_assets/af3df82927404a6457f05093.webp)
 
 ### 自动评分以后，还能逐条人工复核
 
@@ -133,7 +133,7 @@ Nexus Agent Pro 配套提供了独立的评测工程，可以保存真实问答�
 
 对学习项目的小伙伴来说，这一步很有价值：读报告时可以往下看到具体问题和依据，理解分数从哪里来，而不只是接受一个“效果很好”的结论。
 
-![人工复核表格](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/%E4%BA%BA%E5%B7%A5%E5%A4%8D%E6%A0%B8%E8%A1%A8%E6%A0%BC.png)
+![人工复核表格](../../../../../_assets/96d0b8c1a7292c2c48cedc1a.webp)
 
 ## 用同一批问题，比较改动前后的表现
 
@@ -154,7 +154,7 @@ Nexus Agent Pro 配套提供了独立的评测工程，可以保存真实问答�
 
 一次评分只能说明相应资料、模型和设置下的表现。项目提供的是可复核、可重复使用的评测方法，便于持续积累结果，而不是用几个演示问题承诺所有场景都能答对。
 
-![ragas人工校准结果](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/ragas%E4%BA%BA%E5%B7%A5%E6%A0%A1%E5%87%86%E7%BB%93%E6%9E%9C.png)
+![ragas人工校准结果](../../../../../_assets/51d89d163416a4ef53e3ce39.webp)
 
 ## 这两部分能给项目经历增加什么
 

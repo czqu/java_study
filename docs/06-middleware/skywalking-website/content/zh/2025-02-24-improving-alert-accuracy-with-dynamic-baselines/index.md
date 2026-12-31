@@ -27,7 +27,7 @@ https://skywalking.apache.org/docs/main/next/en/setup/ai-pipeline/metrics-baseli
 
 ### 系统架构
 
-![架构](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2025-02-24-improving-alert-accuracy-with-dynamic-baselines/architecture.png)
+![架构](../../../../../_assets/e7d689ce370f117a13dd1892.webp)
 
 如上图所示，该系统包含两个主要部分：
 
@@ -185,7 +185,7 @@ baseline(service_resp_time, lower)
 
 最后，你可以在组件中看到预测值的可视化展示。
 
-![组件](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2025-02-24-improving-alert-accuracy-with-dynamic-baselines/predicted_widget.png)
+![组件](../../../../../_assets/306daa37b8848040c3917bbb.webp)
 
 由于默认的数据采集粒度为小时级，并且该指标存在较大的波动，因此预测值基于小时级平均数据而非分钟级数据进行计算。此方法能够平滑波动，提供更稳定的监控基线。
 

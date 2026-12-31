@@ -1,6 +1,6 @@
 [Sentinel Website](https://sentinelguard.io/)（[Sentinel 官网网站](https://sentinelguard.io/zh-cn/)）
 
-<img src="https://user-images.githubusercontent.com/9434884/43697219-3cb4ef3a-9975-11e8-9a9c-73f4f537442d.png" alt="Sentinel Logo" height="40%" width="40%">
+<img src="../../../_assets/72dc12deca7ea2e502f8e0c1.webp" alt="Sentinel Logo" height="40%" width="40%">
 
 # Sentinel: The Flow Sentinel of Your Services
 
@@ -38,7 +38,7 @@ The way Sentinel protects resources is defined by rules, such as flow control, c
 
 Sentinel provides the ability to handle random incoming requests according to the appropriate shape as needed, as illustrated below:
 
-![Flow Shaping Overview](https://user-images.githubusercontent.com/9434884/49591358-35ab2d00-f9a9-11e8-9305-7c42337d87ae.png)
+![Flow Shaping Overview](../../../_assets/5fa3e45f5b4983cc8cf646bd.webp)
 
 ## Principles of Flow Control
 
@@ -76,11 +76,11 @@ Sentinel can be used to protect your server in case the system load or CPU usage
 
 # How Sentinel works
 
-![image](https://user-images.githubusercontent.com/9434884/69955207-1e5d3c00-1538-11ea-9ab2-297efff32809.png)
+![image](../../../_assets/967dabccfd2036b230a4643a.webp)
 
 # Ecosystem Landscape
 
-![sentinel-opensource-eco-landscape-en](https://user-images.githubusercontent.com/9434884/78636450-ef3a4b00-78da-11ea-89ce-c7a2b58c2deb.png)
+![sentinel-opensource-eco-landscape-en](../../../_assets/b268f3ad8ce0271fbfd94836.webp)
 
 # Index
 

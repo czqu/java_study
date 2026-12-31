@@ -26,7 +26,7 @@
 
 当消费者需要订阅事件时，可以通过事件规则配置过滤和转换信息，将事件推送到指定的目标端。所以，事件规则包含三部分：事件过滤+事件转换+事件目标。
 
-![img_1.png](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/07eventbridge/EventRule.png)
+![img_1.png](../../../../_assets/957f063ad7e599fc479c3aa2.webp)
 
 ## FilterPattern
 通过事件过滤模式，我们可以对事件总线上的事件进行过滤，只将目标端需要的事件推送过去，以减少不必要的开通，同时减轻消费者

@@ -8,7 +8,7 @@
 
 [[img-distrib-mget]]
 .使用 `mget` 取回多个文档
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0405.png[“使用 `mget` 取回多个文档”]
+image::../../../_assets/ad0c103625f98f51b8dd15cb.webp[“使用 `mget` 取回多个文档”]
 
 以下是使用单个 `mget` 请求取回多个文档所需的步骤顺序：
 
@@ -22,7 +22,7 @@ bulk API， 如 <<img-distrib-bulk>> 所示， 允许在单个批量请求中执
 
 [[img-distrib-bulk]]
 .使用 `bulk` 修改多个文档
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0406.png[“使用 `bulk` 修改多个文档”]
+image::../../../_assets/6ef04f97c17a7789b42678a2.webp[“使用 `bulk` 修改多个文档”]
 
 `bulk` API((("bulk API", "multiple document changes with")))((("documents", "multiple changes with bulk"))) 按如下步骤顺序执行：
 

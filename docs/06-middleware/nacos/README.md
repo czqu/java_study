@@ -1,13 +1,13 @@
 
-<img src="https://raw.githubusercontent.com/alibaba/nacos/50ec0a595f4a829b7994e1d789e9800caad4246e/doc/Nacos_Logo.png" width="50%" syt height="50%" />
+<img src="../../_assets/45161f539ad7731084f74a55.webp" width="50%" syt height="50%" />
 
 # Nacos: Dynamic  *Na*ming and *Co*nfiguration *S*ervice
 
-[![Gitter](https://badges.gitter.im/alibaba/nacos.svg)](https://gitter.im/alibaba/nacos?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)   [![License](https://img.shields.io/badge/license-Apache%202-4EB1BA.svg)](https://www.apache.org/licenses/LICENSE-2.0.html)
-[![CI](https://github.com/alibaba/nacos/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/alibaba/nacos/actions/workflows/ci.yml)
+[![Gitter](../../_assets/8a295569baf1682ef6e140cf.svg)](https://gitter.im/alibaba/nacos?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)   [![License](https://img.shields.io/badge/license-Apache%202-4EB1BA.svg)](https://www.apache.org/licenses/LICENSE-2.0.html)
+[![CI](../../_assets/8c24cb3b790b469b4d6eafad.svg)](https://github.com/alibaba/nacos/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/alibaba/nacos/branch/develop/graph/badge.svg)](https://app.codecov.io/gh/alibaba/nacos/tree/develop)
 [![](https://img.shields.io/badge/Nacos-Check%20Your%20Contribution-orange)](https://opensource.alibaba.com/contribution_leaderboard/details?projectValue=nacos)
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/alibaba/nacos)
+[![Ask DeepWiki](../../_assets/b05b874976fb5adc1d366417.svg)](https://deepwiki.com/alibaba/nacos)
 
 -------
 
@@ -128,21 +128,21 @@ Contributors are welcomed to join Nacos project. Please check [CONTRIBUTING](./C
 
 ### DingDing Group QR Code
 
-![](https://cdn.nlark.com/yuque/0/2025/png/1577777/1750054497446-f834cba6-fa83-4421-b202-a0dc1d5cc28b.png)
+![](../../_assets/05055f30609538c004cf70dc.webp)
 
 ### DingDing MCP Group QR Code
 
-![](https://cdn.nlark.com/yuque/0/2025/png/1577777/1750054500395-e271cbe4-2dd8-4723-8cd0-bd8a731b812a.png)
+![](../../_assets/54d6ba24d7379306d399ea68.webp)
 
 ### WeChat Group QR Code
 
-![](https://cdn.nlark.com/yuque/0/2025/png/1577777/1750054421702-a7d1421a-ab8e-42da-bc59-01b5d287b290.png)
+![](../../_assets/585c416328fffb577b856333.webp)
 
 ## Enterprise Service
 If you need Nacos enterprise service support, or purchase cloud product services, you can join the discussion by scanning the following DingTalk group. It can also be directly activated and used through the microservice engine (MSE) provided by Alibaba Cloud.
 https://cn.aliyun.com/product/aliware/mse?spm=nacos-website.topbar.0.0.0
 
-<img src="https://img.alicdn.com/imgextra/i3/O1CN01RTfN7q1KUzX4TcH08_!!6000000001168-2-tps-864-814.png" width="500">
+<img src="../../_assets/8dcc1fe3fe9591095ece91b2.png" width="500">
 
 
 ## Download
@@ -156,99 +156,99 @@ These are only part of the companies using Nacos, for reference only. If you are
 
 <table>
   <tr>
-    <td><img src="https://data.alibabagroup.com/ecms-files/886024452/296d05a1-c52a-4f5e-abf2-0d49d4c0d6b3.png"  alt="Alibaba Group" width="180" height="120"></td>
-    <td><img src="https://a.msstatic.com/huya/main/img/logo.png"  alt="虎牙直播" width="180" height="120"></td>
-    <td><img src="https://v.icbc.com.cn/userfiles/Resources/ICBC/shouye/images/2017/logo.png"  alt="ICBC" width="180" height="120"></td>
-    <td><img src="https://pic2.iqiyipic.com/lequ/20220422/e7fe69c75e2541f2a931c9e538e2ab9d.jpg"  alt="爱奇艺" width="180" height="120"></td>
+    <td><img src="../../_assets/112515c766d85229db0f5f09.png"  alt="Alibaba Group" width="180" height="120"></td>
+    <td><img src="../../_assets/d10363e3231737035d49f8a7.png"  alt="虎牙直播" width="180" height="120"></td>
+    <td><img src="../../_assets/24be2a6d6747c9b8ee2d602d.png"  alt="ICBC" width="180" height="120"></td>
+    <td><img src="../../_assets/0271d07c60a3a3b3301af4a2.webp"  alt="爱奇艺" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1pwi9EwHqK1RjSZJnXXbNLpXa-479-59.png"  alt="平安科技" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1MZWSEzDpK1RjSZFrXXa78VXa-269-69.png"  alt="华夏信财" width="180" height="120"></td>
+    <td><img src="../../_assets/94d45ba7435705b32a0e7bca.png"  alt="平安科技" width="180" height="120"></td>
+    <td><img src="../../_assets/d0e273908cac028e1f705ff1.png"  alt="华夏信财" width="180" height="120"></td>
     <td><img src="https://www.urwork.cn/public/images/ui/logo.png"  alt="优客工场" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1ebu.EAvoK1RjSZFwXXciCFXa-224-80.png"  alt="贝壳找房" width="180" height="120"></td>
+    <td><img src="../../_assets/5888e5ec11d913ee53c9a934.png"  alt="贝壳找房" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1lxu7EBLoK1RjSZFuXXXn0XXa-409-74.png"  alt="瑞安农村商业银行" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1L16eEzTpK1RjSZKPXXa3UpXa-302-50.png"  alt="司法大数据" width="180" height="120"></td>
+    <td><img src="../../_assets/3b0f1f70347fa214ba4a6946.png"  alt="瑞安农村商业银行" width="180" height="120"></td>
+    <td><img src="../../_assets/4e0c9ba7d63b007a9de213d2.png"  alt="司法大数据" width="180" height="120"></td>
     <td><img src="https://www.souyidai.com/www-style/images/logo.gif"  alt="搜易贷" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1OigyDyLaK1RjSZFxXXamPFXa-168-70.png"  alt="平行云" width="180" height="120"></td>
+    <td><img src="../../_assets/8ac40be5bc9da63415064336.png"  alt="平行云" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1gJ4vIhTpK1RjSZR0XXbEwXXa-462-60.jpg"  alt="甘肃紫光" width="180" height="120"></td>
+    <td><img src="../../_assets/55d0d658b62782ed96a85abf.webp"  alt="甘肃紫光" width="180" height="120"></td>
     <td><img src="http://www.seaskylight.com/cn/uploadfiles/image/logo.png"  alt="海云天" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1DZWSEzDpK1RjSZFrXXa78VXa-240-62.png"  alt="Acmedcare+" width="180" height="120"></td>
+    <td><img src="../../_assets/db340e4ce043dcf3cb3dac1e.png"  alt="Acmedcare+" width="180" height="120"></td>
     <td><img src="https://14605854.s21i.faiusr.com/4/ABUIABAEGAAg4OvkzwUo8b-qlwUwxQ449gM!300x300.png"  alt="北京天合互联信息有限公司" width="180" height="120"></td>
   </tr>
   <tr>
     <td><img src="http://www.mwclg.com/static-resource/front/images/home/img_logo_nav.png"  alt="上海密尔克卫化工" width="180" height="120"></td>
     <td><img src="https://www.synwe.com/logo-full.png"  alt="大连新唯" width="180" height="120"></td>
-    <td><img src="https://user-images.githubusercontent.com/10215557/51593180-7563af00-1f2c-11e9-95b1-ec2c645d6a0b.png"  alt="立思辰" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1zWW2EpYqK1RjSZLeXXbXppXa-262-81.png"  alt="东家" width="180" height="120"></td>
+    <td><img src="../../_assets/2a84b297fa24373c54cfefd6.png"  alt="立思辰" width="180" height="120"></td>
+    <td><img src="../../_assets/dbd9ec073606225e0695a5d8.png"  alt="东家" width="180" height="120"></td>
   </tr>
   <tr>
     <td><img src="http://www.sh-guiyao.com/images/logo.jpg"  alt="上海克垚" width="180" height="120"></td>
     <td><img src="http://www.lckjep.com:80//theme/img/logoTop.png"  alt="联采科技" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1G216EsbpK1RjSZFyXXX_qFXa-325-53.jpg"  alt="南京28研究所" width="180" height="120"></td>
-    <td><img src="https://p1.ifengimg.com/auto/image/2017/0922/auto_logo.png"  alt="凤凰网-汽车" width="180" height="120"></td>
+    <td><img src="../../_assets/158120898fb377333383b371.webp"  alt="南京28研究所" width="180" height="120"></td>
+    <td><img src="../../_assets/2b909a5f0c04969fab1859fc.webp"  alt="凤凰网-汽车" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="http://www.sinochemitech.com/zhxx/lib/images/-logo.png"  alt="中化信息" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1DXerNgDqK1RjSZSyXXaxEVXa-333-103.png"  alt="一点车" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1VfOANgHqK1RjSZFPXXcwapXa-313-40.png"  alt="明传无线" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1lvCyNhTpK1RjSZFMXXbG_VXa-130-60.png"  alt="妙优车" width="180" height="120"></td>
+    <td><img src="../../_assets/521a24a2cf317963f70c4c7a.webp"  alt="中化信息" width="180" height="120"></td>
+    <td><img src="../../_assets/b075e10c05d28f8971dc63f1.png"  alt="一点车" width="180" height="120"></td>
+    <td><img src="../../_assets/c5cbbaa2ff3b6c62c1d5439e.png"  alt="明传无线" width="180" height="120"></td>
+    <td><img src="../../_assets/aae99b45a22dcf41932c8796.png"  alt="妙优车" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1kY9qNgTqK1RjSZPhXXXfOFXa-120-50.png"  alt="蜂巢" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1G.GBNbrpK1RjSZTEXXcWAVXa-234-65.png"  alt="华存数据" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1qsurNgDqK1RjSZSyXXaxEVXa-300-90.png"  alt="数云" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB13aywNhTpK1RjSZR0XXbEwXXa-98-38.png"  alt="广通软件" width="180" height="120"></td>
+    <td><img src="../../_assets/70951bb7f4c56332d634584f.png"  alt="蜂巢" width="180" height="120"></td>
+    <td><img src="../../_assets/d76791d075d1f13252dbe354.png"  alt="华存数据" width="180" height="120"></td>
+    <td><img src="../../_assets/4e0c9b4b44cbdb9792f5c968.png"  alt="数云" width="180" height="120"></td>
+    <td><img src="../../_assets/a882827444a272cd790ca4a3.webp"  alt="广通软件" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1xqmBNjTpK1RjSZKPXXa3UpXa-162-70.png"  alt="菜菜" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB18DmINcfpK1RjSZFOXXa6nFXa-200-200.png"  alt="科蓝公司" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB15uqANXzqK1RjSZFoXXbfcXXa-188-86.png"  alt="浩鲸" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1mvmyNkvoK1RjSZPfXXXPKFXa-238-46.png"  alt="未名天日语" width="180" height="120"></td>
+    <td><img src="../../_assets/5d7bc386d1d3ce453d8c0fa9.png"  alt="菜菜" width="180" height="120"></td>
+    <td><img src="../../_assets/7abf41caa65e37afded956c5.png"  alt="科蓝公司" width="180" height="120"></td>
+    <td><img src="../../_assets/473c98a660f0f8eff249b2fb.png"  alt="浩鲸" width="180" height="120"></td>
+    <td><img src="../../_assets/7a16c74dfe25401a3199a316.png"  alt="未名天日语" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1PSWsNmrqK1RjSZK9XXXyypXa-195-130.jpg"  alt="金联创" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1k1qzNbvpK1RjSZFqXXcXUVXa-160-69.png"  alt="同窗链" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1HdyvNmzqK1RjSZFLXXcn2XXa-143-143.jpg"  alt="顺能" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1UdaGNgHqK1RjSZJnXXbNLpXa-277-62.png"  alt="百世快递" width="180" height="120"></td>
+    <td><img src="../../_assets/584f8180a1769f3cac5e0037.webp"  alt="金联创" width="180" height="120"></td>
+    <td><img src="../../_assets/427c630c51f1b294184d8a0e.png"  alt="同窗链" width="180" height="120"></td>
+    <td><img src="../../_assets/abd793a091e3334c0d139053.webp"  alt="顺能" width="180" height="120"></td>
+    <td><img src="../../_assets/3153b5e17e109a0478b62691.png"  alt="百世快递" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB17OqENbrpK1RjSZTEXXcWAVXa-240-113.jpg"  alt="汽车之家" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1q71ANkvoK1RjSZPfXXXPKFXa-257-104.png"  alt="鲸打卡" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1UzuyNhTpK1RjSZR0XXbEwXXa-201-86.jpg"  alt="时代光华" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB19RCANgHqK1RjSZFPXXcwapXa-180-180.jpg"  alt="康美" width="180" height="120"></td>
+    <td><img src="../../_assets/6b5e6deb24cfcc662b18b138.webp"  alt="汽车之家" width="180" height="120"></td>
+    <td><img src="../../_assets/e4d26b40b79b468503bf80a4.webp"  alt="鲸打卡" width="180" height="120"></td>
+    <td><img src="../../_assets/168dd08704f423ad299dadab.webp"  alt="时代光华" width="180" height="120"></td>
+    <td><img src="../../_assets/5c3dc743bba3aa8e6dcb799d.webp"  alt="康美" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1iCGyNb2pK1RjSZFsXXaNlXXa-143-143.jpg"  alt="环球易购" width="180" height="120"></td>
-    <td><img src="https://avatars0.githubusercontent.com/u/16344119?s=200&v=4"  alt="Nepxion" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1aUe5EpzqK1RjSZSgXXcpAVXa-248-124.png"  alt="chigua" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1H9O5EAvoK1RjSZFNXXcxMVXa-221-221.jpg"  alt="宅无限" width="180" height="120"></td>
+    <td><img src="../../_assets/1767fe24b63455183bc92b66.webp"  alt="环球易购" width="180" height="120"></td>
+    <td><img src="../../_assets/a7f56408d88da702d2ebde9c.webp"  alt="Nepxion" width="180" height="120"></td>
+    <td><img src="../../_assets/6485e2805d40cbf2ae4247ca.png"  alt="chigua" width="180" height="120"></td>
+    <td><img src="../../_assets/79caa153baa90186829e7fcb.webp"  alt="宅无限" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://img.alicdn.com/tfs/TB1rNq4EwHqK1RjSZFgXXa7JXXa-200-200.jpg"  alt="天阙" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1CRAxDxYaK1RjSZFnXXa80pXa-190-190.jpg"  alt="联合永道" width="180" height="120"></td>
-    <td><img src="https://img.alicdn.com/tfs/TB1.q14ErrpK1RjSZTEXXcWAVXa-219-219.jpg"  alt="明源云" width="180" height="120"></td>
+    <td><img src="../../_assets/f4d4f083c8b5d8389d97ed7a.webp"  alt="天阙" width="180" height="120"></td>
+    <td><img src="../../_assets/95f8736fde1c56c709056c40.webp"  alt="联合永道" width="180" height="120"></td>
+    <td><img src="../../_assets/a6341321299d4203f761c537.webp"  alt="明源云" width="180" height="120"></td>
     <td><img src="https://www.daocloud.io/static/Logo-Light.png"  alt="DaoCloud" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://www.meicai.cn/img/logo.9210b6eb.jpg"  alt="美菜" width="180" height="120"></td>
-    <td><img src="https://img5.tianyancha.com/logo/lll/3aad34039972b57e70874df8c919ae8b.png@!f_200x200"  alt="松格科技" width="180" height="120"></td>
-    <td><img src="https://www.jsic-tech.com/Public/uploads/20191206/5de9b9baac696.jpg"  alt="集萃智能" width="180" height="120"></td>
-    <td><img src="https://www.wuuxiang.com/theme/images/common/logo1.png"  alt="吾享" width="180" height="120"></td>
+    <td><img src="../../_assets/a15864749f71e25f2a62fed3.webp"  alt="美菜" width="180" height="120"></td>
+    <td><img src="../../_assets/e993a63cdbc7b5823fd490eb.gif"  alt="松格科技" width="180" height="120"></td>
+    <td><img src="../../_assets/153fd040ef32823905c2f781.webp"  alt="集萃智能" width="180" height="120"></td>
+    <td><img src="../../_assets/37260041f99350baedd45b87.webp"  alt="吾享" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="http://www.tpson.cn/static/upload/image/20230111/1673427385140440.png"  alt="拓深科技" width="180" height="120"></td>
+    <td><img src="../../_assets/da6aeeb71d11897658c1d697.webp"  alt="拓深科技" width="180" height="120"></td>
     <td><img src="https://www.sunline.cn/u_file/fileUpload/2021-06/25/2021062586431.png"  alt="长亮科技" width="180" height="120"></td>
     <td><img src="http://pmt2f499f.pic44.websiteonline.cn/upload/wv0c.png"  alt="深圳易停车库" width="180" height="120"></td>
     <td><img src="http://www.dragonwake.cn/static/css/default/img/logo.png"  alt="武汉日创科技" width="180" height="120"></td>
   </tr>
   <tr>
-    <td><img src="https://i4im-web.oss-cn-shanghai.aliyuncs.com/images/logo.png"  alt="易管智能" width="180" height="120"></td>
+    <td><img src="../../_assets/8706cee76910ccb58cca91ef.png"  alt="易管智能" width="180" height="120"></td>
     <td><img src="https://www.yunzhangfang.com/assets/img/logo.4096cf52.png"  alt="云帐房" width="180" height="120"></td>
-    <td><img src="https://www.sinocare.com/sannuo/templates/web/img/bocweb-logo.svg"  alt="三诺生物" width="180" height="120"></td>
+    <td><img src="../../_assets/59301bf9783fb18965ab481c.svg"  alt="三诺生物" width="180" height="120"></td>
     <td></td>
   </tr>
   <tr>

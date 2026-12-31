@@ -48,7 +48,7 @@ XA 事务采用的是 X/OPEN 组织所定义的 [DTP 模型](http://pubs.opengro
 与传统的本地事务相比，XA 事务增加了准备阶段，数据库除了被动接受提交指令外，还可以反向通知调用方事务是否可以被提交。
 `TM` 可以收集所有分支事务的准备结果，并于最后进行原子提交，以保证事务的强一致性。
 
-![两阶段提交模型](https://shardingsphere.apache.org/document/current/img/transaction/overview.png)
+![两阶段提交模型](../../../../../../../_assets/194b548b989a2fdeda9b7906.webp)
 
 XA 事务建立在 ShardingSphere 代理的数据库 xa start/end/prepare/commit/rollback/recover 的接口上。
 

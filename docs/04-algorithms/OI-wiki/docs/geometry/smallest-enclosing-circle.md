@@ -20,7 +20,7 @@ author: Ir1d, Catreap, TianyiQ, Tiphereth-A, Enter-tainer, Henry-ZHR, HeRaNO, ia
     
     因此，以 $M$ 为圆心可以构造一个半径更小的覆盖圆，产生矛盾．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/smallest-enclosing-circle3.svg)
+    ![](../../../../_assets/0fa9cd7eb456e90c5e75d1d6.svg)
 
 ## 过程
 
@@ -48,7 +48,7 @@ author: Ir1d, Catreap, TianyiQ, Tiphereth-A, Enter-tainer, Henry-ZHR, HeRaNO, ia
     
     所以旧点集中的点仍能被圆 $(O_t,r_t)$ 覆盖，且原先同时固定在圆 $(O_0,r_0)$ 圆周与圆 $(O_1,r_1)$ 圆周上的点仍在圆 $(O_t,r_t)$ 的圆周上．由于 $P$ 在圆 $(O_t,r_t)$ 内，所以圆 $(O_t,r_t)$ 是合法的覆盖圆，但是我们有 $r_t<r_1$，与新圆最优矛盾．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/smallest-enclosing-circle4.svg)
+    ![](../../../../_assets/7a51ea9290fc2790654d09c5.svg)
 
 上述结论也适用于已经固定了一点或两点在圆周上时加入新点的情况．
 
@@ -68,7 +68,7 @@ author: Ir1d, Catreap, TianyiQ, Tiphereth-A, Enter-tainer, Henry-ZHR, HeRaNO, ia
     -   若 $P_j$ 位于 $P_i,P_k$ 之间，则第二层循环枚举到 $P_j$ 时，当前最小圆经过 $P_i$，且覆盖 $S_{j-1}$ 中的 $P_k$，因此也覆盖线段 $P_iP_k$ 上的 $P_j$．这与 $P_j$ 触发第三层循环矛盾．
     -   若 $P_i$ 位于 $P_j,P_k$ 之间，则第一层循环枚举到 $P_i$ 时，当前最小圆覆盖 $S_{i-1}$ 中的 $P_j,P_k$，因此也覆盖线段 $P_jP_k$ 上的 $P_i$．这与 $P_i$ 触发第二层循环矛盾．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/smallest-enclosing-circle5.svg)
+    ![](../../../../_assets/26f5693437364db65344668d.svg)
 
 ### 计算外接圆
 
@@ -106,13 +106,13 @@ $$
 
 设点 $P_1=(-2,0)$、$P_2=(2,0)$、$P_3=(0,1)$、$P_4=(0,3)$．记 $C_i$ 为处理完前 $i$ 个点后的最小覆盖圆，下图展示外层循环的结果．蓝色实线表示当前圆，灰色虚线表示更新前的圆，橙色实心点表示本轮加入的点，灰色空心点表示尚未加入的点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/smallest-enclosing-circle1.svg)
+![](../../../../_assets/32556a13e9cd4357c712a029.svg)
 
 初始时半径为 $0$．加入 $P_2$ 后，当前覆盖圆以 $P_1P_2$ 为直径．$P_3$ 在圆内，所以加入它时圆不变．$P_4$ 位于圆外，必须重新计算．重算完成后，圆心为 $(0,5/6)$、半径为 $13/6$，$P_1,P_2,P_4$ 在圆周上，$P_3$ 在圆内．
 
 下面展开 $i=4$ 时的重算过程．橙色点表示当前检查的点，紫色外圈标记本层循环固定的圆周点，其集合记为 $R$．蓝色实线与灰色虚线分别表示当前圆与上一步的圆．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/smallest-enclosing-circle2.svg)
+![](../../../../_assets/d74756bccc7c72bfdcc3dd3c.svg)
 
 1.  $P_4$ 在旧圆 $C_3$ 外，进入第二层循环．
 2.  固定 $P_4$，先取以 $P_4P_1$ 为直径的圆．检查到 $j=2$ 时，发现 $P_2$ 在这个圆外，进入第三层循环．
@@ -138,7 +138,7 @@ $$
     
     下图中，蓝色区域 $H$ 表示所有可行圆心，橙色点 $\vec{u}_*$ 是其中离原点最近的点．去掉灰色边界对应的约束，都不会改变最优圆心．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/smallest-enclosing-circle6.svg)
+    ![](../../../../_assets/586fd548e16f2c469fc05bfd.svg)
 
 因此，删除后会改变最优圆的点一定属于任意一组这样的确定点．不固定圆周点时，这种点至多有三个；固定一个圆周点时，这种点至多有两个．
 

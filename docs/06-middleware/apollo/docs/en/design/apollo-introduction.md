@@ -108,11 +108,11 @@ The following is the basic model of Apollo:
 2. The configuration center notifies the Apollo client that there is a configuration update
 3. The Apollo client pulls the latest configuration from the configuration center, updates the local configuration and notifies the application
 
-![basic-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/basic-architecture.png)
+![basic-architecture](../../../../../_assets/4aa4bc647f229fea01e07429.webp)
 
 ## 3.2 Interface overview
 
-![apollo-home-screenshot](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-home-screenshot.jpg)
+![apollo-home-screenshot](../../../../../_assets/90d51e91c030ac9ba9bfc286.webp)
 
 The picture above is the configuration home page of a project in the Apollo Configuration Center
 
@@ -124,21 +124,21 @@ The picture above is the configuration home page of a project in the Apollo Conf
 
 Users can easily add/modify configuration items through the configuration center interface. For more usage instructions, please refer to [Application Access Guide](en/portal/apollo-user-guide)
 
-![edit-item-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/edit-item-entry.png)
+![edit-item-entry](../../../../../_assets/7dfb65b0a2ecc789ce298b86.webp)
 
 Enter configuration information:
 
-![edit-item](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/edit-item.png)
+![edit-item](../../../../../_assets/782050a592bbca7d0a7198dd.webp)
 
 ## 3.4 Release configuration
 
 Publish the configuration through the configuration center:
 
-![publish-items](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/publish-items-entry.png)
+![publish-items](../../../../../_assets/991fbd9b90b173a0af3cf62f.webp)
 
 Fill in the release information:
 
-![publish-items](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/publish-items.png)
+![publish-items](../../../../../_assets/a86ab08adb4251153b0ee447.webp)
 
 ## 3.5 Client get configuration (Java API sample)
 
@@ -230,19 +230,19 @@ For example, if we have applications deployed in both data center A and data cen
 
 Only the project administrator has access to the new Cluster. The administrator can see the "Add Cluster" button on the left side of the page.
 
-![create-cluster](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-cluster.png)
+![create-cluster](../../../../../_assets/1693f57593d719d171454136.webp)
 
 When you click it, you will enter the Add Cluster page. Generally, you can divide the clusters by data center, such as SHAJQ, SHAOY, etc. However, custom clusters are also supported.
 
 However, custom clusters are also supported, for example, you can create a cluster for a machine in room A and a machine in room B, using one set of configurations.
 
-![create-cluster-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-cluster-detail.png)
+![create-cluster-detail](../../../../../_assets/8c710ed12539dd375bf07c3b.webp)
 
 ### 4.2.2 Adding configuration in Cluster and publishing
 
 After the cluster is successfully added, you can add configuration to the cluster. First, you need to switch to SHAJQ cluster as shown in the figure below, and then the configuration addition process is the same as [3.3 Adding/Modifying Configuration Items](#_33-add-or-modify-configuration-items), so we won't go over it here.
 
-![cluster-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/cluster-created.png)
+![cluster-created](../../../../../_assets/1bc9d6fc28b7a046d70ed29b.webp)
 
 ### 4.2.3 Specifying the Cluster to which the application instance belongs
 
@@ -263,31 +263,31 @@ If the application has public components (such as hermes-producer, cat-client, e
 
 Take hermes-producer as an example, you need to create a new namespace first, only the project administrator has permission to create namespace, the administrator can see the "Add Namespace" button on the left side of the page.
 
-![create-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace.png)
+![create-namespace](../../../../../_assets/57bde260644f04d0e1431fd4.webp)
 
 Apollo will prefix the namespace with the department the application belongs to, such as FX.
 
-![create-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace-detail.png)
+![create-namespace-detail](../../../../../_assets/9ae4b5debacc18c7935080c0.webp)
 
 ### 4.3.2 Associating to environments and clusters
 
 After the namespace is created, you need to select which environments and clusters to use it under
 
-![link-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/link-namespace-detail.png)
+![link-namespace-detail](../../../../../_assets/1914c23512e70f0394bc3518.webp)
 
 ### 4.3.3 Add configuration items to the Namespace
 
 Next, add a configuration item under this new namespace
 
-![add-item-in-new-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/add-item-in-new-namespace.png)
+![add-item-in-new-namespace](../../../../../_assets/fd750290f6348540f16def05.webp)
 
 Once added, you can see the configuration in the FX.Hermes.Producer namespace.
 
-![item-created-in-new-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/item-created-in-new-namespace.png)
+![item-created-in-new-namespace](../../../../../_assets/4b6b3b3bd46574d2cf22d57e.webp)
 
 ### 4.3.4 Publish namespace configuration
 
-![publish-items-in-new-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/publish-items-in-new-namespace.png)
+![publish-items-in-new-namespace](../../../../../_assets/5017a863267498b107257f82.webp)
 
 ### 4.3.5 Client-side fetching of Namespace configuration
 
@@ -363,7 +363,7 @@ The rules for getting the configuration for this case, in short, are as follows.
 
 The diagram is as follows.
 
-![application-config-precedence](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/application-config-precedence.png)
+![application-config-precedence](../../../../../_assets/801c61af23f7fe9bf3e18f32.webp)
 
 So if the application is deployed in datacenter A, but the user has not created a cluster in Apollo, then the configuration obtained is that of the default cluster (default).
 
@@ -385,13 +385,13 @@ Then get the configuration of `FX.Hermes.Producer` namespace under the hermes ap
 
 The diagram is as follows.
 
-![public-namespace-config-precedence](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-config-precedence.png)
+![public-namespace-config-precedence](../../../../../_assets/4acb4702969a0fb06c3d84ea.webp)
 
 In this way, the configuration management of the framework class components is achieved. The framework component provider provides the default values for the configuration, and the application can override them if it has special needs.
 
 ## 4.5 Overall design
 
-![overall-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/overall-architecture.png)
+![overall-architecture](../../../../../_assets/66f987a66806c6878c942cef.webp)
 
 The above diagram briefly describes the overall design of Apollo, which we can see from bottom to top.
 
@@ -418,7 +418,7 @@ Why do we use Eureka as a service registry instead of the traditional zk, etcd? 
 
 ## 4.6 Client Design
 
-![client-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/client-architecture.png)
+![client-architecture](../../../../../_assets/939cac1c7ade6c1eea6d729f.webp)
 
 The above diagram briefly describes how the Apollo client is implemented.
 

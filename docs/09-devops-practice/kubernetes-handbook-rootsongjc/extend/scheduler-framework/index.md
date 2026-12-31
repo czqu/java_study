@@ -21,7 +21,7 @@ description: 深入理解并实践 Kubernetes Scheduler Framework 插件开发�
 
 插件开发通常遵循以下步骤，流程如下图所示：
 
-![Scheduler 插件开发流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/scheduler-framework/plugin-development-process.svg)
+![Scheduler 插件开发流程](../../../../_assets/ddff33528cba2bb072e5caf5.svg)
 
 每一步都对应具体的开发和集成环节。
 
@@ -243,7 +243,7 @@ plugins:
 
 下图展示了 AI 原生场景下多插件协作的流程：
 
-![AI 原生调度插件组合流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/scheduler-framework/ai-plugin-composition-flow.svg)
+![AI 原生调度插件组合流程](../../../../_assets/677ee23f85a1660a1df73fb2.svg)
 
 这种组合方式常用于 AI 平台如 KubeRay、Volcano、Kueue 的多作业同步调度，实现任务对齐、GPU 优先级等智能逻辑。
 

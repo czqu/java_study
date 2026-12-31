@@ -11,7 +11,7 @@ tags:
   - "Monitoring"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0095-cloud-monitoring-cheat-sheet.png)
+![](../../../../_assets/c17b0fea47b51ea2363baad0.webp)
 
 A nice cheat sheet of different monitoring infrastructure in cloud services.
 

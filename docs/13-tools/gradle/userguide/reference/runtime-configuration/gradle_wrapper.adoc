@@ -21,7 +21,7 @@ The **recommended way to execute any Gradle build** is with the help of the Grad
 *The Wrapper is a script* (called `gradlew` or `gradlew.bat`) that invokes a declared version of Gradle, downloading it beforehand if necessary.
 Instead of running `gradle build` using the installed Gradle, you use the Gradle Wrapper by calling `./gradlew build`.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/wrapper-workflow.png[]
+image::../../../../../_assets/03c57facfbfe8fb744da6e53.webp[]
 
 The Gradle Wrapper isn’t distributed as a standalone download.
 It’s created using the `gradle :wrapper` task.

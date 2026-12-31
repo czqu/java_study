@@ -10,7 +10,7 @@
 
 下面，就针对这三种思路具体看看有哪些优化方法。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/优化http1.1提纲.png)
+![](../../../../_assets/8876c390305bc8ab11cd6378.webp)
 
 
 ---
@@ -32,7 +32,7 @@
 
 这样当后续发起相同的请求时，就可以先在本地磁盘上通过 key 查到对应的 value，也就是响应，如果找到了，就直接从本地读取该响应。毋庸置疑，读取本地磁盘的速度肯定比网络请求快得多，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/缓存访问.png)
+![](../../../../_assets/907854169c73997c95b1d003.webp)
 
 聪明的你可能想到了，万一缓存的响应不是最新的，而客户端并不知情，那么该怎么办呢？
 
@@ -50,7 +50,7 @@
 
 如果相同，说明客户端的缓存还是可以继续使用的，那么服务器**仅返回不含有包体的 `304 Not Modified` 响应**，告诉客户端仍然有效，这样就可以减少响应资源在网络中传输的延时，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/缓存etag.png)
+![](../../../../_assets/aa7f98062c703941f83d133c.webp)
 
 缓存真的是性能优化的一把万能钥匙，小到 CPU Cache、Page Cache、Redis Cache，大到 HTTP 协议的缓存。
 
@@ -75,20 +75,20 @@
 
 另外，服务端这一方往往不只有一台服务器，比如源服务器上一级是代理服务器，然后代理服务器才与客户端通信，这时客户端重定向就会导致客户端与代理服务器之间需要 2 次消息传递，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/客户端重定向.png)
+![](../../../../_assets/4d502af1ec01cb290bc162ab.webp)
 
 
 如果**重定向的工作交由代理服务器完成，就能减少 HTTP 请求次数了**，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/代理服务器重定向.png)
+![](../../../../_assets/056b9e092bbc8fa188b64749.webp)
 
 而且当代理服务器知晓了重定向规则后，可以进一步减少消息传递次数，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/代理服务器重定向2.png)
+![](../../../../_assets/1abae3d3dd323a2904956f18.webp)
 
 除了 `302` 重定向响应码，还有其他一些重定向的响应码，你可以从下图看到：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/重定向响应码.png)
+![](../../../../_assets/73c9e74edd36daacc76f29e0.webp)
 
 其中，`301` 和 `308` 响应码是告诉客户端可以将重定向响应缓存到本地磁盘，之后客户端就自动用 url2 替代 url1 访问服务器的资源。
 
@@ -105,7 +105,7 @@
 
 有的网页会含有很多小图片、小图标，有多少个小图片，客户端就要发起多少次请求。那么对于这些小图片，我们可以考虑使用 `CSS Image Sprites` 技术把它们合成一个大图片，这样浏览器就可以用一次请求获得一个大图片，然后再根据 CSS 数据把大图片切割成多张小图片。
 
-![图来源于：墨染枫林的 CSDN](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/css精灵.png)
+![图来源于：墨染枫林的 CSDN](../../../../_assets/35f2b00dfd5d45f16c98f4a7.webp)
 
 这种方式就是**通过将多个小图片合并成一个大图片来减少 HTTP 请求的次数，以减少 HTTP 请求的次数，从而减少网络的开销**。
 
@@ -123,7 +123,7 @@
 
 这样客户端收到 HTML 后，就可以直接解码出数据，然后直接显示图片，就不用再发起图片相关的请求，这样便减少了请求的次数。
 
-![图来源于：陈健平的 CSDN ](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/base64图片.png)
+![图来源于：陈健平的 CSDN ](../../../../_assets/e4ab96f6e9acc4da1f95de60.webp)
 
 
 
@@ -190,7 +190,7 @@ Accept: audio/*; q=0.2, audio/basic
 
 关于图片的压缩，目前压缩比较高的是 Google 推出的 **WebP 格式**，它与常见的 Png 格式图片的压缩比例对比如下图：
 
-![来源于：https://isparta.github.io/compare-webp/index.html](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http1.1优化/webp与png.png)
+![来源于：https://isparta.github.io/compare-webp/index.html](../../../../_assets/91af2f2a176b27c4024979b6.webp)
 
 可以发现，相同图片质量下，WebP 格式的图片大小都比 Png 格式的图片小，所以对于大量图片的网站，可以考虑使用 WebP 格式的图片，这将大幅度提升网络传输的性能。
 
@@ -236,5 +236,5 @@ Accept: audio/*; q=0.2, audio/basic
 
 哈喽，我是小林，就爱图解计算机基础，如果文章对你有帮助，别忘记关注哦！
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 

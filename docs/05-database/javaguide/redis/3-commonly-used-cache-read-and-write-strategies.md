@@ -35,7 +35,7 @@ head:
 
 简单画了一张图帮助大家理解写的步骤。
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/cache-aside-write.png)
+![](../../../_assets/39bd99023002e51f7302ecdc.png)
 
 **读操作：**
 
@@ -45,7 +45,7 @@ head:
 
 简单画了一张图帮助大家理解读的步骤。
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/cache-aside-read.png)
+![](../../../_assets/6fe3cddc2fec9bd9223dd9ae.png)
 
 你仅仅了解了上面这些内容的话是远远不够的，我们还要搞懂其中的原理。
 
@@ -79,7 +79,7 @@ head:
 - **结果：** DB 中是新值，Cache 中又是旧值。
 - **发生概率取决于什么？** 关键是“读 DB → 写 Cache”的时间窗口是否与写请求重叠。慢查询、线程暂停、网络延迟都可能拉长这个窗口，不能仅凭“读一般比写快”就认定概率极小。
 
-![读请求先查到 99 元，商家改价为 89 元并删除缓存后，读请求才把 99 元写回 Redis](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/interview-preparation/images/interview-experience/cache-aside-stale-refill.svg)
+![读请求先查到 99 元，商家改价为 89 元并删除缓存后，读请求才把 99 元写回 Redis](../../../_assets/9a7d0624c472ffcbf4373e3b.svg)
 
 这里的“先更新 DB”必须包含**事务提交成功**。如果在事务方法内部执行 `UPDATE` 后就删缓存，而事务要等方法返回才提交，其他请求仍可能在提交前读到旧值并回填。提交后的回调可以保证操作顺序，但进程可能在提交后、执行回调前退出，仍需考虑失败补偿。
 
@@ -129,7 +129,7 @@ head:
 
 简单画了一张图帮助大家理解写的步骤。
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/write-through.png)
+![](../../../_assets/ead7e8d9a19641b6715dba63.png)
 
 **读(Read Through)：**
 
@@ -139,7 +139,7 @@ head:
 
 简单画了一张图帮助大家理解读的步骤。
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/read-through.png)
+![](../../../_assets/328837c43d04340e9100fa0d.png)
 
 Read-Through 实际只是在 Cache-Aside 之上进行了封装。在 Cache-Aside 下，发生读请求的时候，如果 Cache 中不存在对应的数据，是由客户端自己负责把数据写入 Cache，而 Read Through 则是 Cache 服务自己来写入缓存的，这对客户端是透明的。
 

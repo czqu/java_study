@@ -131,7 +131,7 @@ Salida del programa:
 
 ## Diagrama de Clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/multiton/etc/multiton.png "Multiton")
+![alt text](../../../../../_assets/7fa46b36dd9583157d27df35.png "Multiton")
 
 ## Aplicabilidad
 

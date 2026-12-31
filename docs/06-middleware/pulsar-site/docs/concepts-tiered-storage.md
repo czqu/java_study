@@ -8,7 +8,7 @@ Pulsar's segment-oriented architecture allows for topic backlogs to grow very la
 
 One way to alleviate this cost is to use Tiered Storage. With tiered storage, older messages in the backlog can be moved from BookKeeper to a cheaper storage mechanism, while still allowing clients to access the backlog as if nothing had changed.
 
-![Tiered Storage](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-tiered-storage.png)
+![Tiered Storage](../../../_assets/b0350de5148d1c80bcd8635a.webp)
 
 ## How Tiered Storage Works
 

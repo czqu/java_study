@@ -59,15 +59,15 @@ Doris 支持通过配置 AWS IAM User 的 `access_key` 和 `secret_key` 访问�
 
 1. 登录 AWS 控制台，进入 IAM 服务，单击 `Create user`。
 
-    ![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/create_iam_user.png)
+    ![](../../../../../../_assets/469afba3371b786c44323139.webp)
 
 2. 填写 IAM User 名称后，在 `Set permissions` 部分选择直接附加策略。
 
-    ![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/iam_user_attach_policy1.png)
+    ![](../../../../../../_assets/359a40cec8b4c057d160e21e.webp)
 
 3. 在策略编辑器中填入对应的 AWS 资源策略。下文以访问 S3 Bucket 为例，列出读/写策略的常见模板。
 
-    ![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/iam_user_attach_policy2.png)
+    ![](../../../../../../_assets/ff3a90a1939eafebcf61f8f7.webp)
 
     **注意：**
 
@@ -135,7 +135,7 @@ Doris 支持通过配置 AWS IAM User 的 `access_key` 和 `secret_key` 访问�
 
 4. 创建 IAM User 成功后，为该用户创建 `access_key` 和 `secret_key` 访问密钥。
 
-    ![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/iam_user_create_ak_sk.png)
+    ![](../../../../../../_assets/6fec4d0203061b763e60e21c.webp)
 
 ### Step 2：在 Doris SQL 中使用访问密钥
 
@@ -270,7 +270,7 @@ PROPERTIES
 
 Assumed Role 通过担任 AWS IAM Role 的方式实现对外部数据源的认证与鉴权，详细背景请参考 AWS 官方文档 [代入角色](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_manage-assume.html)。下图展示了 Assumed Role 所需的整体配置流程：
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/assumed_role_flow.png)
+![](../../../../../../_assets/9585c668c0c3da0332188af1.webp)
 
 ### 名词说明
 
@@ -289,7 +289,7 @@ Assumed Role 通过担任 AWS IAM Role 的方式实现对外部数据源的认�
 操作演示 Demo 如下：
 
 <a href="https://www.bilibili.com/video/BV1U3uezjEPW/?vd_source=20479f0462e74fcf98f1df731639610f">
-  <img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/iam-role-doris-demo.png" alt="AWS IAM Role" />
+  <img src="../../../../../../_assets/c6f6b34041f88c21a9309459.webp" alt="AWS IAM Role" />
 </a>
 
 ### Step 1：准备工作
@@ -299,7 +299,7 @@ Assumed Role 通过担任 AWS IAM Role 的方式实现对外部数据源的认�
 
 EC2 机器绑定 `ec2_role` 成功后，可在控制台查看到 `role_arn`，如下图所示：
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/ec2_instance.png)
+![](../../../../../../_assets/de30884566e256a38871e3bf.webp)
 
 ### Step 2：为源账户 IAM 角色添加权限策略
 
@@ -310,7 +310,7 @@ EC2 机器绑定 `ec2_role` 成功后，可在控制台查看到 `role_arn`，�
 3. 在角色详情页的 `Permissions` 区域，单击 `Add permissions` 并选择 `Create inline policy`。
 4. 在 `Specify permissions` 步骤切换到 JSON 页签，填入如下策略，然后单击 `Review policy` 保存。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/source_role_permission.png)
+![](../../../../../../_assets/9eeff95422c61b3568359417.webp)
 
 ```json
 {
@@ -332,7 +332,7 @@ EC2 机器绑定 `ec2_role` 成功后，可在控制台查看到 `role_arn`，�
 1. 登录 [AWS IAM 控制台](https://us-east-1.console.aws.amazon.com/iamv2/home#/home)，在左侧导航栏选择 `Access management > Roles`，找到 `Assumed Target Role`（即 `bucket_role`），单击角色名称进入详情页。
 2. 切换到 `Trust relationships` 页签，单击 `Edit trust policy`。在编辑页面中填入如下 JSON，并将 `<ec2_iam_role_arn>` 替换为 EC2 实例关联角色的 ARN，最后单击 `Update policy`。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/target_role_trust_policy.png)
+![](../../../../../../_assets/efda32955b1b83bbf0ab29da.webp)
 
 **注意：** `Condition` 中的 `ExternalId` 为可选字段，用于区分多个源用户 assume 同一个角色的场景。如果配置了 ExternalId，请在对应 Doris SQL 语句中也填入该值。关于 ExternalId 的详细说明，请参考 [AWS 官方文档](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_common-scenarios_third-party.html)。
 
@@ -360,7 +360,7 @@ EC2 机器绑定 `ec2_role` 成功后，可在控制台查看到 `role_arn`，�
 
 在角色详情页的 `Permissions` 区域，单击 `Add permissions` 并选择 `Create inline policy`。在 `Specify permissions` 步骤切换到 JSON 页签，输入下方策略后单击 `Review policy` 保存。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/target_role_permission2.png)
+![](../../../../../../_assets/1e526a41a0982e9691ac6166.webp)
 
 **注意：**
 

@@ -17,7 +17,7 @@
 
 Generally, a build script (`build.gradle(.kts)`) details *build configuration, tasks, and plugins*.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-4.png[]
+image::../../../../../_assets/5717209c80ab5bfdafcdf980.webp[]
 
 Every Gradle build comprises at least one _build script_.
 

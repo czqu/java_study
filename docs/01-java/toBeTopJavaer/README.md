@@ -15,7 +15,7 @@
 
 Java成神之路全套面试题——围绕成神之路，500多道题，60多万字>>>
 
-![Java八股](http://www.hollischuang.com/wp-content/uploads/2023/10/640.png)
+![Java八股](../../_assets/1ab263a68c8cb8cb0acd538c.webp)
 
 
 扫码下单后，按照短信提示操作即可。
@@ -28,7 +28,7 @@ Java成神之路全套面试题——围绕成神之路，500多道题，60多�
 
 欢迎关注作者的公众号，可以直接后台留言。
 
-![](https://raw.githubusercontent.com/hollischuang/toBeTopJavaer/4173f8a806c130d2ae6c71b678a06bb63c9213bb/docs/contact/wechat-hollis.jpg)
+![](../../_assets/55c2198973cd2dee98e80b68.jpg)
 
 *公众号后台回复："成神导图"，即可获取《Java工程师成神之路最新版思维导图》* 
 

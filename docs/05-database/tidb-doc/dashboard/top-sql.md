@@ -40,7 +40,7 @@ Top SQL 不适用于分析以下问题：
 
 - 登录 TiDB Dashboard 后，在左侧导航栏中点击**Top SQL**。
 
-  ![Top SQL](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5-top-sql-access.png)
+  ![Top SQL](../../../_assets/68fc973461add4b24d33d7f8.webp)
 
 - 在浏览器中访问 <http://127.0.0.1:2379/dashboard/#/topsql>（将 `127.0.0.1:2379` 替换为实际 PD 节点地址和端口）。
 
@@ -91,7 +91,7 @@ server_configs:
 
 开启 **TiKV 网络 IO 采集（多维度）** 后，设置面板中会显示 **开启 TiKV 详细 IO 维度** (Enable detailed TiKV IO dimensions) 开关。开启该开关并保存后，TiKV 会额外采集 RocksDB block read 次数，并将逻辑读、逻辑写和 Read IOPS 作为独立维度进行 Top N 筛选和展示：
 
-![开启 TiKV 详细 IO 维度](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5.9-top-sql-settings-enable-detailed-io.png)
+![开启 TiKV 详细 IO 维度](../../../_assets/d709e66e7dc68673e1415c4a.webp)
 
 - **Order By Logical Read**：按照 TiKV 请求在存储层读取或处理的逻辑数据字节数排序。
 - **Order By Logical Write**：按照 TiKV 写请求自身的逻辑写入字节数排序。
@@ -124,7 +124,7 @@ server_configs:
 
 2. 选择一个你想要观察负载的具体 TiDB 或 TiKV 节点。
 
-    ![选择 TiDB 或 TiKV 节点](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5-top-sql-usage-select-instance.png)
+    ![选择 TiDB 或 TiKV 节点](../../../_assets/eb88c5aab95ed34f097036b4.webp)
 
     如果你不知道要观察哪一个节点，可以先从 Grafana 或 [TiDB Dashboard 概况页面](/dashboard/dashboard-overview.md)中定位负载异常的节点，再返回 Top SQL 页面进一步分析。
 
@@ -132,22 +132,22 @@ server_configs:
 
     你可以在时间选择器中调整时间范围，或在图表中框选一个时间范围来缩放观察窗口。更小的时间范围能够展示更细粒度的数据，精度最高可达 1 秒。
 
-    ![修改时间范围](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5-top-sql-usage-change-timerange.png)
+    ![修改时间范围](../../../_assets/d50fa4566cd3011dc30df565.webp)
 
     如果图表中显示的数据已过时，你可以点击**刷新** (Refresh) 按钮执行一次刷新，或在**刷新** (Refresh) 下拉列表中选择数据自动刷新的频率。
 
-    ![刷新](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5-top-sql-usage-refresh.png)
+    ![刷新](../../../_assets/d7dc8887d99adb1d1d997aef.webp)
 
 4. 选择观察模式。
 
     - 通过 `Limit` 选择展示 Top `5`、`20` 或 `100` 类 SQL 查询。
     - 默认的聚合维度为 `By Query`。如果当前选择的是 TiKV 节点，还可以选择按照 `By Table`、`By DB` 或 `By Region` 维度进行聚合。
 
-        ![选择聚合维度](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5.9-top-sql-usage-select-agg-by.png)
+        ![选择聚合维度](../../../_assets/66b3c34f7f2d6f5fed86d253.webp)
 
     - 默认的排序方式是 `Order By CPU`（按 CPU 耗时排序），也可以选择 `Order By Network`（按网络字节数排序）。如果当前选择的是 TiKV 节点，还可以按逻辑 I/O 维度排序：未开启[TiKV 详细 I/O 维度](#optional-enable-detailed-tikv-io-dimensions)时为 `Order By Logical IO`（按逻辑 IO 字节数排序）；所有 TiKV 节点均已开启网络 IO 采集和详细 I/O 维度后，`Order By Logical IO` 会替换为 `Order By Logical Read`、`Order By Logical Write` 和 `Order By Read IOPS`。
 
-        ![选择排序方式](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5.9-top-sql-usage-select-order-by.png)
+        ![选择排序方式](../../../_assets/0cd81ba5c3a64566a5b7b6af.webp)
 
     > **注意**
     >
@@ -155,13 +155,13 @@ server_configs:
 
 5. 观察图表和表格中的资源消耗热点记录。
 
-    ![图表表格](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5.9-top-sql-usage-chart.png)
+    ![图表表格](../../../_assets/893d53e1c1a589f28576f5c8.webp)
 
     柱状图表示当前排序维度下的资源消耗，不同颜色表示不同记录。表格会按照当前排序维度展示累计值，并在最后提供 `Others` 行，用于汇总所有非 Top N 记录。
 
 6. 在 `By Query` 视图中，点击表格中的某一行 SQL，即可查看该类 SQL 的执行计划详情。
 
-    ![详情](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5.9-top-sql-details.png)
+    ![详情](../../../_assets/c592476821252bc4e928cf25.webp)
 
     你可以在 SQL 详情中查看对应的 SQL 模板、SQL 模板 ID、Plan 模板 ID 以及执行计划文本。SQL 详情表会根据节点类型展示不同指标：
 
@@ -176,7 +176,7 @@ server_configs:
 
 7. 在 TiKV 节点上，如果需要从更高维度定位热点，可以切换到 `By Table`、`By DB` 或 `By Region`，查看聚合后的结果。
 
-    ![按 DB 维度聚合结果页面](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/v8.5.9-top-sql-usage-agg-by-db-detail.png)
+    ![按 DB 维度聚合结果页面](../../../_assets/070decb75bf0b18c1e57fea2.webp)
 
 8. 基于这些初步线索，进一步在 [SQL 语句分析](/dashboard/dashboard-statement-list.md)或[慢查询](/dashboard/dashboard-slow-query.md)页面中分析根因。
 

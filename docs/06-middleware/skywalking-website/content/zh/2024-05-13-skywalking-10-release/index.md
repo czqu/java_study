@@ -23,9 +23,9 @@ Layer 概念是在 SkyWalking 9.0.0 中引入的，它代表计算机科学中�
 
 在拓扑图中，用户可以点击服务节点跳转到另一层服务的仪表板。下图显示了通过点击拓扑节点从 GENERAL 层服务拓扑跳转到 VIRTUAL_DATABASE 服务层仪表板的过程。 
 
-![图 1: Layer Jump](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/layer_jump.jpg)
+![图 1: Layer Jump](../../../../../_assets/a7e1ba0d8e722bef2c70c465.webp)
 
-![图 2: Layer jump Dashboard](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/layer_jump2.jpg)
+![图 2: Layer jump Dashboard](../../../../../_assets/c0e77b975372fa6199b7bad4.webp)
 
 ### Service Hierarchy
 
@@ -35,13 +35,13 @@ SkyWalking 10 引入了一个新概念，称为 Service Hierarchy，它定义了
 
 1. 应用程序 `song` 同时在 Kubernetes 集群中部署了 SkyWalking agent 和 Service Mesh。因此，应用程序 `song` 跨越了 GENERAL、MESH、MESH_DP 和 K8S_SERVICE 层，SkyWalking 可以监控这些层次，Service Hierarchy 拓扑如下： 
 
-![图 3: Service Hierarchy Agent With K8s Service And Mesh With K8s Service](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/song.jpg) 
+![图 3: Service Hierarchy Agent With K8s Service And Mesh With K8s Service](../../../../../_assets/e27f225373c8f34c21743998.webp) 
 
-   还可以有 Service Instance Hierarchy 拓扑来获取跨层的单实例状态，如下所示：    ![图 4: Instance Hierarchy Agent With K8s Service(Pod)](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/song_instance.jpg) 
+   还可以有 Service Instance Hierarchy 拓扑来获取跨层的单实例状态，如下所示：    ![图 4: Instance Hierarchy Agent With K8s Service(Pod)](../../../../../_assets/62d390c408701e97b8c770dc.webp) 
 
 2. 在 Kubernetes 集群中部署并由应用程序 `song` 使用的 PostgreSQL 数据库 `psql`。因此，数据库 `psql` 跨越 `VIRTUAL_DATABASE`、`POSTGRESQL` 和 `K8S_SERVICE` 层，SkyWalking 可以监控这些层次，Service Hierarchy 拓扑如下： 
 
-![图 5: Service Hierarchy Agent(Virtual Database) With Real Database And K8s Service](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/postgre.jpg) 
+![图 5: Service Hierarchy Agent(Virtual Database) With Real Database And K8s Service](../../../../../_assets/b26a959b4080f8577cdf759b.webp) 
 
 有关更多支持的层次以及如何检测不同层次服务之间的关系，请参阅 [Service Hierarchy](https://skywalking.apache.org/docs/main/latest/en/concepts-and-designs/service-hierarchy/#service-hierarchy)。有关如何在 SkyWalking 中配置 Service Hierarchy，请参阅 [Service Hierarchy Configuration](https://skywalking.apache.org/docs/main/latest/en/concepts-and-designs/service-hierarchy-configuration/) 部分。
 
@@ -53,9 +53,9 @@ SkyWalking 10 引入了一个新概念，称为 Service Hierarchy，它定义了
 
 下图显示了 Kubernetes 网络流量的拓扑和 TCP 仪表板：
 
-![图 6: Kubernetes Network Traffic Topology](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/k8s_topology.jpg) 
+![图 6: Kubernetes Network Traffic Topology](../../../../../_assets/ec12391637cb28e018b775c6.webp) 
 
-![图 7: Kubernetes Network Traffic TCP Dashboard](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/k8s_dashboard.jpg) 
+![图 7: Kubernetes Network Traffic TCP Dashboard](../../../../../_assets/5b7ba47ef035051bf5ef6d7d.jpg) 
 
 有关如何使用 eBPF 监控 Kubernetes 网络流量的更多详细信息，请参阅 [使用 eBPF 监控 Kubernetes 网络流量](https://skywalking.apache.org/blog/2024-03-18-monitor-kubernetes-network-by-ebpf/)。
 
@@ -74,7 +74,7 @@ Apache RocketMQ 是一个开源的分布式消息和流平台，广泛应用于�
 
 下图显示了 RocketMQ Cluster Metrics 仪表板： 
 
-![图 8: Apache RocketMQ 服务器监控](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/rocket_mq.jpg) 
+![图 8: Apache RocketMQ 服务器监控](../../../../../_assets/284e068d9e6bfae53dfd017a.webp) 
 
 有关 RocketMQ 监控的更多指标和详细信息，请参阅 [Apache RocketMQ 服务器监控](https://skywalking.apache.org/docs/main/latest/en/setup/backend/backend-rocketmq-monitoring/)。
 
@@ -93,7 +93,7 @@ ClickHouse 是一个开源的列式数据库管理系统，可以实时生成分
 
 下图显示了 ClickHouse Cluster Metrics 仪表板：
 
-![图 9: ClickHouse 服务器监控](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/clickhouse.jpg) 
+![图 9: ClickHouse 服务器监控](../../../../../_assets/db8f170b8a43efa99110c2fe.webp) 
 
 有关 ClickHouse 监控的更多指标和详细信息，请参阅 [ClickHouse 服务器监控](https://skywalking.apache.org/docs/main/latest/en/setup/backend/backend-clickhouse-monitoring/)，以及一篇可以帮助快速入门的博客 [通过 SkyWalking 监控 ClickHouse](https://skywalking.apache.org/blog/2024-03-12-monitoring-clickhouse-through-skywalking/)。
 
@@ -107,7 +107,7 @@ Apache ActiveMQ Classic 是一个流行且强大的开源消息和集成模式�
 
 下图显示了 ActiveMQ Cluster Metrics 仪表板： 
 
-![图 10: Apache ActiveMQ 服务器监控](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-13-skywalking-10-release/active_mq.jpg) 
+![图 10: Apache ActiveMQ 服务器监控](../../../../../_assets/c90ccb67ac839318fb2e5333.webp) 
 
 有关 ActiveMQ 监控的更多指标和详细信息，请参阅 [Apache ActiveMQ 服务器监控](https://skywalking.apache.org/docs/main/latest/en/setup/backend/backend-activemq-monitoring/)，以及一篇可以帮助快速入门的博客 [通过 SkyWalking 监控 ActiveMQ](https://skywalking.apache.org/blog/2024-04-19-monitoring-activemq-through-skywalking/)。
 

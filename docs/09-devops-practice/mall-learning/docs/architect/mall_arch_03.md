@@ -11,15 +11,15 @@
 
 - 下载Redis,下载地址：https://github.com/MicrosoftArchive/redis/releases
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_09.png)
+![](../../../../_assets/4c12a3556d857e757e2db107.webp)
 
 - 下载完后解压到指定目录
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_10.png)
+![](../../../../_assets/c78d0cd51d3669b861fe4087.webp)
 
 - 在当前地址栏输入cmd后，执行redis的启动命令：redis-server.exe redis.windows.conf
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_11.png)
+![](../../../../_assets/b5362a4a3b4cd567a8df75e0.png)
 
 ## 整合Redis
 
@@ -293,7 +293,7 @@ public class UmsMemberServiceImpl implements UmsMemberService {
 ### 运行项目
 > 访问Swagger的API文档地址http://localhost:8080/swagger-ui.html ,对接口进行测试。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_12.png)
+![](../../../../_assets/fcdeb6abcaa36c11d309b190.webp)
 
 ## 项目源码地址
 [https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-03](https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-03)

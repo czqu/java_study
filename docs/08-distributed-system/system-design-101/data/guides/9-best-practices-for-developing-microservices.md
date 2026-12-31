@@ -11,7 +11,7 @@ tags:
   - "best practices"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0275-micro-best-practices.png)
+![](../../../../_assets/04e4a5322c0f4695bcae1e55.webp)
 
 When developing microservices, it's crucial to follow these best practices:
 

@@ -13,7 +13,7 @@ zh_tags:
 
 这应该是目前最优秀的两款开源APM产品了，而且两款产品都通过字节码注入的方式，实现了对代码**完全无任何侵入**，他们的对比信息如下：
 
-![Pinpoint P.K. skywalking](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kjo1okj30in0q3gnb.jpg)
+![Pinpoint P.K. skywalking](../../../../../_assets/1526c256216f73dfb97fc5b2.webp)
 
 **OAP说明**: skywalking6.x才有OAP这个概念，skywalking5.x叫collector。
 
@@ -23,7 +23,7 @@ zh_tags:
 
 这一点上面skywalking肯定完胜。一方面，skywalking已经进入apache孵化，社区相当活跃。而且项目发起人是中国人，我们能够进入官方群（Apache SkyWalking交流群：`392443393`）和项目发起人吴晟零距离沟通，很多问题能第一时间得到大家的帮助（玩过开源的都知道，这个价值有多大）。
 而Pinpoint是韩国人开发的，免不了有沟通障碍。至于github上最近一年的commit频率，skywalking和Pinpoint旗鼓相当，都是接近20的水平:
-![Insight commit](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kone2qj30rs0eudgj.jpg)
+![Insight commit](../../../../../_assets/196a9a758e878adb34d0ea81.webp)
 
 **所以，社区方面，skywalking更胜一筹。**
 
@@ -53,12 +53,12 @@ Pinpoint只支持HBase的另一个缺陷就是，HBase本身查询能力有限�
 
 > **说明**：es并不是完全碾压HBase，es和HBase没有绝对的好和坏。es强在检索能力，存储能力偏弱(千亿以下，es还是完全有能力hold的住的)。HBase强在存储能力，检索能力偏弱。如果搜集的日志量非常庞大，那么es存储就比较吃力。当然，没有蹩脚的中间件，只有蹩脚的程序员，无论是es还是HBase，调优才是最关键的。同样的，如果对检索能力有一定的要求，那么HBase肯定满足不了你。所以，又到了根据你的业务和需求决定的时刻了，trade-off真是无所不在。
 
-![skywalking trace query](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kqmtxej30nt0mb74w.jpg)
+![skywalking trace query](../../../../../_assets/eccc1b35ec2e4b2976f229b2.webp)
 
 ### **UI比较**
 
 Pinpoint的UI确实比skywalking稍微好些，尤其是服务的拓扑图展示。不过daocloud根据Pinpoint的风格为skywalking定制了一款UI。请戳链接：https://github.com/TinyAllen/rocketbot，项目介绍是：`rocketbot: A UI for Skywalking`。截图如下所示；
-![rocketbot: A UI for Skywalking](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kmm7q3j30yg0jmgmm.jpg)
+![rocketbot: A UI for Skywalking](../../../../../_assets/7372d50e37d8421ec16f4ffc.webp)
 **所以，只比较原生UI的话，Pinpoint更胜一筹。**
 
 ### **扩展性比较**
@@ -102,7 +102,7 @@ Pinpoint和skywalking都支持常用的告警规则配置，但是skywalking采�
 skywalking支持监控：Heap, Non-Heap, GC(YGC和FGC)。
 Pinpoint能够监控的指标主要有：Heap, Non-Heap, FGC, DirectBufferMemory, MappedBufferMemory，但是没有YGC。另外，Pinpoint还支持多个指标同一时间点查看的功能。如下图所示：
 
-![Pinpoint JVM inspector](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kp7botj30yg0i5jwg.jpg)
+![Pinpoint JVM inspector](../../../../../_assets/7a0f2245e748e6be8d294025.webp)
 **所以，对JVM的监控方面，Pinpoint更胜一筹。**
 
 ### **服务监控**
@@ -115,12 +115,12 @@ skywalking支持的维度有：CPU使用率，SLA，RT，CPM（Call Per Minutes�
 ### **跟踪粒度比较**
 
 Pinpoint在这方面做的非常好，跟踪粒度非常细。如下图所示，是Pinpoint对某个接口的trace信息：
-![Pinpoint trace detail](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kppkcjj30yg0je7ck.jpg)
+![Pinpoint trace detail](../../../../../_assets/a0a5454df0bdc0471087f547.webp)
 
 而同一个接口skywalking的trace信息如下图所示：
-![skywalking trace detail](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4knyttmj30yg091dhi.jpg)
+![skywalking trace detail](../../../../../_assets/a68a8db67b0bd39b39410dfb.webp)
 
-![skywalking trace sql](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kq1n8vj30yg0bggna.jpg)
+![skywalking trace sql](../../../../../_assets/c0824d09af01afad13def89c.webp)
 
 > **备注**: 此截图是skywalking加载了插件`apm-spring-annotation-plugin-6.0.0-GA.jar`（这个插件允许跟踪加了@Bean, @Service, @Component and @Repository注解的spring context中的bean的方法）。
 
@@ -139,7 +139,7 @@ skywalking通过加载apm-trace-ignore-plugin插件就能自定义过滤跟踪�
 由于Pinpoint采集信息太过详细，所以，它对性能的损耗最大。而skywalking默认策略比较保守，对性能损耗很小。
 有网友做过压力测试，对比如下：
 
-![压力测试](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kk0bgjj30yg0ae45o.jpg)
+![压力测试](../../../../../_assets/8430dc0c6c1f0bd7dae1b387.webp)
 
 > 图片来源于：https://juejin.im/post/5a7a9e0af265da4e914b46f1
 
@@ -153,7 +153,7 @@ skywalking与时俱进，全系标配jar包，部署只需要执行start.sh脚�
 
 ### **支持组件比较**
 
-![支持组件对比](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-02-24-skywalking-pk-pinpoint/0081Kckwly1gkl4kkfvddj30ox0sx74l.jpg)
+![支持组件对比](../../../../../_assets/28b02b0bf42e04fb208bd9c3.webp)
 
 skywalking和Pinpoint支持的中间件对比说明：
 

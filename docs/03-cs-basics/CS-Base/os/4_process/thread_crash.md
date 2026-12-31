@@ -10,7 +10,7 @@
 
 之前分享这篇文章的时候：[进程和线程基础知识全家桶，30 张图一套带走](https://xiaolincoding.com/os/4_process/process_base.html)，提到说线程的一个缺点：
 
-![](https://img-blog.csdnimg.cn/899ce21f16244826a7e2fb899484b348.png)
+![](../../../../_assets/9fd24c501862c41ae56269e0.webp)
 
 很多同学就好奇，**为什么 C/C++ 语言里，线程崩溃后，进程也会崩溃，而 Java 语言里却不会呢？**
 
@@ -27,7 +27,7 @@
 
 一般来说如果线程是因为非法访问内存引起的崩溃，那么进程肯定会崩溃，为什么系统要让进程崩溃呢，这主要是因为在进程中，**各个线程的地址空间是共享的**，既然是共享，那么某个线程对地址的非法访问就会导致内存的不确定性，进而可能会影响到其他线程，这种操作是危险的，操作系统会认为这很可能导致一系列严重的后果，于是干脆让整个进程崩溃
 
-![](https://img-blog.csdnimg.cn/17be94f342ea4e49a227b195845880fd.png)
+![](../../../../_assets/15c77ffabb9ed80bed7c82ff.webp)
 
 
 线程共享代码段，数据段，地址空间，文件非法访问内存有以下几种情况，我们以 C 语言举例来看看。
@@ -82,7 +82,7 @@
 
 其实信号有很多类型的，在 Linux 中可以通过 `kill -l`查看所有可用的信号：
 
-![](https://img-blog.csdnimg.cn/eba4dce5e59442b8b2b24d9e171bab0d.png)
+![](../../../../_assets/fbd870bf81feb1241b48cfd8.webp)
 
 
 当然了发 kill 信号必须具有一定的权限，否则任意进程都可以通过发信号来终止其他进程，那显然是不合理的，实际上 kill 执行的是系统调用，将控制权转移给了内核（操作系统），由内核来给指定的进程发送信号
@@ -157,7 +157,7 @@ int main(void) {
 
 以 32 位虚拟空间，进程的虚拟空间分布如下：
 
-![](https://img-blog.csdnimg.cn/8de250fcb055400c94f95c99712a1158.png)
+![](../../../../_assets/8e5c9f713e5a690e44ed1680.webp)
 
 那么 stackoverflow 是怎么发生的呢？
 
@@ -165,7 +165,7 @@ int main(void) {
 
 假设现在调用了一个无限递归的函数，那就会持续分配栈帧，但 stack 的大小是有限的（Linux 中默认为 8 M，可以通过 ulimit -a 查看），如果无限递归很快栈就会分配完了，此时再调用函数试图分配超出栈的大小内存，就会发生段错误，也就是 stackoverflowError。
 
-![](https://img-blog.csdnimg.cn/c54aff1660e34d8a8a83d534c3390954.png)
+![](../../../../_assets/64f19a0f2fa0b8ce6214fea8.webp)
 
 好了，现在我们知道了 StackoverflowError 怎么产生的。
 
@@ -183,7 +183,7 @@ OpenJDK 是开源的，所以我们主要研究下 Java 8 的 OpenJDK 即可，�
 
 我们只要研究 Linux 下的 JVM，为了便于说明，也方便大家查阅，我把其中关于信号处理的关键流程整理了下（忽略其中的次要代码）。
 
-![](https://img-blog.csdnimg.cn/474ddf8657a0438da1822e0f6fa59af7.png)
+![](../../../../_assets/d3e790300c4b069a9d07590d.webp)
 
 
 可以看到，在启动 JVM 的时候，也设置了信号处理函数，收到 SIGSEGV，SIGPIPE 等信号后最终会调用 JVM_handle_linux_signal 这个自定义信号处理函数，再来看下这个函数的主要逻辑。
@@ -269,4 +269,4 @@ JVM_handle_linux_signal(int sig,
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

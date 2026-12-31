@@ -40,7 +40,7 @@ Envoy AI Gateway 原生支持通过 OTLP 发送 GenAI 指标和访问日志，�
 
 AI Gateway 通过 OTLP gRPC 直接将遥测数据推送到 SkyWalking：
 
-![数据流](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-02-envoy-ai-gateway-monitoring/workflow.jpg)
+![数据流](../../../../../_assets/0866b53b1a636cbaf8be9063.webp)
 
 1. **应用** 通过 Envoy AI Gateway 发送 LLM API 请求。
 2. **Envoy AI Gateway** 将请求路由到 AI 提供商（或 Ollama 这样的本地模型），同时记录 GenAI 指标（Token 用量、延迟、TTFT、TPOT）和访问日志。
@@ -242,23 +242,23 @@ python app.py
 
 服务列表显示 `my-ai-gateway`，可以一览 CPM、延迟和 Token 速率：
 
-![服务列表](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-02-envoy-ai-gateway-monitoring/screen-1.png)
+![服务列表](../../../../../_assets/7e55b905d23673b6003a89fe.webp)
 
 点击进入服务详情，查看完整仪表盘——请求 CPM、延迟（平均值 + 百分位数）、输入/输出 Token 速率、TTFT 和 TPOT：
 
-![服务仪表盘](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-02-envoy-ai-gateway-monitoring/screen-2.png)
+![服务仪表盘](../../../../../_assets/1e6481a518207d0a6c01d45f.webp)
 
 **Providers** 标签页按 AI 提供商维度展示指标：
 
-![提供商维度](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-02-envoy-ai-gateway-monitoring/screen-3.png)
+![提供商维度](../../../../../_assets/2c153da9f28fbb82e77711b0.webp)
 
 **Models** 标签页展示每个模型的指标，包括 TTFT 和 TPOT（仅流式请求）。注意 `unknown` 模型条目——这些就是使用不存在模型的错误请求：
 
-![模型维度](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-02-envoy-ai-gateway-monitoring/screen-4.png)
+![模型维度](../../../../../_assets/380fe28d89af4cc0195f6d8f.webp)
 
 **Log** 标签页展示访问日志。采样策略会丢弃正常的成功响应，但始终保留错误（HTTP 404）和高 Token 消耗的请求：
 
-![访问日志](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-02-envoy-ai-gateway-monitoring/screen-5.png)
+![访问日志](../../../../../_assets/3836a35d2a205919426dce4c.webp)
 
 ### 清理
 

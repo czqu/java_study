@@ -107,11 +107,11 @@ export SW_AGENT_NAME=demo
 
 几秒钟后，重新访问 `http://localhost:8080` 的 SkyWalking UI。能够在主页上看到部署的 `demo` 服务。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-01-quick-start-with-skywalking-go-agent/service.png)
+![](../../../../../_assets/b69d6c995da12d5a5d104894.webp)
 
 此外，在追踪页面上，可以看到刚刚发送的请求。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-01-quick-start-with-skywalking-go-agent/trace.png)
+![](../../../../../_assets/8331541f5e3e1f87b1a26cd0.webp)
 
 ## 总结
 

@@ -11,7 +11,7 @@ tag:
 Utilización de interfaces vacías como marcadores para distinguir objetos con un tratamiento especial.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/marker/etc/MarkerDiagram.png "Marker Interface")
+![alt text](../../../../../_assets/257a28358adafb1b166ad267.png "Marker Interface")
 
 ## Aplicabilidad
 Utilice el patrón de interfaz de marcador cuando

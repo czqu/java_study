@@ -63,7 +63,7 @@ For more information on how to configure tiered storage, see [Tiered storage coo
 
 A topic in Pulsar is backed by a **log**, known as a **managed ledger**. This log is composed of an ordered list of segments. Pulsar only writes to the final segment of the log. All previous segments are sealed. The data within the segment is immutable. This is known as a **segment-oriented architecture**.
 
-![Tiered storage in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-tiered-storage.png "Tiered Storage")
+![Tiered storage in Pulsar](../../../_assets/b0350de5148d1c80bcd8635a.webp "Tiered Storage")
 
 Tiered storage works as follows:
 

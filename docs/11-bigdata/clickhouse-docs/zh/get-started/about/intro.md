@@ -49,7 +49,7 @@ LIMIT 8;
 
 <div className="ch-image-lg">
   <Frame>
-    ![列式数据库中的示例查询](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/column-oriented-example-query.webp)
+    ![列式数据库中的示例查询](../../../../../_assets/85da8185b60419bd60c62333.webp)
   </Frame>
 </div>
 
@@ -61,7 +61,7 @@ LIMIT 8;
 
 <div className="ch-image-lg">
   <Frame>
-    ![行式数据库结构](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/row-oriented.webp)
+    ![行式数据库结构](../../../../../_assets/ada11429624b36bb04df18b2.webp)
   </Frame>
 </div>
 
@@ -72,7 +72,7 @@ LIMIT 8;
 
 <div className="ch-image-lg">
   <Frame>
-    ![列式数据库结构](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/column-oriented.webp)
+    ![列式数据库结构](../../../../../_assets/c6a6d25e388654d4da8225a8.webp)
   </Frame>
 </div>
 

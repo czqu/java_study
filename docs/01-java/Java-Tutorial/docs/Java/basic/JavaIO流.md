@@ -103,7 +103,7 @@ Java IO类概述表
 
 Java IO类图
 
-![](https://images.cnblogs.com/cnblogs_com/davidgu/java_io_hierarchy.jpg)
+![](../../../../../_assets/9d8fb09e2dfddd18d6665f4e.webp)
 
 ### 什么是Java IO流
 

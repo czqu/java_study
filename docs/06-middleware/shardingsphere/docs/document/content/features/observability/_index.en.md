@@ -23,9 +23,9 @@ Cooperating with [Apache SkyWalking](https://skywalking.apache.org/) team, Apach
 
 Metrics used to collect and display statistical indicator of cluster. Apache ShardingSphere supports Prometheus by default.
 
-![Overview](https://shardingsphere.apache.org/document/current/img/apm/overview_v3.png)
+![Overview](../../../../../../../_assets/25ca7a45625b2cc2b67597e4.webp)
 
-![Agent ClassLoader](https://shardingsphere.apache.org/document/current/img/apm/agent-class-loader.png)
+![Agent ClassLoader](../../../../../../../_assets/5ef0194435eb9c155138c773.webp)
 
 ## Challenges
 

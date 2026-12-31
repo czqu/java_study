@@ -197,25 +197,25 @@ Quick Start只是用来帮助大家快速体验Apollo项目，具体实际使用
 
 > Quick Start集成了[Spring Security简单认证](zh/extension/portal-how-to-implement-user-login-function#实现方式一：使用apollo提供的spring-security简单认证)，更多信息可以参考[Portal 实现用户登录功能](zh/extension/portal-how-to-implement-user-login-function)
 
-<img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-login.jpg" alt="登录" width="640px">
+<img src="../../../../../_assets/a2759fc51fbcd0c89f7a901f.webp" alt="登录" width="640px">
 
 2. 输入用户名apollo，密码admin后登录
 
-![首页](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-sample-home.jpg)
+![首页](../../../../../_assets/c43498d3cd874e475219f2dc.webp)
 
 3. 点击创建应用，输入`SampleApp`信息并提交
 
-![创建应用](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-create-sample-app.jpg)
+![创建应用](../../../../../_assets/5b17c0ca5fbeff142d3cc07d.webp)
 
 4. 进入SampleApp配置界面，点击新增配置，输入`timeout`信息并提交
 
-![创建配置](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-create-sample-config.jpg)
+![创建配置](../../../../../_assets/54d4a5cb19da60d65e978f88.webp)
 
 5. 点击发布按钮，并填写发布信息
 
-![配置界面](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/sample-app-config.jpg)
+![配置界面](../../../../../_assets/5c016e5bd4e9c53d98aa8774.webp)
 
-![发布界面](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/sample-app-release-detail.jpg)
+![发布界面](../../../../../_assets/c799a2c4810a5746083ae551.webp)
 
 ### 4.1.2 运行客户端程序
 我们准备了一个简单的[Demo客户端](https://github.com/apolloconfig/apollo-demo-java/blob/main/api-demo/src/main/java/com/apolloconfig/apollo/demo/api/SimpleApolloConfigDemo.java)来演示从Apollo配置中心获取配置。
@@ -248,7 +248,7 @@ Loading key : timeout with value: 1000
 
 回到配置界面，修改`timeout`配置项的值为2000，并发布配置。
 
-![修改配置](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/sample-app-modify-config.jpg)
+![修改配置](../../../../../_assets/6a17cb04e6ff2b6d7c0a6185.webp)
 
 ### 4.1.4 客户端查看修改后的值
 如果客户端一直在运行的话，在配置发布后就会监听到配置变化，并输出修改的配置信息：

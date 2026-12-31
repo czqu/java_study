@@ -11,7 +11,7 @@ tags:
   - "Stock Exchange"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0265-low-latency-stock-exchange.jpg)
+![](../../../../_assets/df4c729bc881ce42086508e2.webp)
 
 How does a modern stock exchange achieve **microsecond latency**? The principal is:
 

@@ -37,7 +37,7 @@ gameprogrammingpatterns.com says
 
 Sequence diagram
 
-![Update Method Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/update-method/etc/update-method-sequence-diagram.png)
+![Update Method Sequence Diagram](../../../_assets/43c92b35355579e9e20e8e9a.webp)
 
 ## Programmatic Example of Update Method Pattern in Java
 

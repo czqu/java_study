@@ -11,7 +11,7 @@ tags:
   - "Databases"
 ---
 
-![a close up of a chart](https://assets.bytebytego.com/diagrams/0091-btree-lsm.png)
+![a close up of a chart](../../../../_assets/d08e8d508928205771821090.webp)
 
 ## B-Tree
 

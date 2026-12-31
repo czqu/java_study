@@ -892,14 +892,14 @@ Aqui está um pequeno tutorial de como contribuir com este documento.
 
 Clique em [README.md](https://github.com/wsargent/docker-cheat-sheet/blob/master/README.md) <-- neste link
 
-![Clique aqui](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/click.png)
+![Clique aqui](../../../_assets/4f5c5fd8dc08a2d8ed987a79.webp)
 
 ### Edite a página
 
-![Edite aqui](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/edit.png)
+![Edite aqui](../../../_assets/02a098d0015943e69078f267.png)
 
 ### Faça as mudanças e commit elas
 
-![Mude aqui](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/change.png)
+![Mude aqui](../../../_assets/1a9960dad2a99e6546ad9ec6.webp)
 
-![Commit](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/commit.png)
+![Commit](../../../_assets/6946b411698c0488f45ae2e7.webp)

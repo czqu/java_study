@@ -13,7 +13,7 @@ la inicialización de un objeto hasta el punto en que se necesita. Puede
 contribuir a la eficiencia en la operación del programa si se usa de manera adecuada.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/lazy-loading/etc/lazy-loading.png "Lazy Loading")
+![alt text](../../../../../_assets/e869fe2358e39e18941adc14.png "Lazy Loading")
 
 ## Aplicabilidad
 Utilice el modelo de Carga Diferida cuando:

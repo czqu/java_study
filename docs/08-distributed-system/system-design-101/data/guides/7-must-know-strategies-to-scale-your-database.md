@@ -11,7 +11,7 @@ tags:
   - "database optimization"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0161-database-scaling-cheatsheet.png)
+![](../../../../_assets/f346deefe5853417639683ad.webp)
 
 ## 1. Indexing
 

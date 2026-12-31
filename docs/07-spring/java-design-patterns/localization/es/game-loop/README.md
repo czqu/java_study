@@ -237,7 +237,7 @@ Stop variable-step game loop.
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/game-loop/etc/game-loop.urm.png "Game Loop pattern class diagram")
+![alt text](../../../../../_assets/a5cee979d1905f7c9b64704b.webp "Game Loop pattern class diagram")
 
 ## Créditos
   

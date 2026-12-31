@@ -37,11 +37,11 @@ $n$ 元布尔函数也可以用含 $n$ 个变量的 **命题公式**（propositi
 
 对应的真值表（From [Wikipedia](https://commons.wikimedia.org/wiki/File:Logical_connectives_table.svg)，略作修改）：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/logical-connectives-table.svg)
+![](../../../../_assets/48a4bac886d6fc93f4a136a7.svg)
 
 对应的 Venn 图和 [Hasse 图](./order-theory.md#偏序集的可视化表示hasse-图)（以集合的包含关系 $\subseteq$ 为偏序，From [Wikipedia](https://en.wikipedia.org/wiki/File:Logical_connectives_Hasse_diagram.svg)，略作修改）：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/logical-connectives-hasse-diagram.svg)
+![](../../../../_assets/1696e7dce70ff73fe969be59.svg)
 
 由于 $n$ 元布尔函数的输入有 $2^n$ 种，所以 $n$ 元布尔函数有 $2\uparrow (2\uparrow n)$ 种，其中 $\uparrow$ 为 Knuth 箭头．
 

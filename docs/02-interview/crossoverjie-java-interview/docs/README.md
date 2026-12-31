@@ -29,7 +29,7 @@
 
 <div align="center">  
 
-<a href="https://t.zsxq.com/odQDJ" target="_blank"><img src="https://s2.loli.net/2024/05/17/zRkabDu2SKfChLX.png" alt="202405171520366.png"></a>
+<a href="https://t.zsxq.com/odQDJ" target="_blank"><img src="../../../_assets/5b470ac0759c434cfbf41643.webp" alt="202405171520366.png"></a>
 </div>
 
 最近开通了知识星球，感谢大家对 `JCSprout` 的支持，为大家提供 100 份 10 元优惠券，也就是 69-10=59 元，具体福利大家可以扫码参考再决定是否加入。
@@ -64,7 +64,7 @@
 
 **欢迎我的关注公众号一起交流：**
 
-![](https://crossoverjie.top/uploads/weixinfooter1.jpg)
+![](../../../_assets/abe4665b2437bc68e90f2042.webp)
 
 </div>
 

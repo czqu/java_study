@@ -40,7 +40,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Microservices API Gateway sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-api-gateway/etc/microservices-api-gateway-sequence-diagram.png)
+![Microservices API Gateway sequence diagram](../../../_assets/8ff93545578921f50783b890.webp)
 
 ## Programmatic Example of Microservice API Gateway in Java
 

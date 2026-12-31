@@ -4,7 +4,7 @@
 
 之前有个读者在秋招面试的时候，被问了这么一个问题：SYN 报文什么时候情况下会被丢弃？
 
-![](https://img-blog.csdnimg.cn/img_convert/d4df0c85e08f66f6a2aa2038af73adcc.png)
+![](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 好家伙，现在面试都问那么细节了吗？
 
@@ -20,7 +20,7 @@
 
 TCP 四次挥手过程中，主动断开连接方会有一个 TIME_WAIT 的状态，这个状态会持续 2 MSL 后才会转变为 CLOSED 状态。
 
-![](https://img-blog.csdnimg.cn/img_convert/bee0c8e8d84047e7434803fb340f9e5d.png)
+![](../../../../_assets/4e0ca7715ccf4b1656c44fc8.webp)
 
 在 Linux  操作系统下，TIME_WAIT 状态的持续时间是 60 秒，这意味着这 60 秒内，客户端一直会占用着这个端口。要知道，端口资源也是有限的，一般可以开启的端口为 32768~61000，也可以通过如下参数设置指定范围：
 
@@ -58,7 +58,7 @@ tcp_timestamps 选项开启之后，PAWS 机制会自动开启，它的作用是
 
 所以当 SEQ 号出现溢出后单纯通过 SEQ 号无法标识数据包的唯一性，某个数据包延迟或因重发而延迟时可能导致连接传递的数据被破坏，比如：
 
-![](https://img-blog.csdnimg.cn/img_convert/f5fbe947240026cc2f076267cb698496.png)
+![](../../../../_assets/39779589e0d49a1df6dc663e.webp)
 
 上图 A 数据包出现了重传，并在 SEQ 号耗尽再次从 A 递增时，第一次发的 A 数据包延迟到达了 Server，这种情况下如果没有别的机制来保证，Server 会认为延迟到达的 A 数据包是正确的而接收，反而是将正常的第三次发的 SEQ 为 A 的数据包丢弃，造成数据传输错误。
 
@@ -91,7 +91,7 @@ tcp_tw_recycle 在 Linux 4.12 版本后，直接取消了这一参数。
 
 服务端收到客户端发起的 SYN 请求后，**内核会把该连接存储到半连接队列**，并向客户端响应 SYN+ACK，接着客户端会返回 ACK，服务端收到第三次握手的 ACK 后，**内核会把连接从半连接队列移除，然后创建新的完全的连接，并将其添加到 accept 队列，等待进程调用 accept 函数时把连接取出来。**
 
-![](https://img-blog.csdnimg.cn/img_convert/c9959166180b0e239bb48234ff7c2f5b.png)
+![](../../../../_assets/a681f2e90985645005a0d939.webp)
 
 
 
@@ -103,7 +103,7 @@ tcp_tw_recycle 在 Linux 4.12 版本后，直接取消了这一参数。
 
 syncookies 是这么做的：服务器根据当前状态计算出一个值，放在己方发出的 SYN+ACK 报文中发出，当客户端返回 ACK 报文时，取出该值验证，如果合法，就认为连接建立成功，如下图所示。
 
-![](https://img-blog.csdnimg.cn/img_convert/58e01036d1febd0103dd0ec4d5acff05.png)
+![](../../../../_assets/aa65b869a03fb70fec980dfe.webp)
 
 syncookies 参数主要有以下三个值：
 
@@ -114,7 +114,7 @@ syncookies 参数主要有以下三个值：
 那么在应对 SYN 攻击时，只需要设置为 1 即可：
 
 
-![](https://img-blog.csdnimg.cn/img_convert/e795b4ff5be76c85814ee190b4921f25.png)
+![](../../../../_assets/d40e7d1d8077349a0119d66d.webp)
 
 这里给出几种防御 SYN 攻击的方法：
 
@@ -128,11 +128,11 @@ syncookies 参数主要有以下三个值：
 
 增大 tcp_max_syn_backlog 和 somaxconn 的方法是修改 Linux 内核参数：
 
-![](https://img-blog.csdnimg.cn/img_convert/29f1fd2894162e15cbac938a2373b543.png)
+![](../../../../_assets/68f5b71a6e0db4511f306004.webp)
 
 增大 backlog 的方式，每个 Web 服务都不同，比如 Nginx 增大 backlog 的方法如下：
 
-![](https://img-blog.csdnimg.cn/img_convert/a6b11fbd1fcb742cdcc87447fc23b73f.png)
+![](../../../../_assets/096fb9113a8a88261c933dec.webp)
 
 最后，改变了如上这些参数后，要重启 Nginx 服务，因为半连接队列和全连接队列都是在 listen() 初始化的。
 
@@ -140,7 +140,7 @@ syncookies 参数主要有以下三个值：
 
 开启 tcp_syncookies 功能的方式也很简单，修改 Linux 内核参数：
 
-![](https://img-blog.csdnimg.cn/img_convert/54b7411607978cb9ff36d88cf47eb5c4.png)
+![](../../../../_assets/d40e7d1d8077349a0119d66d.webp)
 
 *方式三：减少 SYN+ACK 重传次数*
 
@@ -148,17 +148,17 @@ syncookies 参数主要有以下三个值：
 
 那么针对 SYN 攻击的场景，我们可以减少 SYN+ACK 的重传次数，以加快处于 SYN_RECV 状态的 TCP 连接断开。
 
-![](https://img-blog.csdnimg.cn/img_convert/19443a03430368b72c201113150471c5.png)
+![](../../../../_assets/34851ef0cb201053099bf991.webp)
 
 ### 全连接队列满了
 
 **在服务端并发处理大量请求时，如果 TCP accpet 队列过小，或者应用程序调用 accept() 不及时，就会造成 accpet 队列满了，这时后续的连接就会被丢弃，这样就会出现服务端请求数量上不去的现象。**
 
-![](https://img-blog.csdnimg.cn/img_convert/d1538f8d3b50da26039bc6b171a13ad1.png)
+![](../../../../_assets/5f9134ddbdb524eec5d0059a.webp)
 
 我们可以通过 ss 命令来看 accpet 队列大小，在「LISTEN 状态」时，`Recv-Q/Send-Q` 表示的含义如下：
 
-![](https://img-blog.csdnimg.cn/img_convert/d7e8fcbb4afa583687b76064b7f1afac.png)
+![](../../../../_assets/723b4b8784134447cad34371.webp)
 
 
 - Recv-Q：当前 accpet 队列的大小，也就是当前已完成三次握手并等待服务端 `accept()` 的 TCP 连接个数；
@@ -179,5 +179,5 @@ syncookies 参数主要有以下三个值：
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 

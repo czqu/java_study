@@ -11,7 +11,7 @@ tags:
   - "Database"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0329-serverlessdb.jpeg)
+![](../../../../_assets/715eed626006ab0f5ca7f9b2.webp)
 
 Are serverless databases the future? How do serverless databases differ from traditional cloud databases?
 

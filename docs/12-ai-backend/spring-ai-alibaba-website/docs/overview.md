@@ -9,7 +9,7 @@ keywords: [Spring AI Alibaba, Agent Framework, ReactAgent, Graph Core, 智能体
 
 Spring AI Alibaba 是构建 Agent 智能体应用最简单的方式，只需不到 10 行代码就可以构建您的智能体应用。
 
-![Architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/overview/architecture-new.png)
+![Architecture](../../../_assets/611cde128b0ebb418707e862.webp)
 
 > **注意！** Spring Ai Alibaba 深度集成 Spring AI 生态，它是一个专为多智能体系统和工作流编排设计的项目。因此，Spring Ai Alibaba 中的 `ReactAgent` 实际上运行在 Graph Runtime 之上，其设计目标主要是完成工作流和多智能体编排功能。
 >

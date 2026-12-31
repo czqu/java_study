@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Memento sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/memento/etc/memento-sequence-diagram.png)
+![Memento sequence diagram](../../../_assets/ddb7e3e25b458fa8e62efcbe.webp)
 
 ## Programmatic Example of Memento Pattern in Java
 

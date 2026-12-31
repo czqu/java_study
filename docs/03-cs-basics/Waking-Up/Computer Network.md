@@ -30,7 +30,7 @@
 
 ### 什么是三次握手 (three-way handshake)？
 
-![image-20221212004219997](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/image-20221212004219997.png)
+![image-20221212004219997](../../_assets/188cc26459c1f49081efd25e.webp)
 
 - 第一次握手：Client将SYN置1，随机产生一个初始序列号seq发送给Server，进入SYN_SENT状态；
 - 第二次握手：Server收到Client的SYN=1之后，知道客户端请求建立连接，将自己的SYN置1，ACK置1，产生一个acknowledge number=sequence number+1，并随机产生一个自己的初始序列号，发送给客户端；进入SYN_RCVD状态；
@@ -90,7 +90,7 @@ TCP连接的一方A，随机选择一个32位的序列号（Sequence Number）�
 
 ### 什么是四次挥手？
 
-![image-20221212004254912](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/image-20221212004254912.png)
+![image-20221212004254912](../../_assets/1969770546ac7d9499e0ff8f.webp)
 
 - 第一次挥手：Client将FIN置为1，发送一个序列号seq给Server；进入FIN_WAIT_1状态；
 - 第二次挥手：Server收到FIN之后，发送一个ACK=1，acknowledge number=收到的序列号+1；进入CLOSE_WAIT状态。此时客户端已经没有要发送的数据了，但仍可以接受服务器发来的数据。
@@ -125,13 +125,13 @@ MSL(Maximum Segment Lifetime)，指一个片段在网络中最大的存活时间
 
 ### TCP如何实现流量控制？
 
-![滑动窗口](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/20191129145400104_2106.png)
+![滑动窗口](../../_assets/00fdb9a97e7671ddced0897c.webp)
 
 使用滑动窗口协议实现流量控制。防止发送方发送速率太快，接收方缓存区不够导致溢出。接收方会维护一个接收窗口 receiver window（窗口大小单位是字节），接受窗口的大小是根据自己的资源情况动态调整的，在返回ACK时将接受窗口大小放在TCP报文中的窗口字段告知发送方。发送窗口的大小不能超过接受窗口的大小，只有当发送方发送并收到确认之后，才能将发送窗口右移。
 
 发送窗口的上限为接受窗口和拥塞窗口中的较小值。接受窗口表明了接收方的接收能力，拥塞窗口表明了网络的传送能力。
 
-![滑动窗口](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/1615897397.gif)
+![滑动窗口](../../_assets/bf9dd454b0901d33d7c34b29.jpg)
 
 ##### 什么是零窗口（接收窗口为0时会怎样）？
 
@@ -143,20 +143,20 @@ MSL(Maximum Segment Lifetime)，指一个片段在网络中最大的存活时间
 
 ### TCP的拥塞控制是怎么实现的？
 
-![拥塞控制](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/image-20221216125001462.png)
+![拥塞控制](../../_assets/4f62b7b194355747084f8050.webp)
 
 拥塞控制主要由四个算法组成：**慢启动（Slow Start）、拥塞避免（Congestion voidance）、快重传 （Fast Retransmit）、快恢复（Fast Recovery）**
 
 1. 慢启动：刚开始发送数据时，先把拥塞窗口（congestion window）设置为一个最大报文段MSS的数值，每收到一个新的确认报文之后，就把拥塞窗口加1个MSS。这样每经过一个传输轮次（或者说是每经过一个往返时间RTT），拥塞窗口的大小就会加倍
 
-![慢启动](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/image-20221216124728525.png)
+![慢启动](../../_assets/5144581a0bf5654a33248afe.webp)
 
 2. 拥塞避免：当拥塞窗口的大小达到慢开始门限(slow start threshold)时，开始执行拥塞避免算法，拥塞窗口大小不再指数增加，而是线性增加，即每经过一个传输轮次只增加1MSS.  
 > 无论在慢开始阶段还是在拥塞避免阶段，只要发送方判断网络出现拥塞（其根据就是没有收到确认），就要把慢开始门限ssthresh设置为出现拥塞时的发送方窗口值的一半（但不能小于2）。然后把拥塞窗口cwnd重新设置为1，执行慢开始算法。**（这是不使用快重传的情况）**
 
 3. 快重传：快重传要求接收方在收到一个失序的报文段后就立即发出**重复确认**（为的是使发送方及早知道有报文段没有到达对方）而不要等到自己发送数据时捎带确认。快重传算法规定，发送方只要一连收到三个重复确认就应当立即重传对方尚未收到的报文段，而不必继续等待设置的重传计时器时间到期。
 
-![快重传](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/image-20221216124900832.png)
+![快重传](../../_assets/a5f061031d2cfa0454292e4f.webp)
 
 4. 快恢复：当发送方连续收到三个重复确认时，就把慢开始门限减半，然后执行拥塞避免算法。不执行慢开始算法的原因：因为如果网络出现拥塞的话就不会收到好几个重复的确认，所以发送方认为现在网络可能没有出现拥塞。  
 也有的快重传是把开始时的拥塞窗口cwnd值再增大一点，即等于 ssthresh + 3*MSS 。这样做的理由是：既然发送方收到三个重复的确认，就表明有三个分组已经离开了网络。这三个分组不再消耗网络的资源而是停留在接收方的缓存中。可见现在网络中减少了三个分组。因此可以适当把拥塞窗口扩大些。
@@ -175,15 +175,15 @@ TCP速率受到三个因素影响
 带宽时延乘积=带宽*RTT，实际上等于发送端到接收端单向通道的数据容积的两倍，这里单向通道的数据容积可以这样来理解，单向通道看成是一条单行道马路，带宽就是马路的车道数，路上跑的汽车就是数据（不过这里所有汽车的速率都是一样的，且不会有人想超车，大家齐头并进），那么单向通道的数据容积就是这条单行道上摆满车，一共可以摆多少辆。带宽就是马路的车道数，带宽数乘以单向通道的数据容积就是路面上所能容纳的全部数据量。当路面上已经摆满的时候，就不能再往里面放了。
 </details>
 
-设滑动窗口大小为![](https://latex.codecogs.com/svg.latex?W)， 发送端和接收端的带宽为![](https://latex.codecogs.com/svg.latex?B)， RTT为![](https://latex.codecogs.com/svg.latex?T_r)。
+设滑动窗口大小为![](../../_assets/e85b6f9f81502473f085977f.svg)， 发送端和接收端的带宽为![](../../_assets/79cb0f714a5908ac84aa6d57.svg)， RTT为![](../../_assets/db089779fe2e9b5a6189839a.svg)。
 
-前面已经说过了，TCP发送数据时受滑动窗口的限制，当TCP将滑动窗口中的数据都发出后，在收到第一个ACK之前，滑动窗口大小是0，不能再发送数据了，必须等待ACK包使滑动窗口移动。那么在理想情况下，ACK包应该在什么时候到达呢？显然，就是在数据发出后的RTT时间后，ACK包到达。这也就是说，现在在不考虑丢包和拥塞情况下，TCP在一个RTT时间内能发出的最大数据量为 ![](http://latex.codecogs.com/gif.latex?W) ，所以不考虑带宽限制下，TCP能一个时刻能达到的最大速度是 ![](https://latex.codecogs.com/svg.latex?V=\frac{W}{T_r})。
+前面已经说过了，TCP发送数据时受滑动窗口的限制，当TCP将滑动窗口中的数据都发出后，在收到第一个ACK之前，滑动窗口大小是0，不能再发送数据了，必须等待ACK包使滑动窗口移动。那么在理想情况下，ACK包应该在什么时候到达呢？显然，就是在数据发出后的RTT时间后，ACK包到达。这也就是说，现在在不考虑丢包和拥塞情况下，TCP在一个RTT时间内能发出的最大数据量为 ![](../../_assets/d84817ee5a73596616743fcf.gif) ，所以不考虑带宽限制下，TCP能一个时刻能达到的最大速度是 ![](../../_assets/bae61daa47d5a54c2df42589.svg)。
 
-现在再考虑带宽限制，前面说过当马路上摆满车的时候，就无法再往里放车了，同理，TCP发送端在 ![](https://latex.codecogs.com/svg.latex?\frac{T_r}{2}) 时间内，能往通道上放的最大数据量为 ![](https://latex.codecogs.com/svg.latex?\frac{V*T_r}{2}) ，通过带宽时延乘积得到的容积限制为 ![](https://latex.codecogs.com/svg.latex?\frac{B*T_r}{2})。当 ![](https://latex.codecogs.com/svg.latex?\frac{B*T_r}{2}%20\geq%20\frac{V*T_r}{2}) 时，单向通道容积不构成瓶颈，速率的限制主要来源于窗口大小限制。而当 ![](https://latex.codecogs.com/svg.latex?\frac{V*T_r}{2}%20\geq%20\frac{B*T_r}{2}) 时，则就受到容积限制，即此时速率限制来源于带宽限制。
+现在再考虑带宽限制，前面说过当马路上摆满车的时候，就无法再往里放车了，同理，TCP发送端在 ![](../../_assets/8e7db21972df4dc792b2f661.svg) 时间内，能往通道上放的最大数据量为 ![](../../_assets/931679d422503892f3563cbe.svg) ，通过带宽时延乘积得到的容积限制为 ![](../../_assets/bc997f8100d00ba602015318.svg)。当 ![](../../_assets/33a024be86c98a296fb5d8c0.svg) 时，单向通道容积不构成瓶颈，速率的限制主要来源于窗口大小限制。而当 ![](../../_assets/290c07163936eeff116d2816.svg) 时，则就受到容积限制，即此时速率限制来源于带宽限制。
 
-因此，TCP的最大速率为 ![](https://latex.codecogs.com/svg.latex?V%20=%20\min{(\frac{W}{T_r},%20B)})
+因此，TCP的最大速率为 ![](../../_assets/110479fa9a07c18b26beb147.svg)})
 
-在我们平时生活中使用的宽带网络，ADSL等环境下，因为带宽都比较小，从而 ![](https://latex.codecogs.com/svg.latex?B*T_r) 也比较小，再加上网络情况比较复杂，拥塞情况比较常见，所以这些网络环境下，TCP速率的主要限制因素在于带宽，丢包率等。长肥管道一般不太常见，多见于一些单位使用的专线网络，在这些网络中速率的主要限制因素就是窗口大小了，这也是传统TCP在这些网络环境中不能充分利用带宽的原因所在（因为传统TCP的窗口大小是用2字节表示的，所以最大只有65535（不考虑窗口扩大选项）），除了专线网络外，随着网络硬件技术的发展，万兆交换机的出现，局域网中也可能会出现带宽时延乘积较大的情况。
+在我们平时生活中使用的宽带网络，ADSL等环境下，因为带宽都比较小，从而 ![](../../_assets/491d0b4f0f4884e733ea2298.svg) 也比较小，再加上网络情况比较复杂，拥塞情况比较常见，所以这些网络环境下，TCP速率的主要限制因素在于带宽，丢包率等。长肥管道一般不太常见，多见于一些单位使用的专线网络，在这些网络中速率的主要限制因素就是窗口大小了，这也是传统TCP在这些网络环境中不能充分利用带宽的原因所在（因为传统TCP的窗口大小是用2字节表示的，所以最大只有65535（不考虑窗口扩大选项）），除了专线网络外，随着网络硬件技术的发展，万兆交换机的出现，局域网中也可能会出现带宽时延乘积较大的情况。
 
 ### TCP与UDP的区别
 
@@ -241,7 +241,7 @@ https://zh.wikipedia.org/wiki/HTTP/3
 
 数据报服务：每个数据包含目的地址，数据路由相互独立（路径可能变化）；网络尽最大努力交付数据，但不保证不丢失、不保证先后顺序、不保证在时限内交付；网络发生拥塞时，可能会将一些分组丢弃；
 
-![virtual circuit](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/20191201081919108_30577.png)
+![virtual circuit](../../_assets/25fce7a775d3a231824fb79c.webp)
 </details>
 
 ### TCP如何保证传输的可靠性
@@ -263,7 +263,7 @@ https://zh.wikipedia.org/wiki/HTTP/3
 ##### Https的连接过程？
 <details>
 <summary>展开</summary>
-![image-20221212012139142](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/image-20221212012139142.png)
+![image-20221212012139142](../../_assets/508a4b2f6d63f59381c9cb50.webp)
 
 
 1. 客户端向服务器发送请求，同时发送客户端支持的一套加密规则（包括对称加密、非对称加密、摘要算法）；
@@ -365,7 +365,7 @@ Cookie保存在客户端本地，客户端请求服务器时会将Cookie一起�
 
 ### 计算机网络体系结构
 
-![计算机网络体系结构](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/20191129195451183_16713.png)
+![计算机网络体系结构](../../_assets/edef4870a7e50d192daeebe8.webp)
 
 - Physical, Data Link, Network, Transport, Application
 - 应用层：常见协议：
@@ -388,7 +388,7 @@ Cookie保存在客户端本地，客户端请求服务器时会将Cookie一起�
 
 ### IP地址的分类？
 
-![IP address](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/20191201085151639_2895.png)
+![IP address](../../_assets/8f395c0f0931a796e9d75e5d.webp)
 
 路由器仅根据网络号net-id来转发分组，当分组到达目的网络的路由器之后，再按照主机号host-id将分组交付给主机；同一网络上的所有主机的网络号相同。
 
@@ -408,7 +408,7 @@ Cookie保存在客户端本地，客户端请求服务器时会将Cookie一起�
 
 ## HTTP各版本
 
-![image-20220528142308368](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/202205281423439.png)
+![image-20220528142308368](../../_assets/a003d9106d544ae6c1093cca.webp)
 
 - HTTP 0.9版本
 
@@ -441,7 +441,7 @@ Cookie保存在客户端本地，客户端请求服务器时会将Cookie一起�
   - 基于UDP的**QUIC多路复用**：在一个QUIC中可以并发发送多个HTTP请求Stream，且如果各个Stream互不依赖，那么就不会造成**使用TCP带来的队头阻塞问题**。这个问题源头上是因为TCP连接，TCP连接的性质决定了重传会影响队后的数据发送，所以干脆选用UDP来解决这个方案。
   - 0RTT建链：RTT表示Round-Trip Time，3.0可以实现0RTT建链。一般来说HTTPS协议要建立完整链接包括**TCP握手**和**TLS握手**，总计需要至少2-3个RTT，普通的HTTP协议也需要至少1个RTT才可以完成握手。基于UDP的QUIC协议可以在第一次发送包的时候直接发送业务数据。但是由于首次连接需要发送公钥数据，所以首次连接并不使用这一方法。
 
-  ![image-202205281424550.gif](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/202205281424550.gif)
+  ![image-202205281424550.gif](../../_assets/b2390edfa9579b071f09e52c.webp)
 
   > 参考文档：[图解 | 为什么HTTP3.0要弃用TCP协议，而改用UDP协议？_涛哥聊Python-CSDN博客](
 

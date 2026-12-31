@@ -13,7 +13,7 @@ tags:
 
 Logging, tracing, and metrics are 3 pillars of system observability. The diagram below shows their definitions and typical architectures.
 
-![](https://assets.bytebytego.com/diagrams/0264-logging-tracing-metrics.png)
+![](../../../../_assets/2786c1c3cb1ef81d1236afe1.webp)
 
 ## Logging
 

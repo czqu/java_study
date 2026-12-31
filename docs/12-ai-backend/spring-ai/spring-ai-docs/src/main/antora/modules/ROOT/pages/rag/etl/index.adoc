@@ -11,7 +11,7 @@ The RAG use case is text to augment the capabilities of generative models by ret
 
 The ETL pipelines creates, transforms and stores `Document` instances.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-document1-api.jpg[Spring AI Message API, width=400, align="center"]
+image::../../../../../../../../../../../_assets/c7b9cdb6e965258a58fe0e69.webp[Spring AI Message API, width=400, align="center"]
 
 The `Document` class contains text, metadata and optionally additional media types like images, audio and video.
 
@@ -25,7 +25,7 @@ The `Document` class content is created from PDFs, text files and other document
 
 To construct a simple ETL pipeline, you can chain together an instance of each type.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/etl-pipeline.jpg[align="center"]
+image::../../../../../../../../../../../_assets/9879284d45ef1d1e1137829a.webp[align="center"]
 
 Let's say we have the following instances of those three ETL types
 
@@ -100,8 +100,8 @@ public interface DocumentWriter extends Consumer<List<Document>> {
 
 The following class diagram illustrates the ETL interfaces and implementations.
 
-// image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/etl-class-diagram.jpg[align="center", width="800px"]
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/etl-class-diagram.jpg[align="center"]
+// image::../../../../../../../../../../../_assets/3481070626923b63fe4e5654.webp[align="center", width="800px"]
+image::../../../../../../../../../../../_assets/3481070626923b63fe4e5654.webp[align="center"]
 
 == In This Section
 

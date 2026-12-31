@@ -2,7 +2,7 @@
 
 
 
-![](https://labuladong.online/algo/images/souyisou1.png)
+![](../../../_assets/d910a2369d0b43aa8b79cfe4.webp)
 
 **通知：为满足广大读者的需求，网站上架 [速成目录](https://labuladong.online/algo/intro/quick-learning-plan/)，如有需要可以看下，谢谢大家的支持~另外，建议你在我的 [网站](https://labuladong.online/algo/) 学习文章，体验更好。**
 
@@ -35,7 +35,7 @@
 
 简单说，动态连通性其实可以抽象成给一幅图连线。比如下面这幅图，总共有 10 个节点，他们互不相连，分别用 0~9 标记：
 
-![](https://labuladong.online/algo/images/unionfind/1.jpg)
+![](../../../_assets/5c0da1b7e8148f3229314de2.webp)
 
 现在我们的 Union-Find 算法主要需要实现这两个 API：
 
@@ -64,7 +64,7 @@ class UF {
 
 再调用 `union(1, 2)`，这时 0,1,2 都被连通，调用 `connected(0, 2)` 也会返回 true，连通分量变为 8 个。
 
-![](https://labuladong.online/algo/images/unionfind/2.jpg)
+![](../../../_assets/41e7dcacaec06969a74aeec8.webp)
 
 判断这种「等价关系」非常实用，比如说编译器判断同一个变量的不同引用，比如社交网络中的朋友圈计算等等。
 
@@ -82,7 +82,7 @@ class UF {
 
 怎么用森林来表示连通性呢？我们设定树的每个节点有一个指针指向其父节点，如果是根节点的话，这个指针指向自己。比如说刚才那幅 10 个节点的图，一开始的时候没有相互连通，就是这样：
 
-![](https://labuladong.online/algo/images/unionfind/3.jpg)
+![](../../../_assets/391d3fb247d337646fb369d3.webp)
 
 ```java
 class UF {
@@ -111,7 +111,7 @@ class UF {
 
 
 
-![](https://labuladong.online/algo/images/unionfind/4.jpg)
+![](../../../_assets/546871be27e416b0608b5b7b.webp)
 
 ```java
 class UF {
@@ -151,7 +151,7 @@ class UF {
 
 
 
-![](https://labuladong.online/algo/images/unionfind/5.jpg)
+![](../../../_assets/6b5e52e6b2d2a50a8929d769.webp)
 
 ```java
 class UF {
@@ -171,7 +171,7 @@ class UF {
 
 `find` 主要功能就是从某个节点向上遍历到树根，其时间复杂度就是树的高度。我们可能习惯性地认为树的高度就是 `logN`，但这并不一定。`logN` 的高度只存在于平衡二叉树，对于一般的树可能出现极端不平衡的情况，使得「树」几乎退化成「链表」，树的高度最坏情况下可能变成  `N`。
 
-![](https://labuladong.online/algo/images/unionfind/6.jpg)
+![](../../../_assets/4860466b3fe9d7d31059b0ac.webp)
 
 所以说上面这种解法，`find` , `union` , `connected` 的时间复杂度都是 O(N)。这个复杂度很不理想的，你想图论解决的都是诸如社交网络这样数据规模巨大的问题，对于 `union` 和 `connected` 的调用非常频繁，每次调用需要线性时间完全不可忍受。
 
@@ -200,7 +200,7 @@ class UF {
 
 我们一开始就是简单粗暴的把 `p` 所在的树接到 `q` 所在的树的根节点下面，那么这里就可能出现「头重脚轻」的不平衡状况，比如下面这种局面：
 
-![](https://labuladong.online/algo/images/unionfind/7.jpg)
+![](../../../_assets/474dc89480f4cc0a14e3f278.webp)
 
 长此以往，树可能生长得很不平衡。**我们其实是希望，小一些的树接到大一些的树下面，这样就能避免头重脚轻，更平衡一些**。解决方法是额外使用一个 `size` 数组，记录每棵树包含的节点数，我们不妨称为「重量」：
 
@@ -263,7 +263,7 @@ class UF {
 
 因为无论树长啥样，树上的每个节点的根节点都是相同的，所以能不能进一步压缩每棵树的高度，使树高始终保持为常数？
 
-![](https://labuladong.online/algo/images/unionfind/8.jpg)
+![](../../../_assets/03e37004a3d241baacab5f2e.webp)
 
 这样每个节点的父节点就是整棵树的根节点，`find` 就能以 O(1) 的时间找到某一节点的根节点，相应的，`connected` 和 `union` 复杂度都下降为 O(1)。
 
@@ -288,7 +288,7 @@ class UF {
 
 这个操作有点匪夷所思，看个 GIF 就明白它的作用了（为清晰起见，这棵树比较极端）：
 
-![](https://labuladong.online/algo/images/unionfind/9.gif)
+![](../../../_assets/6b0b1ddf0725eb6fec61061a.gif)
 
 用语言描述就是，每次 while 循环都会让部分子节点向上移动，这样每次调用 `find` 函数向树根遍历的同时，顺手就将树高缩短了。
 
@@ -333,7 +333,7 @@ public int find(int x) {
 
 这种路径压缩的效果如下：
 
-![](https://labuladong.online/algo/images/unionfind/10.jpeg)
+![](../../../_assets/ecb0f90870c84535dfeb0b6d.webp)
 
 比起第一种路径压缩，显然这种方法压缩得更彻底，直接把一整条树枝压平，一点意外都没有。就算一些极端情况下产生了一棵比较高的树，只要一次路径压缩就能大幅降低树高，从 [摊还分析](https://labuladong.online/algo/essential-technique/complexity-analysis/) 的角度来看，所有操作的平均时间复杂度依然是 O(1)，所以从效率的角度来说，推荐你使用这种路径压缩算法。
 
@@ -456,4 +456,4 @@ Union-Find 算法的复杂度可以这样分析：构造函数初始化数据结
 
 
 
-![](https://labuladong.online/algo/images/souyisou2.png)
+![](../../../_assets/3d660ab7c2d8ba036d680927.webp)

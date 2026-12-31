@@ -11,7 +11,7 @@ tags:
   - database types
 ---
 
-![](https://assets.bytebytego.com/diagrams/0160-database-types.jpg)
+![](../../../../_assets/15aa4928ef3699f96bcaf03b.webp)
 
 There are hundreds or even thousands of databases available today, such as Oracle, MySQL, MariaDB, SQLite, PostgreSQL, Redis, ClickHouse, MongoDB, S3, Ceph, etc. How do you select the architecture for your system? My short summary is as follows:
 

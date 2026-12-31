@@ -99,7 +99,7 @@ Claude Code 的执行能力很强，输入一句“帮我改一下”也能开�
 计划里不要包含提交、推送和部署。
 ```
 
-![需求从探索到验收的阶段门图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/delivery-stage-gates.png)
+![需求从探索到验收的阶段门图](../../../../../_assets/cbececf799b201d54e95cf6b.webp)
 
 ## 实现阶段为什么要小步推进
 

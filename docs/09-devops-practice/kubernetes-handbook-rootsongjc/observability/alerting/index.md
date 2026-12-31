@@ -25,7 +25,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 下图展示了告警从监控到处理的完整生命周期。
 
-![告警生命周期：从监控到闭环](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/alerting/alert-lifecycle.svg)
+![告警生命周期：从监控到闭环](../../../../_assets/1bef246a3ea3eafdaf9a1eb5.svg)
 
 ### 告警类型
 
@@ -54,7 +54,7 @@ Alertmanager 具备如下能力：
 
 下图展示了 Alertmanager 的核心架构及各组件协作流程。
 
-![Alertmanager 架构与处理流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/alerting/alertmanager-architecture.svg)
+![Alertmanager 架构与处理流程](../../../../_assets/d3fa3999441caec6c24d6f20.svg)
 
 ### 核心概念
 

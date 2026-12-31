@@ -4,7 +4,7 @@
 
 有位读者在面试的时候，碰到这么个问题：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/4d07f1ab714bb4b3efefbf5655b2f81e.png)
+![图片](../../../../_assets/e5355ac3d3a21b5f5fd92a3d.webp)
 
 面试官跟他说 **HTTPS 中的 TLS 握手过程可以同时进行三次握手**，然后读者之前看我的文章是说「*先进行 TCP 三次握手，再进行 TLS 四次握手*」，他跟面试官说了这个，面试官说他不对，他就感到很困惑。
 
@@ -16,7 +16,7 @@
 
 比如，下面这个 TLSv1.2 的 基于 RSA 算法的四次握手过程：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/4e4f0d13effbeaf963992148b022ef3f.png)
+![图片](../../../../_assets/e8d9a7041aad745bc6c968da.webp)
 
 难道不是先三次握手，再进行 TLS 四次握手吗？面试官你脸疼吗？
 
@@ -24,7 +24,7 @@
 
 TLSv1.2 握手过程基本都是需要四次，也就是需要经过 2-RTT 才能完成握手，然后才能发送请求，而 TLSv1.3 只需要 1-RTT 就能完成 TLS 握手，如下图。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/0877fe78380bf34ad3b28768e59fb53a.png)
+![图片](../../../../_assets/69126c55401c65d0587c6622.webp)
 
 **一般情况下，不管 TLS 握手次数如何，都得先经过 TCP 三次握手后才能进行**，因为 HTTPS 都是基于 TCP 传输协议实现的，得先建立完可靠的 TCP 连接才能做 TLS 握手的事情。
 
@@ -47,7 +47,7 @@ TLSv1.2 握手过程基本都是需要四次，也就是需要经过 2-RTT 才�
 
 其中，TCP 的第一次和第二次握手是不能够携带数据的，而 TCP 的第三次握手是可以携带数据的，因为这时候客户端的 TCP 连接状态已经是 ESTABLISHED，表明客户端这一方已经完成了 TCP 连接建立。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/35bc3541c237686aa36e0a88f80592d4.png)
+![图片](../../../../_assets/0a02c4b77081d0ea1ad63e2c.webp)
 
 就算客户端携带数据的第三次握手在网络中丢失了，客户端在一定时间内没有收到服务端对该数据的应答报文，就会触发超时重传机制，然后客户端重传该携带数据的第三次握手的报文，直到重传次数达到系统的阈值，客户端就会销毁该 TCP 连接。
 
@@ -61,7 +61,7 @@ TCP Fast Open 是为了绕过 TCP 三次握手发送数据，在 Linux 3.7 内�
 
 在客户端首次建立连接时的过程，如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/7cb0bd3cde30493fec9562cbdb549f83.png)
+![图片](../../../../_assets/2cec39232d6f0ed8845b70e3.webp)
 
 具体介绍：
 
@@ -73,7 +73,7 @@ TCP Fast Open 是为了绕过 TCP 三次握手发送数据，在 Linux 3.7 内�
 
 对于客户端与服务端的后续通信，客户端可以在第一次握手的时候携带应用数据，从而达到绕过三次握手发送数据的效果，整个过程如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/fc452688b9351e0cabf60212dde3f21e.png)
+![图片](../../../../_assets/143734d55e7c59901705bbc8.webp)
 
 我详细介绍下这个过程：
 
@@ -91,7 +91,7 @@ TCP Fast Open 是为了绕过 TCP 三次握手发送数据，在 Linux 3.7 内�
 
 在最开始的时候，我也提到 TLSv1.3 握手过程只需 1-RTT 的时间，它到整个握手过程，如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1fd5ba4000f82613fdd70cab6da4b9cb.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 TCP 连接的第三次握手是可以携带数据的，如果客户端在第三次握手发送了 TLSv1.3 第一次握手数据，是不是就表示「*HTTPS 中的 TLS 握手过程可以同时进行三次握手*」？。
 
@@ -99,7 +99,7 @@ TCP 连接的第三次握手是可以携带数据的，如果客户端在第三�
 
 TLSv1.3 还有个更厉害到地方在于**会话恢复**机制，在**重连 TLvS1.3 只需要 0-RTT**，用“pre_shared_key”和“early_data”扩展，在 TCP 连接后立即就建立安全连接发送加密消息，过程如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/59539201f006d7dc0a06333617e5ea85.png)
+![图片](../../../../_assets/d5b8c4939a394e875f55a616.webp)
 
 ## TCP Fast Open + TLSv1.3 
 
@@ -128,4 +128,4 @@ TLSv1.3 还有个更厉害到地方在于**会话恢复**机制，在**重连 TL
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

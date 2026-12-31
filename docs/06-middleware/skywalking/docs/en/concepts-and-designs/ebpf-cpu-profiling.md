@@ -24,7 +24,7 @@ We have found that eBPF — a technology that can run sandboxed programs in an o
 
 In the figure below, we can see that when the system executes the execve syscalls, the eBPF program is triggered, and the current process runtime information is obtained by using function calls.
 
-![eBPF Hook Point](https://skywalking.apache.org/blog/2022-07-05-pinpoint-service-mesh-critical-performance-impact-by-using-ebpf/eBPF-hook-points.png)
+![eBPF Hook Point](../../../../../_assets/2ec15d9c8d1e3ee80f9a6319.webp)
 
 Using eBPF technology, we can expand the scope of Skywalking's profiling capabilities:
 1. **Global Performance Analysis**: Before eBPF, data collection was limited to what agents can observe. Since eBPF programs run in the kernel, they can observe all threads. This is especially useful when you are not sure whether a performance problem is caused by a particular request.
@@ -46,7 +46,7 @@ While eBPF offers significant advantages for hunting performance bottlenecks, no
 
 Other than an eBPF-capable kernel, there are no additional prerequisites for deploying SkyWalking Rover.
 
-![architecture](https://skywalking.apache.org/blog/2022-07-05-pinpoint-service-mesh-critical-performance-impact-by-using-ebpf/architecture.png)
+![architecture](../../../../../_assets/7b0b9756c9cf78c945a2519e.webp)
 
 ### CPU Profiling with Rover
 
@@ -80,7 +80,7 @@ In the default demo configuration profile, Envoy is using 100% sampling as defau
 
 As shown in the figure below, using the **on-CPU profiling**, we found that it takes about **16%** of the CPU overhead. At a fixed consumption of **2 CPUs**, its QPS can reach **5.7K**.
 
-![Zipkin with 100% sampling](https://skywalking.apache.org/blog/2022-07-05-pinpoint-service-mesh-critical-performance-impact-by-using-ebpf/zipkin-sampling-100.png)
+![Zipkin with 100% sampling](../../../../../_assets/4a3ce79f2e9c9ca697efa18c.webp)
 
 #### Disable Zipkin tracing
 
@@ -93,7 +93,7 @@ istioctl install -y --set profile=demo \
 ```
 
 After disabling tracing, we performed on-CPU profiling again. According to the figure below, we found that Zipkin has disappeared from the flame graph. With the same **2 CPU** consumption as in the previous example, the QPS reached **9K**, which is an almost **60%** increase.
-![Disable Zipkin tracing](https://skywalking.apache.org/blog/2022-07-05-pinpoint-service-mesh-critical-performance-impact-by-using-ebpf/zipkin-disable-tracing.png)
+![Disable Zipkin tracing](../../../../../_assets/0bae9a452053f9b914ccf6c1.webp)
 
 #### Tracing with Throughput
 
@@ -113,7 +113,7 @@ The table below illustrates how different Zipkin sampling percentages under the 
 
 In the default demo configuration profile, [the default Access Log format](https://istio.io/latest/docs/tasks/observability/logs/access-log/#default-access-log-format) contains a lot of data. The flame graph below shows various functions involved in parsing the data such as request headers, response headers, and streaming the body.
 
-![Default Log Format](https://skywalking.apache.org/blog/2022-07-05-pinpoint-service-mesh-critical-performance-impact-by-using-ebpf/log-format-default.png)
+![Default Log Format](../../../../../_assets/292040c601b227f1dd2bf148.webp)
 
 #### Simplifying Access Log Format
 
@@ -143,7 +143,7 @@ We provide data aggregation in two dimensions:
 
 Using the same environment and settings as before in the on-CPU test, we performed off-CPU profiling. As shown below, we found that access log writes accounted for about **28%** of the total context switches. The "__write" shown below also indicates that this method is the Linux kernel method.
 
-![Enable Write Access Log](https://skywalking.apache.org/blog/2022-07-05-pinpoint-service-mesh-critical-performance-impact-by-using-ebpf/access-log-write-enable.png)
+![Enable Write Access Log](../../../../../_assets/ed9c6f263a391593830d2948.webp)
 
 #### Disable Write
 
@@ -155,7 +155,7 @@ istioctl install -y --set profile=demo --set meshConfig.accessLogFile=""
 
 After disabling the Access Log feature, we performed the off-CPU profiling. File writing entries have disappeared as shown in the figure below. Envoy throughput also increased from **5.7K** to **5.9K**.
 
-![Disable Write Access Log](https://skywalking.apache.org/blog/2022-07-05-pinpoint-service-mesh-critical-performance-impact-by-using-ebpf/access-log-write-disable.png)
+![Disable Write Access Log](../../../../../_assets/7c0b8b215fab576bff7dca16.webp)
 
 ## Conclusion
 

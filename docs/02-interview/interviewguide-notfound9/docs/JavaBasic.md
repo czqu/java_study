@@ -536,7 +536,7 @@ notifyAll()方法与notify()方法类似，只是会将等待队列中的所有�
 
 可以看看这张图。
 
-![4](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/4.png)
+![4](../../../_assets/4724689f583968dc81ae374f.webp)
 
 #### finalize
 
@@ -681,7 +681,7 @@ public @interface Override {
 
 ### Java 异常体系是怎么样的？
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/1415794-20190804110605330-45276489.png)
+![img](../../../_assets/d619a3e01b0771585d2b689a.webp)
 
 Throwable的子类为Error和Exception
 

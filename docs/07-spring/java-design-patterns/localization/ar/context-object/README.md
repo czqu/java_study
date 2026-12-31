@@ -164,7 +164,7 @@ Context = SERVICE SERVICE SERVICE
 
 ## رسم توضيحي للفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/context-object/etc/context-object.png "كائن السياق")
+![alt text](../../../../../_assets/2f85a41b2b089e39b396c771.webp "كائن السياق")
 
 ## القابلية للتطبيق
 

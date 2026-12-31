@@ -290,7 +290,7 @@ kubectl get namespaces $NAMESPACE -o json | jq '.metadata.finalizers=[]' | jq '.
 
 ## Pod 排错图解
 
-![img](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/f65ffe9f61de0f4a417f7a05306edd4c.png)
+![img](../../../_assets/919f876b996e8ba4182e5da7.webp)
 
 \(图片来自[A visual guide on troubleshooting Kubernetes deployments](https://learnk8s.io/troubleshooting-deployments)）
 

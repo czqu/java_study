@@ -15,7 +15,7 @@ APISIX 提供限速功能，通过限制在规定时间内发送到上游服务�
 
 <br />
 <div style={{textAlign: 'center'}}>
-<img src="https://static.apiseven.com/uploads/2023/02/20/l9G9Kq41_rate-limiting.png" alt="Routes Diagram" />
+<img src="../../../../../../_assets/0bc7e9ef08d41bcc5d33be36.png" alt="Routes Diagram" />
 </div>
 <br />
 

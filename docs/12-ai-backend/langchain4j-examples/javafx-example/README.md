@@ -19,4 +19,4 @@ The model keeps a memory with the previous chat messages, to keep track of the c
 This illustrates how the received answer can be handled using JavaFX bindings, and can be the starting point to build
 your own JavaFX-based Langchain4J-implementation.
 
-![Screenshot of the application with one question](https://raw.githubusercontent.com/langchain4j/langchain4j-examples/ab1faa7a167544a4c69868640346eeacbfb7e23a/javafx-example/screenshot.png)
+![Screenshot of the application with one question](../../../_assets/5313b504b2d1bf4392df6dff.webp)

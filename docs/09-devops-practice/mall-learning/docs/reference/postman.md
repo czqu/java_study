@@ -15,15 +15,15 @@
 
 这里不得不说，Postman的界面还是做的很好的，比起Swagger来说好多了，Postman默认提供了两种主题，一种亮色和一种暗色，可以通过左上角的File->Settings按钮打开。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_01.png)
+![](../../../../_assets/e94ef8d7224c83a10e2e582f.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_02.png)
+![](../../../../_assets/e16e1e1824a8180cbd119df3.webp)
 
 ### 调整字体大小
 
 可能界面默认的字体大小并不适合你，尤其是大屏幕的电脑，可以在View下的Zoom In和Zoom Out按钮进行放大和缩小。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_03.png)
+![](../../../../_assets/14016b982e48f2f3f8be9455.png)
 
 ## 进行接口调试
 
@@ -31,49 +31,49 @@
 
 ### 调用GET请求
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_04.png)
+![](../../../../_assets/ad5518634c4c873b56c2af06.png)
 
 ### 调用POST请求提交JSON格式数据
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_05.png)
+![](../../../../_assets/cae80534d251908f8b8b4e9e.png)
 
 ### 调用POST请求提交表单
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_06.png)
+![](../../../../_assets/883ce5fb701e2d315be9a9de.png)
 
 ### 调用文件上传接口
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_07.png)
+![](../../../../_assets/4c2d856dc24211d1bd350ea2.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_08.png)
+![](../../../../_assets/fce02db0727f15ec028e0c97.png)
 
 ### 调用需要登录的接口
 
 ### 调用登录接口获取令牌
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_09.png)
+![](../../../../_assets/b671af5b37b936656a2d8823.png)
 
 ### 设置令牌头并调用需要登录的接口
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_10.png)
+![](../../../../_assets/9d622d155c0346261e98c387.png)
 
 ## 调试文件的导入与导出
 
 ### 将调试接口信息进行保存
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_11.png)
+![](../../../../_assets/e7fd09622f29361222d448fe.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_12.png)
+![](../../../../_assets/01068783ad84efc7ab1c5eee.webp)
 
 ### 导出Collection中的调试信息
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_17.png)
+![](../../../../_assets/734152811be77fe174a1dd28.png)
 
 ### 导入Collection中的调试信息
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_18.png)
+![](../../../../_assets/25fd75c5303531c6525231b5.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_19.png)
+![](../../../../_assets/7f18a9a445e88a2c985ea8d3.webp)
 
 ## 使用过程中的一些技巧
 
@@ -82,27 +82,27 @@
 
 #### 添加本地环境
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_13.png)
+![](../../../../_assets/f76da7c26c8556879d2ce45f.png)
 
 #### 添加测试环境
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_14.png)
+![](../../../../_assets/139e4e0b84585777d904efcc.webp)
 
 #### 引用环境变量
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_15.png)
+![](../../../../_assets/0e39140e362d2c0fa6dfa70a.png)
 
 #### 环境变量的切换
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_16.png)
+![](../../../../_assets/5cfb8d14eb11b9c6733fea93.png)
 
 ### 设置通用的登录令牌
 
 当我们有很多接口需要登录令牌头时，如果以前使用的令牌失效了，那所有接口的令牌头都会需要修改，这里可以把登录令牌定义好，再引用，这样令牌失效了，只需要修改一处即可。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_20.png)
+![](../../../../_assets/9c03deeb9039abc7ca6c157d.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/postman_screen_21.png)
+![](../../../../_assets/29cf8034a27acdb603a050b4.png)
 
 ## 公众号
 

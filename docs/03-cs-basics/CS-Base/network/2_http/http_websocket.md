@@ -20,11 +20,11 @@
 
 影帝某辉老师跟你说"系兄弟就来砍我"。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/b8cca4b1291f25235bc8df3dddbb6da3.png)
+![图片](../../../../_assets/ba12249466c775e135ca0b5f.webp)
 
 来都来了，你就选了个角色进到了游戏界面里。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/95e5b4cee384b182d0e604378c3ca00a.jpeg)
+![图片](../../../../_assets/83a8b52797bc2c2f9a4e041d.webp)
 
 这时候，上来就是一个小怪，从远处走来，然后疯狂拿木棒子抽你。
 
@@ -61,7 +61,7 @@
 
 使用起来的体验就是，二维码出现后，手机扫一扫，然后在手机上点个确认，这时候**卡顿等个 1~2 秒**，页面才跳转。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/5e0e0e25e8aca80812c9a2892032111c.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 那么问题又来了，**有没有更好的解决方案？**
 
@@ -75,15 +75,15 @@
 
 这样就减少了 HTTP 请求的个数，并且由于大部分情况下，用户都会在某个 30 秒的区间内做扫码操作，所以响应也是及时的。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1058a96ba35215c0f30accc3ff5bb824.png)
+![图片](../../../../_assets/51f44a9f14f06e7ed544fcb9.webp)
 
 比如，某度云网盘就是这么干的。所以你会发现一扫码，手机上点个确认，电脑端网页就**秒跳转**，体验很好。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/a3a8c95b97d2bac26cfab123a4da68b2.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 像这种发起一个请求，在较长时间内等待服务器响应的机制，就是所谓的**长轮询机制**。我们常用的消息队列 RocketMQ 中，消费者去取数据时，也用到了这种方式。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/6173c1d25abc914ef17ee9e534ed6a5f.png)
+![图片](../../../../_assets/2dd8cc0e824ea5944fd670cc.webp)
 
 像这种，在用户不感知的情况下，服务器将数据推送给浏览器的技术，就是所谓的**服务器推送**技术，它还有个毫不沾边的英文名，**comet** 技术，大家听过就好。
 
@@ -111,7 +111,7 @@
 
 大家别被这个名字给带偏了。虽然名字带了个 socket，但其实 **socket 和 WebSocket 之间，就跟雷峰和雷峰塔一样，二者接近毫无关系**。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/3bbe4c5db972513f912d30ba8cbddd65.png)
+![图片](../../../../_assets/467d502e4d6cd452dd2fa853.webp)
 
 ### 怎么建立 WebSocket 连接
 
@@ -141,29 +141,29 @@ Connection: Upgrade\r\n
 
 HTTP 状态码=200（正常响应）的情况，大家见得多了。101 确实不常见，它其实是指**协议切换**。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/dea71991b336c876cae2e1ebdf03b62d.png)
+![图片](../../../../_assets/cab7ad19e0ae7247c9d36b16.webp)
 
 之后，浏览器也用同样的**公开算法**将 `Base64 码` 转成另一段字符串，如果这段字符串跟服务器传回来的**字符串一致**，那验证通过。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/117eebe06cc6b35ded3216a95706f080.png)
+![图片](../../../../_assets/38b37b8e73e7a241bde8ead8.webp)
 
 就这样经历了一来一回两次 HTTP 握手，WebSocket 就建立完成了，后续双方就可以使用 WebSocket 的数据格式进行通信了。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/f4edd3018914fe6eb38fad6aa3fd2d65.png)
+![图片](../../../../_assets/4047c0a586b64435633f5944.webp)
 
 ### WebSocket 抓包
 
 我们可以用 WireShark 抓个包，实际看下数据包的情况。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/f756ca625523f0f9d40a402465179bbe.png)
+![图片](../../../../_assets/a37a83981d01d50fee98c1de.webp)
 
 上面这张图，注意画了红框的第 `2445` 行报文，是 WebSocket 的**第一次握手**，意思是发起了一次带有 `特殊 Header` 的 HTTP 请求。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/82d65f08dad05e6b537ea06b94224a5f.png)
+![图片](../../../../_assets/8495166f8ca5078fbe9e7ed4.webp)
 
 上面这个图里画了红框的 `4714` 行报文，就是服务器在得到第一次握手后，响应的**第二次握手**，可以看到这也是个 HTTP 类型的报文，返回的状态码是 101。同时可以看到返回的报文 Header 中也带有各种 `WebSocket` 相关的信息，比如 `Sec-WebSocket-Accept`。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/382c7699530ea7e7b22f60bb68af21bd.png)
+![图片](../../../../_assets/7e77f489f15c4f594ac691c6.webp)
 
 上面这张图就是全貌了，从截图上的注释可以看出，WebSocket 和 HTTP 一样都是基于 TCP 的协议。**经历了三次 TCP 握手之后，利用 HTTP 协议升级为 WebSocket 协议**。
 
@@ -171,7 +171,7 @@ HTTP 状态码=200（正常响应）的情况，大家见得多了。101 确实�
 
 这就好像你喜欢的女生通过你要到了你大学室友的微信，然后他们自己就聊起来了。你能说这个女生是通过你去跟你室友沟通的吗？不能。你跟 HTTP 一样，都只是个**工具人**。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/2e9d4b1652bdfa1e3ae4bb24f70a1b5a.png)
+![图片](../../../../_assets/7ca8303f1d2a98e85b1ed412.webp)
 
 这就有点"**借壳生蛋**"的那意思。
 
@@ -183,7 +183,7 @@ HTTP 状态码=200（正常响应）的情况，大家见得多了。101 确实�
 
 数据包在 WebSocket 中被叫做**帧**，我们来看下它的数据格式长什么样子。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/3a63a86e5d7e72a37b9828fc6e65c21f.png)
+![图片](../../../../_assets/4792596e1a92db46603c19c6.webp)
 
 这里面字段很多，但我们只需要关注下面这几个。
 
@@ -195,7 +195,7 @@ HTTP 状态码=200（正常响应）的情况，大家见得多了。101 确实�
 
 **payload 字段**：存放的是我们**真正想要传输的数据的长度**，单位是**字节**。比如你要发送的数据是 `字符串"111"`，那它的长度就是 `3`。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/437a076935f82be1d36960c9a4785fbd.png)
+![图片](../../../../_assets/f4695c99b5df651cf25f3485.webp)
 
 另外，可以看到，我们存放**payload 长度的字段有好几个**，我们既可以用最前面的 `7 bit`, 也可以用后面的 `7+16 bit` 或 `7+64 bit`。
 
@@ -207,21 +207,21 @@ WebSocket 会用最开始的 7 bit 做标志位。不管接下来的数据有多
 
 - 如果 `最开始的 7 bit` 的值是 0~125，那么它就表示了 **payload 全部长度**，只读最开始的 `7 个 bit` 就完事了。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/690f5a4deda2de50f3a35eddf0be4d75.png)
+![图片](../../../../_assets/b82a4cff5eab88bb1df13461.webp)
 
 - 如果是 `126（0x7E）`。那它表示 payload 的长度范围在 `126~65535` 之间，接下来还需要**再读 16 bit**。这 16 bit 会包含 payload 的真实长度。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/c815c9dabc02fceb42a98c762705af33.png)
+![图片](../../../../_assets/cc85782bcf7a7d5f5015fd10.webp)
 
 - 如果是 `127（0x7F）`。那它表示 payload 的长度范围 `>=65536`，接下来还需要**再读 64 bit**。这 64 bit 会包含 payload 的长度。这能放 2 的 64 次方 byte 的数据，换算一下好多个 TB，肯定够用了。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/192b22b4fe46e8dfb7b17549306d5998.png)
+![图片](../../../../_assets/a1c197722fa527c1e5884db2.webp)
 
 **payload data 字段**：这里存放的就是真正要传输的数据，在知道了上面的 payload 长度后，就可以根据这个值去截取对应的数据。
 
 大家有没有发现一个小细节，WebSocket 的数据格式也是**数据头（内含 payload 长度） + payload data** 的形式。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/d449242f1bf41c6f95a5314ec8311d0d.jpeg)
+![图片](../../../../_assets/ff664c2e0e6234a6d2c8650c.jpg)
 
 这是因为 TCP 协议本身就是全双工，但直接使用**纯裸 TCP** 去传输数据，会有**粘包**的"问题"。为了解决这个问题，上层协议一般会用**消息头 + 消息体**的格式去重新包装要发的数据。
 
@@ -229,7 +229,7 @@ WebSocket 会用最开始的 7 bit 做标志位。不管接下来的数据有多
 
 HTTP 协议和大部分 RPC 协议，以及我们今天介绍的 WebSocket 协议，都是这样设计的。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/b91fedb1856897c231b8fb5932b7b2d2.png)
+![图片](../../../../_assets/5fcc6a6dee7756623ada104b.webp)
 
 ### WebSocket 的使用场景
 
@@ -239,7 +239,7 @@ WebSocket 完美继承了 TCP 协议的**全双工**能力，并且还贴心的�
 
 回到文章开头的问题，在使用 WebSocket 协议的网页游戏里，怪物移动以及攻击玩家的行为是**服务器逻辑**产生的，对玩家产生的伤害等数据，都需要由**服务器主动发送给客户端**，客户端获得数据后展示对应的效果。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/31410d2e885aab55c2c588aad754bb5c.png)
+![图片](../../../../_assets/a1db4a5b781ac49d5642053d.webp)
 
 ## 总结
 
@@ -253,4 +253,4 @@ WebSocket 完美继承了 TCP 协议的**全双工**能力，并且还贴心的�
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」关注我***
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

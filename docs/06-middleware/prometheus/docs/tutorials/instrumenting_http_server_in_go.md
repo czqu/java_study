@@ -36,7 +36,7 @@ go build server.go
 
 Now open `http://localhost:8090/ping` in your browser and you must see `pong`.
 
-[![Server](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/server.png)](/assets/docs/tutorial/server.png)
+[![Server](../../../../_assets/31c4364c76e0d4ac79c0ece6.webp)](/assets/docs/tutorial/server.png)
 
 
 Now let's add a metric to the server which will instrument the number of requests made to the ping endpoint. The counter metric type is suitable for this as we know the request count doesn’t go down and only increases.
@@ -153,7 +153,7 @@ go run server.go
 
 After three requests to `http://localhost:8090/ping`, a request to `http://localhost:8090/metrics` returns metrics including:
 
-[![Metrics page showing go_threads, ping_request_count with a value of 3, and process_cpu_seconds_total](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/ping_metric.png)](/assets/docs/tutorial/ping_metric.png)
+[![Metrics page showing go_threads, ping_request_count with a value of 3, and process_cpu_seconds_total](../../../../_assets/2f03684e55cc7dce16fbd4dd.webp)](/assets/docs/tutorial/ping_metric.png)
 
 Here, the `ping_request_count` shows that the `/ping` endpoint was called 3 times.
 

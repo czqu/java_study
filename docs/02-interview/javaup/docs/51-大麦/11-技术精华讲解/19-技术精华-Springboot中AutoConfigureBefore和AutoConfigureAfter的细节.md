@@ -30,7 +30,7 @@ public class ConfB {
 
 **项目包结构**
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E6%8A%80%E6%9C%AF%E7%B2%BE%E5%8D%8E/%E9%A1%B9%E7%9B%AE%E5%8C%85%E7%BB%93%E6%9E%84.png" alt="表关系" width="40%" />
+<img src="../../../../../_assets/7fe43a5d781b54d4c6a595c2.webp" alt="表关系" width="40%" />
 
 
 此时resources中没有spring.factories

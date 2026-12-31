@@ -19,7 +19,7 @@ Output: [2,4,5,6]
 Here is a diagram of the above graph.
 ```
 
-![https://s3-lc-upload.s3.amazonaws.com/uploads/2018/03/17/picture1.png](https://s3-lc-upload.s3.amazonaws.com/uploads/2018/03/17/picture1.png)
+![https://s3-lc-upload.s3.amazonaws.com/uploads/2018/03/17/picture1.png](../../../../_assets/1e8072c4c00a54d7f821b2e3.webp)
 
 **Note**:
 

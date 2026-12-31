@@ -10,7 +10,7 @@ author: wjy-yy, Ir1d, Xeonacid
 
 在计算几何中用向量表示，整个题统一以向量的左侧或右侧为半平面．
 
-![半平面](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/hpi1.svg)
+![半平面](../../../../_assets/21d40f5c9940f293fb594f3e.svg)
 
 ### 半平面交
 
@@ -52,7 +52,7 @@ C 语言有一个库函数叫做 `atan2(double y,double x)`，可以返回 $\the
 
 对于当前向量，如果上一个交点在这条向量表示的半平面交的 **异侧**，那么上一条边就没有意义了．
 
-![单调队列](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/hpi2.svg)
+![单调队列](../../../../_assets/9c993b51f502e1d087accb0a.svg)
 
 如上图，假设取向量左侧半平面．极角排序后，遍历顺序应该是 $\vec a\to\vec b\to\vec c$．当 $\vec a$ 和 $\vec b$ 入队时，在交点数组里会产生一个点 $D$（交点数组保存队列中相同下标的向量与前一向量的交点）．
 
@@ -60,7 +60,7 @@ C 语言有一个库函数叫做 `atan2(double y,double x)`，可以返回 $\the
 
 还有一种可能：接近结束时，新加入的向量会从队首开始造成影响．
 
-![队首影响](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/hpi7.svg)
+![队首影响](../../../../_assets/cd79d504b2efdbfbf7c44fb7.svg)
 
 仍然假设取向量左侧半平面．加入向量 $\vec f$ 之后，第一个交点 $G$ 就在 $\vec f$ 的右侧，我们把上面的判断标准逆过来看，就知道此时应该删除向量 $\vec a$，也即 **队首** 的向量．
 
@@ -78,15 +78,15 @@ C 语言有一个库函数叫做 `atan2(double y,double x)`，可以返回 $\the
 
 当出现一个可以把队列里的点全部弹出去的向量（即所有队列里的点都在该向量的右侧），则我们 **必须** 先处理队尾，再处理队首．因此在循环中，我们先枚举 `--r;` 的部分，再枚举 `++l;` 的部分，才不会错．原因如下．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/hpi4.svg)
+![](../../../../_assets/b1f468b335d42b72474b4a0e.svg)
 
 一般情况下，我们在队列（队列顺序为 $\left\{\vec{u},\vec{v}\right\}$）后面加一条边（向量 $\vec w$），会产生一个交点 $N$，缩小 $\vec{v}$ 后面的范围．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/hpi5.svg)
+![](../../../../_assets/63014d2bf171432c75a1e4cc.svg)
 
 但是毕竟不是每次操作都是一般的，因此可能会有把 $M$ 点「挤出去」的情况．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/hpi6.svg)
+![](../../../../_assets/b96a824e75e82740dc9feea5.svg)
 
 如果此时出现了向量 $\vec a$，使得 $M$ 在 $\vec a$ 的右侧，那么 $M$ 就要出队了．此时如果从队首枚举 `++l`，显然是扩大了范围．实际上 $M$ 点是由 $\vec u$ 和 $\vec v$ 共同构成的，因此需要考虑影响到现有进程的是 $\vec u$ 还是 $\vec v$．极角排序后，向量按逆时针排列，所以 $\vec v$ 的影响要更大一些．
 

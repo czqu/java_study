@@ -46,7 +46,7 @@ UI UX Pro Max 是一个专注于前端界面设计的Agent Skill，它把专业�
 - **官网地址**：[https://ui-ux-pro-max-skill.nextlevelbuilder.io](https://ui-ux-pro-max-skill.nextlevelbuilder.io)
 - **GitHub地址**：[https://github.com/nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
 
-![UI UX Pro Max 官网](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/skills/UI-UX-Pro-Max.png)
+![UI UX Pro Max 官网](../../../../../_assets/1c6da8c12c35ab30e09ef97a.webp)
 
 ## 安装步骤
 
@@ -62,7 +62,7 @@ npm install -g uipro-cli
 
 安装完成后，可以运行 `uipro --help` 确认安装成功。
 
-![UI UX Pro Max 官网](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/skills/uipro--help.png)
+![UI UX Pro Max 官网](../../../../../_assets/a714ff32e380558ad29935f3.webp)
 
 ### 第二步：进入项目目录
 
@@ -82,7 +82,7 @@ uipro init --ai codex
 
 这条命令会在当前项目目录下创建 `.codex/skills/ui-ux-pro-max/` 目录，并下载Skill的完整文件。
 
-![UI UX Pro Max 官网](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/skills/uiproinit--aicodex.png)
+![UI UX Pro Max 官网](../../../../../_assets/b58c44fa18527cbb3ac640b8.webp)
 
 ### 第四步（可选）：全局安装
 
@@ -103,7 +103,7 @@ uipro init --ai codex --global
 
 安装完成后，我们来看一下实际生成的目录结构：
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/skills/ui-ux-pro-max%E7%BB%93%E6%9E%84.png" alt="结构" width="35%" />
+<img src="../../../../../_assets/ed1928ac7b8c740139e6b0c6.webp" alt="结构" width="35%" />
 
 ```
 .codex/
@@ -150,7 +150,7 @@ uipro init --ai codex --global
 
 如果Skill安装成功，Codex会自动识别到这是一个UI设计相关的任务，激活UI UX Pro Max技能，然后给出专业的配色建议。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/skills/%E6%BF%80%E6%B4%BBUIUXProMax%E6%8A%80%E8%83%BD.png" alt="结构" width="100%" />
+<img src="../../../../../_assets/96625cda2603d4a2efdcaf75.webp" alt="结构" width="100%" />
 
 ## 其他常用命令
 

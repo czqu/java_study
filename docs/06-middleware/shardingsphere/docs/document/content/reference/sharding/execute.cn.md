@@ -74,7 +74,7 @@ ShardingSphere 最初将使用何种模式的决定权交由用户配置，让�
 
 2. 通过下图的公式，可以获得每个数据库实例在 `maxConnectionSizePerQuery` 的允许范围内，每个连接需要执行的 SQL 路由结果组，并计算出本次请求的最优连接模式。
 
-![连接模式计算公式](https://shardingsphere.apache.org/document/current/img/sharding/connection_mode_cn.png)
+![连接模式计算公式](../../../../../../../_assets/b0f7a06c6df571d08b5b2436.webp)
 
 在 maxConnectionSizePerQuery 允许的范围内，当一个连接需要执行的请求数量大于 1 时，意味着当前的数据库连接无法持有相应的数据结果集，则必须采用内存归并；
 反之，当一个连接需要执行的请求数量等于 1 时，意味着当前的数据库连接可以持有相应的数据结果集，则可以采用流式归并。
@@ -89,7 +89,7 @@ ShardingSphere 最初将使用何种模式的决定权交由用户配置，让�
 则有可能出现查询 A 已获取到该数据源的 1 个数据库连接，并等待获取另一个数据库连接；而查询 B 也已经在该数据源上获取到的一个数据库连接，并同样等待另一个数据库连接的获取。
 如果数据库连接池的允许最大连接数是 2，那么这 2 个查询请求将永久的等待下去。下图描绘了死锁的情况。
 
-![获取资源死锁](https://shardingsphere.apache.org/document/current/img/sharding/dead_lock_cn.png)
+![获取资源死锁](../../../../../../../_assets/81ce2d2d0e728ccc3d475e5d.webp)
 
 ShardingSphere 为了避免死锁的出现，在获取数据库连接时进行了同步处理。
 它在创建执行单元时，以原子性的方式一次性获取本次 SQL 请求所需的全部数据库连接，杜绝了每次查询请求获取到部分资源的可能。
@@ -113,4 +113,4 @@ ShardingSphere 通过在执行准备阶段的获取的连接模式，生成内�
 
 执行引擎的整体结构划分如下图所示。
 
-![执行引擎流程图](https://shardingsphere.apache.org/document/current/img/sharding/execute_architecture_cn.png)
+![执行引擎流程图](../../../../../../../_assets/a3dbb61ebb2a93b8a97a461b.png)

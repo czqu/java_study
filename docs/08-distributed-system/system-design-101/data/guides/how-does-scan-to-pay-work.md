@@ -11,7 +11,7 @@ tags:
   - "QR Codes"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0323-scan-to-pay.png)
+![](../../../../_assets/17273442bd87d4a601cec619.webp)
 
 How do you pay from your digital wallet, such as Paypal, Paytm and Venmo, by scanning the QR code?
 

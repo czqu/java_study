@@ -77,7 +77,7 @@ It can provide users with flexibility thanks to custom systems based on multi-le
 
 ShardingSphere adopts the database plus design philosophy, which is committed to building the standards and ecology of the upper layer of the database and supplementing the missing capabilities of the database in the ecology.
 
-![Design](https://shardingsphere.apache.org/document/current/img/design_en.png)
+![Design](../../../../../../_assets/5547a29b80002fd1e010bbdd.webp)
 
 ### Connect: Create database upper level standard
 
@@ -89,7 +89,7 @@ It can further provide distributed capabilities and traffic enhancement function
 
 ### Pluggable: Building database function ecology
 
-![Overview](https://shardingsphere.apache.org/document/current/img/overview_en.png)
+![Overview](../../../../../../_assets/c1fcc3e98611da13f9f023ec.png)
 
 The pluggable architecture of Apache ShardingSphere is composed of three layers - L1 Kernel Layer, L2 Feature Layer and L3 Ecosystem Layer.
 
@@ -126,7 +126,7 @@ It can be considered as an enhanced version of the JDBC driver, which is fully c
 - Support any third-party database connection pool, such as DBCP, C3P0, BoneCP, HikariCP;
 - Support any kind of JDBC standard database: MySQL, PostgreSQL, Oracle, SQLServer and any JDBC adapted databases.
 
-![ShardingSphere-JDBC Architecture](https://shardingsphere.apache.org/document/current/img/shardingsphere-jdbc_v3.png)
+![ShardingSphere-JDBC Architecture](../../../../../../_assets/dc53f33f6e7328d66a1ea383.webp)
 
 |                        | ShardingSphere-JDBC | ShardingSphere-Proxy |
 |------------------------|---------------------|----------------------|
@@ -147,7 +147,7 @@ It can use any kind of terminal that is compatible with MySQL or PostgreSQL prot
 - Compatible with MySQL-based databases, such as MariaDB, and PostgreSQL-based databases, such as openGauss;
 - Applicable to any kind of client that is compatible with MySQL/PostgreSQL protocol, such as MySQL Command Client, MySQL Workbench, etc.
 
-![ShardingSphere-Proxy Architecture](https://shardingsphere.apache.org/document/current/img/shardingsphere-proxy_v2.png)
+![ShardingSphere-Proxy Architecture](../../../../../../_assets/9a588192cebe13948dae6110.webp)
 
 |                        | ShardingSphere-JDBC | ShardingSphere-Proxy   |
 |------------------------|---------------------|------------------------|
@@ -166,7 +166,7 @@ ShardingSphere-Proxy provides static entry and supports all languages, applicabl
 Apache ShardingSphere is an ecosystem composed of multiple access ports.
 By combining ShardingSphere-JDBC and ShardingSphere-Proxy, and using the same registry to configure sharding strategies, it can flexibly build application systems for various scenarios, allowing architects to freely adjust the system architecture according to the current businesses. 
 
-![ShardingSphere Hybrid Architecture](https://shardingsphere.apache.org/document/current/img/shardingsphere-hybrid-architecture_v2.png)
+![ShardingSphere Hybrid Architecture](../../../../../../_assets/c335b3abfb4d3fd443b65a5c.webp)
 
 ## Running Modes
 
@@ -191,7 +191,7 @@ We suggest using cluster mode in production environment.
 
 ## Roadmap
 
-![Roadmap](https://shardingsphere.apache.org/document/current/img/roadmap_en.png)
+![Roadmap](../../../../../../_assets/debd9def9c96319a12ffd34f.png)
 
 ## Get Involved
 

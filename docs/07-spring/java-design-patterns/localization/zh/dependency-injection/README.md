@@ -82,7 +82,7 @@ public class AdvancedWizard implements Wizard {
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/dependency-injection/etc/dependency-injection.png "Dependency Injection")
+![alt text](../../../../../_assets/1ed5067a6174e6ff6b9592a8.png "Dependency Injection")
 
 ## 适用性
 

@@ -11,7 +11,7 @@ tags:
   - "software development"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0032-oo-patterns-you-should-know.png)
+![](../../../../_assets/b4cb97a3c1e3113fceaa850e.webp)
 
 Patterns are reusable solutions to common design problems, resulting in a smoother, more efficient development process. They serve as blueprints for building better software structures. These are some of the most popular patterns:
 

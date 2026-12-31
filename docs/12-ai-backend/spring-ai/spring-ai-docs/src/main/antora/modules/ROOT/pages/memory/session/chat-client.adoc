@@ -30,11 +30,11 @@ What each gives on its own:
 
 Both live in `spring-ai-session-advisor`; the core module has no dependency on `ChatClient`.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/spring-ai-session-advisors.png[The session advisors around the tool-calling loop, width=900, align="center"]
+image::../../../../../../../../../../../_assets/e9b3a12b6cd1981f6c0d5477.webp[The session advisors around the tool-calling loop, width=900, align="center"]
 
 == What the advisors do
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-chat-client-sequence.svg[A ChatClient call through the session advisors, width=900, align="center"]
+image::../../../../../../../../../../../_assets/1cfdae32b44a4dbd42f6f284.svg[A ChatClient call through the session advisors, width=900, align="center"]
 
 On every model call the memory advisor:
 
@@ -52,7 +52,7 @@ On every `ChatClient` call the turn advisor finds or creates the session, and an
 
 `SessionAdvisors` builds both advisors at their default order around the tool-calling loop that the `ChatClient` registers itself: the turn advisor outside it (`Ordered.HIGHEST_PRECEDENCE + 200`) and the memory advisor inside it (`HIGHEST_PRECEDENCE + 1000`).
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-advisors-classes.svg[The session advisors, width=900, align="center"]
+image::../../../../../../../../../../../_assets/d8e71510e0f983fb52ca2d63.svg[The session advisors, width=900, align="center"]
 
 [source,java]
 ----

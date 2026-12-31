@@ -17,7 +17,7 @@
 
 Gradle provides an API that can split tasks into sections that can be executed in parallel.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/writing-tasks-5.png[]
+image::../../../../../_assets/9234616db6bed9bf84111097.webp[]
 
 This allows Gradle to fully utilize the resources available and complete builds faster.
 

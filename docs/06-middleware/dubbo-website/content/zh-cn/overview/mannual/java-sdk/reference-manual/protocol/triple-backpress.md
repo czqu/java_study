@@ -56,17 +56,17 @@ Dubbo 提供了一套与 gRPC 兼容的背压 API，位于 `org.apache.dubbo.com
 
 Triple 背压机制基于 HTTP/2 的流量控制能力实现，涉及以下几个层次：
 
-<img alt="" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/protocol/backpress.png"/>
+<img alt="" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/04b7445f1947a134083a77b6.webp"/>
 
 ### 网络层数据流转
 
 #### 发送端背压流程
 
-<img alt="" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/protocol/backpress-client.png"/>
+<img alt="" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/5bb02f8db36ebcc15f0d82fc.webp"/>
 
 #### 接收端背压流程
 
-<img alt="" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/protocol/backpress-server.png"/>
+<img alt="" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/e087a8ee6bbbca1c3615a934.webp"/>
 
 ### HTTP/2 流量控制器
 

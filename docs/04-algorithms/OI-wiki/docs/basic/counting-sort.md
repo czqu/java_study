@@ -29,7 +29,7 @@
 
 如果按照 $A$ 的逆序排列，那么显然排序后的数组将保持 $A$ 的原序（相同 key 值情况下），也即得到一种稳定的排序算法．
 
-![counting sort animate example](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/counting-sort-animate.svg)
+![counting sort animate example](../../../../_assets/1952a9b93039233f0a9544e3.svg)
 
 ## 性质
 

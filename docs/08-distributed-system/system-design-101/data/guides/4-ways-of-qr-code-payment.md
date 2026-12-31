@@ -11,7 +11,7 @@ tags:
   - Payments
 ---
 
-![](https://assets.bytebytego.com/diagrams/0310-qr-code.jpg)
+![](../../../../_assets/62573dd6bd3262316a140fea.webp)
 
 Payment through scanning QR code is very common, but do you know how many ways there are to do it?
 

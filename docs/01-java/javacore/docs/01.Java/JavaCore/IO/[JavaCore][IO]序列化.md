@@ -23,7 +23,7 @@ permalink: /pages/ce9efc62/
 
 序列化是将对象状态转换为可存储或可传输的字节流的过程，反序列化则是将字节流恢复为对象。Java 序列化广泛应用于 RPC 通信、分布式缓存、会话持久化等场景。除了 JDK 原生序列化，业界还有 Protobuf、Thrift、Hessian、JSON 等多种序列化方案。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/06/25578ae809114cc797d193be136ff9a1.png)
+![](../../../../../../_assets/79142d8cc9c4042d60cf33c7.webp)
 
 ## 序列化简介
 
@@ -32,7 +32,7 @@ permalink: /pages/ce9efc62/
 - **序列化（serialize）**：序列化是将对象转换为二进制数据。
 - **反序列化（deserialize）**：反序列化是将二进制数据转换为对象。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/06/ba8d88ee24c94088b3a389fc55e0bc18.png)
+![](../../../../../../_assets/ceba9c5d5d2b3ae03ec5232c.webp)
 
 **序列化用途**
 
@@ -117,7 +117,7 @@ public class SerializeDemo01 {
 
 JDK 的序列化过程是怎样完成的呢？
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/06/941b3ab21f1c4d73b1cb0e2d0dc12ca6.png)
+![](../../../../../../_assets/07cab55646c2a3a3d010fbc8.webp)
 
 图来自 RPC 实战与核心原理 - 序列化
 

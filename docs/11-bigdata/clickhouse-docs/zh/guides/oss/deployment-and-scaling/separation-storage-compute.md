@@ -156,7 +156,7 @@ keywords: ['存储', '计算', '架构', '可扩展性', '云']
 
     <div className="ch-image-md">
       <Frame>
-        ![采用存储与计算分离的 S3 存储桶示例](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/s3_bucket_example.webp)
+        ![采用存储与计算分离的 S3 存储桶示例](../../../../../../_assets/5aeaefb0926a7bfe1af6cf31.webp)
       </Frame>
     </div>
   </Step>

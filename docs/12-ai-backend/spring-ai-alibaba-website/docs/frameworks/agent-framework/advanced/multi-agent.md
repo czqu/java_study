@@ -123,7 +123,7 @@ ReactAgent reviewerAgent = ReactAgent.builder()
 3. **Agent B**处理并传递给**Agent C**
 4. 最后一个Agent返回最终结果
 
-![Spring AI Alibaba SequentialAgent](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/multi-agent/sequential.png)
+![Spring AI Alibaba SequentialAgent](../../../../../../_assets/0174753f942fa57fd2f3ccaf.webp)
 
 #### 实现
 
@@ -235,7 +235,7 @@ if (result.isPresent()) {
 2. 所有Agent**并行**处理
 3. 结果被**合并**成单一输出
 
-![Spring AI Alibaba ParallelAgent](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/multi-agent/parallel.png)
+![Spring AI Alibaba ParallelAgent](../../../../../../_assets/113bf1d7df814ffe805efdf9.webp)
 
 #### 实现
 
@@ -351,7 +351,7 @@ ParallelAgent parallelAgent = ParallelAgent.builder()
 3. **选中的子Agent**处理请求
 4. 结果返回给用户
 
-![Spring AI Alibaba LlmRoutingAgent](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/multi-agent/routing.png)
+![Spring AI Alibaba LlmRoutingAgent](../../../../../../_assets/3b20643fa99f1e165419f3d2.webp)
 
 #### 实现
 
@@ -611,7 +611,7 @@ LlmRoutingAgent routingAgent = LlmRoutingAgent.builder()
    - 继续路由到另一个子Agent（多步骤任务）
    - 返回 `FINISH` 完成任务
 
-![Spring AI Alibaba SupervisorAgent](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/multi-agent/supervisor.png)
+![Spring AI Alibaba SupervisorAgent](../../../../../../_assets/00780289101832efe3fac348.webp)
 
 #### 实现
 

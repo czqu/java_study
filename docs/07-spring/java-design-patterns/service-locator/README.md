@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Service Locator sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/service-locator/etc/service-locator-sequence-diagram.png)
+![Service Locator sequence diagram](../../../_assets/634c5da11e62869cb6201343.webp)
 
 ## Programmatic Example of Service Locator Pattern in Java
 

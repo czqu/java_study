@@ -1,6 +1,6 @@
 # 动态规划
 
-![动态规划](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_dynamic_programming.jpg)
+![动态规划](../../../../_assets/ca389f2d1ddbd62b03d8694c.webp)
 
 !!! abstract
 

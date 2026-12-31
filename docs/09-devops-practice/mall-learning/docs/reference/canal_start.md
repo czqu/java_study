@@ -12,7 +12,7 @@ canal主要用途是对MySQL数据库增量日志进行解析，提供增量数�
 
 canal会模拟MySQL主库和从库的交互协议，从而伪装成MySQL的从库，然后向MySQL主库发送dump协议，MySQL主库收到dump请求会向canal推送binlog，canal通过解析binlog将数据同步到其他存储中去。
 
-![canal工作原理图](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_01.png)
+![canal工作原理图](../../../../_assets/d98cfe2a9afa18fdee535306.webp)
 
 ## canal使用
 
@@ -22,7 +22,7 @@ canal会模拟MySQL主库和从库的交互协议，从而伪装成MySQL的从�
 
 - 首先我们需要下载canal的各个组件`canal-server`、`canal-adapter`、`canal-admin`，下载地址：https://github.com/alibaba/canal/releases
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_02.png)
+![](../../../../_assets/febfde93fb76bdfcf17c5960.png)
 
 - canal的各个组件的用途各不相同，下面分别介绍下：
     - canal-server（canal-deploy）：可以直接监听MySQL的binlog，把自己伪装成MySQL的从库，只负责接收数据，并不做处理。
@@ -362,7 +362,7 @@ PUT canal_product
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_03.png)
+![](../../../../_assets/40fc3feb1424ec9b86a246db.png)
 
 - 创建完成后可以查看下索引的结构；
 
@@ -370,7 +370,7 @@ PUT canal_product
 GET canal_product/_mapping
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_04.png)
+![](../../../../_assets/3ea07e65aaccd8a8f9c9fb58.png)
 
 - 之后使用如下SQL语句在数据库中创建一条记录；
 
@@ -384,7 +384,7 @@ INSERT INTO product ( id, title, sub_title, price, pic ) VALUES ( 5, '小米8', 
 GET canal_product/_search
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_05.png)
+![](../../../../_assets/d0f78dc46ff9a1613ccf7848.png)
 
 - 再使用如下SQL对数据进行修改；
 
@@ -394,7 +394,7 @@ UPDATE product SET title='小米10' WHERE id=5
 
 - 修改成功后，在Elasticsearch中搜索下，发现数据已经修改了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_06.png)
+![](../../../../_assets/38fec3cf7610fcbe6bdf5c62.png)
 
 - 再使用如下SQL对数据进行删除操作；
 
@@ -404,7 +404,7 @@ DELETE FROM product WHERE id=5
 
 - 删除成功后，在Elasticsearch中搜索下，发现数据已经删除了，至此MySQL同步到Elasticsearch的功能完成了！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_07.png)
+![](../../../../_assets/27190e9f3f768710a88835f8.png)
 
 ### canal-admin使用
 
@@ -433,7 +433,7 @@ DELETE FROM product WHERE id=5
 
 - 创建canal-admin需要使用的数据库`canal_manager`，创建SQL脚本为`/mydata/canal-admin/conf/canal_manager.sql`，会创建如下表；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_08.png)
+![](../../../../_assets/1b02e8ffd567beda07f4451c.png)
 
 - 修改配置文件`conf/application.yml`，按如下配置即可，主要是修改数据源配置和`canal-admin`的管理账号配置，注意需要用一个有读写权限的数据库账号，比如管理账号`root:root`；
 
@@ -498,11 +498,11 @@ tail -f logs/admin.log
 
 - 访问canal-admin的Web界面，输入账号密码`admin:123456`即可登录，访问地址：http://192.168.3.101:8089
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_09.png)
+![](../../../../_assets/73b68c2b130d15452ab31b7b.png)
 
 - 登录成功后即可使用Web界面操作canal-server。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/canal_start_10.png)
+![](../../../../_assets/98ecc830f40660d42aef419a.png)
 
 ## 参考资料
 

@@ -35,7 +35,7 @@ Choose by what the other side speaks. A modern client cannot call a legacy serve
 
 The 2026-07-28 revision removes sessions and the `initialize` handshake. The modern client and server are built around that and share no types with the legacy ones:
 
-![MCP stack for the 2026-07-28 revision](https://raw.githubusercontent.com/modelcontextprotocol/java-sdk/5249165a597dec1b85e60dab7f33361eb79162fa/docs/images/mcp-stack-modern.svg)
+![MCP stack for the 2026-07-28 revision](../../../_assets/ae3544202eb4a050af0e181b.svg)
 
 - **Client/Server Layer (McpClient/McpServer)**: The client turns each call into a self-contained request. The server dispatches each request to a feature, which calls a repository you implement.
 - **No Session Layer**: Every request carries the protocol version and the client's capabilities in its `_meta`, so any server instance can answer any request.
@@ -47,13 +47,13 @@ The 2026-07-28 revision removes sessions and the `initialize` handshake. The mod
 
 A modern MCP client stands for one user. An application creates one client per user, and the clients of a server share one transport. Each call carries its user's context to the transport, which adds it to the request.
 
-![Modern Java MCP Client Architecture](https://raw.githubusercontent.com/modelcontextprotocol/java-sdk/5249165a597dec1b85e60dab7f33361eb79162fa/docs/images/java-mcp-client-architecture-modern.svg)
+![Modern Java MCP Client Architecture](../../../_assets/4c9e5072fb280f1304d7392b.svg)
 
 ### Server
 
 A modern MCP server keeps nothing between requests. Over Streamable HTTP, any number of identical instances can serve the same clients without sticky routing. Over STDIO the client starts the server as a process of its own.
 
-![Modern Java MCP Server Architecture](https://raw.githubusercontent.com/modelcontextprotocol/java-sdk/5249165a597dec1b85e60dab7f33361eb79162fa/docs/images/java-mcp-server-architecture-modern.svg)
+![Modern Java MCP Server Architecture](../../../_assets/7710caab372989072cee70b2.svg)
 
 ### Key Interactions
 
@@ -68,7 +68,7 @@ See [MCP Client (2026-07-28)](client-modern.md) and [MCP Server (2026-07-28)](se
 
 The legacy client and server keep a session between them, set up with an `initialize` handshake:
 
-![MCP Stack Architecture](https://raw.githubusercontent.com/modelcontextprotocol/java-sdk/5249165a597dec1b85e60dab7f33361eb79162fa/docs/images/mcp-stack.svg)
+![MCP Stack Architecture](../../../_assets/721881624146e468c9c760c8.svg)
 
 - **Client/Server Layer (McpClient/McpServer)**: The API you program against, in sync and async variants. McpClient handles the client-side protocol operations and McpServer the server-side ones.
 - **Session Layer (McpSession)**: Manages communication patterns and state. It matches requests with responses, in both directions, for as long as the connection lasts.
@@ -82,13 +82,13 @@ The legacy client and server keep a session between them, set up with an `initia
 
 An application creates one MCP client per server it uses. Each client holds its own session: to a remote server over Streamable HTTP or SSE, or to a local server process over STDIO.
 
-![Java MCP Client Architecture](https://raw.githubusercontent.com/modelcontextprotocol/java-sdk/5249165a597dec1b85e60dab7f33361eb79162fa/docs/images/java-mcp-client-architecture.svg)
+![Java MCP Client Architecture](../../../_assets/69ecdeb2b0d292e8d0136a02.svg)
 
 ### Server
 
 A legacy MCP server keeps one session per connected client, inside the server process. Over HTTP it runs in a web container. Over STDIO the client starts it as a process of its own.
 
-![Java MCP Server Architecture](https://raw.githubusercontent.com/modelcontextprotocol/java-sdk/5249165a597dec1b85e60dab7f33361eb79162fa/docs/images/java-mcp-server-architecture.svg)
+![Java MCP Server Architecture](../../../_assets/b80e122e4169f1385e93e66f.svg)
 
 ### Key Interactions
 

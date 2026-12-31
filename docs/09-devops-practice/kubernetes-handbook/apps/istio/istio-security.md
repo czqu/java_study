@@ -10,7 +10,7 @@ Istio Role-Based Access Control \(RBAC\) 提供了 namespace、service 以及 me
 * 支持认证：提供服务 - 服务和用户 - 服务的认证
 * 灵活：提供角色和角色绑定的自定义属性
 
-![image-20180423202459184](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-auth%20%282%29.png)
+![image-20180423202459184](../../../../_assets/db9f9b11be7ff18df3e007ac.webp)
 
 ### 开启 RBAC
 
@@ -74,7 +74,7 @@ spec:
 
 双向 TLS 为服务间通信提供了 TLS 认证，并提供管理系统自动管理密钥和证书的生成、分发、替换以及撤销。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-tls%20%283%29.png)
+![](../../../../_assets/183c8054c3322c67f1e27397.webp)
 
 ### 实现原理
 

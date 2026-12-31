@@ -1,7 +1,7 @@
 # Message Storage
 
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/images/rocketmq_storage_arch.png)
+![](../../../../_assets/b985e01fe83c87866feb8400.webp)
 
 Message storage is the most complicated and important part of RocketMQ. This section will describe the three aspects of RocketMQ:
 * Message storage architecture
@@ -32,7 +32,7 @@ In addition, RocketMQ mainly reads and writes files through `MappedByteBuffer`. 
 
 ## 3 Message Disk Flush
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/images/rocketmq_storage_flush.png)
+![](../../../../_assets/a0ebb0999321066cc48431ca.webp)
 
 
 * synchronous flush: As shown above, the RocketMQ's Broker will return a successful `ACK` response to the Producer after the message is truly persisted to disk. Synchronous flushing is a good guarantee for the reliability of MQ messages, but it will have a big impact on performance. Generally, it is suitable for financial business applications.

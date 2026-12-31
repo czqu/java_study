@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Fluent Interface sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/fluent-interface/etc/fluent-interface-sequence-diagram.png)
+![Fluent Interface sequence diagram](../../../_assets/d9ce5a9fd272a63232a3aeea.webp)
 
 ## Programmatic Example of Fluent Interface Pattern in Java
 

@@ -42,7 +42,7 @@ Wikipedia says
 
 Flowchart
 
-![Curiously Recurring Template Pattern flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/curiously-recurring-template-pattern/etc/crtp-flowchart.png)
+![Curiously Recurring Template Pattern flowchart](../../../_assets/8e2dd1f873238fefc6177834.webp)
 
 ## Programmatic example of CRTP in Java
 

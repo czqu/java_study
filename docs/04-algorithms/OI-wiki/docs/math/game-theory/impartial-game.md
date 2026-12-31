@@ -32,7 +32,7 @@ Nim 游戏中，局面可能的变化可以用博弈图来描述．
 ???+ example "例子"
     例如，对于初始局面有 $3$ 堆石子，且每堆石子的数量分别为 $1,1,2$ 的 Nim 游戏，可以绘制如下的博弈图：
     
-    ![博弈图的例子](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/game-theory/images/nim.svg)
+    ![博弈图的例子](../../../../../_assets/357f0e6afc9a638770efe28b.svg)
     
     马上就会提到，图中的红色结点表示必胜状态，黑色结点表示必败状态．
 

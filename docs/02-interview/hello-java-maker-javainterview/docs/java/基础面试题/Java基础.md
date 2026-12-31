@@ -33,7 +33,7 @@
 
 *   Jvm：在倒数第二层 由他可以在（最后一层的）各种平台上运行 Java Virtual Machine是Java虚拟机，Java程序需要运行在虚拟机上，不同的平台有自己的虚拟机，因此Java语言可以实现跨平台。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c434318a82~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/fdb959403456ec8ab08a2b35.webp)
 ### 什么是跨平台性？原理是什么
 
 *   所谓跨平台性，是指java语言编写的程序，一次编译后，可以在多个系统平台上运行。
@@ -124,7 +124,7 @@
 
 **Java基本数据类型图**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c434465b69~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/41db077b7d35de2a3f8a3153.webp)
 #### switch 是否能作用在 byte 上，是否能作用在 long 上，是否能作用在 String 上
 
 *   在 Java 5 以前，switch(expr)中，expr 只能是 byte、short、char、int。从 Java5 开始，Java 中引入了枚举类型，expr 也可以是 enum 类型，从 Java 7 开始，expr 还可以是字符串（String），但是长整型（long）在目前所有的版本中都是不可以的。
@@ -192,7 +192,7 @@
 
 **访问修饰符图**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c433bcfd38~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/956c343500a3971aa0c9462a.webp)
 ### 运算符
 
 #### &和&&的区别
@@ -909,7 +909,7 @@ public static void swap(int a, int b) {
 
 *   解析：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c436af3af1~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/e0518ce8a6f1dc31dd2538dd.webp)
 
 *   在swap方法中，a、b的值进行交换，并不会影响到 num1、num2。因为，a、b中的值，只是从 num1、num2 的复制过来的。也就是说，a、b相当于num1、num2 的副本，副本的内容无论怎么修改，都不会影响到原件本身。
 
@@ -936,7 +936,7 @@ public static void swap(int a, int b) {
 
 *   解析：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c4372f6ac8~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/c8d626813a246698e439cc84.webp)
 
 *   array 被初始化 arr 的拷贝也就是一个对象的引用，也就是说 array 和 arr 指向的时同一个数组对象。 因此，外部对引用对象的改变会反映到所对应的对象上。
 
@@ -975,11 +975,11 @@ public static void swap(int a, int b) {
 
 *   交换之前：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c445af6270~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/f38c7c4ace6b2367a647b442.webp)
 
 *   交换之后：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c45facc688~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/4b53fc117cacd177eeca06ed.webp)
 
 *   通过上面两张图可以很清晰的看出：`方法并没有改变存储在变量 s1 和 s2 中的对象引用。swap方法的参数x和y被初始化为两个对象引用的拷贝，这个方法交换的是这两个拷贝`
 
@@ -1030,11 +1030,11 @@ public static void swap(int a, int b) {
 
 `按操作方式分类结构图：`
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c4799a7a74~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/665e5bfab3e5a9f9f60b2bfd.webp)
 
 `按操作对象分类结构图：`
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744c479a04121~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/344a4f163163f612eb842f0c.webp)
 ### BIO,NIO,AIO 有什么区别?
 
 *   简答

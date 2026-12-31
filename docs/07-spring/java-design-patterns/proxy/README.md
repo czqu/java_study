@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Proxy sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/proxy/etc/proxy-sequence-diagram.png)
+![Proxy sequence diagram](../../../_assets/1646ee70649804c6d73ba499.webp)
 
 ## Programmatic Example of Proxy Pattern in Java
 

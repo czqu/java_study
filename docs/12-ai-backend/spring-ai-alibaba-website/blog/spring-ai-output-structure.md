@@ -15,11 +15,11 @@ category: article
 ## 理论部分
 
 大模型转换数据结构流程图
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/data_flow.png)
+![Image](../../../_assets/129e6a35f5bcbf517fa7b522.webp)
 
 Map、Bean、List转换器的底层实现
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/convert_base.png)
+![Image](../../../_assets/b16f2ab59ee9d28424d5db32.webp)
 
 ### FormatProvider（格式提供接口）
 
@@ -1458,11 +1458,11 @@ public class JsonController {
 
 无内置，可以看到返回上面有标json
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/json_none.png)
+![Image](../../../_assets/95e06d9c74c272de7f0750d9.webp)
 
 有内置，返回最纯粹的JSON格式
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/json_inter.png)
+![Image](../../../_assets/fd2c16ff848bb9657c809ec7.webp)
 
 ### Bean转换
 
@@ -1630,15 +1630,15 @@ public class BeanController {
 
 没有格式规定，反序列失败
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/serialize_no_format.png)
+![Image](../../../_assets/8dd61142c2998b8552293494.webp)
 
 ChatClient反序列化成功
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/serialize_client_format.png)
+![Image](../../../_assets/7f2160702b6160554248136c.webp)
 
 ChatModel反序列化成功
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/serialize_model_format.png)
+![Image](../../../_assets/52685d0b2a5f38a7f682ff0e.webp)
 
 ### Map及List转换
 
@@ -1735,11 +1735,11 @@ public class MapListController {
 
 map转换
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/map_convert.png)
+![Image](../../../_assets/9472a8fd8e4242b3120fae54.webp)
 
 list转换
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-output-structure/list_convert.png)
+![Image](../../../_assets/4ac9f056393c55f8070f88e6.webp)
 
 ## 参考资料
 

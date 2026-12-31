@@ -135,7 +135,7 @@ The hobbits are facing sunny weather now
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/observer/etc/observer.png)
+![alt text](../../../../../_assets/991851d5f736ced1a36c17ac.png)
 
 ## 적용 가능성
 

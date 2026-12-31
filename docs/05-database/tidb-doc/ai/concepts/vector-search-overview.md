@@ -45,7 +45,7 @@ TiDB 引入了专为优化向量嵌入存储与搜索设计的 [向量数据类�
 
 TiDB 向量搜索通过使用 [距离函数](/ai/reference/vector-search-functions-and-operators.md) 计算给定向量与数据库中已存储向量之间的距离，从而识别出 top-k 最近邻（KNN）向量。与查询向量距离最近的向量，代表在语义上最相似的数据。
 
-![The Schematic TiDB Vector Search](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/vector-search/embedding-search.png)
+![The Schematic TiDB Vector Search](../../../../_assets/6800776ad3f57b39e10fd127.webp)
 
 作为一款集成了向量搜索能力的关系型数据库，TiDB 允许你将数据及其对应的向量表示（即向量嵌入）一同存储在同一个数据库中。你可以选择以下任意一种存储方式：
 

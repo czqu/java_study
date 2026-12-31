@@ -93,7 +93,7 @@ nginx 普通的hash算法支持配置http变量值（例如url或者请求参数
 
 一旦有机器节点增加或者减少，只会附近的一个节点。例如如果t2节点被移除了，只会将原本由t2节点处理的请求分配给t1，而其他机器节点不会受影响。
 
-![这里写图片描述](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/SouthEast.png)
+![这里写图片描述](../../../_assets/4cf1152cb8956ea77fb19b1f.webp)
 
 ```bash
 upstream somestream {
@@ -112,7 +112,7 @@ upstream somestream {
 
 固定窗口算法指每个单位时间相对隔离，一个单位区间的请求量统计跟其他单位区间的请求量统计完全独立。当一个单位时间过期，自动进入下一个时间阶段重新进行计数，固定窗口计数器算法逻辑图如下，固定窗口计数器算法相对简单，但会存在临界问题（用户流量并不会像我们所期望的匀速请求，而是可能在某个时间点集中爆发，在一个窗口快结束的时候来了大量的请求，然后消耗完这个窗口的次数，然后在下个窗口刚开始又来了大量的请求，消耗完这个窗口的次数，这样在这个很短的时间间隔内，处理的请求数会超过>单个窗口的次数限制）
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640.png)
+![img](../../../_assets/13f0aba83097a326cebc05a8.webp)
 
 
 
@@ -122,9 +122,9 @@ upstream somestream {
 
 但是由于每次都需要统计单位时间的请求量，开销远大于固定窗口算法，所以在真实的业务环境中需要慎重使用滑动窗口算法。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20200606144302960.png)
+![img](../../../_assets/cc4d1db6e4c3cc6d6f63f500.webp)
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-1445199.jpeg)
+![img](../../../_assets/0a16821a8dbca4d167449884.webp)
 
 
 

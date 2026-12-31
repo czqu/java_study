@@ -37,7 +37,7 @@ keywords: ["Claude Code多Agent", "Subagent", "/subtask", "/fork", "Agent Teams"
 | 数据调查 Agent | 表结构和写入语句 | 只读搜索 | 索引、事务、并发窗口证据 |
 | 测试 Agent | 已确认的可疑路径 | 独立 Worktree 写测试 | 可复现用例和运行结果 |
 
-![库存重复入账的多Agent调查拓扑](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/multiagent-inventory-topology.png)
+![库存重复入账的多Agent调查拓扑](../../../../../_assets/49717d5b3de8c4320571e479.webp)
 
 这张任务图先解决了“哪些工作可以同时做”。接下来才轮到 Claude Code 里的具体机制。
 
@@ -122,7 +122,7 @@ Claude Code 内置的 Explore Subagent 擅长快速搜索和读取代码。当�
 
 如果后台任务很可能弹出权限请求，主线仍然要留意。把任务放进后台不等于它自动获得更多权限。
 
-![ClaudeCode的Context命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84subtask%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的Context命令](../../../../../_assets/0cf80066a364cec87c34a11c.webp)
 
 ## `/fork`适合保留现场后另开一条路
 
@@ -151,7 +151,7 @@ Claude Code 内置的 Explore Subagent 擅长快速搜索和读取代码。当�
 
 这样两个 Session 都从可核对的事实出发。Fork 只是复制起点，分支之间的结论整合仍要由人或某个明确的主线完成。
 
-![subtask与fork的会话关系图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/subtask-fork.png)
+![subtask与fork的会话关系图](../../../../../_assets/be2fb84494b7cddb1928bee9.webp)
 
 ## Agent Teams用于需要成员直接协作的任务
 
@@ -224,7 +224,7 @@ git worktree add ../inventory-replay-test -b review/inventory-replay-test
 
 Worktree 解决文件隔离，还没有解决逻辑冲突。两个分支如果都改了幂等组件，最终合并仍然可能冲突。分配任务时要标清目录所有权、公共接口变更和合并顺序。
 
-![共享目录与Git Worktree并行对比图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/worktree-comparison.png)
+![共享目录与Git Worktree并行对比图](../../../../../_assets/784bc8d72ac9c710baadf45d.webp)
 
 ## 多Agent的成本要怎么算
 

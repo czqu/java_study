@@ -14,11 +14,11 @@ head:
 
 如果是串行（按顺序依次执行每个任务）执行的话，接口的响应速度会非常慢。考虑到这些任务之间有大部分都是 **无前后顺序关联** 的，可以 **并行执行**，就比如说调用获取商品详情的时候，可以同时调用获取物流信息。通过并行执行多个任务的方式，接口的响应速度会得到大幅优化。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/serial-to-parallel.png)
+![](../../../../../_assets/6321298802e3d555ac7fbc3d.webp)
 
 对于存在前后调用顺序关系的任务，可以进行任务编排。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/serial-to-parallel2.png)
+![](../../../../../_assets/5e7e8a0cd35b469ede09be72.webp)
 
 1. 获取用户信息之后，才能调用商品详情和物流信息接口。
 2. 成功获取商品详情和物流信息之后，才能调用商品推荐接口。
@@ -81,11 +81,11 @@ public class CompletableFuture<T> implements Future<T>, CompletionStage<T> {
 
 可以看到，`CompletableFuture` 同时实现了 `Future` 和 `CompletionStage` 接口。
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/completablefuture-class-diagram.jpg)
+![](../../../../../_assets/72cc78a92caf8a2eded3eee9.jpg)
 
 `CompletableFuture` 除了提供了更为好用和强大的 `Future` 特性之外，还提供了函数式编程的能力。
 
-![](https://oss.javaguide.cn/javaguide/image-20210902092441434.png)
+![](../../../../../_assets/b99c59e9e5b358c2d128ef59.png)
 
 `Future` 接口有 5 个方法：
 
@@ -99,7 +99,7 @@ public class CompletableFuture<T> implements Future<T>, CompletionStage<T> {
 
 `CompletionStage` 接口中的方法比较多，`CompletableFuture` 的函数式能力就是这个接口赋予的。从这个接口的方法参数你就可以发现其大量使用了 Java8 引入的函数式编程。
 
-![](https://oss.javaguide.cn/javaguide/image-20210902093026059.png)
+![](../../../../../_assets/754e8418c91128eb33e62204.png)
 
 由于方法众多，所以这里不能一一讲解，下文中我会介绍大部分常见方法的使用。
 
@@ -557,7 +557,7 @@ try {
 
 假设分别用 `runAsync()` 提交 T1 和 T2，再用 `allOf(t1, t2).thenRunAsync(...)` 安排 T3。如果 T1 先失败，T3 还会执行吗？
 
-![T1 先结束时 allOf 仍要等待 T2，只有两者都成功才会通过 thenRunAsync 调度 T3](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-concurrent-questions-03/completablefuture-allof-join.svg)
+![T1 先结束时 allOf 仍要等待 T2，只有两者都成功才会通过 thenRunAsync 调度 T3](../../../../../_assets/27cef3176641a5394925ddf6.svg)
 
 T1 失败后，组合阶段会等 T2 结束再异常完成，T3 不会执行。只有 T1 和 T2 都正常完成，才会调度 T3。
 
@@ -713,7 +713,7 @@ CompletableFuture.runAsync(() -> {
 
 实际使用中，我们还可以利用或者参考现成的异步任务编排框架，比如京东的 [asyncTool](https://gitee.com/jd-platform-opensource/asyncTool)。
 
-![asyncTool README 文档](https://oss.javaguide.cn/github/javaguide/java/concurrent/asyncTool-readme.png)
+![asyncTool README 文档](../../../../../_assets/0650f728a34e62a49d90251e.webp)
 
 ## 后记
 

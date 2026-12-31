@@ -254,7 +254,7 @@ JConsole 是基于 JMX 的可视化监视、管理工具。可以很方便的监
 
 #### 连接 Jconsole
 
-![连接 Jconsole](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/pictures/jdk%E7%9B%91%E6%8E%A7%E5%92%8C%E6%95%85%E9%9A%9C%E5%A4%84%E7%90%86%E5%B7%A5%E5%85%B7%E6%80%BB%E7%BB%93/1JConsole%E8%BF%9E%E6%8E%A5.png)
+![连接 Jconsole](../../../../../_assets/7490f0970977806c08b7a9df.png)
 
 如果需要使用 JConsole 连接远程进程，可以在远程 Java 程序启动时加上下面这些参数:
 
@@ -275,7 +275,7 @@ JConsole 是基于 JMX 的可视化监视、管理工具。可以很方便的监
 
 #### 查看 Java 程序概况
 
-![查看 Java 程序概况 ](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/pictures/jdk%E7%9B%91%E6%8E%A7%E5%92%8C%E6%95%85%E9%9A%9C%E5%A4%84%E7%90%86%E5%B7%A5%E5%85%B7%E6%80%BB%E7%BB%93/2%E6%9F%A5%E7%9C%8BJava%E7%A8%8B%E5%BA%8F%E6%A6%82%E5%86%B5.png)
+![查看 Java 程序概况 ](../../../../../_assets/9c949b67feecba0ee584f1ec.png)
 
 #### 内存监控
 
@@ -287,7 +287,7 @@ JConsole 可以显示当前内存的详细信息。不仅包括堆内存/非堆�
 > - **老年代 GC（Major GC/Old GC）**：只针对老年代的收集。不同资料对 Major GC 的用法并不完全一致，有时也用它指整堆收集，因此阅读日志时应结合具体收集器和日志事件判断。
 > - **整堆收集（Full GC）**：对整个 Java 堆进行收集，通常会带来较长的停顿；耗时与堆大小、存活对象、收集器等因素有关，不能用固定倍数与 Minor GC 比较。
 
-![内存监控 ](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/pictures/jdk%E7%9B%91%E6%8E%A7%E5%92%8C%E6%95%85%E9%9A%9C%E5%A4%84%E7%90%86%E5%B7%A5%E5%85%B7%E6%80%BB%E7%BB%93/3%E5%86%85%E5%AD%98%E7%9B%91%E6%8E%A7.png)
+![内存监控 ](../../../../../_assets/4f4b8a7f550ee6505cfa74af.png)
 
 #### 线程监控
 
@@ -295,7 +295,7 @@ JConsole 可以显示当前内存的详细信息。不仅包括堆内存/非堆�
 
 最下面有一个“检测死锁 (D)”按钮，点击这个按钮可以自动为你找到发生死锁的线程以及它们的详细信息。
 
-![线程监控 ](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/pictures/jdk%E7%9B%91%E6%8E%A7%E5%92%8C%E6%95%85%E9%9A%9C%E5%A4%84%E7%90%86%E5%B7%A5%E5%85%B7%E6%80%BB%E7%BB%93/4%E7%BA%BF%E7%A8%8B%E7%9B%91%E6%8E%A7.png)
+![线程监控 ](../../../../../_assets/4364833adacc631edda93fa9.png)
 
 ### Visual VM:多合一故障处理工具
 

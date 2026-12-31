@@ -13,7 +13,7 @@
 ----
 补充一下MySQL binlog的一些技术背景：
 * MySQL的在记录DML(INSERT/UPDATE/DELETE)的binlog时，会由一个当前表结构snapshot的TableMap binlog来描述，然后跟着一条DML的binlog
-![image | center](https://cdn.yuque.com/lark/2018/png/5565/1522133102367-fab8de5a-33d0-4614-864b-343403f449cb.png "")
+![image | center](../../../_assets/ce661c05475292f8c8e53719.webp "")
 * TableMap对象里，会记录一些基本信息：列的数量、列类型精度、后续DML binlog里的数据存储格式等，但唯独没有记录列名信息、列编码、列类型，这也是大众业务理解binlog的基本诉求(但MySQL binlog只做同构重放，可以不关注这些)，所以canal要做的一件事就是补全对应的列信息. 
 
 ps. 针对复杂的一条update中包含多张表的更新时，大家可以观察一下Table\_map的特殊情况，留待有兴趣的同学发挥
@@ -50,7 +50,7 @@ ps. 针对复杂的一条update中包含多张表的更新时，大家可以观�
 
 
 ### 最终方案示意图
-![image.png | center | 752x482](https://cdn.yuque.com/lark/2018/png/5565/1522139354551-145cdf8a-321f-427c-ae60-1364c636ad48.png "")
+![image.png | center | 752x482](../../../_assets/1b05127c01ce165dd2aecf6b.webp "")
 名词解释：
 1. C0为初始化的checkpoint，拿到所有满足订阅条件的表结构
 2. D1为binlog日志流中的DDL，它会有时间戳T的标签，用于记录不同D1/D2之间的先后关系
@@ -88,7 +88,7 @@ public interface TableMetaTSDB {
 }
 ```
 
-![image.png | center | 551x428](https://cdn.yuque.com/lark/2018/png/5565/1522140855240-d39cc6f0-b4a1-482c-b689-6903e8e15f19.png "")
+![image.png | center | 551x428](../../../_assets/0481387eafa97dd7066ef5de.webp "")
    名词解释：
 1. 依赖了alibaba druid的DDL SQL解析能力，维护一份MemoryTableMeta，实时内存表结构
 2. 依赖DAO持久化存储的能力，记录WAL结果(每条DDL) +  checkpoint

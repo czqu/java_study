@@ -20,7 +20,7 @@ To use Apollo, you need to create a project as the first step.
 1. Open apollo-portal homepage
 2. Click "Create a project".
 
-![create-app-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-app-entry.png)
+![create-app-entry](../../../../../_assets/2ea106488e126b03f1341393.webp)
 
 3. Enter the project information
    * Department: Select the department where the application is located
@@ -28,13 +28,13 @@ To use Apollo, you need to create a project as the first step.
    * Application Name: the name of the application, used only for interface display
    * Application Manager: The person who selects it will be the administrator of the project by default, with permissions to manage project permissions, create clusters, create Namespace, etc.
 
-![create-app](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-app.png)
+![create-app](../../../../../_assets/b4df72aa7e3cd939fcf7640a.webp)
 
 4. Click Submit
 
    After successful creation, it will automatically jump to the project home page
 
-![app-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-created.png)
+![app-created](../../../../../_assets/7866b29e9ece9115ad059347.webp)
 
 ## 1.2 Project permission assignment
 
@@ -49,11 +49,11 @@ The project administrator has the following privileges.
 If you need someone else to be the project administrator, you can follow the steps below.
 
 1. Click "Manage Projects" on the left side of the page
-   * ![app-permission-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-permission-entry.png)
+   * ![app-permission-entry](../../../../../_assets/1f875607d2ebf1246e2cf897.webp)
 
 2. Search for the member you want to add and click Add
-   * ![app-permission-search-user](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-permission-search-user.png)
-   * ![app-permission-user-added](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-permission-user-added.png)
+   * ![app-permission-search-user](../../../../../_assets/11c9796a41da94dd20a06039.webp)
+   * ![app-permission-user-added](../../../../../_assets/5a18251f93c205d62c44c216.webp)
 
 ### 1.2.2 Configuring editing and publishing permissions
 
@@ -68,13 +68,13 @@ Configuration permissions are divided into edit and publish.
 After the project is created, there are no editing and publishing permissions assigned to the configuration by default, and the project administrator needs to authorize it.
 
 1. Click the authorization button of the namespace application
-   * ![namespace-permission-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-entry.png)
+   * ![namespace-permission-entry](../../../../../_assets/a31e621dcc412bed90fefda6.webp)
 
 2. Assign the modify permission
-   * ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+   * ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
 
 3. Assign publish privileges
-   * ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+   * ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 ### 1.2.3 Configuring permissions for different dimensions
 
@@ -106,41 +106,41 @@ Explanation of different permission models：
 #### 1.2.3.1 All namespaces of App
 
 1. Click the authorization button of the application
-   * ![ns-permission-app-allns-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-allns-entry.png)
+   * ![ns-permission-app-allns-entry](../../../../../_assets/4218d3df3f8265b71f2398de.webp)
 
 2. Select "All environments"
-   * ![ns-permission-app-allns-select](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-allns-select.png)
+   * ![ns-permission-app-allns-select](../../../../../_assets/c39a47ff41b1021265385550.webp)
 
 3. Assign the modify permission
-   * ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+   * ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
 
 4. Assign publish privileges
-   * ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+   * ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 #### 1.2.3.2 All namespaces of App's env
 
 1. Click the authorization button of the application
-   * ![ns-permission-app-allns-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-allns-entry.png)
+   * ![ns-permission-app-allns-entry](../../../../../_assets/4218d3df3f8265b71f2398de.webp)
 
 2. Select the env
-   * ![ns-permission-app-env-ns-select](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-env-ns-select.png)
+   * ![ns-permission-app-env-ns-select](../../../../../_assets/9c83f4addaf1424ea428a2dc.webp)
 
 3. Assign the modify permission
-   * ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+   * ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
 
 4. Assign publish privileges
-   * ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+   * ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 #### 1.2.3.3 All namespaces of the cluster in App's env
 
 1. Click "Manage Cluster" to enter the management cluster page
-   * ![manage-cluster-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/manage-cluster-entry.png)
+   * ![manage-cluster-entry](../../../../../_assets/ad6129da8617ef8faff57a1a.webp)
 
 2. Click the authorization button of the Cluster you want to manage
-   * ![ns-permission-app-env-cluster-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-env-cluster-entry.png)
+   * ![ns-permission-app-env-cluster-entry](../../../../../_assets/e2d5b0777441c18ca97ab919.webp)
 
 3. Edit permissions
-   * ![ns-permission-app-env-cluster-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-env-cluster-edit.png)
+   * ![ns-permission-app-env-cluster-edit](../../../../../_assets/ce47d631b48c7e1a0dba393f.webp)
 
 ## 1.3 Adding configuration items
 
@@ -149,13 +149,13 @@ To edit the configuration, you need to have the edit permission of this Namespac
 ### 1.3.1 Adding configuration via form mode
 
 1. Click Add Configuration
-   * ![create-item-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-item-entry.png)
+   * ![create-item-entry](../../../../../_assets/a2715db99a5646147a59e3a7.webp)
 
 2. Enter a configuration item
-   * ![create-item-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-item-detail.png)
+   * ![create-item-detail](../../../../../_assets/cb6103a6a3afb8fa7655f346.webp)
 
 3. Click Submit
-   * ![item-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/item-created.png)
+   * ![item-created](../../../../../_assets/576f6da38d3c1c9c3be57aab.webp)
 
 ### 1.3.2 Editing via text mode
 
@@ -163,13 +163,13 @@ Apollo not only supports table mode to add and modify configurations one by one,
 This is especially useful for migrating from an existing properties file.
 
 1. Switch to text editing mode
-   ![text-mode-config-overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-config-overview.png)
+   ![text-mode-config-overview](../../../../../_assets/d318f35fb413d632d744b566.webp)
 
 2. Click the Modify Configuration button on the right
-   ![text-mode-config-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-config-entry.png)
+   ![text-mode-config-entry](../../../../../_assets/96ad490438bcde0aa1837a3d.webp)
 
 3. Enter the configuration entries and click on Submit Changes
-   ![text-mode-config-submit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-config-submit.png)
+   ![text-mode-config-submit](../../../../../_assets/a7a9936d9b6b2279c9c2165a.webp)
 
 ## 1.4 Publishing the configuration
 
@@ -178,10 +178,10 @@ The configuration will only really be used by the application after it has been 
 If you find that there is no publish button, you can ask the project administrator to authorize it.
 
 1. Click the "Publish button"
-   ![publish-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/hermes-portal-publish-entry.png)
+   ![publish-entry](../../../../../_assets/719b5107d13251be8d8651c1.webp)
 
 2. Fill in the information about the publish and click Publish
-   ![publish-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/hermes-portal-publish-detail.png)
+   ![publish-detail](../../../../../_assets/0c8cc269ba9baef9fa03dcc4.webp)
 
 ## 1.5 Application reads the configuration
 
@@ -207,11 +207,11 @@ The query here is a fuzzy search, where at least one of the key and value of the
 
 - Properties format configuration can be retrieved directly from the key and value
 
-![Configuration query-properties](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/en/images/Configuration%20query-properties.png)
+![Configuration query-properties](../../../../../_assets/ca04b75e777d0b211ce9a23b.webp)
 
 - xml, json, yml, yaml, txt and other formats configuration, because the storage of content-value storage, so you can key = content, value = configuration item content, retrieval
 
-![Configuration query-Non properties](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/en/images/Configuration%20query-Non%20properties.png)
+![Configuration query-Non properties](../../../../../_assets/0f04a22fce59544eba8fb7f9.webp)
 
 # II. Public component access guide
 
@@ -237,28 +237,28 @@ So, first perform the following steps in the common application access document,
 If you find no Add Namespace button, you can find the project administrator to authorize it.
 
 1. Click Add Namespace on the left side of the page
-   * ![create-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace.png)
+   * ![create-namespace](../../../../../_assets/57bde260644f04d0e1431fd4.webp)
 
 2. Click "Create New Namespace".
-   * ![create-namespace-select-type](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace-select-type.png)
+   * ![create-namespace-select-type](../../../../../_assets/41a5465c229fc73af04b817e.webp)
 
 3. Enter the namespace name for the public component. Note that the namespace name is globally unique.
    * Apollo will add the department name at the top by default
-   * ![create-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace-detail.png)
+   * ![create-namespace-detail](../../../../../_assets/9ae4b5debacc18c7935080c0.webp)
 
 4. After clicking Submit, the page will automatically jump to the Associated Namespace page
    * First, select all the environments and clusters that need to have this Namespace, it is generally recommended to select all of them.
    * Second, select the namespace you just created.
    * Finally, click Submit
-   Finally, click Submit * ![link-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/link-namespace-detail.png)
+   Finally, click Submit * ![link-namespace-detail](../../../../../_assets/1914c23512e70f0394bc3518.webp)
 
 5. After successful linking, the page will automatically jump to the Namespace permission management page
 
    1. Assign the permission to modify the namespace 
-      - ​	![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+      - ​	![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
 
    2. Assign permission to publish
-      - ​	![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+      - ​	![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 6. Click "Back" to return to the project page
 
@@ -269,13 +269,13 @@ To edit the configuration, you need to have the edit permission of this Namespac
 #### 2.2.2.1 Adding configuration via form mode
 
 1. Click Add Configuration
-   ![public-namespace-edit-item-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-edit-item-entry.png)
+   ![public-namespace-edit-item-entry](../../../../../_assets/dd1faf1d894f71598bf3f372.webp)
 
 2. Enter the configuration items
-   ![public-namespace-edit-item](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-edit-item.png)
+   ![public-namespace-edit-item](../../../../../_assets/45352fb517bdb0e00f15110f.webp)
 
 3. Click Submit
-   ![public-namespace-item-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-item-created.png)
+   ![public-namespace-item-created](../../../../../_assets/d9b03b98bd81b3e9131eb071.webp)
 
 #### 2.2.2.2 Edit by text mode
 
@@ -288,10 +288,10 @@ The configuration will only really be used by the application after it has been 
 If you find that there is no publish button, you can ask the project administrator to authorize it.
 
 1. Click the "Publish button"
-   ![public-namespace-publish-items-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-publish-items-entry.png)
+   ![public-namespace-publish-items-entry](../../../../../_assets/62d7ab5f8a467b06f4cfcb8e.webp)
 
 2. Fill in the information about publishing and click Publish
-   ![public-namespace-publish-items](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-publish-items.png)
+   ![public-namespace-publish-items](../../../../../_assets/0f9055b60a536e7e37063404.webp)
 
 ### 2.2.4 Application reading configuration
 
@@ -314,29 +314,29 @@ Here is how the application can override the configuration of the public compone
 1. Go to the home page of the application project that uses the public component and click the Add Namespace button on the left
    * So, in this example, we need to go to the home page of apollo-portal.
    * (Adding Namespace requires project administrator privileges, if you find no Add Namespace button, you can find the project administrator to authorize it)
-   * ![link-public-namespace-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/link-public-namespace-entry.png)
+   * ![link-public-namespace-entry](../../../../../_assets/19fe27ae366a0c0c8c2de098.webp)
 
 2. Find the namespace of the hermes producer and select which environments and clusters to associate with it
-   ![link-public-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/link-public-namespace.png)
+   ![link-public-namespace](../../../../../_assets/ac96494963528d1c9fb3eace.webp)
 
 3. After successful linking, the page will automatically jump to the Namespace permission management page
    1. Assign modify permission
-      ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+      ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
    2. Assign permission to publish
-      ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+      ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 4. Click "Back" to return to the project page
 
 ### 2.3.2 Overriding common component configuration
 
 1. Click Add Configuration
-   ![override-public-namespace-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-entry.png)
+   ![override-public-namespace-entry](../../../../../_assets/dd1faf1d894f71598bf3f372.webp)
 
 2. Enter the configuration items to be overridden
-   ![override-public-namespace-item](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item.png)
+   ![override-public-namespace-item](../../../../../_assets/32c80042764c0a0d8c81f81c.webp)
 
 3. Click Submit
-   ![override-public-namespace-item-done](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item-done.png)
+   ![override-public-namespace-item-done](../../../../../_assets/94eeb57e4a82c72d52ebdd60.webp)
 
 ### 2.3.3 Publish configuration
 
@@ -345,10 +345,10 @@ The configuration will only really be used by the application after it is publis
 To publish the configuration, you need to have the publish permission of this Namespace, if you find that there is no publish button, you can ask the project administrator to authorize it.
 
 1. Click the "Publish button"
-   ![override-public-namespace-item-publish-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item-publish-entry.png)
+   ![override-public-namespace-item-publish-entry](../../../../../_assets/316934ae5fd5cc15ac535ba0.webp)
 
 2. Fill in the information about the publication and click Publish
-   ![override-public-namespace-item-publish](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item-publish.png)
+   ![override-public-namespace-item-publish](../../../../../_assets/f86146f92ef6dab60ce423c0.webp)
 
 3. After the configuration is successfully published, the value of sender.batchSize read by the hermes producer client when running inside the apollo-portal application is 1000.
 
@@ -363,13 +363,13 @@ In this case, it can be solved by creating different clusters in Apollo.
 If you find that there is no Add Cluster button, you can ask the project administrator for authorization.
 
 1. Click the "Add Cluster" button on the left side of the page
-   * ![create-cluster](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-cluster.png)
+   * ![create-cluster](../../../../../_assets/1693f57593d719d171454136.webp)
 
 2. Enter the cluster name, select the environment and submit
-   * ![create-cluster-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-cluster-detail.png)
+   * ![create-cluster-detail](../../../../../_assets/8c710ed12539dd375bf07c3b.webp)
 
 3. Switch to the corresponding cluster, modify the configuration and release it
-   * ![config-in-cluster-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/cluster-created.png)
+   * ![config-in-cluster-created](../../../../../_assets/1bc9d6fc28b7a046d70ed29b.webp)
 
 4. With the above configuration, the application deployed in the SHAJQ server room will read the configuration under the SHAJQ cluster
 
@@ -403,67 +403,67 @@ The 100004458 (apollo-demo) project has two clients.
 1. 10.32.21.19
 2. 10.32.21.22
 
-![initial-instance-list](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/initial-instance-list.png)
+![initial-instance-list](../../../../../_assets/433b9618e3cedad2f2731116.webp)
 
 **Grayscale targets:**
 
 * Currently there is a configuration timeout=2000, we want to grayscale release timeout=3000 for 10.32.21.22 and still timeout=2000 for 10.32.21.19.
 
-![initial-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/initial-config.png)
+![initial-config](../../../../../_assets/ec0ac356da4b14988ad93c19.webp)
 
 ## 5.2 Creating greyscale
 
 First click the `create grayscale` button in the top right corner of the application namespace.
 
-![create-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/create-gray-release.png)
+![create-gray-release](../../../../../_assets/58fac733dc208bae0a0ca99a.webp)
 
 After clicking OK, the grayscale version is created successfully and the page will automatically switch to the `grayscale version` tab.
 
-![initial-gray-release-tab](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/initial-gray-release-tab.png)
+![initial-gray-release-tab](../../../../../_assets/9d6f6070927b4f1cb0414eef.webp)
 
 ## 5.3 Grayscale configuration
 
 Click on the `Configure main version`, the `Gray this configuration` button on the far right of the timeout configuration
 
-![initial-gray-release-tab](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/edit-gray-release-config.png)
+![initial-gray-release-tab](../../../../../_assets/5b8ce2a23a7bb7cc92f7fc74.webp)
 
 Fill in the popup box with the value to be grayed out: 3000 and click Submit.
 
-![submit-gray-release-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/submit-gray-release-config.png)
+![submit-gray-release-config](../../../../../_assets/8e21e97f4d51482e48a42a77.webp)
 
-![gray-release-config-submitted](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-config-submitted.png)
+![gray-release-config-submitted](../../../../../_assets/bff63ee59b53a2239387dc6e.webp)
 
 After the grayscale configuration, confirm the grayscale configuration and the major version configuration.
 
 Click on the `Grayscale Publish` button.
 
-![click-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/click-gray-release.png)
+![click-gray-release](../../../../../_assets/ab6811983a4c5e278a6311fd.webp)
 
 Confirm the grayscale configuration to be released by comparing the value of the major version and the published value of the grayscale version.
 
-![gray-release-diff-items](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-diff-items.png)
+![gray-release-diff-items](../../../../../_assets/32babf3660849f74b516f42a.webp)
 
 ## 5.4 Configuring grayscale rules
 
 Switch to the `Gray Rule` Tab and click the `Add Rule` button
 
-![new-gray-release-rule](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/new-gray-release-rule.png)
+![new-gray-release-rule](../../../../../_assets/8a179238225ad7bd82746731.webp)
 
 In the popup box `Grayed IP` dropdown box will show the list of machines currently using the configuration by default, select the IP we want to gray.
 
-![select-gray-release-ip](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/select-gray-release-ip.png )
+![select-gray-release-ip](../../../../../_assets/93168f66274129e1d4709b92.webp )
 
-![gray-release-ip-selected](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-ip-selected.png)
+![gray-release-ip-selected](../../../../../_assets/4da9bedd6137f77169ebd4e5.webp)
 
 In addition to the IP dimension, from version 2.0.0 onwards there is also support for identifying the list of instances in grayscale by label, which is suitable for scenarios where the IP is not fixed such as `Kubernetes`.
 
 Manually enter the label you want to set, and click the Add button when you're done.
 
-![manual-input-gray-release-label](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-label.png)
+![manual-input-gray-release-label](../../../../../_assets/427a5b195d92d1f17a706112.webp)
 
-![manual-input-gray-release-label-2](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-label2.png)
+![manual-input-gray-release-label-2](../../../../../_assets/ea68b28d7e86503f5f3d1db3.webp)
 
-![gray-release-rule-saved](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-rule-saved.png)
+![gray-release-rule-saved](../../../../../_assets/6d21b8aedf26e2f09a0de23b.webp)
 
 After the above rules are configured, the grayed configuration will take effect for instances with AppId `100004458`, IP `10.32.21.22` or `Label` marked as `myLabel` or `appLabel`.
 
@@ -471,9 +471,9 @@ After the above rules are configured, the grayed configuration will take effect 
 
 If the required IP is not found in the drop-down box, it means that the machine has not yet taken the configuration from Apollo, you can enter it by clicking Enter IP manually, and click the Add button after entering the IP.
 
-![manual-input-gray-release-ip](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-ip.png)
+![manual-input-gray-release-ip](../../../../../_assets/92265e293ce7a769535589b2.webp)
 
-![manual-input-gray-release-ip-2](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-ip-2.png)
+![manual-input-gray-release-ip-2](../../../../../_assets/df40c5b3db03f1588f937fc7.webp)
 
 >Note: For the grayscale rule of public Namespace, you need to specify the appId to be grayscale first, then select the IP and Label.
 
@@ -483,19 +483,19 @@ The configuration rules are in effect, but the grayscale configuration has not b
 
 Check the grayscale configuration section again, and if there are no problems, click `Grayscale Publish`.
 
-![prepare-to-do-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/prepare-to-do-gray-release.png)
+![prepare-to-do-gray-release](../../../../../_assets/2aafb62adc0b137f27c5d1cf.webp)
 
 In the popup box, you can see that the value of the master version is 2000 and the value of the gray version to be released is 3000. fill in the other information and click on release.
 
-![gray-release-confirm-dialog](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-confirm-dialog.png)
+![gray-release-confirm-dialog](../../../../../_assets/7ea72c6c197cf584e3e18d08.webp)
 
 After the release, switch to the `gray instance list` Tab and you can see that 10.32.21.22 has used the values of the gray release.
 
-![gray-release-instance-list](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-instance-list.png)
+![gray-release-instance-list](../../../../../_assets/69c86cd146cd0838f09e6fa3.webp)
 
 Switch to the `instance list` of the `master release` and you will see that only 10.32.21.19 of the master configuration is in use.
 
-![master-branch-instance-list](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/master-branch-instance-list.png)
+![master-branch-instance-list](../../../../../_assets/6dc3a22cbeaf64d1e69a74c1.webp)
 
 You can continue with configuration changes or rule changes later. Configuration changes need to click Gray Release before they take effect, and rule changes take effect in real time after the rule is clicked to complete.
 
@@ -509,29 +509,29 @@ The effect of a full release is that
 2. The configuration of the main version will be automatically published once
 3. In the full release page, you can choose whether to keep the current grayscale version, the default is not to keep.
 
-![prepare-to-full-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/prepare-to-full-release.png)
+![prepare-to-full-release](../../../../../_assets/9741b8753a8910617df94367.webp)
 
-![full-release-confirm-dialog](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/full-release-confirm-dialog.png)
+![full-release-confirm-dialog](../../../../../_assets/e033e70068dbe5b95670599f.webp)
 
-![full-release-confirm-dialog-2](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/full-release-confirm-dialog-2.png) 
+![full-release-confirm-dialog-2](../../../../../_assets/d20415ddb139a14a4aa396b8.webp) 
 
 I chose not to keep the grayscale version, so the effect after the release is that the configuration of the master version is updated and the grayscale version is deleted. Clicking on the instance list of the main version, you can see that 10.32.21.22 and 10.32.21.19 both use the latest configuration of the main version.
 
-![master-branch-instance-list-after-full-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/master-branch-instance-list-after-full-release.png)
+![master-branch-instance-list-after-full-release](../../../../../_assets/23de092ae3930c0426acd33a.webp)
 
 ## 5.7 Giving up grayscale
 
 If the grayscale version is not ideal or not needed anymore, you can click `Drop Grayscale`.
 
-![abandon-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/abandon-gray-release.png)
+![abandon-gray-release](../../../../../_assets/58b2f3988f8f97ca537237c6.webp)
 
 ## 5.8 Release History
 
 Click the `release history` button of the main release to see the release history of the current namespace's main release as well as the grayscale version.
 
-![view-release-history](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/view-release-history.png)
+![view-release-history](../../../../../_assets/d7239916df61d5b969b786f6.webp)
 
-![view-release-history-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/view-release-history-detail.png)
+![view-release-history-detail](../../../../../_assets/a2a1dbc5bfeff59f10f3acd1.webp)
 
 
 
@@ -548,7 +548,7 @@ The project members here are :
 
 The configuration is very simple. After logging in with your super administrator account, go to the `Administrator Tools - System Parameters` page and add or modify the `configView.memberOnly.envs` configuration item.
 
-![configView.memberOnly.envs](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/configure-view-permissions.png)
+![configView.memberOnly.envs](../../../../../_assets/03e726647f04ad2e23c4c67b.webp)
 
 ## 6.2 Configuring access keys
 
@@ -557,10 +557,10 @@ Apollo has added an access key mechanism since version 1.6.0, so that only authe
 Starting from 3.0.0, if `apollo.access-key.auto-provision.enabled` is set to `true` in each environment's `ApolloConfigDB.ServerConfig` (see [distributed deployment guide](en/deployment/distributed-deployment-guide?id=_3281-apolloaccess-keyauto-provisionenabled-auto-create-and-enable-an-accesskey-when-a-new-application-is-created)), then after you **create a new application** in Portal and it is synced to that environment, that environment will **automatically create one enabled access key** (random secret, FILTER mode), so you can skip manually creating and enabling a key on the Manage Keys page. If this option is off, follow the steps below as before.
 
 1. The project administrator opens the Manage Keys page
-   ![Admin Key Portal](https://user-images.githubusercontent.com/837658/94990081-f4d3cd80-05ab-11eb-9470-fed5ec6de92e.png)
+   ![Admin Key Portal](../../../../../_assets/e0c69a88ae6cc593d8be807a.webp)
 
 2. Generate an access key for each environment of the project, note that it is disabled by default, and it is recommended to turn it on after the clients are all configured
-   ![Key Configuration Page](https://user-images.githubusercontent.com/837658/94990150-788dba00-05ac-11eb-9a12-727fdb872e42.png)
+   ![Key Configuration Page](../../../../../_assets/6ed6ee21072b13bbb2bc6244.webp)
 
 3. Client-side [configure access key](en/client/java-sdk-user-guide?id=_1244-configuring-access-keys) .
 
@@ -575,7 +575,7 @@ Starting from version 2.4.0, apollo-portal adds the ability to globally search f
 
 Please note that modifications to system parameters may affect the performance of the search function, so you should perform adequate testing and ensure that you understand exactly what the parameters do before making changes.
 
-![System-parameterization-of-global-search-configuration-items](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/en/images/System-parameterization-of-global-search-configuration-items.png)
+![System-parameterization-of-global-search-configuration-items](../../../../../_assets/41b1c3978a371e0a3c5ed4f7.webp)
 
 
 
@@ -588,15 +588,15 @@ Starting from version 2.4.0, apollo-portal provides the function of checking the
 1. Log in to the Apollo Configuration Center interface with a super administrator account.
 2. Go to the `Administrator Tools - System Parameters - ConfigDB Configuration Management` page and add or modify the `namespace.num.limit.enabled` configuration item to true/false to enable/disable this function. It is disabled by default.
 
-   ![item-num-limit-enabled](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-num-limit-enabled.png)
+   ![item-num-limit-enabled](../../../../../_assets/1a35aa3762e698442a4319b8.webp)
 
 3. Go to the `Administrator Tools - System Parameters - ConfigDB Configuration Management` page to add or modify the `namespace.num.limit` configuration item to configure the upper limit of the number of namespaces under a single appld+cluster. The default value is 200
 
-   ![item-num-limit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-num-limit.png)
+   ![item-num-limit](../../../../../_assets/520de949b8d4a67aa0116d12.webp)
 
 4. Go to `Administrator Tools - System Parameters - ConfigDB Configuration Management` page to add or modify the `namespace.num.limit.white` configuration item to configure the whitelist for namespace quantity limit verification. Multiple AppIds are separated by English commas.
 
-   ![item-num-limit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-num-limit-white.png)
+   ![item-num-limit](../../../../../_assets/f646a49d0fa87b0a982ff88f.webp)
 
 
 ## 6.5 Limitation on the number of configuration items in a single namespace
@@ -606,10 +606,10 @@ Starting from version 2.4.0, apollo-portal provides the function of limiting the
 1. Log in to the Apollo Configuration Center interface with a super administrator account
 2. Go to the `Administrator Tools - System Parameters - ConfigDB Configuration Management` page and add or modify the `item.num.limit.enabled` configuration item to true/false to enable/disable this function.
 
-   ![item-num-limit-enabled](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/item-num-limit-enabled.png)
+   ![item-num-limit-enabled](../../../../../_assets/4d9696af3ab4fe1be071fa94.webp)
 3. Go to the `Admin Tools - System Parameters - ConfigDB Configuration Management` page and add or modify the `item.num.limit` configuration item to configure the upper limit of the number of items under a single Namespace.
 
-   ![item-num-limit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/item-num-limit.png)
+   ![item-num-limit](../../../../../_assets/e9204417dc9dc614ed05b1d3.webp)
 
 
 # VII. Best practices

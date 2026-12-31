@@ -6,7 +6,7 @@
 
 没错，我把 TCP 的"衣服扒光"了，就为了给大家看的清楚，嘻嘻。
 
-![提纲](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/2.jpg)
+![提纲](../../../../_assets/1039b4c4dc96c08036eb05c4.webp)
 
 ---
 
@@ -37,17 +37,17 @@ tcpdump 提供了大量的选项以及各式各样的过滤表达式，来帮助
 
 假设我们要抓取下面的 ping 的数据包：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/3.jpg)
+![](../../../../_assets/8244fe21d2fc3ec05719000f.webp)
 
 要抓取上面的 ping 命令数据包，首先我们要知道 ping 的数据包是 `icmp` 协议，接着在使用 tcpdump 抓包的时候，就可以指定只抓 icmp 协议的数据包：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/4.jpg)
+![](../../../../_assets/bb7251919af2f6b325112432.webp)
 
 那么当 tcpdump 抓取到 icmp 数据包后，输出格式如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/5.jpg)
+![](../../../../_assets/dfe7cb9a5524d09eb8585dbd.webp)
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/6.jpg)
+![](../../../../_assets/53c56ba3c24f17bfac7ef295.webp)
 
 从 tcpdump 抓取的 icmp 数据包，我们很清楚的看到 `icmp echo` 的交互过程了，首先发送方发起了 `ICMP echo request` 请求报文，接收方收到后回了一个 `ICMP echo reply` 响应报文，之后 `seq` 是递增的。
 
@@ -55,11 +55,11 @@ tcpdump 提供了大量的选项以及各式各样的过滤表达式，来帮助
 
 首先，先来看看常用的选项类，在上面的 ping 例子中，我们用过 `-i` 选项指定网口，用过 `-nn` 选项不对 IP 地址和端口名称解析。其他常用的选项，如下表格：
 
-![tcpdump 常用选项类](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/7.jpg)
+![tcpdump 常用选项类](../../../../_assets/c8ae4f5d7989b2e318a94efb.webp)
 
 接下来，我们再来看看常用的过滤表用法，在上面的 ping 例子中，我们用过的是 `icmp and host 183.232.231.174`，表示抓取 icmp 协议的数据包，以及源地址或目标地址为 183.232.231.174 的包。其他常用的过滤选项，我也整理成了下面这个表格。
 
-![tcpdump 常用过滤表达式类](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/8.jpg)
+![tcpdump 常用过滤表达式类](../../../../_assets/cc01a15d628aee60796ae504.webp)
 
 说了这么多，你应该也发现了，tcpdump 虽然功能强大，但是输出的格式并不直观。
 
@@ -71,18 +71,18 @@ Wireshark 除了可以抓包外，还提供了可视化分析网络包的图形�
 
 比如，拿上面的 ping 例子来说，我们可以使用下面的命令，把抓取的数据包保存到 ping.pcap 文件
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/9.jpg)
+![](../../../../_assets/2bd0564fe76ebec2af9cf1a5.webp)
 
 接着把 ping.pcap 文件拖到电脑，再用 Wireshark 打开它。打开后，你就可以看到下面这个界面：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/10.jpg)
+![](../../../../_assets/dfcfc066c3dc0d37b26d61b3.webp)
 
 
 是吧？在 Wireshark 的页面里，可以更加直观的分析数据包，不仅展示各个网络包的头部信息，还会用不同的颜色来区分不同的协议，由于这次抓包只有 ICMP 协议，所以只有紫色的条目。
 
 接着，在网络包列表中选择某一个网络包后，在其下面的网络包详情中，**可以更清楚的看到，这个网络包在协议栈各层的详细信息**。比如，以编号 1 的网络包为例子：
 
-![ping 网络包](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/11.jpg)
+![ping 网络包](../../../../_assets/b7b17a78aec6bee6f61ae2ac.webp)
 
 - 可以在数据链路层，看到 MAC 包头信息，如源 MAC 地址和目标 MAC 地址等字段；
 - 可以在 IP 层，看到 IP 包头信息，如源 IP 地址和目标 IP 地址、TTL、IP 包长度、协议等 IP 协议各个字段的数值和含义；
@@ -92,7 +92,7 @@ Wireshark 用了分层的方式，展示了各个层的包头信息，把“不�
 
 从 ping 的例子中，我们可以看到网络分层就像有序的分工，每一层都有自己的责任范围和信息，上层协议完成工作后就交给下一层，最终形成一个完整的网络包。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/12.jpg)
+![](../../../../_assets/c65571bb3eb696b582815b10.webp)
 
 ---
 
@@ -102,17 +102,17 @@ Wireshark 用了分层的方式，展示了各个层的包头信息，把“不�
 
 本次例子，我们将要访问的 http://192.168.3.200 服务端。在终端一用 tcpdump 命令抓取数据包：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/13.jpg)
+![](../../../../_assets/a73df66300f834596202fea2.webp)
 
 接着，在终端二执行下面的 curl 命令：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/14.jpg)
+![](../../../../_assets/3bc6a56dddada687e296647f.webp)
 
 最后，回到终端一，按下 Ctrl+C 停止 tcpdump，并把得到的 http.pcap 取出到电脑。
 
 使用 Wireshark 打开 http.pcap 后，你就可以在 Wireshark 中，看到如下的界面：
 
-![HTTP 网络包](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/15.jpg)
+![HTTP 网络包](../../../../_assets/ddd3cb85ab73760ea45529f3.webp)
 
 我们都知道 HTTP 是基于 TCP 协议进行传输的，那么：
 
@@ -124,7 +124,7 @@ Wireshark 用了分层的方式，展示了各个层的包头信息，把“不�
 Wireshark 可以用时序图的方式显示数据包交互的过程，从菜单栏中，点击 统计 (Statistics) -> 流量图 (Flow Graph)，然后，在弹出的界面中的「流量类型」选择「TCP Flows」，你可以更清晰的看到，整个过程中 TCP 流的执行过程：
 
 
-![TCP 流量图](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/16.jpg)
+![TCP 流量图](../../../../_assets/d097a30eb6c14481028f79e3.webp)
 
 > 你可能会好奇，为什么三次握手连接过程的 Seq 是 0？
 
@@ -132,17 +132,17 @@ Wireshark 可以用时序图的方式显示数据包交互的过程，从菜单�
 
 如果你想看到实际的序列号的值，可以右键菜单，然后找到「协议首选项」，接着找到「Relative Seq」后，把它给取消，操作如下：
 
-![取消序列号相对值显示](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/17.jpg)
+![取消序列号相对值显示](../../../../_assets/7e28257b614652f82d6d1815.webp)
 
 取消后，Seq 显示的就是真实值了：
 
-![TCP 流量图](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/18.jpg)
+![TCP 流量图](../../../../_assets/472de5fe5169f348ed811c75.webp)
 
 可见，客户端和服务端的序列号实际上是不同的，序列号是一个随机值。
 
 这其实跟我们书上看到的 TCP 三次握手和四次挥手很类似，作为对比，你通常看到的 TCP 三次握手和四次挥手的流程，基本是这样的：
 
-![TCP 三次握手和四次挥手的流程](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/19.jpg)
+![TCP 三次握手和四次挥手的流程](../../../../_assets/bc313847ade92fd647cbd593.webp)
 
 
 > 为什么抓到的 TCP 挥手是三次，而不是书上说的四次？
@@ -178,7 +178,7 @@ TCP 三次握手的过程相信大家都背的滚瓜烂熟，那么你有没有�
 
 本次实验用了两台虚拟机，一台作为服务端，一台作为客户端，它们的关系如下：
 
-![实验环境](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/21.jpg)
+![实验环境](../../../../_assets/ee8951df505967b3599437ac.webp)
 
 - 客户端和服务端都是 CentOs 6.5 Linux，Linux 内核版本 2.6.32
 - 服务端 192.168.12.36，apache web 服务
@@ -188,21 +188,21 @@ TCP 三次握手的过程相信大家都背的滚瓜烂熟，那么你有没有�
 
 为了模拟 TCP 第一次握手 SYN 丢包的情况，我是在拔掉服务器的网线后，立刻在客户端执行 curl 命令：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/22.jpg)
+![](../../../../_assets/b71faecaff8a269ca49a47fe.webp)
 
 其间 tcpdump 抓包的命令如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/23.jpg)
+![](../../../../_assets/d13dcd9dbcd184453dd19a22.webp)
 
 过了一会，curl 返回了超时连接的错误：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/24.jpg)
+![](../../../../_assets/74dcf131b75cd21daa5c2d75.webp)
 
 从 `date` 返回的时间，可以发现在超时接近 1 分钟的时间后，curl 返回了错误。
 
 接着，把 tcp_sys_timeout.pcap 文件用 Wireshark 打开分析，显示如下图：
 
-![SYN 超时重传五次](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/25.jpg)
+![SYN 超时重传五次](../../../../_assets/b21e08cd517cbae0ed032e5f.webp)
 
 从上图可以发现，客户端发起了 SYN 包后，一直没有收到服务端的 ACK，所以一直超时重传了 5 次，并且每次 RTO 超时时间是不同的：
 
@@ -232,29 +232,29 @@ $ echo 2 > /proc/sys/net/ipv4/tcp_syn_retries
 
 重传抓包后，用 Wireshark 打开分析，显示如下图：
 
-![SYN 超时重传两次](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/26.jpg)
+![SYN 超时重传两次](../../../../_assets/d3dbd39ce204f6451b5c49f7.webp)
 
 > 实验一的实验小结
 
 通过实验一的实验结果，我们可以得知，当客户端发起的 TCP 第一次握手 SYN 包，在超时时间内没收到服务端的 ACK，就会在超时重传 SYN 数据包，每次超时重传的 RTO 是翻倍上涨的，直到 SYN 包的重传次数到达 `tcp_syn_retries` 值后，客户端不再发送 SYN 包。
 
-![SYN 超时重传](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/27.jpg)
+![SYN 超时重传](../../../../_assets/7f4600e987a26aacc84bea1c.webp)
 
 ### 实验二：TCP 第二次握手 SYN、ACK 丢包
 
 为了模拟客户端收不到服务端第二次握手 SYN、ACK 包，我的做法是在客户端加上防火墙限制，直接粗暴的把来自服务端的数据都丢弃，防火墙的配置如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/28.jpg)
+![](../../../../_assets/aaa6c31eee156fb08884c361.webp)
 
 接着，在客户端执行 curl 命令：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/29.jpg)
+![](../../../../_assets/ed8ef8a9ae75def85c1e5860.webp)
 
 从 `date` 返回的时间前后，可以算出大概 1 分钟后，curl 报错退出了。
 
 客户端在这其间抓取的数据包，用 Wireshark 打开分析，显示的时序图如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/30.jpg)
+![](../../../../_assets/7f3ab8211e1e1b9f1adb1a58.webp)
 
 从图中可以发现：
 
@@ -296,7 +296,7 @@ $ cat /proc/sys/net/ipv4/tcp_synack_retries
 
 把抓取的数据包，用 Wireshark 打开分析，显示的时序图如下： 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/31.jpg)
+![](../../../../_assets/f895b0c2570ae6b15b872b76.webp)
 
 从上图，我们可以分析出：
 
@@ -312,7 +312,7 @@ $ echo 1 > /proc/sys/net/ipv4/tcp_syn_retries
 
 依然保持一样的实验步骤进行操作，接着把抓取的数据包，用 Wireshark 打开分析，显示的时序图如下： 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/32.jpg)
+![](../../../../_assets/83674caf384fd23674e2e9dd.webp)
 
 可见：
 
@@ -331,39 +331,39 @@ $ echo 1 > /proc/sys/net/ipv4/tcp_syn_retries
 
 iptables 配置命令如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/33.jpg)
+![](../../../../_assets/811137636907ceb3c5fa8263.webp)
 
 接着，在客户端执行如下 tcpdump 命令：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/34.jpg)
+![](../../../../_assets/c8f32b1a94135d02adadb78a.webp)
 
 然后，客户端向服务端发起 telnet，因为 telnet 命令是会发起 TCP 连接，所以用此命令做测试：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/35.jpg)
+![](../../../../_assets/a6dac2a3b2e419255279ccf8.webp)
 
 此时，由于服务端收不到第三次握手的 ACK 包，所以一直处于 `SYN_RECV` 状态：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/36.jpg)
+![](../../../../_assets/b898682b324db64580d0d570.webp)
 
 而客户端是已完成 TCP 连接建立，处于 `ESTABLISHED` 状态：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/37.jpg)
+![](../../../../_assets/42526c84afe5d7e57777b2b2.webp)
 
 过了 1 分钟后，观察发现服务端的 TCP 连接不见了：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/38.jpg)
+![](../../../../_assets/1a8877b61197eb63ea7c8ca3.webp)
 
 过了 30 分钟，客户端依然还是处于 `ESTABLISHED` 状态：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/39.jpg)
+![](../../../../_assets/42526c84afe5d7e57777b2b2.webp)
 
 接着，在刚才客户端建立的 telnet 会话，输入 123456 字符，进行发送：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/40.jpg)
+![](../../../../_assets/b29db25d6d12a87a99e2adda.webp)
 
 持续「好长」一段时间，客户端的 telnet 才断开连接：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/41.jpg)
+![](../../../../_assets/f84fc1d13944bf4723e7e040.webp)
 
 
 以上就是本次的实现三的现象，这里存在两个疑点：
@@ -373,7 +373,7 @@ iptables 配置命令如下：
 
 不着急，我们把刚抓的数据包，用 Wireshark 打开分析，显示的时序图如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/42.jpg)
+![](../../../../_assets/053e534d6640264d2a41c2d8.webp)
 
 上图的流程：
 
@@ -420,7 +420,7 @@ net.ipv4.tcp_keepalive_probes=9
 
 也就是说在 Linux 系统中，最少需要经过 2 小时 11 分 15 秒才可以发现一个「死亡」连接。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/43.jpg)
+![](../../../../_assets/47b2e9c9e880331808f55bfb.webp)
 
 这个时间是有点长的，所以如果我抓包足够久，或许能抓到探测报文。
 
@@ -445,11 +445,11 @@ net.ipv4.tcp_keepalive_probes=9
 
 但是在下一次（不是同个 TCP 连接的下一次）发起 HTTP GET 请求时，经历的 RTT 也是一样，如下图：
 
-![常规 HTTP 请求](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/44.jpg)
+![常规 HTTP 请求](../../../../_assets/62c8a8913fdb4fb9199e3684.webp)
 
 在 Linux 3.7 内核版本中，提供了 TCP Fast Open 功能，这个功能可以减少 TCP 连接建立的时延。
 
-![常规 HTTP 请求 与 Fast  Open HTTP 请求](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/45.jpg)
+![常规 HTTP 请求 与 Fast  Open HTTP 请求](../../../../_assets/1236b436f12d9ed5d5eaf880.webp)
 
 - 在第一次建立连接的时候，服务端在第二次握手产生一个 `Cookie` （已加密）并通过 SYN、ACK 包一起发给客户端，于是客户端就会缓存这个 `Cookie`，所以第一次发起 HTTP Get 请求的时候，还是需要 2 个 RTT 的时延；
 - 在下次请求的时候，客户端在 SYN 包带上 `Cookie` 发给服务端，就提前可以跳过三次握手的过程，因为 `Cookie` 中维护了一些信息，服务端可以从 `Cookie` 获取 TCP 相关的信息，这时发起的 HTTP GET 请求就只需要 1 个 RTT 的时延；
@@ -474,7 +474,7 @@ net.ipv4.tcp_fastopn 各个值的意义：
 
 服务端收到后，校验 Cooike 合法，于是就回了 SYN、ACK 包，并且确认应答收到了客户端的数据包，ACK = 5 + 1 = 6 
 
-![TCP Fast Open 抓包分析](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/46.jpg)
+![TCP Fast Open 抓包分析](../../../../_assets/926d334ad715ba0ffc804e67.webp)
 
 ---
 
@@ -482,11 +482,11 @@ net.ipv4.tcp_fastopn 各个值的意义：
 
 当接收方收到乱序数据包时，会发送重复的 ACK，以便告知发送方要重发该数据包，**当发送方收到 3 个重复 ACK 时，就会触发快速重传，立刻重发丢失数据包。**
 
-![快速重传机制](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/47.jpg)
+![快速重传机制](../../../../_assets/31c39cb1bf0a8662efeac567.webp)
 
 TCP 重复确认和快速重传的一个案例，用 Wireshark 分析，显示如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/48.jpg)
+![](../../../../_assets/ba2d1b33cc22471fbe028d08.webp)
 
 - 数据包 1 期望的下一个数据包 Seq 是 1，但是数据包 2 发送的 Seq 却是 10945，说明收到的是乱序数据包，于是回了数据包 3，还是同样的 Seq = 1，Ack = 1，这表明是重复的 ACK；
 - 数据包 4 和 6 依然是乱序的数据包，于是依然回了重复的 ACK；
@@ -514,11 +514,11 @@ TCP 为了防止发送方无脑的发送数据，导致接收方缓冲区被填�
 
 假设接收方接收到数据后，应用层能很快的从缓冲区里读取数据，那么窗口大小会一直保持不变，过程如下：
 
-![理想状态下的窗口变化](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/49.jpg)
+![理想状态下的窗口变化](../../../../_assets/43370f2e971db6356695d9ae.webp)
 
 但是现实中服务器会出现繁忙的情况，当应用程序读取速度慢，那么缓存空间会慢慢被占满，于是为了保证发送方发送的数据不会超过缓冲区大小，服务器则会调整窗口大小的值，接着通过 ACK 报文通知给对方，告知现在的接收窗口大小，从而控制发送方发送的数据大小。
 
-![服务端繁忙状态下的窗口变化](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/50.jpg)
+![服务端繁忙状态下的窗口变化](../../../../_assets/d6500aef29f42126cc589048.webp)
 
 ### 零窗口通知与窗口探测
 
@@ -526,14 +526,14 @@ TCP 为了防止发送方无脑的发送数据，导致接收方缓冲区被填�
 
 如下图，可以看到接收方的窗口大小在不断的收缩至 0：
 
-![窗口大小在收缩](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/51.jpg)
+![窗口大小在收缩](../../../../_assets/ebea21ffb49cb19337fac4ca.webp)
 
 
 接着，发送方会**定时发送窗口大小探测报文**，以便及时知道接收方窗口大小的变化。
 
 以下图 Wireshark 分析图作为例子说明：
 
-![零窗口 与 窗口探测](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/52.jpg)
+![零窗口 与 窗口探测](../../../../_assets/cb9fb431ed0ed08960151928.webp)
 
 - 发送方发送了数据包 1 给接收方，接收方收到后，由于缓冲区被占满，回了个零窗口通知；
 - 发送方收到零窗口通知后，就不再发送数据了，直到过了 `3.4` 秒后，发送了一个 TCP Keep-Alive 报文，也就是窗口大小探测报文；
@@ -558,11 +558,11 @@ TCP 为了防止发送方无脑的发送数据，导致接收方缓冲区被填�
 
 对应的下图案例，也就是 32 * 2048 = 65536。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/53.jpg)
+![](../../../../_assets/8a76093a74f8df250366b7c1.webp)
 
 实际上是 Caculated window size 的值是 Wireshark 工具帮我们算好的，Window size scaling factor 和 Window size value 的值是在 TCP 头部中，其中 Window size scaling factor 是在三次握手过程中确定的，如果你抓包的数据没有 TCP 三次握手，那可能就无法算出真实的窗口大小的值，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/54.jpg)
+![](../../../../_assets/8b1d7ecd13afe4f8d0558bad.webp)
 
 > 如何在包里看出发送窗口的大小？
 
@@ -619,7 +619,7 @@ if 有数据要发送 {
 
 只要上面两个条件都不满足，发送方一直在囤积数据，直到满足上面的发送条件。
 
-![禁用 Nagle 算法 与 启用 Nagle 算法](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/55.jpg)
+![禁用 Nagle 算法 与 启用 Nagle 算法](../../../../_assets/391c8eb0bafc3169205282b8.webp)
 
 上图右侧启用了 Nagle 算法，它的发送数据的过程：
 
@@ -633,7 +633,7 @@ if 有数据要发送 {
 
 可以在 Socket 设置 `TCP_NODELAY` 选项来关闭这个算法（关闭 Nagle 算法没有全局参数，需要根据每个应用自己的特点来关闭）。
 
-![关闭 Nagle 算法](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/56.jpg)
+![关闭 Nagle 算法](../../../../_assets/917c432a8c1825bb5c8ea335.webp)
 
 > 那延迟确认又是什么？
 
@@ -647,16 +647,16 @@ TCP 延迟确认的策略：
 - 当没有响应数据要发送时，ACK 将会延迟一段时间，以等待是否有响应数据可以一起发送
 - 如果在延迟等待发送 ACK 期间，对方的第二个数据报文又到达了，这时就会立刻发送 ACK
 
-![TCP 延迟确认](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/57.jpg)
+![TCP 延迟确认](../../../../_assets/24af8e1b761829ecca5553f2.webp)
 
 
 延迟等待的时间是在 Linux 内核中定义的，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/58.jpg)
+![](../../../../_assets/6a2e5d74678e2e9e9158cdd9.webp)
 
 关键就需要 `HZ` 这个数值大小，HZ 是跟系统的时钟频率有关，每个操作系统都不一样，在我的 Linux 系统中 HZ 大小是 `1000`，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/59.jpg)
+![](../../../../_assets/1099a0f9ce65c303c9bc16bb.webp)
 
 知道了 HZ 的大小，那么就可以算出：
 
@@ -665,13 +665,13 @@ TCP 延迟确认的策略：
 
 TCP 延迟确认可以在 Socket 设置 `TCP_QUICKACK` 选项来关闭这个算法。
 
-![关闭 TCP 延迟确认](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/60.jpg)
+![关闭 TCP 延迟确认](../../../../_assets/872209eb3cfcb8922fef4c8f.webp)
 
 > 延迟确认 和 Nagle 算法混合使用时，会产生新的问题
 
 当 TCP 延迟确认 和 Nagle 算法混合使用时，会导致时耗增长，如下图：
 
-![TCP 延迟确认 和 Nagle 算法混合使用](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/TCP-Wireshark/61.jpg)
+![TCP 延迟确认 和 Nagle 算法混合使用](../../../../_assets/e6c75a7b5e5ff8277f5c13a9.webp)
 
 发送方使用了 Nagle 算法，接收方使用了 TCP 延迟确认会发生如下的过程：
 
@@ -724,7 +724,7 @@ tcp_retries1 和 tcp_retries2 都是在 TCP 三次握手之后的场景。
 
 文章中 Wireshark 分析的截图，可能有些会看的不清楚，为了方便大家用 Wireshark 分析，**我已把文中所有抓包的源文件，已分享到公众号了，大家在后台回复「抓包」，就可以获取了。**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-Wireshark/62.png)
+![](../../../../_assets/1ccbd42a58252f269213caf4.webp)
 
 **小林是专为大家图解的工具人，Goodbye，我们下次见！**
 

@@ -11,7 +11,7 @@ tags:
   - Architecture
 ---
 
-![](https://assets.bytebytego.com/diagrams/0092-cheatsheet-on-comparing-api-architectural-styles.png)
+![](../../../../_assets/a36f791bdeea4db685bc2759.webp)
 
 It covers the 6 most popular API architectural styles:
 

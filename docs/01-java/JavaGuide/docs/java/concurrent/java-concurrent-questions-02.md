@@ -24,11 +24,11 @@ JMM（Java 内存模型）相关的问题比较多，也比较重要，于是我
 
 在 Java 内存模型中，每个线程都有自己的工作内存（图中的“本地内存”），其中可以保存共享变量的副本。
 
-![Java 内存模型中两个线程各自的工作内存与主内存](https://oss.javaguide.cn/github/javaguide/java/concurrent/jmm.png)
+![Java 内存模型中两个线程各自的工作内存与主内存](../../../../../_assets/a49399913e8eb4aef7f275b1.png)
 
 下图用直连主内存的箭头表示 `volatile` 的可见性。这里的箭头表示线程能看到的写入结果，不代表每次访问都要绕过 CPU 缓存。
 
-![用主内存示意 volatile 变量在两个线程之间的可见性](https://oss.javaguide.cn/github/javaguide/java/concurrent/jmm2.png)
+![用主内存示意 volatile 变量在两个线程之间的可见性](../../../../../_assets/9dc008a418b7c397e461ab1d.png)
 
 `volatile` 不能让 `i++` 这样的复合操作具有原子性。多个线程要对同一个计数器做原子递增，可以用 `AtomicInteger.incrementAndGet()`，也可以用同一把锁保护整个操作。
 
@@ -309,7 +309,7 @@ try {
 乐观锁总是假设最好的情况，认为共享资源每次被访问的时候不会出现问题，线程可以不停地执行，无需加锁也无需等待，只是在提交修改的时候去验证对应的资源（也就是数据）是否被其它线程修改了（具体方法可以使用版本号机制或 CAS 算法）。
 
 在 Java 中 `java.util.concurrent.atomic` 包下面的原子变量类（比如 `AtomicInteger`、`LongAdder`）就是使用了乐观锁的一种实现方式 **CAS** 实现的。
-![JUC原子类概览](https://oss.javaguide.cn/github/javaguide/java/JUC%E5%8E%9F%E5%AD%90%E7%B1%BB%E6%A6%82%E8%A7%88-20230814005211968.png)
+![JUC原子类概览](../../../../../_assets/7c168fa336611cbf43e0c3ae.png)
 
 ```java
 // LongAdder 在高并发场景下会比 AtomicInteger 和 AtomicLong 的性能更好
@@ -424,7 +424,7 @@ JDK 8 中 `Unsafe` 的这些 CAS 方法是 `native` 方法。Java 代码通过�
 
 `java.util.concurrent.atomic` 包提供了一些用于原子操作的类。这些类利用底层的原子指令，确保在多线程环境下的操作是线程安全的。
 
-![JUC原子类概览](https://oss.javaguide.cn/github/javaguide/java/JUC%E5%8E%9F%E5%AD%90%E7%B1%BB%E6%A6%82%E8%A7%88.png)
+![JUC原子类概览](../../../../../_assets/7c168fa336611cbf43e0c3ae.png)
 
 关于这些 Atomic 原子类的介绍和使用，可以阅读这篇文章：[Atomic 原子类总结](https://javaguide.cn/java/concurrent/atomic-classes.html)。
 
@@ -501,7 +501,7 @@ ABA 问题是 CAS 算法最常见的问题。
 
 ABA 问题的解决思路是在变量前面追加上**版本号或者时间戳**。JDK 1.5 以后的 `AtomicStampedReference` 类就是用来解决 ABA 问题的，其中的 `compareAndSet()` 方法就是首先检查当前引用是否等于预期引用，并且当前标志是否等于预期标志，如果全部相等，则以原子方式将该引用和该标志的值设置为给定的更新值。
 
-![引用从 A 变为 B 又改回 A，普通 CAS 仍能匹配，带版本号的 CAS 因版本从 1 增至 3 而失败](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/cas/cas-stamp-check.svg)
+![引用从 A 变为 B 又改回 A，普通 CAS 仍能匹配，带版本号的 CAS 因版本从 1 增至 3 而失败](../../../../../_assets/7ec11a18d1333931dcf815f1.svg)
 
 ```java
 public boolean compareAndSet(V   expectedReference,
@@ -633,7 +633,7 @@ public class SynchronizedDemo {
 
 通过 JDK 自带的 `javap` 命令查看 `SynchronizedDemo` 类的相关字节码信息：首先切换到类的对应目录执行 `javac SynchronizedDemo.java` 命令生成编译后的 .class 文件，然后执行 `javap -c -s -v -l SynchronizedDemo.class`。
 
-![synchronized关键字原理](https://oss.javaguide.cn/github/javaguide/java/concurrent/synchronized-principle.png)
+![synchronized关键字原理](../../../../../_assets/4d92c9593883060e0e125ba1.png)
 
 从上面我们可以看出：**`synchronized` 同步语句块的实现使用的是 `monitorenter` 和 `monitorexit` 指令，其中 `monitorenter` 指令指向同步代码块的开始位置，`monitorexit` 指令则指明同步代码块的结束位置。**
 
@@ -647,11 +647,11 @@ public class SynchronizedDemo {
 
 在执行 `monitorenter` 时，会尝试获取对象的锁，如果锁的计数器为 0 则表示锁可以被获取，获取后将锁计数器设为 1 也就是加 1。
 
-![执行 monitorenter 获取锁](https://oss.javaguide.cn/github/javaguide/java/concurrent/synchronized-get-lock-code-block.png)
+![执行 monitorenter 获取锁](../../../../../_assets/c6c1c19009bdfe89bea08957.png)
 
 对象锁的拥有者线程才可以执行 `monitorexit` 指令来释放锁。在执行 `monitorexit` 指令后，将锁计数器设为 0，表明锁被释放，其他线程可以尝试获取锁。
 
-![执行 monitorexit 释放锁](https://oss.javaguide.cn/github/javaguide/java/concurrent/synchronized-release-lock-block.png)
+![执行 monitorexit 释放锁](../../../../../_assets/b3e7411cb384275cb7351acc.png)
 
 如果获取对象锁失败，那当前线程就要阻塞等待，直到锁被另外一个线程释放为止。
 
@@ -666,7 +666,7 @@ public class SynchronizedDemo2 {
 
 ```
 
-![synchronized关键字原理](https://oss.javaguide.cn/github/javaguide/synchronized%E5%85%B3%E9%94%AE%E5%AD%97%E5%8E%9F%E7%90%862.png)
+![synchronized关键字原理](../../../../../_assets/49cb9e0d9cda1be170be22bb.png)
 
 `synchronized` 修饰的方法并没有 `monitorenter` 指令和 `monitorexit` 指令，取而代之的是 `ACC_SYNCHRONIZED` 标识，该标识指明了该方法是一个同步方法。JVM 通过该 `ACC_SYNCHRONIZED` 访问标志来辨别一个方法是否声明为同步方法，从而执行相应的同步调用。
 
@@ -759,7 +759,7 @@ public class ReentrantLock implements Lock, java.io.Serializable {}
 
 `ReentrantLock` 里面有一个内部类 `Sync`，`Sync` 继承 AQS（`AbstractQueuedSynchronizer`），添加锁和释放锁的大部分操作实际上都是在 `Sync` 中实现的。`Sync` 有公平锁 `FairSync` 和非公平锁 `NonfairSync` 两个子类。
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/reentrantlock-class-diagram.png)
+![](../../../../../_assets/2328db647cbe9a7fdc025040.webp)
 
 `ReentrantLock` 默认使用非公平锁，也可以通过构造器来显式的指定使用公平锁。
 
@@ -938,7 +938,7 @@ public interface ReadWriteLock {
 
 和 `ReentrantLock` 一样，`ReentrantReadWriteLock` 底层也是基于 AQS 实现的。
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/reentrantreadwritelock-class-diagram.png)
+![](../../../../../_assets/8a4123e1aed3adba97caf5e6.webp)
 
 `ReentrantReadWriteLock` 也支持公平锁和非公平锁，默认使用非公平锁，可以通过构造器来显式地指定。
 
@@ -971,13 +971,13 @@ public ReentrantReadWriteLock(boolean fair) {
 
 写锁可以降级为读锁，但是 `ReentrantReadWriteLock` 不支持直接把读锁升级为写锁。关键原因是多个线程可能同时持有读锁：如果它们都在不释放读锁的情况下等待写锁，就会彼此等待而无法满足写锁的独占条件。需要升级时，应先释放读锁，再获取写锁，并在获得写锁后重新检查共享状态。
 
-![两个读线程各自持锁等待写锁会互相阻塞，写线程可先获取读锁再释放写锁](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-concurrent-questions-02/read-write-lock-downgrade.svg)
+![两个读线程各自持锁等待写锁会互相阻塞，写线程可先获取读锁再释放写锁](../../../../../_assets/347d3e0bcb849f9830ac0793.svg)
 
 注意线程 C 同时持有两把锁的那段时间。如果先释放写锁再获取读锁，中间就可能有其他线程改写数据。
 
 ## StampedLock
 
-![StampedLock 的读锁可共享，写锁独占，乐观读验证失败后改用读锁重读](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-concurrent-questions-02/stamped-lock-modes.svg)
+![StampedLock 的读锁可共享，写锁独占，乐观读验证失败后改用读锁重读](../../../../../_assets/7a5034eecdf71be23527e924.svg)
 
 `StampedLock` 面试中问的比较少，不是很重要，简单了解即可。
 

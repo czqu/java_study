@@ -174,7 +174,7 @@ public class TraverseTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220708-how-to-operate-array/for.png)
+![](../../../../../_assets/e9983f2e5ccda0af7e3cf97b.png)
 
 ### 增强 for 循环
 
@@ -200,7 +200,7 @@ public class EnforceTraverseTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220708-how-to-operate-array/for-each.png)
+![](../../../../../_assets/ef12916c8719e55b343d92bf.png)
 
 **两者的区别**：标准 `for` 循环是通过计数器来进行遍历，我们能够很清晰的得知每个元素所对应的索引位置，而增强 `for each` 循环则是直接访问数组中的元素值，而不关心每个元素对应的索引位置。
 
@@ -228,7 +228,7 @@ public class StandardLibraryTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220708-how-to-operate-array/arrays.png)
+![](../../../../../_assets/69779cb939f09b0eab5de426.png)
 
 以上的遍历主要是针对一维数组，而针对二维数组，当我们要访问其中的一个元素时，可以使用 `array[row][col]` 来进行访问，而对于二维及更多维的数组，可以使用 `Arrays.deepToString()`。
 
@@ -274,7 +274,7 @@ public class BubbleSort {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220708-how-to-operate-array/ort.png)
+![](../../../../../_assets/a925f802ab95693db6cb3c5b.png)
 
 ### 标准库排序
 
@@ -303,7 +303,7 @@ public class StandardLibrarySortTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220708-how-to-operate-array/arrsys-sort.png)
+![](../../../../../_assets/efeba7fad464fab8e80db5d6.png)
 
 ## 常用方法
 
@@ -351,7 +351,7 @@ public class CommonMethodsTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220708-how-to-operate-array/out-array.png)
+![](../../../../../_assets/8b08eee8e3bc046535acfa7c.png)
 
 ## 总结
 

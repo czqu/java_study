@@ -11,7 +11,7 @@ tags:
   - "Security"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0238-is-https-reliable.png)
+![](../../../../_assets/98625c6beb18501af0b0ecee.webp)
 
 If HTTPS is safe, how can tools like Fiddler capture network packets sent via HTTPS?
 

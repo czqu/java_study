@@ -11,7 +11,7 @@ tags:
   - "Cookies"
 ---
 
-![cookie](https://assets.bytebytego.com/diagrams/0043-what-is-a-cookie.png)
+![cookie](../../../../_assets/c580728270ac4d4335284a4f.webp)
 
 Imagine Bob goes to a coffee shop for the first time, orders a medium-sized espresso with two sugars. The cashier records Bob’s identity and preferences on a card and hands it over to Bob with a cup of coffee.
 

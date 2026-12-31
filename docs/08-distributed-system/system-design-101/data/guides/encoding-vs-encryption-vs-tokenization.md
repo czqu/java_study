@@ -11,7 +11,7 @@ tags:
   - "Data Handling"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0033-encoding-vs-encryption-vs-tokenization.png)
+![](../../../../_assets/fb20b2344af8a5a8d432bc9a.webp)
 
 Encoding, encryption, and tokenization are three distinct processes that handle data in different ways for various purposes, including data transmission, security, and compliance.
 

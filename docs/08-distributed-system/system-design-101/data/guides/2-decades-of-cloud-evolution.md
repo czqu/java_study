@@ -11,7 +11,7 @@ tags:
   - "Cloud Evolution"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0147-cloud-evolution.png)
+![](../../../../_assets/9da7309d4a577cedd43327f8.webp)
 
 IaaS, PaaS, Cloud Native… How do we get here? The diagram below shows two decades of cloud evolution.
 

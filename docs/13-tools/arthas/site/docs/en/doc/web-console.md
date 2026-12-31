@@ -6,7 +6,7 @@ Arthas supports the Web Console. After attach success, the user can access: [htt
 
 The user can fill in the IP and connect the remote arthas on other machines.
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/web-console-local.png)
+![](../../../../../../_assets/4bdcb5c02944879370442757.webp)
 
 ::: warning
 By default, arthas only listens to `127.0.0.1`, so if you want to connect from a remote, you can use the `--target-ip` parameter to specify the IP. See the help description for `-h` for more information.

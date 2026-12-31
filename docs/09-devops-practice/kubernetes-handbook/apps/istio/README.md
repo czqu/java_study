@@ -19,7 +19,7 @@ Istio 从逻辑上可以分为数据平面和控制平面：
 
 Istio 架构可以如下图所示
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-arch%20%284%29.png)
+![](../../../../_assets/96b7e638fd507d960e24673d.webp)
 
 它主要由以下组件构成
 
@@ -29,11 +29,11 @@ Istio 架构可以如下图所示
 * [Pilot](https://istio.io/zh/docs/concepts/traffic-management/#pilot-%E5%92%8C-envoy) 为 Envoy sidecar 提供服务发现功能，为智能路由（例如 A/B 测试、金丝雀部署等）和弹性（超时、重试、熔断器等）提供流量管理功能。它将控制流量行为的高级路由规则转换为特定于 Envoy 的配置，并在运行时将它们传播到 sidecar。Pilot 将服务发现机制抽象为符合 [Envoy 数据平面 API](https://github.com/envoyproxy/data-plane-api) 的标准格式，以便支持在多种环境下运行并保持流量管理的相同操作接口。
 * Citadel 通过内置身份和凭证管理提供服务间和最终用户的身份认证。支持基于角色的访问控制、基于服务标识的策略执行等。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-service%20%283%29.png)
+![](../../../../_assets/1063909a09ee886cb0f7f789.webp)
 
 在数据平面上，除了 [Envoy](https://www.envoyproxy.io)，还可以选择使用 [nginxmesh](https://github.com/nginmesh/nginmesh)、[linkerd](https://linkerd.io/getting-started) 等作为网络代理。比如，使用 nginxmesh 时，Istio 的控制平面（Pilot、Mixer、Auth）保持不变，但用 Nginx Sidecar 取代 Envoy：
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/nginx_sidecar%20%281%29.png)
+![](../../../../_assets/482c0c4d888542d813c07007.webp)
 
 ## 安装
 
@@ -74,11 +74,11 @@ $ kubectl apply -f samples/bookinfo/networking/bookinfo-gateway.yaml
 
 原始应用如下图所示
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/bookinfo%20%283%29.png)
+![](../../../../_assets/231bb85a34b98ac601c7dcbc.webp)
 
 `istioctl kube-inject` 在原始应用的每个 Pod 中插入了一个 Envoy 容器
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/bookinfo2%20%284%29.png)
+![](../../../../_assets/8e7eee71f7dfaa4c2c8f46a3.webp)
 
 服务启动后，可以通过 Gateway 地址 `http://<gateway-address>/productpage` 来访问 BookInfo 应用：
 
@@ -89,7 +89,7 @@ NAME                   TYPE           CLUSTER-IP    EXTERNAL-IP    PORT(S)      
 istio-ingressgateway   LoadBalancer   10.0.203.82   x.x.x.x        80:31380/TCP,443:31390/TCP,31400:31400/TCP,15011:31720/TCP,8060:31948/TCP,15030:32340/TCP,15031:31958/TCP   2h
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/productpage%20%281%29.png)
+![](../../../../_assets/548551cd18e3995ad03e55e9.webp)
 
 默认情况下，三个版本的 reviews 服务以负载均衡的方式轮询。
 

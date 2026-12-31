@@ -2,7 +2,7 @@
 
 Below is the organizational structure of the Spring AI Alibaba project.
 
-<img alt="project-governance" style="max-width:600px;height:auto;" src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/docs/imgs/governance.png"/>
+<img alt="project-governance" style="max-width:600px;height:auto;" src="../../_assets/338429726272e420242c28bc.webp"/>
 
 Committers have full write permissions to the entire project codebase, like permissions to operate branches, issues, pull requests, etc. PMC Members have the same codebase permissions as Committers, and are responsible for the community management, decision-making, etc., and are responsible for voting and making decisions on important matters such as releases, vulnerabilities, committer and PMC Member nominations, etc.
 

@@ -202,7 +202,7 @@ Este patrón puede utilizarse cuando:
 * La única diferencia entre los diferentes "tipos" de objetos son los datos, no el comportamiento.
 
 ## Otro ejemplo con diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/typeobjectpattern/etc/typeobjectpattern.urm.png "Type-Object pattern class diagram")
+![alt text](../../../../../_assets/a079a9a0e51e93663d138593.webp "Type-Object pattern class diagram")
 
 ## Créditos
 

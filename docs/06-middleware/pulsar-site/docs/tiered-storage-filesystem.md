@@ -252,17 +252,17 @@ This tutorial sets up a Hadoop single node cluster and uses Hadoop 3.2.1. For de
 
    You can see the **Overview** page.
 
-   ![](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/FileSystem-1.png)
+   ![](../../../_assets/5b40563bebcbcfaada126896.webp)
 
    1. At the top navigation bar, click **Datanodes** to check DataNode information.
 
-       ![](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/FileSystem-2.png)
+       ![](../../../_assets/91e5c24bb013486e3e89f271.webp)
 
    2. Click **HTTP Address** to get more detailed information about localhost:9866.
 
        As can be seen below, the size of **Capacity Used** is 4 KB, which is the initial value.
 
-       ![](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/FileSystem-3.png)
+       ![](../../../_assets/5350f2f01ac2d3e71a2f19bd.webp)
 
 #### Step 2: Install the filesystem offloader
 
@@ -429,7 +429,7 @@ Execute the following commands in the repository where you download Pulsar tarba
 
    And the **Capacity Used** is changed from 4 KB to 116.46 KB.
 
-   ![](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/FileSystem-8.png)
+   ![](../../../_assets/477c3c3649df4d9488134d6f.webp)
 
 
 ### Offload data to NFS

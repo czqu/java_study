@@ -181,8 +181,8 @@ dubbo.consumer.protocol=edubbo
 
 #### 注册协议
 
-![dubbo-samples-extensibility-protocol-output2.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/extensibility/dubbo-samples-extensibility-protocol-output2.jpg)
+![dubbo-samples-extensibility-protocol-output2.jpg](../../../../../../../../../_assets/5859d39ecf8da7333c1de072.webp)
 
 #### 输出结果
 
-![dubbo-samples-extensibility-protocol-output1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/extensibility/dubbo-samples-extensibility-protocol-output1.png)
+![dubbo-samples-extensibility-protocol-output1.png](../../../../../../../../../_assets/d6e4b4b708cb96f52e86e7a8.webp)

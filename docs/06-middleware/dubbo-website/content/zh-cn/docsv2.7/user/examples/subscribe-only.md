@@ -15,7 +15,7 @@ weight: 6
 
 可以让服务提供者开发方，只订阅服务(开发的服务可能依赖其它服务)，而不注册正在开发的服务，通过直连测试正在开发的服务。
 
-![/user-guide/images/subscribe-only.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/subscribe-only.jpg)
+![/user-guide/images/subscribe-only.jpg](../../../../../../../_assets/4790e0ef2f682580ac5b209c.webp)
 
 ## 示例
 

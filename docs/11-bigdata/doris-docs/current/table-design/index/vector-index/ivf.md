@@ -99,7 +99,7 @@ IVF（Inverted File，倒排文件）一词起源于信息检索领域。以文�
 1. 将整个向量数据集划分为若干聚类，每个聚类由一个 **质心（centroid）** 代表；
 2. 查询时先识别质心最接近查询向量的少数聚类，仅在这些聚类内部搜索，跳过其余数据。
 
-![ivf search](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/dataset-points-query-clusters.png)
+![ivf search](../../../../../../_assets/c482fb24c55a114d378086f3.webp)
 
 ---
 

@@ -45,7 +45,7 @@ ClickHouse 支持[暴力向量搜索](/zh/reference/engines/table-engines/merget
 
 <div className="ch-image-md">
   <Frame>
-    ![水果和动物嵌入向量可视化](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/QBit/diagram_4.jpg)
+    ![水果和动物嵌入向量可视化](../../../../../../_assets/029b0fcbba782f44d873f0e1.webp)
   </Frame>
 </div>
 
@@ -118,7 +118,7 @@ ClickHouse 的向量化查询执行引擎可以在每次操作中将更多值装
 
 <div className="ch-image-md">
   <Frame>
-    ![HNSW 分层结构](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/QBit/diagram_1.jpg)
+    ![HNSW 分层结构](../../../../../../_assets/30b025281cccd8c520379402.webp)
   </Frame>
 </div>
 
@@ -156,7 +156,7 @@ QBit 并不是将每个数字作为一个整体存储，而是将这些值拆分
 
 <div className="ch-image-md">
   <Frame>
-    ![QBit 位平面概念](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/QBit/diagram_2.jpg)
+    ![QBit 位平面概念](../../../../../../_assets/7f441c745191b84bef1a9aaf.webp)
   </Frame>
 </div>
 
@@ -202,7 +202,7 @@ INSERT INTO fruit_animal VALUES
 
 <div className="ch-image-md">
   <Frame>
-    ![QBit 数据结构转置](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/QBit/diagram_5.jpg)
+    ![QBit 数据结构转置](../../../../../../_assets/269ce704b858473b338ba3bb.webp)
   </Frame>
 </div>
 
@@ -246,7 +246,7 @@ ORDER BY distance;
 
 <div className="ch-image-md">
   <Frame>
-    ![QBit I/O 优化](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/QBit/diagram_3.jpg)
+    ![QBit I/O 优化](../../../../../../_assets/7512889fbe3b86ed2a311ed2.webp)
   </Frame>
 </div>
 
@@ -256,7 +256,7 @@ ORDER BY distance;
 
 <div className="ch-image-md">
   <Frame>
-    ![QBit 重建](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/QBit/diagram_6.jpg)
+    ![QBit 重建](../../../../../../_assets/600f232b6d10079a1d2416ab.webp)
   </Frame>
 </div>
 
@@ -266,7 +266,7 @@ ORDER BY distance;
 
 <div className="ch-image-md">
   <Frame>
-    ![向下转换比较](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/QBit/diagram_7.jpg)
+    ![向下转换比较](../../../../../../_assets/93429b4aa8656c37943135d3.webp)
   </Frame>
 </div>
 

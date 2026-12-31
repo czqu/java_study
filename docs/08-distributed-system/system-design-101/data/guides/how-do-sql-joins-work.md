@@ -11,7 +11,7 @@ tags:
   - "Database"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0367-top-4-types-of-sql-joins.png)
+![](../../../../_assets/69d04f55628d30c022877891.webp)
 
 The diagram above shows how 4 types of SQL joins work in detail.
 

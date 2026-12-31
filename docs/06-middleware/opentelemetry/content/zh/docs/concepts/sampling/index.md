@@ -12,7 +12,7 @@ drifted_from_default: true
 然而，如果你的大多数请求都是成功的，并且在可接受的延迟范围内完成且没有错误，那么你无需收集
 100% 的链路数据也能有意义地观测你的应用和系统。你只需要正确的采样即可。
 
-![插图显示并非所有数据都需要被追踪，采样的数据就足够了。](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/sampling/traces-venn-diagram.svg)
+![插图显示并非所有数据都需要被追踪，采样的数据就足够了。](../../../../../../../_assets/baa469b67a4465372466e56b.svg)
 
 ## 术语 {#terminology}
 
@@ -90,7 +90,7 @@ drifted_from_default: true
 尾部采样是指通过考虑链路中的全部或大多数 Span 来做出是否采样该链路的决策。
 尾部采样使你可以根据链路中不同部分的特定标准来采样链路，而这是头部采样无法做到的。
 
-![插图显示 Span 起始于一个根 Span。在所有 Span 完成后，尾部采样处理器做出采样决策。](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/sampling/tail-sampling-process.svg)
+![插图显示 Span 起始于一个根 Span。在所有 Span 完成后，尾部采样处理器做出采样决策。](../../../../../../../_assets/3f5078ea814a4d2137a64961.svg)
 
 你可以使用尾部采样执行以下操作：
 

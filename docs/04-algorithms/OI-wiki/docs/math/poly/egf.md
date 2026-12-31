@@ -168,13 +168,13 @@ $$
 
 一个排列，是由若干个置换环构成的．例如 $p=[4,3,2,5,1]$ 有两个置换环：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/poly/images/p1.svg)
+![](../../../../../_assets/7e93a8cea5b60268b88f5b51.svg)
 
 （也就是说我们从 $p_i$ 向 $i$ 连有向边）
 
 而不同的置换环，会导出不同的排列．例如将第二个置换环改成
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/poly/images/p2.svg)
+![](../../../../../_assets/d92086e1c4993a4aa5242289.svg)
 
 那么它对应的排列就是 $[5,3,2,1,4]$．
 

@@ -1,6 +1,6 @@
 在 Apache RocketMQ 中，当消费者去消费消息的时候，无论是通过 pull 的方式还是 push 的方式，都可能会出现大批量的消息突刺。如果此时要处理所有消息，很可能会导致系统负载过高，影响稳定性。但其实可能后面几秒之内都没有消息投递，若直接把多余的消息丢掉则没有充分利用系统处理消息的能力。我们希望可以把消息突刺均摊到一段时间内，让系统负载保持在消息处理水位之下的同时尽可能地处理更多消息，从而起到“削峰填谷”的效果：
 
-![削峰填谷](https://github.com/alibaba/Sentinel/wiki/image/mq-traffic-peak-clipping.png) 
+![削峰填谷](../../../_assets/13a881045370a6a0316410ed.webp) 
 
 上图中红色的部分代表超出消息处理能力的部分。我们可以看到消息突刺往往都是瞬时的、不规律的，其后一段时间系统往往都会有空闲资源。我们希望把红色的那部分消息平摊到后面空闲时去处理，这样既可以保证系统负载处在一个稳定的水位，又可以尽可能地处理更多消息，这时候我们就需要一个能够控制消息匀速处理的利器 —— Sentinel，来为 RocketMQ 削峰填谷，保驾护航。
 
@@ -16,7 +16,7 @@ Sentinel 专门为这种场景提供了[匀速器](https://github.com/alibaba/Se
 
 比如在 RocketMQ 的场景下配置了匀速模式下请求 QPS 为 5，则会每 200 ms 处理一条消息，多余的处理任务将排队；同时设置了超时时间为 5 s，预计排队时长超过 5 s 的处理任务将会直接被拒绝。示意图如下图所示：
 
-![Uniform rate](https://github.com/alibaba/Sentinel/wiki/image/uniform-speed-queue.png)
+![Uniform rate](../../../_assets/5ffddc49989cbdda36106c7d.webp)
 
 ### RocketMQ Client 接入 Sentinel 的示例
 
@@ -133,15 +133,15 @@ Sentinel 提供 API 用于获取实时的监控信息，对应文档见[此处](
 
 这样在启动 Consumer 示例以后，就可以在 Sentinel 控制台中找到我们的应用了。可以很方便地在控制台中配置限流规则：
 
-![规则配置](https://github.com/alibaba/Sentinel/wiki/image/mq-sentinel-dashboard-rule.png) 
+![规则配置](../../../_assets/cf0c6c1705db169abdbe67e9.webp) 
 
 或者查看实时监控（这里对应匀速模式，图中标注的 `b_qps` 代表每秒被 block 的数目，下同）：
 
-![匀速模式下的秒级实时监控](https://github.com/alibaba/Sentinel/wiki/image/mq-sentinel-dashboard-metrics-uniform.png) 
+![匀速模式下的秒级实时监控](../../../_assets/7216526853ae009a7ef2d9c9.webp) 
 
 对比普通限流模式下的监控图线：
 
-![普通限流模式的监控](https://github.com/alibaba/Sentinel/wiki/image/mq-sentinel-dashboard-metrics-normal.png) 
+![普通限流模式的监控](../../../_assets/901a717a87cf0ca3b300eacc.webp) 
 
 可以看到普通限流模式下每次流量突刺都只能在一瞬间处理少量消息，其它请求都会立即被限掉。而匀速模式下可以把突刺的部分平滑到后面的时间中处理，每次消息量激增时都可以处理更多的消息。两种模式对比说明匀速模式下消息处理能力得到了更好的利用。
 

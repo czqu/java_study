@@ -8,7 +8,7 @@ description: Sdk使用
 
 Shenyu提供了Shenyu-Sdk方便让服务能够快速接入shenyu网关， 客户端服务只需要依赖该sdk， 并做些简单配置， 即可类似调用本地接口一样调用网关暴露的API。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/sdk/shenyu-sdk_process.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/e72bc9bb41bee824b12b2b0e.webp" width="80%" height="50%" />
 
 使用 Consul 注册时，**网关和 SDK 应用**都需安装 plugin-store 的 `shenyu-registry-consul` 及其客户端依赖。2.7.2 的注册中心 Starter 未包含 Consul，暂未查到与之配套的扩展正式版。参见[注册中心对照表](../../deployment/plugin-ownership-migration.md)。
 

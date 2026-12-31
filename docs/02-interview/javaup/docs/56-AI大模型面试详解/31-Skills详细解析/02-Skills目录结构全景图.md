@@ -319,7 +319,7 @@ Agent -> Agent : 汇总结果并输出
 ```
 ### Anthropic官方的Skill结构示意图
 
-![Anthropic官方的Skill结构示意图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/skills/Anthropic%E5%AE%98%E6%96%B9%E7%9A%84Skill%E7%BB%93%E6%9E%84%E7%A4%BA%E6%84%8F%E5%9B%BE.png)
+![Anthropic官方的Skill结构示意图](../../../../../_assets/567157dff65d5a94e318552d.webp)
 
 ## 总结一下
 

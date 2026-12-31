@@ -52,7 +52,7 @@ SkyWalking 整体架构如何？
 
 > FROM <http://skywalking.apache.org/>
 >
-> ![架构图](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/0081Kckwly1gkl533fk5xj31pc0s8h04.jpg)
+> ![架构图](../../../../../_assets/83b984de0776ed4f9b9d1289.webp)
 
 整个架构，分成上、下、左、右四部分：
 
@@ -78,7 +78,7 @@ SkyWalking 整体架构如何？
 
 考虑到让胖友更快的入门，我们来搭建一个 SkyWalking **单机**环境，步骤如下：
 
-![SkyWalking 单机环境](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/0081Kckwly1gkl533oq0xj30ww0pomzt.jpg)
+![SkyWalking 单机环境](../../../../../_assets/24c1373653a5f6d98900ee60.webp)
 
 * 第一步，搭建一个 Elasticsearch 服务。
 * 第二步，下载 SkyWalking 软件包。
@@ -246,7 +246,7 @@ storage:
 
 > 友情提示：如果配置文件，适合 SkyWalking 7.X 版本。
 
-![配置文件](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/0081Kckwly1gkl534r2llj30pc0rs1kx.jpg)
+![配置文件](../../../../../_assets/0e377711a7e918e1a51316d8.webp)
 
 * 重点修改 `storage` 配置项，通过 `storage.selector` 配置项来设置具体使用的存储器。
 * `storage.elasticsearch` 配置项，设置使用 Elasticsearch 6.X 版本作为存储器。胖友可以主要修改 `nameSpace`、`clusterNodes` 两个配置项即可，设置使用的 Elasticsearch 的集群和命名空间。
@@ -292,7 +292,7 @@ SkyWalking Web Application started successfully!
 
 **② 访问 UI 界面：**
 
-浏览器打开 `http://127.0.0.1:8080` 。界面如下图：![SkyWalking UI](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/0081Kckwly1gkl534a7rnj31f60u0gtw.jpg)
+浏览器打开 `http://127.0.0.1:8080` 。界面如下图：![SkyWalking UI](../../../../../_assets/da2b73b2d866a5d900cc53de.webp)
 
 ## 2.5 SkyWalking Agent
 
@@ -364,7 +364,7 @@ DEBUG 2020-01-02 19:37:22:539 SkywalkingAgent-5-ServiceAndEndpointRegisterClient
 
 1、首先，使用浏览器，访问下 <http://127.0.0.1:8079/demo/echo> 地址，请求下 Spring Boot 应用提供的 API。因为，我们要追踪下该链路。
 
-2、然后，继续使用浏览器，打开 <http://127.0.0.1:8080/> 地址，进入 SkyWalking UI 界面。如下图所示：![SkyWalking UI 界面 —— 仪表盘](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/2017-01-01_02.png)
+2、然后，继续使用浏览器，打开 <http://127.0.0.1:8080/> 地址，进入 SkyWalking UI 界面。如下图所示：![SkyWalking UI 界面 —— 仪表盘](../../../../../_assets/68f662008f9a0576a9acdc9d.webp)
 
 这里，我们会看到 SkyWalking 中非常重要的三个概念：
 
@@ -380,15 +380,15 @@ DEBUG 2020-01-02 19:37:22:539 SkywalkingAgent-5-ServiceAndEndpointRegisterClient
 
   > 这里，我们可以看到 Spring Boot 应用的一个**端点**，为 API 接口 `/demo/echo`。
 
-3、之后，点击「拓扑图」菜单，进入查看拓扑图的界面。如下图所示：![SkyWalking UI 界面 —— 拓扑图](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/2017-01-01_03.png)
+3、之后，点击「拓扑图」菜单，进入查看拓扑图的界面。如下图所示：![SkyWalking UI 界面 —— 拓扑图](../../../../../_assets/38cf1bc66b510f07fc24a5bb.webp)
 
-4、再之后，点击「追踪」菜单，进入查看链路数据的界面。如下图所示：![SkyWalking UI 界面 —— 追踪](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/0081Kckwly1gkl535q88ej31ds0u0k0p.jpg)
+4、再之后，点击「追踪」菜单，进入查看链路数据的界面。如下图所示：![SkyWalking UI 界面 —— 追踪](../../../../../_assets/727570375bc282ffdcac8716.webp)
 
 ### 2.3.2 IDEA
 
 我们统一使用 IDEA 作为开发 IDE ，所以忽略 Eclipse 的配置方式。
 
-具体参考下图，比较简单：![IDEA 界面](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/0081Kckwly1gkl5354kg7j30rs0egwkv.jpg)
+具体参考下图，比较简单：![IDEA 界面](../../../../../_assets/3c55ea10d7a50b380a4ee8fe.webp)
 
 # 3. 搭建 SkyWalking 集群环境
 
@@ -410,7 +410,7 @@ DEBUG 2020-01-02 19:37:22:539 SkywalkingAgent-5-ServiceAndEndpointRegisterClient
 
 默认情况下，SkyWalking 已经[内置告警规则](https://github.com/SkyAPM/document-cn-translation-of-skywalking/blob/master/docs/zh/master/setup/backend/backend-alarm.md#%E9%BB%98%E8%AE%A4%E5%91%8A%E8%AD%A6%E8%A7%84%E5%88%99)。同时，我们可以参考[告警规则](https://github.com/SkyAPM/document-cn-translation-of-skywalking/blob/master/docs/zh/master/setup/backend/backend-alarm.md#%E8%A7%84%E5%88%99)，进行自定义。
 
-在满足 SkyWalking 告警规则的触发规则时，我们在 SkyWaling UI 的告警界面，可以看到告警内容。如下图所示：![SkyWaling UI 界面 —— 告警](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-19-skywalking-quick-start/2017-01-01_06.png)
+在满足 SkyWalking 告警规则的触发规则时，我们在 SkyWaling UI 的告警界面，可以看到告警内容。如下图所示：![SkyWaling UI 界面 —— 告警](../../../../../_assets/e99cbf79977e67180aaa308c.webp)
 
 同时，我们自定义 [Webhook](https://github.com/SkyAPM/document-cn-translation-of-skywalking/blob/master/docs/zh/master/setup/backend/backend-alarm.md#webhook) ，对接 SkyWalking 的告警请求。而具体的邮箱、钉钉等告警方式，需要自己进行开发。至于自定义 WebHook 如何实现，可以参考：
 

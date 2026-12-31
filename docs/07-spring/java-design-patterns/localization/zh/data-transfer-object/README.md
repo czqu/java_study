@@ -92,7 +92,7 @@ public class CustomerResource {
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/data-transfer-object/etc/data-transfer-object.urm.png "data-transfer-object")
+![alt text](../../../../../_assets/d5d2abfad26628b134174648.png "data-transfer-object")
 
 ## 适用性
 

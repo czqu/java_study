@@ -11,7 +11,7 @@ tags:
   - Search
 ---
 
-![](https://assets.bytebytego.com/diagrams/0182-elastic-search.jpeg)
+![](../../../../_assets/16461065dfc86594f8fef3e6.webp)
 
 Based on the Lucene library, Elasticsearch provides search capabilities. It provides a distributed, multitenant-capable full-text search engine with an HTTP web interface and schema-free JSON documents. The diagram above shows the outline.
 

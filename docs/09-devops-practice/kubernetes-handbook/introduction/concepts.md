@@ -27,7 +27,7 @@ Kubernetes 使用 Pod 来管理容器，每个 Pod 可以包含一个或多个�
 
 Pod 是一组紧密关联的容器集合，它们共享 IPC 和 Network namespace，是 Kubernetes 调度的基本单位。Pod 内的多个容器共享网络和文件系统，可以通过进程间通信和文件共享这种简单高效的方式组合完成服务。
 
-![pod](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/pod%20%285%29.png)
+![pod](../../../_assets/15e049078a9e70db2455c017.webp)
 
 在 Kubernetes 中，所有对象都使用 manifest（yaml 或 json）来定义，比如一个简单的 nginx 服务可以定义为 nginx.yaml，它包含一个镜像为 nginx 的容器：
 
@@ -50,7 +50,7 @@ spec:
 
 Node 是 Pod 真正运行的主机，可以是物理机，也可以是虚拟机。为了管理 Pod，每个 Node 节点上至少要运行 container runtime（比如 docker 或者 rkt）、`kubelet` 和 `kube-proxy` 服务。
 
-![node](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/node%20%283%29.png)
+![node](../../../_assets/35a554aa8b0d564acf81116b.webp)
 
 ## Namespace
 
@@ -62,7 +62,7 @@ Service 是应用服务的抽象，通过 labels 为应用提供负载均衡和�
 
 每个 Service 都会自动分配一个 cluster IP（仅在集群内部可访问的虚拟地址）和 DNS 名，其他容器可以通过该地址或 DNS 来访问服务，而不需要了解后端容器的运行。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/14731220608865.png)
+![](../../../_assets/1eba816f5b7195a190506359.webp)
 
 ```yaml
 apiVersion: v1

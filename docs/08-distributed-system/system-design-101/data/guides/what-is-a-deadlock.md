@@ -13,7 +13,7 @@ tags:
 
 A deadlock occurs when two or more transactions are waiting for each other to release locks on resources they need to continue processing. This results in a situation where neither transaction can proceed, and they end up waiting indefinitely.
 
-![](https://assets.bytebytego.com/diagrams/0411-what-is-a-deadlock.png)
+![](../../../../_assets/f145eff5997968e08d099ce7.webp)
 
 ## Coffman Conditions
 

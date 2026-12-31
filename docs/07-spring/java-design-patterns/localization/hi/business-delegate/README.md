@@ -138,7 +138,7 @@ public class MobileClient {
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/business-delegate/etc/business-delegate.urm.png "Business Delegate")
+![alt text](../../../../../_assets/c770e4add0aac3a2c3fc6c37.webp "Business Delegate")
 
 ## संबंधित पैटर्न
 

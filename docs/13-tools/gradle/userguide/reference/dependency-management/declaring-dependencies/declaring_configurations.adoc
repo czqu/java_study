@@ -20,7 +20,7 @@
 In Gradle, dependencies are associated with specific scopes, such as compile-time or runtime.
 These scopes are represented by configurations, each identified by a unique name.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-configurations.png[]
+image::../../../../../../_assets/9e6d8ac079bdd9acd46dc36c.webp[]
 
 Configurations are added automatically by applied plugins or can be created manually within your build.
 
@@ -177,7 +177,7 @@ include::sample[dir="snippets/reference/dependency-management/declaring-dependen
 
 There is a relationship between these configurations.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-java-configurations.png[]
+image::../../../../../../_assets/bb34004a3f16bd64de6deb09.webp[]
 
 * What you declare in `api`:
 ** *Your project*: on `compileClasspath` and (if needed) `runtimeClasspath`.

@@ -13,11 +13,11 @@
 Vue Router是Vue.js官方的路由管理器。路由就是一个路径，当我们访问指定路径时就会跳转到指定页面。
 我们项目的路由都是在`src/router/index.js`文件中定义的，举个例子，比如我们的商品列表页面路由定义如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_01.png)
+![](../../../../_assets/3608ae3e8f6b3389a280815b.png)
 
 所以当我们访问[http://localhost:8090/#/pms/product](http://localhost:8090/#/pms/product)时就会跳转到商品列表页面。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_02.png)
+![](../../../../_assets/20c55ddef79be6bdede23267.png)
 
 我们前端的左侧菜单都是根据Vue Router中定义的路由表生成的，要实现动态菜单显示，其实只要实现动态路由即可。
 
@@ -36,7 +36,7 @@ Vuex中有几个核心概念需要了解下：
 
 Vuex中的核心流程如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_03.png)
+![](../../../../_assets/52d420993c7a07679827b64d.webp)
 
 ## 菜单的动态权限控制
 
@@ -44,37 +44,37 @@ Vuex中的核心流程如下：
 
 首先我们需要修改`src/router/index.js`中的路由表，将路由表进行拆分，拆分成必须要显示的静态路由表和可以动态显示的动态路由表。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_04.png)
+![](../../../../_assets/d7940004c40d2732240d46c9.png)
 
 然后我们需要添加`src/store/modules/permission.js`文件，在Vuex的Store中添加权限相关状态，比如和左侧菜单绑定的路由表。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_05.png)
+![](../../../../_assets/612c3170d6fb7802783afd1d.png)
 
 这里有个比较核心的GenerateRoutes方法，用于生成当前用户可以访问的路由。我们的data参数中包含了用户可以访问的菜单信息。它的具体执行流程如下：从菜单信息中筛选出可以访问的动态路由，然后进行排序，最后提交状态改变到Vuex中去改变routers这个状态。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_06.png)
+![](../../../../_assets/a68622d75ee82f5587fe9f63.png)
 
 关于前端路由和后台菜单的匹配，其实是根据路由名称和菜单的前端名称来确定的，比如商品列表中的路由名称和`ums_menu`表中存储的前端名称如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_07.png)
+![](../../../../_assets/0bdc3fd3070cdf099bf24f3a.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_08.png)
+![](../../../../_assets/a0d8a496c1f65dd164ad9dc6.png)
 
 接下来我们需要修改`src/store/index.js`文件，在Vuex的Store中添加这个权限模块的状态。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_09.png)
+![](../../../../_assets/25392b52eb8cf0419529ed2b.png)
 
 再修改`src/store/getters.js`文件，给权限模块中的两个状态取个别名方便访问。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_10.png)
+![](../../../../_assets/abd52c5a6f7cbe8c6f368b80.png)
 
 我们还需要修改`src/views/layout/components/Sidebar/index.vue`文件，将左侧菜单组件和Vuex中存储的路由状态进行绑定，这样当我们修改了Vuex中的状态后，菜单就会改变了。`mapGetters`是个辅助函数，可以将Store中的Getter属性映射到局部计算属性。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_11.png)
+![](../../../../_assets/ec5b9324cb9982ca62ab86c6.png)
 
 最后我们需要在用户登录成功后，通过`store.dispatch('GenerateRoutes', { menus,username })`来修改Vuex中存储的路由状态并传入用户可以访问的菜单信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_front_12.png)
+![](../../../../_assets/0a5c500ffb03ad3fefe6b022.png)
 
 ## 权限管理功能演示
 

@@ -36,7 +36,7 @@ Wikipedia says
 
 Flowchart
 
-![Caching flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/caching/etc/caching-flowchart.png)
+![Caching flowchart](../../../_assets/1f62d458444179bf92e0383a.webp)
 
 ## Programmatic Example of Caching Pattern in Java
 

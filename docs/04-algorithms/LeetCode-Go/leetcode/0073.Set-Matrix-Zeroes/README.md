@@ -13,7 +13,7 @@ Given an *`m* x *n*` matrix. If an element is **0**, set its entire row and
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/08/17/mat1.jpg](https://assets.leetcode.com/uploads/2020/08/17/mat1.jpg)
+![https://assets.leetcode.com/uploads/2020/08/17/mat1.jpg](../../../../_assets/e78d0a6c3007c1563be2a0fd.jpg)
 
 ```
 Input: matrix = [[1,1,1],[1,0,1],[1,1,1]]
@@ -22,7 +22,7 @@ Output: [[1,0,1],[0,0,0],[1,0,1]]
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/08/17/mat2.jpg](https://assets.leetcode.com/uploads/2020/08/17/mat2.jpg)
+![https://assets.leetcode.com/uploads/2020/08/17/mat2.jpg](../../../../_assets/b6a8cf837160d5551a108abb.webp)
 
 ```
 Input: matrix = [[0,1,2,0],[3,4,5,2],[1,3,1,5]]

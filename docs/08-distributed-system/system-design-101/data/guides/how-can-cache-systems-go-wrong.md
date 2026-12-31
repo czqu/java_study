@@ -11,7 +11,7 @@ tags:
   - Performance
 ---
 
-![](https://assets.bytebytego.com/diagrams/0038-how-caches-can-go-wrong.png)
+![](../../../../_assets/34a3a318c8945fc082b44a66.webp)
 
 The diagram above shows 4 typical cases where caches can go wrong and their solutions.
 

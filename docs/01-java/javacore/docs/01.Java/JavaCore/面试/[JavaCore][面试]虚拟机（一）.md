@@ -65,7 +65,7 @@ JVM（Java 虚拟机）主要由以下核心部分组成：
 - **本地方法接口（JNI）**：调用 C/C++实现的 Native 方法。
 - **本地方法库（Native Libraries）**：由其他语言（如 C/C++）编写的库，供 JNI 调用（如文件操作、网络通信等底层功能）。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-hotspot-architecture.png)
+![](../../../../../../_assets/177a3893ca0926e9974417fe.webp)
 
 ### 【中等】Java 是如何实现跨平台的？⭐⭐
 
@@ -274,7 +274,7 @@ JVM 通过类加载子系统加载 `.class` 文件到内存。
 
 Java 类的生命周期可以分为 7 个阶段：加载 → 链接（验证→准备→解析） → 初始化 → 使用 → （可能）卸载。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/05/02055428ea7649998581ed46519c8a9f.png)
+![](../../../../../../_assets/d1bdd4cdf9bfd4267bfa1303.webp)
 
 - **加载（Loading）**：采用双亲委派机制，分层级加载字节码。
   - 读取 `.class` 文件，生成 `Class<?>` 对象。
@@ -299,7 +299,7 @@ Java 类加载器是 **JVM（Java 虚拟机）** 的核心组件之一，负责�
 
 类加载器采用 **"双亲委派模型"** 进行层次化管理，确保类的唯一性和安全性。按层级自上而下有 4 种类加载器：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/06/4e83752f655e439c80e9f04b746e37e5.png)
+![](../../../../../../_assets/9b9250f3432db5e1581237bd.webp)
 
 | 类加载器                                    | 加载范围                                     | 说明                                             |
 | :------------------------------------------ | :------------------------------------------- | :----------------------------------------------- |
@@ -314,7 +314,7 @@ Java 类加载器是 **JVM（Java 虚拟机）** 的核心组件之一，负责�
 
 双亲委派模型（Parents Delegation Model）要求除了顶层的 Bootstrap ClassLoader 外，其余的类加载器都应有自己的父类加载器。这里类加载器之间的父子关系一般通过组合（Composition）关系来实现，而不是通过继承（Inheritance）的关系实现。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/05/83b042a530424999a75d6d383aade1c0.png)
+![](../../../../../../_assets/a9837eaa1421ae3c0717e8ea.webp)
 
 **工作原理**：**只有当父类加载器加载失败的情况下，才会用子类加载器去加载类**。
 
@@ -485,7 +485,7 @@ JDK 9 引入的 JPMS 模块化系统在双亲委派之上增加了一层模块�
 
 JDK7 和 JDK8 的 JVM 的内存区域划分有所不同，如下图所示：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/05/9240b05d12a24954aaa2e25d232bc3e4.png)
+![](../../../../../../_assets/1792f6422d75cf316dc9f6b2.webp)
 
 **线程私有区域**
 

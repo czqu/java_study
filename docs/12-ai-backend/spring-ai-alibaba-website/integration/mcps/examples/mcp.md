@@ -14,7 +14,7 @@ Spring AI 通过 MCP Java SDK 提供对 MCP 的全面支持，包括 MCP 客户�
 ## MCP Java SDK
 
 Spring AI 的 MCP Java SDK 包含构建 MCP 客户端和服务器所需的所有核心组件，分为三个主要层次：
-![mcp-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-1.png)
+![mcp-1](../../../../../_assets/283c09ef2d75437df4a10fe6.webp)
 
 ### 客户端与服务器层（Client / Server Layer）
 
@@ -60,7 +60,7 @@ MCP 客户端负责连接服务器并发起请求，包括：
 - 异步调用
 - 多种传输层选择（STDIO、SSE、Streamable-HTTP 等）
 
-![mcp-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-2.png)
+![mcp-2](../../../../../_assets/705e8b3f24d1cf72cbc3ded5.webp)
 
 ---
 
@@ -82,7 +82,7 @@ MCP 服务器负责向客户端暴露能力，例如：
 
 服务器支持同步与异步实现，并兼容所有 MCP 传输机制。
 
-![mcp-3](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-3.png)
+![mcp-3](../../../../../_assets/9b45823c039b8015a1e0a82d.webp)
 
 ---
 

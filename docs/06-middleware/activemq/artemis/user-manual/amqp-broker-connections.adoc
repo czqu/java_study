@@ -114,7 +114,7 @@ To specify more than 2 elements use a comma separated list after the first pair,
 ----
 
 .Broker Connection - Reconnecting and Failover
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/broker-connection-failover.jpg[]
+image::../../../../_assets/50d1064814337e45e3157aa3.jpg[]
 
 The previous example portrays a case of connection failure towards ServerA.
 The system would try to connect to ServerA, BackupA, and BackupB until it successfully connects to one of these nodes.
@@ -229,7 +229,7 @@ Every sent message and every acknowledgement is asynchronously replicated to the
 On the following diagram there will be two servers called _DataCenter1_, and _DataCenter2_.
 In order to have a dual mirror configuration it is necessary to add the mirror broker connection on each `broker.xml`:
 
-image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/broker-connection-DR.jpg[Broker Connection DR] Figure 2.
+image:../../../../_assets/5aff64a23071f193a9c94cad.jpg[Broker Connection DR] Figure 2.
 Broker Connection - Disaster Recovery.
 
 On _DataCenter1_ the following code should be added on `broker.xml`:
@@ -476,7 +476,7 @@ Address federation can be thought of as full multicast over a set of loosely cou
 Every message sent to address on `Broker-1` will be delivered to every queue bound to that address on that broker, but also will be delivered to the matching address on `Broker-2`, `Broker-3` ... `Broker-N` and all the queues bound to that address.
 
 .Address Federation
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/amqp-federation-address-concept.png[]
+image::../../../../_assets/a3f9fba979ba0fc795e18592.webp[]
 
 For further details please see the xref:amqp-address-federation.adoc#address-federation[Address Federation] documentation.
 
@@ -486,7 +486,7 @@ Queue federation offers a means of load balancing message queues across multiple
 Messages sent to a queue on `Broker-1` will be consumed and sent to the matching queue on `Broker-2` if there is no local consumer available to consume the message.
 
 .Queue Federation
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/amqp-federation-queue-concept.png[]
+image::../../../../_assets/b659a027f7e247606659b08f.webp[]
 
 For further details please see the xref:amqp-queue-federation.adoc#queue-federation[Queue Federation] documentation.
 

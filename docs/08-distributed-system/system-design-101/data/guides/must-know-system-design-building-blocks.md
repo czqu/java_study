@@ -11,7 +11,7 @@ tags:
   - "scalability"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0285-must-know-system-design-building-blocks.png)
+![](../../../../_assets/08df6a773362a3c9772c9230.webp)
 
 These are divided into 6 broad categories
 

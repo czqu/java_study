@@ -107,7 +107,7 @@ Stop recording 1, The result will be written to:
 
 默认情况下，arthas 使用 8563 端口，则可以打开： [http://localhost:8563/arthas-output/](http://localhost:8563/arthas-output/) 查看到`arthas-output`目录下面的 JFR 记录结果：
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-output-recording.png)
+![](../../../../../_assets/bd40dfb0254a368de6e2c76a.webp)
 
 生成的结果可以用支持 jfr 格式的工具来查看。比如：
 

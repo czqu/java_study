@@ -11,7 +11,7 @@ tags:
   - "Firewall"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0047-top-6-firewall-use-cases.png)
+![](../../../../_assets/6f4eb161ad157250dbc8525e.webp)
 
 ## Port-Based Rules
 

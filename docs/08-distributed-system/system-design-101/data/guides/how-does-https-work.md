@@ -11,7 +11,7 @@ tags:
   - "Encryption"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0220-how-does-https-work.png)
+![](../../../../_assets/30a0df1cda1ed8462be45318.webp)
 
 Hypertext Transfer Protocol Secure (HTTPS) is an extension of the Hypertext Transfer Protocol (HTTP.) HTTPS transmits encrypted data using Transport Layer Security (TLS.) If the data is hijacked online, all the hijacker gets is binary code.
 

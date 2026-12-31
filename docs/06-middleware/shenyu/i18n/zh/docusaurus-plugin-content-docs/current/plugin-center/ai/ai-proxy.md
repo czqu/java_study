@@ -32,7 +32,7 @@ description: AiProxy 插件
 
 也可以直接在选择器的「处理」区域填写上游配置。通过规则覆盖配置的方案仍处于提议阶段，详见 [apache/shenyu#8127](https://github.com/apache/shenyu/issues/8127)。
 
-![aiProxy 选择器「处理」区域中的上游配置](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-proxy/ai-proxy-selector-zh.png)
+![aiProxy 选择器「处理」区域中的上游配置](../../../../../../../../_assets/10b260e549529f72b3cceda1.webp)
 
 每个请求使用独立的插件配置副本。选择器中非 `null` 的值优先，包括省略字段时自动填入的 `temperature=0.8`、`stream=false` 和 `protocol=openai-chat`。如需更改，请在选择器中显式设置。每次更新会整体替换插件默认配置。配置为空白、`null`、`{}`，或停用、删除插件时，原有默认配置都会清空。
 

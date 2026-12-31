@@ -78,6 +78,6 @@ java -javaagent:/path/to/skywalking-agent/skywalking-agent.jar -jar dubbo-sample
 ## 6. 示例效果
 在浏览器中打开 `[skywalking-webapp](http://localhost:8080/)` 查看效果
 
-![skywalking-trace-result-1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/skywalking-trace-result-1.png)
-![skywalking-trace-result-2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/skywalking-trace-result-2.png)
-![skywalking-trace-result-2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/skywalking-trace-result-3.png)
+![skywalking-trace-result-1](../../../../../../../../../../_assets/a56f6d1ced50cd933d189bb1.webp)
+![skywalking-trace-result-2](../../../../../../../../../../_assets/ffc537b541d7ec9b5ef501b0.webp)
+![skywalking-trace-result-2](../../../../../../../../../../_assets/b0160620f35c0312cc2d45ad.webp)

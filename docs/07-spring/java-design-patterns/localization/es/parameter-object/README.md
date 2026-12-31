@@ -114,7 +114,7 @@ public class ParameterObject {
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/parameter-object/etc/parameter-object.png "Parameter Object")
+![alt text](../../../../../_assets/75b5be961a1edb665bfff2c7.webp "Parameter Object")
 
 ## Aplicabilidad
 

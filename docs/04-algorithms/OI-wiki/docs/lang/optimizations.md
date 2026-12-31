@@ -509,7 +509,7 @@ void test(int *a, int *b, int n) {
 
 两个任意指针对应的区域可能出现重叠 (overlap)，此时需要特判是否可以使用向量代码．下图展示了一个指针重叠的例子：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/images/overlap.svg)
+![](../../../../_assets/a204530adf5991dee16ca1cf.svg)
 
 `__restrict` 作为一种约定使编译器假定两个指针所指向的内存区域永远不会重叠．
 

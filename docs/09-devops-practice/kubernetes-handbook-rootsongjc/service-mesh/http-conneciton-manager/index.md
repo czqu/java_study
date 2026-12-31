@@ -38,7 +38,7 @@ HTTP 过滤器按照执行时机分为三种类型：
 
 下图展示了 Envoy 在请求和响应路径上调用不同过滤器类型的执行流程：
 
-![HTTP 过滤器在请求与响应路径上的调用顺序](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-mesh/http-conneciton-manager/hcm-request-response-paths.svg)
+![HTTP 过滤器在请求与响应路径上的调用顺序](../../../../_assets/1fa2a9301f79e1c7b7e15947.svg)
 
 与网络过滤器类似，HTTP 过滤器可以控制后续过滤器的执行流程，并在单个请求流的生命周期内共享状态信息。
 

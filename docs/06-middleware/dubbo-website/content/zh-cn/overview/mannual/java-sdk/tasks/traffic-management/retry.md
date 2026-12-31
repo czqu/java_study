@@ -20,29 +20,29 @@ weight: 2
 
 成功登录商城项目后，商城会默认在首页展示当前登录用户的详细信息。
 
-![retry1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/retry/retry1.png)
+![retry1.png](../../../../../../../../../_assets/ceba869d66e765bd00dac65b.webp)
 
 但有些时候，提供用户详情的 Dubbo 服务也会由于网络不稳定等各种原因变的不稳定，比如我们提供用户详情的 User 服务就很大概率会调用失败，导致用户无法看到账户的详细信息。
 
-![retry2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/retry/retry2.png)
+![retry2.png](../../../../../../../../../_assets/25a51f69869a3886408e9618.webp)
 
 用户账户详情查询失败后的系统界面如下：
 
-![retry2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/retry/retry4.png)
+![retry2.png](../../../../../../../../../_assets/209a88335a1d4cc6659862f7.webp)
 
 商城为了获得带来更好的使用体验，用户信息的加载过程是异步的，因此用户信息加载失败并不会影响对整个商城页面的正常访问，但如果能始终展示完整的用户信息总能给使用者留下更好的印象。
 ### 增加重试提高成功率
 
 考虑到访问用户详情的过程是异步的（隐藏在页面加载背后），只要最终数据能加载出来，适当的增加等待时间并不是大的问题。因此，我们可以考虑通过对每次用户访问增加重试次数的方式，提高服务详情服务的整体访问成功率。
 
-![retry3.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/retry/retry3.png)
+![retry3.png](../../../../../../../../../_assets/f40ef7ef565dfe40afefaadf.webp)
 
 #### 操作步骤
 1. 打开 Dubbo Admin 控制台；
 2. 在左侧导航栏选择【资源详情】>【服务】，进入 `org.apache.dubbo.samples.UserService` 的【场景配置】>【重试次数】；
 3. 将重试次数设置为 `5`（或所需次数）并保存（详见 [服务 - 重试次数](/zh-cn/overview/mannual/admin/tutorial/service/#重试次数)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 重试次数设置截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-retry.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 重试次数设置截图" src="../../../../../../../../../_assets/0e1ff21c29dbc5b611fd986b.webp"/>
 
 保存后，尝试多次刷新页面，发现用户详情数据总是能正常显示，虽然有时由于重试的缘故加载时间会明显变长。
 

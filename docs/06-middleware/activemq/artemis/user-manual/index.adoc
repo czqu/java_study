@@ -6,7 +6,7 @@ It *links* to all chapters following the same basic pattern as _book.adoc. These
 :idseparator: -
 :docinfo: shared
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/artemis_logo_light.svg[align="center"]
+image::../../../../_assets/3f4b34164a77ea4f89b1fdf8.svg[align="center"]
 
 [.text-center]
 *User manual*

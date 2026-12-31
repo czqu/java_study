@@ -88,13 +88,13 @@ permalink: /pages/37e2c2f3/
 - 线程比进程划分更细，所以执行开销更小，并发性更高
 - 进程是一个实体，拥有独立的资源；而同一个进程中的多个线程共享进程的资源。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/concurrent/processes-vs-threads.jpg)
+![](../../../../../../_assets/f10449f7eeae87b90906d536.webp)
 
 JVM 在单个进程中运行，JVM 中的线程共享属于该进程的堆。这就是为什么几个线程可以访问同一个对象。线程共享堆并拥有自己的堆栈空间。这是一个线程如何调用一个方法以及它的局部变量是如何保持线程安全的。但是堆不是线程安全的并且为了线程安全必须进行同步。
 
 **线程和协程的差异**
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/c435cd36568b570f8ef97a632f01200b.jpg)
+![](../../../../../../_assets/adf5c56b6e0f183bc3cd4941.webp)
 
 ### 【中等】Java 线程和操作系统的线程有什么区别？⭐⭐⭐
 
@@ -359,11 +359,11 @@ Java 使用的线程调度是抢占式的。也就是说，JVM 本身不负责�
 
 在单核时代，所有的线程都是在一颗 CPU 上执行，CPU 缓存与内存的数据一致性容易解决。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/453dca98b738418cbb666bea54047617.png)
+![](../../../../../../_assets/77e70b965ca16118790ee40f.webp)
 
 多核时代，每颗 CPU 都有自己的缓存，这时 CPU 缓存与内存的数据一致性就没那么容易解决了，当多个线程在不同的 CPU 上执行时，这些线程操作的是不同的 CPU 缓存。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/c980ad7f084146cda33bc6ef5f770df7.png)
+![](../../../../../../_assets/197bcb455976bc1d65b169f6.webp)
 
 **（2）线程切换带来的原子性问题**
 
@@ -377,7 +377,7 @@ CPU 能保证的原子操作是 CPU 指令级别的，而不是高级语言的�
 
 因此，执行 `count += 1` 不是原子操作。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/5d408a9b8c60432b8db6a6bb815e0e4e.png)
+![](../../../../../../_assets/7f8e579152a62de6416602ae.webp)
 
 **（3）编译优化带来的有序性问题**
 
@@ -408,7 +408,7 @@ CPU 能保证的原子操作是 CPU 指令级别的，而不是高级语言的�
 - **不可抢占**：线程已获得的资源在未使用完之前不能被其他线程强行剥夺，只有自己使用完毕后才释放资源。
 - **循环等待**：若干线程之间形成一种头尾相接的循环等待资源关系。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/6798886d8aeb40f192444cbd16c7a16d.png)
+![](../../../../../../_assets/b4f23b84563188c2ae1cf727.webp)
 
 【示例】必然死锁的示例
 
@@ -635,7 +635,7 @@ Rust 的类型系统在编译期静态保证：
 
 想象这样一个例子：两个人在狭窄的走廊里相遇，二者都很礼貌，试图移到旁边让对方先通过。但是他们最终在没有取得任何进展的情况下左右摇摆，因为他们都在同一时间向相同的方向移动。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/fcb8b3cd83314468b8c62039442ff810.png)
+![](../../../../../../_assets/aae48d3e4a47b080b6ea4752.webp)
 
 如图所示：两个线程想要通过一个 Worker 对象访问共享公共资源的情况，但是当他们看到另一个 Worker（在另一个线程上调用）也是“活动的”时，它们会尝试将该资源交给其他工作者并等待为它完成。如果最初我们让两名工作人员都活跃起来，他们将会面临活锁问题。
 
@@ -720,7 +720,7 @@ Rust 的类型系统在编译期静态保证：
 - **同步** - 是指线程之间如何协作。
 - **互斥** - 是指保证同一时刻只允许一个线程访问共享资源。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/04/398206020e8a4e02b9b6048b8eab811b.png)
+![](../../../../../../_assets/32f08ff992c80949dc5d5fd8.webp)
 
 Java 的 `java.util.concurrent` 包（简称 J.U.C）中提供了大量并发工具类，是 Java 并发能力的主要体现（注意，不是全部，有部分并发能力的支持在其他包中）。从功能上，大致可以分为：
 
@@ -753,7 +753,7 @@ J.U.C 包中的工具类是基于 `synchronized`、`volatile`、`CAS`、`ThreadL
 
 为了解决缓存一致性问题，**需要各个处理器访问缓存时都遵循一些协议，在读写时要根据协议来进行操作**。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/08/fb22bbdce2e94b4999d82a3750f00589.png)
+![](../../../../../../_assets/149f64e2e7db076bac7bc3b7.webp)
 
 **指令重排序**
 
@@ -907,7 +907,7 @@ void read() {
 - **不要滥用**：仅适用于简单状态同步，复杂操作仍需锁或原子类。
 - **不适用于复合操作**：如 `check-then-act`（需 `synchronized` 或 CAS）。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/76b2fbb0de08297de602cec87fbc9846.jpg)
+![](../../../../../../_assets/804937a212caf719ee5efe33.webp)
 
 ::: info 保证可见性
 
@@ -1159,7 +1159,7 @@ public void increase() {
 - **同步静态方法** - 对于静态同步方法，锁是当前类的 `Class` 对象
 - **同步代码块** - 对于同步方法块，锁是 `synchonized` 括号里配置的对象
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/4175cd3e336f4ac489f3f0e328f907aa.png)
+![](../../../../../../_assets/bf0594a6bc11c71492978fe6.webp)
 
 ### 【中等】`synchronized` 的实现原理是什么？⭐⭐⭐⭐⭐
 
@@ -1181,7 +1181,7 @@ public void increase() {
 
 Mark Word 记录了对象和锁有关的信息。Mark Word 在 64 位 JVM 中的长度是 64bit，我们可以一起看下 64 位 JVM 的存储结构是怎么样的。如下图所示：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/06/a2dc15c84410441883de9c6ccf8d57ae.png)
+![](../../../../../../_assets/88454b241cec0a6c356e57ba.webp)
 
 **（2）Monitor（监视器）**
 
@@ -1253,7 +1253,7 @@ graph LR
 
 Mark Word 记录了对象和锁有关的信息。Mark Word 在 64 位 JVM 中的长度是 64bit，我们可以一起看下 64 位 JVM 的存储结构是怎么样的。如下图所示：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/06/a2dc15c84410441883de9c6ccf8d57ae.png)
+![](../../../../../../_assets/88454b241cec0a6c356e57ba.webp)
 
 锁升级功能主要依赖于 Mark Word 中的锁标志位和释放偏向锁标志位，`synchronized` 同步锁就是从偏向锁开始的，随着竞争越来越激烈，偏向锁升级到轻量级锁，最终升级到重量级锁。
 
@@ -1477,7 +1477,7 @@ final List<String> unsafeList = new ArrayList<>();
 
 `java.lang.Thread.State` 中定义了 **6** 种不同的线程状态，在给定的一个时刻，线程只能处于其中的一个状态。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/08/bbb471da0cb743b088dc9fe58ec57993.png)
+![](../../../../../../_assets/aa3e01630f6c0e6f2f60cf33.webp)
 
 以下是各状态的说明，以及状态间的联系：
 
@@ -1533,7 +1533,7 @@ final List<String> unsafeList = new ArrayList<>();
 - 使用 `CompletableFuture`
 - ...
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/914774c637b6bb6d5b7de0bef5a2767b.png)
+![](../../../../../../_assets/d6e302b7b4df53d0eef233e6.webp)
 
 虽然，看似有多种多样的创建线程方式。但是，**从本质上来说，Java 就只有一种方式可以创建线程，那就是通过 `new Thread().start() ` 创建。不管是哪种方式，最终还是依赖于 `new Thread().start()`**。
 
@@ -1677,7 +1677,7 @@ Java 的线程是不允许启动两次的，**第二次调用 `Thread.start()` �
 | **`Thread.join()`**         | `Thread` | **等待目标线程执行完毕**（阻塞当前线程）                 | ❌ 不释放锁 | 线程顺序执行，如主线程等待子线程结束       |
 | **`Object.wait()`**         | `Object` | **释放锁并进入等待，直到 `notify()`/`notifyAll()` 唤醒** | ✔️ 释放锁   | 线程间通信（需在 `synchronized` 块中使用） |
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/7e80b09c6e296cceb33aacdc5b432f92.jpg)
+![](../../../../../../_assets/4af02059b37fdd9aea83676a.webp)
 
 **锁的释放**
 
@@ -1716,7 +1716,7 @@ Java 的线程是不允许启动两次的，**第二次调用 `Thread.start()` �
 - **与 `Thread` 类职责分离**：`Thread` 类管理线程生命周期（如 `sleep()`、`join()`），而 `wait()`/`notify()` 是 **线程间协作机制**，属于锁（对象）的行为。
 - **设计一致性与历史原因**：遵循 **Monitor 模式**（操作系统同步原语），保持 `Thread` 简洁，避免功能混淆（如 `wait()` 和 `sleep()` 的误用）。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/7f363a4db65944fc23f779997734df6f.jpg)
+![](../../../../../../_assets/074429d5ca99a6a4de947585.webp)
 
 ### 【中等】为什么 `Object.wait()`、`Object.notify()` 和 `Object.notifyAll()` 必须在 `synchronized` 方法/块中被调用？⭐⭐⭐
 

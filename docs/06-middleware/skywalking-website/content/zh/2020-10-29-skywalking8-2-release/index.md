@@ -7,7 +7,7 @@ zh_tags:
 - Release Blog
 ---
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-10-29-skywalking8-2-release/0081Kckwly1gkl5gnaa2ij31lb0u0jum.jpg)
+![](../../../../../_assets/48311deeca3358fb97c69d5e.webp)
 
 - 作者: 柯振旭, 吴晟, 高洪涛, Tevah Platt. tetrate.io
 - 原文链接: [What's new with Apache SkyWalking 8.2? Browser monitoring and more](https://www.tetrate.io/blog/whats-new-with-apache-skywalking-8-2-browser-monitoring-and-more/)
@@ -25,12 +25,12 @@ APM 可以帮助 SRE 和工程团队诊断系统故障，也能在系统异常�
 
 在 8.2.0 版本中， SkyWalking 将它的监控边界拓展到了浏览器端，比如 Chrome ，或者 Chrome 和后端服务之间的网络。这样，我们不仅可以像以前一样监控浏览器发送给后端服务的与请求，还能看到前端的渲染速度、错误日志等信息——这些信息是获取最终用户体验的最有效指标。（目前此功能尚未拓展到物联网设备中，但这项功能使得 SkyWalking 向着这个方向前进了一步）
 
-![SkyWalking 8.2.0 Browser Side Monitoring: Overview](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-10-29-skywalking8-2-release/0081Kckwly1gkl5go0t43j30zk0m8tdb.jpg)
+![SkyWalking 8.2.0 Browser Side Monitoring: Overview](../../../../../_assets/3d1647e83e67cdca187b7478.webp)
 
 此外，SkyWalking浏览器监视也提供以下数据:
 PV（page views，页面浏览量）， UV（unique visitors，独立访客数），浏览量前 N 的页面（Top N Page Views）等。这些数据可以为产品队伍优化他们的产品提供线索。  
 
-![SkyWalking 8.2.0 Browser Side Monitoring: Pages](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-10-29-skywalking8-2-release/0081Kckwly1gkl5gnpi0dj30zk0m843n.jpg)
+![SkyWalking 8.2.0 Browser Side Monitoring: Pages](../../../../../_assets/b152a1ea87b7b50a8d23a1e8.webp)
 
 ### 按标签 (tag) 查询链路数据
 

@@ -7,7 +7,7 @@
 <a href="https://space.bilibili.com/14089380"><img src="https://img.shields.io/badge/B站-@labuladong-000000.svg?style=flat-square&logo=Bilibili"></a>
 </p>
 
-![](https://labuladong.online/algo/images/souyisou1.png)
+![](../../../_assets/d910a2369d0b43aa8b79cfe4.webp)
 
 **通知：[新版网站会员](https://labuladong.online/algo/intro/site-vip/) 即将涨价；已支持老用户续费~另外，建议你在我的 [网站](https://labuladong.online/algo/) 学习文章，体验更好。**
 
@@ -39,11 +39,11 @@
 
 什么叫递归性质？直接上图理解，比如说我们对这个链表调用 `reverseKGroup(head, 2)`，即以 2 个节点为一组反转链表：
 
-![](https://labuladong.online/algo/images/kgroup/1.jpg)
+![](../../../_assets/30d2aff0017b60ba9d9ab535.webp)
 
 如果我设法把前 2 个节点反转，那么后面的那些节点怎么处理？后面的这些节点也是一条链表，而且规模（长度）比原来这条链表小，这就叫**子问题**。
 
-![](https://labuladong.online/algo/images/kgroup/2.jpg)
+![](../../../_assets/e76ff26712b142c3d441e679.webp)
 
 我们可以把原先的 `head` 指针移动到后面这一段链表的开头，然后继续递归调用 `reverseKGroup(head, 2)`，因为子问题（后面这部分链表）和原问题（整条链表）的结构完全相同，这就是所谓的递归性质。
 
@@ -51,15 +51,15 @@
 
 **1、先反转以 `head` 开头的 `k` 个元素**。
 
-![](https://labuladong.online/algo/images/kgroup/3.jpg)
+![](../../../_assets/4f5cae827a50310226a3a832.webp)
 
 **2、将第 `k + 1` 个元素作为 `head` 递归调用 `reverseKGroup` 函数**。
 
-![](https://labuladong.online/algo/images/kgroup/4.jpg)
+![](../../../_assets/97cba11507b0557cee81a77d.webp)
 
 **3、将上述两个过程的结果连接起来**。
 
-![](https://labuladong.online/algo/images/kgroup/5.jpg)
+![](../../../_assets/1bb9629b8eda8bbddedfc1ea.webp)
 
 整体思路就是这样了，最后一点值得注意的是，递归函数都有个 base case，对于这个问题是什么呢？
 
@@ -90,7 +90,7 @@ ListNode reverse(ListNode a) {
 
 算法执行的过程如下 GIF 所示：：
 
-![](https://labuladong.online/algo/images/kgroup/8.gif)
+![](../../../_assets/94945b9fac43b78d27d0d049.gif)
 
 这次使用迭代思路来实现的，借助动画理解应该很容易。
 
@@ -140,11 +140,11 @@ ListNode reverseKGroup(ListNode head, int k) {
 
 解释一下 `for` 循环之后的几句代码，注意 `reverse` 函数是反转区间 `[a, b)`，所以情形是这样的：
 
-![](https://labuladong.online/algo/images/kgroup/6.jpg)
+![](../../../_assets/338f0b104190748b71d175fd.webp)
 
 递归部分就不展开了，整个函数递归完成之后就是这个结果，完全符合题意：
 
-![](https://labuladong.online/algo/images/kgroup/7.jpg)
+![](../../../_assets/16e8b504f89a32de5ca71510.webp)
 
 <visual slug='reverse-nodes-in-k-group'/>
 
@@ -190,7 +190,7 @@ ListNode reverseKGroup(ListNode head, int k) {
 
 **《labuladong 的算法笔记》已经出版，关注公众号查看详情；后台回复「**全家桶**」可下载配套 PDF 和刷题全家桶**：
 
-![](https://labuladong.online/algo/images/souyisou2.png)
+![](../../../_assets/3d660ab7c2d8ba036d680927.webp)
 
 ======其他语言代码======
 

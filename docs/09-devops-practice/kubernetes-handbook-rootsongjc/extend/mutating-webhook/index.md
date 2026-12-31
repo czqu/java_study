@@ -31,7 +31,7 @@ Kubernetes 已内建声明式的 `ValidatingAdmissionPolicy`（v1.30 GA）与 `M
 
 Mutating Webhook 在 Kubernetes API Server 中的执行顺序如下。下图展示了请求流程：
 
-![Mutating Webhook 执行流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/mutating-webhook/mutating-webhook-flow.svg)
+![Mutating Webhook 执行流程](../../../../_assets/5012c774a08a319a57f6b866.svg)
 
 流程说明：
 
@@ -152,7 +152,7 @@ Istio 的 Webhook 会在 Pod 创建时被触发，并将 `istio-proxy` 容器自
 
 下图展示了 Istio Sidecar 自动注入的决策流程：
 
-![Istio Sidecar 自动注入决策流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/mutating-webhook/istio-sidecar-injection-flow.svg)
+![Istio Sidecar 自动注入决策流程](../../../../_assets/19f5e1486e3ba5f2569fbd82.svg)
 
 这种自动注入机制极大简化了服务网格的部署和运维。
 

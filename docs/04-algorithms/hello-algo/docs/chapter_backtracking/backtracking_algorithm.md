@@ -14,7 +14,7 @@
 [file]{preorder_traversal_i_compact}-[class]{}-[func]{pre_order}
 ```
 
-![在前序遍历中搜索节点](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_nodes.svg)
+![在前序遍历中搜索节点](../../../../_assets/8e2fd560a04fddb4ac06233b.svg)
 
 ## 尝试与回退
 
@@ -39,37 +39,37 @@
 观察下图所示的过程，**我们可以将尝试和回退理解为“前进”与“撤销”**，两个操作互为逆向。
 
 === "<1>"
-    ![尝试与回退](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step1.svg)
+    ![尝试与回退](../../../../_assets/7871d177cba8b39ac38f7aef.svg)
 
 === "<2>"
-    ![preorder_find_paths_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step2.svg)
+    ![preorder_find_paths_step2](../../../../_assets/25aee6647ce23869519111fe.svg)
 
 === "<3>"
-    ![preorder_find_paths_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step3.svg)
+    ![preorder_find_paths_step3](../../../../_assets/ab0cca40e2b538ead3deaf6a.svg)
 
 === "<4>"
-    ![preorder_find_paths_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step4.svg)
+    ![preorder_find_paths_step4](../../../../_assets/bf86d84a9468a131b3aa106f.svg)
 
 === "<5>"
-    ![preorder_find_paths_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step5.svg)
+    ![preorder_find_paths_step5](../../../../_assets/da926b0daa67cf13a9309041.svg)
 
 === "<6>"
-    ![preorder_find_paths_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step6.svg)
+    ![preorder_find_paths_step6](../../../../_assets/69868a6babbfa4e565dfe72a.svg)
 
 === "<7>"
-    ![preorder_find_paths_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step7.svg)
+    ![preorder_find_paths_step7](../../../../_assets/6a4b31bdc682b82ad9979e1d.svg)
 
 === "<8>"
-    ![preorder_find_paths_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step8.svg)
+    ![preorder_find_paths_step8](../../../../_assets/e4177d07f8e404c3b82be40c.svg)
 
 === "<9>"
-    ![preorder_find_paths_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step9.svg)
+    ![preorder_find_paths_step9](../../../../_assets/cade23a154859ec7859a8028.svg)
 
 === "<10>"
-    ![preorder_find_paths_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step10.svg)
+    ![preorder_find_paths_step10](../../../../_assets/f07ae98236896132b90182f4.svg)
 
 === "<11>"
-    ![preorder_find_paths_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_paths_step11.svg)
+    ![preorder_find_paths_step11](../../../../_assets/13dbe0dc6d5d62deef6265f3.svg)
 
 ## 剪枝
 
@@ -87,7 +87,7 @@
 
 “剪枝”是一个非常形象的名词。如下图所示，在搜索过程中，**我们“剪掉”了不满足约束条件的搜索分支**，避免许多无意义的尝试，从而提高了搜索效率。
 
-![根据约束条件剪枝](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/preorder_find_constrained_paths.svg)
+![根据约束条件剪枝](../../../../_assets/13d4fbc7cc4a51cf9c4a0583.svg)
 
 ## 框架代码
 
@@ -107,7 +107,7 @@ backtrack_framework
 
 根据题意，我们在找到值为 $7$ 的节点后应该继续搜索，**因此需要将记录解之后的 `return` 语句删除**。下图对比了保留或删除 `return` 语句的搜索过程。
 
-![保留与删除 return 的搜索过程对比](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_backtracking/backtracking_algorithm.assets/backtrack_remove_return_or_not.svg)
+![保留与删除 return 的搜索过程对比](../../../../_assets/03492ab431e2e514865e339b.svg)
 
 相比基于前序遍历的代码实现，基于回溯算法框架的代码实现虽然显得啰唆，但通用性更好。实际上，**许多回溯问题可以在该框架下解决**。我们只需根据具体问题来定义 `state` 和 `choices` ，并实现框架中的各个方法即可。
 

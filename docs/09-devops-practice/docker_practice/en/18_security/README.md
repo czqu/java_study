@@ -8,7 +8,7 @@ Containers share the host kernel, so they are less isolated than virtual machine
 
 Figure 18-1 marks the isolation boundary of each in blue.
 
-![A virtual machine is isolated by its hypervisor, and a container is isolated by several mechanisms in the host kernel](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/18_security/_images/container-isolation.svg)
+![A virtual machine is isolated by its hypervisor, and a container is isolated by several mechanisms in the host kernel](../../../../_assets/559f95642210c80bf98e0310.svg)
 
 Figure 18-1. Isolation boundaries of virtual machines and containers
 

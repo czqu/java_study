@@ -48,7 +48,7 @@ assertEquals(enumIvoryTower1, enumIvoryTower2); // true
 
 ## Sınıf diagramı
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/tr/singleton/etc/singleton.urm.png)
+![alt text](../../../../../_assets/9d13c98dc1ca75dbc0bb31a3.webp)
 
 ## Uygulanabilirlik
 

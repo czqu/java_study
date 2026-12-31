@@ -121,7 +121,7 @@ docker run -p 6379:6379 --name redis \
 docker exec -it redis redis-cli
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_01.png)
+![](../../../../_assets/d7e05d28b767c7e635302b6d.png)
 
 ## Nginx安装
 
@@ -191,7 +191,7 @@ docker exec -it rabbitmq /bin/bash
 rabbitmq-plugins enable rabbitmq_management
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_02.png)
+![](../../../../_assets/f3f2be246c2ec79ea1b3ac5c.png)
 
 - 开启防火墙：
 
@@ -201,25 +201,25 @@ firewall-cmd --reload
 ```
 - 访问地址查看是否安装成功：http://192.168.3.101:15672
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_03.png)
+![](../../../../_assets/78dad8ac413bbe569232502a.png)
 
 - 输入账号密码并登录：guest guest
 
 - 创建帐号并设置其角色为管理员：mall mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_04.png)
+![](../../../../_assets/2fd308c9b9819620ab44566e.png)
 
 - 创建一个新的虚拟host为：/mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_05.png)
+![](../../../../_assets/9a7bf37bc9f7034808116169.png)
 
 - 点击mall用户进入用户配置页面
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_06.png)
+![](../../../../_assets/309462aed2e82e2a26d8d22c.png)
 
 - 给mall用户配置该虚拟host的权限
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_07.png)
+![](../../../../_assets/782ca72cb02dcdc8eb88ae42.png)
 
 ## Elasticsearch安装
 
@@ -270,7 +270,7 @@ firewall-cmd --reload
 
 - 访问会返回版本信息：http://192.168.3.101:9200
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_08.png)
+![](../../../../_assets/7b7f34eff172c39e39b0fad1.png)
 
 ## Logstash安装
 
@@ -337,7 +337,7 @@ firewall-cmd --reload
 ```
 - 访问地址进行测试：http://192.168.3.101:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_09.png)
+![](../../../../_assets/3b20e13ba46264a0ed40ed58.png)
 
 ## MongoDB安装
 
@@ -375,7 +375,7 @@ java                  8                   d23bdf5b1b1b        3 years ago       
 
 - 所有运行在容器里面的应用：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_10.png)
+![](../../../../_assets/db3a01dd61117f5d68c1bf8b.png)
 
 ## SpringBoot应用部署
 
@@ -391,11 +391,11 @@ java                  8                   d23bdf5b1b1b        3 years ago       
 
 - 如果项目根目录的`pom.mxl`中`docker-maven-plugin`的`<executions>`节点被注释掉了就打开注释，使项目在打包时直接构建Docker镜像；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_11.png)
+![](../../../../_assets/2ce74aa50d20d152716d70b8.png)
 
 - 直接双击根项目`mall`的`package`命令可以一次性打包所有应用的Docker镜像；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_12.png)
+![](../../../../_assets/fe095c6daaf1ad9a7780fbc5.png)
 
 ```bash
 REPOSITORY            TAG                 IMAGE ID            CREATED              SIZE
@@ -458,15 +458,15 @@ firewall-cmd --reload
 
 - mall-admin的api接口文档地址：http://192.168.3.101:8080/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_13.png)
+![](../../../../_assets/f1cb4e11799a32c2f8c7cc51.png)
 
 - mall-search的api接口文档地址：http://192.168.3.101:8081/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_14.png)
+![](../../../../_assets/4cc0ed38d030313cc85218d1.png)
 
 - mall-portal的api接口文档地址：http://192.168.3.101:8085/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_linux_deploy_15.png)
+![](../../../../_assets/5964e33a77ca02085a5b7b97.png)
 
 ## 公众号
 

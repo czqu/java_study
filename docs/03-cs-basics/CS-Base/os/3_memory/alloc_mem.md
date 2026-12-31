@@ -4,7 +4,7 @@
 
 看到读者在群里讨论这些面试题：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/读者提问.png)
+![](../../../../_assets/f3791be4090f9cf5f8eef5e7.webp)
 
 其中，第一个问题「**在 4GB 物理内存的机器上，申请 8G 内存会怎么样？**」存在比较大的争议，有人说会申请失败，有的人说可以申请成功。
 
@@ -29,7 +29,7 @@
 
 32 位操作系统和 64 位操作系统的虚拟地址空间大小是不同的，在 Linux 操作系统中，虚拟地址空间的内部又被分为**内核空间和用户空间**两部分，如下所示：
 
-![](https://img-blog.csdnimg.cn/3a6cb4e3f27241d3b09b4766bb0b1124.png)
+![](../../../../_assets/39294b58107c063f7f7a1df7.webp)
 
 通过这里可以看出：
 
@@ -50,7 +50,7 @@
 
 我们可以简单做个测试，我的服务器是 64 位操作系统，但是物理内存只有 2 GB：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/2gb.png)
+![](../../../../_assets/581e5b4355d390194935e689.webp)
 
 现在，我在机器上，连续申请 4 次 1 GB 内存，也就是一共申请了 4 GB 内存，注意下面代码只是单纯分配了虚拟内存，并没有使用该虚拟内存：
 
@@ -82,7 +82,7 @@ int main() {
 
 然后运行这个代码，可以看到，我的物理内存虽然只有 2GB，但是程序正常分配了 4GB 大小的虚拟内存：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/虚拟内存4g.png)
+![](../../../../_assets/1726f9ac18c0a2237b5f2d2e.webp)
 
 我们可以通过下面这条命令查看进程（test）的虚拟内存大小：
 
@@ -98,7 +98,7 @@ root      7797  0.0  0.0 4198540  352 pts/1    S+   16:58   0:00 ./test
 
 失败的错误：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-1.png)
+![](../../../../_assets/f4fb478e7919ff1fc137c2c0.webp)
 
 我当时帮他排查了下，发现跟 Linux 中的 [overcommit_memory](http://linuxperf.com/?p=102) 参数有关，可以使用 `cat /proc/sys/vm/overcommit_memory` 来查看这个参数，这个参数接受三个值：
 
@@ -114,7 +114,7 @@ echo 1 > /proc/sys/vm/overcommit_memory
 
 设置完为 1 后，读者的机子就可以正常申请 4GB 虚拟内存了。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-2.png)
+![](../../../../_assets/19e57183334bf334671da838.webp)
 
 **不过我的环境 overcommit_memory 是 0，在 64 系统、2 G 物理内存场景下，也是可以成功申请 4 G 内存的，我怀疑可能是不同版本的内核在 overcommit_memory 为 0 时，检测内存申请是否合理的算法可能是不同的。**
 
@@ -126,7 +126,7 @@ echo 1 > /proc/sys/vm/overcommit_memory
 
 读者的服务器物理内存是 2 GB，实验后发现，进程还没有申请到 128T 虚拟内存的时候就被杀死了。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-3.png)
+![](../../../../_assets/9befb5b5681b399360c7b9b0.webp)
 
 注意，这次是 killed，而不是 Cannot Allocate Memory，说明并不是内存申请有问题，而是触发 OOM 了。
 
@@ -136,15 +136,15 @@ echo 1 > /proc/sys/vm/overcommit_memory
 
 可以使用 top 命令，点击两下 m，通过进度条观察物理内存使用情况。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-4.png)
+![](../../../../_assets/41424be3cbe60890e1b5b136.webp)
 
 可以看到申请虚拟内存的过程中**物理内存使用量一直在增长**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-5.png)
+![](../../../../_assets/5c09a581ee2ac387558cb9ca.webp)
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-6.png)
+![](../../../../_assets/ad3b1bc5d73876c66040adb8.webp)
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-7.png)
+![](../../../../_assets/d0490f189e6b0a71d4e45934.webp)
 
 直到直接内存回收之后，也无法回收出一块空间供这个进程使用，这个时候就会触发 OOM，给所有能杀死的进程打分，分数越高的进程越容易被杀死。
 
@@ -156,29 +156,29 @@ echo 1 > /proc/sys/vm/overcommit_memory
 
 使用 swapfile 的方式开启了 1GB 的 swap 空间之后再做实验：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-8.png)
+![](../../../../_assets/c83121f91070ea654e371728.webp)
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-9.png)
+![](../../../../_assets/7981c837fa8fad28566c8e3b.webp)
 
 发现出现了 Cannot allocate memory，但是其实到这里已经成功了，
 
 打开计算器计算一下，发现已经申请了 127.998T 虚拟内存了。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-10.png)
+![](../../../../_assets/33812bbd4301b39b9f4019c1.webp)
 
 实际上我们是不可能申请完整个 128T 的用户空间的，因为程序运行本身也需要申请虚拟空间
 
 申请 127T 虚拟内存试试：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-11.png)
+![](../../../../_assets/da234328213c2e578cca31da.webp)
 
 发现进程没有被杀死，也没有 Cannot allocate memory，也正好是 127T 虚拟内存空间。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-12.png)
+![](../../../../_assets/7fe3df65f566889e1bb40416.webp)
 
 在 top 中我们可以看到这个申请了 127T 虚拟内存的进程。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/033读者-13.png)
+![](../../../../_assets/04dcd95585c18462ae9ee7ef.webp)
 
 ## Swap 机制的作用
 
@@ -209,7 +209,7 @@ Swap 就是把一块磁盘空间或者本地文件，当成内存来使用，它
 
 Swap 换入换出的过程如下图：
 
-![](https://img-blog.csdnimg.cn/388a29f45fe947e5a49240e4eff13538.png)
+![](../../../../_assets/b21ad123defd60f233d7c7b5.webp)
 
 使用 Swap 机制优点是，应用程序实际可以使用的内存空间将远远超过系统的物理内存。由于硬盘空间的价格远比内存要低，因此这种方式无疑是经济实惠的。当然，频繁地读写硬盘，会显著降低操作系统的运行速率，这也是 Swap 的弊端。
 
@@ -240,7 +240,7 @@ Linux 提供了两种不同的方法启用 Swap，分别是 Swap 分区（Swap P
 
 我的服务器是 64 位操作系统，但是物理内存只有 2 GB，而且没有 Swap 分区：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/2gb.png)
+![](../../../../_assets/581e5b4355d390194935e689.webp)
 
 我们改一下前面的代码，使得在申请完 4GB 虚拟内存后，通过 memset 函数访问这个虚拟内存，看看在没有 Swap 分区的情况下，会发生什么？
 
@@ -277,13 +277,13 @@ int main() {
 
 运行结果：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/发生oom.png)
+![](../../../../_assets/fb679d704eca92a03a83d0b5.webp)
 
 可以看到，在访问第 2 块虚拟内存（每一块虚拟内存是 1 GB）的时候，因为超过了机器的物理内存（2GB），进程（test）被操作系统杀掉了。
 
 通过查看 message 系统日志，可以发现该进程是被操作系统 OOM killer 机制杀掉了，日志里报错了 Out of memory，也就是发生 OOM（内存溢出错误）。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/oom日志.png)
+![](../../../../_assets/3be44840f666500d08659d20.webp)
 
 > 什么是 OOM?
 
@@ -293,7 +293,7 @@ int main() {
 
 我用我的 mac book pro 笔记本做测试，我的笔记本是 64 位操作系统，物理内存是 8 GB，目前 Swap 分区大小为 1 GB（注意这个大小不是固定不变的，Swap 分区总大小是会动态变化的，当没有使用 Swap 分区时，Swap 分区总大小是 0；当使用了 Swap 分区，Swap 分区总大小会增加至 1 GB；当 Swap 分区已使用的大小超过 1 GB 时；Swap 分区总大小就会增加到至 2 GB；当 Swap 分区已使用的大小超过 2 GB 时；Swap 分区总大小就增加至 3GB，如此往复。这个估计是 macos 自己实现的，Linux 的分区则是固定大小的，Swap 分区不会根据使用情况而自动增长）。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/swap分区大小.png)
+![](../../../../_assets/9c9035936adf0d67d234ed4e.webp)
 
 为了方便观察磁盘 I/O 情况，我们改进一下前面的代码，分配完 32 GB 虚拟内存后（笔记本物理内存是 8 GB），通过一个 while 循环频繁访问虚拟内存，代码如下：
 
@@ -319,23 +319,23 @@ int main() {
 
 运行结果如下：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/代码3运行结果.png)
+![](../../../../_assets/16638f2987d7d601e80faa6f.webp)
 
 可以看到，在有 Swap 分区的情况下，即使笔记本物理内存是 8 GB，申请并使用 32 GB 内存是没问题，程序正常运行了，并没有发生 OOM。
 
 从下图可以看到，进程的内存显示 32 GB（这个不要理解为占用的物理内存，理解为已被访问的虚拟内存大小，也就是在物理内存呆过的内存大小），系统已使用的 Swap 分区达到 2.3 GB。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/test进程内存情况.png)
+![](../../../../_assets/a4a2ed5e4e90ee36d72becfc.webp)
 
 此时我的笔记本电脑的磁盘开始出现“沙沙”的声音，通过查看磁盘的 I/O 情况，可以看到磁盘 I/O 达到了一个峰值，非常高：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/磁盘io.png)
+![](../../../../_assets/5eebc209110b482266f410eb.webp)
 
 > 有了 Swap 分区，是不是意味着进程可以使用的内存是无上限的？
 
 当然不是，我把上面的代码改成了申请 64GB 内存后，当进程申请完 64GB 虚拟内存后，使用到 56 GB（这个不要理解为占用的物理内存，理解为已被访问的虚拟内存大小，也就是在物理内存呆过的内存大小）的时候，进程就被系统 kill 掉了，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/被kill掉.png)
+![](../../../../_assets/486a514537d85df6783b916a.webp)
 
 当系统多次尝试回收内存，还是无法满足所需使用的内存大小，进程就会被系统 kill 掉了，意味着发生了 OOM（*PS：我没有在 macos 系统找到像 linux 系统里的 /var/log/message 系统日志文件，所以无法通过查看日志确认是否发生了 OOM*）。
 
@@ -352,7 +352,7 @@ int main() {
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 
 
 

@@ -97,7 +97,7 @@
 
 ##### 题目内容：
 
-![image-20201202111714727](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20201202111714727.png)
+![image-20201202111714727](../../../_assets/67fc1e8a424dda0f5f1a5949.webp)
 
 在一个二维[数组](https://cuijiahua.com/blog/tag/数组/)中，每一行都按照从左到右递增的顺序排序，每一列都按照从上到下递增的顺序排序。请完成一个函数，输入这样的一个二维[数组](https://cuijiahua.com/blog/tag/数组/)和一个整数，判断数组中是否含有该整数。
 
@@ -200,11 +200,11 @@ public ArrayList<Integer> printListFromTailToHead(ListNode listNode) {
 
 输入某二叉树的前序遍历和中序遍历的结果，请重建出该二叉树。假设输入的前序遍历和中序遍历的结果中都不含重复的数字。例如输入前序遍历序列{1,2,4,7,3,5,6,8}和中序遍历序列{4,7,2,1,5,3,8,6}，则重建二叉树并返回。
 
-![image-20200624204953477](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200624204953477.png)
+![image-20200624204953477](../../../_assets/0b8395824804ff78ce677cca.webp)
 
 前序遍历结果和中序遍历结果：
 
-![image-20200624204944577](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200624204944577.png)
+![image-20200624204944577](../../../_assets/75d40f6101a9b5262b8ed782.webp)
 
 前序遍历结果分布是二叉树根节点，左子树，右子树。
 

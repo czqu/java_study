@@ -32,7 +32,7 @@ Path absolutePath = Paths.get("/home/user/example.txt");
 
 java.nio.file.Path 接口在 Java NIO.2 中代表一个文件系统中的路径。它提供了一系列方法来操作和查询路径。
 
-![](https://cdn.paicoding.com/stutymore/paths-files-20230404181334.png)
+![](../../../../../_assets/2100477f9cb8ab900837db51.webp)
 
 下面是 Paths 和 Path 一起使用的实例：
 
@@ -352,7 +352,7 @@ public class FindFileWithWalkFileTree {
 
 搜索结果如下所示：
 
-![](https://cdn.paicoding.com/stutymore/paths-files-20230404190926.png)
+![](../../../../../_assets/a132073660819e0c4ff9bcce.webp)
 
 ### 小结
 
@@ -365,4 +365,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

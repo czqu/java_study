@@ -424,7 +424,7 @@ https://gradle.com/s/link
 
 Click the link and explore which tasks were executed, which dependencies were downloaded, and many more details:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-scan-3.png[]
+image::../../../../../_assets/3fde9c32cbee6d1ce970afbf.webp[]
 
 [.text-right]
 **Next Step:** <<part2_build_lifecycle#part2_build_lifecycle,The Build Lifecycle>> >>

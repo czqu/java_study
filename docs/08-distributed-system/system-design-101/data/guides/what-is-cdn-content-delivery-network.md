@@ -13,7 +13,7 @@ tags:
 
 How does CDN make content delivery faster? The diagram above shows why.
 
-![](https://assets.bytebytego.com/diagrams/0132-cdn.png)
+![](../../../../_assets/a1f01c802c4441aab0e7de32.webp)
 
 A CDN refers to geographically distributed servers (also called edge servers) that provide fast delivery of **static and dynamic content**.
 

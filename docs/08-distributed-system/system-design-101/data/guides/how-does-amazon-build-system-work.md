@@ -11,7 +11,7 @@ tags:
   - Amazon
 ---
 
-![](https://assets.bytebytego.com/diagrams/0069-amazon-build-system.jpeg)
+![](../../../../_assets/2ea54fc715006671293c41b0.webp)
 
 Discover Amazon's innovative build system - Brazil.
 

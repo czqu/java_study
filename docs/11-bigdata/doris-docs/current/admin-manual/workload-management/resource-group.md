@@ -24,7 +24,7 @@
 
 Resource Group 是存算一体架构下实现不同负载之间物理隔离的机制。它通过给 BE 节点打标签（Tag），将集群的节点划分为多个资源组，并将表副本按资源组分布，从而让不同用户或业务访问各自专属的计算与存储资源，互不干扰。
 
-![Resource Group](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/resource_group.png)
+![Resource Group](../../../../../_assets/7e59ae14abfcb09d200f4a52.webp)
 
 ## 工作原理
 

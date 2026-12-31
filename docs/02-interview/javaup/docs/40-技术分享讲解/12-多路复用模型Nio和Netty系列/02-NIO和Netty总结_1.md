@@ -88,14 +88,14 @@ public abstract class Selector implements Closeable {
 
 ### 结构图
 
-![结构图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/%E7%BB%93%E6%9E%84%E5%9B%BE.png)
+![结构图](../../../../../_assets/0492826864031cd4f945f4e4.webp)
 
 ### `channel` `ChannelPipeline` `ChannelHandler` `ChannelHandlerContext` 的关系
 
 1. 每个`channel`里会创建一个`ChannelPipeline`(是一个双向链表)
 2. 每创建一个`ChannelHandler`都会有对应的一个`ChannelHandlerContext`(其实`ChannelHandler`是`ChannelHandlerContext`成员对象)
 3. 将每个`ChannelHandler`对应的`ChannelHandlerContext`都会添加到`ChannelPipeline`的链表中
-![ChannelHandlerContext](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/ChannelHandlerContext.webp)
+![ChannelHandlerContext](../../../../../_assets/0409ce116077de86fb864867.webp)
 
 ### initChannel官方介绍
 

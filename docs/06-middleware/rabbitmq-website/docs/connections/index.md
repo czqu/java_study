@@ -207,7 +207,7 @@ connections also increases node's memory consumption.
 [Management UI](./management) provides a chart of the total number of connections opened cluster-wide:
 
 <figure>
-![Global connection count in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/connections/mgmt-ui-global-connection-count.png)
+![Global connection count in management UI](../../../../_assets/96bfed323d3fafaab9c19120.webp)
 </figure>
 
 A connection leak on monitoring charts can be identified as a monotonically growing number of client connections.
@@ -217,13 +217,13 @@ in determining connection leaks as well. The following chart demonstrates a very
 open on a node:
 
 <figure>
-![Node file handle and socket count in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/connections/mgmt-ui-node-socket-count.png)
+![Node file handle and socket count in management UI](../../../../_assets/8eb79499a831995136b6159d.webp)
 </figure>
 
 This chart demonstrates a monotonically growing number of connections after a drop:
 
 <figure>
-![Node file handle and socket count growth in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/connections/mgmt-ui-node-socket-count-growth.png)
+![Node file handle and socket count growth in management UI](../../../../_assets/553878bc92df29ba082a0df6.webp)
 </figure>
 
 If the number of sockets used by a node keeps growing and growing, it is likely an indication
@@ -240,7 +240,7 @@ grows on application start and then moderates (stays mostly stable with little f
 Below is a chart that demonstrates a fairly low new connection rate:
 
 <figure>
-![Node connection churn in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/connections/mgmt-ui-node-connection-churn.png)
+![Node connection churn in management UI](../../../../_assets/253709360be7111c4374cffc.webp)
 </figure>
 
 ### High Connection Churn {#high-connection-churn}
@@ -255,14 +255,14 @@ Below is a chart that demonstrates a fairly low connection churn with a comparab
 in the given period of time:
 
 <figure>
-![Node connection churn in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/connections/mgmt-ui-node-connection-churn.png)
+![Node connection churn in management UI](../../../../_assets/253709360be7111c4374cffc.webp)
 </figure>
 
 While connection and disconnection rates are system-specific, rates consistently above 100/second likely indicate a suboptimal
 connection management approach by one or more applications and usually are worth investigating.
 
 <figure>
-![High connection churn in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/connections/mgmt-ui-high-connection-churn.png)
+![High connection churn in management UI](../../../../_assets/0a1b5b81fa94f26ab3501ac6.webp)
 </figure>
 
 Some clients and runtimes (notably PHP) do not use long-lived connections and high connection

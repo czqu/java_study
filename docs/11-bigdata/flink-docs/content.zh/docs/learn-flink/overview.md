@@ -74,7 +74,7 @@ Flink 程序本质上是分布式并行程序。在程序执行期间，一个�
 
 算子子任务数就是其对应算子的**并行度**。在同一程序中，不同算子也可能具有不同的并行度。
 
-{{<img src="https://raw.githubusercontent.com/apache/flink/5d9cdeb901338b31da7b459fc92a036d02b4a945/docs/static/fig/parallel_dataflow.svg" alt="A parallel dataflow" width="80%" >}}
+{{<img src="../../../../../_assets/a8287f0cf4303868adc6ca7b.svg" alt="A parallel dataflow" width="80%" >}}
 
 Flink 算子之间可以通过*一对一*（*直传*）模式或*重新分发*模式传输数据：
 
@@ -104,11 +104,11 @@ Flink 应用程序可以在分布式群集上并行运行，其中每个算子�
 
 如下图的 Flink 作业，其前三个算子的并行度为 2，最后一个 sink 算子的并行度为 1，其中第三个算子是有状态的，并且你可以看到第二个算子和第三个算子之间是全互联的（fully-connected），它们之间通过网络进行数据分发。通常情况下，实现这种类型的 Flink 程序是为了通过某些键对数据流进行分区，以便将需要一起处理的事件进行汇合，然后做统一计算处理。
 
-{{<img src="https://raw.githubusercontent.com/apache/flink/5d9cdeb901338b31da7b459fc92a036d02b4a945/docs/static/fig/parallel-job.png" alt="State is sharded" width="65%" >}}
+{{<img src="../../../../../_assets/31329c505334b8e948ff41f6.webp" alt="State is sharded" width="65%" >}}
 
 Flink 应用程序的状态访问都在本地进行，因为这有助于其提高吞吐量和降低延迟。通常情况下 Flink 应用程序都是将状态存储在 JVM 堆上，但如果状态太大，我们也可以选择将其以结构化数据格式存储在高速磁盘中。
 
-{{<img src="https://raw.githubusercontent.com/apache/flink/5d9cdeb901338b31da7b459fc92a036d02b4a945/docs/static/fig/local-state.png" alt="State is local" width="90%" >}}
+{{<img src="../../../../../_assets/55b84c869db13faf53c077eb.webp" alt="State is local" width="90%" >}}
 
 {{< top >}}
 

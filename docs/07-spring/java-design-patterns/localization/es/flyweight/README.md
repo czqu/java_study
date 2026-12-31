@@ -183,7 +183,7 @@ You feel blessed. (Potion=991505714)
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/flyweight/etc/flyweight.urm.png "Flyweight pattern class diagram")
+![alt text](../../../../../_assets/948bf98807660702abf43091.webp "Flyweight pattern class diagram")
 
 ## Aplicabilidad
 

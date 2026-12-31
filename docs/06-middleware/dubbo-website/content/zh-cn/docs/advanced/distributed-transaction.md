@@ -17,6 +17,6 @@ weight: 42
 
 两阶段提交：
 
-![/user-guide/images/jta-xa.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/jta-xa.jpg)
+![/user-guide/images/jta-xa.jpg](../../../../../../_assets/73a6d687505a060a45f01b19.webp)
 
 在 Dubbo 中，可以采用 [seata](/zh-cn/blog/2019/01/17/如何使用seata保证dubbo微服务间的一致性/) 来完成对分布式事务的支持。

@@ -132,29 +132,29 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 在Kubernetes中的服务仪表板中，您可以查看被监控的Kubernetes服务列表。如果其中任何服务具有HTTP流量，这些指标信息将在列表中显示。
 
-![Kubernetes 服务列表](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-03-18-monitor-kubernetes-network-by-ebpf/kubernetes-service-list.png)
+![Kubernetes 服务列表](../../../../../_assets/e9c74acf3cc72bb885e314c8.webp)
 
 *图 1: Kubernetes 服务列表*
 
 此外，在拓扑图选项卡中，您可以观察相关服务之间的拓扑关系。在每个服务节点或服务之间调用关系中，将显示相关的TCP和HTTP指标。
 
-![Kubernetes 服务拓扑图](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-03-18-monitor-kubernetes-network-by-ebpf/kubernetes-service-topology.png)
+![Kubernetes 服务拓扑图](../../../../../_assets/cff725d2bbddc23dc17f8a53.webp)
 
 *图 2: Kubernetes 服务拓扑图*
 
 当您从服务列表中选择特定服务时，您可以查看所选服务在TCP和HTTP级别的服务指标。
 
-![Kubernetes 服务 TCP 指标](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-03-18-monitor-kubernetes-network-by-ebpf/kubernetes-service-tcp.png)
+![Kubernetes 服务 TCP 指标](../../../../../_assets/80c9690fa020454a76350e53.webp)
 
 *图 3: Kubernetes 服务 TCP 指标*
 
-![Kubernetes 服务 HTTP 指标](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-03-18-monitor-kubernetes-network-by-ebpf/kubernetes-service-http.png)
+![Kubernetes 服务 HTTP 指标](../../../../../_assets/9fcf993e374cfb21d6505b4f.webp)
 
 *图 4: Kubernetes 服务 HTTP 指标*
 
 此外，通过使用端点选项卡，您可以查看当前服务所访问的URI。
 
-![Kubernetes 服务端点](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-03-18-monitor-kubernetes-network-by-ebpf/kubernetes-service-enpoint.png)
+![Kubernetes 服务端点](../../../../../_assets/0cc2c3808a620fa935f34b81.webp)
 
 *图 5: Kubernetes 服务端点列表*
 

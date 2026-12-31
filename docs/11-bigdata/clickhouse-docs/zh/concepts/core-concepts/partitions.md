@@ -45,7 +45,7 @@ PARTITION BY toStartOfMonth(date);
 
 <div className="ch-image-lg">
   <Frame>
-    ![INSERT PROCESSING](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/partitions.webp)
+    ![INSERT PROCESSING](../../../../../_assets/09eed174a4729dad4b269d25.webp)
   </Frame>
 </div>
 
@@ -62,7 +62,7 @@ ClickHouse server 首先按照分区键值 `toStartOfMonth(date)`，将上图中
 
 <div className="ch-image-lg">
   <Frame>
-    ![分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_with_partitions.webp)
+    ![分片合并](../../../../../_assets/89f6b6e2445001aa54414e36.webp)
   </Frame>
 </div>
 
@@ -161,7 +161,7 @@ ClickHouse 通过依次应用一系列剪枝技术来处理该查询，从而避
 
 <div className="ch-image-lg">
   <Frame>
-    ![分片合并 2](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/partition-pruning.webp)
+    ![分片合并 2](../../../../../_assets/ba503c8d61cb86bbd2b931c0.webp)
   </Frame>
 </div>
 

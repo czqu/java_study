@@ -34,7 +34,7 @@ In plain words
 
 Sequence diagram
 
-![Converter sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/converter/etc/converter-sequence-diagram.png)
+![Converter sequence diagram](../../../_assets/00791852caaef56b4816331e.webp)
 
 ## Programmatic Example of Converter Pattern in Java
 

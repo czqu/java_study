@@ -46,7 +46,7 @@ spec:
     name: busybox
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/dns-demo.png)
+![](../../../../_assets/967c3fa824e9b33e1631be34.webp)
 
 ## 支持配置私有 DNS 服务器和上游 DNS 服务器
 
@@ -67,7 +67,7 @@ data:
 
 使用上述特定配置，查询请求首先会被发送到 kube-dns 的 DNS 缓存层 \(Dnsmasq 服务器\)。Dnsmasq 服务器会先检查请求的后缀，带有集群后缀（例如：”.cluster.local”）的请求会被发往 kube-dns，拥有存根域后缀的名称（例如：”.acme.local”）将会被发送到配置的私有 DNS 服务器 \[“1.2.3.4”\]。最后，不满足任何这些后缀的请求将会被发送到上游 DNS \[“8.8.8.8”, “8.8.4.4”\] 里。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/kube-dns-upstream.png)
+![](../../../../_assets/9336b7c3177b8f62b3287f47.webp)
 
 ## kube-dns
 
@@ -110,7 +110,7 @@ kubectl apply -f https://github.com/feiskyer/kubernetes-handbook/raw/master/mani
   * dnsmasq 的 upstream 为 SkyDNS，即集群内部的 DNS 解析由 SkyDNS 负责
 * sidecar：负责健康检查和提供 DNS metrics（监听在 10054 端口）
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/kube-dns.png)
+![](../../../../_assets/0b7d0bf0ceb414e5e8eeb357.webp)
 
 ### 源码简介
 

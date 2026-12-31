@@ -42,7 +42,7 @@ Dubbo Metrics 的总体设计请参考 [可观测性 Metrics Proposal](/zh-cn/ov
 
 以下是 Dubbo 实现中的关键组件及数据流转过程
 
-![img.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs3-v2/java-sdk/observability/dataflow.png)
+![img.png](../../../../../../../../../_assets/d8ec4624998861942ded4ffb.webp)
 
 ### 指标上报接口
 根据上图架构，指标接口是 Dubbo 对外暴露指标数据的出口，以下是指标接口的具体定义：
@@ -257,7 +257,7 @@ private void registerListener() {
 每次写入指标数据时，会将数据分别写入6个bucket内，每隔两分钟移动一个bucket并且清除原来bucket内的数据
 读取指标时，读取当前current指向的bucket，以达到滑动窗口的效果
 具体如下图所示，实现了当前 bucket 内存储了配置中设置的 bucket 生命周期内的数据，即近期数据
-![img_1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs3-v2/java-sdk/observability/aggre.png)
+![img_1.png](../../../../../../../../../_assets/33846e4b480c9eaa74d037a2.png)
 
 在每个bucket内，使用**TDigest 算法**计算分位数指标
 

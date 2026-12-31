@@ -403,7 +403,7 @@ TIP: You can pass multiple images as well.
 
 The example shows a model taking as an input the `multimodal.test.png` image:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/multimodal.test.png[Multimodal Test Image, 200, 200, align="left"]
+image::../../../../../../../../../../../../_assets/bee78df4bc980281868e7ce0.webp[Multimodal Test Image, 200, 200, align="left"]
 
 along with the text message "Explain what do you see on this picture?", and generating a response like this:
 

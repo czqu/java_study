@@ -118,7 +118,7 @@ immutableStew.mix();  // Mixing the immutable stew we find: 2 potatoes, 4 carrot
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/private-class-data/etc/private-class-data.png "Private Class Data")
+![alt text](../../../../../_assets/dee6bb72e00110eb2796e021.png "Private Class Data")
 
 ## 适用性
 

@@ -21,7 +21,7 @@ description: Nacos 有奖活动介绍
 
 * 扫描 “超哥” 微信2微码，让超哥帮助加入 “Nacos社区交流群”
     
-![微信二维码 | left](https://cdn.yuque.com/lark/0/2018/png/11189/1532004866850-5e03b901-6d76-4380-b7bf-66e227808bdc.png "")
+![微信二维码 | left](../../../../../../../../_assets/5cd3f0239776aaa859e23ddf.webp "")
 
 * 选择 (I) 中的一个或者多个体验任务
 * 发现问题或者BUG之后，按照(III)中的《问题Report方式》，发一个相应的 github issue, 并指派给 @ github账号[xuechaos](https://github.com/xuechaos)

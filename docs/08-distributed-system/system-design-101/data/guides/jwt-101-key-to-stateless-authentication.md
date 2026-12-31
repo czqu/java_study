@@ -11,7 +11,7 @@ tags:
   - "jwt"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0244-jwt-101-key-to-stateless-authentication.png)
+![](../../../../_assets/903fc60a3bc28e818d1939f1.webp)
 
 JWT or JSON Web Tokens is an open standard for securely transmitting information between two parties. They are widely used for authentication and authorization.
 

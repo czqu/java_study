@@ -11,7 +11,7 @@ tags:
   - "system design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0119-top-7-most-used-distributed-system-patterns.png)
+![](../../../../_assets/205a022f29aa3226f1bcb69e.webp)
 
 * Ambassador
 * Circuit Breaker

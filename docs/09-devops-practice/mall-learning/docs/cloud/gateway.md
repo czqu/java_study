@@ -65,7 +65,7 @@ spring:
 
 - 我们发现该请求被路由到了user-service的该路径上：http://localhost:8201/user/1
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_gateway_01.png)
+![](../../../../_assets/0d6ffe87ece81d5b0c0583b6.png)
 
 #### 使用Java Bean配置
 
@@ -92,7 +92,7 @@ public class GatewayConfig {
 
 - 我们发现该请求被路由到了user-service的该路径上：http://localhost:8201/user/getByUsername?username=macro
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_gateway_02.png)
+![](../../../../_assets/8518f866e03a51c13eb40f29.png)
 
 ## Route Predicate 的使用
 
@@ -469,7 +469,7 @@ spring:
 
 - 关闭user-service，调用该地址进行测试：http://localhost:9201/user/1 ，发现已经返回了服务降级的处理信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_gateway_03.png)
+![](../../../../_assets/c8284abe669cccdf77e5a775.png)
 
 ### RequestRateLimiter GatewayFilter
 
@@ -534,7 +534,7 @@ logging:
 
 - 多次请求该地址：http://localhost:9201/user/1 ，会返回状态码为429的错误；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_gateway_04.png)
+![](../../../../_assets/7e7fa971bdb270f56da1cf4e.webp)
 
 ### Retry GatewayFilter
 

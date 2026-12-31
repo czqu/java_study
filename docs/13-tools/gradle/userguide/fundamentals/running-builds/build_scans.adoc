@@ -17,7 +17,7 @@
 
 A Build Scan is a *representation of metadata captured* as you run your build.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-1.png[]
+image::../../../../../_assets/14bdf079bbb87158ed0acc34.webp[]
 
 [[sec:about_build_scan]]
 == About Build Scan
@@ -25,14 +25,14 @@ image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71
 Gradle <<#sec:captured-information,captures your build metadata>> and sends it to the link:https://scans.gradle.com/[Build Scan Service].
 The service then transforms the metadata into information you can analyze and share with others.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-scan-1.png[]
+image::../../../../../_assets/55da43bf72c85c6a95a61e77.webp[]
 
 The information that Build Scan collects can be an invaluable resource when troubleshooting, collaborating on, or optimizing the performance of your builds.
 
 For example, with a Build Scan, it’s no longer necessary to copy and paste error messages or include all the details about your environment each time you want to ask a question on Stack Overflow, Slack, or the Gradle Forum.
 Instead, copy the link to your latest Build Scan.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-scan-2.png[]
+image::../../../../../_assets/f430ea4e7e17fa8233e0029a.webp[]
 
 [[sec:enable_build_scan]]
 == Enable Build Scan

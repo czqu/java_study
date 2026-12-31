@@ -104,7 +104,7 @@ eg:
 
 
 
-![image-20200901193148188](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/kuduwriter/doc/image-20200901193148188.png)
+![image-20200901193148188](../../../../_assets/9caca06bd3061641ec0ca4b4.webp)
 
 ##### 配置列表
 

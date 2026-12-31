@@ -28,7 +28,7 @@ aliases:
 
 下图展示了 API Server 处理请求的主要流程，准入控制器在认证与存储之间发挥作用。
 
-![Kubernetes API 请求流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/admission-controller/api-request-pipeline.svg)
+![Kubernetes API 请求流程](../../../../_assets/c7ea6d34d82bae91e965f81c.svg)
 
 准入控制器位于 **认证** 和 **存储** 之间，是修改与验证资源的最后关口。
 
@@ -128,7 +128,7 @@ kube-apiserver \
 
 下图展示了准入控制器的典型执行顺序，便于理解 Mutating 与 Validating 阶段的流程。
 
-![准入控制器执行顺序](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/admission-controller/admission-execution-sequence.svg)
+![准入控制器执行顺序](../../../../_assets/57082c13bbec23519348de26.svg)
 
 ## 调试与配置
 

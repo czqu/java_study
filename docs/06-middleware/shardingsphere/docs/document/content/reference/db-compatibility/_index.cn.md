@@ -4,7 +4,7 @@ title = "数据兼容性"
 weight = 1
 +++
 
-![SQL 解析的核心 抽象语法树](https://shardingsphere.apache.org/document/current/img/db-compatibility/principle1.png)
+![SQL 解析的核心 抽象语法树](../../../../../../../_assets/356d49891910599a97c2f6c6.webp)
 
 - SQL 兼容
 

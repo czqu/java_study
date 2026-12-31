@@ -13,7 +13,7 @@ Pulsar schema is the metadata that defines how to translate the raw message byte
 
 Pulsar uses a schema registry as a central repository to store the registered schema information, which enables producers/consumers to coordinate the schema of a topic's messages through brokers.
 
-![Pulsar schema](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/schema.svg)
+![Pulsar schema](../../../_assets/6d21180759fa3ceb8522fc88.svg)
 
 :::note
 
@@ -40,7 +40,7 @@ Pulsar schemas are applied and enforced at the **topic** level. Producers and co
 
 This diagram illustrates how Pulsar schema works on the producer side.
 
-![Workflow of Pulsar schema on the producer side](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/schema-producer.svg)
+![Workflow of Pulsar schema on the producer side](../../../_assets/5273a71cf00a33374c5b5e81.svg)
 
 Below are explanations for each step.
 
@@ -65,7 +65,7 @@ Below are explanations for each step.
 
 This diagram illustrates how schema works on the consumer side.
 
-![Workflow of Pulsar schema on the consumer side](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/schema-consumer.svg)
+![Workflow of Pulsar schema on the consumer side](../../../_assets/0877f7d9ac89d824663901bf.svg)
 
 Below are explanations for each step.
 

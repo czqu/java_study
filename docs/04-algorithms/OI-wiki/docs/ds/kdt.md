@@ -22,11 +22,11 @@ k-D Tree 具有二叉搜索树的形态，二叉搜索树上的每个结点都�
 
 为了方便理解，我们举一个 $k=2$ 时的例子．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/kdt-1.svg)
+![](../../../../_assets/7ce6e8f4c8016bb468093f27.svg)
 
 其构建出 k-D Tree 的形态可能是这样的：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/kdt-2.svg)
+![](../../../../_assets/0dddd77bf8bdaeeb5a9b4641.svg)
 
 其中树上每个结点上的坐标是选择的分割点的坐标，非叶子结点旁的 $x$ 或 $y$ 是选择的切割维度．
 

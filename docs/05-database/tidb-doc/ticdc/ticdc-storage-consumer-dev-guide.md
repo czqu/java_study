@@ -19,7 +19,7 @@ TiCDC 不提供消费存储服务的数据的标准实现。本文介绍一个�
 
 下图是 Consumer 的整体消费流程：
 
-![TiCDC storage consumer overview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-storage-consumer-overview.png)
+![TiCDC storage consumer overview](../../../_assets/109ad0dbd9c31f05b0f6464d.webp)
 
 以下是 Consumer 消费流程中的组件和功能定义，及其功能注释：
 

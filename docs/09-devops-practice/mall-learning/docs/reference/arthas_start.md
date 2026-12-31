@@ -31,11 +31,11 @@ java -jar arthas-boot.jar
 
 - 启动成功后，选择当前需要诊断的Java程序的序列号，这里是`1`，就可以开始诊断了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_01.png)
+![](../../../../_assets/4a1aefe6fe3b3ae508c967cc.png)
 
 - 期间会下载一些所需的文件，完成后控制台打印信息如下，至此Arthas就安装启动完成了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_02.png)
+![](../../../../_assets/4b613806fa32d14bea661a22.png)
 
 ## 常用命令
 
@@ -45,13 +45,13 @@ java -jar arthas-boot.jar
 
 使用`dashboard`命令可以显示当前系统的实时数据面板，包括线程信息、JVM内存信息及JVM运行时参数。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_03.png)
+![](../../../../_assets/36503139943726c46e847965.png)
 
 ### thread
 
 查看当前线程信息，查看线程的堆栈，可以找出当前最占CPU的线程。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_04.png)
+![](../../../../_assets/062f833d7361caae99da0e34.png)
 
 常用命令：
 
@@ -82,7 +82,7 @@ user.timezone                  Asia/Shanghai
 
 查看JVM的环境属性，比如查看下我们当前启用的是什么环境的Spring Boot配置。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_05.png)
+![](../../../../_assets/b5b26b3a8bb84af71d58c90f.png)
 
 ### logger
 
@@ -92,7 +92,7 @@ user.timezone                  Asia/Shanghai
 
 - 我们的应用默认使用的是`INFO`级别的日志，使用`logger`命令可以查看；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_06.png)
+![](../../../../_assets/e521aebd126fc2103966a8d5.png)
 
 - 使用如下命令改变日志级别为`DEBUG`，需要使用`-c`参数指定类加载器的HASH值；
 
@@ -102,11 +102,11 @@ logger -c 21b8d17c --name ROOT --level debug
 
 - 再使用`logger`命令查看，发现`ROOT`级别日志已经更改；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_07.png)
+![](../../../../_assets/2b6a085e42bb3e2c42106255.png)
 
 - 使用`docker logs -f mall-tiny-arthas`命令查看容器日志，发现已经打印了DEBUG级别的日志；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_08.png)
+![](../../../../_assets/303f507c3bb9cb555b30fad2.png)
 
 - 查看完日志以后记得要把日志级别再调回`INFO`级别。
 
@@ -124,7 +124,7 @@ logger -c 21b8d17c --name ROOT --level info
 sc com.macro.mall.*
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_09.png)
+![](../../../../_assets/f35e7287eb5de4c423155ba3.png)
 
 - 打印类的详细信息，加入`-d`参数并指定全限定类名；
 
@@ -132,7 +132,7 @@ sc com.macro.mall.*
 sc -d com.macro.mall.tiny.common.api.CommonResult
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_10.png)
+![](../../../../_assets/32585adedfa51d8019ec5f5b.png)
 
 - 打印出类的Field信息，使用`-f`参数。
 
@@ -140,7 +140,7 @@ sc -d com.macro.mall.tiny.common.api.CommonResult
 sc -d -f com.macro.mall.tiny.common.api.CommonResult
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_11.png)
+![](../../../../_assets/692682bebbbeee0c9f5cdf36.png)
 
 ### sm
 
@@ -152,7 +152,7 @@ sc -d -f com.macro.mall.tiny.common.api.CommonResult
 sm com.macro.mall.tiny.common.api.CommonResult
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_12.png)
+![](../../../../_assets/3cefbd4f3fbb25fbcd328230.png)
 
 - 查看指定方法信息，使用`-d`参数并指定方法名称；
 
@@ -160,7 +160,7 @@ sm com.macro.mall.tiny.common.api.CommonResult
 sm -d com.macro.mall.tiny.common.api.CommonResult getCode
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_13.png)
+![](../../../../_assets/1b19ea5570114cb99cf9ee58.png)
 
 ### jad
 
@@ -172,7 +172,7 @@ sm -d com.macro.mall.tiny.common.api.CommonResult getCode
 jad com.macro.mall.tiny.MallTinyApplication
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_14.png)
+![](../../../../_assets/7ff6c9136894a37df23c3ce5.png)
 
 - 使用`--source-only`参数可以只打印类信息。
 
@@ -180,7 +180,7 @@ jad com.macro.mall.tiny.MallTinyApplication
 jad --source-only com.macro.mall.tiny.MallTinyApplication
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_15.png)
+![](../../../../_assets/3db1bd7b93cea3aafd019d9f.png)
 
 ### mc
 
@@ -198,7 +198,7 @@ jad --source-only com.macro.mall.tiny.MallTinyApplication
 monitor -c 5 com.macro.mall.tiny.controller.PmsBrandController listBrand
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_19.png)
+![](../../../../_assets/e266bf4d3f11ba0390382038.png)
 
 ### watch
 
@@ -210,7 +210,7 @@ monitor -c 5 com.macro.mall.tiny.controller.PmsBrandController listBrand
 watch com.macro.mall.tiny.service.impl.PmsBrandServiceImpl listBrand "{params,returnObj}" -x 2
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_20.png)
+![](../../../../_assets/52cb05a318db7f8b63ad1f23.png)
 
 ## 热更新
 
@@ -297,7 +297,7 @@ docker container cp /tmp/PmsBrandController.java mall-tiny-arthas:/tmp/
 sc -d *PmsBrandController | grep classLoaderHash
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_16.png)
+![](../../../../_assets/4cec616107d9a29cb70800a3.png)
 
 - 之后使用内存编译器把改`.java`文件编译成`.class`文件，注意需要使用`-c`指定类加载器；
 
@@ -305,7 +305,7 @@ sc -d *PmsBrandController | grep classLoaderHash
 mc -c 21b8d17c /tmp/PmsBrandController.java -d /tmp
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_17.png)
+![](../../../../_assets/c024e797ff7e95a7272f4ef9.png)
 
 - 最后使用`redefine`命令加载`.class`文件，将原来加载的类覆盖掉；
 
@@ -313,7 +313,7 @@ mc -c 21b8d17c /tmp/PmsBrandController.java -d /tmp
 redefine -c 21b8d17c /tmp/com/macro/mall/tiny/controller/PmsBrandController.class
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arthas_start_18.png)
+![](../../../../_assets/6190bb01b637031fcec68942.png)
 
 - 我们再次调用接口进行测试，发现已经返回了预期的结果，调用地址：http://192.168.3.101:8088/brand/0
 

@@ -39,11 +39,11 @@ wiki.c2.com says
 
 Mind map
 
-![Object Mother mind map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/object-mother/etc/object-mother-mind-map.png)
+![Object Mother mind map](../../../_assets/085d3a2eeb0f7bad3af5c283.webp)
 
 Flowchart
 
-![Object Mother flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/object-mother/etc/object-mother-flowchart.png)
+![Object Mother flowchart](../../../_assets/025d908b10c4894394055bfd.webp)
 
 ## Programmatic Example of Object Mother Pattern in Java
 

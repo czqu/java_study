@@ -39,7 +39,7 @@ $lx(i) = \max_{1\leq j\leq n} \{ w(i, j)\},\, ly(i) = 0$
 
 令 $S$，$T$ 表示二分图左边右边在交错树中的点，$S'$，$T'$ 表示不在交错树中的点．
 
-![bigraph-weight-match-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/bigraph-weight-match-1.svg)
+![bigraph-weight-match-1](../../../../../_assets/48c58fc7e0548190b7354bef.svg)
 
 在相等子图中：
 

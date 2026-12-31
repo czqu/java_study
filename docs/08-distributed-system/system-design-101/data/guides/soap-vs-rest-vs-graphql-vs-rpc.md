@@ -13,7 +13,7 @@ tags:
 
 The diagram above illustrates the API timeline and API styles comparison.
 
-![](https://assets.bytebytego.com/diagrams/0126-api-style-compare.jpg)
+![](../../../../_assets/4f1a0b813b386276ca63e273.webp)
 
 Over time, different API architectural styles are released. Each of them has its own patterns of standardizing data exchange.
 

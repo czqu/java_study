@@ -27,7 +27,7 @@ MCP 官方引入了全新的 [**`Streamable HTTP`**](https://modelcontextprotoco
 
 ## HTTP+SSE 原理及缺陷
 
-![MCP HTTP+SSE 工作原理](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-streamable-http/img.png)
+![MCP HTTP+SSE 工作原理](../../../_assets/fd124b3e81cf3885514418df.webp)
 
 在原有的 MCP 实现中，客户端和服务器通过两个主要通道通信：
 

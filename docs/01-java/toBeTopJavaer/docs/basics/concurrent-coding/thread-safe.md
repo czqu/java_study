@@ -34,7 +34,7 @@
 
 Erlang 之父 Joe Armstrong 用一张比较形象的图解释了并发与并行的区别：
 
-<img src="http://www.hollischuang.com/wp-content/uploads/2018/12/166719746fa11df4.jpg" alt="" width="600" height="451" class="aligncenter size-full wp-image-5857" />
+<img src="../../../../../_assets/36d0e5c0809f8d67683290c1.webp" alt="" width="600" height="451" class="aligncenter size-full wp-image-5857" />
 
 并发是两个队伍交替使用一台咖啡机。并行是两个队伍同时使用两台咖啡机。
 

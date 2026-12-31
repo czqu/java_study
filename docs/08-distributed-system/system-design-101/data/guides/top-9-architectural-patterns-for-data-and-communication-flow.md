@@ -11,7 +11,7 @@ tags:
   - "Data Flow"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0387-top-9-system-integrations.png)
+![](../../../../_assets/d30877cca1cf14c114193def.webp)
 
 *   **Peer-to-Peer**
 

@@ -11,7 +11,7 @@ tags:
   - "redis"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0267-memcached-redis.jpg)
+![](../../../../_assets/4028ce0af88656fd9694515d.webp)
 
 Popular interview question - what are the differences between Redis and Memcached?
 

@@ -8,51 +8,51 @@
 
 ### 数据库表结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_pms.jpg)
+![](../../../../_assets/324ad481ba50da1e0eb0caf4.webp)
 
 ### 功能结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_func_pms.jpeg)
+![](../../../../_assets/296fe635c45a9b984808a707.webp)
 
 ## 订单管理
 
 ### 数据库表结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_oms.jpg)
+![](../../../../_assets/e1761102eb19f9eb190432ea.webp)
 
 ### 功能结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_func_oms.jpeg)
+![](../../../../_assets/4176a7e34815b34a2f3253aa.webp)
 
 ## 营销管理
 
 ### 数据库表结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_sms.jpg)
+![](../../../../_assets/10239b1035f7b5e15b76c38f.webp)
 
 ### 功能结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_func_sms.jpeg)
+![](../../../../_assets/36065bd84f007d1fdefe137a.webp)
 
 ## 内容管理
 
 ### 数据库表结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_cms.jpg)
+![](../../../../_assets/d719c7ba2962380eee1e0df6.webp)
 
 ### 功能结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_func_cms.jpeg)
+![](../../../../_assets/b449d2a592e0075255a185f8.webp)
 
 ## 用户管理
 
 ### 数据库表结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_ums.jpg)
+![](../../../../_assets/3e2129fd1420d6e621c82397.webp)
 
 ### 功能结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_func_ums.jpeg)
+![](../../../../_assets/674db6300aac96d39d4c60a6.webp)
 
 `注意`：部分功能暂未实现，只是对表结构进行了设计，商品管理、订单管理、营销管理大部分功能均已实现。
 

@@ -30,14 +30,14 @@ create table pms_product_category
 ### 管理端展现
 
 - 商品分类列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_02.png)
+![](../../../../_assets/e7c9ac516f75ea61fdaff687.webp)
 - 添加商品分类
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_01.png)
+![](../../../../_assets/624bcf04925747128f88a735.webp)
 
 
 ### 移动端展现
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_03.png)
+![](../../../../_assets/3482c24d9f4b7fe5bec023d3.webp)
 
 ## 品牌管理
 
@@ -64,13 +64,13 @@ create table pms_brand
 ### 管理端展现
 
 - 品牌列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_04.png)
+![](../../../../_assets/2617121c7a36d094f2311adc.webp)
 - 添加品牌
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_05.png)
+![](../../../../_assets/fe6d6897cb97716337f94ca5.webp)
 
 ### 移动端展现
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_06.png)
+![](../../../../_assets/7c3ab0181c98a40d16376421.webp)
 
 ## 商品类型
 
@@ -146,28 +146,28 @@ create table pms_product_category_attribute_relation
 ### 管理端展现
 
 - 商品属性分类列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_07.png)
+![](../../../../_assets/578d866e72e1ce93b7a42d4d.webp)
 - 添加商品属性分类  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_08.png)
+![](../../../../_assets/7cf7cf2efc12dbc429251b01.png)
 - 商品规格列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_09.png)
+![](../../../../_assets/4c692c1f6349ad230884f457.webp)
 - 商品参数列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_10.png)
+![](../../../../_assets/4099c64868f1b1de9627c780.webp)
 - 添加商品属性
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_11.png)
+![](../../../../_assets/8b559d9551b782d37bb7909f.webp)
 - 添加商品时，选中商品属性分类，就会显示该分类的属性，用于生成sku
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_12.png)
+![](../../../../_assets/f42e0825e2b882272d2bf0e2.webp)
 - 添加商品时，选中商品属性分类，会显示该分类的参数用于录入
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_13.png)
+![](../../../../_assets/a1915cbef50baf1982714ed9.png)
 
 ### 移动端展现
 
 - 选择商品规格  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_14.png)
+![](../../../../_assets/0596ca935fed80486ebb4be5.webp)
 - 查看商品参数  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_15.png)
+![](../../../../_assets/9e091da47afa03e1abac87c9.webp)
 - 搜索商品时用于选择分类后的筛选  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_16.png)
+![](../../../../_assets/6d6a0d79ecae312b8e5d9e3f.webp)
 
 ## 公众号
 

@@ -11,7 +11,7 @@ tag:
 Enviar una respuesta parcial del servidor al cliente en función de sus necesidades. El cliente especificará los campos que necesita al servidor, en lugar de servir todos los detalles del recurso.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/partial-response/etc/partial-response.urm.png "Partial Response")
+![alt text](../../../../../_assets/cbd785982df8b318baf5f727.png "Partial Response")
 
 ## Aplicabilidad
 Utilice el patrón de respuesta parcial cuando

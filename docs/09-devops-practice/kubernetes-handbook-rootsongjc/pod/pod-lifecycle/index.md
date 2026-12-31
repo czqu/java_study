@@ -31,7 +31,7 @@ Pod 的 `status` 字段包含一个 PodStatus 对象，其中的 `phase` 字段�
 
 下图展示了 Pod 生命周期中状态的变化流程：
 
-![Pod 生命周期状态变化流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/pod-lifecycle/pod-phase-transitions.svg)
+![Pod 生命周期状态变化流程](../../../../_assets/e02a47ad5f0dbdd247b0a2bf.svg)
 
 ## Pod 状态（Status）
 

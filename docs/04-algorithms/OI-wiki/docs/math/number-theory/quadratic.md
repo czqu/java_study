@@ -149,7 +149,7 @@ $$
 
 本节中，令 $\mathrm{i}=\sqrt{-1}$ 表示虚数单位．二次域 $\mathbf Q(\mathrm{i})$ 也称为 Gauss 域，它也是四次 [分圆域](../algebra/field-theory.md#分圆域)．相应的二次整数环 $\mathbf Z[\mathrm{i}]$ 也称为 Gauss 整数环，其中的元素称为 **Gauss 整数**（Gaussian integer）．Gauss 整数的单位数共四个，即 $\pm 1$ 和 $\pm\mathrm{i}$，因而每个非零的 Gauss 整数有四个相伴元（含自身）．在复平面上，Gauss 整数表示的是全体整点，而 Gauss 整数的范数 $N(a+b\mathrm{i})=a^2+b^2$ 就是复平面上的范数．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/gaussian-integer.svg)
+![](../../../../../_assets/b7c24ce13e9eabdf55225423.svg)
 
 Gauss 整数上可以做带余除法：对于 Gauss 整数 $a$ 和 $b\neq 0$，总存在 Gauss 整数 $q$ 和 $r$ 使得 $a=bq+r$ 成立，且 $N(r)<N(b)$．要计算这样的带余除法，可以首先在 $\mathbf Q(\mathrm{i})$ 内计算 $\dfrac{a}{b}$，再在复平面内寻找最近的整点作为 $q$，然后计算 $r=a-bq$；这样得到的余数总是满足 $N(r)\le\dfrac{1}{2}N(b)$．利用带余除法，可以将辗转相除法（Euclid 算法）和 Bezout 定理等迁移到 Gauss 整数上，进而建立唯一分解定理．
 
@@ -269,7 +269,7 @@ $$
 
 本节中，令 $\omega=\dfrac{-1+\sqrt{3}\mathrm{i}}{2}=e^{2\pi\mathrm{i}/3}$．[^omega]二次域 $\mathbf Q(\sqrt{3}\mathrm{i})$ 是三次和六次 [分圆域](../algebra/field-theory.md#分圆域)，其中的代数整数称为 Eisenstein 整数．全体 Eisenstein 整数构成的环 $\mathbf Z[\omega]$ 称为 Eisenstein 整数环．Eisenstein 整数环的单位数共六个，分别是 $\pm 1$，$\pm\omega$ 和 $\pm\omega^2$．在复平面上，所有 Eisenstein 整数构成三角形的格点．与 Gauss 整数不同，此处的格点一般不是整点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/eisenstein-integer.svg)
+![](../../../../../_assets/2ebc8dae63ef616748ce592c.svg)
 
 Eisenstein 整数的范数为
 

@@ -8,7 +8,7 @@ description: Sdk使用
 
 Shenyu提供了Shenyu-Sdk方便让服务能够快速接入shenyu网关， 客户端服务只需要依赖该sdk， 并做些简单配置， 即可类似调用本地接口一样调用网关暴露的API。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/sdk/shenyu-sdk_process.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/e72bc9bb41bee824b12b2b0e.webp" width="80%" height="50%" />
 
 2.7.2 的 SDK 客户端需显式引入 `shenyu-registry-zookeeper`。网关按需引入的注册中心 Starter 已包含该实现。参见[注册中心对照表](../../deployment/plugin-ownership-migration.md)。
 

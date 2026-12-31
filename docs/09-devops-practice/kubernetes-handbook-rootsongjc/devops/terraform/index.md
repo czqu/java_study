@@ -24,13 +24,13 @@ Terraform 通过声明式 HCL 配置描述基础设施，具备如下优势：
 
 Terraform 的架构分为 CLI 工作流、核心引擎和 Provider 三大部分。下图展示了用户视角下的主流程。
 
-![Terraform 用户主流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/terraform/terraform-user-flow.svg)
+![Terraform 用户主流程](../../../../_assets/99f9fd4f4f49b8375a50714a.svg)
 
 CLI 工作流包括 `init → plan → apply → destroy`，核心引擎将 HCL 配置解析为依赖图并有序执行，所有资源状态存储于 State，Provider 负责与各平台 API 交互。
 
 进阶用户可参考下图理解内部模块关系，便于源码查阅与调优。
 
-![Terraform 内部架构（进阶）](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/terraform/terraform-internal-architecture.svg)
+![Terraform 内部架构（进阶）](../../../../_assets/784fad837c979f44dc4aeff8.svg)
 
 ## Kubernetes 场景下的两大应用路径
 
@@ -196,11 +196,11 @@ resource "kubernetes_config_map" "demo" {
 
 下图展示了从代码到集群的 IaC 工作流。
 
-![IaC 工作流](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/terraform/iac-workflow.svg)
+![IaC 工作流](../../../../_assets/cb84176efa0d2fece40bb6c7.svg)
 
 Terraform 的核心机制包括配置加载、依赖图构建、状态管理与 Provider 调用。
 
-![Terraform Core 简图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/terraform/terraform-core-overview.svg)
+![Terraform Core 简图](../../../../_assets/33574c70194037bc4ad31415.svg)
 
 ## Kubernetes 场景最佳实践
 
@@ -243,7 +243,7 @@ Terraform 与 Helm、Kustomize、GitOps 并非二选一，而是各有侧重、�
 
 下图便于深入理解 Terraform 内部原理与源码结构。
 
-![Terraform Core 系统视图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/terraform/terraform-core-system-view.svg)
+![Terraform Core 系统视图](../../../../_assets/d11debe51e165457fb09c8b1.svg)
 
 ## 总结
 

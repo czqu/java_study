@@ -11,7 +11,7 @@ tags:
   - "Databases"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0146-cloud-dbs2.png)
+![](../../../../_assets/4825e78b48268b62b9166b7b.webp)
 
 A cheat sheet of various databases in cloud services, along with their corresponding open-source/3rd-party options.
 

@@ -23,7 +23,7 @@ GET /_search
 [[img-distrib-search]]
 .Query phase of distributed s
 .查询过程分布式搜索
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0901.png["查询过程分布式搜索"]
+image::../../../_assets/a759561ed9b696e520535995.webp["查询过程分布式搜索"]
 
 查询阶段包含以下三个步骤:
 

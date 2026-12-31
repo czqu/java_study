@@ -4,7 +4,7 @@
 > 
 > 不要哀求，学会争取，若是如此，终有所获
 
-![](https://api.yviii.com/img/meitu)
+![](../../../../../_assets/627dec357129eb11c5cd68eb.webp)
 
 ## 一、简介
 

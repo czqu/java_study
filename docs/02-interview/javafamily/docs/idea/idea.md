@@ -2,7 +2,7 @@
 
 昨天群里被的人文怎么破解，晚上洗完澡睡觉正准备睡觉的时候，米豆吵醒了我，说他的idea炸了。
 
-![](https://tva1.sinaimg.cn/large/0082zybply1gbrmpzffcrj30xc0cktc0.jpg)
+![](../../../../_assets/dd3ed6623b54136c078facea.webp)
 
 于是我让他搜我在公司写的破解文档，这个文档已经造福了很多同事了，我痛定思痛，觉得造福一下你们，但是我先说明，大家有能力的还是支持下正版，我只是觉得这个钱拿去洗脚香一点。
 
@@ -10,7 +10,7 @@
 
 今天破解的方法很简单，jar包破解的，先下载Jar包。
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1gb36h9dmpfj30ys0emwi2.jpg)
+![](../../../../_assets/eb79acbb70520c3e04323df3.webp)
 
  破解包使用方法:
 
@@ -27,7 +27,7 @@
     一定要自己确认好路径(不要使用中文路径)，**填错会导致IDE打不开**！！！最好使用绝对路径。
     一个vmoptions内只能有一个-javaagent参数。
 
- 4. ![](https://tva1.sinaimg.cn/large/006tNbRwly1gb36vup3pcj318i08eaax.jpg)示例:
+ 4. ![](../../../../_assets/775227e7915e0bd51cd09b83.webp)示例:
     mac:      -javaagent:/Users/neo/jetbrains-agent.jar
     linux:    -javaagent:/home/neo/jetbrains-agent.jar
     windows:  -javaagent:C:\Users\neo\jetbrains-agent.jar
@@ -78,7 +78,7 @@
 
     找到对应的系统idea安装目录，我的是mac，直接去这个目录 ~/Library/Preferences/<PRODUCT><VERSION>
 
-    ![](https://tva1.sinaimg.cn/large/006tNbRwly1gb36so0twvj30kg084jsa.jpg)
+    ![](../../../../_assets/28c75ee573ea747508ce79c8.webp)
 
     进去就能直接看到那个idea.vmoptions然后简单，vim打开输入正确的地址就好了
 
@@ -122,13 +122,13 @@
 
 开源项目也可以去官网申请一年的免费使用，到期续费就好了，我就是用的这个：
 
-![](https://tva1.sinaimg.cn/large/0082zybply1gbrn1n0mi0j31cq0lkth8.jpg)
+![](../../../../_assets/0f04e447176e400313400d7e.webp)
 
 暖不暖你说了算，我们下篇文章见：目测是索引，我还用了新的GIF动图方式，以后可能搭配视频。
 
 放个图预告下：
 
-![](https://tva1.sinaimg.cn/large/0082zybply1gbrn3gpcfwg309m04i43b.gif)
+![](../../../../_assets/d304c14ad72d4f43ac1140c4.gif)
 
 
 
@@ -144,6 +144,6 @@
 
 > 文章每周持续更新，可以微信搜索「 **三太子敖丙** 」第一时间阅读和催更（比博客早一到两篇哟），本文 **GitHub** [https://github.com/JavaFamily](https://github.com/AobingJava/JavaFamily) 已经收录，有一线大厂面试完整考点，欢迎Star和完善，我们一起有点东西。
 
-![](https://tva1.sinaimg.cn/large/0082zybply1gbs8wjbex8j30m80rkgpi.jpg)
+![](../../../../_assets/79439806d4551858dfe6589d.webp)
 
 你知道的越多，你不知道的越多

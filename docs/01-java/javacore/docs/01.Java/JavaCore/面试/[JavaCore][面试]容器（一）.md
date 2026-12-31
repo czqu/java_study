@@ -20,7 +20,7 @@ permalink: /pages/640f919f/
 
 ### 【简单】Java 中有哪些集合类？⭐⭐⭐
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/java-container-structure.png)
+![](../../../../../../_assets/4466798f3dde5b32760640c8.webp)
 
 Java 容器类主要位于 `java.util` 包，分为 **Collection** 和 **Map** 两大类：
 

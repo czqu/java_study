@@ -11,7 +11,7 @@ tags:
   - failure detection
 ---
 
-![](https://assets.bytebytego.com/diagrams/0370-top-6-heartbeat-detection-mechanisms.png)
+![](../../../../_assets/3269b0236df0564a63fc5ae8.webp)
 
 Heartbeat mechanisms are crucial in distributed systems for monitoring the health and status of various components. Here are several types of heartbeat detection mechanisms commonly used in distributed systems:
 

@@ -155,7 +155,7 @@ public class App {
 जिसकी हमें अपेक्षा थी।
 
 ## क्लास डायग्राम
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/collecting-parameter/etc/collecting-parameter.urm.png "Collecting Parameter")
+![alt text](../../../../../_assets/bfe57461192b180fb5700d15.webp "Collecting Parameter")
 
 ## प्रयोज्यता
 जब कलेक्टिंग पैरामीटर डिज़ाइन पैटर्न का उपयोग करें

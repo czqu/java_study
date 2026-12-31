@@ -410,7 +410,7 @@ The *Groups* tab lists the root groups in the order of the <<sec:predefined_prob
 Sub-groups are listed by name, with `Undefined` last.
 Hovering over the question mark next to a predefined group shows its description.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/problems-report-html.png[]
+image::../../../../../_assets/81376ec3574eec4328c78e20.webp[]
 
 `AdditionalData` is not included in the HTML report.
 Plugins can log their own problem events, which appear alongside Gradle’s built-in reports.

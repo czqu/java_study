@@ -11,7 +11,7 @@ tags:
   - "File Management"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0259-linux-permissions-copy.png)
+![](../../../../_assets/75e6e7578f2508d289246132.webp)
 
 ## Ownership
 

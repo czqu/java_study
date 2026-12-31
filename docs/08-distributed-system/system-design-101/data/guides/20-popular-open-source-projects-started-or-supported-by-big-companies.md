@@ -11,7 +11,7 @@ tags:
   - "Technology"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0034-20-popular-open-source-projects-by-big-tech.png)
+![](../../../../_assets/4040f9a0f49ce8a35b8a8b56.webp)
 
 ## 1. Google
 

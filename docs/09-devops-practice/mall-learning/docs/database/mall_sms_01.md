@@ -80,46 +80,46 @@ create table sms_flash_promotion_log
 ## 管理端展现
 
 ### 限时购数据列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_72.png)
+![](../../../../_assets/2a61f6297320fcacfa9f2fc0.webp)
 
 ### 编辑限时购活动
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_73.png)
+![](../../../../_assets/a31267da65bf3eca702bf45c.webp)
 
 ### 限时购场次列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_74.png)
+![](../../../../_assets/a0d1ae2f743fa970b84049bb.webp)
 
 ### 编辑限时购场次
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_75.png)
+![](../../../../_assets/3986cc509e3b0921d3f0a133.webp)
 
 ### 添加商品到限时购场次
 
 #### 点击设置商品
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_76.png)
+![](../../../../_assets/ba047d4ae77c2b546fbca11e.webp)
 
 #### 点击商品列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_77.png)
+![](../../../../_assets/3c7948dd3e4d03b29f304464.webp)
 
 #### 选择商品进行添加
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_78.png)
+![](../../../../_assets/1dde0d404da1336fff23d6d6.webp)
 
 **注意：添加到限时购的商品需要修改`pms_product`表的`promotion_type`为5，优惠计算规则也应该改成使用限时购的优惠。**
 
 ### 编辑限时购商品信息
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_79.png)
+![](../../../../_assets/cb587dc5a408a0f3251dc923.webp)
 
 ## 移动端展现
 
 ### 已开抢的限时购
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_80.png)
+![](../../../../_assets/e6688d408228bb51dc2b9c38.webp)
 
 ### 抢购中的限时购
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_81.png)
+![](../../../../_assets/d5824878ac3cb9cc6afd4c66.webp)
 
 ### 即将开始的限时购
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_82.png)
+![](../../../../_assets/9be87b609b8263c41001a233.webp)
 
 ### 即将开始的限时购可以设置预约提醒
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_83.png)
+![](../../../../_assets/382abd1bfcd89f67c85cb063.webp)
 
 ## 公众号
 

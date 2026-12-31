@@ -28,7 +28,7 @@ tag:
 
 ### نمودار توالی
 
-![نمودار توالی factory](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/fa/factory/etc/factory-sequence-diagram.png)
+![نمودار توالی factory](../../../../../_assets/fb1d17b2674055884e1c1b7e.webp)
 
 ## مثال برنامه‌نویسی از الگوی factory در جاوا
 

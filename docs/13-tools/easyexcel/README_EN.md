@@ -1,6 +1,6 @@
 EasyExcel
 ======================
-[![Build Status](https://github.com/alibaba/easyexcel/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/alibaba/easyexcel/actions/workflows/ci.yml?query=branch%3Amaster)
+[![Build Status](../../_assets/539e2519ef910128fbc43c68.svg)](https://github.com/alibaba/easyexcel/actions/workflows/ci.yml?query=branch%3Amaster)
 [![Maven central](https://maven-badges.herokuapp.com/maven-central/com.alibaba/easyexcel/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.alibaba/easyexcel)
 [![License](http://img.shields.io/:license-apache-brightgreen.svg)](http://www.apache.org/licenses/LICENSE-2.0.html)
 [![](https://img.shields.io/badge/EasyExcel-Check%20Your%20Contribution-orange)](https://opensource.alibaba.com/contribution_leaderboard/details?projectValue=easyexcel)
@@ -24,7 +24,7 @@ There are several java frameworks or toolkit which can parse and generate Excel,
 
 ## Using EasyExcel version 3.0.2+, a machine with 64M RAM can read a 75 megabyte Excel file containing 460,000 rows and 25 columns in 20 seconds
 Of course, there is also a very fast mode can be faster, but the memory consumption will be a little more than 100M
-![img](https://raw.githubusercontent.com/alibaba/easyexcel/aae9c61ab603c04331333782eedd2896d7bc5386/img/readme/large.png)
+![img](../../_assets/095156a9c0e2c7e01b35c5f9.webp)
 
 ## Version support
 * EasyExcel version 2+ works on Java7 or Java6

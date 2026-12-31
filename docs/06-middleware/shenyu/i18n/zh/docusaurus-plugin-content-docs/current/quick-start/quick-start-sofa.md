@@ -17,7 +17,7 @@ description: Sofa快速开始
 
 启动成功后，需要在基础配置`->`插件管理中，把`sofa` 插件设置为开启，并设置你的注册地址，请确保注册中心在你本地已经开启。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/sofa/sofa-plugin-enable.png" width="60%" height="50%" />
+<img src="../../../../../../../_assets/5131b105729e178c0dac67ce.webp" width="60%" height="50%" />
 
 启动网关，如果是通过源码的方式，直接运行`shenyu-bootstrap`中的`ShenyuBootstrapApplication`。
 
@@ -88,11 +88,11 @@ com:
 打开`插件列表 -> rpc proxy -> sofa`可以看到插件规则配置列表：
 
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/sofa/rule-list.png)
+![](../../../../../../../_assets/9af8fb7a1f270aa89d93c5a5.webp)
 
 下面使用`postman`模拟`http`的方式来请求你的`sofa`服务：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/sofa/postman-findbyid.png)
+![](../../../../../../../_assets/670a51d375e361c65ef6d56e.webp)
 
 复杂多参数示例：对应接口实现类为`org.apache.shenyu.examples.sofa.service.impl.SofaMultiParamServiceImpl#batchSaveNameAndId`
 
@@ -107,4 +107,4 @@ public SofaSimpleTypeBean batchSaveNameAndId(final List<SofaSimpleTypeBean> sofa
         }
 ```
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/sofa/postman-multiparams.png)
+![](../../../../../../../_assets/cf52aed49502ed194694cdfd.webp)

@@ -24,7 +24,7 @@ Real‑world example
 > The View Helper pattern is about keeping your UI code clean by moving any logic—like formatting, calculations, or decision-making—into separate helper classes. Instead of stuffing all the logic into the HTML or template files, you delegate it to helpers, so the view just focuses on showing the final result.
 
 ### Sequence diagram
-![Sequence diagram for View Helper](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/view-helper/etc/view-helper-sequence-diagram.png)
+![Sequence diagram for View Helper](../../../_assets/247253a5126cf54501863140.webp)
 
 ## Programmatic Example of View Helper Pattern in Java
 Raw domain object

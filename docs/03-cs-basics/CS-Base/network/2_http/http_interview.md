@@ -11,7 +11,7 @@
 5. HTTPS 与 HTTP
 6. HTTP/1.1、HTTP/2、HTTP/3 演变
 
-![提纲](https://img-blog.csdnimg.cn/6b9bfd38d2684b3f9843ebabf8771212.png)
+![提纲](../../../../_assets/86c925a432ea15229647c331.webp)
 
 
 ## HTTP 基本概念
@@ -28,7 +28,7 @@ HTTP 的名字「超文本协议传输」，它可以拆成三个部分：
 - 传输
 - 协议
 
-![三个部分](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/3-HTTP三部分.png)
+![三个部分](../../../../_assets/4f4bdf3463c50f3d51382b96.webp)
 
 *1. 「协议」*
 
@@ -38,7 +38,7 @@ HTTP 的名字「超文本协议传输」，它可以拆成三个部分：
 - 找房子时会签一个「租房协议」；
 
 
-![三方协议和租房协议](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/4-租房和三方协议.png)
+![三方协议和租房协议](../../../../_assets/b6f8bb1f6099cece6d8fe8ac.webp)
 
 生活中的协议，本质上与计算机中的协议是相同的，协议的特点：
 
@@ -59,7 +59,7 @@ HTTP 协议是一个**双向协议**。
 
 我们在上网冲浪时，浏览器是请求方 A，百度网站就是应答方 B。双方约定用 HTTP 协议来通信，于是浏览器把请求数据发送给网站，网站再把一些数据返回给浏览器，最后由浏览器渲染在屏幕，就可以看到图片、视频了。
 
-![请求 - 应答](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/5-请求应答.png)
+![请求 - 应答](../../../../_assets/4aecf5eb2b2ad9297f0aeaa0.webp)
 
 数据虽然是在 A 和 B 之间传输，但允许中间有**中转或接力**。
 
@@ -91,7 +91,7 @@ OK，经过了对 HTTP 里这三个名词的详细解释，就可以给出比「
 
 ### HTTP 常见的状态码有哪些？
 
-![ 五大类 HTTP 状态码 ](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/6-五大类HTTP状态码.png)
+![ 五大类 HTTP 状态码 ](../../../../_assets/723abb2fe71c84c81552a935.webp)
 
 `1xx` 类状态码属于**提示信息**，是协议处理中的一种中间状态，实际用到的比较少。
 
@@ -139,7 +139,7 @@ OK，经过了对 HTTP 里这三个名词的详细解释，就可以给出比「
 
 客户端发送请求时，用来指定服务器的域名。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/7-HOST字段.png)
+![](../../../../_assets/5f6bdbb36c059ee2ca09a6ad.webp)
 
 ```plain
 Host: www.A.com
@@ -151,7 +151,7 @@ Host: www.A.com
 
 服务器在返回数据时，会有 `Content-Length` 字段，表明本次回应的数据长度。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/8-content-length字段.png)
+![](../../../../_assets/787ca00ce774ab6223df7216.webp)
 
 ```plain
 Content-Length: 1000
@@ -165,11 +165,11 @@ Content-Length: 1000
 
 `Connection` 字段最常用于客户端要求服务器使用「HTTP 长连接」机制，以便其他请求复用。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/9-connection字段.png)
+![](../../../../_assets/b8afd245af3abce7e54a0cef.webp)
 
 HTTP 长连接的特点是，只要任意一端没有明确提出断开连接，则保持 TCP 连接状态。
 
-![HTTP 长连接](https://img-blog.csdnimg.cn/img_convert/d2b20d1cc03936332adb2a68512eb167.png)
+![HTTP 长连接](../../../../_assets/e0f71978643218d84d3038ae.webp)
 
 HTTP/1.1 版本的默认连接都是长连接，但为了兼容老版本的 HTTP，需要指定 `Connection` 首部字段的值为 `Keep-Alive`。
 
@@ -185,7 +185,7 @@ PS：大家不要把 HTTP  Keep-Alive 和 TCP Keepalive 搞混了，这两个虽
 
 `Content-Type` 字段用于服务器回应时，告诉客户端，本次数据是什么格式。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/10-content-type字段.png)
+![](../../../../_assets/4afc1953ff63349072cc4940.webp)
 
 ```plain
 Content-Type: text/html; Charset=utf-8
@@ -205,7 +205,7 @@ Accept: */*
 
 `Content-Encoding` 字段说明数据的压缩方法。表示服务器返回的数据使用了什么压缩格式
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/11-content-encoding字段.png)
+![](../../../../_assets/817d56dae68c583f8063729e.webp)
 
 
 ```plain
@@ -230,13 +230,13 @@ Accept-Encoding: gzip, deflate
 
 比如，你打开我的文章，浏览器就会发送 GET 请求给服务器，服务器就会返回文章的所有文字及资源。
 
-![GET 请求](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/12-Get请求.png)
+![GET 请求](../../../../_assets/e52a3ba1721e05efd38d48cd.webp)
 
 根据 RFC 规范，**POST 的语义是根据请求负荷（报文 body）对指定的资源做出处理**，具体的处理方式视资源类型而不同。POST 请求携带数据的位置一般是写在报文 body 中，body 中的数据可以是任意格式的数据，只要客户端与服务端协商好即可，而且浏览器不会对 body 大小做限制。
 
 比如，你在我文章底部，敲入了留言后点击「提交」（**暗示你们留言**），浏览器就会执行一次 POST 请求，把你的留言文字放进了报文 body 里，然后拼接好 POST 请求头，通过 TCP 协议发送给服务器。
 
-![POST 请求](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/13-Post请求.png)
+![POST 请求](../../../../_assets/475b6452b8af68870a668331.webp)
 
 ### GET 和 POST 方法都是安全和幂等的吗？
 
@@ -293,7 +293,7 @@ HTTP 缓存有两种实现方式，分别是**强制缓存和协商缓存**。
 
 如下图中，返回的是 200 状态码，但在 size 项中标识的是 from disk cache，就是使用了强制缓存。
 
-![](https://img-blog.csdnimg.cn/1cb6bc37597e4af8adfef412bfc57a42.png)
+![](../../../../_assets/c4a00d1f912227118d885ccd.webp)
 
 强缓存是利用下面这两个 HTTP 响应头部（Response Header）字段实现的，它们都用来表示资源在客户端缓存的有效期：
 
@@ -312,7 +312,7 @@ Cache-control 选项更多一些，设置更加精细，所以建议使用 Cache
 
 当我们在浏览器使用开发者工具的时候，你可能会看到过某些请求的响应码是 `304`，这个是告诉浏览器可以使用本地缓存的资源，通常这种通过服务端告知客户端是否可以使用缓存的方式被称为协商缓存。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/http1.1%E4%BC%98%E5%8C%96/%E7%BC%93%E5%AD%98etag.png)
+![](../../../../_assets/aa7f98062c703941f83d133c.webp)
 
 上图就是一个协商缓存的过程，所以**协商缓存就是与服务端协商之后，通过协商结果来判断是否使用本地缓存**。
 
@@ -342,7 +342,7 @@ Cache-control 选项更多一些，设置更加精细，所以建议使用 Cache
 
 下图是强制缓存和协商缓存的工作流程：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/http/http缓存.png)
+![](../../../../_assets/0eb7917f3c35dcccc50c2f95.webp)
 
 当使用 ETag 字段实现的协商缓存的过程：
 
@@ -403,7 +403,7 @@ HTTP 协议里有优缺点一体的**双刃剑**，分别是「无状态、明�
 相当于，**在客户端第一次请求后，服务器会下发一个装有客户信息的「小贴纸」，后续客户端请求服务器的时候，带上「小贴纸」，服务器就能认得了了**，
 
 
-![Cookie 技术](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/14-cookie技术.png)
+![Cookie 技术](../../../../_assets/a87a2f59053b124dcfc4d480.webp)
 
 *2. 明文传输双刃剑*
 
@@ -411,7 +411,7 @@ HTTP 协议里有优缺点一体的**双刃剑**，分别是「无状态、明�
 
 但是这正是这样，HTTP 的所有信息都暴露在了光天化日下，相当于**信息裸奔**。在传输的漫长的过程中，信息的内容都毫无隐私可言，很容易就能被窃取，如果里面有你的账号密码信息，那**你号没了**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/15-你号没了.png)
+![](../../../../_assets/222f9b18430d9efebf409e58.webp)
 
 *3. 不安全*
 
@@ -435,7 +435,7 @@ HTTP 协议是基于 **TCP/IP**，并且使用了「**请求 - 应答**」的通
 
 持久连接的特点是，只要任意一端没有明确提出断开连接，则保持 TCP 连接状态。
 
-![短连接与长连接](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/16-短连接与长连接.png)
+![短连接与长连接](../../../../_assets/dcc90e2076d3dbc978f02cab.webp)
 
 当然，如果某个 HTTP 长连接超过一定时间没有任何数据交互，服务端就会主动断开这个连接。
 
@@ -447,7 +447,7 @@ HTTP/1.1 采用了长连接的方式，这使得管道（pipeline）网络传输
 
 举例来说，客户端需要请求两个资源。以前的做法是，在同一个 TCP 连接里面，先发送 A 请求，然后等待服务器做出回应，收到后再发出 B 请求。那么，管道机制则是允许浏览器同时发出 A 请求和 B 请求，如下图：
 
-![管道网络传输](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/17-管道网络传输.png)
+![管道网络传输](../../../../_assets/9fe1376a2affa087ea7a5c7e.webp)
 
 但是**服务器必须按照接收请求的顺序发送对这些管道化请求的响应**。
 
@@ -469,7 +469,7 @@ HTTP/1.1 采用了长连接的方式，这使得管道（pipeline）网络传输
 
 因为当顺序发送的请求序列中的一个请求因为某种原因被阻塞时，在后面排队的所有请求也一同被阻塞了，会招致客户端一直请求不到数据，这也就是「**队头阻塞**」，好比上班的路上塞车。
 
-![队头阻塞](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/18-队头阻塞.png)
+![队头阻塞](../../../../_assets/563c5a9141f63f5de14a0fd1.webp)
 
 总之 HTTP/1.1 的性能一般般，后续的 HTTP/2 和 HTTP/3 就是在优化 HTTP 的性能。
 
@@ -493,7 +493,7 @@ HTTP 由于是明文传输，所以安全上存在以下三个风险：
 - **篡改风险**，比如强制植入垃圾广告，视觉污染，用户眼容易瞎。
 - **冒充风险**，比如冒充淘宝网站，用户钱容易没。
 
-![HTTP 与 HTTPS 网络层](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/19-HTTPS与HTTP.png)
+![HTTP 与 HTTPS 网络层](../../../../_assets/33379b25fb146d898a1b5e0e.webp)
 
 HTTP**S** 在 HTTP 与 TCP 层之间加入了 `SSL/TLS` 协议，可以很好的解决了上述的风险：
 
@@ -514,7 +514,7 @@ HTTP**S** 在 HTTP 与 TCP 层之间加入了 `SSL/TLS` 协议，可以很好的
 
 通过**混合加密**的方式可以保证信息的**机密性**，解决了窃听的风险。
 
-![混合加密](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/20-混合加密.png)
+![混合加密](../../../../_assets/c172fc9a96066aa9171c3d37.webp)
 
 HTTPS 采用的是**对称加密**和**非对称加密**结合的「混合加密」方式：
 
@@ -534,7 +534,7 @@ HTTPS 采用的是**对称加密**和**非对称加密**结合的「混合加密
 
 那么，在计算机里会**用摘要算法（哈希函数）来计算出内容的哈希值**，也就是内容的「指纹」，这个**哈希值是唯一的，且无法通过哈希值推导出内容**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/摘要算法.png)
+![](../../../../_assets/31d5f603dd64efb728ebbfc1.webp)
 
 通过哈希算法可以确保内容不会被篡改，**但是并不能保证「内容 + 哈希值」不会被中间人替换，因为这里缺少对客户端收到的消息是否来源于服务端的证明**。
 
@@ -560,7 +560,7 @@ HTTPS 采用的是**对称加密**和**非对称加密**结合的「混合加密
 
 所以非对称加密的用途主要在于**通过「私钥加密，公钥解密」的方式，来确认消息的身份**，我们常说的**数字签名算法**，就是用的是这种方式，不过私钥加密内容不是内容本身，而是**对内容的哈希值加密**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/数字签名.png)
+![](../../../../_assets/c3e931f234e40c04f83d6337.webp)
 
 私钥是由服务端保管，然后服务端会向客户端颁发对应的公钥。如果客户端收到的信息，能被公钥解密，就说明该消息是由服务器发送的。
 
@@ -605,7 +605,7 @@ HTTPS 采用的是**对称加密**和**非对称加密**结合的「混合加密
 
 数字证书的工作流程，我也画了一张图，方便大家理解：
 
-![数子证书工作流程](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/22-数字证书工作流程.png)
+![数子证书工作流程](../../../../_assets/fa326c49886c585f5a47d6df.webp)
 
 通过数字证书的方式保证服务器公钥的身份，解决冒充的风险。
 
@@ -623,7 +623,7 @@ TLS 的「握手阶段」涉及**四次**通信，使用不同的密钥交换算
 
 基于 RSA 算法的 TLS 握手过程比较容易理解，所以这里先用这个给大家展示 TLS 握手过程，如下图：
 
-![HTTPS 连接建立过程](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/23-HTTPS工作流程.png)
+![HTTPS 连接建立过程](../../../../_assets/5fee506d6e90dfc21588b4d7.webp)
 
 
 TLS 协议建立的详细流程：
@@ -696,7 +696,7 @@ TLS 协议建立的详细流程：
 
 如下图图所示，为数字证书签发和验证流程：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/https/%E8%AF%81%E4%B9%A6%E7%9A%84%E6%A0%A1%E9%AA%8C.png)
+![](../../../../_assets/1544ab0da6eafb124c19409b.webp)
 
 CA 签发证书的过程，如上图左边部分：
 
@@ -712,7 +712,7 @@ CA 签发证书的过程，如上图左边部分：
 
 但事实上，证书的验证过程中**还存在一个证书信任链的问题**，因为我们向 CA 申请的证书一般不是根证书签发的，而是由中间证书签发的，比如百度的证书，从下图你可以看到，证书的层级有三级：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/https/baidu%E8%AF%81%E4%B9%A6.png)
+![](../../../../_assets/7788a9c007a4de7263d30efd.webp)
 
 对于这种三级层级关系的证书的验证过程如下：
 
@@ -724,15 +724,15 @@ CA 签发证书的过程，如上图左边部分：
 
 总括来说，由于用户信任 GlobalSign，所以由 GlobalSign 所担保的 baidu.com 可以被信任，另外由于用户信任操作系统或浏览器的软件商，所以由软件商预载了根证书的 GlobalSign 都可被信任。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/https/%E7%94%A8%E6%88%B7%E4%BF%A1%E4%BB%BB.png)
+![](../../../../_assets/b3eed71c17c93757deefeb23.webp)
 
 操作系统里一般都会内置一些根证书，比如我的 MAC 电脑里内置的根证书有这么多：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/https/%E7%B3%BB%E7%BB%9F%E6%A0%B9%E8%AF%81%E4%B9%A6.png)
+![](../../../../_assets/32715343fec04b37172a8aa2.webp)
 
 这样的一层层地验证就构成了一条信任链路，整个证书信任链验证流程如下图所示：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/https/%E8%AF%81%E4%B9%A6%E9%93%BE.png)
+![](../../../../_assets/84b20b651bfbe06fe8cbbd5d.webp)
 
 最后一个问题，为什么需要证书链这么麻烦的流程？Root CA 为什么不直接颁发证书，而是要搞那么多中间层级呢？
 
@@ -747,7 +747,7 @@ TLS 在实现上分为**握手协议**和**记录协议**两层：
 
 TLS 记录协议主要负责消息（HTTP 数据）的压缩，加密及数据的认证，过程如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/记录协议.png)
+![](../../../../_assets/206c21d3ddd7007a531a7acc.webp)
 
 具体过程如下：
 
@@ -767,11 +767,11 @@ TLS 记录协议主要负责消息（HTTP 数据）的压缩，加密及数据�
 
 之前有读者在字节面试的时候，被问到：**HTTPS 一定安全可靠吗？**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/http/提问.jpeg)
+![](../../../../_assets/0b80ff554a5240a4d2b12587.webp)
 
 这个问题的场景是这样的：客户端通过浏览器向服务端发起 HTTPS 请求时，被「假基站」转发到了一个「中间人服务器」，于是客户端是和「中间人服务器」完成了 TLS 握手，然后这个「中间人服务器」再与真正的服务端完成 TLS 握手。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/http/https中间人.drawio.png)
+![](../../../../_assets/a80710b28a2c13aefe94200f.webp)
 
 具体过程如下：
 
@@ -786,7 +786,7 @@ TLS 记录协议主要负责消息（HTTP 数据）的压缩，加密及数据�
 
 中间人服务器与客户端在 TLS 握手过程中，实际上发送了自己伪造的证书给浏览器，而这个伪造的证书是能被浏览器（客户端）识别出是非法的，于是就会提醒用户该证书存在问题。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/http/证书安全提示.png)
+![](../../../../_assets/87b63dd5aa08be219558df61.webp)
 
 如果用户执意点击「继续浏览此网站」，相当于用户接受了中间人伪造的证书，那么后续整个 HTTPS 通信都能被中间人监听了。
 
@@ -827,7 +827,7 @@ TLS 记录协议主要负责消息（HTTP 数据）的压缩，加密及数据�
 
 一般我们的 HTTPS 是单向认证，客户端只会验证了服务端的身份，但是服务端并不会验证客户端的身份。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/http/双向认证.png)
+![](../../../../_assets/818b9a07657c104a26c1237c.webp)
 
 如果用了双向认证方式，不仅客户端会验证服务端的身份，而且服务端也会验证客户端的身份。服务端一旦验证到请求自己的客户端为不可信任的，服务端就拒绝继续通信，客户端如果发现服务端为不可信任的，那么也中止通信。
 
@@ -853,7 +853,7 @@ HTTP/1.1 相比 HTTP/1.0 性能上的改进：
 
 HTTP/2 协议是基于 HTTPS 的，所以 HTTP/2 的安全性也是有保障的。
 
-![HTT/1 ~ HTTP/2](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/25-HTTP2.png)
+![HTT/1 ~ HTTP/2](../../../../_assets/aa175f43462efdec1038ee76.webp)
 
 那 HTTP/2 相比 HTTP/1.1 性能上的改进：
 
@@ -872,21 +872,21 @@ HTTP/2 会**压缩头**（Header）如果你同时发出多个请求，他们的
 
 HTTP/2 不再像 HTTP/1.1 里的纯文本形式的报文，而是全面采用了**二进制格式**，头信息和数据体都是二进制，并且统称为帧（frame）：**头信息帧（Headers Frame）和数据帧（Data Frame）**。
 
-![HTTP/1 与 HTTP/2 ](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/http2/%E4%BA%8C%E8%BF%9B%E5%88%B6%E5%B8%A7.png)
+![HTTP/1 与 HTTP/2 ](../../../../_assets/2250b2071144f691762a6527.webp)
 
 这样虽然对人不友好，但是对计算机非常友好，因为计算机只懂二进制，那么收到报文后，无需再将明文的报文转成二进制，而是直接解析二进制报文，这**增加了数据传输的效率**。
 
 比如状态码 200，在 HTTP/1.1 是用 '2''0''0' 三个字符来表示（二进制：00110010 00110000 00110000），共用了 3 个字节，如下图
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/http2/http1.png)
+![img](../../../../_assets/cd13acd31d83d1fc4cf0fbbf.webp)
 
 在 HTTP/2 对于状态码 200 的二进制编码是 10001000，只用了 1 字节就能表示，相比于 HTTP/1.1 节省了 2 个字节，如下图：
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/http2/h2c.png)
+![img](../../../../_assets/98fbb7a70031028e1f5a458a.webp)
 
 Header: :status: 200 OK 的编码内容为：1000 1000，那么表达的含义是什么呢？
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/http/index.png)
+![](../../../../_assets/2d4dd22d4144c0e2e7a2de99.webp)
 
 1. 最前面的 1 表示该 Header 是静态表中已经存在的 KV。（至于什么是静态表，可以看这篇：[HTTP/2 牛逼在哪？](https://xiaolincoding.com/network/2_http/http2.html)）
 2. 在静态表理，“:status: 200 ok”静态表编码是 8，二进制即是 1000。
@@ -899,7 +899,7 @@ Header: :status: 200 OK 的编码内容为：1000 1000，那么表达的含义�
 
 而 HTTP/2 就很牛逼了，引出了 Stream 概念，多个 Stream 复用在一条 TCP 连接。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/http2/stream.png)
+![](../../../../_assets/428f78c090a772bb862000ba.webp)
 
 从上图可以看到，1 个 TCP 连接包含多个 Stream，Stream 里可以包含 1 个或多个 Message，Message 对应 HTTP/1 中的请求或响应，由 HTTP 头部和包体构成。Message 里包含一条或者多个 Frame，Frame 是 HTTP/2 最小单位，以二进制压缩格式存放 HTTP/1 中的内容（头部和包体）。
 
@@ -907,7 +907,7 @@ Header: :status: 200 OK 的编码内容为：1000 1000，那么表达的含义�
 
 比如下图，服务端**并行交错地**发送了两个响应：Stream 1 和 Stream 3，这两个 Stream 都是跑在一个 TCP 连接上，客户端收到后，会根据相同的 Stream ID 有序组装成 HTTP 消息。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/http/http2多路复用.jpeg)
+![](../../../../_assets/cd963fae9d09df09e937e945.webp)
 
 *4、服务器推送*
 
@@ -917,11 +917,11 @@ HTTP/2 还在一定程度上改善了传统的「请求 - 应答」工作模式�
 
 比如下图，Stream 1 是客户端向服务端请求的资源，属于客户端建立的 Stream，所以该 Stream 的 ID 是奇数（数字 1）；Stream 2 和 4 都是服务端主动向客户端推送的资源，属于服务端建立的 Stream，所以这两个 Stream 的 ID 是偶数（数字 2 和 4）。
 
-![](https://img-blog.csdnimg.cn/83445581dafe409d8cfd2c573b2781ac.png)
+![](../../../../_assets/8a058eb187e7b4a0abd18f41.webp)
 
 再比如，客户端通过 HTTP/1.1 请求从服务器那获取到了 HTML 文件，而 HTML 可能还需要依赖 CSS 来渲染页面，这时客户端还要再发起获取 CSS 文件的请求，需要两次消息往返，如下图左边部分：
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/http2/push.png)
+![img](../../../../_assets/fe2853c247e9c1be2b2144d8.webp)
 
 如上图右边部分，在 HTTP/2 中，客户端在访问 HTML 时，服务器可以直接主动推送 CSS 文件，减少了消息传递的次数。
 
@@ -931,11 +931,11 @@ HTTP/2 通过 Stream 的并发能力，解决了 HTTP/1 队头阻塞的问题，
 
 **HTTP/2 是基于 TCP 协议来传输数据的，TCP 是字节流协议，TCP 层必须保证收到的字节数据是完整且连续的，这样内核才会将缓冲区里的数据返回给 HTTP 应用，那么当「前 1 个字节数据」没有到达时，后收到的字节数据只能存放在内核缓冲区里，只有等到这 1 个字节数据到达时，HTTP/2 应用层才能从内核中拿到数据，这就是 HTTP/2 队头阻塞问题。**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/http2阻塞.jpeg)
+![](../../../../_assets/d4d1721f66b9bce7fbea27b4.webp)
 
 举个例子，如下图：
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/http3/tcp%E9%98%9F%E5%A4%B4%E9%98%BB%E5%A1%9E.gif)
+![img](../../../../_assets/e971ca9fcec90f5446323cf1.webp)
 
 图中发送方发送了很多个 packet，每个 packet 都有自己的序号，你可以认为是 TCP 的序列号，其中 packet 3 在网络中丢失了，即使 packet 4-6 被接收方收到后，由于内核中的 TCP 数据不是连续的，于是接收方的应用层就无法从内核中读取到，只有等到 packet 3 重传后，接收方的应用层才可以从内核中读取到数据，这就是 HTTP/2 的队头阻塞问题，是在 TCP 层面发生的。
 
@@ -956,7 +956,7 @@ HTTP/2 通过 Stream 的并发能力，解决了 HTTP/1 队头阻塞的问题，
 
 HTTP/2 队头阻塞的问题是因为 TCP，所以 **HTTP/3 把 HTTP 下层的 TCP 协议改成了 UDP！**
 
-![HTTP/1 ~ HTTP/3](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/27-HTTP3.png)
+![HTTP/1 ~ HTTP/3](../../../../_assets/f4beba20bcd8d693e0a54485.webp)
 
 UDP 发送是不管顺序，也不管丢包的，所以不会出现像 HTTP/2 队头阻塞的问题。大家都知道 UDP 是不可靠传输的，但基于 UDP 的 **QUIC 协议** 可以实现类似 TCP 的可靠性传输。
 
@@ -974,7 +974,7 @@ QUIC 有自己的一套机制可以保证传输的可靠性的。**当某个流�
 
 所以，QUIC 连接上的多个 Stream 之间并没有依赖，都是独立的，某个流发生丢包了，只会影响该流，其他流不受影响。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/quic无阻塞.jpeg)
+![](../../../../_assets/d44f776c99e57fe92e1c3109.webp)
 
 *2、更快的连接建立*
 
@@ -984,19 +984,19 @@ HTTP/3 在传输数据前虽然需要 QUIC 协议握手，但这个握手过程�
 
 但是 HTTP/3 的 QUIC 协议并不是与 TLS 分层，而是 QUIC 内部包含了 TLS，它在自己的帧会携带 TLS 里的“记录”，再加上 QUIC 使用的是 TLS/1.3，因此仅需 1 个 RTT 就可以「同时」完成建立连接与密钥协商，如下图：
 
-![TCP HTTPS（TLS/1.3）和 QUIC HTTPS ](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/28-HTTP3交互次数.png)
+![TCP HTTPS（TLS/1.3）和 QUIC HTTPS ](../../../../_assets/95aabcb38c2b88f8e3ecfaf2.webp)
 
 甚至，在第二次连接的时候，应用数据包可以和 QUIC 握手信息（连接信息 + TLS 信息）一起发送，达到 0-RTT 的效果。
 
 如下图右边部分，HTTP/3 当会话恢复时，有效负载数据与第一个数据包一起发送，可以做到 0-RTT（下图的右下角）：
 
-![](https://img-blog.csdnimg.cn/4cad213f5125432693e0e2a512c2d1a1.png)
+![](../../../../_assets/a1051f2a9e0c7d5a5e7ccca8.webp)
 
 *3、连接迁移*
 
 基于 TCP 传输协议的 HTTP 协议，由于是通过四元组（源 IP、源端口、目的 IP、目的端口）确定一条 TCP 连接。
 
-![TCP 四元组](https://imgconvert.csdnimg.cn/aHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL3hpYW9saW5jb2Rlci9JbWFnZUhvc3QyLyVFOCVBRSVBMSVFNyVBRSU5NyVFNiU5QyVCQSVFNyVCRCU5MSVFNyVCQiU5Qy9UQ1AtJUU0JUI4JTg5JUU2JUFDJUExJUU2JThGJUExJUU2JTg5JThCJUU1JTkyJThDJUU1JTlCJTlCJUU2JUFDJUExJUU2JThDJUE1JUU2JTg5JThCLzEwLmpwZw?x-oss-process=image/format,png)
+![TCP 四元组](../../../../_assets/e9c525efdd12d289cd53ca94.webp)
 
 那么**当移动设备的网络从 4G 切换到 WIFI 时，意味着 IP 地址变化了，那么就必须要断开连接，然后重新建立连接**。而建立连接的过程包含 TCP 三次握手和 TLS 四次握手的时延，以及 TCP 慢启动的减速过程，给用户的感觉就是网络突然卡顿了一下，因此连接的迁移成本是很高的。
 
@@ -1055,13 +1055,13 @@ SSL 是洋文“*Secure Sockets Layer*”的缩写，中文叫做「安全套接
 
 SSL/TLS 1.2 需要 4 握手，需要 2 个 RTT 的时延，我文中的图是把每个交互分开画了，实际上把他们合在一起发送，就是 4 次握手：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/29-TLS1.2-四次握手.png)
+![](../../../../_assets/a0e4d86361f2994cc2c840fa.webp)
 
 
 另外，SSL/TLS 1.3 优化了过程，只需要 1 个 RTT 往返时延，也就是只需要 3 次握手：
 
 
-![T](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/计算机网络/HTTP/30-TLS1.3.png)
+![T](../../../../_assets/cf03eb591e83dad429835736.webp)
 
 ----
 
@@ -1073,5 +1073,5 @@ SSL/TLS 1.2 需要 4 握手，需要 2 个 RTT 的时延，我文中的图是把
 
 **小林是专为大家图解的工具人，Goodbye，我们下次见！**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 

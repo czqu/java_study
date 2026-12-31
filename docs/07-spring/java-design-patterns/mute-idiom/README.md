@@ -36,7 +36,7 @@ In plain words
 
 Flowchart
 
-![Mute Idiom flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/mute-idiom/etc/mute-idiom-flowchart.png)
+![Mute Idiom flowchart](../../../_assets/8a469f6171c28a6c6f3b5f97.webp)
 
 ## Programmatic Example of Mute Idiom Pattern in Java
 

@@ -69,7 +69,7 @@ weight: 30
 
 ## 配置之间的关系
 
-![dubbo-config](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-config.jpg)
+![dubbo-config](../../../../../../../_assets/46f6c09aa867d3524154a894.webp)
 
 标签  | 用途 | 解释
 ------------- | ------------- | -------------
@@ -95,7 +95,7 @@ weight: 30
 
 其中，服务提供方配置，通过 URL 经由注册中心传递给消费方。
 
-![dubbo-config-override](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-config-override.jpg)
+![dubbo-config-override](../../../../../../../_assets/20be6cd8f0d03159c84687f3.webp)
 
 （建议由服务提供方设置超时，因为一个方法需要执行多长时间，服务提供方更清楚，如果一个消费方同时引用多个服务，就不需要关心每个服务的超时设置）。
 

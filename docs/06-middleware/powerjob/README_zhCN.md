@@ -1,11 +1,11 @@
 # [English](./README.md) | 简体中文
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/KFCFans/PowerJob/master/others/images/logo.png" alt="PowerJob" title="PowerJob" width="557"/>
+<img src="../../_assets/38adf70d7549c17af798c9e7.webp" alt="PowerJob" title="PowerJob" width="557"/>
 </p>
 
 <p align="center">
-<a href="https://github.com/PowerJob/PowerJob/actions"><img src="https://github.com/PowerJob/PowerJob/workflows/Java%20CI%20with%20Maven/badge.svg?branch=master" alt="actions"></a>
+<a href="https://github.com/PowerJob/PowerJob/actions"><img src="../../_assets/b980d427fd40c427c8eeac43.svg" alt="actions"></a>
 <a href="https://search.maven.org/search?q=tech.powerjob"><img alt="Maven Central" src="https://img.shields.io/maven-central/v/tech.powerjob/powerjob-worker"></a>
 <a href="https://github.com/PowerJob/PowerJob/releases"><img alt="GitHub release (latest SemVer)" src="https://img.shields.io/github/v/release/kfcfans/powerjob?color=%23E59866"></a>
 <a href="https://github.com/PowerJob/PowerJob/blob/master/LICENSE"><img src="https://img.shields.io/github/license/KFCFans/PowerJob" alt="LICENSE"></a>
@@ -61,7 +61,7 @@ PowerJob 的设计目标为企业级的分布式任务调度平台，即成为�
 ღ( ´・ᴗ・\` )ღ 感谢以下接入用户的大力支持 ღ( ´・ᴗ・\` )ღ
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/KFCFans/PowerJob/master/others/images/user.png" alt="PowerJob User" title="PowerJob User"/>
+<img src="../../_assets/0e5aa76dd837c417e521af5f.webp" alt="PowerJob User" title="PowerJob User"/>
 </p>
 
 # 其他

@@ -28,7 +28,7 @@ func backtrack(选择列表,路径):
 
 遍历过程
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/backtrack.png)
+![image.png](../../../_assets/42bb81421c838691bcf3d21f.webp)
 
 ```go
 func subsets(nums []int) [][]int {

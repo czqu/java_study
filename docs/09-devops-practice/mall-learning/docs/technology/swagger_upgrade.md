@@ -8,7 +8,7 @@
 
 首先我们选择下需要升级的版本，直接去Maven仓库看下，哪个版本使用的比较多。虽然有最新版本`2.10.x`，但是几乎没什么人用，而上一个版本`2.9.x`使用的人却很多，看样子还是`2.9.x`版本比较稳定，我们选择升级到`2.9.2`版本。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_upgrade_01.png)
+![](../../../../_assets/1e658b236a346ac3b59db946.png)
 
 ## 升级Swagger
 
@@ -59,11 +59,11 @@ Process finished with exit code 1
 
 - 当有好几个依赖都使用了不同版本的`guava`包时，Maven是如何选择的呢？Maven是按照就近原则选择的，层级越是浅的依赖越会被选择；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_upgrade_06.png)
+![](../../../../_assets/79ab39aee1fa8714b2f2b603.png)
 
 - 此时推荐使用`Maven Helper`这款IDEA插件，直接查看`mall-admin`项目是否存在依赖冲突，guava版本果然冲突了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_upgrade_02.png)
+![](../../../../_assets/d78a0ca418288fa30695492a.png)
 
 - 通过观察可以发现`minio`这个依赖层级最浅，所以使用的是它的guava版本，直接排除掉即可；
 
@@ -82,7 +82,7 @@ Process finished with exit code 1
 
 - 排除完成后发现guava的依赖冲突已经不见了，再次运行`mall-admin`项目，发现已经可以正常运行了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_upgrade_03.png)
+![](../../../../_assets/1bc15e1dfdef7881c4369d03.png)
 
 - 当我们访问Swagger文档时，又发现了一个问题，会报NumberFormatException异常；
 
@@ -236,11 +236,11 @@ public class Swagger2Config {
 
 ### 老版本
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_upgrade_04.png)
+![](../../../../_assets/630cd16de8cfc6704be5680b.png)
 
 ### 新版本
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_upgrade_05.png)
+![](../../../../_assets/a04c400782a2a1e316554a8c.png)
 
 ## 项目源码地址
 

@@ -89,7 +89,7 @@ t1,t2形成死锁。
 
 我们查看运行状态，
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20190329173537340.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3RpbW8xMTYwMTM5MjEx,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ## 三、发现排查死锁情况
 我们利用jdk提供的工具定位死锁问题：
@@ -97,7 +97,7 @@ t1,t2形成死锁。
   1. jps显示所有当前Java虚拟机进程名及pid.
   2. jstack打印进程堆栈信息。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20190329174354777.png)
+![在这里插入图片描述](../../../../../_assets/8a990f54dd38fde295ae0ce2.webp)
 
 列出所有java进程。
 我们检查一下DeadLockDemo，为什么这个线程不退栈。
@@ -106,11 +106,11 @@ t1,t2形成死锁。
 jstack 11170
 ```
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20190329174417873.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3RpbW8xMTYwMTM5MjEx,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../../_assets/b87f10614dbb07305c07c366.webp)
 
 我们直接翻到最后:已经检测出了一个java级别死锁。其中两个线程分别卡在了代码第38行和第24行。检查我们代码的对应位置，即可排查错误。此处我们是第二个锁始终拿不到，所以死锁了。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20190329174407208.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3RpbW8xMTYwMTM5MjEx,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../../../../_assets/3d51406ff78a8ff156c27d49.webp)
 
 
 ## 四、解决办法

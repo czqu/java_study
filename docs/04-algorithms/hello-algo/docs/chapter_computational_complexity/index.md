@@ -1,6 +1,6 @@
 # 复杂度分析
 
-![复杂度分析](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_complexity_analysis.jpg)
+![复杂度分析](../../../../_assets/d3b225e4ec99608a87f35e7b.webp)
 
 !!! abstract
 

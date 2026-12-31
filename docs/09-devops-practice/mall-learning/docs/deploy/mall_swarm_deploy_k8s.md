@@ -27,7 +27,7 @@
 
 - 使用Maven插件将所有镜像打包到Linux服务器上，直接使用根项目下的`package`命令即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_01.png)
+![](../../../../_assets/74f008a86832b637b663b2e8.png)
 
 - 修改所有镜像标签名称，修改本地镜像标签名称为远程镜像标签名称；
 
@@ -126,7 +126,7 @@ docker run -p 80:80 -p 443:443 --name rancher \
 
 - Rancher启动成功后，通过如下地址就可以访问它的主页了：http://192.168.3.102
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_02.png)
+![](../../../../_assets/0f160ac36d2a05283a392471.png)
 
 ### 修改Nacos配置
 
@@ -134,7 +134,7 @@ docker run -p 80:80 -p 443:443 --name rancher \
 
 - 将配置信息添加到Nacos中后显示信息如下，Nacos访问地址：http://192.168.3.101:8848/nacos/index.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_03.png)
+![](../../../../_assets/0bcd41d216e18fe7d42d9c29.png)
 
 - 修改`mall-admin-prod.yaml`配置，修改MySql和Redis连接地址即可，之前是通过`--link`的形式访问的，这次需要改为IP进行访问；
 
@@ -241,19 +241,19 @@ docker.io/macrodocker/mall-search    1.0-SNAPSHOT        f0d0d80c590f1       325
 
 - 镜像都下载完成后，我们就可以使用Rancher来可视化创建Deployment了，这里以`YAML`的方式来创建；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_04.png)
+![](../../../../_assets/61d94ce53bd9035ae486958f.webp)
 
 - 直接将项目`k8s`文件夹中的`mall-admin-deployment.yaml`文件内容复制下即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_05.png)
+![](../../../../_assets/3795dbb6d20789bb3295d84a.png)
 
 - 之后再使用`mall-admin-service.yaml`文件创建Service；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_06.png)
+![](../../../../_assets/6709dccf577a1955009e8342.webp)
 
 - 这里仅以`mall-admin`应用为例创建Deployment和Service，其他应用创建过程基本相同，脚本均在项目的k8s文件夹中。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_07.png)
+![](../../../../_assets/0736a2c5db1a8a3a3791337c.png)
 
 ## 效果展示
 
@@ -261,15 +261,15 @@ docker.io/macrodocker/mall-search    1.0-SNAPSHOT        f0d0d80c590f1       325
 
 - 首先查看所有创建的Deployment；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_08.png)
+![](../../../../_assets/8f7987564735daa21d9da680.png)
 
 - 查看所有创建的Service；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_09.png)
+![](../../../../_assets/ae00b0afaee0f845f16c353e.png)
 
 - 如果你想查看应用的启动日志，在Pod列表查看即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_10.png)
+![](../../../../_assets/db0909ab30df9d2fb95c141d.png)
 
 - 由于应用服务被部署在Rancher容器内部，无法直接访问，我们可以使用Nginx反向代理来访问，Nginx服务运行在`2080`端口上；
 
@@ -328,7 +328,7 @@ docker run -p 80:80 -p 443:443 -p 8201:30201 --name rancher \
 
 - 通过Nginx即可访问`mall-swarm`的接口文档，访问地址：http://api.macrozheng.com:2080/doc.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_deploy_k8s_11.png)
+![](../../../../_assets/ed955450bb22cfff1f5bd24e.png)
 
 ## 总结
 

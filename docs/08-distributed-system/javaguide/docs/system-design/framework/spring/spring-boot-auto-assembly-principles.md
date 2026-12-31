@@ -130,7 +130,7 @@ public @interface SpringBootConfiguration {
 - `@Configuration`：允许在上下文中注册额外的 bean 或导入其他配置类
 - `@ComponentScan`：扫描被`@Component` (`@Service`,`@Controller`)注解的 bean，注解默认会扫描启动类所在的包下所有的类 ，可以自定义不扫描某些 bean。如下图所示，容器中将排除`TypeExcludeFilter`和`AutoConfigurationExcludeFilter`。
 
-![](https://oss.javaguide.cn/p3-juejin/bcc73490afbe4c6ba62acde6a94ffdfd~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/3cfbc70fb283b00d0ae696a2.png)
 
 `@EnableAutoConfiguration` 是实现自动装配的重要注解，我们以这个注解入手。
 
@@ -198,7 +198,7 @@ public String[] selectImports(AnnotationMetadata annotationMetadata) {
 
 下图对照了不同版本加载自动配置候选类的方式。后面的源码分析以 Spring Boot 2.1.x 为例。
 
-![Spring Boot 2.1.x 通过 spring.factories 加载候选自动配置类，2.7 兼容两种注册方式，3.x 使用 AutoConfiguration.imports。候选类还要经过排除和条件筛选](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/spring-boot-auto-assembly-principles/auto-configuration-candidates.svg)
+![Spring Boot 2.1.x 通过 spring.factories 加载候选自动配置类，2.7 兼容两种注册方式，3.x 使用 AutoConfiguration.imports。候选类还要经过排除和条件筛选](../../../../../../_assets/ced7dceb07c9b37e70f969cc.svg)
 
 现在我们结合`getAutoConfigurationEntry()`的源码来详细分析一下：
 
@@ -230,13 +230,13 @@ AutoConfigurationEntry getAutoConfigurationEntry(AutoConfigurationMetadata autoC
 
 判断自动装配开关是否打开。默认`spring.boot.enableautoconfiguration=true`，可在 `application.properties` 或 `application.yml` 中设置
 
-![](https://oss.javaguide.cn/p3-juejin/77aa6a3727ea4392870f5cccd09844ab~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/c803e61495c34c86c33ddc0c.png)
 
 **第 2 步**：
 
 用于获取`EnableAutoConfiguration`注解中的 `exclude` 和 `excludeName`。
 
-![](https://oss.javaguide.cn/p3-juejin/3d6ec93bbda1453aa08c52b49516c05a~tplv-k3u1fbpfcp-zoom-1.png)
+![](../../../../../../_assets/b0c3bc318184e08d42a8271b.webp)
 
 **第 3 步**
 
@@ -246,11 +246,11 @@ AutoConfigurationEntry getAutoConfigurationEntry(AutoConfigurationMetadata autoC
 spring-boot/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring.factories
 ```
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/58c51920efea4757aa1ec29c6d5f9e36~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/ac9cc799acda03d4d3797754.webp)
 
 从下图可以看到这个文件的配置内容都被我们读取到了。`XXXAutoConfiguration`的作用就是按需加载组件。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/94d6e1a060ac41db97043e1758789026~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/571718a44ce0b25ee14ca211.webp)
 
 不光是这个依赖下的 `META-INF/spring.factories` 会被读取，类路径中其他 jar 包的同名资源也会被 `SpringFactoriesLoader` 合并读取。需要注意，Starter 通常只是用于聚合依赖的 jar，自动配置代码和注册文件可以放在独立的 autoconfigure 模块中，也可以和 Starter 合并，并不是每个 Starter 都必须包含 `spring.factories`。
 
@@ -258,7 +258,7 @@ spring-boot/spring-boot-project/spring-boot-autoconfigure/src/main/resources/MET
 
 如果要为 Spring Boot 2.6 及更早版本编写自动配置，需要使用这种注册方式；面向 Spring Boot 3.x 的自动配置应改用 `AutoConfiguration.imports`。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/68fa66aeee474b0385f94d23bcfe1745~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/6b005bf590354b4342f59a7a.webp)
 
 **第 4 步**：
 
@@ -266,7 +266,7 @@ spring-boot/spring-boot-project/spring-boot-autoconfigure/src/main/resources/MET
 
 很明显，这是不现实的。我们 debug 到后面你会发现，`configurations` 的值变小了。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/267f8231ae2e48d982154140af6437b0~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/1863df6dc1d8bf9decf8a5bd.webp)
 
 因为，这一步有经历了一遍筛选，`@ConditionalOnXXX` 中的所有条件都满足，该类才会生效。
 
@@ -302,27 +302,27 @@ public class RabbitAutoConfiguration {
 
 第一步，创建`threadpool-spring-boot-starter`工程
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/1ff0ebe7844f40289eb60213af72c5a6~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/ad9811b8aa0c7411e3715590.png)
 
 第二步，引入 Spring Boot 相关依赖
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/5e14254276604f87b261e5a80a354cc0~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/31a463f31ed17f188fe2db89.png)
 
 第三步，创建`ThreadPoolAutoConfiguration`
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/1843f1d12c5649fba85fd7b4e4a59e39~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/e02d2a02f351225ea3ff5611.png)
 
 第四步，注册自动配置类。对于 Spring Boot 2.6 及更早版本，在`threadpool-spring-boot-starter`工程的 resources 包下创建`META-INF/spring.factories`文件；Spring Boot 2.7 及以上版本应使用 `META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports`，面向 Spring Boot 3.x 时自动配置类通常使用 `@AutoConfiguration` 标注。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/97b738321f1542ea8140484d6aaf0728~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/dff3219fd0f0f6ee5b89e0cd.png)
 
 最后新建工程引入`threadpool-spring-boot-starter`
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/edcdd8595a024aba85b6bb20d0e3fed4~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/5024f52a5f09b5444e338da6.png)
 
 测试通过！！！
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/9a265eea4de742a6bbdbbaa75f437307~tplv-k3u1fbpfcp-watermark.png)
+![](../../../../../../_assets/79f2d1bd3dda7686bb2d6e0a.webp)
 
 ## 总结
 

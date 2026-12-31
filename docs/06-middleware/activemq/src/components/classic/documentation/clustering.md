@@ -15,7 +15,7 @@ Queue consumer clusters
 
 ActiveMQ supports reliable high performance load balancing of messages on a queue across consumers. In enterprise integration, this scenario is known as the [competing consumers](http://www.eaipatterns.com/CompetingConsumers.html) pattern. The following figure illustrates the concept:
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/competing-consumers.png)
+![](../../../../../../_assets/98a28df0e92b364f94ec41ca.png)
 
 This solution receives the messages sent by the producers, enqueues them and distributes them between all the registered consumers. This has a number of benefits:
 

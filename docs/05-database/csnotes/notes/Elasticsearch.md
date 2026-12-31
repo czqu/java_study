@@ -87,7 +87,7 @@ ES 中的几个基本概念：
 
 以四件商品为例，标题分词后建成的倒排索引如下：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/es-inverted-index.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e27e5106a58a12249bc7e009.webp" width="760px"/> </div><br>
 
 倒排索引分为两部分：
 
@@ -251,7 +251,7 @@ ES 写入一个文档后，默认不能马上被搜到。这是因为 Lucene 的
 
 refresh 指的是把内存缓冲区中的文档写成一个新的段并打开，使它可以被搜索。ES 默认每 1 秒执行一次 refresh，所以写入后约 1 秒才能搜到，称为近实时（near real-time）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/es-write-path.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/3762ddfae3ff12df8bc422cb.webp" width="760px"/> </div><br>
 
 实测写入一件商品后立即搜索，结果为 0，等待 0.93 秒后能搜到；同时，按 ID 读取（GET goods/_doc/30）立即就能读到，因为按 ID 读取是实时的，不依赖 refresh（见[附录 A5](#a5-近实时搜索与-translog)）。
 
@@ -337,7 +337,7 @@ GET orders/_search?routing=1001
 
 每个主分片可以有若干个副本（replica），副本是主分片的完整拷贝，用于故障转移和分担读请求。同一个分片的主分片和副本不会放在同一个节点上，单节点集群中副本无法分配，集群状态为 yellow。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/es-cluster.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/b94532450dea3c413d963884.webp" width="760px"/> </div><br>
 
 集群中的节点按角色分工：
 

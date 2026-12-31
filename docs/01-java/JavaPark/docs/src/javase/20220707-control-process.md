@@ -61,7 +61,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/input.png)
+![](../../../../../_assets/16d41a92c63e55bda2485891.png)
 
 要实现从控制台输入并读取到我们的程序中时，需要借助 `Scanner` 类，它属于标准输入流，其步骤总结如下：
 
@@ -146,17 +146,17 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/output.png)
+![](../../../../../_assets/e8c0f7ff15520cbfcb01eb60.png)
 
 ## 顺序结构
 
-![顺序结构](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/sequence.png)
+![顺序结构](../../../../../_assets/76a05ad9fa19de7161b3ded1.png)
 
 顺序结构如上图所示，它可以说是最简单的，只需要按照解决问题的顺序写出对应的语句即可，其执行顺序是自上而下，依次执行的。就类似于我们求解一道数学题，你得根据题意一步一步来，直至解出最后的答案。
 
 ## 分支结构
 
-![分支结构](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/condition.png)
+![分支结构](../../../../../_assets/5d9bdb2fa0b96bb7ed075306.png)
 上图是分支结构，顺序结构虽然能够处理计算、输出等问题，当遇到需要判断选择时，顺序结构已经不能很好的解决了，此时就需要使用分支结构。
 Java 中，分支结构相关的语句主要涉及到 `if` 和 `switch` 相关，下面就分别来看一下。
 
@@ -174,7 +174,7 @@ if(条件表达式){
 
 其执行逻辑如下图所示，如果条件表达式的值为 `true`，则执行 `if` 语句块中的执行语句，否则就执行 `if` 语句块后边的代码；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/if.png)
+![](../../../../../_assets/231709b0098dabca28b8dbf2.png)
 
 2.  **多次判断**
 
@@ -192,7 +192,7 @@ if(条件表达式 1){
 
 其执行逻辑如下图所示，如果条件表达式 1 为 `true`，则执行执行语句 1，否则接着判断条件表达式 2，若为 `true`，则执行执行语句 2，以此类推，直到完成最后一个条件表达式的判断。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/mul-if.png)
+![](../../../../../_assets/cacc02ae54471a476502fc0b.png)
 
 ```java
 import java.util.Scanner;
@@ -229,7 +229,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/if-res.png)
+![](../../../../../_assets/4644749d1a38d88b392c6506.png)
 
 ### switch
 
@@ -339,7 +339,7 @@ public class Main {
 
 ## 循环结构
 
-![循环结构](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/loop.png)
+![循环结构](../../../../../_assets/a34e758ee4fd9129df168ce7.png)
 上图为循环结构示意，让程序中遇到需要反复执行某一个功能时，我们发现顺序结构以及分支结构实现起来都太过于繁琐，于是又提出了循环结构的相关概念。
 通过循环结构，我们就可以通过判断循环语句，然后判断是否进入循环体。Java 中，循环结构主要涉及的语句有 `while`、`for`、`continue`、`break` 等。
 
@@ -394,7 +394,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/sum.png)
+![](../../../../../_assets/37a5e03fd19520090579c819.png)
 
 从上面的实例，利用 `while` 循环，我们就能轻易达成循环的效果。其语法格式如下：
 
@@ -438,7 +438,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/while.png)
+![](../../../../../_assets/0dbb2b9d3c1c01fbdae45f51.png)
 
 ```java
 /**
@@ -462,7 +462,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/dowhile.png)
+![](../../../../../_assets/a10f0c622018660de9b0b6b0.png)
 
 观察以上两个实例，在 `while` 程序中，我们定义 `num = 10`，然后假设 `num <= 9` 时就进入循环体，而 $10 > 9$，所以不进入循环体，直接打印 `sum` 的值为 `0`。而在 `do…while` 程序中，我们同样定义 `num = 10`，然后假设 `num < 10` 时继续循环，很明显不满足该情况，理应跳出循环，打印出 `sum` 的值为 `10`，说明此时还是进行了一次循环。
 
@@ -495,7 +495,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/for.png)
+![](../../../../../_assets/03683715e45cd68723f43322.png)
 
 `for` 循环的语法形式如下：
 
@@ -543,7 +543,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/for-each.png)
+![](../../../../../_assets/915f110b2603739e41bd1422.png)
 
 其中，声明语句一般是声明一个同数组数据类型相同的局部变量，而表达式则是要访问的数组名或者返回值是数组的方法。
 
@@ -583,7 +583,7 @@ public class Main {
 
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/break.png)
+![](../../../../../_assets/bad536edbb95d4fb45ed38dc.png)
 
 观察结果可知，当 `i == 5` 时，我们执行了 `break` 语句，此时就直接跳出了 `for` 循环，而不再进行下一次的循环。
 
@@ -614,7 +614,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220707-control-process/continue.png)
+![](../../../../../_assets/5aca00091a23cfc8c4e5ca38.png)
 
 观察上述结果可知，当 `i == 5` 时，我们执行了 `continue` 语句，此时便跳出了当次循环，不再进行后边的打印语句，然后继续下一次的循环，所以最终打印的结果没有 5.
 

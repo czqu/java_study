@@ -14,23 +14,23 @@ Filebeat是一款轻量级日志采集器，可用于转发和汇总日志与文
 
 - 我们先下载Filebeat的安装包，下载地址：https://www.elastic.co/cn/downloads/past-releases/filebeat-7-6-2
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_01.png)
+![](../../../../_assets/3ade41e3aedb834f424eaf27.png)
 
 - 下载完成后解压到指定目录，注意图中所示的三个地方；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_02.png)
+![](../../../../_assets/844f3e497a948587662fff2c.png)
 
 - Kibana中早就提供好了Filebeat收集各种日志的教程，我们先进入首页，访问地址：http://localhost:5601/app/kibana#/home
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_03.png)
+![](../../../../_assets/78f0cd87de00ec9926f235b1.png)
 
 - 点击`Add log data`按钮，可以发现支持的中间件还是很丰富的，涵盖了常用的；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_04.png)
+![](../../../../_assets/918891a2e16a20ac3b61235b.png)
 
 - 点开Nginx的日志收集教程看下，是不是很详细；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_05.png)
+![](../../../../_assets/eb86b1a0ee204f1d04134a03.png)
 
 - 接下来我们就要开始配置Filebeat了，配置好Elasticsearch和Kibana的连接地址，修改Filebeat的安装目录下的配置文件`filebeat.yml`即可，修改内容如下。
 
@@ -53,7 +53,7 @@ filebeat modules enable nginx
 
 - 开启完成后，进入`modules.d`目录下，你会发现`nginx.yml`的`disable`后缀没有了，说明已经被开启；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_06.png)
+![](../../../../_assets/8055b1fffd2e825b20325587.png)
 
 - 接下来修改`nginx.yml`文件，配置好Nginx的`access`和`error`日志路径；
 
@@ -77,7 +77,7 @@ filebeat modules enable nginx
 filebeat setup
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_07.png)
+![](../../../../_assets/e76523a20bc76a12afe9aa6e.png)
 
 - 通过如下命令启动Filebeat服务；
 
@@ -87,15 +87,15 @@ filebeat -e
 
 - 我们可以通过之前使用的Kibana中的Nginx教程页面，检查下数据是否成功被收集了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_08.png)
+![](../../../../_assets/0deaf3f5db064c7c7db80c80.png)
 
 - 点击`Nginx logs dashboard`按钮可以查看收集到的Nginx日志，先看看概览日志；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_09.png)
+![](../../../../_assets/7350670ca1bf6d69c0036b48.webp)
 
 - 再看看详细日志，从此不用再去服务器上捞Nginx日志了！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_10.png)
+![](../../../../_assets/8c9d03005ca6bebf1f49bf16.png)
 
 ## 收集Elasticsearch日志
 
@@ -136,7 +136,7 @@ filebeat -e
 
 - 在`Discover`页面中查看Elasticsearch日志。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_11.png)
+![](../../../../_assets/be4ccbbc82a3bf878b41a389.png)
 
 ## 收集MySQL日志
 
@@ -173,11 +173,11 @@ filebeat -e
 
 - 点击`MySQL logs dashboard`按钮可以查看收集到的MySQL日志；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_12.png)
+![](../../../../_assets/49625e321249921cd61f61e4.png)
 
 - 查看MySQL收集到的日志详情。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/filebeat_start_13.png)
+![](../../../../_assets/0c3394731e2b20c798ce7ca5.png)
 
 ## 总结
 

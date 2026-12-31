@@ -224,7 +224,7 @@ Poor Travis. His days are numbered
 
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/servant/etc/servant-pattern.png "Servant")
+![alt text](../../../../../_assets/f057168e7b720f49befa998d.png "Servant")
 
 ## Aplicabilidad
 Utiliza el patrón Servant cuando

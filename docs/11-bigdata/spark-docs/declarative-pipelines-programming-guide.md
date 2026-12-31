@@ -32,7 +32,7 @@ SDP is designed for both batch and streaming data processing, supporting common 
 
 The key advantage of SDP is its declarative approach - you define what tables should exist and what their contents should be, and SDP handles the orchestration, compute management, and error handling automatically.
 
-![Dataflow Graph](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/declarative-pipelines-dataflow-graph.png)
+![Dataflow Graph](../../_assets/18121aa9d2632489a304901d.webp)
 
 ### Quick install
 

@@ -163,9 +163,9 @@ void train_Uniform(..., const float* x, std::vector<float>& trained) {
 
 以下柱状图基于示例 benchmark 数据绘制：
 
-![SQ 构建耗时 vs 行数（128D）](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/quantization-survey/sq-build-time-vs-rows.png)
+![SQ 构建耗时 vs 行数（128D）](../../../../../../_assets/01de52db6bb6aa31282ef0be.webp)
 
-![SQ 内存占用 vs 行数（128D）](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/quantization-survey/sq-memory-usage-vs-rows.png)
+![SQ 内存占用 vs 行数（128D）](../../../../../../_assets/66ca15c31fc04960b8af7d81.webp)
 
 ## 乘积量化（PQ）
 
@@ -222,11 +222,11 @@ void ProductQuantizer::train(size_t n, const float* x) {
 
 以下柱状图基于示例 benchmark 数据绘制：
 
-![PQ 磁盘索引大小 vs 行数（128D/256D）](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/quantization-survey/pq-index-size-on-disk-vs-rows.png)
+![PQ 磁盘索引大小 vs 行数（128D/256D）](../../../../../../_assets/8c741a6e279c14eeeefce145.webp)
 
-![PQ 构建耗时 vs 行数（128D/256D）](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/quantization-survey/pq-build-time-vs-rows.png)
+![PQ 构建耗时 vs 行数（128D/256D）](../../../../../../_assets/d70b16f4cde1df6d338608a2.webp)
 
-![PQ 查询耗时 vs 行数（128D/256D）](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/quantization-survey/pq-search-time-vs-rows.png)
+![PQ 查询耗时 vs 行数（128D/256D）](../../../../../../_assets/9c43526663207c4dd083460b.webp)
 
 ## Doris 选型建议
 

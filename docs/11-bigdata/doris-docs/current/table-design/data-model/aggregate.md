@@ -68,7 +68,7 @@ DISTRIBUTED BY HASH(user_id) BUCKETS 10;
 
 聚合表中的数据基于 Key 列进行聚合，写入完成后即完成聚合操作。
 
-![aggrate-key-model-insert](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/table-desigin/aggrate-key-model-insert.png)
+![aggrate-key-model-insert](../../../../../_assets/15a9c3e88e24efba16333e02.webp)
 
 如下示例：表中原有 4 行数据，再插入 2 行数据后，基于 Key 列进行 Value 列的聚合。
 
@@ -140,7 +140,7 @@ INSERT INTO aggstate VALUES (2, 4, group_concat_state('d'));
 
 此时表内计算方式如下图所示：
 
-![state-func-group-concat-state-result-1](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/table-desigin/state-func-group-concat-state-result-1.png)
+![state-func-group-concat-state-result-1](../../../../../_assets/3eb1261257dc821fcc8dc5e4.webp)
 
 ### 查询：使用 merge 返回最终结果
 
@@ -166,7 +166,7 @@ SELECT 3, sum(v1), group_concat_union(v2) FROM aggstate;
 
 此时表内计算方式如下图所示：
 
-![state-func-group-concat-state-result-2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/table-desigin/state-func-group-concat-state-result-2.png)
+![state-func-group-concat-state-result-2](../../../../../_assets/24a94536af57f5d5c504103d.webp)
 
 由于 group_concat 对顺序有要求，结果是不稳定的，结果可能为：
 

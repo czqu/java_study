@@ -48,19 +48,19 @@ java -jar zipkin-server-2.12.9-exec.jar
 
 - Zipkin页面访问地址：http://localhost:9411
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_sleuth_01.png)
+![](../../../../_assets/625f37c361617fd701b738ed.webp)
 
 - 启动eureka-sever，ribbon-service，user-service：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_sleuth_02.png)
+![](../../../../_assets/baf7b77cbea6351b8d2afc55.webp)
 
 - 多次调用（Sleuth为抽样收集）ribbon-service的接口[http://localhost:8301/user/1](http://localhost:8301/user/1) ，调用完后查看Zipkin首页发现已经有请求链路跟踪信息了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_sleuth_03.png)
+![](../../../../_assets/a71d1cf1fb89edc45aa70767.webp)
 
 - 点击查看详情可以直观地看到请求调用链路和通过每个服务的耗时：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_sleuth_04.png)
+![](../../../../_assets/d13e3d99d904a6a1b3f47549.webp)
 
 
 ## 使用Elasticsearch存储跟踪信息
@@ -71,11 +71,11 @@ java -jar zipkin-server-2.12.9-exec.jar
 
 - 下载Elasticsearch6.2.2的zip包，并解压到指定目录，下载地址：[https://www.elastic.co/cn/downloads/past-releases/elasticsearch-6-2-2](https://www.elastic.co/cn/downloads/past-releases/elasticsearch-6-2-2)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_25.png)
+![](../../../../_assets/48daf958598ca28109efb6ed.webp)
 
 - 运行bin目录下的elasticsearch.bat启动Elasticsearch
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_27.png)
+![](../../../../_assets/ba3cb8e0a15dbd970b2c7d3a.webp)
 
 
 ### 修改启动参数将信息存储到Elasticsearch
@@ -91,7 +91,7 @@ java -jar zipkin-server-2.12.9-exec.jar --STORAGE_TYPE=elasticsearch --ES_HOSTS=
 
 - 如果安装了Elasticsearch的可视化工具Kibana的话，可以看到里面已经存储了跟踪信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_sleuth_05.png)
+![](../../../../_assets/9929ce6abeb6d6b5753cb6f6.webp)
 
 ### 更多启动参数参考
 

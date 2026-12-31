@@ -11,7 +11,7 @@ tags:
   - API
 ---
 
-![](https://assets.bytebytego.com/diagrams/0371-top-9-http-request-methods.png)
+![](../../../../_assets/49f5c77a3192024025d60f34.webp)
 
 GET, POST, PUT... Common HTTP “verbs” in one figure.
 

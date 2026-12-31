@@ -8,7 +8,7 @@
 
 *   在Java类库中，IO部分的内容是很庞大的，因为它涉及的领域很广泛：标准输入输出，文件的操作，**网络上的数据传输流**，字符串流，对象流等等等。
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2b746125c6~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    ![在这里插入图片描述](../../../../../_assets/95c2be6eeafbbb4233ebfce7.webp)
 *   比如程序从服务器上下载图片，就是通过流的方式从网络上以流的方式到程序中，在到硬盘中
 
 #### 在了解不同的IO之前先了解：同步与异步，阻塞与非阻塞的区别
@@ -40,7 +40,7 @@
 
 *   Netty 是一个基于NIO的客户、服务器端编程框架，使用Netty 可以确保你快速和简单的开发出一个网络应用，例如实现了某种协议的客户，服务端应用。Netty相当简化和流线化了网络应用的编程开发过程，例如，TCP和UDP的socket服务开发。
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2b74fff5c8~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)Netty是由NIO演进而来，使用过NIO编程的用户就知道NIO编程非常繁重，Netty是能够能跟好的使用NIO
+    ![在这里插入图片描述](../../../../../_assets/5b9136bb5229fe3e0eee281e.webp)Netty是由NIO演进而来，使用过NIO编程的用户就知道NIO编程非常繁重，Netty是能够能跟好的使用NIO
 
 #### BIO和NIO、AIO的区别
 
@@ -51,7 +51,7 @@
 
 #### IO流的分类
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2b771fca9c~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**按照读写的单位大小来分：**
+![在这里插入图片描述](../../../../../_assets/9f03d635556adc235f9d820d.webp)**按照读写的单位大小来分：**
 
 *   `字符流`：以字符为单位，每次次读入或读出是16位数据。其只能读取字符类型数据。 (Java代码接收数据为一般为`char数组，也可以是别的`)
 *   字节流：以字节为单位，每次次读入或读出是8位数据。可以读任何类型数据，图片、文件、音乐视频等。 (Java代码接收数据只能为`byte数组`)
@@ -72,7 +72,7 @@
 
 *   我们的应用程序是不能直接访问硬盘的，我们程序没有权限直接访问，但是操作系统（Windows、Linux......）会给我们一部分权限较高的内存空间，他叫内核空间，和我们的实际硬盘空间是有区别的
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2b7790530d~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/d6c820fe0d2233ff1c86411b.webp)
 #### 五种IO模型
 
 *   **注意：我这里的用户空间就是应用程序空间**
@@ -83,26 +83,26 @@
 
 *   在内核将数据准备好之前，系统调用会一直等待所有的套接字，默认的是阻塞方式。
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2b82fb2f64~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    ![在这里插入图片描述](../../../../../_assets/1dbe593b9f4418cc6f599ce5.webp)
 
 ##### 2.非阻塞NIO（noblocking I/O）
 
 *   B也在河边钓鱼，但是B不想将自己的所有时间都花费在钓鱼上，在等鱼上钩这个时间段中，B也在做其他的事情（一会看看书，一会读读报纸，一会又去看其他人的钓鱼等），但B在做这些事情的时候，每隔一个固定的时间检查鱼是否上钩。一旦检查到有鱼上钩，就停下手中的事情，把鱼钓上来。 **B在检查鱼竿是否有鱼，是一个轮询的过程。**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2b830f1cd3~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/f1f54e51890d18809d3eafa0.webp)
 ##### 3.异步AIO（asynchronous I/O）
 
-*   C也想钓鱼，但C有事情，于是他雇来了D、E、F，让他们帮他等待鱼上钩，一旦有鱼上钩，就打电话给C，C就会将鱼钓上去。![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2ba0e18c2d~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)当应用程序请求数据时，内核一方面去取数据报内容返回，另一方面将程序控制权还给应用进程，应用进程继续处理其他事情，是一种非阻塞的状态。
+*   C也想钓鱼，但C有事情，于是他雇来了D、E、F，让他们帮他等待鱼上钩，一旦有鱼上钩，就打电话给C，C就会将鱼钓上去。![在这里插入图片描述](../../../../../_assets/7c3b18ca461cab074c01ac82.webp)当应用程序请求数据时，内核一方面去取数据报内容返回，另一方面将程序控制权还给应用进程，应用进程继续处理其他事情，是一种非阻塞的状态。
 
 ##### 4.信号驱动IO（signal blocking I/O）
 
-*   G也在河边钓鱼，但与A、B、C不同的是，G比较聪明，他给鱼竿上挂一个铃铛，当有鱼上钩的时候，这个铃铛就会被碰响，G就会将鱼钓上来。![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2ba21e5d95~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)信号驱动IO模型，应用进程告诉内核：当数据报准备好的时候，给我发送一个信号，对SIGIO信号进行捕捉，并且调用我的信号处理函数来获取数据报。
+*   G也在河边钓鱼，但与A、B、C不同的是，G比较聪明，他给鱼竿上挂一个铃铛，当有鱼上钩的时候，这个铃铛就会被碰响，G就会将鱼钓上来。![在这里插入图片描述](../../../../../_assets/ab53e7b8f40ca8564c4c7ac6.webp)信号驱动IO模型，应用进程告诉内核：当数据报准备好的时候，给我发送一个信号，对SIGIO信号进行捕捉，并且调用我的信号处理函数来获取数据报。
 
 ##### 5.IO多路转接（I/O multiplexing）
 
 *   H同样也在河边钓鱼，但是H生活水平比较好，H拿了很多的鱼竿，一次性有很多鱼竿在等，H不断的查看每个鱼竿是否有鱼上钩。增加了效率，减少了等待的时间。
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2ba9450627~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)IO多路转接是多了一个select函数，select函数有一个参数是文件描述符集合，对这些文件描述符进行循环监听，当某个文件描述符就绪时，就对这个文件描述符进行处理。
+    ![在这里插入图片描述](../../../../../_assets/60e695dcb20a34055962b31f.webp)IO多路转接是多了一个select函数，select函数有一个参数是文件描述符集合，对这些文件描述符进行循环监听，当某个文件描述符就绪时，就对这个文件描述符进行处理。
 *   IO多路转接是属于阻塞IO，但可以对多个文件描述符进行阻塞监听，所以效率较阻塞IO的高。
 
 #### 什么是比特(Bit),什么是字节(Byte),什么是字符(Char),它们长度是多少,各有什么区别
@@ -152,14 +152,14 @@
 
 *   这个很基础，你看看你电脑文件的属性就好了，CPU规定了计算机存储文件都是按字节算的
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bae24bd8b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/5d83e51d8c194ed5581e2af5.webp)
 #### IO的常用类和方法，以及如何使用
 
 [注意，如果懂IO的普通文件读写操作可以直接点击此处跳过，直接看网络操作IO编程，那个才是重点，点击即会跳转](#Mark "#Mark")
 
 前面讲了那么多废话，现在我们开始进入主题，后面很长，从开始的文件操作到后面的**网络IO操作**都会有例子：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bb4bd288c~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)[注意，如果懂IO的普通文件读写操作可以直接点击此处跳过，直接看网络操作IO编程，那个才是重点，点击即会跳转](#Mark "#Mark")
+![在这里插入图片描述](../../../../../_assets/7d16e574dd68b9d4990c4e8d.webp)[注意，如果懂IO的普通文件读写操作可以直接点击此处跳过，直接看网络操作IO编程，那个才是重点，点击即会跳转](#Mark "#Mark")
 #### IO基本操作讲解
 
 *   `这里的基本操作就是普通的读取操作，如果想要跟深入的了解不同的IO开发场景必须先了解IO的基本操作`
@@ -203,7 +203,7 @@ public class TestFileReader {
 }
 ```
 
-*   **运行结果：**![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bc8b392a2~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)·![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bd287ea0e~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   **运行结果：**![在这里插入图片描述](../../../../../_assets/e02c7b9b48acc630a130e084.webp)·![在这里插入图片描述](../../../../../_assets/5b3a9fcb7125bcad7b18980c.webp)
 
 ###### 1.2 按字符流的·处理流方式读取
 
@@ -242,7 +242,7 @@ public class TestBufferedReader {
 }
 ```
 
-*   测试效果一样![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bd9df6795~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   测试效果一样![在这里插入图片描述](../../../../../_assets/e02c7b9b48acc630a130e084.webp)
 
 ##### 2 按`字符`流写出文件
 
@@ -275,7 +275,7 @@ public class TestFileWriter {
 }
 ```
 
-*   **运行效果**：![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bd9e9cea7~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   **运行效果**：![在这里插入图片描述](../../../../../_assets/eaca215a5ee0382ee2d50c22.webp)
 
 ###### 2.2 按字符流的·处理流方式写出
 
@@ -302,7 +302,7 @@ public class TestBufferedWriter {
 }
 ```
 
-*   **运行效果**：![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bf6b9c467~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   **运行效果**：![在这里插入图片描述](../../../../../_assets/e9977ae0daa5f3d2c69a23f1.webp)
 
 ##### 3 按`字节`流写入写出文件
 
@@ -346,7 +346,7 @@ public class TestFileOutputStream {
 }
 ```
 
-*   **运行之前：**![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bea43363c~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**运行之后：**![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2bf120ce55~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   **运行之前：**![在这里插入图片描述](../../../../../_assets/68959c0d727b7258d7f155a9.webp)**运行之后：**![在这里插入图片描述](../../../../../_assets/47fe7638545ecbf597fed1e6.webp)
 
 ###### 3.2 按字节流的·处理流写入写出文件
 
@@ -381,7 +381,7 @@ public class TestBufferedOutputStream {
 }
 ```
 
-*   **运行之前：**![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2c07f6fd17~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**运行之后：**![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2c0e8bc804~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   **运行之前：**![在这里插入图片描述](../../../../../_assets/47fe7638545ecbf597fed1e6.webp)**运行之后：**![在这里插入图片描述](../../../../../_assets/6290531a45a60421a2f0f4a5.webp)
 
 #### 网络操作IO讲解
 
@@ -397,19 +397,19 @@ public class TestBufferedOutputStream {
 
 *   **例子：** 阻塞IO（blocking I/O） A拿着一支鱼竿在河边钓鱼，并且一直在鱼竿前等，在等的时候不做其他的事情，十分专心。只有鱼上钩的时，才结束掉等的动作，把鱼钓上来。
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2c26ae3362~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    ![在这里插入图片描述](../../../../../_assets/483dbc136e15960f9c5bab31.webp)
 *   看起来没问题，但是我很多请求一起发送请求资源怎么办：
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2c5ec173ed~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**那不是要等待第一个人资源完成后后面的人才可以继续？** 因为BIO是阻塞的所以读取写出操作都是非常浪费资源的
+    ![在这里插入图片描述](../../../../../_assets/b6a77d0d2032c6309a0fb141.webp)**那不是要等待第一个人资源完成后后面的人才可以继续？** 因为BIO是阻塞的所以读取写出操作都是非常浪费资源的
 
 **BIO代码示例：**（`后面有代码，往后移动一点点，认真看，代码学习量很足`）
 
-*   我这有三个类，我模拟启动服务端，然后启动客户端，模拟客户端操作未完成的时候启动第二个客户端![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2c715ef960~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   我这有三个类，我模拟启动服务端，然后启动客户端，模拟客户端操作未完成的时候启动第二个客户端![在这里插入图片描述](../../../../../_assets/12f3666da3aeea0a40a87580.webp)
 
-1.  启动服务端（`后面有代码，我这是教运行顺序`）![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2c77b5d822~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
-2.  启动第一个客户端，发现服务器显示连接成功 `先不要在控制台 输入 ，模拟堵塞。（我的代码输入了就代表请求完成了）`![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2ce080820b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)·![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d10781adf~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
-3.  启动第二个客户端，`发现服务端没效果`，而客户端连接成功（在堵塞当中） `我这启动了俩个Client，注意看，(这俩个代码是一样的)`![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d22d2cf71~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)·![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d4362ca3f~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
-4.  第一个客户控制台输入，输入完后就会关闭第一个客户端， 在看服务端发现第二个客户端连接上来了![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d395b9f07~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)·![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d66ef456c~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+1.  启动服务端（`后面有代码，我这是教运行顺序`）![在这里插入图片描述](../../../../../_assets/826859ebf64dcb3735d2ff2e.webp)
+2.  启动第一个客户端，发现服务器显示连接成功 `先不要在控制台 输入 ，模拟堵塞。（我的代码输入了就代表请求完成了）`![在这里插入图片描述](../../../../../_assets/0cef526d8df8e01eb56e259d.webp)·![在这里插入图片描述](../../../../../_assets/de3607499ecdc8ba5c026d24.webp)
+3.  启动第二个客户端，`发现服务端没效果`，而客户端连接成功（在堵塞当中） `我这启动了俩个Client，注意看，(这俩个代码是一样的)`![在这里插入图片描述](../../../../../_assets/0f3bc7cbbe9ed04bf88e0962.webp)·![在这里插入图片描述](../../../../../_assets/9380d54e0ad8ec80f2296d0d.webp)
+4.  第一个客户控制台输入，输入完后就会关闭第一个客户端， 在看服务端发现第二个客户端连接上来了![在这里插入图片描述](../../../../../_assets/e119d23f63ba837e21679710.webp)·![在这里插入图片描述](../../../../../_assets/da9747f03d854f2643839b41.webp)
 
 **BIO通信代码：**
 
@@ -529,13 +529,13 @@ public class Client02 {
 **这时有人就会说，我多线程不就解决了吗?**
 
 *   使用多线程是可以解决堵塞等待时间很长的问题，因为他可以充分发挥CPU
-*   然而系统资源是有限的，不能过多的新建线程，线程过多带来线程上下文的切换，从来带来更大的性能损耗![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2dd68f7c10~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   然而系统资源是有限的，不能过多的新建线程，线程过多带来线程上下文的切换，从来带来更大的性能损耗![在这里插入图片描述](../../../../../_assets/1e775c5e2eaa943d52bb97c9.webp)
 
 **万一请求越来越多，线程越来越多那我CPU不就炸了？**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d696381b8~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**多线程BIO代码示例：**
+![在这里插入图片描述](../../../../../_assets/065c689506fef5dbaaee35ea.webp)**多线程BIO代码示例：**
 
-*   四个客户端，这次我多复制了俩个一样客户端类![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d7a9bf162~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)`先启动服务端，在启动所有客户端，测试`，发现连接成功（`后面有代码`）![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d94da3441~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)在所有客户端输入消息（`Client01、Client02这些是我在客户端输入的消息`）：发现没有问题![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2d94251e4b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   四个客户端，这次我多复制了俩个一样客户端类![在这里插入图片描述](../../../../../_assets/92e3aad3a6b7d017ae220cb9.webp)`先启动服务端，在启动所有客户端，测试`，发现连接成功（`后面有代码`）![在这里插入图片描述](../../../../../_assets/1f0cf55a261b59dffb3db281.webp)在所有客户端输入消息（`Client01、Client02这些是我在客户端输入的消息`）：发现没有问题![在这里插入图片描述](../../../../../_assets/f5f075b883e6f24e44ea4811.webp)
 
 **多线程BIO通信代码：**
 
@@ -594,7 +594,7 @@ public class BIOThreadService {
 
 **这时有人就会说，我TM用线程池?**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2dab69e263~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/9986e9b9a87c080892e66d1c.webp)
 
 *   线程池固然可以解决这个问题，万一需求量还不够还要扩大线程池。当是这是我们自己靠着自己的思想完成的IO操作，Socket 上来了就去创建线程去抢夺CPU资源，MD，线程都TM做IO去了，CPU也不舒服呀
 
@@ -602,7 +602,7 @@ public class BIOThreadService {
 
 **线程池BIO代码示例：**
 
-*   四个客户端![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2da7389a42~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)`先启动服务端，在启动所有客户端，测试`，（`后面有代码`）![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2dc163e25a~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)在所有客户端输入消息（`Client01、Client02这些是我在客户端输入的消息`）：发现没有问题![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2dc2080d3a~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   四个客户端![在这里插入图片描述](../../../../../_assets/f42153718528f1bf2ccd16a6.webp)`先启动服务端，在启动所有客户端，测试`，（`后面有代码`）![在这里插入图片描述](../../../../../_assets/8ebc784dd4560fa47ee0267f.webp)在所有客户端输入消息（`Client01、Client02这些是我在客户端输入的消息`）：发现没有问题![在这里插入图片描述](../../../../../_assets/1381788985386bd7273ee25b.webp)
 
 **线程池BIO通信代码：**
 
@@ -662,7 +662,7 @@ public class BIOThreadPoolService {
 
 *   NIO是JDK1.4提供的操作，他的流还是流，没有改变，服务器实现的还是一个连接一个线程，当是：`客户端发送的连接请求都会注册到多路复用器上`，多路复用器轮询到连接有I/O请求时才启动一个线程进行处理。NIO方式适用于连接数目多且连接比较短（轻操作）的架构，比如聊天服务器，并发局限于应用中，编程比较复杂，JDK1.4之后开始支持。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2dc3e76709~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)`看不懂介绍可以认真看看代码实例，其实不难`
+![在这里插入图片描述](../../../../../_assets/9b15fbc6bfb09e18f4e539d3.webp)`看不懂介绍可以认真看看代码实例，其实不难`
 ###### 什么是通道（Channel）
 
 *   Channel是一个对象，可以通过它读取和写入数据。 通常我们都是将数据写入包含一个或者多个字节的缓冲区，然后再将缓存区的数据写入到通道中，将数据从通道读入缓冲区，再从缓冲区获取数据。
@@ -686,8 +686,8 @@ public class BIOThreadPoolService {
 
 ###### 代码实例：
 
-*   目录结构![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2dd02ee59c~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
-*   运行示例，先运行服务端，在运行所有客户端控制台输入消息就好了。：`我这客户端和服务端代码有些修该变，后面有代码`![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2de8321be5~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   目录结构![在这里插入图片描述](../../../../../_assets/265970c57042293c36b5c469.webp)
+*   运行示例，先运行服务端，在运行所有客户端控制台输入消息就好了。：`我这客户端和服务端代码有些修该变，后面有代码`![在这里插入图片描述](../../../../../_assets/617e0a018b281d845dbc076f.webp)
 *   `服务端示例，先运行，想要搞定NIO请认真看代码示例，真的很清楚`
 
 ```java
@@ -779,7 +779,7 @@ public class NIOServer {
 }
 ```
 
-*   客户端示例：（`我这用的不是之前的了，有修改`）运行起来客户端控制台输入消息就好了。 `要模拟测试，请复制粘贴改一下，修改客户端的类名就行了，四个客户端代码一样的`,![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2dee3a5661~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   客户端示例：（`我这用的不是之前的了，有修改`）运行起来客户端控制台输入消息就好了。 `要模拟测试，请复制粘贴改一下，修改客户端的类名就行了，四个客户端代码一样的`,![在这里插入图片描述](../../../../../_assets/7fe21b63e4ec46376c778c8e.webp)
 
 ```java
 package com.test.io;
@@ -815,12 +815,12 @@ public class Client01 {
 
 *   Netty 是一个基于NIO的客户、服务器端编程框架，使用Netty 可以确保你快速和简单的开发出一个网络应用，例如实现了某种协议的客户，服务端应用。Netty相当简化和流线化了网络应用的编程开发过程，例如，TCP和UDP的Socket服务开发。
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2e0284e9ca~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)Netty是由NIO演进而来，使用过NIO编程的用户就知道NIO编程非常繁重，Netty是能够能跟好的使用NIO
+    ![在这里插入图片描述](../../../../../_assets/5b9136bb5229fe3e0eee281e.webp)Netty是由NIO演进而来，使用过NIO编程的用户就知道NIO编程非常繁重，Netty是能够能跟好的使用NIO
 *   Netty的原里就是NIO，他是基于NIO的一个完美的封装，并且优化了NIO，使用他非常方便，简单快捷
 
 *   我直接上代码：
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2e0e2ef4ca~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    ![在这里插入图片描述](../../../../../_assets/947f133a611770dd6922707d.webp)
 *   1、先添加依赖：
 
  <code class="copyable" lang="xml"><dependency>
@@ -941,7 +941,7 @@ public class Client01 {
 }
 ```
 
-*   运行测试，还是之前那样，启动服务端，在启动所有客户端控制台输入就好了：![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172a2e4e740749~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   运行测试，还是之前那样，启动服务端，在启动所有客户端控制台输入就好了：![在这里插入图片描述](../../../../../_assets/071089402ea6eeee27f2fb85.webp)
 
 作者：小杰要吃蛋
 链接：https://juejin.cn/post/6844904125700784136

@@ -55,7 +55,7 @@
 
 接下来我们就可以在本地启动应用了，启动应用时需要加上拿到的启动参数。当应用开始运行后，我们刷新一下控制台页面，就可以在控制台上看到我们的应用了：
 
-![app-overview-ahas-sentinel](https://user-images.githubusercontent.com/9434884/90383206-674b2580-e0b2-11ea-83ca-d3e4934a8c6d.png)
+![app-overview-ahas-sentinel](../../../_assets/b888bfc06cc31858667eed30.webp)
 
 若没有在控制台上找到应用，请排查：
 
@@ -78,7 +78,7 @@
 
 应用概览页面展示了应用的限流指标详情、QPS 热力图、集群的平均 CPU 和负载，以及 TOP 形式的请求、流控、响应时间、异常等信息。
 
-![AHAS Sentinel Dashboard](https://user-images.githubusercontent.com/9434884/143542137-9e6b4a5a-1fed-45f1-b415-790f6973cc58.png)
+![AHAS Sentinel Dashboard](../../../_assets/96d1b432a3da7c3bb6e42758.webp)
 
 详情可以参考 [应用概览文档](https://help.aliyun.com/document_detail/97578.html?spm=sentinel-github.wiki.0.0.0)。
 
@@ -86,7 +86,7 @@
 
 **监控详情页面** 展现当前应用中的所有资源的实时监控数据，同时针对机器和资源维度查看历史数据。
 
-![image](https://user-images.githubusercontent.com/9434884/143542293-540d3211-01c6-4a4f-a0b1-16b1568c0a8f.png)
+![image](../../../_assets/02b727babe401452420b68e9.webp)
 
 操作指南可以参考 [监控详情文档](https://help.aliyun.com/document_detail/132043.html?spm=sentinel-github.wiki.0.0.0)。
 
@@ -101,24 +101,24 @@
 
 > 注： 只有当应用中的资源有访问量时，才会显示在请求链路页面。
 
-![image](https://user-images.githubusercontent.com/9434884/105811243-4aaf0400-5fe7-11eb-8327-e39886ecc0f9.png)
+![image](../../../_assets/e5b1de821fcbccb4ab878cdb.webp)
 
 ### 4.3 机器列表
 
 **机器列表页面**会展示您的某个应用接入 MSE Sentinel 控制台的所有实例。当一段时间没有向 MSE Sentinel 控制台发送心跳时，此实例会自动被标记为失联状态。
 
-![image](https://user-images.githubusercontent.com/9434884/70971365-c39d1600-20db-11ea-9ddc-ec19ae9be40e.png)
+![image](../../../_assets/f3080954d7f65285b3e7f0d3.webp)
 
 ### 4.4 规则管理
 
-![image](https://user-images.githubusercontent.com/9434884/143542413-c6fcaa27-5929-4232-bb0c-1ccf44791dd4.png)
+![image](../../../_assets/4a902547b07b01465d0c80e0.webp)
 
 AHAS 控制台同时提供完善的动态规则管理以及推送的功能。您无需再配置动态规则源，只需引入 `ahas-sentinel-client` 依赖即可自动接入云上的配置中心，无需自己配置。
 
 规则管理包括几种规则的页面：[流控规则](https://help.aliyun.com/document_detail/421958.html?spm=sentinel-github.wiki.0.0.0)、[熔断规则](https://help.aliyun.com/document_detail/101078.html)、[主动降级规则](https://help.aliyun.com/document_detail/201862.html)、[系统自适应保护规则](https://help.aliyun.com/document_detail/101079.html)、[热点防护规则](https://help.aliyun.com/document_detail/147896.html)、[自动重试规则](https://help.aliyun.com/document_detail/194976.html)。您可以在页面查看、管理规则：
 
-![image](https://user-images.githubusercontent.com/9434884/105811089-0b80b300-5fe7-11eb-810c-6faafd78fd24.png)
+![image](../../../_assets/a2e412535475bf31eb6d3c37.webp)
 
 同时您也可以新建/编辑规则，变更后的规则会自动推送到应用端：
 
-![image](https://user-images.githubusercontent.com/9434884/88635602-6e51ca00-d0ea-11ea-870b-f2b5e153b1a1.png)
+![image](../../../_assets/c72451c21c10587682d59843.webp)

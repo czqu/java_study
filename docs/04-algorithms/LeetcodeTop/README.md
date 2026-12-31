@@ -131,5 +131,5 @@
 
 ## 捐赠
 如果你觉得本项目帮助到了你，你可以帮作者买一杯果汁表示鼓励🍹
-![donate](https://i.ibb.co/n1f1ZfG/donate.png)
+![donate](../../_assets/ac3520d8dedea45565578214.png)
 

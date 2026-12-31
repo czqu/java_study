@@ -67,7 +67,7 @@ $$
 ???+ note "示例"
     考虑一个具体的例子．
     
-    ![二维前缀和示例](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/prefix-sum-2d.svg)
+    ![二维前缀和示例](../../../../_assets/57d3349cbbae2f0dca9eaf1e.svg)
     
     其中，$S$ 是矩阵 $A$ 的前缀和．根据定义，$S_{3,3}$ 是左图中虚线方框中的子矩阵的和．而且，$S_{3,2}$ 是蓝色子矩阵的和，$S_{2,3}$ 是红色子矩阵的和，它们重叠部分的和是 $S_{2,2}$．由此可见，如果直接相加 $S_{3,2}$ 和 $S_{2,3}$，会重复计算 $S_{2,2}$，所以应该有
     
@@ -290,7 +290,7 @@ $$
 ???+ example "示例"
     对结点 $S$ 和 $T$ 之间的路径上的点权做区间加操作时，上述公式中的前两条是对蓝色方框内的路径做一维差分，后两条是对红色方框内的路径做一维差分：
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/prefix-sum1.svg)
+    ![](../../../../_assets/dac26df6975936bf4e872dae.svg)
     
     自下而上求和，就相当于对这两个区间从下向上计算前缀和．由此，对比上文的一维差分操作，就能知道点差分操作的正确性．
 
@@ -311,7 +311,7 @@ $$
 ???+ example "示例"
     如图所示，边差分操作可以用于解决红色路径上的边权区间加问题．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/prefix-sum2.svg)
+    ![](../../../../_assets/9415b408a82c845b906a9b48.svg)
     
     由于在边上直接进行差分比较困难，所以将本来应当累加到红色边上的值向下移动到相邻的结点里，操作起来就方便了．对比点差分的公式，就可以理解边差分的公式．
 

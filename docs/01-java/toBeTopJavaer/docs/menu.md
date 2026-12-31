@@ -4,7 +4,7 @@
 
 成神之路系列丛书的第一本《深入理解Java核心技术（基础篇）》已经正式出版了，这本书囊括了<Java工程师成神之路>中基础篇的几乎全部内容，欢迎大家购买品鉴。
 
-![](https://raw.githubusercontent.com/hollischuang/toBeTopJavaer/4173f8a806c130d2ae6c71b678a06bb63c9213bb/docs/contact/book.jpeg)
+![](../../../_assets/7dfe86b39db32bb01a848444.webp)
 
 | 主要版本 | 更新时间       | 备注             |
 | ---- | ---------- | -------------- |
@@ -23,7 +23,7 @@
 
 欢迎关注作者的公众号，可以直接后台留言。
 
-![](https://raw.githubusercontent.com/hollischuang/toBeTopJavaer/4173f8a806c130d2ae6c71b678a06bb63c9213bb/docs/contact/wechat-hollis.jpg)
+![](../../../_assets/55c2198973cd2dee98e80b68.jpg)
 
 *公众号后台回复："成神导图"，即可获取《Java工程师成神之路最新版思维导图》* 
 

@@ -111,7 +111,7 @@ export AI_DASHSCOPE_API_KEY=your_api_key
 ### 2. 项目启动
 根据 spring-ai-alibaba-nl2sql-example/chat/README.md 相关操作即可一键启动chat server。
 
-![Spring AI Alibaba Nl2sql](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nl2sql/demo.png)
+![Spring AI Alibaba Nl2sql](../../../_assets/a46587f0cddf816b4f9ffea8.webp)
 
 ## 开源计划
 

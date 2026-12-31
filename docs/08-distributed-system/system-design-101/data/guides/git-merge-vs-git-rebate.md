@@ -11,7 +11,7 @@ tags:
   - Version Control
 ---
 
-![](https://assets.bytebytego.com/diagrams/0203-git-merge-git-rebase.jpg)
+![](../../../../_assets/2b3b5412d95dff97f89dfb4c.webp)
 
 What are the differences?
 

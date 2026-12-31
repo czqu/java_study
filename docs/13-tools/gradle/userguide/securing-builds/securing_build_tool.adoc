@@ -32,7 +32,7 @@ This page covers the practices that protect that boundary:
 - *Protect caches and daemons:* remote build caches, the configuration cache, and the long-lived Gradle daemon each carry a specific class of risk.
 - *Use proper Gradle releases:* stay on a Gradle line that still receives security fixes, and consume it through a channel you trust.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/securing-builds/securing-build-tool-1.png[]
+image::../../../../_assets/3e918a3b23248f1e4d44b444.webp[]
 
 [[sec:verify_wrapper]]
 == Verify the Wrapper and Gradle Distribution

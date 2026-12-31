@@ -98,7 +98,7 @@ Salida del programa:
 // Spawn 20 particle with type GROUNDDIVE_PARTICLE
 ```
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/subclass-sandbox/etc/subclass-sandbox.urm.png "Subclass Sandbox pattern class diagram")
+![alt text](../../../../../_assets/e19f4aa24eb63bc59dc28496.webp "Subclass Sandbox pattern class diagram")
   
 ## Aplicabilidad
 El patrón Subclass Sandbox es un patrón muy simple y común que se encuentra en muchas bases de código, incluso fuera de los juegos. Si tienes un método protegido no virtual por ahí, probablemente ya estés usando algo como esto. Subclass Sandbox es un buen ajuste cuando:

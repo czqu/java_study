@@ -55,7 +55,7 @@ or:
 
 On startup one master grabs an exclusive lock on the broker file directory - all other brokers are slaves and pause waiting for the exclusive lock.
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/Startup.png)
+![](../../../../../../_assets/704054c955030ddd290094d1.webp)
 
 Clients should be using the [Failover Transport](failover-transport-reference) to connect to the available brokers. e.g. using a URL something like the following
 ```
@@ -67,7 +67,7 @@ Only the master broker starts up its transport connectors and so the clients can
 
 If the master looses the exclusive lock then it immediately shuts down. If a master shuts down or fails, one of the other slaves will grab the lock and so the topology switches to the following diagram
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/MasterFailed.png)
+![](../../../../../../_assets/481159ee890ef97230082f38.webp)
 
 One of the other slaves immediately grabs the exclusive lock on the file system to them commences becoming the master, starting all of its transport connectors.
 
@@ -77,7 +77,7 @@ Clients loose connection to the stopped master and then the failover transport t
 
 At any time you can restart other brokers which join the cluster and start as slaves waiting to become a master if the master is shutdown or a failure occurs. So the following topology is created after a restart of an old master...
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/MasterRestarted.png)
+![](../../../../../../_assets/32f8e4cd9c4d575c9c29d59b.webp)
 
 ### Scheduler Support
 

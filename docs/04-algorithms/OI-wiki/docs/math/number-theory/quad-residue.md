@@ -92,7 +92,7 @@ author: hly1204, ShaoChenHeng, Chrogeek, Enter-tainer, Great-designer, iamtwz, m
 
 下表为部分 Legendre 符号的值
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/quad_residue.svg)
+![](../../../../../_assets/d849968cd2fa4031c31e8dff.svg)
 
 ### 性质
 

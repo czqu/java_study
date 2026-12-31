@@ -421,7 +421,7 @@ by iterating over keys, rather than the entire object that needs to be returned,
 following image illustrates:
 
 .Driving Query Job
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/drivingQueryExample.png[Driving Query Job, scaledwidth="60%"]
+image::../../../../../../_assets/568e1e081e6bf319eb701dd4.webp[Driving Query Job, scaledwidth="60%"]
 
 As you can see, the example shown in the preceding image uses the same 'FOO' table as was
 used in the cursor-based example. However, rather than selecting the entire row, only the
@@ -430,7 +430,7 @@ from `read`, an `Integer` is returned. This number can then be used to query for
 'details', which is a complete `Foo` object, as shown in the following image:
 
 .Driving Query Example
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/drivingQueryJob.png[Driving Query Example, scaledwidth="60%"]
+image::../../../../../../_assets/068e33f3a757068681c6ed66.png[Driving Query Example, scaledwidth="60%"]
 
 An `ItemProcessor` should be used to transform the key obtained from the driving query
 into a full `Foo` object. An existing DAO can be used to query for the full object based

@@ -11,7 +11,7 @@ tags:
   - programming
 ---
 
-![](https://assets.bytebytego.com/diagrams/0241-javascript-js-explained.png)
+![](../../../../_assets/604d94de846b225e11a9a88e.webp)
 
 The cheat sheet below shows the most important characteristics of Javascript.
 

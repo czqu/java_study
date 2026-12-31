@@ -43,7 +43,7 @@ Doris 支持通过 **Compute Group** 对集群内的 BE 节点进行逻辑分组
 
 在旧版本中，`group_a` 和 `group_b` 会在**所有 BE 节点**上生效，不受 Compute Group 分组限制，如下图所示：
 
-![旧版本：Workload Group 全局生效](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/wg_bind_cg1.png)
+![旧版本：Workload Group 全局生效](../../../../../_assets/8d9a932c2a0c8546090de0c9.webp)
 
 这导致：
 
@@ -54,7 +54,7 @@ Doris 支持通过 **Compute Group** 对集群内的 BE 节点进行逻辑分组
 
 当前版本中，Workload Group 支持绑定到指定 Compute Group，**不同的 Compute Group 拥有各自独立的 Workload Group 配置**，如下图所示：
 
-![当前版本：Workload Group 按 Compute Group 隔离](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/wg_bind_cg2.png)
+![当前版本：Workload Group 按 Compute Group 隔离](../../../../../_assets/5e597472d272762c0d84b601.webp)
 
 ## 使用方法
 

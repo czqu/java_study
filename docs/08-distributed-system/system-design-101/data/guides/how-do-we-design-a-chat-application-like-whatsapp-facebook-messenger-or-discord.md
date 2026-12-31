@@ -11,7 +11,7 @@ tags:
   - messaging
 ---
 
-![](https://assets.bytebytego.com/diagrams/0134-chat-app.jpeg)
+![](../../../../_assets/af1396dad150982f48911cf4.webp)
 
 The diagram below shows a design for a simplified 1-to-1 chat application.
 

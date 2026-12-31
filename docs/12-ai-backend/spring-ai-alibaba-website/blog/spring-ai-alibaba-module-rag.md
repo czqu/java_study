@@ -18,7 +18,7 @@ Spring AI 实现了模块化 RAG 架构，架构的灵感来自于论文“[模�
 
 ## Spring AI 模块化 RAG 体系
 
-![module-rag](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/module-rag/module-rag.png)
+![module-rag](../../../_assets/d5061708708cac761a865d86.webp)
 
 总体上分为以下几个步骤：
 

@@ -11,7 +11,7 @@ tags:
   - Protocols
 ---
 
-![](https://assets.bytebytego.com/diagrams/0315-reliable-udp.png)
+![](../../../../_assets/71fb31cb1a78141deecaae87.webp)
 
 A common practice is to use RUDP (Reliable UDP). It adds a **reliable** mechanism on top of UDP to provide **much lower latency** than TCP and guarantee accuracy.
 

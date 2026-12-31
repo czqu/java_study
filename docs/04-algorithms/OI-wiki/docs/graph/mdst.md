@@ -20,15 +20,15 @@ $\textit{rk}(i,j)$ 记录点 $i$ 到其他所有结点中第 $j$ 小的那个结
 
 举例一个结点 $i$，该结点与图的绝对中心的位置关系如下图．
 
-![mdst1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mdst-graph.svg)
+![mdst1](../../../../_assets/d288a1d7bc1072b882c5b4cf.svg)
 
 随着图的绝对中心 $c$ 在边上的改变会生成一个距离与 $c$ 位置的函数图像．显然，当前的 $d(c,i)$ 的函数图像是一个两条斜率相反的线段构成的折线段．
 
-![mdst2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mdst-plot1.svg)
+![mdst2](../../../../_assets/a3b9113189be7cc759da3a17.svg)
 
 对于图上的任意一结点，图的绝对中心到最远距离结点的函数就写作 $f = \max\{ d(c,i)\},i \in[1,n]$，其函数图像如下．
 
-![mdst3](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mdst-plot2.svg)
+![mdst3](../../../../_assets/5f60018170f4bbf5b73438a3.svg)
 
 并且这些折线交点中的最低点，横坐标就是图的绝对中心的位置．
 

@@ -10,7 +10,7 @@ weight: 2
 
 如果服务使用 Dubbo，智能体所在的应用可以作为消费者直接调用它们：
 
-![通常，需要在现有服务之前为智能体开发 OpenAPI 接口、MCP server 或 CLI。使用 Dubbo 时，智能体与 Web 应用、其他服务一样是消费者，服务发现、负载均衡、超时与重试、限流、访问控制、日志与追踪同样作用于它的调用。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/agent-tools.svg)
+![通常，需要在现有服务之前为智能体开发 OpenAPI 接口、MCP server 或 CLI。使用 Dubbo 时，智能体与 Web 应用、其他服务一样是消费者，服务发现、负载均衡、超时与重试、限流、访问控制、日志与追踪同样作用于它的调用。](../../../../../../../../_assets/07795898005691841d8cb455.svg)
 
 - **服务的方法就是智能体的工具**，方法的 docstring 就是工具说明。服务可以用 Java、Go 或 Python 编写。
 - **服务发现、负载均衡、限流和访问控制对智能体的调用同样有效**，与其他调用方没有区别。
@@ -132,7 +132,7 @@ async def answer(request: str, user: str) -> str:
 
 **用户身份不作为工具的参数**，因为参数由模型填写，模型可能被诱导填入其他用户。附加参数来自你的代码，对模型不可见，模型也无法修改。在提供者中，调用会依次在三个位置接受检查：
 
-![已登录的用户向智能体应用提出请求。模型选择方法和参数，应用以附加参数的形式加上用户和智能体的身份。在提供者中，连接、过滤器和服务依次检查这次调用。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/agent-access.svg)
+![已登录的用户向智能体应用提出请求。模型选择方法和参数，应用以附加参数的形式加上用户和智能体的身份。在提供者中，连接、过滤器和服务依次检查这次调用。](../../../../../../../../_assets/85ad0049dce75040ce7bc2f3.svg)
 
 1. **连接**只接受你信任的应用，参见 [TLS 与鉴权](../../tutorial/security/)。
 2. **[过滤器](../../tutorial/extensibility/#refuse)**检查用户和智能体能否使用这个方法。

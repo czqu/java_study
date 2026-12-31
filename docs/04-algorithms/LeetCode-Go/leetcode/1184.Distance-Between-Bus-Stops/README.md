@@ -10,7 +10,7 @@ Return the shortest distance between the given `start` and `destination` sto
 
 **Example 1:**
 
-![](https://assets.leetcode.com/uploads/2019/09/03/untitled-diagram-1.jpg)
+![](../../../../_assets/033754ae68205452cc64ec59.jpg)
 
     Input: distance = [1,2,3,4], start = 0, destination = 1
     Output: 1
@@ -18,7 +18,7 @@ Return the shortest distance between the given `start` and `destination` sto
 
 **Example 2:**
 
-![](https://assets.leetcode.com/uploads/2019/09/03/untitled-diagram-1-1.jpg)
+![](../../../../_assets/9bdf7d1da298b8c5e30b7e29.jpg)
 
     Input: distance = [1,2,3,4], start = 0, destination = 2
     Output: 3
@@ -26,7 +26,7 @@ Return the shortest distance between the given `start` and `destination` sto
 
 **Example 3:**
 
-![](https://assets.leetcode.com/uploads/2019/09/03/untitled-diagram-1-2.jpg)
+![](../../../../_assets/c8ee18fcf435d0b9bc6e7b05.jpg)
 
     Input: distance = [1,2,3,4], start = 0, destination = 3
     Output: 4

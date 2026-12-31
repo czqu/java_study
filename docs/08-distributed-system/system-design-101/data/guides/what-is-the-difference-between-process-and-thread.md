@@ -11,7 +11,7 @@ tags:
   - "Concurrency"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0304-program-process-thread.png)
+![](../../../../_assets/3581c2ad15495200f20850f0.webp)
 
 To better understand this question, let’s first take a look at what a Program is. A Program is an executable file containing a set of instructions and passively stored on disk. One program can have multiple processes. For example, the Chrome browser creates a different process for every single tab.
 

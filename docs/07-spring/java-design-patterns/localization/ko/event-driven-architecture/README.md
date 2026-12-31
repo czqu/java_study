@@ -11,7 +11,7 @@ tag:
 이벤트 드리븐 아키텍처를 사용하는 다른 어플리케이션에 특정 객체의 상태 변화를 알리고 관련 이벤트를 발송할 수 있습니다.
 
 ## 클래스 다이어그램
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/event-driven-architecture/etc/eda.png "Event Driven Architecture")
+![alt text](../../../../../_assets/ca4599f6cd41657632322e48.webp "Event Driven Architecture")
 
 ## 적용 가능성
 아래와 같은 상황에서 이벤트 드리븐 아키텍처를 사용할 수 있습니다.

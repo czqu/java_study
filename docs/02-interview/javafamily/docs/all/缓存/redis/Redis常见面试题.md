@@ -20,7 +20,7 @@
 
 这篇我就先放出来大家看看，感觉还是差点意思，等大家完善了。
 
-![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8vdvnnqz4j30u029349w.jpg)
+![](../../../../../../_assets/76e9f208908cb9f8f217a273.webp)
 
 
 
@@ -37,7 +37,7 @@
 
 ### 缓存知识点
 
-###### ![](https://www.lgstatic.com/i/image2/M01/8A/CA/CgoB5l14rXSAWVk7AAFdi6Ly8iM148.png)
+###### ![](../../../../../../_assets/88d18a636f9fa80bc2ef1c8f.webp)
 
    
 
@@ -87,13 +87,13 @@
 
 其实在大家熟悉的**LinkedHashMap**中也实现了Lru算法的，实现如下：
 
-![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8p9gl0t7nj30qw08p3z4.jpg)
+![](../../../../../../_assets/771ec46efa6011d97237af76.webp)
 
 当容量超过100时，开始执行**LRU**策略：将最近最少未使用的 **TimeoutInfoHolder** 对象 **evict** 掉。
 
 真实面试中会让你写LUR算法，你可别搞原始的那个，那真TM多，写不完的，你要么怼上面这个，要么怼下面这个，找一个数据结构实现下Java版本的LRU还是比较容易的，知道啥原理就好了。
 
-![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8orgm8oj0j30p10f7wfq.jpg)
+![](../../../../../../_assets/94543ecb2966bced84125320.webp)
 
 
 
@@ -138,7 +138,7 @@ Redis 的知识点结构如下图所示。
 
 
 
-![](https://www.lgstatic.com/i/image2/M01/8A/CA/CgoB5l14rXSAHFMcAAFKedIz0a0877.png)
+![](../../../../../../_assets/c68fa5117787a8548a63d660.webp)
 
    
 
@@ -288,7 +288,7 @@ Redis Cluster 使用分片机制，在内部分为 16384 个 slot 插槽，分�
 
 为啥必须要三个实例呢？我们先看看两个哨兵会咋样。
 
-![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8p9ghsrztj30930773yg.jpg)
+![](../../../../../../_assets/47819b4586f49e8cddfcd894.jpg)
 
 
 
@@ -298,7 +298,7 @@ master宕机了 s1和s2两个哨兵只要有一个认为你宕机了就切换了
 
 经典的哨兵集群是这样的：
 
-![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8p9gj3qyaj309309pwei.jpg)
+![](../../../../../../_assets/9bed8ec2b6ab28d5a98b5648.jpg)
 
 M1所在的机器挂了，哨兵还有两个，两个人一看他不是挂了嘛，那我们就选举一个出来执行故障转移不就好了。
 
@@ -315,7 +315,7 @@ M1所在的机器挂了，哨兵还有两个，两个人一看他不是挂了嘛
 
 我先说下为啥要用主从这样的架构模式，前面提到了单机**QPS**是有上限的，而且**Redis**的特性就是必须支撑读高并发的，那你一台机器又读又写，**这谁顶得住啊**，不当人啊！但是你让这个master机器去写，数据同步给别的slave机器，他们都拿去读，分发掉大量的请求那是不是好很多，而且扩容的时候还可以轻松实现水平扩容。
 
-![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8p9gedwerj312y0hodhm.jpg)
+![](../../../../../../_assets/442e94041d0d370bb564ae80.webp)
 
 你启动一台slave 的时候，他会发送一个**psync**命令给master ，如果是这个slave第一次连接到master，他会触发一个全量复制。master就会启动一个线程，生成**RDB**快照，还会把新的写请求都缓存在内存中，**RDB**文件生成后，master会将这个**RDB**发送给slave的，slave拿到之后做的第一件事情就是写进本地的磁盘，然后加载进内存，然后master会把内存里面缓存的那些新命名都发给slave。
 
@@ -505,4 +505,4 @@ M1所在的机器挂了，哨兵还有两个，两个人一看他不是挂了嘛
 
 > 《吊打面试官》系列每周持续更新，可以关注我的公众号[JavaFamily](https://github.com/AobingJava/JavaFamily#%E5%85%AC%E4%BC%97%E5%8F%B7)第一时间阅读和催更（**公众号比博客早一到两天哟**），[**GitHub**](https://github.com/AobingJava/JavaFamily)上已经开源[https://github.com/Java...](https://github.com/AobingJava/JavaFamily)，有面试点思维导图，欢迎[**Star**](https://github.com/AobingJava/JavaFamily)和[**完善**](https://github.com/AobingJava/JavaFamily)里面也有我个人微信有什么问题也可以直接滴滴我，我们一起进步。
 
-![](https://tva1.sinaimg.cn/large/006y8mN6ly1g8p9gftfchj30p00dwjuj.jpg)
+![](../../../../../../_assets/4da1beb5714d883deff38ffa.webp)

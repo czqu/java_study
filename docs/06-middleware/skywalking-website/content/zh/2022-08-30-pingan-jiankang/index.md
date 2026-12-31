@@ -5,7 +5,7 @@ author: 张硕
 description: 自从SkyWalking开始在公司推广，时不时会在排查问题的人群中听到这样的话：“你咋还没接SkyWalking？接入后，一眼就看出是哪儿的问题了..."，正如同事所说的，在许多情况下，SkyWalking就是这么秀。作为实践者，我非常感谢SkyWalking，因为这款国产全链路监控产品给公司的的伙伴们带来了实实在在的帮助
 ---
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic1.png">
+<img src="../../../../../_assets/bd8b2662910e578522d52e7b.webp">
 
 ### 目录
 
@@ -26,7 +26,7 @@ description: 自从SkyWalking开始在公司推广，时不时会在排查问题
 * SkyWalking迭代速度很快，公司使用的是8.5.0版本，其新版本的性能肯定有改善。
 * Segment是SkyWalking中提出的概念，表示一次请求在某个服务内的执行链路片段的合集，一个请求在多个服务中先后产生的Segment串起来构成一个完整的Trace，如下图所示：
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic2.png">
+<img src="../../../../../_assets/ab111514581bb0b99db87adb.webp">
 
 SkyWalking的这次实践，截止到现在有一年多的时间，回顾总结一下这段历程中的些许积累和收获，愿能反哺社区，给有需求的道友提供个案例借鉴；也希望能收获到专家们的指导建议，把项目做得更好。因为安全约束，要把有些内容和谐掉，但也努力把这段历程中那些**靓丽的风景，**尽可能完整的呈现给大家。
 
@@ -72,7 +72,7 @@ SkyWalking的这次实践，截止到现在有一年多的时间，回顾总结�
 
 SkyWalking社区很棒，官网文档和官方出版的书籍有较系统化的讲解，因为自己在APM系统以及Java Agent方面有一些相关的经验沉淀，通过在这两个渠道的学习，对Agent端和OAP(服务端)很快便有了较系统化的认知。在做系统架构选型时，评估数据量会比较大（成千上万的JVM实例数，每天采集的Segment数量可能是50-100亿的级别），所以传输通道选择Kafka、存储选择Elasticsearch，如此简易版的架构以及数据流转如下图所示：
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic3.png">
+<img src="../../../../../_assets/597d071aa79f3ee3cf397a34.webp">
 
 这里有几处要解释一下：
 
@@ -135,7 +135,7 @@ SkyWalking Agent的发布和升级也由发布系统来负责；Agent的升级�
 
 这些插件给各组件的核心环节埋点，采集数据上报给SkyWalking后，Web端的【追踪】页面就能勾勒出丰满完美的请求执行链路；这对架构师理解真实架构，测试同学验证逻辑变更和分析性能损耗，开发同学精准定位问题都非常的有帮助。这里借官方在线Demo的截图一用（抱歉后端程序员，五毛特效都没做出来，丰满画面还请自行脑补）
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic4.png">
+<img src="../../../../../_assets/2e14f0359afe1f270c1001fa.webp">
 
 **友情小提示**：移除不用的插件对程序编译打包和减少应用启动耗时很有帮助。
 
@@ -167,7 +167,7 @@ Skywaling在外接配置中心这块儿，适配了市面中主流的配置中�
 
 完善自监控后的架构如下图所示：
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic5.png">
+<img src="../../../../../_assets/8c53df781db7e44409833209.webp">
 
 #### 5.6 自研Native端SDK
 
@@ -213,7 +213,7 @@ SkyWalking OAP端消费慢，导致Kafka中Segment积压。未能达到能用的
 
 从SkyWalking OAP端的监控指标中没有定位出哪个环节的问题，把服务端单集群拆为双集群，即把 Mixed角色的集群 ，修改为 Receiver 角色（接收和L1聚合）的集群 ，并加入 Aggregation角色（L2聚合）的集群，调整成了双集群模式，数据流传如下图所示： 
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic6.png">
+<img src="../../../../../_assets/bef13d3d388e7dd41e93ce41.webp">
 
 #### 6.3 kafka积压-8亿segment/天
 
@@ -237,7 +237,7 @@ Aggregation集群的实例持续Full GC，Receiver集群通过grpc 给Aggregatio
 1. 增加ES节点、分片，效果不明显。
 2. ES集群有压力，但无法精准定位出是什么数据的什么操作引发的。采用分治策略，尝试将数据拆分，从OAP服务端读写逻辑调整，将ES单集群拆分为 trace集群 和 metric集群；之后对比ES的监控指标明确看出是metric集群读写压力太大。
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic7.png">
+<img src="../../../../../_assets/d5cabdc0bd3e109f5b290bcc.webp">
 
 3. 优化Receiver集群metric的L1聚合，完成1分钟的数据聚合后，再提交给Aggregation集群做L2聚合。
 4. Aggregation集群metric的L2 聚合是基于db实现的，会有 空读-写-再读-累加-更新写 这样的逻辑，每次写都会有读，调整逻辑是：提升读的性能，优化缓存机制减少读的触发；调整间隔，避免触发累加和更新。
@@ -283,7 +283,7 @@ ES查询优化方面的信息挺多，但通过百度筛选出解决此问题的
 
 从上表可以看出，整体呈现出hot-warm数据架构的需求之势，近1-2天为hot数据，之前的为warm数据；恰好ES7提供了hot-warm架构支持，按照hot-warm改造后架构如下图所示：
 
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-08-30-pingan-jiankang/pic8.png">
+<img src="../../../../../_assets/b72205812a4cc7dac19e6393.webp">
 
 1. 恰逢公司ES中台调优版的ES发布，其内置的ZSTD压缩算法 空间压缩效果非常显著。
 2. 对 trace集群进行hot-warm架构调整，查询耗时从20多秒变成了2-3秒，效果是非常明显的。

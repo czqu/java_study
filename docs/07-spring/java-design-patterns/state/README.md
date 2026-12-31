@@ -40,7 +40,7 @@ Wikipedia says
 
 Flowchart
 
-![State flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/state/etc/state-flowchart.png)
+![State flowchart](../../../_assets/69092b6cf11917924e3e4094.webp)
 
 ## Programmatic Example of State Pattern in Java
 

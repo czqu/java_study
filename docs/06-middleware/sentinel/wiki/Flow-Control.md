@@ -49,13 +49,13 @@ If the usage of the system has been low for a while, but all of a sudden a large
 
 This warm-up period can be configured by setting the `warmUpPeriodSec` field in `FlowRule`.
 
-![WarmUp](https://github.com/alibaba/Sentinel/wiki/image/warmup.gif)
+![WarmUp](../../../_assets/48871c5bc6b168344ca10bc8.gif)
 
 3.Rate limiter (`RuleConstant.CONTROL_BEHAVIOR_RATE_LIMITER`)
 
 This strategy strictly controls the interval between requests. In other words, it allows requests to pass at a uniform rate.
 
-![Uniform rate](https://github.com/alibaba/Sentinel/wiki/image/uniform-speed-queue.png)
+![Uniform rate](../../../_assets/5ffddc49989cbdda36106c7d.webp)
 
 This strategy is an implementation of [leaky bucket](https://en.wikipedia.org/wiki/Leaky_bucket). It is used to handle requests at a stable rate and is often used to process burst requests instead of rejecting them. For instance, a sudden inflow of messages. When a large number of requests arrive at the same time, the system can handle all these incoming requests at a fixed rate.
 

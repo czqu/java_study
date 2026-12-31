@@ -337,7 +337,7 @@ public class ConcurrentHashMapDemo {
 分段锁，是将内部进行分段（Segment），里面是 `HashEntry` 数组，和 `HashMap` 类似，哈希相同的条目也是以链表形式存放。
 `HashEntry` 内部使用 `volatile` 的 `value` 字段来保证可见性，也利用了不可变对象的机制，以改进利用 `Unsafe` 提供的底层能力，比如 volatile access，去直接完成部分操作，以最优化性能，毕竟 `Unsafe` 中的很多操作都是 JVM intrinsic 优化过的。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/06/464efeae14634447a2cfd090886abeb9.png)
+![](../../../../../../_assets/fd7383e024f32121506fa6d1.webp)
 
 在进行并发写操作时，`ConcurrentHashMap` 会获取可重入锁（`ReentrantLock`），以保证数据一致性。所以，在并发修改期间，相应 `Segment` 是被锁定的。
 
@@ -627,7 +627,7 @@ CopyOnWriteArrayList **仅适用于写操作非常少的场景**，而且能够�
 
 CopyOnWriteArrayList 内部维护了一个数组，成员变量 array 就指向这个内部数组，所有的读操作都是基于 array 进行的，如下图所示，迭代器 Iterator 遍历的就是 array 数组。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/07/5db5726a79e848a4b01ad58eb507b5b9.png)
+![](../../../../../../_assets/c76e5904ae01f0f5ea2bbaf6.webp)
 
 - lock - 执行写时复制操作，需要使用可重入锁加锁
 - array - 对象数组，用于存放元素
@@ -640,7 +640,7 @@ CopyOnWriteArrayList 内部维护了一个数组，成员变量 array 就指向�
     private transient volatile Object[] array;
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/CopyOnWriteArrayList.png)
+![](../../../../../../_assets/5a97897380156e95d81ad7eb.webp)
 
 （1）读操作
 

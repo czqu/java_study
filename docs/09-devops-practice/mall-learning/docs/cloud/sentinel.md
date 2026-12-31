@@ -29,11 +29,11 @@ java -jar sentinel-dashboard-1.6.3.jar
 
 - Sentinel控制台默认运行在8080端口上，登录账号密码均为`sentinel`，通过如下地址可以进行访问：http://localhost:8080
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_01.png)
+![](../../../../_assets/03ff2da1e8c52c7694161d68.webp)
 
 - Sentinel控制台可以查看单台机器的实时监控数据。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_07.png)
+![](../../../../_assets/ca3bc412c8cd4db7eea49656.webp)
 
 ## 创建sentinel-service模块
 
@@ -129,11 +129,11 @@ public class RateLimitController {
 
 - 在Sentinel控制台配置流控规则，根据@SentinelResource注解的value值：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_02.png)
+![](../../../../_assets/6792aed6c2804e8e93890a17.webp)
 
 - 快速访问上面的接口，可以发现返回了自己定义的限流处理信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_03.png)
+![](../../../../_assets/2bb221c789b55ed874c760ef.png)
 
 ### 根据URL限流
 
@@ -141,11 +141,11 @@ public class RateLimitController {
 
 - 在Sentinel控制台配置流控规则，使用访问的URL：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_04.png)
+![](../../../../_assets/470be3c1d5f26b51adafebb0.webp)
 
 - 多次访问该接口，会返回默认的限流处理结果：http://localhost:8401/rateLimit/byUrl
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_05.png)
+![](../../../../_assets/1ea249d5e02aa6a8b23192f7.png)
 
 
 ### 自定义限流处理逻辑
@@ -275,7 +275,7 @@ public class CircleBreakerController {
 
 - 由于我们使用了exceptionsToIgnore参数忽略了NullPointerException，所以我们访问接口报空指针时不会发生服务降级：http://localhost:8401/breaker/fallbackException/2
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_06.png)
+![](../../../../_assets/eaf3ed848f5975ac31b9bcb6.png)
 
 ## 与Feign结合使用
 
@@ -422,7 +422,7 @@ public class UserFeignController {
 
 ### 原理示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_08.png)
+![](../../../../_assets/1ccee09385c78310bf8287e4.webp)
 
 - 首先我们直接在配置中心创建规则，配置中心将规则推送到客户端；
 
@@ -457,7 +457,7 @@ spring:
 
 - 在Nacos中添加配置：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_09.png)
+![](../../../../_assets/ecaa96bf3195d008f6d07f50.webp)
 
 - 添加配置信息如下：
 
@@ -486,11 +486,11 @@ spring:
 
 - 发现Sentinel控制台已经有了如下限流规则：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_10.png)
+![](../../../../_assets/6ba03a7270536ade53e41ecb.webp)
 
 - 快速访问测试接口，可以发现返回了限流处理信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_sentinel_11.png)
+![](../../../../_assets/dcb2aa7baf2669b541ce43f3.png)
 
 ## 参考资料
 

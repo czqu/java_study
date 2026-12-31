@@ -91,10 +91,10 @@ calling, MCP, advise, ChatClient, 多模型等），并开始使用SpringAI进�
 
 | Agent                                                                 | 示意图                                                                | 
 |-----------------------------------------------------------------------|--------------------------------------------------------------------|
-| [RAG问答机器人](https://mp.weixin.qq.com/s/mJIibMdAFSDgXZBsM3tuPw)                                                             | ![](https://ppai.top/ai-guides/imgs/column/springai/D04-3.gif)     |
-| [微信红包封面设计Agent](https://mp.weixin.qq.com/s/QyuWZ4EZ32pbcWn3fVphHQ)    | ![](https://raw.githubusercontent.com/liuyueyi/spring-ai-demo/45b68a12ff725d2e0bf4dac358daa9f6cab6da30/docs/static/T03-1.gif)                                       |
-| [语音识别翻译机器人](https://mp.weixin.qq.com/s/qF0RfLts-fuMzv-uJZnBig)        | ![D06-4.gif](https://imgbed.ppai.top/file/1772442648403_D06-4.gif) |
-| [自然语言转SQL，并支持人工审批](https://mp.weixin.qq.com/s/454LmLMAVDuZfi6t-DgSqg) | ![L02-4.gif](https://imgbed.ppai.top/file/1773107080653_L02-4.gif) |
+| [RAG问答机器人](https://mp.weixin.qq.com/s/mJIibMdAFSDgXZBsM3tuPw)                                                             | ![](../../_assets/74f7ba374725661834e3582a.webp)     |
+| [微信红包封面设计Agent](https://mp.weixin.qq.com/s/QyuWZ4EZ32pbcWn3fVphHQ)    | ![](../../_assets/50f6d4e54c557a6d8ec2a9a3.webp)                                       |
+| [语音识别翻译机器人](https://mp.weixin.qq.com/s/qF0RfLts-fuMzv-uJZnBig)        | ![D06-4.gif](../../_assets/973e667d0680be598296e219.webp) |
+| [自然语言转SQL，并支持人工审批](https://mp.weixin.qq.com/s/454LmLMAVDuZfi6t-DgSqg) | ![L02-4.gif](../../_assets/746c78eafb972ee6cfc3ccce.webp) |
 
 ### 4.源码解读
 
@@ -162,4 +162,4 @@ AgentScope Java 2.0 是面向企业级、分布式、生产环境的智能体框
 
 如果对这块同样感兴趣的小伙伴，不妨关注下我的微信公众号：**一灰灰blog**，获取更多内容。
 
-![](https://imgbed.ppai.top/file/1770801383814_yhh-banner.png)
+![](../../_assets/77ba69208db0a95b038001d2.png)

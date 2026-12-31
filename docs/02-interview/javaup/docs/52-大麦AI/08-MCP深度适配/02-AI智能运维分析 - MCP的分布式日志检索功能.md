@@ -15,7 +15,7 @@ import VipInline from '@site/src/components/VipInline';
 ### 大麦项目上报日志到ELK中
 此日志数据需要从大麦项目上报，所以需要启动大麦项目，并每个服务中的log4j2.xml中的上报功能开启（默认给注释了）
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/mcp-%E5%88%86%E5%B8%83%E5%BC%8F%E6%97%A5%E5%BF%97/1.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/1adac74bdea0b5c87f6cf2a3.webp" alt="表关系" width="100%" />
 
 ### 搭建ELK
 需要搭建 ElasticSearch、Logstash、Kibana，这三个一起就叫做 ELK，因为 Logstash 在配置启动时的索引必须要配置，这样就没办法让这个索引实现可配置化了，**<span style={{color:'#DF2A3F'}}>所以需要小伙伴自己来搭建ELK了</span>**。
@@ -29,18 +29,18 @@ import VipInline from '@site/src/components/VipInline';
 
 **选择左侧菜单 Management 下的 Stack Management**
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/mcp-%E5%88%86%E5%B8%83%E5%BC%8F%E6%97%A5%E5%BF%97/2.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/fd9316670293a217bd7b4c46.webp" alt="表关系" width="100%" />
 
 **选择 数据视图，创建数据视图**
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/mcp-%E5%88%86%E5%B8%83%E5%BC%8F%E6%97%A5%E5%BF%97/3.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/aea49fe95a367c5df3f708b5.webp" alt="表关系" width="100%" />
 
 **名称输入 damai-logs，索引模式输入 damai-logs-*，然后点击 保存数据视图到Kibana**
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/mcp-%E5%88%86%E5%B8%83%E5%BC%8F%E6%97%A5%E5%BF%97/4.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/7855b19c5fd40834c83a55f0.webp" alt="表关系" width="100%" />
 
 **点击 Analytics 下的 Discover，就可以查看日志信息了**
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/mcp-%E5%88%86%E5%B8%83%E5%BC%8F%E6%97%A5%E5%BF%97/5.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/48a274e8ad5871165cf3bf1a.webp" alt="表关系" width="100%" />
 
 <VipInline />

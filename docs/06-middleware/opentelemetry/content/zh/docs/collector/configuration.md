@@ -66,13 +66,13 @@ otelcol validate --config=customconfig.yaml
 任何 Collector 配置文件的结构都由四类访问遥测数据的管道组件组成：
 
 - [接收器](#receivers)
-  <img width="32" alt="" class="img-initial otel-icon" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Receivers.svg">
+  <img width="32" alt="" class="img-initial otel-icon" src="../../../../../../_assets/b9ef00df5122299f5b92f33a.svg">
 - [处理器](#processors)
-  <img width="32" alt="" class="img-initial otel-icon" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Processors.svg">
+  <img width="32" alt="" class="img-initial otel-icon" src="../../../../../../_assets/212120a61bf61029dcef151b.svg">
 - [导出器](#exporters)
-  <img width="32" alt="" class="img-initial otel-icon" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Exporters.svg">
+  <img width="32" alt="" class="img-initial otel-icon" src="../../../../../../_assets/473ce3a9f27f0cefc0db2cd2.svg">
 - [连接器](#connectors)
-  <img width="32" alt="" class="img-initial otel-icon" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Load_Balancer.svg">
+  <img width="32" alt="" class="img-initial otel-icon" src="../../../../../../_assets/d21d06d2f4a9ca16d100c0bb.svg">
 
 配置每个管道组件后，必须使用配置文件 [service](#service) 部分中的管道来启用它。
 
@@ -222,7 +222,7 @@ service:
       exporters: [otlp_grpc]
 ```
 
-## 接收器 <img width="35" class="img-initial otel-icon" alt="" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Receivers.svg"> {#receivers}
+## 接收器 <img width="35" class="img-initial otel-icon" alt="" src="../../../../../../_assets/b9ef00df5122299f5b92f33a.svg"> {#receivers}
 
 接收器从一个或多个来源收集遥测数据。它们可以是拉取型或推送型，并且可以支持一个或多个[数据源](/docs/concepts/signals/)。
 
@@ -293,7 +293,7 @@ receivers:
 
 > 有关接收器配置的详细信息，请参阅[接收器 README](https://github.com/open-telemetry/opentelemetry-collector/blob/main/receiver/README.md)。
 
-## 处理器 <img width="35" class="img-initial otel-icon" alt="" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Processors.svg"> {#processors}
+## 处理器 <img width="35" class="img-initial otel-icon" alt="" src="../../../../../../_assets/212120a61bf61029dcef151b.svg"> {#processors}
 
 处理器在将接收器收集的数据发送到导出器之前对其进行处理或转换。数据处理根据为每个处理器定义的规则或设置进行，可能包括过滤、丢弃、重命名或重新计算遥测等操作。管道中处理器的顺序决定了 Collector 应用到信号的处理操作顺序。
 
@@ -376,7 +376,7 @@ processors:
 
 > 有关处理器配置的详细信息，请参阅[处理器 README](https://github.com/open-telemetry/opentelemetry-collector/blob/main/processor/README.md)。
 
-## 导出器 <img width="35" class="img-initial otel-icon" alt="" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Exporters.svg"> {#exporters}
+## 导出器 <img width="35" class="img-initial otel-icon" alt="" src="../../../../../../_assets/473ce3a9f27f0cefc0db2cd2.svg"> {#exporters}
 
 导出器将数据发送到一个或多个后端或目标。导出器可以是拉取型或推送型，并且可以支持一个或多个[数据源](/docs/concepts/signals/)。
 
@@ -447,7 +447,7 @@ exporters:
 
 > 有关导出器配置的更多信息，请参阅[导出器 README.md](https://github.com/open-telemetry/opentelemetry-collector/blob/main/exporter/README.md)。
 
-## 连接器 <img width="32" class="img-initial otel-icon" alt="" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Load_Balancer.svg"> {#connectors}
+## 连接器 <img width="32" class="img-initial otel-icon" alt="" src="../../../../../../_assets/d21d06d2f4a9ca16d100c0bb.svg"> {#connectors}
 
 连接器连接两个管道，同时扮演导出器和接收器的角色。连接器在一个管道的末端作为导出器消费数据，并在另一个管道的始端作为接收器发出数据。消费的数据和发出的数据可以是相同类型，也可以是不同数据类型。你可以使用连接器来汇总、复制或路由消费的数据。
 

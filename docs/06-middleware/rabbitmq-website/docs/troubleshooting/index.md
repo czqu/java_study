@@ -122,7 +122,7 @@ This is an example of how to invoke it:
 
 A successful result of the above command will open a new application window similar to this:
 
-![Erlang Crash Dump Viewer](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/troubleshooting/erlang-crash-dump-viewer.png)
+![Erlang Crash Dump Viewer](../../../../_assets/642d9b36250dda509ac079e6.webp)
 
 For the above to work, the system must have a graphical user interface, and
 Erlang must have been complied with both observer & Wx support.

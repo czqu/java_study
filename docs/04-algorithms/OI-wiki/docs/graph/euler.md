@@ -85,7 +85,7 @@ Hierholzer 算法的时间复杂度为 $O(|E| + |V|)$．
 
 设有 $m$ 个字母，希望构造一个有 $m^n$ 个扇形的圆盘，每个扇形上放一个字母，使得圆盘上每连续 $n$ 位对应长为 $n$ 的符号串．转动一周（$m^n$ 次）后得到由 $m$ 个字母产生的长度为 $n$ 的 $m^n$ 个各不相同的符号串．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/euler1.svg)
+![](../../../../_assets/ee761739d935027134a2422b.svg)
 
 构造如下有向欧拉图：
 
@@ -101,7 +101,7 @@ $E = \{a_{j_1}a_{j_2}\cdots a_{j_n}|a_j \in S, 1 \leq j \leq n\}$
 
 边 $a_{j_1}a_{j_2}\cdots a_{j_n}$ 引入顶点 $a_{j_2}a_{j_3}\cdots a_{j_{n}}$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/euler2.svg)
+![](../../../../_assets/2778093e70ca1ee043c87544.svg)
 
 这样的 $D$ 是连通的，且每个顶点入度等于出度（均等于 $m$），所以 $D$ 是有向欧拉图．
 

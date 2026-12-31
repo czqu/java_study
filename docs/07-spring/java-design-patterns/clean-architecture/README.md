@@ -34,11 +34,11 @@ Wikipedia says
 
 Mind map
 
-![Clean Architecture Mind Map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/clean-architecture/etc/clean-architecture-mind-map.png)
+![Clean Architecture Mind Map](../../../_assets/8a854245f9f9c27e02863b59.webp)
 
 Flowchart
 
-![Clean Architecture Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/clean-architecture/etc/clean-architecture-flowchart.png)
+![Clean Architecture Flowchart](../../../_assets/d0ff412583b6b9a5d1270663.webp)
 
 ## Programmatic Example of Clean Architecture Pattern
 

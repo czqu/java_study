@@ -44,7 +44,7 @@ Phase 3 - Execution  :: During the execution phase, Gradle executes each of the 
 When Gradle is invoked to execute a task, the lifecycle begins.
 Let's see it in action.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-build-lifecycle.png[]
+image::../../../../../_assets/b7638a185773c3872572d2f5.webp[]
 
 [[ab_part2_step2]]
 == Step 2. Update the Settings File

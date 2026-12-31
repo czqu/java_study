@@ -4,7 +4,7 @@
 
 先来看一下，HashMap中都定义了哪些成员变量。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2018/05/paramInMap.png" alt="paramInMap" width="523" height="288" class="aligncenter size-full wp-image-2424" />][1]
+[<img src="../../../../../_assets/a9ddafde0fd15a797e279e66.webp" alt="paramInMap" width="523" height="288" class="aligncenter size-full wp-image-2424" />][1]
 
 上面是一张HashMap中主要的成员变量的图，其中有一个是我们本文主要关注的： `size`、`loadFactor`、`threshold`、`DEFAULT_LOAD_FACTOR`和`DEFAULT_INITIAL_CAPACITY`。
 
@@ -165,5 +165,5 @@ HashMap中size表示当前共有多少个KV对，capacity表示当前HashMap的�
 
 PS：文中分析基于JDK1.8.0_73
 
- [1]: http://www.hollischuang.com/wp-content/uploads/2018/05/paramInMap.png
+ [1]: ../../../../../_assets/a9ddafde0fd15a797e279e66.webp
  [2]: http://www.hollischuang.com/archives/2091

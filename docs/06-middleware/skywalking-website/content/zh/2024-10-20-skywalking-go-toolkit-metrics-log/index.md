@@ -90,7 +90,7 @@ func main() {
 go build -toolexec="/path/go-agent" -a -o demo .
 ```
 
-![Log Screenshot](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-10-20-skywalking-go-toolkit-metrics-log/log.png)
+![Log Screenshot](../../../../../_assets/e6be0a3869ef0956247f6a13.webp)
 
 
 ## 手动上报 Metrics 指标信息

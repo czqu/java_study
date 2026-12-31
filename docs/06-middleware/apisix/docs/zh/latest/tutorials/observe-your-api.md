@@ -34,7 +34,7 @@ APISIX 中提供了很多具有丰富功能的可观测性插件。你可以通�
 
 **API 可观测性**已经成为 API 开发的一部分，因为它解决了与 API 一致性、可靠性和快速迭代 API 功能的相关问题。可观测性可分为三个关键部分：日志、指标、链路追踪，接下来让我们逐个了解它们。
 
-![Observability of three key areas](https://static.apiseven.com/2022/09/14/6321cf14c555a.jpg)
+![Observability of three key areas](../../../../../../_assets/97fb8ebe96cc6d6d204999e7.webp)
 
 ## 前提条件
 
@@ -110,7 +110,7 @@ curl -i http://127.0.0.1:9080/get
 
 请求成功后，你可以单击[模拟服务器链接](http://mockbin.org/bin/5451b7cd-af27-41b8-8df1-282ffea13a61/log)查看访问日志。
 
-![http-logger-plugin-test-screenshot](https://static.apiseven.com/2022/09/14/6321d1d83eb7a.png)
+![http-logger-plugin-test-screenshot](../../../../../../_assets/ec4eb6bb595fc2b29e27a423.png)
 
 ## 指标
 
@@ -161,17 +161,17 @@ apisix_etcd_modify_indexes{key="routes"} 20028
 
 你还可以通过 `http://localhost:9090/targets` 在 Prometheus 仪表板上查看端点的状态。
 
-![plu​​gin-orchestration-configure-rule-screenshot](https://static.apiseven.com/2022/09/14/6321d30b32024.png)
+![plu​​gin-orchestration-configure-rule-screenshot](../../../../../../_assets/2f86ce7a671eb93a82010e49.png)
 
 如上图，APISIX 公开的指标端点已启动并正在运行。
 
 现在，你可以查询 `apisix_http_status` 的指标，查看 APISIX 处理了哪些 HTTP 请求及其结果。
 
-![prometheus-plugin-dashboard-query-http-status-screenshot](https://static.apiseven.com/2022/09/14/6321d30aed3b2.png)
+![prometheus-plugin-dashboard-query-http-status-screenshot](../../../../../../_assets/b1a5ed917f9c6a6c1a4b93e4.png)
 
 除此之外，你还可以查看在本地实例中运行的 Grafana 仪表板。请访问 `http://localhost:3000/`。
 
-![prometheus-plugin-grafana-dashboard-screenshot](https://static.apiseven.com/2022/09/14/6321d30bba97c.png)
+![prometheus-plugin-grafana-dashboard-screenshot](../../../../../../_assets/7a3a87d26f734af5b1fb4c13.png)
 
 目前，APISIX 还提供了其他两个关于指标的插件：
 
@@ -231,9 +231,9 @@ curl -i http://127.0.0.1:9080/get
 
 你可以通过访问 `http://127.0.0.1:9411/zipkin`，在 Zipkin 的 Web UI 上看到请求链路。
 
-![Zipkin plugin output 1](https://static.apiseven.com/2022/09/14/6321dc27f3d33.png)
+![Zipkin plugin output 1](../../../../../../_assets/574100b932154b47aa8287c9.png)
 
-![Zipkin plugin output 2](https://static.apiseven.com/2022/09/14/6321dc284049c.png)
+![Zipkin plugin output 2](../../../../../../_assets/feb411f07195cc458582718e.png)
 
 你也可以通过另外两个插件进行链路追踪：
 

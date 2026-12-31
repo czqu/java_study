@@ -1909,6 +1909,6 @@ class Ball implements Rollable {
 **`Github` 上所有的文章我都会首发在微信公众号『爱笑的架构师』，大家可以关注一下，定时推送技术干货~**
 
 <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/smileArchitect/assets@main/202012/20201205221844.png"></img>
+    <img src="../../../../../_assets/3aa481fd8294b076dfaa0552.webp"></img>
 </div>
 

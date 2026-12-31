@@ -31,7 +31,7 @@ In plain words
 
 Sequence diagram
 
-![Poison Pill sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/poison-pill/etc/poison-pill-sequence-diagram.png)
+![Poison Pill sequence diagram](../../../_assets/faea3319eb3b1498235fb67f.webp)
 
 ## Programmatic Example of Poison Pill Pattern in Java
 

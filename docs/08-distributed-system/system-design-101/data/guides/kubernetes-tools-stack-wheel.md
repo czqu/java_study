@@ -11,7 +11,7 @@ tags:
   - DevOps
 ---
 
-![](https://assets.bytebytego.com/diagrams/0110-kubernetes-tools-stack-wheel.png)
+![](../../../../_assets/70ba63ccffaaf0a4d1c4625e.webp)
 
 Kubernetes tools continually evolve, offering enhanced capabilities and simplifying container orchestration. The innumerable choice of tools speaks about the vastness and the scope of this dynamic ecosystem, catering to diverse needs in the world of containerization.
 

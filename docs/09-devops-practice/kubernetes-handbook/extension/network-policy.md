@@ -9,7 +9,7 @@
 * CNI 网络插件：负责给 Pod 配置网络接口
 * Policy controller：监听 Network Policy 的变化，并将 Policy 应用到相应的网络接口
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/policy-controller%20%281%29.jpg)
+![](../../../_assets/70e0dc0add9affc7cdb51843.webp)
 
 ## 支持 Network Policy 的网络插件
 

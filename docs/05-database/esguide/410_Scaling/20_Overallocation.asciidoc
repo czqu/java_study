@@ -23,7 +23,7 @@ PUT /my_index
 
 [[img-two-shard]]
 .一个拥有两个分片的索引可以利用第二个节点
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_4402.png["一个拥有两个分片的索引可以利用第二个节点"]
+image::../../../_assets/e0656c1747e856aebacf192c.png["一个拥有两个分片的索引可以利用第二个节点"]
 
 我们已经可以通过简单地将一个分片通过网络复制到一个新的节点来加倍我们的处理能力。
 最棒的是，我们零停机地做到了这一点。在分片移动过程中，所有的索引搜索请求均在正常运行。

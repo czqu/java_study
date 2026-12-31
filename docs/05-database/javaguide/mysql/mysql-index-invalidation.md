@@ -36,7 +36,7 @@ head:
 
 **Index Skip Scan 失败路径图：**
 
-![在 MySQL 8.0.31 的 ISS 故障场景中，前缀 B 的扫描误用前缀 A 的上界 X，导致提前停止并漏行](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index-invalidation/skip-scan-boundary.svg)
+![在 MySQL 8.0.31 的 ISS 故障场景中，前缀 B 的扫描误用前缀 A 的上界 X，导致提前停止并漏行](../../../_assets/689a41b23730b4bf345dd791.svg)
 
 失效示例：
 

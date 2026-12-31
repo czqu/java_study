@@ -29,7 +29,7 @@ TiDB 对 SQL 的处理路径和数据库时间进行了完善的测量和记录�
 
 一个典型的 SQL 的处理流程如下所示，TiDB 的性能指标覆盖了绝大部分的处理路径，对数据库时间进行不同维度的分解和上色，用户可以快速的了解负载特性和数据库内部的瓶颈。
 
-![数据库时间分解图](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/dashboard-diagnostics-time-relation.png)
+![数据库时间分解图](../../_assets/e61f2bd8518b5fb3f9d7077b.webp)
 
 数据库时间是所有 SQL 处理时间的总和。通过以下三个维度对数据库时间进行分解，可以帮助你快速定位 TiDB 内部瓶颈：
 
@@ -75,7 +75,7 @@ Performance Overview 面板提供了以下三个面积堆叠图，帮助你了�
 
 **示例 1：TPC-C 负载**
 
-![TPC-C](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/tpcc_db_time.png)
+![TPC-C](../../_assets/8076b4b349d9db8ad707ac81.webp)
 
 - Database Time by SQL Type：主要消耗时间的语句为 commit、update、select 和 insert 语句。
 - Database Time by SQL Phase：主要消耗时间的阶段为绿色的 execute 阶段。
@@ -92,7 +92,7 @@ Performance Overview 面板提供了以下三个面积堆叠图，帮助你了�
 
 **示例 2：OLTP 读密集负载**
 
-![OLTP](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/oltp_normal_db_time.png)
+![OLTP](../../_assets/e4633d4134fb1d0c36119b19.webp)
 
 - Database Time by SQL Type：主要消耗时间的语句为 select、commit、update 和 insert 语句。其中，select 占据绝大部分的数据库时间。
 - Database Time by SQL Phase：主要消耗时间的阶段为绿色的 execute 阶段。
@@ -100,7 +100,7 @@ Performance Overview 面板提供了以下三个面积堆叠图，帮助你了�
 
 **示例 3：只读 OLTP 负载**
 
-![OLTP](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/oltp_long_compile_db_time.png)
+![OLTP](../../_assets/47e027338b1414bd980114f7.webp)
 
 - Database Time by SQL Type：几乎所有语句为 select。
 - Database Time by SQL Phase：主要消耗时间的阶段为橙色的 compile 和绿色的 execute 阶段。compile 阶段延迟最高，代表着 TiDB 生成执行计划的过程耗时过长，需要根据后续的性能数据进一步确定根源。
@@ -112,7 +112,7 @@ Performance Overview 面板提供了以下三个面积堆叠图，帮助你了�
 
 **示例 4： 锁争用负载**
 
-![OLTP](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/oltp_lock_contention_db_time.png)
+![OLTP](../../_assets/a15074e5ab38860e0ae8fc70.webp)
 
 - Database Time by SQL Type：主要为 Update 语句。
 - Database Time by SQL Phase：主要消耗时间的阶段为绿色的 execute 阶段。
@@ -120,7 +120,7 @@ Performance Overview 面板提供了以下三个面积堆叠图，帮助你了�
 
 **示例 5： HTAP CH-Benchmark 负载**
 
-![HTAP](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/htap_tiflash_mpp.png)
+![HTAP](../../_assets/52c0a9863fc17515341cda5b.webp)
 
 - Database Time by SQL Type：主要为 Select 语句。
 - Database Time by SQL Phase：主要消耗时间的阶段为绿色的 execute 阶段。
@@ -149,13 +149,13 @@ Performance Overview 面板提供了以下三个面积堆叠图，帮助你了�
 
 TPC-C 负载类型主要以 Update、Select 和 Insert 语句为主。总的 QPS 等于每秒 StmtExecute 的次数，并且 StmtExecute 每秒的数据基本等于 Queries Using Plan Cache OPS 面板的 `avg-hits`。这是 OLTP 负载理想的情况，客户端执行使用 prepared statement，并且在客户端缓存了 prepared statement 对象，执行每条 SQL 语句时直接调用 statement 执行。执行时都命中执行计划缓存，不需要重新 compile 生成执行计划。
 
-![TPC-C](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/tpcc_qps.png)
+![TPC-C](../../_assets/d8a5c241179e08a7fca22c0c.webp)
 
 **示例 2：只读 OLTP 负载，使用 query 命令无法使用执行计划缓存**
 
 这个负载中，Commit QPS = Rollback QPS = Select QPS。应用开启了 auto-commit 并发，每次从连接池获取连接都会执行 rollback，因此这三种语句的执行次数是相同的。
 
-![OLTP-Query](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/oltp_long_compile_qps.png)
+![OLTP-Query](../../_assets/67ac203b2a6ca61f5ac38be6.webp)
 
 - QPS 面板中出现的红色加粗线为 Failed Query，坐标的值为右边的 Y 轴。非 0 代表此负载中存在错误语句。
 - 总的 QPS 等于 CPS By Type 面板中的 Query，说明应用中使用了 query 命令。
@@ -172,13 +172,13 @@ StmtPrepare 次数 = StmtExecute 次数 = StmtClose 次数 ~= StmtFetch 次数�
 >
 > 从 TiDB v6.0.0 起，你可以通过全局变量 (`set global tidb_ignore_prepared_cache_close_stmt=on;`) 控制 StmtClose 命令不清理已被缓存的执行计划，使得下一次的 SQL 的执行不需要重新生成执行计划。
 
-![OLTP-Prepared](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/oltp_prepared_statement_no_plan_cache.png)
+![OLTP-Prepared](../../_assets/d3265a90e72e29ee771f73f7.webp)
 
 **示例 4：Prepared Statement 存在资源泄漏**
 
 StmtPrepare 每秒执行次数远大于 StmtClose，说明应用程序存在 prepared statement 对象泄漏。
 
-![OLTP-Query](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/prepared_statement_leaking.png)
+![OLTP-Query](../../_assets/c38c30eebe42b9d89289f78b.webp)
 
 - QPS 面板中出现的红色加粗线为 Failed Query，坐标的值为右边的 Y 轴。每秒错误语句为 74.6 条。
 - CPS By Type 面板中的 StmtPrepare 每秒执行次数远大于 StmtClose，说明应用程序存在 prepared statement 对象泄漏。
@@ -193,7 +193,7 @@ StmtPrepare 每秒执行次数远大于 StmtClose，说明应用程序存在 pre
 
 **示例 1：繁忙的负载**
 
-![TPC-C](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/tpcc_source_sql.png)
+![TPC-C](../../_assets/4fae4782153423250ee3aa79.webp)
 
 在此 TPC-C 负载中：
 
@@ -202,7 +202,7 @@ StmtPrepare 每秒执行次数远大于 StmtClose，说明应用程序存在 pre
 
 **示例 2：Analyze 负载**
 
-![OLTP](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/internal_stats.png)
+![OLTP](../../_assets/09cfd1f4864e615a35c27b17.webp)
 
 集群中只有 analyze 语句运行：
 
@@ -220,7 +220,7 @@ StmtPrepare 每秒执行次数远大于 StmtClose，说明应用程序存在 pre
 
 在以下 TPC-C 负载中，每个 TiDB 和 TiKV 配置了 16 核 CPU，PD 配置了 4 核 CPU。
 
-![TPC-C](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/tpcc_cpu_memory.png)
+![TPC-C](../../_assets/e445aada56d13c369a51249b.webp)
 
 - TiDB 的平均、最大和 delta CPU 使用率分别为 761%、934% 和 322%。最大内存使用率为 6.86 GiB。
 - TiKV 的平均、最大和 delta CPU 使用率分别为 1343%、1505% 和 283%。最大内存使用率为 27.1 GiB。
@@ -255,7 +255,7 @@ Read traffic 和 Write traffic 面板可以帮助你深入分析 TiDB 集群内�
 
 以下是 TPC-C 负载中读写流量的示例。
 
-![TPC-C](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/tpcc_read_write_traffic.png)
+![TPC-C](../../_assets/5188847639237f3f9548c4a3.webp)
 
 - 读流量
     - `TiDB -> Client`：14.2 MB/s
@@ -268,7 +268,7 @@ Read traffic 和 Write traffic 面板可以帮助你深入分析 TiDB 集群内�
     - `TiKV -> Rocksdb`：109 MB/s
     - `RocksDB Compaction`：567 MB/s
 
-![TPC-C](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/tpcc_read_write_traffic.png)
+![TPC-C](../../_assets/5188847639237f3f9548c4a3.webp)
 
 **示例 2：启用 Titan 前后的写流量**
 
@@ -282,7 +282,7 @@ Read traffic 和 Write traffic 面板可以帮助你深入分析 TiDB 集群内�
     - `TiKV -> Rocksdb`：753 MB/s
     - `RocksDB Compaction`：10.6 GB/s
 
-    ![Titan 禁用](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/titan_disable.png)
+    ![Titan 禁用](../../_assets/ad08b88ee89204e53d2c0d65.webp)
 
 - 启用 Titan 后的写流量
 
@@ -292,7 +292,7 @@ Read traffic 和 Write traffic 面板可以帮助你深入分析 TiDB 集群内�
     - `TiKV -> Rocksdb`：1.21 GB/s
     - `RocksDB Compaction`：4.68 MB/s
 
-    ![Titan 启用](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/titan_enable.png)
+    ![Titan 启用](../../_assets/3e5e432e529637d955a2ae77.webp)
 
 ### Query 延迟分解和关键的延迟指标
 
@@ -322,7 +322,7 @@ Duration 面板包含了所有语句的 99 延迟和每种 SQL 类型的平均�
 
 **示例 1：disconnection/s 过高**
 
-![high disconnection/s](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/high_disconnections.png)
+![high disconnection/s](../../_assets/2d1a389b5ffa29a3df798c44.webp)
 
 在此负载中：
 
@@ -332,7 +332,7 @@ Duration 面板包含了所有语句的 99 延迟和每种 SQL 类型的平均�
 
 **示例 2：用户响应时间的瓶颈在 TiDB 中**
 
-![TiDB is the Bottleneck](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/tpcc_duration_idle.png)
+![TiDB is the Bottleneck](../../_assets/6b4ced7c1ba2c87b5e287482.webp)
 
 在此 TPC-C 负载中：
 
@@ -343,7 +343,7 @@ Duration 面板包含了所有语句的 99 延迟和每种 SQL 类型的平均�
 
 **示例 3：用户响应时间的瓶颈不在 TiDB 中**
 
-![TiDB is not the Bottleneck](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/cloud_query_long_idle.png)
+![TiDB is not the Bottleneck](../../_assets/817e3fde295782bdceec9d4c.webp)
 
 在此负载中，平均 query 延迟为 1.69 ms，事务中连接空闲时间 `avg-in-txn` 为 18 ms。说明事务中，TiDB 平均花了 1.69 ms 处理完一个 SQL 语句之后，需要等待 18 ms 才能收到下一条语句。
 
@@ -373,13 +373,13 @@ avg Query Duration = avg Get Token + avg Parse Duration + avg Compile Duration +
 
 **示例 1：数据库瓶颈在 compile 阶段**
 
-![Compile](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/long_compile.png)
+![Compile](../../_assets/bfa68f585439eb30b212bd53.webp)
 
 此图中 parse、compile 和 execute 阶段的平均时间分别为 17.1 us、729 us 和 681 us。因为应用使用 query 命令接口，无法使用执行计划缓存，所以 compile 阶段延迟高。
 
 **示例 2：数据库瓶颈在 execute 阶段**
 
-![Execute](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/long_execute.png)
+![Execute](../../_assets/f4cd256f94f6425954bbde2f.webp)
 
 在此 TPC-C 负载中，parse、compile 和 execute 阶段的平均时间分别为 7.39us、38.1us 和 12.8ms。query 延迟的瓶颈在于 execute 阶段。
 
@@ -395,7 +395,7 @@ TSO 等待的时间记录为 TSO WAIT，TSO 请求的网络时间记录为 TSO R
 - 读的 KV 请求常见类型：Get、BatchGet 和 Cop
 - 写的 KV 请求常见类型：PessimisticLock，二阶段提交的 Prewrite 和 Commit
 
-![Execute](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/execute_phase.png)
+![Execute](../../_assets/b8430e6477151487d0dceebf.webp)
 
 这一部分的指标对应以下三个面板：
 
@@ -416,19 +416,19 @@ Avg TiDB KV Request Duration 和 Avg TiKV GRPC Duration 的差值跟网络流量
 
 **示例 1：同机器低负载的集群**
 
-![Same Data Center](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/oltp_kv_tso.png)
+![Same Data Center](../../_assets/229897f65b519c36411008e0.webp)
 
 在此负载中，TiDB 侧平均 Prewrite 请求延迟为 925 us，TiKV 内部 kv_prewrite 平均处理延迟为 720 us，相差 200 us 左右，是同机房内正常的延迟。TSO wait 平均延迟 206 us，rpc 时间为 144 us。
 
 **示例 2：公有云集群，负载正常**
 
-![Cloud Env ](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/cloud_kv_tso.png)
+![Cloud Env ](../../_assets/80a6e8facee01d992c0e28e9.webp)
 
 在此示例中，TiDB 集群部署在同一个地区的不同机房。TiDB 侧平均 Commit 请求延迟为 12.7 ms，TiKV 内部 kv_commit 平均处理延迟为 10.2 ms，相差 2.5 ms 左右。TSO wait 平均延迟为 3.12 ms，rpc 时间为 693 us。
 
 **示例 3：公有云集群，资源严重过载**
 
-![Cloud Env, TiDB Overloaded](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/cloud_kv_tso_overloaded.png)
+![Cloud Env, TiDB Overloaded](../../_assets/62fb0be1f78977a5d51c255d.webp)
 
 在此示例中，TiDB 集群部署在同一个地区的不同机房，TiDB 网络和 CPU 资源严重过载。TiDB 侧平均 BatchGet 请求延迟为 38.6 ms，TiKV 内部 kv_batch_get 平均处理延迟为 6.15 ms，相差超过 32 ms，远高于正常值。TSO wait 平均延迟为 9.45 ms，rpc 时间为 14.3 ms。
 
@@ -444,7 +444,7 @@ TiKV 对于写请求的处理流程如下：
     - Store 线程负责处理 Raft 消息和新的 `proposals`。当收到新的 `proposals` 时，leader 节点的 store 线程会写入本地 Raft DB，并将消息复制到多个 follower 节点。当这个 `proposals` 在多数实例持久化成功之后，`proposals` 成功被提交。
     - Apply 线程负责将提交的数据写入到 KV DB 中。当写操作的数据被成功地写入 KV 数据库中时，Apply 线程会通知外层请求写请求已经完成。
 
-![TiKV Write](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/store_apply.png)
+![TiKV Write](../../_assets/ba69671f8f2050550843bef3.webp)
 
 Storage Async Write Duration 指标记录写请求进入 raftstore 之后的延迟，采集的粒度具体到每个请求的级别。
 
@@ -469,17 +469,17 @@ avg Storage Async Write Duration  = avg Store Duration + avg Apply Duration
 
 v5.3.0：
 
-![v5.3.0](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/v5.3.0_store_apply.png)
+![v5.3.0](../../_assets/b088a839ad86982ba983d517.webp)
 
 v5.4.0：
 
-![v5.4.0](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/v5.4.0_store_apply.png)
+![v5.4.0](../../_assets/9ee7651351b91a6e3a09726d.webp)
 
 **示例 2：Store Duration 瓶颈明显**
 
 应用以上公式：10.1 ms ~= 9.81 ms + 0.304 ms，说明写请求的延迟瓶颈在 Store Duration。
 
-![Store](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/cloud_store_apply.png)
+![Store](../../_assets/4a341950d3688c3ef6d99c6f.webp)
 
 #### Commit Log Duration、Append Log Duration 和 Apply Log Duration
 
@@ -516,15 +516,15 @@ v5.4.0 版本，一个写密集的 OLTP 负载 QPS 比 v5.3.0 提升了 14%。�
 
 v5.3.0：
 
-![v5.3.0](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/v5.3.0_commit_append_apply.png)
+![v5.3.0](../../_assets/c0aa0b333323e36d287d5b87.webp)
 
 v5.4.0：
 
-![v5.4.0](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/v5.4.0_commit_append_apply.png)
+![v5.4.0](../../_assets/bd94123d08683968131db817.webp)
 
 **示例 2：Commit Log Duration 瓶颈明显的例子**
 
-![Store](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/cloud_append_commit_apply.png)
+![Store](../../_assets/e7453c828c847dcf9db53a01.webp)
 
 - 平均 Append Log Duration = 4.38 ms
 - 平均 Commit Log Duration = 7.92 ms
@@ -542,4 +542,4 @@ Store 线程的 Commit Log Duration 明显比 Apply Log Duration 高，并且 Ap
 
 导入方法如图所示：
 
-![Store](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/import_dashboard.png)
+![Store](../../_assets/1bb959b4c7705b4bbdbefbf2.webp)

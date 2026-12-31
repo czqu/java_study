@@ -231,21 +231,21 @@ WARNING: You will have to accept the terms of service to use Build Scan.
 
 You will need to activate the Build Scan by using your email:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/build-scan-prompt.png[]
+image::../../../../../_assets/3e6c82d80ab7dea22e498260.webp[]
 
 You will receive the final link to the scan in your inbox which should look as follows:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/build-scan-results.png[]
+image::../../../../../_assets/66fbad8ad73fa28adb4715c2.webp[]
 
 Open the **Dependencies** tab in the menu and expand `compileClasspath`, `runtimeClasspath`, `testCompileClasspath`, and `testRuntimeClasspath`:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/build-scan-dependencies.png[]
+image::../../../../../_assets/fbacd60b5e7861295292178a.webp[]
 
 As expected, we can see the declared dependencies `junit` and `guava` are used by Gradle to compile, run, and test the app.
 
 Expand `com.google.guava:guava:33.8.0-jre` and `org.junit.jupiter:junit-jupiter:6.0.1` in the window:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/build-scan-trans-dependencies.png[]
+image::../../../../../_assets/abeb1f9e2638de3951c9f23b.webp[]
 
 There are several transitive dependencies under `junit` and `guava`.
 For example, the `com.google.errorprone:error_prone_annotations:2.52.0` transitive dependency comes from the `com.google.guava:guava:33.8.0-jre` dependency.
@@ -273,11 +273,11 @@ junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "jun
 
 If you change the file using IntelliJ, don't forget to click the `sync` Gradle button:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/intellij-idea-dep-man.png[]
+image::../../../../../_assets/ee3f25ca77e778bb8bd3c997.webp[]
 
 Run `./gradlew build --scan` and view the Build Scan results:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/build-scan-change.png[]
+image::../../../../../_assets/3d426ee4128a57b2db9609f7.webp[]
 
 Run `./gradlew :app:dependencies` in the terminal to check the changes in the dependency tree:
 

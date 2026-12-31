@@ -37,7 +37,7 @@ In plain words
 
 Flowchart
 
-![Subclass Sandbox flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/subclass-sandbox/etc/subclass-sandbox-flowchart.png)
+![Subclass Sandbox flowchart](../../../_assets/7eb5281a7fc34ef990c13057.webp)
 
 ## Programmatic Example of Subclass Sandbox Pattern in Java
 

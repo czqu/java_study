@@ -11,7 +11,7 @@ tags:
   - "Algorithms"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0311-quadtree.jpg)
+![](../../../../_assets/c23379d45ac6e5755000c4de.webp)
 
 Let's explore another data structure to find nearby restaurants on Yelp or Google Maps.
 

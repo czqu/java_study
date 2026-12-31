@@ -12,7 +12,7 @@ sync-diff-inspector 支持对分库分表场景进行数据校验。例如有多
 
 使用 `Datasource config` 对 `table-0` 进行特殊配置，设置对应 `rules`，配置上游表与下游表的映射关系。这种配置方式需要对所有分表进行设置，适合上游分表数量较少，且分表的命名规则没有规律的场景。场景如图所示：
 
-![shard-table-sync-1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/shard-table-sync-1.png)
+![shard-table-sync-1](../../../_assets/3421f03ca19459e6d1783e96.webp)
 
 sync-diff-inspector 完整的示例配置如下：
 
@@ -81,7 +81,7 @@ target-table = "table-0"     # 目标表名
 
 当上游分表较多，且所有分表的命名都符合一定的规则时，则可以使用 `table-rules` 进行配置。场景如图所示：
 
-![shard-table-sync-2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/shard-table-sync-2.png)
+![shard-table-sync-2](../../../_assets/2e7bb638d47f6e99d62c2f1e.png)
 
 sync-diff-inspector 完整的示例配置如下：
 

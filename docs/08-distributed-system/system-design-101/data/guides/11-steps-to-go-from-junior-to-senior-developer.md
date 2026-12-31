@@ -11,7 +11,7 @@ tags:
   - software-engineering
 ---
 
-![](https://assets.bytebytego.com/diagrams/0243-junior-to-senior-developer-roadmap.png)
+![](../../../../_assets/de141357f5177520ff81382b.webp)
 
 ## 1. Collaboration Tools
 

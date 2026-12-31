@@ -42,7 +42,7 @@ The synchronization policy requires that the proxy send the message to the upstr
 
 As shown below, after the client sends the request to the Proxy, the proxy would send the message to the server synchronously. When the proxy receives the result, it returns to the client.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking/transmission-policy-synchronous.png)
+![](../../../../../_assets/72e39ca94a413698ace9680b.webp)
 
 The asynchronous batch policy means that the data is sent to the upstream server in batches asynchronously. This policy is more common because most protocols in SkyWalking are primarily based on data reporting. We think using the queue as a buffer could have a good effect. The asynchronous batch policy is executed according to the following steps:
 
@@ -58,7 +58,7 @@ The advantage of using queues is:
 
 As shown below, after the proxy receives the message, the proxy would wrap the message as an event and push it to the queue. The message sender would take batch events from the queue and send them to the upstream OAP.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking/transmission-policy-asynchronous.png)
+![](../../../../../_assets/7613919d9ccd4fda71667577.webp)
 
 ### Routing
 
@@ -66,11 +66,11 @@ Routing algorithms are used to route messages to a single upstream server node.
 
 The Round-Robin algorithm selects nodes in order from the list of upstream service nodes. The advantage of this algorithm is that the number of times each node is selected is average. When the size of the data is close to the same, each upstream node can handle the same quantity of data content.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking//routing-round-robin.png)
+![](../../../../../_assets/6de86cf05ba3063f55eb3275.png)
 
 With the Weight Round-Robin, each upstream server node has a corresponding routing weight ratio. The difference from Round-Robin is that each upstream node has more chances to be routed according to its weight. This algorithm is more suitable to use when the upstream server node machine configuration is not the same.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking//routing-weight-round-robin.png)
+![](../../../../../_assets/3391087f2f6cee31a4184572.png)
 
 The Fixed algorithm is a hybrid algorithm. It can ensure that the same data is routed to the same upstream server node, and when the upstream server scales out, it still maintains routing to the same node; unless the upstream node does not exist, it will reroute. This algorithm is mainly used in the SkyWalking Meter protocol because this protocol needs to ensure that the metrics of the same service instance are sent to the same OAP node.
 The Routing steps are as follows:
@@ -87,7 +87,7 @@ As shown below, the image is divided into two parts:
 1. The left side represents that the same data content always is routed to the same server node.
 2. The right side represents the data routing algorithm. Get the number from the data, and use the remainder algorithm to obtain the position.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking//routing-fixed.png)
+![](../../../../../_assets/dd96b316c0c8237ebf649121.webp)
 
 We choose to use a combination of Round-Robin and Fixed algorithm for routing:
 
@@ -123,7 +123,7 @@ After the system is deployed, the Satellite would accept the traffic from the Cl
 
 As shown below, a single client still maintains a connection with a single Satellite, Satellite would establish the connection with each OAP, and load balance message to the OAP node.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking/skywalking-satellites.png)
+![](../../../../../_assets/6802b33f1571d09f79fb380c.webp)
 
 When scaling Satellite, we need to deploy the [SWCK](https://github.com/apache/skywalking-swck) adapter and configure the HPA in Kubernetes. SWCK is a platform for the SkyWalking users, provisions, upgrades, maintains SkyWalking relevant components, and makes them work natively on Kubernetes.
 
@@ -228,7 +228,7 @@ kubectl port-forward -n skywalking-system  service/skywalking-system-ui 8080:80
 
 Next, please open your browser and visit `http://localhost:8080/` and create a new item on the dashboard. The SkyWalking Web UI pictured below shows how the data content is applied.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking/mesh-count-conf.png)
+![](../../../../../_assets/421d2473492f32e60ccebee0.webp)
 
 #### Scaling OAP
 
@@ -242,7 +242,7 @@ kubectl scale --replicas=3 -n skywalking-system deployment/skywalking-system-oap
 
 After a period of time, you will see that the number of OAPs becomes 3, and the ALS traffic is balanced to each OAP.
 
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking/mesh-count-list.png)
+![](../../../../../_assets/f70c22ad801c84ddd246b78d.webp)
 
 ### Satellite Scaling
 
@@ -297,4 +297,4 @@ By observing the “number of connections” metric, we would be able to see tha
 ```shell
 swctl metrics linear --name satellite_service_grpc_connect_count --service-name satellite::satellite-service
 ```
-![](https://skywalking.apache.org/blog/2022-01-24-scaling-with-apache-skywalking/satellite-connection-metrics.png)
+![](../../../../../_assets/20d0082da9468a43058ed5dd.webp)

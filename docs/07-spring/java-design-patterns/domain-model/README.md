@@ -36,7 +36,7 @@ In plain words
 
 Mind map
 
-![Domain Model mind map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/domain-model/etc/domain-model-mind-map.png)
+![Domain Model mind map](../../../_assets/43038ea9170c365c979becec.webp)
 
 ## Programmatic Example of Domain Model Pattern in Java
 

@@ -5,7 +5,7 @@
 
 [[img-distrib-fetch]]
 .分布式搜索的取回阶段
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0902.png["分布式搜索的取回阶段"]
+image::../../../_assets/e9fc75f900e64235eadcd695.webp["分布式搜索的取回阶段"]
 
 分布式阶段由以下步骤构成：
 

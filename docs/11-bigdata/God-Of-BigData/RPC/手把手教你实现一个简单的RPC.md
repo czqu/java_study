@@ -6,16 +6,16 @@
 远程调用时，要能够像本地调用一样方便，让调用者感知不到远程调用的逻辑。
 还是以计算器Calculator为例，如果实现类CalculatorImpl是放在本地的，那么直接调用即可：
 
-![116e0941623cad855218ce0f2372f72d](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/RPC/%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84RPC.resources/35D32263-56C5-4251-A767-968E1CDD5AA0.png)
+![116e0941623cad855218ce0f2372f72d](../../../_assets/7a1f359ef393298b68dc806c.png)
 
 现在系统变成分布式了，CalculatorImpl和调用方不在同一个地址空间，那么就必须要进行远程过程调用：
 
-![6163b3c7bf343d2704baf8191a4bb14b](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/RPC/%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84RPC.resources/C94525C4-DC16-41E4-973D-7B438683B64C.png)
+![6163b3c7bf343d2704baf8191a4bb14b](../../../_assets/ed2e28d6317ecece120d644d.png)
 
 那么如何实现远程过程调用，也就是RPC呢，一个完整的RPC流程，可以用下面这张图来描述：
 
 
-![e0876518a5b3b62cee126075de90d50d](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/RPC/%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0%E5%AE%9E%E7%8E%B0%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84RPC.resources/D40C4121-5F8D-46FA-B8F0-5F45B9DE1CA0.png)
+![e0876518a5b3b62cee126075de90d50d](../../../_assets/e73e81bccf8a339124a68c2e.png)
 
 其中左边的Client，对应的就是前面的Service A，而右边的Server，对应的则是Service B。
 下面一步一步详细解释一下。

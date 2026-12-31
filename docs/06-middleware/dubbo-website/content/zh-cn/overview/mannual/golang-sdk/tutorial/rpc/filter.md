@@ -15,7 +15,7 @@ Filter 过滤器会动态拦截请求（request）或响应（response），以�
 
 Filter 工作原理如下图所示：
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/framework/filter.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/5f36a96abf5b15898807cdda.webp"/>
 
 
 ## 使用方式

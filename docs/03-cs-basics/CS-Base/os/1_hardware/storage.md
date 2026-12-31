@@ -10,7 +10,7 @@
 
 在回答这个问题之前，我们先来看看「**存储器的层次结构**」，好让我们对存储器设备有一个整体的认识。
 
-![](https://raw.githubusercontent.com/xiaolincoder/ImageHost3/main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E5%AD%98%E5%82%A8%E5%99%A8/%E5%AD%98%E5%82%A8%E5%99%A8%E6%8F%90%E7%BA%B2.png)
+![](../../../../_assets/5d2d2dc0a5a9e737fd2f03c3.webp)
 
 ---
 
@@ -34,7 +34,7 @@ CPU Cache 通常会分为 **L1、L2、L3 三层**，其中 L1 Cache 通常分成
 当我们大脑记忆中没有资料的时候，可以从书桌或书架上拿书来阅读，那我们桌子上的书，就好比**内存**，我们虽然可以一伸手就可以拿到，但读写速度肯定远慢于寄存器，那图书馆书架上的书，就好比**硬盘**，能存储的数据非常大，但是读写速度相比内存差好几个数量级，更别说跟寄存器的差距了。
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/存储结构/学习与存储层次关系.png)
+![](../../../../_assets/c523cce2cd8ff8dcc4ce755b.webp)
 
 
 我们从图书馆书架取书，把书放到桌子上，再阅读书，我们大脑就会记忆知识点，然后再经过大脑思考，这一系列过程相当于，数据从硬盘加载到内存，再从内存加载到 CPU 的寄存器和 Cache 中，然后再通过 CPU 进行处理和计算。
@@ -47,7 +47,7 @@ CPU 里的寄存器和 Cache，是整个计算机存储器中价格最贵的，�
 存储器通常可以分为这么几个级别：
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/存储结构/存储区分级.png)
+![](../../../../_assets/1f07e25b7dded50fdd354204.webp)
 
 - 寄存器；
 - CPU Cache；
@@ -81,7 +81,7 @@ SRAM 之所以叫「静态」存储器，是因为只要有电，数据就可以
 
 CPU 的高速缓存，通常可以分为 L1、L2、L3 这样的三层高速缓存，也称为一级缓存、二级缓存、三级缓存。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/存储结构/CPU-Cache.png)
+![](../../../../_assets/86a031d31ddea78283bcbce3.webp)
 
 
 #### L1 高速缓存
@@ -167,13 +167,13 @@ CPU 并不会直接和每一种存储器设备直接打交道，而是每一种�
 
 比如，CPU Cache 的数据是从内存加载过来的，写回数据的时候也只写回到内存，CPU Cache 不会直接把数据写到硬盘，也不会直接从硬盘加载数据，而是先加载到内存，再从内存加载到 CPU Cache 中。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/存储结构/存储器的层次关系图.png)
+![](../../../../_assets/975560e31000e93e2d2da8db.webp)
 
 所以，**每个存储器只和相邻的一层存储器设备打交道，并且存储设备为了追求更快的速度，所需的材料成本必然也是更高，也正因为成本太高，所以 CPU 内部的寄存器、L1\L2\L3 Cache 只好用较小的容量，相反内存、硬盘则可用更大的容量，这就我们今天所说的存储器层次结构**。
 
 另外，当 CPU 需要访问内存中某个数据的时候，如果寄存器有这个数据，CPU 就直接从寄存器取数据即可，如果寄存器没有这个数据，CPU 就会查询 L1 高速缓存，如果 L1 没有，则查询 L2 高速缓存，L2 还是没有的话就查询 L3 高速缓存，L3 依然没有的话，才去内存中取数据。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/存储结构/缓存体系1.png)
+![](../../../../_assets/e688cd8a84e8b027ddba4f75.webp)
 
 所以，存储层次结构也形成了**缓存**的体系。
 
@@ -186,7 +186,7 @@ CPU 并不会直接和每一种存储器设备直接打交道，而是每一种�
 
 下面这张表格是不同层级的存储器之间的成本对比图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/存储结构/存储器成本的对比.png)
+![](../../../../_assets/4feb61ef5c419b3c8f78a482.webp)
 
 你可以看到 L1 Cache 的访问延时是 1 纳秒，而内存已经是 100 纳秒了，相比 L1 Cache 速度慢了 `100` 倍。另外，机械硬盘的访问延时更是高达 10 毫秒，相比 L1 Cache 速度慢了 `10000000` 倍，差了好几个数量级别。
 
@@ -236,6 +236,6 @@ SSD 随机访问延时是 150 微秒，所以 **CPU L1 Cache 比 SSD 快 `150000
 
 准备入冬了，一起来抱团取暖吧，加群方式很简单，只需要加我的微信二维码，备注「**加群**」即可。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 
 **哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF**

@@ -41,7 +41,7 @@ Roadmap 时间点：
 
 开源生态：
 
-![sentinel-opensource-cloud-native-landscape-202006](https://user-images.githubusercontent.com/9434884/84338449-a9497e00-abce-11ea-8c6a-473fe477b9a1.png)
+![sentinel-opensource-cloud-native-landscape-202006](../../../_assets/3dfd5775d8b9749ba0b36c57.webp)
 
 ## 流量治理组件
 

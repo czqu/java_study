@@ -38,7 +38,7 @@
 
 项目演示地址： [https://www.macrozheng.com/admin/index.html](https://www.macrozheng.com/admin/index.html)  
 
-![后台管理系统功能演示](https://raw.githubusercontent.com/macrozheng/mall/dcaa93b3150352e5044708d7211b5bed0af4509f/document/resource/mall_admin_show.png)
+![后台管理系统功能演示](../../_assets/a659a2d42c56d03271274a63.png)
 
 #### 前台商城系统
 
@@ -46,7 +46,7 @@
 
 项目演示地址（将浏览器切换为手机模式效果更佳）：[https://www.macrozheng.com/app/](https://www.macrozheng.com/app/)
 
-![前台商城系统功能演示](https://raw.githubusercontent.com/macrozheng/mall/dcaa93b3150352e5044708d7211b5bed0af4509f/document/resource/re_mall_app_show.jpg)
+![前台商城系统功能演示](../../_assets/8b83783472b6a1f91710aaa2.webp)
 
 ### 组织结构
 
@@ -117,11 +117,11 @@ mall
 
 ##### 系统架构图
 
-![系统架构图](https://raw.githubusercontent.com/macrozheng/mall/dcaa93b3150352e5044708d7211b5bed0af4509f/document/resource/re_mall_system_arch.jpg)
+![系统架构图](../../_assets/1b738eb8fe3e334952b239fe.webp)
 
 ##### 业务架构图
 
-![业务架构图](https://raw.githubusercontent.com/macrozheng/mall/dcaa93b3150352e5044708d7211b5bed0af4509f/document/resource/re_mall_business_arch.jpg)
+![业务架构图](../../_assets/39f252e4e930300131384f12.webp)
 
 #### 模块介绍
 
@@ -139,7 +139,7 @@ mall
 
 #### 开发进度
 
-![项目开发进度图](https://raw.githubusercontent.com/macrozheng/mall/dcaa93b3150352e5044708d7211b5bed0af4509f/document/resource/re_mall_dev_flow.jpg)
+![项目开发进度图](../../_assets/35628895127856a18d3917a3.webp)
 
 ## 环境搭建
 
@@ -205,7 +205,7 @@ mall
 
 加微信群交流，关注公众号「**macrozheng**」，回复「**加群**」即可。
 
-![公众号图片](https://raw.githubusercontent.com/macrozheng/mall/dcaa93b3150352e5044708d7211b5bed0af4509f/document/resource/qrcode_for_macrozheng_258.jpg)
+![公众号图片](../../_assets/8a08960f7f9d0f070f762cbc.webp)
 
 ## 许可证
 

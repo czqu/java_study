@@ -19,7 +19,7 @@ head:
 
 关系型数据库中，我们的数据都被存放在了各种表中（比如用户表），表中的每一行就存放着一条数据（比如一个用户的信息）。
 
-![关系型数据库表关系](https://oss.javaguide.cn/java-guide-blog/5e3c1a71724a38245aa43b02_99bf70d46cc247be878de9d3a88f0c44.png)
+![关系型数据库表关系](../../../_assets/58e29ee542dc4590be77ea15.png)
 
 大部分关系型数据库都使用 SQL 来操作数据库中的数据。并且，大部分关系型数据库都支持事务的四大特性(ACID)。
 
@@ -45,7 +45,7 @@ SQL 可以帮助我们：
 
 ### 什么是 MySQL？
 
-![](https://oss.javaguide.cn/github/javaguide/csdn/20210327143351823.png)
+![](../../../_assets/d087b6d9b8043b15f4e363a6.webp)
 
 **MySQL 是一种关系型数据库，主要用于持久化存储我们的系统中的一些数据比如用户信息。**
 
@@ -86,7 +86,7 @@ MySQL 字段类型可以简单分为三大类：
 
 下面这张图不是我画的，忘记是从哪里保存下来的了，总结的还蛮不错的。
 
-![MySQL 常见字段类型总结](https://oss.javaguide.cn/github/javaguide/mysql/summary-of-mysql-field-types.png)
+![MySQL 常见字段类型总结](../../../_assets/7b7008d434e75ed1dfe0add1.webp)
 
 MySQL 字段类型比较多，我这里会挑选一些日常开发使用很频繁且面试常问的字段类型，以面试问题的形式来详细介绍。如无特殊说明，针对的都是 InnoDB 存储引擎。
 
@@ -234,7 +234,7 @@ MySQL 中没有专门的布尔类型，`BOOL` 和 `BOOLEAN` 是 `TINYINT(1)` 的
 
 下图是 MySQL 的一个简要架构图，从下图你可以很清晰的看到客户端的一条 SQL 语句在 MySQL 内部是如何执行的。
 
-![](https://oss.javaguide.cn/javaguide/13526879-3037b144ed09eb88.png)
+![](../../../_assets/a29e1b4b00b1e16126a98882.png)
 
 从上图可以看出， MySQL 主要由下面几部分构成：
 
@@ -253,7 +253,7 @@ MySQL 核心在于存储引擎，想要深入学习 MySQL，必定要深入研�
 
 MySQL 支持多种存储引擎，你可以通过 `SHOW ENGINES` 命令来查看 MySQL 支持的所有存储引擎。
 
-![查看 MySQL 提供的所有存储引擎](https://oss.javaguide.cn/github/javaguide/mysql/image-20220510105408703.png)
+![查看 MySQL 提供的所有存储引擎](../../../_assets/894ee8dd07aaf2f4f4a26d56.png)
 
 从上图我们可以查看出， MySQL 当前默认的存储引擎是 InnoDB。并且，所有的存储引擎中只有 InnoDB 是事务性存储引擎，也就是说只有 InnoDB 支持事务。
 
@@ -293,7 +293,7 @@ mysql> SHOW VARIABLES  LIKE '%storage_engine%';
 - InnoDB 存储引擎详细介绍：<https://dev.mysql.com/doc/refman/8.0/en/innodb-storage-engine.html> 。
 - 其他存储引擎详细介绍：<https://dev.mysql.com/doc/refman/8.0/en/storage-engines.html> 。
 
-![](https://oss.javaguide.cn/github/javaguide/mysql/image-20220510155143458.png)
+![](../../../_assets/cd125a6272508aa3685f0a9c.png)
 
 ### MySQL 存储引擎架构了解吗？
 
@@ -301,7 +301,7 @@ MySQL 存储引擎采用的是 **插件式架构** ，支持多种存储引擎�
 
 下图展示了具有可插拔存储引擎的 MySQL 架构：
 
-![MySQL architecture diagram showing connectors, interfaces, pluggable storage engines, the file system with files and logs.](https://oss.javaguide.cn/github/javaguide/mysql/mysql-architecture.png)
+![MySQL architecture diagram showing connectors, interfaces, pluggable storage engines, the file system with files and logs.](../../../_assets/510e58ce3aa0e79f0a9f6e98.webp)
 
 你还可以根据 MySQL 定义的存储引擎实现标准接口来编写一个属于自己的存储引擎。这些非官方提供的存储引擎可以称为第三方存储引擎，区别于官方存储引擎。像目前最常用的 InnoDB 其实刚开始就是一个第三方存储引擎，后面由于过于优秀，其被 Oracle 直接收购了。
 
@@ -339,7 +339,7 @@ MyISAM 不支持，而 InnoDB 支持。
 
 阿里的《Java 开发手册》也是明确规定禁止使用外键的。
 
-![](https://oss.javaguide.cn/github/javaguide/mysql/image-20220510090309427.png)
+![](../../../_assets/1364b701baa068c7afa9c45f.png)
 
 不过，在代码中进行约束的话，对程序员的能力要求更高，具体是否要采用外键还是要根据你的项目实际情况而定。
 
@@ -369,7 +369,7 @@ InnoDB 引擎中，其数据文件本身就是索引文件。相比 MyISAM，索
 
 InnoDB 的性能比 MyISAM 更强大，不管是在读写混合模式下还是只读模式下，随着 CPU 核数的增加，InnoDB 的读写能力呈线性增长。MyISAM 因为读写不能并发，它的处理能力跟核数没关系。
 
-![InnoDB 和 MyISAM 性能对比](https://oss.javaguide.cn/github/javaguide/mysql/innodb-myisam-performance-comparison.png)
+![InnoDB 和 MyISAM 性能对比](../../../_assets/a4e03ec12336dd3168039505.webp)
 
 **8、数据缓存策略和机制实现不同。**
 
@@ -387,7 +387,7 @@ InnoDB 使用缓冲池（Buffer Pool）缓存数据页和索引页，MyISAM 使�
 
 最后，再分享一张图片给你，这张图片详细对比了常见的几种 MySQL 存储引擎。
 
-![常见的几种 MySQL 存储引擎对比](https://oss.javaguide.cn/github/javaguide/mysql/comparison-of-common-mysql-storage-engines.png)
+![常见的几种 MySQL 存储引擎对比](../../../_assets/d9946ffec274fe507d441ca9.webp)
 
 ### MyISAM 和 InnoDB 如何选择？
 
@@ -483,7 +483,7 @@ InnoDB 的二级索引叶子记录同时保存索引列和主键值。如果还�
 
 假设 `id` 是主键，`score` 上有一个二级索引。按分数查 `id` 和查 `name`，走的是同一条索引，为什么后者还要回表？
 
-![按 score 查询 id 可直接从二级索引返回，查询 name 则要用主键回表](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index/innodb-covering-index.svg)
+![按 score 查询 id 可直接从二级索引返回，查询 name 则要用主键回表](../../../_assets/bdc13de09c2dd5143cd19fe1.svg)
 
 ### 请解释一下 MySQL 的联合索引及其最左前缀原则
 
@@ -519,7 +519,7 @@ CREATE TABLE `student` (
 
 2、下面我们分别测试三条不同的 SQL 语句。
 
-![](https://oss.javaguide.cn/github/javaguide/database/mysql/leftmost-prefix-matching-rule.png)
+![](../../../_assets/90428cde3822cac556a7ec31.png)
 
 ```sql
 # 可以命中索引
@@ -595,7 +595,7 @@ SELECT sql_no_cache COUNT(*) FROM usr;
 
 MySQL 5.6 开始，查询缓存已默认禁用。MySQL 8.0 开始，已经不再支持查询缓存了（具体可以参考这篇文章：[MySQL 8.0: Retiring Support for the Query Cache](https://dev.mysql.com/blog-archive/mysql-8-0-retiring-support-for-the-query-cache/)）。
 
-![MySQL 8.0: Retiring Support for the Query Cache](https://oss.javaguide.cn/github/javaguide/mysql/mysql8.0-retiring-support-for-the-query-cache.png)
+![MySQL 8.0: Retiring Support for the Query Cache](../../../_assets/e73fcb598fc5c117454741f3.webp)
 
 ## ⭐️MySQL 日志
 
@@ -613,7 +613,7 @@ MySQL 5.6 开始，查询缓存已默认禁用。MySQL 8.0 开始，已经不再
 
 具体的刷盘时机和崩溃恢复过程见 [MySQL 三大日志详解](./mysql-logs.md)。相关面试题和答案收录在[《Java 面试指北》](../../zhuanlan/java-mian-shi-zhi-bei.md)里。
 
-![《Java 面试指北》技术面试题篇](https://oss.javaguide.cn/javamianshizhibei/technical-interview-questions.png)
+![《Java 面试指北》技术面试题篇](../../../_assets/48c3d6abb38349636e60e1e9.png)
 
 已有阅读权限的同学可以查看[语雀原文](https://www.yuque.com/snailclimb/mf2z3k/zr4kfk)和[原帖中的访问密码](https://t.zsxq.com/avfM0)。
 
@@ -639,7 +639,7 @@ MySQL 5.6 开始，查询缓存已默认禁用。MySQL 8.0 开始，已经不再
 
 事务会把这两个操作就可以看成逻辑上的一个整体，这个整体包含的操作要么都成功，要么都要失败。这样就不会出现小明余额减少而小红的余额却并没有增加的情况。
 
-![事务示意图](https://oss.javaguide.cn/github/javaguide/mysql/%E4%BA%8B%E5%8A%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png)
+![事务示意图](../../../_assets/4826d83147b551d1a03e6253.png)
 
 ### 什么是数据库事务？
 
@@ -660,11 +660,11 @@ SQL1,SQL2...
 COMMIT;
 ```
 
-![数据库事务示意图](https://oss.javaguide.cn/github/javaguide/mysql/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BA%8B%E5%8A%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png)
+![数据库事务示意图](../../../_assets/d0686d7bcd60ccbaf646cbbf.png)
 
 另外，关系型数据库（例如：`MySQL`、`SQL Server`、`Oracle` 等）事务都有 **ACID** 特性：
 
-![ACID](https://oss.javaguide.cn/github/javaguide/mysql/ACID.png)
+![ACID](../../../_assets/beacbc2cf2d02eea91a0288d.png)
 
 1. **原子性**（`Atomicity`）：事务是最小的执行单位，不允许分割。事务的原子性确保动作要么全部完成，要么完全不起作用；
 2. **一致性**（`Consistency`）：执行事务前后，数据保持一致，例如转账业务中，无论事务是否成功，转账者和收款人的总额应该是不变的；
@@ -673,7 +673,7 @@ COMMIT;
 
 🌈 这里要额外补充一点：**只有保证了事务的持久性、原子性、隔离性之后，一致性才能得到保障。也就是说 A、I、D 是手段，C 是目的！** 想必大家也和我一样，被 ACID 这个概念被误导了很久! 我也是看周志明老师的公开课[《周志明的软件架构课》](https://time.geekbang.org/opencourse/intro/100064201)才搞清楚的（多看好书！！！）。
 
-![AID->C](https://oss.javaguide.cn/github/javaguide/mysql/AID-%3EC.png)
+![AID->C](../../../_assets/afe4111296c836891871f878.png)
 
 另外，DDIA 也就是 [《Designing Data-Intensive Application（数据密集型应用系统设计）》](https://book.douban.com/subject/30329536/) 的作者在他的这本书中如是说：
 
@@ -686,7 +686,7 @@ COMMIT;
 
 《Designing Data-Intensive Application（数据密集型应用系统设计）》这本书强推一波，值得读很多遍！豆瓣有接近 90% 的人看了这本书之后给了五星好评。另外，中文翻译版本已经在 GitHub 开源，地址：[https://github.com/Vonng/ddia](https://github.com/Vonng/ddia) 。
 
-![](https://oss.javaguide.cn/github/javaguide/books/ddia.png)
+![](../../../_assets/0be4bcb9f78554d225dfd7d4.webp)
 
 ### 并发事务带来了哪些问题?
 
@@ -696,13 +696,13 @@ COMMIT;
 
 **读到了其他事务尚未提交的数据**，就发生了脏读。假设 A 的初始值是 20，事务 1 把它改成 19，还没提交。使用读未提交（`READ UNCOMMITTED`）的事务 2 此时可能读到 19。随后事务 1 回滚，事务 2 再读就只看到 20。
 
-![脏读，事务 2 在事务 1 回滚前读到了未提交的 19](https://oss.javaguide.cn/github/javaguide/database/mysql/read-uncommitted-rollback.svg)
+![脏读，事务 2 在事务 1 回滚前读到了未提交的 19](../../../_assets/83f37d9e84cd2ce6312bb14c.svg)
 
 #### 丢失修改（Lost update）
 
 两个事务都要把 A 减 1，结果却只减了 1。问题出在**应用把根据旧值算出的结果直接写回**。
 
-![丢失修改，两个事务都读到 20，分别计算后都写回 19](https://oss.javaguide.cn/github/javaguide/database/mysql/stale-writeback.svg)
+![丢失修改，两个事务都读到 20，分别计算后都写回 19](../../../_assets/73b2c4ede213a04a99fb1b0f.svg)
 
 两个事务先用普通 `SELECT` 读到 20，应用分别算出 19，再依次执行 `UPDATE t SET a = 19 WHERE id = 1` 并提交。第二次写回没有包含第一次扣减的效果。
 
@@ -714,7 +714,7 @@ COMMIT;
 
 例如，在读已提交（`READ COMMITTED`）隔离级别下，事务 2 第一次查询得到 A = 20。事务 1 把 A 改成 19 **并提交**。事务 2 再次执行相同的普通查询，读到的就是 19。
 
-![不可重复读，事务 2 在事务 1 提交修改前后分别读到 20 和 19](https://oss.javaguide.cn/github/javaguide/database/mysql/concurrency-consistency-issues-unrepeatable-read.png)
+![不可重复读，事务 2 在事务 1 提交修改前后分别读到 20 和 19](../../../_assets/ff9186e16bfa4be42c3fbd67.png)
 
 #### 幻读（Phantom read）
 
@@ -722,7 +722,7 @@ COMMIT;
 
 假设表中只有 id 从 1 到 20 的记录。在读已提交隔离级别下，事务 2 按 `WHERE id BETWEEN 1 AND 30` 查到 20 行。事务 1 插入 id 为 21 的记录并提交，事务 2 再执行相同的普通查询，就多查出一行。
 
-![幻读，事务 1 插入并提交 id 为 21 的记录，事务 2 的查询结果从 20 行变成 21 行](https://oss.javaguide.cn/github/javaguide/database/mysql/range-new-row.svg)
+![幻读，事务 1 插入并提交 id 为 21 的记录，事务 2 的查询结果从 20 行变成 21 行](../../../_assets/9eba3e1aee59c13df337852f.svg)
 
 ### 不可重复读和幻读有什么区别？
 
@@ -822,7 +822,7 @@ InnoDB 行锁是通过对索引数据页上的记录加锁实现的，MySQL Inno
 
 以相邻的索引记录 10、20、30 为例，空心圆表示不包含端点，实心圆表示锁住该条记录。具体 SQL 的加锁范围还取决于隔离级别和索引访问路径。
 
-![相邻索引记录为 10 和 20 时，记录锁可以只锁 20，间隙锁不含两端，临键锁还包括右端记录 20](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-questions-01/innodb-lock-intervals.svg)
+![相邻索引记录为 10 和 20 时，记录锁可以只锁 20，间隙锁不含两端，临键锁还包括右端记录 20](../../../_assets/a00c599dfae87393a8cca5fe.svg)
 
 在 InnoDB 默认的 `REPEATABLE READ` 隔离级别下，**锁定读按完整唯一键等值查找并命中一条记录时，只需对命中的记录加记录锁，无需锁住它前面的间隙**。如果查询的是一个范围、只指定了联合唯一索引的部分列，或等值查找没有命中，仍可能锁住间隙。
 
@@ -878,7 +878,7 @@ SELECT ... FOR UPDATE;
 
 《MySQL 技术内幕 InnoDB 存储引擎》这本书对应的描述应该是笔误了。
 
-![](https://oss.javaguide.cn/github/javaguide/mysql/image-20220511171419081.png)
+![](../../../_assets/b12f09ea15e0f17a8cbabeab.webp)
 
 ### 当前读和快照读有什么区别？
 
@@ -908,7 +908,7 @@ InnoDB 在读已提交（RC）和可重复读（RR）下，建立快照的时点
 
 假设初始值是 10，事务 A 处于 RR 隔离级别，没有修改这条记录。事务 B 在 A 的两次普通查询之间把值改为 20 并提交。此时 A 改用 `FOR UPDATE` 会读到多少？
 
-![可重复读下，B 提交更新后，A 复用快照仍读到 10，改用加锁读则读到 20](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-questions-01/innodb-snapshot-locking-read.svg)
+![可重复读下，B 提交更新后，A 复用快照仍读到 10，改用加锁读则读到 20](../../../_assets/346838e42d005448f5c77a62.svg)
 
 当前读的一些常见 SQL 语句类型如下：
 
@@ -968,7 +968,7 @@ CREATE TABLE `sequence_id` (
 
 可以选择使用云服务厂商提供的开箱即用的文件存储服务，成熟稳定，价格也比较低。
 
-![](https://oss.javaguide.cn/github/javaguide/mysql/oss-search.png)
+![](../../../_assets/b8fb6e015dd631e57a638783.png)
 
 也可以选择自建文件存储服务，实现起来也不难，基于 FastDFS、MinIO（推荐） 等开源项目就可以实现分布式文件服务。
 
@@ -1014,7 +1014,7 @@ LIMIT 20;
 
 更多例子见[常见 SQL 优化手段总结](../../high-performance/sql-optimization.md)。我也在[《Java 面试指北》](../../zhuanlan/java-mian-shi-zhi-bei.md)里整理了相关面试题。
 
-![常见的 SQL 优化手段](https://oss.javaguide.cn/javamianshizhibei/javamianshizhibei-sql-optimization.png)
+![常见的 SQL 优化手段](../../../_assets/5cda9ba8aff7d3f4b92548f0.webp)
 
 已有阅读权限的同学可以查看[语雀原文](https://www.yuque.com/snailclimb/mf2z3k/abc2sv)和[原帖中的访问密码](https://t.zsxq.com/avfM0)。
 

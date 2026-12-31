@@ -1,4 +1,4 @@
-![logo](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall.svg)
+![logo](../../../_assets/50645d9dda15c3f79dbe890b.svg)
 
 # mall-learning
 

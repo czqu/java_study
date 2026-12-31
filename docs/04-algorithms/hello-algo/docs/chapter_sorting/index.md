@@ -1,6 +1,6 @@
 # 排序
 
-![排序](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_sorting.jpg)
+![排序](../../../../_assets/f5e23989f9120cd7cb414a52.webp)
 
 !!! abstract
 

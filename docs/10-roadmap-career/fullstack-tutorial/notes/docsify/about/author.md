@@ -13,4 +13,4 @@
         from zero to hero.
     </p>
 </div>
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/master/assets/wechat-fullstack.png" width="620"/></div><br/>
+<div align="center"><img src="../../../../../_assets/9c89cb4944eaf9418073ef71.webp" width="620"/></div><br/>

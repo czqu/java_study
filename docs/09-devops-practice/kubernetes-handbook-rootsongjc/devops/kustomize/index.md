@@ -17,7 +17,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Kustomize 由多个核心模块协同组成，支撑其灵活的配置管理能力。
 
-![Kustomize 核心模块结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/kustomize/kustomize-core-modules.svg)
+![Kustomize 核心模块结构](../../../../_assets/63ca26742e6d0c9a45991e58.svg)
 
 - **kyaml**：低级 YAML 处理库，提供解析、操作和输出 YAML 文档的基础能力
 - **api**：核心业务逻辑，负责资源转换与生成
@@ -155,7 +155,7 @@ replicas:
 
 Kustomize 遵循构建流程，将输入资源转换为定制输出。下图展示了其主要流程：
 
-![Kustomize 构建流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/kustomize/kustomize-build-process.svg)
+![Kustomize 构建流程](../../../../_assets/4599281a50f316d6b6ac4ec1.svg)
 
 ### 核心概念说明
 
@@ -171,7 +171,7 @@ Kustomize 遵循构建流程，将输入资源转换为定制输出。下图展�
 
 Kustomize 提供复杂的资源处理与 YAML 操作能力。下图展示其主要处理流程：
 
-![Kustomize 资源处理架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/kustomize/kustomize-resource-architecture.svg)
+![Kustomize 资源处理架构](../../../../_assets/e10bf0f258f55992103d5f3b.svg)
 
 主要组件说明：
 
@@ -184,7 +184,7 @@ Kustomize 提供复杂的资源处理与 YAML 操作能力。下图展示其主�
 
 Kustomize 支持多种插件类型，扩展资源生成与转换能力。
 
-![Kustomize 插件系统](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/kustomize/kustomize-plugin-system.svg)
+![Kustomize 插件系统](../../../../_assets/dc4757e5e8d7d177c8dbd692.svg)
 
 插件类型包括：
 

@@ -4,7 +4,7 @@
 
 如下图所示，我们将队列头部称为“队首”，尾部称为“队尾”，将把元素加入队尾的操作称为“入队”，删除队首元素的操作称为“出队”。
 
-![队列的先入先出规则](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/queue.assets/queue_operations.svg)
+![队列的先入先出规则](../../../../_assets/f6a6bdc5a08a140931d3bfc3.svg)
 
 ## 队列常用操作
 
@@ -37,13 +37,13 @@ queue_operations
 如下图所示，我们可以将链表的“头节点”和“尾节点”分别视为“队首”和“队尾”，规定队尾仅可添加节点，队首仅可删除节点。
 
 === "<1>"
-    ![基于链表实现队列的入队出队操作](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/queue.assets/linkedlist_queue_step1.svg)
+    ![基于链表实现队列的入队出队操作](../../../../_assets/3a94ee004ed0cedf267f1ac2.svg)
 
 === "<2>"
-    ![linkedlist_queue_push](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/queue.assets/linkedlist_queue_step2_push.svg)
+    ![linkedlist_queue_push](../../../../_assets/f13b79617f5281b529fd9f05.svg)
 
 === "<3>"
-    ![linkedlist_queue_pop](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/queue.assets/linkedlist_queue_step3_pop.svg)
+    ![linkedlist_queue_pop](../../../../_assets/f0781ef1a974c6171eb06c45.svg)
 
 以下是用链表实现队列的代码：
 
@@ -65,13 +65,13 @@ queue_operations
 可以看到，入队和出队操作都只需进行一次操作，时间复杂度均为 $O(1)$ 。
 
 === "<1>"
-    ![基于数组实现队列的入队出队操作](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/queue.assets/array_queue_step1.svg)
+    ![基于数组实现队列的入队出队操作](../../../../_assets/24b582bd9124693d2e8a46bc.svg)
 
 === "<2>"
-    ![array_queue_push](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/queue.assets/array_queue_step2_push.svg)
+    ![array_queue_push](../../../../_assets/f8694aed0994158c96906414.svg)
 
 === "<3>"
-    ![array_queue_pop](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/queue.assets/array_queue_step3_pop.svg)
+    ![array_queue_pop](../../../../_assets/6b4f74cba243b5b8713f2bea.svg)
 
 你可能会发现一个问题：在不断进行入队和出队的过程中，`front` 和 `rear` 都在向右移动，**当它们到达数组尾部时就无法继续移动了**。为了解决此问题，我们可以将数组视为首尾相接的“环形数组”。
 

@@ -11,13 +11,13 @@
 
 ## 本文预览
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-overview.png)
+![](../../../../../_assets/1ac24d309254ad9090af18d7.webp)
 
 ## 计算机软硬件
 
 ###  计算机的组成
 
-![计算机组成](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/computer-component.png)
+![计算机组成](../../../../../_assets/da3c0315c91937115a30a770.png)
 
 计算机的组成只要指的是系统结构的逻辑实现，包括机器内的数据流和控制流的组成以及逻辑设计等。主要分为五个部分，分别是：
 
@@ -70,7 +70,7 @@
 
 主要负责计算机中硬盘和 `CPU` 之间的数据交换处理。一般用来保存从硬盘中读取数据，然后提供给 `CPU` 使用。此外，对于 `CPU` 中的一些临时的运算结果，也通常保存在内存中，以便 `CPU` 再次使用或直接保存到硬盘中。不同于硬盘就算断电也不会丢数据的特点，内存一旦断电，那么它所保存的数据就将丢失。
 
-![CPU、内存、硬盘关系图](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/cpu-disk-memory.png)
+![CPU、内存、硬盘关系图](../../../../../_assets/96e0f9943f1eed7237397fd8.png)
 
 ## 软件简介
 
@@ -96,13 +96,13 @@
 
 需要在控制台中输入特定的指令，然后计算机才能去完成对应的操作。此时就需要使用者对指令十分熟悉，否则将无法使用计算机。
 
-![命令行](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/terminal.png)
+![命令行](../../../../../_assets/8f776dd4eddd803cd87a68bf.webp)
 
 2.   **图形化界面**
 
 简单直观，使用者能够十分容易就上手，只需要点点鼠标、输入文字等就能完成对应的操作。
 
-![图形化界面](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/graph.png)
+![图形化界面](../../../../../_assets/5bcec51fe0145a03540a846d.webp)
 
 ### 常用 Dos 命令
 
@@ -142,7 +142,7 @@
 
 如 `D:` 就代表进入 `D` 盘。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/disk.png)
+![](../../../../../_assets/61638b7941c489938f5f4c2a.png)
 
 2.  **进入指定目录**
 
@@ -150,7 +150,7 @@
 cd 目录
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/cd.png)
+![](../../../../../_assets/204135dd486aa52bb8d2f712.png)
 
 3.  **返回磁盘根目录**
 
@@ -158,7 +158,7 @@ cd 目录
 cd \
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/cd-root.png)
+![](../../../../../_assets/2801352006b16f7eb225a964.png)
 
 4.  **返回上级目录**
 
@@ -166,7 +166,7 @@ cd \
 cd ..
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/cd-up.png)
+![](../../../../../_assets/f985a34b4647d0f4f07d58c0.png)
 
 5.  **新建目录**
 
@@ -174,7 +174,7 @@ cd ..
 md 目录名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/md.png)
+![](../../../../../_assets/41f885ecd80eea58c6f43f81.png)
 
 6.  **查看当前目录中内容**
 
@@ -182,7 +182,7 @@ md 目录名
 dir
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/dir.png)
+![](../../../../../_assets/565a19e858195a03d00aca5e.png)
 
 7.  **查看指定目录结构**
 
@@ -190,7 +190,7 @@ dir
 tree 目录
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/tree.png)
+![](../../../../../_assets/c13a53a5a88ceee6e51732d2.png)
 
 8.  **删除目录**
 
@@ -198,7 +198,7 @@ tree 目录
 rd 目录名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/rd.png)
+![](../../../../../_assets/751ae23fedfcc39c38e34225.png)
 
 9.  **复制文件**
 
@@ -206,7 +206,7 @@ rd 目录名
 copy 源文件 目标文件
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/copy.png)
+![](../../../../../_assets/fbff848f8ad8029b5e13b3d6.png)
 
 10. **删除文件**
 
@@ -214,7 +214,7 @@ copy 源文件 目标文件
 del 文件名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/del.png)
+![](../../../../../_assets/5dbf8738474a3458ede54c3d.png)
 
 #### 开关机操作
 
@@ -248,7 +248,7 @@ shutdown /h /f
 shutdown /s /t 时间（秒）
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/shutdown.png)
+![](../../../../../_assets/0e0f51b364017c972a8ddc42.webp)
 
 6.  **取消关机**
 
@@ -256,7 +256,7 @@ shutdown /s /t 时间（秒）
 shutdown /a
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/cancel-shutdown.png)
+![](../../../../../_assets/eb4dec18cd34897cff689a9d.webp)
 
 ####  网络操作
 
@@ -266,7 +266,7 @@ shutdown /a
 ping ip/域名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/ping.png)
+![](../../../../../_assets/7488c1bf60b041285fb89c4c.png)
 
 2.  **查看本机 ip 地址**
 
@@ -274,7 +274,7 @@ ping ip/域名
 ipconfig
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/ipconfig.png)
+![](../../../../../_assets/f526a2182b17a21e80d92989.png)
 
 3.  **清除本地 DNS 缓存**
 
@@ -282,7 +282,7 @@ ipconfig
 ipconfig /flushdns
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/flushdns.png)
+![](../../../../../_assets/73873dba0490eb838b22ade7.png)
 
 4.  **路由追踪**
 
@@ -290,7 +290,7 @@ ipconfig /flushdns
 tracert ip/域名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/tracert.png)
+![](../../../../../_assets/d7adcf4f04923fea9118f266.png)
 
 ####  进程/服务操作
 
@@ -300,7 +300,7 @@ tracert ip/域名
 tasklist
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/tasklist.png)
+![](../../../../../_assets/952c296994c2651066d414d6.png)
 
 2.  **运行指定程序或命令**
 
@@ -314,7 +314,7 @@ start 程序名
 taskkill /im 进程名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/kill-task.png)
+![](../../../../../_assets/778d924f02c210f0f9ccc62e.png)
 
 4.  **按 PID 结束进程**
 
@@ -322,7 +322,7 @@ taskkill /im 进程名
 taskkill /pid PID
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/kill-pid.png)
+![](../../../../../_assets/b21514b9508a10d175868880.png)
 
 5.  **查看当前运行的服务**
 
@@ -330,7 +330,7 @@ taskkill /pid PID
 net start
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/net-start.png)
+![](../../../../../_assets/53bdeb1a9e62fd6550a06386.png)
 
 6.  **启动指定服务**
 
@@ -338,7 +338,7 @@ net start
 net start 服务名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/net-start.png)
+![](../../../../../_assets/53bdeb1a9e62fd6550a06386.png)
 
 7.  **停止指定服务**
 
@@ -346,7 +346,7 @@ net start 服务名
 net stop 服务名
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/stop-service.png)
+![](../../../../../_assets/91c0b38086f7be7f3177d9e2.png)
 
 ####  其他操作
 
@@ -356,9 +356,9 @@ net stop 服务名
 cls
 ```
 
-![清除前](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/cls.png)
+![清除前](../../../../../_assets/169bd94cbfb93a057d1a788f.png)
 
-![清除后](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/cls-after.png)
+![清除后](../../../../../_assets/fa7a6b515a84963cf1972959.png)
 
 2.  **退出**
 
@@ -404,7 +404,7 @@ exit
 
 但有一点需要注意，计算机是不能直接识别和执行高级语言的。高级语言最终需要转换为机器语言才能够被识别和执行，而这个转换器也就是我们常说的编译器/解释器。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/high-level-language.png)
+![](../../../../../_assets/023812b47f138a90c43c456e.png)
 
 根据程序设计方法的不同，高级语言也常被划分为两类：
 
@@ -417,9 +417,9 @@ exit
 
 >   https://www.tiobe.com/tiobe-index/
 
-![计算机语言排行榜](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/language-sort.png)
+![计算机语言排行榜](../../../../../_assets/f83369421f537901b410476c.webp)
 
-![计算机语言占比趋势图](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/language-trending.png)
+![计算机语言占比趋势图](../../../../../_assets/2321231ff59aa9242a3403f9.webp)
 
 ##  Java 简介
 
@@ -470,7 +470,7 @@ exit
 2.  **Java 虚拟机**
 3.  **Java API 类库**
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/tool-system.png)
+![](../../../../../_assets/92560073bba6348e2f77dc89.png)
 
 同时，`Java` 技术体系又可以主要分为以下 3 个平台。
 
@@ -486,7 +486,7 @@ exit
 
 `Java Micro Edition`，即 `Java` 小型版。主要是 `Java` 针对移动设备应用所提供的一套解决方案，主要运行在手机、`pad` 等移动端。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-platform.png)
+![](../../../../../_assets/7acde709b9fd6d0fb7e3080d.png)
 
 ### 优缺点
 
@@ -516,17 +516,17 @@ exit
 
 `Java Runtime Environment`，`Java` 程序运行时环境，包含 `JVM` 和运行时所需的核心类库。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/image.7d2nlniemoo0.webp)
+![](../../../../../_assets/317b815f4da2c994e521c1dc.webp)
 
 ### JDK 下载
 
 1.   打开下载地址：https://www.oracle.com/java/technologies/downloads/，然后选择需要下载的安装包即可。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/jdk17.png)
+![](../../../../../_assets/9ba2a3f7265e60b6cec066f2.webp)
 
 2.   如果需要下载其他版本的 `JDK`，则可以点击上方的 `Java archive`，在这里可以找到其他版本的 `JDK`。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-archive.png)
+![](../../../../../_assets/c07ec933e51333e2fca9cdac.webp)
 
 ### JDK 安装及验证
 
@@ -536,15 +536,15 @@ exit
 
 1.   双击下载后的安装包，打开安装程序。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/exe-install.png)
+![](../../../../../_assets/b7e0f086b73e10329a2ff913.png)
 
 2.   设置安装 `JDK` 的目标路径。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/jdk-install-path.png)
+![](../../../../../_assets/c73106af95e67a1d602aa992.png)
 
 3.   等待安装进度跑完即可。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/windows-success.png)
+![](../../../../../_assets/fd38a780e19f265abbbe717e.png)
 
 -   **配置**
 
@@ -554,19 +554,19 @@ exit
 
 1.  **Windows + R** 快捷键组合唤醒 `Windows` 运行窗口，然后输入 `sysdm.cpl`，紧接着回车即可，一般会打开如下界面，然后点击最上方的 **高级**。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/sysdmcpl.png)
+![](../../../../../_assets/d518b8775a80f7ce2fdec490.webp)
 
 2.  点击高级后，就会打开如下界面，然后打开环境变量。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/envi-para.png)
+![](../../../../../_assets/2d19e4cae76e0c1881b97e27.webp)
 
 3.  新建环境变量 **JAVA_HOME**，然后变量值填入刚才安装 `JDK` 的路径（刚才提醒过要记住！）；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/jdk-path.png)
+![](../../../../../_assets/1d9b0af9a921b4a6988ec756.png)
 
 4.  编辑 **Path** 环境变量，然后新建一个变量值，填入如下内容：`%JAVA_HOME%\bin`。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-home.png)
+![](../../../../../_assets/17f204878e931d8a1ab619a5.png)
 
 5.  各种确定，然后突出系统属性即可，到这一步，理论上我们的 `JDK` 就安装并配置成功了，接下来我们就去确认一下到底安装好了没；
 
@@ -581,21 +581,21 @@ exit
 java -version
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-version-windows.png)
+![](../../../../../_assets/66a317e3ad4f925381509301.png)
 
 ```sh
 # 编译命令
 javac
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/javac-windows.png)
+![](../../../../../_assets/6cf265b16bd268c3744f0268.png)
 
 ```sh
 # 运行命令
 java
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-windows.png)
+![](../../../../../_assets/8aef6c46093a401ce921c242.png)
 
 #### macOS
 
@@ -603,15 +603,15 @@ java
 
 1.   双击下载好的 `.dmg` 安装包，然后开始安装。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/dmg-install.png)
+![](../../../../../_assets/39cc26152fe3229eaf1e7793.webp)
 
 2.   安装过程中会让你输入密码，也就是你本机的密码，然后等待安装即可。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/pwd-macos.png)
+![](../../../../../_assets/d0908bd7ae78168eb3d1d184.webp)
 
 3.   如果看到以下界面，说明此时安装成功了。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/macos-success.png)
+![](../../../../../_assets/a4ce62a4ad9cf8139d057856.webp)
 
 - **验证**
 
@@ -623,15 +623,15 @@ java
 java -version
 ```
 
-![版本](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-version-macos.png)
+![版本](../../../../../_assets/b244407bc63d4538e23cc8b4.webp)
 
 2.  编译命令 `javac`。
 
-![编译](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/javac-macos.png)
+![编译](../../../../../_assets/9ff0a168ed646406c83c7a02.webp)
 
 3.  运行命令 `java`。
 
-![运行](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-macos.png)
+![运行](../../../../../_assets/20ebc0b31498d00c9dae61c5.webp)
 
 ### 安装目录详解
 
@@ -680,7 +680,7 @@ java -version
 
 最后，利用 `java` 命令运行生成的 `.class` 即可。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/compile.png)
+![](../../../../../_assets/38b982d48efb588abda3c63c.webp)
 
 ### 代码实践
 
@@ -700,7 +700,7 @@ public class Main{
 javac Main.java
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/javac-macos.png)
+![](../../../../../_assets/9ff0a168ed646406c83c7a02.webp)
 
 3.  运行，使用如下命令进行运行，然后就可以看到打印出的最终结果了！
 
@@ -708,7 +708,7 @@ javac Main.java
 java Main
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/java-macos.png)
+![](../../../../../_assets/20ebc0b31498d00c9dae61c5.webp)
 
 ### 知识点说明
 
@@ -899,13 +899,13 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 以上命令的意思就是，对名为 `HelloWorld.java` 的提取其中的文档注释，并将输出的文件放在 `helloworld` 文件夹下，并且在文档中包含程序作者和版本，编码方式为 `UTF-8`。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/javadoc.png)
+![](../../../../../_assets/6a0af24a72d758439142b062.png)
 
 生成的文件列表详情见下图，打开其中的 `index.html` 就可以查看提取的文档注释。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/index-doc.png)
+![](../../../../../_assets/e3c77d89b41f4e9cbd6cec73.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/class.png)
+![](../../../../../_assets/b8496f459b1b92fbb3c1e1cb.png)
 
 ##  API 文档
 
@@ -937,7 +937,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://code.visualstudio.com/
 
-![VS Code](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/vscode.png)
+![VS Code](../../../../../_assets/636e4566053923dd9e0a6da3.webp)
 
 一个完全免费的跨平台文本编辑器，支持 `Windows`、`macOS`、`Linux`，具有开源访问权限和大量扩展集，内置 `Git` 命令。而且社区活跃，包含大量使用文档、常见问题等内容。
 
@@ -946,7 +946,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://www.sublimetext.com/download
 
-![Sublime Text](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/sublime.png)
+![Sublime Text](../../../../../_assets/58414cdd90db3ff9e064fe88.webp)
 
 `Sublime Text` 是一个轻量、简洁、高效、跨平台的编辑器。支持安装扩展、即时文件切换、`Vim` 模式、宏定义等，简约而不失强大。
 
@@ -954,7 +954,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 - 下载地址：https://www.dcloud.io/hbuilderx.html
 
-![HBuilder X](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/hbuilderx.png)
+![HBuilder X](../../../../../_assets/490bf9218106c265832471bb.webp)
 
 >   `HBuilderX`，`H` 是 `HTML` 的首字母，`Builder` 是构造者，`X` 是 `HBuilder` 的下一代版本。我们也简称 `HX`。 `HX` 是轻如编辑器、强如 `IDE` 的合体版本。
 
@@ -964,7 +964,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://www.ultraedit.com/
 
-![UltraEdit](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/ultraedit.png)
+![UltraEdit](../../../../../_assets/49ff3a8aa98920a6f3f0f315.webp)
 
 
 一个支持多平台的文本编辑器，可以支持基本语法和二十多种语言。它使用方便，可以用颜色标注重点部分，支持进行内嵌式编辑，也可以进行代码编辑。
@@ -973,7 +973,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://www.rizonesoft.com/downloads/notepad3/
 
-![Notepad3](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/notepad3.png)
+![Notepad3](../../../../../_assets/803f59412461eaf2b5ab4aa5.webp)
 
 `Notepad3` 是一个快速且轻量级的基于 `Scintilla` 的文本编辑器，具有语法突出显示功能。它的内存占用量很小，但功能强大，足以处理大多数编程作业。
 
@@ -981,7 +981,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://www.vim.org/download.php
 
-![Vim](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/vim.png)
+![Vim](../../../../../_assets/eb0c2d722e235d4d901c0bf9.webp)
 
 `Vim` 是从 `vi` 发展出来的一个文本编辑器。代码补全、编译及错误跳转等方便编程的功能特别丰富，在程序员中被广泛使用，是类 `Unix` 系统用户最喜欢的文本编辑器之一。当然，在 `Windows` 中也能通过安装从而使用上这个编辑器。
 
@@ -993,7 +993,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://www.jetbrains.com/zh-cn/idea/
 
-![IDEA](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/intellij-idea.png)
+![IDEA](../../../../../_assets/d98ce106c06efbcca497e283.webp)
 
 业界公认为最好的 `Java` 开发工具，尤其在智能代码助手、代码自动提示、重构、`JavaEE` 支持、各类版本工具(`git`、`svn` 等)、`JUnit`、`CVS` 整合、代码分析、 创新的 `GUI` 设计等方面的功能可以说是超常的。`IDEA` 是 `JetBrains` 公司的产品，总部位于捷克共和国的首都布拉格，开发人员以严谨著称的东欧程序员为主。分为旗舰版和社区版，旗舰版支持 `HTML`，`CSS`，`PHP`，`MySQL`，`Python` 等，而社区版只支持 `Java`,`Kotlin` 等少数语言。
 
@@ -1001,7 +1001,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://www.eclipse.org/downloads/packages/
 
-![Eclipse](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/eclipse.png)
+![Eclipse](../../../../../_assets/2daf40291076274f3b085dfa.png)
 
 `Eclipse` 是一个开放源代码的、基于 `Java` 的可扩展开发跨平台的自由集成开发环境。就其本身而言，它只是一个框架和一组服务，用于通过插件组件构建开发环境。同时，`Eclipse` 附带了一个标准的插件集，包括 `Java` 开发工具（`Java Development Kit`，`JDK`）。通过安装各种插件，从而达到支持不同的计算机语言，如 `C++`、`Python` 等。
 
@@ -1009,7 +1009,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://netbeans.apache.org/download/index.html
 
-![Apache NetBeans](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/netbean.png)
+![Apache NetBeans](../../../../../_assets/8e41b915eb9e7d8f108ca388.webp)
 
 `NetBeans` 是开源软件开发集成环境，是一个开放框架，可扩展的开发平台，可以用于 `Java`、`C/C++`，`PHP` 等语言的开发。
 
@@ -1017,7 +1017,7 @@ javadoc -d helloworld -author -version -encoding UTF-8 HelloWorld.java
 
 -   下载地址：https://www.genuitec.com/products/myeclipse/download/
 
-![MyEclipse](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/myeclipse.png)
+![MyEclipse](../../../../../_assets/f1e4da0f2431a2a324293cb3.webp)
 
 这是基于 `Eclipse` 加上自己的插件开发而成的功能强大的企业级集成开发环境，主要用于 `Java`、`Java EE` 以及移动应用的开发。在最新版的 `MyEclipse` 中，对各种开源产品和主流开发框架的支持相当不错。已支持 `PHP`、`Python`、`Vue`、`Angular`、`React`、`Java`、`Java EE` 等语言和框架开发。
 
@@ -1085,7 +1085,7 @@ public class Heart {
 
 ##  本文预览
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/variable-operator.png)
+![](../../../../../_assets/4d70eddd8f0369d3e192d377.webp)
 
 
 
@@ -1097,7 +1097,7 @@ public class Heart {
 
 >   https://docs.oracle.com/javase/tutorial/java/nutsandbolts/_keywords.html
 
-![Java 中的关键字](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/keywords.png)
+![Java 中的关键字](../../../../../_assets/f7beb4c895e1c06a01c09746.png)
 
 ##  标识符
 
@@ -1118,7 +1118,7 @@ public class Heart {
 
 >   https://github.com/alibaba/p3c
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/p3c.png)
+![](../../../../../_assets/14b0a2b1a006bd6d59854b1b.webp)
 
 对于无法访问或者访问 `Github` 较慢的小伙伴们，也不用担心。我在这里已经下载好并上传到云盘中了，需要的小伙伴也可以通过以下链接进行下载。
 
@@ -1376,7 +1376,7 @@ boolean flag = true;
 System.out.println(str + flag);
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/string-operation.png)
+![](../../../../../_assets/e41ba59220e8b77dd817ab2a.png)
 
 ## 计算机中的进制转换
 
@@ -1396,13 +1396,13 @@ $$(1011)_2=1*2^3+0*2^2+1*2^1+1*2^0 = (11)_{10}$$
 
 $$(15)_{10}=(1111)_2$$
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/int-binary.png)
+![](../../../../../_assets/ce55c568bd34ed93a8273c28.png)
 
 小数部分则不同于整数部分，小数部分要使用**乘 2 取整法**，即用十进制的小数部分乘以 2，然后取结果的整数部分，然后再用剩下的小数重复刚才的步骤，直到最后剩余的小数为 0 时停止。最后将每次得到的整数部分按照先后顺序正序排列，从而得到对应的二进制表示。
 
 $$(0.25)_{10}=(0.01)_2$$
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/decimal..png)
+![](../../../../../_assets/37e9607ca980647d8be49f58.png)
 
 ### 八进制
 
@@ -1412,7 +1412,7 @@ $$(0.25)_{10}=(0.01)_2$$
 
 例如，二进制的 `111101011110` 可以转换为八进制中的 `7536`。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/8..png)
+![](../../../../../_assets/98f28e07bc386822a3f378ee.png)
 
 ### 十六进制
 
@@ -1422,7 +1422,7 @@ $$(0.25)_{10}=(0.01)_2$$
 
 例如，二进制的 `1111100111010111` 可以转换为十六进制中的 `F9D7`。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/16.png)
+![](../../../../../_assets/3db2e65e6e97c9345f797c90.png)
 
 ##  运算符
 
@@ -1472,7 +1472,7 @@ System.out.println("num4++   = " + (num4++));
 System.out.println("++num4   = " + (++num4));
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/arithmetic-operator.png)
+![](../../../../../_assets/e67d2cca346d9f053ea540e0.png)
 
 这里不难看出，无论是 `++` 还是 `--`，当它们单独写一行时，不管是放在变量前边还是后边，其最终结果都是一样的。但如果将它们参与运算，此时的效果就不一样了，这里需要注意。
 
@@ -1515,7 +1515,7 @@ System.out.println("num2 <= num1 = " + (num2 <= num1));
 System.out.println("num2 >= num1 = " + (num2 >= num1));
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/logic-operator.png)
+![](../../../../../_assets/2bbeae5c033dc24af4dd2a24.png)
 
 ### 位运算符
 
@@ -1546,7 +1546,7 @@ System.out.println("num1 >> 2 = " + (num1 >> 2));
 System.out.println("num1 >>> 2 = " + (num1 >>> 2));
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/bit-operator.png)
+![](../../../../../_assets/4d7b68b17f7d0aa971eee6b0.png)
 
 ###  逻辑运算符
 
@@ -1570,7 +1570,7 @@ System.out.println("positive || negative = " + (positive || negative));
 System.out.println("!(positive || negative) = " + !(positive || negative));
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/relation-operator.png)
+![](../../../../../_assets/5e0776ece61f38670983cbce.png)
 
 ###  赋值运算符
 
@@ -1607,7 +1607,7 @@ System.out.println("num1 & num2 = " + (num1 & num2));
 System.out.println("num1 &= num2 = " + (num1 &= num2));
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/assign.png)
+![](../../../../../_assets/69975ff8549c429d33cbcc0c.png)
 
 ###  条件运算符（? :）
 
@@ -1627,7 +1627,7 @@ int result = num1 > num2 ? num1 : num2;
 System.out.println("The max between num1 and num2 is " + result);
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/condition-operator.png)
+![](../../../../../_assets/103f3517f00ec795d9092240.png)
 
 ###  instanceof
 
@@ -1714,7 +1714,7 @@ public class TemperatureConverter {
 
 ##  本文预览
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/control-process.png)
+![](../../../../../_assets/b6e572263d0f4cda41993b0c.webp)
 
 流程控制是指程序中用于控制各种语句执行顺序的语句，通过将语句进行组合，让它们形成能完成一定功能的小模块。在各种编程语言中，常见的主要就是以下三种流程控制结构，分别是：
 
@@ -1742,7 +1742,7 @@ int sum = res + 1;
 
 
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/sequence.png)
+![](../../../../../_assets/c4504038e70d24801e9f8954.webp)
 
 ##  分支结构
 
@@ -1763,7 +1763,7 @@ if(条件表达式){
 
 其执行逻辑如下图所示，如果条件表达式的值为 `true`，则执行 `if` 语句块中的执行语句，否则就执行 `if` 语句块后边的代码。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/if.png)
+![](../../../../../_assets/3b472eaed5a6c9a00d2dbe5e.webp)
 
 单次循环除了通过上述的语法格式之外，还有另一种语法格式：
 
@@ -1804,7 +1804,7 @@ if(条件表达式 1){
 
 其执行逻辑如下图所示，如果条件表达式 1 为 `true`，则执行执行语句 1，否则接着判断条件表达式 2，若为 `true`，则执行执行语句 2，依此类推，直到完成最后一个条件表达式的判断。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/mul-if.png)
+![](../../../../../_assets/6f5bf88ac398d609cbddb1f3.webp)
 
 以下是一个多次判断的实例，根据学生的分数，给他打出对应的评级。如果是 `90 ~ 100` 分，那么他的评级为 `A`，如果是 `80 ~ 90` 分，那么他的评级为 `B`，如果是 `60 ~ 80` 分，那么他的评级为 `C`，如果低于 `60` 分，则评级为 `D`。
 
@@ -1887,7 +1887,7 @@ System.out.println("1 + 2 + 3 + …… + 50 = " + sum);
 
 当程序需要重复执行某一个功能时，我们会发现无论是使用顺序结构还是分支结构，都不能很好的满足，于是又有了循环结构。在 `Java` 中，涉及循环结构的有 `for`、`while`、`do-while` 三种语句。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/loop.png)
+![](../../../../../_assets/105768bd740e531324fbafd1.webp)
 
 ### while
 
@@ -2015,7 +2015,7 @@ for (int i = 1; i < 10; i++) {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/break-demo.png)
+![](../../../../../_assets/195980ed36ced90533e6eba6.webp)
 
 观察结果可知，当 `i == 5` 时，我们执行了 `break` 语句，此时就直接跳出了 `for` 循环，而不再进行下一次的循环。
 
@@ -2034,7 +2034,7 @@ for (int i = 1; i < 10; i++) {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/continue-demo.png)
+![](../../../../../_assets/0f1239db964a8fe442cf49be.webp)
 
 观察结果可知，当 `i == 5` 时，执行了 `continue` 语句，此时便跳出了当次循环，不再进行后边的打印语句，然后继续下一次的循环，所以最终打印的结果没有 5.
 
@@ -2082,7 +2082,7 @@ scanner.close();
 
 上述代码中，我们尝试用一个 `int` 类型的变量来接收输入的 `float` 类型的数据时，此时编译就会出现以下的错误。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/java-tutorial/scanner-error.png)
+![](../../../../../_assets/d899ab12d32d4eba42ff09b0.webp)
 
 ## 课后练习
 

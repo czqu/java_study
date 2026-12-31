@@ -46,7 +46,7 @@ Splay 树是一棵二叉查找树，即树中任意节点都满足性质：左�
 
 在 Splay 中旋转分为两种：左旋和右旋．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-rotate.svg)
+![](../../../../_assets/e46198ff61f365bbb5f9826d.svg)
 
 观察图示可知，如果要通过旋转将节点 $x$（左旋时的 $1$ 和右旋时的 $2$）上移，则旋转的方向由该节点是其父节点的左节点还是右节点唯一确定．因此，实现旋转操作时，只需要将要上移的节点 $x$ 传入即可．
 
@@ -72,27 +72,27 @@ Splay 树要求每访问一个节点 $x$ 后都要强制将其旋转到根节点
 
 1.  **zig**: 在 $p$ 是根节点时操作．Splay 树会根据 $x$ 和 $p$ 间的边旋转．**zig** 用于处理深度的奇偶性问题，仅当 $x$ 在伸展操作开始时具有奇数深度时，才作为伸展操作的最后一步执行．
 
-    ![splay-zig](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-zig.svg)
+    ![splay-zig](../../../../_assets/beaf34109c6e5dc52be5ac75.svg)
 
     即直接将 $x$ 右旋或左旋（图 1, 2）．
 
-    ![图 1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-rotate1.svg)![图 2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-rotate2.svg)
+    ![图 1](../../../../_assets/1f01d0ef7629c82c37f4462c.svg)![图 2](../../../../_assets/698edcb100804a95edf5f7d1.svg)
 
 2.  **zig-zig**: 在 $p$ 不是根节点且 $x$ 和 $p$ 都是右侧子节点或都是左侧子节点时操作．下方例图显示了 $x$ 和 $p$ 都是左侧子节点时的情况．Splay 树首先按照连接 $p$ 与其父节点 $g$ 的边旋转，然后按照连接 $x$ 和 $p$ 的边旋转．
 
-    ![splay-zig-zig](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-zig-zig.svg)
+    ![splay-zig-zig](../../../../_assets/8bf07e5b36a3c360370f542a.svg)
 
     即首先将 $p$ 右旋或左旋，然后将 $x$ 右旋或左旋（图 3, 4）．
 
-    ![图 3](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-rotate3.svg)![图 4](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-rotate4.svg)
+    ![图 3](../../../../_assets/a7eb025e9bd95987c9ff700b.svg)![图 4](../../../../_assets/93d920f1162237310bbb66d0.svg)
 
 3.  **zig-zag**: 在 $p$ 不是根节点且 $x$ 和 $p$ 一个是右侧子节点一个是左侧子节点时操作．Splay 树首先按 $p$ 和 $x$ 之间的边旋转，然后按旋转后 $x$ 和 $g$ 之间新生成的边旋转．
 
-    ![splay-zig-zag](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-zig-zag.svg)
+    ![splay-zig-zag](../../../../_assets/6e0cb249e6913694f7fc205a.svg)
 
     即将 $x$ 先左旋再右旋或先右旋再左旋（图 5, 6）．
 
-    ![图 5](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-rotate5.svg)![图 6](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/splay-rotate6.svg)
+    ![图 5](../../../../_assets/7a53056ceafdc987e7a919c4.svg)![图 6](../../../../_assets/f1637b2a721419437312a29c.svg)
 
 ???+ tip "Tip"
     请读者尝试自行模拟 $6$ 种旋转情况，以理解伸展操作的基本思想．

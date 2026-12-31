@@ -27,7 +27,7 @@ For a typical Gradle build, the supply chain has three layers:
 Attacks can originate at any layer and then propagate downstream through published artifacts, transitive dependencies, or compromised tools.
 Even the build tool itself is an attack vector.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/securing-builds/securing-builds-1.png[]
+image::../../../../_assets/04450d96c8c93b7125d644dd.webp[]
 
 Gradle provides features to protect each layer:
 

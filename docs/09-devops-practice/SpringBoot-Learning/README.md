@@ -34,4 +34,4 @@
 
 **关注公众号，获得更多技术资讯**
 
-<img src="http://blog.didispace.com/css/images/weixin.jpg" style="width:150px;height:150px;" />
+<img src="../../_assets/a9a5686ac79ea54bf0598488.webp" style="width:150px;height:150px;" />

@@ -11,7 +11,7 @@ tags:
   - "software quality"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0051-10-good-coding-principles.png)
+![](../../../../_assets/25c5c5ec58e80cf75af73b82.webp)
 
 Software development requires good system designs and coding standards. We list 10 good coding principles in the diagram below.
 

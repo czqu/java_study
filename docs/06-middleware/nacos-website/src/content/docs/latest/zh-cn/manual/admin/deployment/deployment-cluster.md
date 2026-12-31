@@ -327,7 +327,7 @@ for i in 0 1; do echo nacos-$i; kubectl exec nacos-$i cat conf/cluster.conf; don
 
 StatefulSet控制器根据其序数索引为每个Pod提供唯一的主机名。 主机名采用<statefulset name />  -  <ordinal index />的形式。 因为nacos StatefulSet的副本字段设置为2，所以当前集群文件中只有两个Nacos节点地址
 
-![k8s](https://cdn.nlark.com/yuque/0/2019/gif/338441/1562846123635-e361d2b5-4bbe-4347-acad-8f11f75e6d38.gif)
+![k8s](../../../../../../../../../../_assets/df46794c0345fe6f546117e0.webp)
 
 * 使用kubectl scale 对Nacos动态扩容
 
@@ -335,7 +335,7 @@ StatefulSet控制器根据其序数索引为每个Pod提供唯一的主机名。
 kubectl scale sts nacos --replicas=3
 ```
 
-![scale](https://cdn.nlark.com/yuque/0/2019/gif/338441/1562846139093-7a79b709-9afa-448a-b7d6-f57571d3a902.gif)
+![scale](../../../../../../../../../../_assets/46ea852311b3215f949f5b58.webp)
 
 * 在扩容后，使用 [`kubectl exec`](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands/#exec)获取在pod中的Nacos集群配置文件信息
 
@@ -343,7 +343,7 @@ kubectl scale sts nacos --replicas=3
 for i in 0 1 2; do echo nacos-$i; kubectl exec nacos-$i cat conf/cluster.conf; done
 ```
 
-![get_cluster_after](https://cdn.nlark.com/yuque/0/2019/gif/338441/1562846177553-c1c7f379-1b41-4026-9f0b-23e15dde02a8.gif)
+![get_cluster_after](../../../../../../../../../../_assets/7a91d80befd3f35b49618c80.webp)
 
 * 使用 [`kubectl exec`](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands/#exec)执行Nacos API 在每台节点上获取当前**Leader**是否一致
 

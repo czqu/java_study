@@ -55,7 +55,7 @@ When the available rack size of bookies can meet the requirements configured on 
 For example, the BookKeeper cluster has 4 racks and 13 bookie instances as shown in the following diagram. When a topic is configured with `EnsembleSize=3, WriteQuorum=3, AckQuorum=2`, the BookKeeper client chooses one bookie instance from three different racks to write data to, such as Bookie2, Bookie8, and Bookie12.
 
 
-![Rack-aware placement policy in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/rack-aware-placement-policy-1.svg)
+![Rack-aware placement policy in Pulsar](../../../_assets/bea7131f134eae3ef7734974.svg)
 
 #### Enforced minimum rack size of bookies
 
@@ -69,11 +69,11 @@ For example, you have the same BookKeeper cluster with the same topic requiremen
 
 * If you have configured `EnforceMinNumRacksPerWriteQuorum=true` and `MinNumRacksPerWriteQuorum=2`, the BookKeeper client chooses one bookie from Rack1 and Rack2 to recover old ledgers, such as bookie1 and bookie5, to place 2 replicas for Bookie8 and Bookie12. For new ledger creation, it chooses one bookie from Rack1 and Rack2, such as Bookie4 and Bookie7, and a random bookie from either Rack1 or Rack2 to place the last replica.
 
-![Rack-aware placement policy with an enforced minimum rack size of bookies](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/rack-aware-placement-policy-2.svg)
+![Rack-aware placement policy with an enforced minimum rack size of bookies](../../../_assets/3c7b4c4170f57aa71de1b294.svg)
 
 * If you have configured `EnforceMinNumRacksPerWriteQuorum=false`, the BookKeeper client tries its best effort to apply the placement policy depending on the available number of racks and bookies. It may still work as the above diagram or the following diagram.
 
-![Rack-aware placement policy without an enforced minimum rack size of bookies](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/rack-aware-placement-policy-3.svg)
+![Rack-aware placement policy without an enforced minimum rack size of bookies](../../../_assets/dae5b368f93e96a4e46b9ea4.svg)
 
 ### Region-aware placement policy
 
@@ -81,11 +81,11 @@ Region-aware placement policy enforces different data replicas to be placed in d
 
 For example, the BookKeeper cluster has 4 regions, and each region has several racks with their bookie instances, as shown in the following diagram. If a topic is configured with `EnsembleSize=3, WriteQuorum=3, and AckQuorum=2`, the BookKeeper client chooses three different regions, such as Region A, Region C and Region D. For each region, it chooses one bookie on a single rack, such as Bookie5 on Rack2, Bookie17 on Rack6, and Bookie21 on Rack8.
 
-![Region-aware placement policy in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/region-aware-placement-policy-1.svg)
+![Region-aware placement policy in Pulsar](../../../_assets/0ae5377cfdf79ad27cd679cf.svg)
 
 When two regions fail, such as Region B and Region C, as shown in the following diagram, the BookKeeper client chooses one bookie from Region A or Region D to replace the failed Bookie17 for recovering old ledgers. And it also chooses Region A and Region D to write replicas for creating new ledgers. In Region A, it falls back to rack-aware placement policy and chooses one bookie from Rack1 and Rack2, such as Bookie4 and Bookie7. For Region D, it has to choose one bookie from Rack8, such as Bookie22.
 
-![Region-aware placement policy for disaster tolerance](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/region-aware-placement-policy-2.svg)
+![Region-aware placement policy for disaster tolerance](../../../_assets/5a6255a7d363c850104b9774.svg)
 
 ## Enable bookie data placement policy
 

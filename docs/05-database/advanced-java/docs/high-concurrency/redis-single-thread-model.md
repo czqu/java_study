@@ -41,7 +41,7 @@ Redis 内部使用文件事件处理器 `file event handler` ，这个文件事�
 
 来看客户端与 Redis 的一次通信过程：
 
-![Redis-single-thread-model](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-concurrency/images/redis-single-thread-model.png)
+![Redis-single-thread-model](../../../../_assets/05341518078a9a1869ad5efd.png)
 
 要明白，通信是通过 socket 来完成的，不懂的同学可以先去看一看 socket 网络编程。
 

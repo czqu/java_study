@@ -123,7 +123,7 @@ class People {//默认访问权限（包访问权限）
 下面是 Main 类中的提示的错误：
 
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/nice-article/bokeyuan-jianxijavazhongdifangwenquanxiankongzhi-154ae82f-72a5-45fc-ad3c-e1eb575d8572.png)
+![](../../../../../_assets/0800d197aeba3087ef7e2745.webp)
 
 
 提示 Peolple 类在 Main 类中不可见。从这里就可以看出，如果用默认访问权限去修饰一个类，该类只对同一个包中的其他类可见，对于不同包中的类是不可见的。
@@ -193,7 +193,7 @@ public class People {
 此时在 Main 类中会提示错误：
 
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/nice-article/bokeyuan-jianxijavazhongdifangwenquanxiankongzhi-b3e9dc56-53e8-42f1-b8ee-35115edfe7e7.png)
+![](../../../../../_assets/97256fe706ce76bd478b443e.webp)
 
 
 由此可以看出，如果用默认访问权限来修饰类的方法或者变量，则只能在同一个包的其他类中进行访问。
@@ -251,7 +251,7 @@ public class People {
 则会在 Main 中报错：
 
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/nice-article/bokeyuan-jianxijavazhongdifangwenquanxiankongzhi-b1d4b7ed-fc87-47d4-bdd9-3f6a8ea96100.png)
+![](../../../../../_assets/05665368dd1c04e6ba8060fb.webp)
 
 
 如果在 com.cxh.test1 中定一个类 Man 继承 People，则可以在类 Man 中显示调用方法 getName 和 setName：
@@ -296,4 +296,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

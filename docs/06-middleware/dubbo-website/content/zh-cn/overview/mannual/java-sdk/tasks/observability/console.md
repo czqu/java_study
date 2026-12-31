@@ -13,7 +13,7 @@ weight: 1
 
 **Dubbo Admin 支持多注册中心接入，提供集群资源观测、服务在线调试、监控指标 / 链路追踪 / 日志可视化，以及实时下发与回滚流量管控规则。**
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="admin-overview" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/overview.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="admin-overview" src="../../../../../../../../../_assets/21f5e68be93e614c9c25f1e3.webp"/>
 
 ## 安装与配置
 
@@ -37,7 +37,7 @@ Dubbo Admin 控制台主要涵盖以下四类能力：
 - 提供应用级与服务级调用拓扑图，直观梳理上下游依赖关系；
 - 提供统一事件时间线，聚合展示 Kubernetes Pod 事件与注册中心实例/订阅变更事件。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-topology" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-topology.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-topology" src="../../../../../../../../../_assets/07e153b39737424f8bc778dc.webp"/>
 
 更多使用细节请参考 [应用](/zh-cn/overview/mannual/admin/tutorial/application/)、[实例](/zh-cn/overview/mannual/admin/tutorial/instance/) 和 [服务](/zh-cn/overview/mannual/admin/tutorial/service/) 使用教程。
 
@@ -48,7 +48,7 @@ Dubbo Admin 控制台主要涵盖以下四类能力：
 - 左侧自动列出当前服务的全部方法与参数个数，支持关键字过滤；
 - 自动解析入参 / 出参类型结构，填写 JSON 请求参数即可发起 Dubbo 泛化调用或基于反射的 Triple IDL 一元调用，实时查看响应结果。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-debug" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-debug.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-debug" src="../../../../../../../../../_assets/4b13cc7cb424cd5c513fdb47.webp"/>
 
 ### 监控指标、链路追踪与日志
 
@@ -56,15 +56,15 @@ Dubbo Admin 以可插拔方式集成 Prometheus、Grafana、OpenTelemetry Collec
 
 - **监控指标（Metrics）**：按应用 / 实例 / 服务聚合展示 QPS、响应耗时（RT）、成功率等核心指标；
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-metric" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-metric.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-metric" src="../../../../../../../../../_assets/ae8a36b20a5685ce1ed2217a.webp"/>
 
 - **链路追踪（Trace）**：筛选并下钻查看分布式调用链与各 Span 耗时分布；
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-trace" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-trace.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-trace" src="../../../../../../../../../_assets/7e793fc9cb8289e7e81fa015.webp"/>
 
 - **日志（Log）**：展示应用与实例维度日志，支持按 Trace ID 反查整条调用链的关联日志。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-log" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-log.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-log" src="../../../../../../../../../_assets/c1c8c67aade5b56ae08fee1e.webp"/>
 
 详细部署与看板配置方式请参考 [配置说明](/zh-cn/overview/mannual/admin/configuration/#可观测性配置监控链路追踪日志)。
 
@@ -75,8 +75,8 @@ Dubbo Admin 同时提供**场景化配置**（访问日志、流量权重、灰�
 - 支持表单视图与 YAML 视图双向联动编辑；
 - 支持记录规则变更历史、查看版本 Diff 及一键回滚到历史版本。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-form" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/condition-rule/condition-rule-form.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-form" src="../../../../../../../../../_assets/af12851b8c1e9992b7fa5318.webp"/>
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/rule-version/rule-history.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="../../../../../../../../../_assets/62b846d46728ebb7ecc5098d.webp"/>
 
 更多流量治理实战场景请参考 [流量管控任务](../../traffic-management/) 与 [Admin 使用教程](/zh-cn/overview/mannual/admin/tutorial/)。

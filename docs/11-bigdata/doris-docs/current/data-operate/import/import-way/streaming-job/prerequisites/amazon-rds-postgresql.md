@@ -88,7 +88,7 @@ SHOW rds.logical_replication;
 3. 选择与目标实例匹配的 PostgreSQL 版本族，创建新的参数组。
 4. 编辑参数组，搜索 `rds.logical_replication`，将其值设置为 `1`：
 
-    ![PostgreSQL WAL Setting](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/pgwalsetting.png)
+    ![PostgreSQL WAL Setting](../../../../../../../../_assets/f417967f43311c4cdae7fbf0.webp)
 
 5. 点击 **Save Changes** 保存。
 

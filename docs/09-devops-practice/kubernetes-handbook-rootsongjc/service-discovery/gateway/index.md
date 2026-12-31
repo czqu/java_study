@@ -44,7 +44,7 @@ Gateway API 通过分层架构和面向角色的接口设计，提升了网络�
 
 Gateway API 将网络配置分解为不同关注点，实现配置解耦和角色分离。
 
-![Gateway API 的分层架构](https://assets.jimmysong.io/images/book/kubernetes-handbook/service-discovery/gateway/gateway-api.svg)
+![Gateway API 的分层架构](../../../../_assets/628d335ed988c4ff7ac79b80.svg)
 
 ### 面向角色的设计
 
@@ -55,7 +55,7 @@ Gateway API 将网络配置分解为不同关注点，实现配置解耦和角�
 - 应用开发者：定义路由需求
 - 应用管理员：配置应用级策略
 
-![Gateway API 的角色划分](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/gateway/gateway-api-roles.svg)
+![Gateway API 的角色划分](../../../../_assets/d89c033c92ff289ba1151660.svg)
 
 ## 相比 Ingress 的优势
 
@@ -163,7 +163,7 @@ spec:
       port: 8080
 ```
 
-![流量经过网关和 HTTPRoute 发送到服务中的过程](https://assets.jimmysong.io/images/book/kubernetes-handbook/service-discovery/gateway/httproute-basic-example.svg)
+![流量经过网关和 HTTPRoute 发送到服务中的过程](../../../../_assets/ffafdbcf2f10ef580c31e471.svg)
 {width=800 height=600}
 
 #### 其他路由类型

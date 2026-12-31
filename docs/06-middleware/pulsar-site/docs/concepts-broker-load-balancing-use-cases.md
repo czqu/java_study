@@ -14,7 +14,7 @@ The broker load balancer routes incoming data processing requests to available b
 
 The broker load balancer can increase cluster availability by re-routing data loads to other available brokers if a broker fails. This failover mechanism ensures the availability of the whole system. 
 
-![Broker load balance - high availability with fault tolerance](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-load-balancing-7.png)
+![Broker load balance - high availability with fault tolerance](../../../_assets/5a8f87ed5f8d58816ec8b1c8.webp)
 
 ## Related topics
 

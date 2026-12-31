@@ -11,7 +11,7 @@ tags:
   - "retry strategies"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0229-how-do-we-retry-on-failures.png)
+![](../../../../_assets/3e6414bc4f9eaf47d49214bd.webp)
 
 In distributed systems and networked applications, retry strategies are crucial for handling transient errors and network instability effectively. The diagram shows 4 common retry strategies.
 

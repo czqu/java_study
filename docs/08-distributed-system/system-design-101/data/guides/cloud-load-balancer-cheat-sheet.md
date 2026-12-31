@@ -11,7 +11,7 @@ tags:
   - "Load Balancing"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0094-cloud-load-balancer-cheatsheet.gif)
+![](../../../../_assets/81e7d5e8cad14af4a7825354.webp)
 
 In today's multi-cloud landscape, mastering load balancing is essential to ensure seamless user experiences and maximize resource utilization, especially when orchestrating applications across multiple cloud providers. Having the right knowledge is key to overcoming these challenges and achieving consistent, reliable application delivery.
 

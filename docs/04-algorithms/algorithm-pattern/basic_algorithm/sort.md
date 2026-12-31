@@ -91,11 +91,11 @@ func merge(left, right []int) (result []int) {
 
 > 完美二叉树 VS 其他二叉树
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/tree_type.png)
+![image.png](../../../_assets/488451e39ce2385b0d2b06bd.webp)
 
 [动画展示](https://www.bilibili.com/video/av18980178/)
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/heap.png)
+![image.png](../../../_assets/8a957b2424815349676bebd7.webp)
 
 核心代码
 

@@ -40,7 +40,7 @@ summary: 了解如何持续地收集 TiDB、TiKV、PD 各个实例的性能数�
 
 - 登录 TiDB Dashboard 后，在左侧导航栏中点击**高级调试** (Advanced Debugging) > **实例性能分析** (Profiling Instances) > **持续分析** (Continuous Profiling)。
 
-  ![访问页面](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-conprof-access.png)
+  ![访问页面](../../../_assets/d220c44560017f68b3c67413.webp)
 
 - 在浏览器中访问 <http://127.0.0.1:2379/dashboard/#/continuous_profiling>（将 `127.0.0.1:2379` 替换为实际 PD 实例地址和端口）。
 
@@ -58,7 +58,7 @@ summary: 了解如何持续地收集 TiDB、TiKV、PD 各个实例的性能数�
 2. 点击**打开设置** (Open Settings)。在右侧**设置** (Settings) 页面，将**启用特性** (Enable Feature) 下方的开关打开。设置**保留时间** (Retention Period)，默认值为 3 天。
 3. 点击**保存** (Save)。
 
-![启用功能](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-conprof-start.png)
+![启用功能](../../../_assets/8c7afd1f0c0bd8e0abe2abf3.webp)
 
 ## 查看集群当前性能数据
 
@@ -68,17 +68,17 @@ summary: 了解如何持续地收集 TiDB、TiKV、PD 各个实例的性能数�
 
 你可以在列表中看到自启用该功能以来所有自动收集的性能数据：
 
-![历史结果](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-conprof-history.png)
+![历史结果](../../../_assets/6635220acc302486072f8423.webp)
 
 ## 下载性能数据
 
 进入某次分析结果后，可点击右上角下载按钮 (Download Profiling Result) 打包下载所有性能数据：
 
-![下载某次分析结果](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-conprof-download.png)
+![下载某次分析结果](../../../_assets/b6eaca2a3559f5c48a5f5d9b.webp)
 
 也可以点击列表中的单个实例查看其性能数据，或者悬浮在 **...** 按钮上下载原始数据：
 
-![查看单个实例分析结果](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-conprof-single.png)
+![查看单个实例分析结果](../../../_assets/3ceb40ecf2da6d72a3e09371.webp)
 
 ## 停用持续性能分析
 
@@ -89,7 +89,7 @@ summary: 了解如何持续地收集 TiDB、TiKV、PD 各个实例的性能数�
 3. 点击**保存** (Save)。
 4. 在弹出的**关闭持续分析功能** (Disable Continuous Profiling Feature) 对话框中，点击**确认** (Disable)。
 
-![停用功能](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-conprof-stop.png)
+![停用功能](../../../_assets/337a9a40fa270b440834d3cf.webp)
 
 ## 常见问题
 

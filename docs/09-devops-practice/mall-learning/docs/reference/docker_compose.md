@@ -24,7 +24,7 @@ chmod +x /usr/local/bin/docker-compose
 docker-compose --version
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_96.png)
+![](../../../../_assets/3479d6d9db7acc7e37f3b7df.png)
 
 ## 使用Docker Compose的步骤
 
@@ -165,7 +165,7 @@ services:
 
 ### 使用maven插件构建mall-tiny-docker-compose镜像
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_97.png)
+![](../../../../_assets/2d912caf25af7e4126c2c261.webp)
 
 **注意：构建有问题的可以参考[使用Maven插件为SpringBoot应用构建Docker镜像](https://mp.weixin.qq.com/s/q2KDzHbPkf3Q0EY8qYjYgw)**
 
@@ -176,11 +176,11 @@ services:
 docker-compose up -d
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_98.png)
+![](../../../../_assets/0b46827d72bcfb8586969ea6.png)
 
 访问接口文档地址http://192.168.3.101:8080/swagger-ui.html：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_94.png)
+![](../../../../_assets/107702d42097822635670a80.webp)
 
 ## 项目源码地址
 

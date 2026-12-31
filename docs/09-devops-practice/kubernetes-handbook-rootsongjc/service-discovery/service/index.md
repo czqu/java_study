@@ -150,7 +150,7 @@ spec:
 
 默认模式。kube-proxy 监控 Service/EndpointSlice 变化，自动生成 iptables 规则，将流量重定向到后端 Pod。支持基于客户端 IP 的会话亲和性（`service.spec.sessionAffinity: ClientIP`）。规则数量随 Service 与端点数线性增长，大规模集群下规则同步耗时明显。
 
-![iptables 代理模式下的 Service](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/service/service-iptables-mode.svg)
+![iptables 代理模式下的 Service](../../../../_assets/3da2f2a02ceef4dc21cd9092.svg)
 
 ### IPVS 代理模式
 

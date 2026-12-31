@@ -29,7 +29,7 @@ Triple 协议是 Dubbo3 推出的主力协议。Triple 意为第三代，通过 
 - 协议结构： 定义包含字段列表和各字段语义以及不同字段的排列方式
 - 协议通过定义规则、格式和语义来约定数据如何在网络间传输。一次成功的 RPC 需要通信的两端都能够按照协议约定进行网络字节流的读写和对象转换。如果两端对使用的协议不能达成一致，就会出现鸡同鸭讲，无法满足远程通信的需求。
 
-![协议选择](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/triple-protocol.png)
+![协议选择](../../../../../../_assets/df97fd25ebb989e2c37517ad.png)
 
 RPC 协议的设计需要考虑以下内容：
 - 通用性： 统一的二进制格式，跨语言、跨平台、多传输层协议支持
@@ -80,7 +80,7 @@ gRPC 的优势由HTTP2 和 Protobuf 继承而来。
 
 ### Triple 协议
 
-![Triple 协议通信方式](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/triple.png)
+![Triple 协议通信方式](../../../../../../_assets/19eb29a4da0005c42bb2f02d.webp)
 
 - 现状
 
@@ -134,7 +134,7 @@ Triple协议相比传统的unary方式，多了目前提供的Streaming RPC的�
 
 ### Protocol SPEC
 
-![/dev-guide/images/dubbo_protocol_header.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo_protocol_header.png)
+![/dev-guide/images/dubbo_protocol_header.jpg](../../../../../../_assets/7f946f030c216009c5c88e71.webp)
 
 
 - Magic - Magic High & Magic Low (16 bits)

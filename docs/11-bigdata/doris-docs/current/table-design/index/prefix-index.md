@@ -23,7 +23,7 @@
 
 ## 工作原理
 
-![Prefix Index](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/prefix-index.jpg)
+![Prefix Index](../../../../../_assets/2f5f745f9adb4c9d94000e54.webp)
 
 ### 排序键（Sort Key）
 

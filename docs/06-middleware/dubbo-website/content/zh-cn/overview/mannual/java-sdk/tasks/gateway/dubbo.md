@@ -17,7 +17,7 @@ weight: 2
 ## 同时发布 http、dubbo 协议
 **如果我们能让一个服务同时发布 dubbo、http 协议，这样后端调用是基于高效的 dubbo 二进制协议，同时浏览器、web服务等前端设施也可以用 http 协议访问到相同的服务。** 好消息是，Dubbo 框架支持为同一个服务发布多个协议，并且支持客户端通过同一个端口以不同的协议访问服务，如下所示：
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gateway/dubbo-rest.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/8296fa8dda32478c3c35f193.webp"/>
 
 为了实现同时发布 dubbo、http 协议，我们只需要在配置文件中增加一行配置即可：
 
@@ -66,7 +66,7 @@ public interface DemoService {
 
 如果要从网关接入后端 dubbo 服务，则前端的 HTTP 流量要经过一层 `http -> dubbo` 的协议转换才能实现正常调用
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gateway/http-to-dubbo.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/e5930574caad43d9a80f4d70.webp"/>
 
 如上图所示，从浏览器、手机或者 Web 服务器发送的 HTTP 请求，经过网关进行 http 到 dubbo 协议转换，网关最终转发 dubbo 协议到后端微服务集群。因此，我们需要一个支持 dubbo 协议转换的网关，来帮助实现协议转发，以下是该架构下网关需要实现的几个关键点：
 * **协议转换**，支持 http 到 dubbo 的协议转换，包括参数映射。

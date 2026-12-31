@@ -23,7 +23,7 @@ weight: 10
 
 过滤器包裹服务的每一次调用，可以查看请求、拦截请求，也可以查看结果，常用于鉴权、统计指标和记录日志。如果你了解 FastAPI 的中间件、gRPC 的拦截器，或者其他语言 Dubbo 的过滤器，它们是同一个思路。
 
-![过滤器包裹着服务：请求依次经过 timing 和 api-key-check 到达服务，结果再原路返回。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/filters.svg)
+![过滤器包裹着服务：请求依次经过 timing 和 api-key-check 到达服务，结果再原路返回。](../../../../../../../../_assets/86cee384433a1624bc9d260d.svg)
 
 下面的过滤器会记录每次调用花费的时间：
 
@@ -106,7 +106,7 @@ ProviderConfig(
 
 过滤器在两侧都可以使用。在消费者一侧，一次调用可能会[尝试多次](../errors-and-timeouts/#retries)，因此分为两层：`filters` 对整个调用只执行一次；`attempt_filters` 在选定提供者之后执行，每次尝试都会执行：
 
-![在消费者中，filters 在集群容错之前执行，每次调用执行一次；attempt_filters 在选定提供者之后执行，每次尝试执行一次。提供者对收到的每次调用执行自己的 filters。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/filter-layers.svg)
+![在消费者中，filters 在集群容错之前执行，每次调用执行一次；attempt_filters 在选定提供者之后执行，每次尝试执行一次。提供者对收到的每次调用执行自己的 filters。](../../../../../../../../_assets/bcc10b1d649c3c7d1a79a84b.svg)
 
 例如，在 `filters` 中统计你的代码总共等待了多久，在 `attempt_filters` 中统计每个提供者各用了多久。如果你了解 Dubbo Java，它们分别对应 `ClusterFilter` 和消费者侧的 `Filter`。
 

@@ -1,7 +1,7 @@
 
 <div align="center">  
 
-<img src="https://i.loli.net/2019/07/19/5d31392e3b7b875245.jpg"  /> 
+<img src="../../../../_assets/03427741adb6ddacd23786b6.webp"  /> 
 <br/>
 
 [![Build Status](https://travis-ci.org/crossoverJie/cicada.svg?branch=master)](https://travis-ci.org/crossoverJie/cicada)
@@ -187,7 +187,7 @@ public class KafkaConfiguration extends AbstractCicadaConfiguration {
 }
 ```
 
-![](https://i.loli.net/2019/07/19/5d31392ece42e20923.jpg)
+![](../../../../_assets/4f90f4f77e66b40690abb7e8.webp)
 
 ### 获取配置
 
@@ -247,7 +247,7 @@ public class ExecuteTimeInterceptor implements CicadaInterceptor {
 
 ## 性能测试
 
-![](https://i.loli.net/2019/07/19/5d31392f5efa350999.jpg)
+![](../../../../_assets/1346111a4c47cd442bd91df9.webp)
 
 > 测试条件：100 threads and 100 connections ;1G RAM/4 CPU。
 
@@ -283,7 +283,7 @@ public class ExecuteTimeInterceptor implements CicadaInterceptor {
 
 > crossoverJie#gmail.com
 
-<img src="https://i.loli.net/2019/07/19/5d3139302977498892.jpg" width="300"/> 
+<img src="../../../../_assets/f1bd498b9c602336b77d1099.webp" width="300"/> 
 
 ## 特别感谢
 

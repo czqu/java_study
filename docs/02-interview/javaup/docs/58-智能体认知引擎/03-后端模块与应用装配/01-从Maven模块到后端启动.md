@@ -30,6 +30,6 @@ import VipInline from '@site/src/components/VipInline';
 
 `bootstrap/pom.xml` 明确依赖六个业务模块，也引入 Web、JDBC、Flyway 和 PostgreSQL 驱动。`spring-boot-maven-plugin` 的 `mainClass` 指向 `org.javaup.bootstrap.AgentUpMemoryApplication`。因此打包出来的运行入口是 `bootstrap`，并没有七个各自启动的后端服务。
 
-![Maven 模块依赖与运行边界](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/agent-up-memory/%E8%AE%B2%E8%A7%A3/03-%E5%90%8E%E7%AB%AF%E6%A8%A1%E5%9D%97%E4%B8%8E%E5%BA%94%E7%94%A8%E8%A3%85%E9%85%8D/01-Maven%E6%A8%A1%E5%9D%97%E4%B8%8E%E8%BF%90%E8%A1%8C%E8%BE%B9%E7%95%8C.drawio.png)
+![Maven 模块依赖与运行边界](../../../../../_assets/3c04428cfed8efc0ec2e0c03.webp)
 
 <VipInline />

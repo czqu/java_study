@@ -223,11 +223,11 @@ Container runtimes capture a containerized application's output from standard ou
 kubelet 通过 `kubectl logs` 使这些日志可被访问。
 
 <!--
-![Node-level logging](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-node-level.png)
+![Node-level logging](../../../../_assets/364014f69314b0a1926c4e0e.webp)
 
 *Figure 3a. Node-level logging architecture.*
 -->
-![节点级日志记录](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/user-guide/logging/logging-node-level.png)
+![节点级日志记录](../../../../_assets/364014f69314b0a1926c4e0e.webp)
 
 **图 3a. 节点级日志记录架构。**
 

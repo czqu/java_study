@@ -97,4 +97,4 @@ dubbo 接口文档、测试工具,根据注解生成文档,并提供测试功能
 
 ## 页面截图
 
-![页面截图](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/dubbo_docs_zh.png)
+![页面截图](../../../../../../../_assets/c323f11b5de2e41fb79fad6c.webp)

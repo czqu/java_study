@@ -58,10 +58,10 @@ TiDB Dashboard 目前支持以下语言：
 
 在登录界面中，可点击 **Switch Language** 下拉框切换界面显示语言：
 
-![切换语言](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-access-switch-language.png)
+![切换语言](../../../_assets/b64920e0b67347f0017056d8.webp)
 
 ## 登出
 
 登录后，在左侧导航处点击登录用户名，可切换到用户页面。在用户页面点击**登出** (Logout) 按钮即可登出当前用户。登出后，需重新输入用户名密码。
 
-![登出](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-access-logout.png)
+![登出](../../../_assets/935d791e42ebed7e90d7d1c0.webp)

@@ -11,7 +11,7 @@ tags:
   - Scalability
 ---
 
-![](https://assets.bytebytego.com/diagrams/0046-top-6-load-balancer-use-cases.png)
+![](../../../../_assets/2579cf0d9c33c7cea48f34b7.webp)
 
 The diagram above shows the top 6 use cases where we use a load balancer.
 

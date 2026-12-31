@@ -75,17 +75,17 @@ players/
 
 左下角「显示应用程序」-「全部」-「Arbiter\_local」，启动 Arbiter．
 
-![Arbiter\_Home](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/judger/images/arbiter_home.png)
+![Arbiter\_Home](../../../../../_assets/8eead4e3e49b5abf9feab940.webp)
 
 点击 OPEN 可以打开已经建立的比赛，之后需选择对应比赛文件夹下的 `setup.cfg` 文件；点击 NEW 可以新建一个竞赛，并设置名称和比赛目录．注意，需要在用户 **主目录下** 新建一个文件夹，然后选择其为比赛目录，如果在桌面上建立比赛目录则无法测评．出现这种问题很有可能是因为比赛文件夹路径中不能包含中文．
 
-![add\_problem](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/judger/images/arbiter_addproblem.png)
+![add\_problem](../../../../../_assets/3af3fc37f2d350fe2b98da8a.webp)
 
 在左边试题概要里「右键」-「添加考试」，再在考试标签上「右键」-「添加试题」，新建出试题即可．
 
 单击考试左边的向下箭头即可全部显示，单击试题标签，将试题名称改为题目的英文名称，同时修改题目时间与空间限制和比较方式．比较方式十分不推荐用「全文完全直接比较」，对于 Windows 下制作的数据十分不友好．可以根据题目自主选择比较器，但是需要注意必须选择一个比较器，否则测评结果将是 `No Score.`．
 
-![problem\_list](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/judger/images/arbiter_problem.png)
+![problem\_list](../../../../../_assets/6a297e6854c1d9ed463e7997.png)
 
 点击「文件」-「保存」．该操作不可省略，否则程序将不会生成题目配置文件．注意每一次对题目配置的修改都要保存．
 
@@ -116,13 +116,13 @@ players/
 
 点开「试题评测」标签，会出现如下页面：
 
-![Pretest](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/judger/images/arbiter_pretest.png)
+![Pretest](../../../../../_assets/1509e70661bcc5504adcc813.webp)
 
 如果已建立选手名单，直接选择右边的「导入名单」导入．如果人数较少，可以选择右边的「添加选手」进行导入．
 
 导入后的页面如图．
 
-![Test](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/judger/images/arbiter_test.png)
+![Test](../../../../../_assets/c3ff2761c4089cb677787d1c.webp)
 
 示例中的编号是 `HL-001`，程序会自动识别出「所属」一栏．如果不是 NOIP 规范的编号是识别不出来的．
 

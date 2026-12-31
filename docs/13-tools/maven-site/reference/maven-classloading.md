@@ -19,7 +19,7 @@ specific language governing permissions and limitations
 under the License.
 -->
 
-![Maven classloader hierarchy: the ClassWorlds bootstrap, Maven Core, core extensions and the Maven API, then project build extensions and plugins](https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/markdown/reference/maven-classloading.png)
+![Maven classloader hierarchy: the ClassWorlds bootstrap, Maven Core, core extensions and the Maven API, then project build extensions and plugins](../../../_assets/cac62e29bb03619c2a13764e.webp)
 
 ## ClassWorlds bootstrap classloader
 

@@ -58,7 +58,7 @@ Changelog 把每一行的新增、更新（含更新前后的值）、删除都�
 
 <!-- 知识类型: 架构说明 -->
 
-![增量消费的两层能力：Changelog 为 Table Stream 和增量查询提供变更记录](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/incremental/two-layers.png)
+![增量消费的两层能力：Changelog 为 Table Stream 和增量查询提供变更记录](../../../../../_assets/2974004a197cf11c876bfd82.webp)
 
 | 能力 | 是否需要建对象 | 谁来记录读到哪 | 适合 |
 |---|---|---|---|
@@ -72,7 +72,7 @@ IVM 位于这两层能力之上。它使用 Changelog 记录的变化和 Doris �
 <!-- 知识类型: 场景说明 -->
 <!-- 适用场景: 增量同步下游表 / 只追加日志 / 变更审计回放 / 增量关联维表 -->
 
-![四类典型场景对应的增量消费方式](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/incremental/typical-scenarios.png)
+![四类典型场景对应的增量消费方式](../../../../../_assets/a7b8aad04b9b50c97e6c700d.webp)
 
 | 场景 | 推荐方式 | 做法 | 详见 |
 |---|---|---|---|

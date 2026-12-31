@@ -79,7 +79,7 @@ Stream<Path> pathStream = Files.list(Paths.get("/"));
 
 Stream接口中定义了很多操作，大致可以分为两大类，一类是中间操作，另一类是终端操作；
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201018221358.png" width="500"/> </div><br>
+<div align="center">  <img src="../../../../../_assets/1fe1c2bedaf51144e0d6102b.webp" width="500"/> </div><br>
 
 
 **（1）中间操作**

@@ -14,11 +14,11 @@ description: 本文由此前于 KubeSphere 直播上的分享整理而成，主�
 
 对于无人驾驶来说，从云端到车端的链路长且复杂，任何一层出问题都会导致严重的后果；然而在如下图所示的链路中，准确迅速地定位故障服务并不容易，经常遇到多个服务层层排查的情况。我们希望做到的事情，就是在出现问题以后，能够尽快定位到源头，从而快速解决问题，以绝后患。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/uisee-arch.png)
+![image.png](../../../../../_assets/5bae57c8ab364715e9bf84ce.webp)
 
 ## 前提条件
 ### SkyWalking 简介
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/skywalking-arch.png)
+![image.png](../../../../../_assets/8d3b61c1e69e842726d4765c.webp)
 
 [Apache SkyWalking](https://skywalking.apache.org/) 是一个开源的可观察性平台，用于收集、分析、聚集和可视化来自服务和云原生基础设施的数据。SkyWalking 通过简单的方法，提拱了分布式系统的清晰视图，甚至跨云。它是一个现代的 APM（Application Performence Management），专门为云原生、基于容器的分布式系统设计。它在逻辑上被分成四个部分。探针、平台后端、存储和用户界面。
 
@@ -34,7 +34,7 @@ description: 本文由此前于 KubeSphere 直播上的分享整理而成，主�
 
 - **Trace**：代表一个潜在的分布式的存在并行数据或者并行执行轨迹的系统。一个 Trace 可以认为是多个 Span 的有向无环图（DAG）。简单来说，在微服务体系下，一个 Trace 代表从第一个服务到最后一个服务经历的一系列的服务的调用链。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/trace.png)
+![image.png](../../../../../_assets/6d0d99afaea203995f8a5887.webp)
 
 - **Span**：在服务中埋点时，最需要关注的内容。一个 Span 代表系统中具有开始时间和执行时长的逻辑运行单元。举例来说，在一个服务发出请求时，可以认为是一个 Span 的开始；在这个服务接收到上游服务的返回值时，可以认为是这个 Span 的结束。Span 之间通过嵌套或者顺序排列建立逻辑因果关系。在 SkyWalking 中，Span 被区分为：
    - LocalSpan：服务内部调用方法时创建的 Span 类型
@@ -116,12 +116,12 @@ span.Tag(go2sky.TagURL, req.URL.String())
 > UI [http://demo.skywalking.apache.org](http://demo.skywalking.apache.orgUsername)  
 > Username _skywalking_   Password _skywalking_
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/skywalking-ui.png)
+![image.png](../../../../../_assets/242b659c4d01a04a38fd0557.webp)
 
 ## 插件体系
 如上述埋点的方式，其实是比较麻烦的。好在 SkyWalking 官方提供了很多插件，一般情况下，直接接入插件便能达到埋点效果。SkyWalking 官方为多种语言都是提供了丰富的插件，对一些主流框架都有插件支持。由于我们部门使用的主要是 Go 和 Python 插件，下文中便主要介绍这两种语言的插件。同时，由于我们的链路复杂，用到的协议较多，不可避免的是也需要开发一些自定义插件。下图中整理了 Go 与 Python 插件的主要思想，以及我们开发的各框架协议自定义插件的研发思路。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/plugins.png)
+![image.png](../../../../../_assets/4438fd05f0a2aa623da0ea82.webp)
 
 ### 官方插件
 #### Go · Gin 插件
@@ -243,12 +243,12 @@ def install():
 ### **【问题一】Kong 网关的插件链路接入**
 我们的请求在进入服务之前，都会通过 API 网关 Kong，同时我们在 Kong 中定义了一个自定义权限插件，这个插件会调用权限服务接口进行授权。如果只是单独单纯地接入 SkyWalking Kong  插件，对于权限服务的调用无法在调用链中体现。所以我们的解决思路是，直接地在权限插件里进行埋点，而不是使用官方的插件，这样就可以把对于权限服务的调用也纳入到调用链中。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/kong.png)
+![image.png](../../../../../_assets/04a779df728c02bdd5a1f405.webp)
 
 ### 【问题二】 Context 传递 
 我们有这样一个场景：一个服务，使用 Gin Web 框架，同时在处理 HTTP 请求时调用上游服务的 gRPC 接口。起初以为只要接入 Gin 的插件以及 gRPC 的插件，这个场景的链路就会轻松地接上。但是结果并不如预期。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/context.png)
+![image.png](../../../../../_assets/e4dbefc9700892fdaf6ee28d.webp)
 
 最后发现，Gin 提供一个 Context`c`；同时对于某一个请求，可以通过`c.Request.Context()`获取到请求的 Context`reqCtx`，二者不一致；接入 SkyWalking 提供的 Gin 插件后，修改的是`reqCtx`，使其包含 Span 上下文信息；而现有服务，在 gRPC 调用时传入的 Context 是`c`，所以一开始 HTTP -> gRPC 无法连接。最后通过一个工具函数，复制了`reqCtx`的键值对到`c`后，解决了这个问题。
 
@@ -260,14 +260,14 @@ def install():
 ### **【问题四】MQTT Broker 的多种 DataBridge 接入**
 一般来说，对 MQTT 的追踪链路是 Publisher -> Subscriber，但是在我们的使用场景中，存在 MQTT broker 接收到消息后，通过规则引擎调用其他服务接口这种特殊场景。这便不是 Publisher -> Subscriber，而是 Publisher -> HTTP。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/data-bridge.png)
+![image.png](../../../../../_assets/0a09175e3d9624d0c0fb11d2.webp)
 
 我们希望能够从 MQTT  Payload 中取出 Span 上下文，再注入到 HTTP 的请求头中。然而规则引擎调用接口时，没有办法自定义请求头，所以我们最后的做法是，约定好参数名称，将上下文放到请求体中，在服务收到请求后，从请求体中提取 Context。
 
 ### **【问题五】Tracing 与 Logging 如何结合**
 很多时候，只有 Tracing 信息，对于问题排查来说可能还是不充分的，我们非常的期望也能够把 Tracing 和 Logging 进行结合。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/logging.png)
+![image.png](../../../../../_assets/e48301f43797f533c05b8260.webp)
 
 如上图所示，我们会把所有服务的 Tracing 的信息发送到 SkyWalking，同时也会把这个服务产生的日志通过 Fluent Bit 以及 Fluentd 发送到 ElasticSearch。对于这种情况，我们只需要在日志中去记录 Span 的上下文，比如记录 Trace ID 或者 Span ID 等，就可以在 Kibana 里面去进行对于 Trace ID 的搜索，来快速的查看同一次调用链中的日志。
 
@@ -281,7 +281,7 @@ def install():
 
 OpenFunction 提供了插件体系，并预先定义了 SkyWalking `pre`/`post` 插件；编写函数时，用户无需手动埋点，只需在 OpenFunction 配置文件中简单配置，即可开启 SkyWalking 插件，达到链路追踪的目的。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/of-topology.png)  ![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-13-skywalking-in-autonomous-driving/of-tracing.png)
+![image.png](../../../../../_assets/751bc09708bc5fbd85f1a2fd.webp)  ![image.png](../../../../../_assets/8552c1524ad3b46e4cb96b58.webp)
 </div>
 <br />
 

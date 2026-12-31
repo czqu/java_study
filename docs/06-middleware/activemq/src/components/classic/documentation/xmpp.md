@@ -51,7 +51,7 @@ To connect to Apache ActiveMQ try the following...
 
     > Some Jabber clients (like iChat) insist on usernames in forms of _username@host_, so in that case just append _@localhost_ to your username
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step1.png)
+    ![](../../../../../../_assets/d90dc714370bee367db2a5ce.webp)
 
     > Some Jabber clients like to auto-discover the host and port. You need to explicitly disable this feature so you can explicitly configure **localhost** as the host and **61222** as the port.
     > 
@@ -59,31 +59,31 @@ To connect to Apache ActiveMQ try the following...
 
 4. You should now see the following screen...
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step2.png)
+    ![](../../../../../../_assets/3e85f1fdc24564e2e3907654.webp)
 
 5. Now click on the **Join Conference Room** button (next to the Add Contact button) and the following dialog should appear
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step3.png)
+    ![](../../../../../../_assets/bcb8ed52e6616aa87d994c1f.webp)
 
 6. Now press the **Create or Join Room** button to get the following dialog. Enter a JMS topic name, in this case **foo.bar** and you're good to go...
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step4.png)
+    ![](../../../../../../_assets/c018633958687c4ad73e4152.webp)
 
 7. Now your chat window should appear for talking and listening to the topic **foo.bar**. So start typing to test things out. 
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step5.png)
+    ![](../../../../../../_assets/9680433883b072a3df5fad8b.webp)
 
 8. Now if you go to the [Topic Console](http://localhost:8161/admin/topics.jsp) in the Web Console you should see the topic has been created
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step6-new.png)
+    ![](../../../../../../_assets/6e0341f89bd46663565d7e3a.webp)
 
 9. If you now click on the **Send To** link next to the **foo.bar** topic you can send a message to the topic from the web console. 
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step7-new.png)
+    ![](../../../../../../_assets/d81b7c48ea5bd0fffd98901b.webp)
 
 10. Press send and you should see the chat appear on the chat window
 
-    ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/step8.png)
+    ![](../../../../../../_assets/ad0bcdc9a5c1951ef2b8140a.webp)
 
 ### Jabber clients compatibility
 

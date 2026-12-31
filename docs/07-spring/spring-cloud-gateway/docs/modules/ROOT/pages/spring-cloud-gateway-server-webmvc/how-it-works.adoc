@@ -4,7 +4,7 @@
 
 The following diagram provides a high-level overview of how Spring Cloud Gateway works:
 
-image::https://raw.githubusercontent.com/spring-cloud/spring-cloud-gateway/31204d49ca2b6520e6cd453e818a4c5ae0e34ba4/docs/modules/ROOT/assets/images/spring_cloud_gateway_mvc_diagram.png[Spring Cloud Gateway Server MVC Diagram]
+image::../../../../../../../_assets/417369a5848e7030bcf7698d.webp[Spring Cloud Gateway Server MVC Diagram]
 
 In Spring Cloud Gateway Server MVC routes are normal WebMvc.fn `RouterFunction` instances with a special https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/web/servlet/function/HandlerFunction.html[HandlerFunction] to forward the requests over HTTP defined in https://github.com/spring-cloud/spring-cloud-gateway/blob/main/spring-cloud-gateway-server-webmvc/src/main/java/org/springframework/cloud/gateway/server/mvc/handler/HandlerFunctions.java[org.springframework.cloud.gateway.server.mvc.handler.HandlerFunctions]. Please see the https://docs.spring.io/spring-framework/reference/web/webmvc-functional.html[WebMvc.fn] documentation for regular use of the functional API.
 

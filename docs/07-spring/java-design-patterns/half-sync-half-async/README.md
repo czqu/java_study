@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Half-Sync/Half-Async sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/half-sync-half-async/etc/half-sync-half-async-sequence-diagram.png)
+![Half-Sync/Half-Async sequence diagram](../../../_assets/4a2befb391ca53df38ca8c38.webp)
 
 ## Programmatic Example of Half-Sync/Half-Async Pattern in Java
 

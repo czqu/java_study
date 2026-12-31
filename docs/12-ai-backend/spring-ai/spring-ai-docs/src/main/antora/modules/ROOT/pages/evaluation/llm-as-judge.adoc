@@ -73,7 +73,7 @@ This advisor automatically evaluates AI responses and retries failed attempts wi
 
 == The SelfRefineEvaluationAdvisor
 
-image::https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20251031/spring-ai-evaluation-advisor.png[Self Refine Evaluation Advisor,400]
+image::../../../../../../../../../../_assets/f820cc52ff54291512ef3797.webp[Self Refine Evaluation Advisor,400]
 
 This implementation demonstrates the **Direct Assessment** evaluation pattern, where a judge model evaluates individual responses using a point-wise scoring system (1-4 scale).
 It combines this with a **self-refinement strategy** that automatically retries failed evaluations by incorporating specific feedback into subsequent attempts, creating an iterative improvement loop.
@@ -295,7 +295,7 @@ TIP: The complete runnable demo with configuration examples, including different
 
 == Best Practices
 
-image::https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20251031/spring-ai-advisors-chain2.png[Spring AI Advisors Chain,600]
+image::../../../../../../../../../../_assets/9e582900a8564c08e7d303e3.webp[Spring AI Advisors Chain,600]
 
 The critical success factors when implementing the LLM-as-a-Judge technique include:
 

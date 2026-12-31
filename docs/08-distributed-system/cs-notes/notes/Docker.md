@@ -19,13 +19,13 @@
 
 Docker 主要解决环境配置问题，它是一种虚拟化技术，对进程进行隔离，被隔离的进程与宿主机上的其它进程互相隔离，但共享宿主机的内核。使用 Docker 可以不修改应用程序代码，不需要开发人员学习特定环境下的技术，就能够将现有的应用程序部署在其它机器上。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/docker-why.png" width="740px"/> </div><br>
+<div align="center"> <img src="../../../_assets/7382d5e9679c92f5f2a3d51d.webp" width="740px"/> </div><br>
 
 ## 二、与虚拟机的比较
 
 虚拟机也是一种虚拟化技术，它与 Docker 最大的区别在于它是通过模拟硬件，并在硬件上安装操作系统来实现。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/docker-vs-vm.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/2594594c4cdd30b44aa22d50.webp" width="760px"/> </div><br>
 
 ### 启动速度
 
@@ -98,7 +98,7 @@ $ echo $$
 
 创建容器时，Docker 在镜像之上加一个可写层，保存容器运行过程中的修改。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/docker-image-layers.png" width="800px"/> </div><br>
+<div align="center"> <img src="../../../_assets/3ec8a0e3811a075e009f3037.webp" width="800px"/> </div><br>
 
 分层由联合文件系统实现，Docker 默认使用 OverlayFS：镜像的各层是只读的下层目录（lowerdir），容器的可写层是上层目录（upperdir），两者合并后挂载为容器的根目录。
 
@@ -150,7 +150,7 @@ ENTRYPOINT ["java", "-jar", "app.jar"]
 
 首次构建用了 214.6 秒，其中下载依赖 209.6 秒；改一行源码后重新构建只用 6.4 秒。如果一开始就复制全部文件再执行 mvn package，每次改源码都要重新下载依赖，用了 107.5 秒（Docker 28.4 实测，见[附录 A1](#a1-构建缓存与多阶段构建)）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/docker-build-cache.png" width="780px"/> </div><br>
+<div align="center"> <img src="../../../_assets/bf9625ae8e6aee3c9a2c0958.webp" width="780px"/> </div><br>
 
 构建上下文中不需要的文件（例如 target、.git 目录）写进 .dockerignore，既减少发送给 Docker 的数据，也避免它们的变化让缓存失效。
 
@@ -320,7 +320,7 @@ spec:
 
 滚动升级的节奏由 maxSurge（最多比副本数多出几个 Pod）和 maxUnavailable（最多允许几个 Pod 不可用）控制，默认都是 25%。3 个副本时两者分别为 1 和 0，所以控制器每次先多起一个新 Pod，等它通过就绪检查后才删掉一个旧 Pod：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/k8s-rolling-update.png" width="800px"/> </div><br>
+<div align="center"> <img src="../../../_assets/491b2a399a95134f65d039a2.webp" width="800px"/> </div><br>
 
 kubectl scale 是手动扩缩容。按负载自动调整用水平 Pod 自动扩缩器（HorizontalPodAutoscaler, HPA）：它默认每 15 秒评估一次各 Pod 的指标（CPU、内存等资源指标通常由 metrics-server 提供），按基础公式 `期望副本数 = ⌈当前副本数 × 当前值 / 目标值⌉` 计算该指标的建议副本数；当 `当前值 / 目标值` 与 1 的偏差在默认容差（0.1）以内时，该指标通常不产生扩缩容建议，最终副本数还受其它指标、minReplicas、maxReplicas 和扩缩容策略约束。CPU 使用率是相对 requests 计算的，例如目标为 60%，3 个 Pod 平均用了 requests 250m 中的 225m（90%），该指标给出的建议副本数为 ⌈3 × 90 / 60⌉ = 5。
 
@@ -344,7 +344,7 @@ Spring Boot 的 Actuator 在 K8s 中自动提供 /actuator/health/readiness 和 
 
 K8s 的控制器、调度器和 kubelet 不直接互相调用，而是都通过 API Server 协作：每个组件监听（watch）自己关心的对象，发现实际状态与期望不一致就采取行动，再把结果写回 API Server。以订单服务中被调度到节点 k3s-agent 的一个 Pod 为例：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/k8s-pod-create.png" width="860px"/> </div><br>
+<div align="center"> <img src="../../../_assets/7257ce377423a8986cb73b6b.webp" width="860px"/> </div><br>
 
 1. kubectl 把 Deployment 发给 API Server，API Server 完成认证、鉴权和准入检查后写入 etcd；
 2. 控制器管理器中的 Deployment 控制器发现新的 Deployment，创建 ReplicaSet；ReplicaSet 控制器发现副本数不足，创建 3 个 Pod 对象，这时的 Pod 还没有指定节点；
@@ -407,7 +407,7 @@ spec:
 
 Ingress 只是规则，真正处理请求的是 Ingress 控制器，例如 Traefik（k3s 自带），它本身作为 Pod 运行，通过 LoadBalancer 或 NodePort 类型的 Service 对外暴露；曾经最常用的 Ingress-NGINX 已于 2026 年 3 月停止维护。实测中带 Host: shop.example.com 访问 /orders/1024 返回订单数据，访问 /users/1 或换成其它域名都返回 404（见[附录 A7](#a7-service-与-ingress)）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/k8s-traffic.png" width="800px"/> </div><br>
+<div align="center"> <img src="../../../_assets/fcceb404b71414a82f004bd9.webp" width="800px"/> </div><br>
 
 需要注意的是，Ingress 控制器通常不经过 Service 的虚拟 IP，而是从 Endpoints 取得 Pod 的地址后直接转发给 Pod（Traefik 2.11 的默认行为），Service 在这里只用来找到后端。Ingress API 已经冻结，不再增加新功能，新功能加在它的后继 Gateway API 中。
 

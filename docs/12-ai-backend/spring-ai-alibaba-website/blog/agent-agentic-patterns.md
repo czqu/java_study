@@ -34,7 +34,7 @@ category: article
 
 这个模式就像工厂流水线——把复杂任务拆成一个个小工序，前一道工序的结果自动传给下一道。技术实现上用了"责任链"设计模式，支持随时增加新的处理环节。
 
-![The prompt chaining workflow](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/agent-agentic-patterns/The-prompt-chaining-workflow.png)
+![The prompt chaining workflow](../../../_assets/8f8f5a18aed38fa323a34dbc.webp)
 
 ### 使用场景
 这个实现展示了几个关键原则：
@@ -71,7 +71,7 @@ public class ChainWorkflow {
 * **分片处理**：把大任务拆成小任务，分给不同的大模型同时处理（类似分工作业）
 * **投票机制**：让多个大模型同时处理同一个任务，最后投票选出最佳结果（像开会讨论）
 
-![The parallelization workflow](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/agent-agentic-patterns/The-parallelization-workflow.png)
+![The parallelization workflow](../../../_assets/c4283f898541e3a8ef55fb3f.webp)
 
 ### 使用场景
 
@@ -102,7 +102,7 @@ List<String> parallelResponse = new ParallelizationWorkflow(chatClient)
 路由模式实现了智能任务分配，能够针对不同类型的输入进行专门处理，这种模式专为复杂任务设计，不同类型的输入由专门的流程处理会更好。
 这个模式就像智能分诊台——能自动识别问题类型，转给最专业的处理流程。技术实现上相当于给大模型装了个智能路由器，不同的问题自动走专用通道。
 
-![The routing workflow](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/agent-agentic-patterns/The-routing-workflow.png)
+![The routing workflow](../../../_assets/55db9dc46c316749a6678e09.webp)
 
 ### 使用场景
 
@@ -136,7 +136,7 @@ String response = workflow.route(input, routes);
 
 这个模式就像电影拍摄现场——导演（协调者）负责分镜头，各工种（执行者）专注自己的专业领域。技术实现上采用"中央指挥部+特种部队"的架构，既保持灵活又确保可控。
 
-![The orchestrator workers workflow](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/agent-agentic-patterns/The-orchestrator-workers-workflow.png)
+![The orchestrator workers workflow](../../../_assets/a31e2a01c51cdba894db2a36.webp)
 
 ### 使用场景
 当你的任务像建造摩天大楼需要多方协作时：
@@ -181,7 +181,7 @@ System.out.println("Worker Outputs: " + response.workerResponses());
 * **生成者大语言模型**：生成初始响应并根据反馈进行改进。
 * **评估者大语言模型**：分析响应并提供详细的改进反馈。
 
-![The evaluator-optimizer workflow](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/agent-agentic-patterns/The-evaluator-optimizer-workflow.png)
+![The evaluator-optimizer workflow](../../../_assets/86c27d9144b7fbec02b811b5.webp)
 
 ### 使用场景
 评估者 - 优化者模式适用于需要多轮迭代以提高质量的任务。

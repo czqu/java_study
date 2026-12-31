@@ -13,7 +13,7 @@ tags:
 
 Uber is one of the most innovative companies in the engineering field. Let’s take a look at their CI/CD tech stacks.
 
-![](https://assets.bytebytego.com/diagrams/0398-uber-tech-stack-ci-cd.png)
+![](../../../../_assets/69119680d15c9ef77666dbc4.webp)
 
 Note: This post is based on research on Uber engineering blogs. If you spot any inaccuracies, please let us know.
 

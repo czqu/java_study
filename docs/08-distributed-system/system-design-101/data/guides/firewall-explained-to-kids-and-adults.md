@@ -11,7 +11,7 @@ tags:
   - "Firewall"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0191-firewall.jpeg)
+![](../../../../_assets/11d61930b1a67a321f6a1fc5.webp)
 
 A firewall is a network security system that controls and filters network traffic, acting as a watchman between a private network and the public Internet.
 

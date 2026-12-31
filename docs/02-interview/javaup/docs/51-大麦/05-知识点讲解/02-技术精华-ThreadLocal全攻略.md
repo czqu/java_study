@@ -244,7 +244,7 @@ public class Thread implements Runnable {
    get()和set()方法内部会调用 `Thread.currentThread()` 获取当前线程，然后在该线程的 `ThreadLocalMap` 中查找或设置对应的值。
 
 
-![ThreadLocal](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/threadlocal/ThreadLocal.png)
+![ThreadLocal](../../../../../_assets/83e32e5789d1e02cbac9b4d8.webp)
 
 ### 内存泄露问题
 
@@ -253,7 +253,7 @@ public class Thread implements Runnable {
    - jdk1.8环境下的 ThreadLocal 采取嗅探机制，将调用 get 或 set 方法时，会主动探测是否含有 key 为空的 value 没有被回收的情况，如果有会主动清理。但我们依旧要在使用完后主动的调用 remove
 
 
-![内存泄露问题：ThreadLocal内存溢出](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/threadlocal/ThreadLocal%E5%86%85%E5%AD%98%E6%BA%A2%E5%87%BA.png)
+![内存泄露问题：ThreadLocal内存溢出](../../../../../_assets/d5a7fbfc156d2629093be352.webp)
 
 
 
@@ -400,7 +400,7 @@ private ThreadLocalMap(ThreadLocalMap parentMap) {
 
 到这里就将父线程中的值复制到子线程中了
 
-![子线程初始化：InheritableThreadLocal](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/threadlocal/InheritableThreadLocal.png)
+![子线程初始化：InheritableThreadLocal](../../../../../_assets/86aec145a838c9b6127b1c1b.webp)
 
 
 
@@ -410,4 +410,4 @@ private ThreadLocalMap(ThreadLocalMap parentMap) {
 
 因为 `TransmittableThreadLocal` 继承了 `InheritableThreadLocal`，所以是含有 `InheritableThreadLocal` 功能的，原理也比较简单，直接原理图就能概括
 
-![TransmittableThreadLocal](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/threadlocal/TransmittableThreadLocal.png)
+![TransmittableThreadLocal](../../../../../_assets/7be1bbcac866c5f39e1c64ff.webp)

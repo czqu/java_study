@@ -19,6 +19,6 @@ import VipInline from '@site/src/components/VipInline';
 3. 按白名单、类型、长度和消息顺序校验字段。
 4. 调用 `AutomaticCaptureAdapter`，把结果转换成 202 收据，或者把异常转换成稳定的错误码。
 
-![外部会话采集 HTTP 入口、报文校验与响应分支](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/agent-up-memory/%E8%AE%B2%E8%A7%A3/07-%E5%A4%96%E9%83%A8%E4%BC%9A%E8%AF%9D%E9%87%87%E9%9B%86%E4%B8%8EL0%E8%90%BD%E5%BA%93/01-HTTP%E5%85%A5%E5%8F%A3%E4%B8%8E%E6%8A%A5%E6%96%87%E5%88%86%E6%94%AF.drawio.png)
+![外部会话采集 HTTP 入口、报文校验与响应分支](../../../../../_assets/428ac0ff07e3eae9b7e0ea86.webp)
 
 <VipInline />

@@ -131,7 +131,7 @@ LOGGER.info("قوة التيرول مع العصا: {}.\n", trollConGarrote.getP
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/decorator/etc/decorator.urm.png "مخطط فئات نمط الديكور")
+![alt text](../../../../../_assets/a76154de68f967ae8cf9c265.webp "مخطط فئات نمط الديكور")
 
 ## القابلية للتطبيق
 

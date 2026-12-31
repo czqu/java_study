@@ -7,7 +7,7 @@
 * August 20, 2026: [Spring Batch 6.0.5 and 6.1.0-M1 released](https://spring.io/blog/2026/08/20/spring-batch-6-0-5-and-6-1-0-M1-available-now)
 * June 10, 2026: [Spring Batch 6.0.4 and 5.2.6 released](https://spring.io/blog/2026/06/10/spring-batch-6-0-4-and-5-2-6-available-now)
 
-# Spring Batch [![build status](https://github.com/spring-projects/spring-batch/actions/workflows/continuous-integration.yml/badge.svg)](https://github.com/spring-projects/spring-batch/actions/workflows/continuous-integration.yml)
+# Spring Batch [![build status](../../_assets/2e0f6f9881301069d5871a5e.svg)](https://github.com/spring-projects/spring-batch/actions/workflows/continuous-integration.yml)
 
 Spring Batch is a lightweight, comprehensive batch framework designed to enable the development of robust batch applications vital for the daily operations of enterprise systems.  Spring Batch builds upon the productivity, POJO-based development approach, and general ease of use capabilities people have come to know from the [Spring Framework](https://github.com/spring-projects/spring-framework), while making it easy for developers to access and leverage more advanced enterprise services when necessary.
 

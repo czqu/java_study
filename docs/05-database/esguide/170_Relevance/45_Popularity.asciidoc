@@ -50,7 +50,7 @@ GET /blogposts/post/_search
 
 [[img-popularity-linear]]
 .受欢迎度的线性关系基于 `_score` 的原始值 `2.0`
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1701.png[Linear popularity based on an original `_score` of `2.0`]
+image::../../../_assets/8282610df7b48e73af003d48.webp[Linear popularity based on an original `_score` of `2.0`]
 
 
 ==== modifier
@@ -65,7 +65,7 @@ image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definiti
 
 [[img-popularity-log]]
 .受欢迎度的对数关系基于 `_score` 的原始值 `2.0`
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1702.png[Logarithmic popularity based on an original `_score` of `2.0`]
+image::../../../_assets/f74520d63fe0c3c2a6db86ff.webp[Logarithmic popularity based on an original `_score` of `2.0`]
 
 带 `modifier` 参数的请求如下：
 
@@ -130,7 +130,7 @@ GET /blogposts/post/_search
 
 [[img-popularity-factor]]
 .受欢迎度的对数关系基于多个不同因子
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1703.png[Logarithmic popularity with different factors]
+image::../../../_assets/df08b6f1ca44014ac9eac02a.webp[Logarithmic popularity with different factors]
 
 
 ==== boost_mode
@@ -184,7 +184,7 @@ GET /blogposts/post/_search
 
 [[img-popularity-sum]]
 .使用 `sum` 结合受欢迎程度
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1704.png["Combining popularity with `sum`"]
+image::../../../_assets/d8b30ddfd762cebfe77d95dd.webp["Combining popularity with `sum`"]
 
 
 ==== max_boost

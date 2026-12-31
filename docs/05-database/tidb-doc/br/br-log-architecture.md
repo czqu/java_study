@@ -11,7 +11,7 @@ summary: 了解 TiDB 的日志备份与 PITR 的架构设计。
 
 日志备份和 PITR 的架构如下：
 
-![BR log backup and PITR architecture](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/br/br-log-arch.png)
+![BR log backup and PITR architecture](../../../_assets/da388ae5e66a3c43229e852f.webp)
 
 ## 日志备份
 

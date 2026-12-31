@@ -1,7 +1,7 @@
 # Interviews
 > Pass your coding interviews with [The Daily Byte](https://thedailybyte.dev/?ref=kevin)  
 > [30,000+ Software Engineers have trusted us with their interview prep](https://thedailybyte.dev/?ref=kevin).
-<a href="" style="display:block;"><img src="https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/the-daily-byte.png"></a>
+<a href="" style="display:block;"><img src="../../_assets/55503e2bbd0fff777d165a2c.webp"></a>
 >
 > Maintainer - [Kevin Naughton Jr.](https://github.com/kdn251)
 
@@ -114,7 +114,7 @@
    * Insert: `O(log(n))`
    * Remove: `O(log(n))`
 
-<img src="https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/BST.png" alt="Binary Search Tree" width="400" height="500">
+<img src="../../_assets/488ad0265127aabcd818e914.webp" alt="Binary Search Tree" width="400" height="500">
 
 ### Trie
 * A trie, sometimes called a radix or prefix tree, is a kind of search tree that is used to store a dynamic set or associative
@@ -122,7 +122,7 @@
   in the tree defines the key with which it is associated. All the descendants of a node have a common prefix of the String associated 
   with that node, and the root is associated with the empty String.
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/trie.png "Trie")
+![Alt text](../../_assets/77d9f07e03f59b95f37ed204.webp "Trie")
 
 ### Fenwick Tree
 * A Fenwick tree, sometimes called a binary indexed tree, is a tree in concept, but in practice is implemented as an implicit data
@@ -134,7 +134,7 @@
   * Range Sum: `O(log(n))`
   * Update: `O(log(n))`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/fenwickTree.png "Fenwick Tree")
+![Alt text](../../_assets/13847464eebaa3b4666ebd8a.webp "Fenwick Tree")
 
 ### Segment Tree
 * A Segment tree, is a tree data structure for storing intervals, or segments. It allows querying which of the stored segments contain
@@ -143,7 +143,7 @@
   * Range Query: `O(log(n))`
   * Update: `O(log(n))`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/segmentTree.png "Segment Tree")
+![Alt text](../../_assets/f603e4026f63de28bd7688ee.webp "Segment Tree")
 
 ### Heap
 * A *Heap* is a specialized tree based structure data structure that satisfies the *heap* property: if A is a parent node of
@@ -156,7 +156,7 @@ or equal to those of the children and the lowest key is in the root node
   * Insert: `O(log(n))`
   * Remove Max / Min: `O(log(n))`
 
-<img src="https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/heap.png" alt="Max Heap" width="400" height="500">
+<img src="../../_assets/8cd7cdd1f64cadef124d6c9d.webp" alt="Max Heap" width="400" height="500">
 
 
 ### Hashing
@@ -172,7 +172,7 @@ or equal to those of the children and the lowest key is in the root node
  the fact that the location of an item is not always determined by its hash value
 
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/hash.png "Hashing")
+![Alt text](../../_assets/0f82bae6244a90c66120f65f.webp "Hashing")
 
 ### Graph
 * A *Graph* is an ordered pair of G = (V, E) comprising a set V of vertices or nodes together with a set E of edges or arcs,
@@ -184,7 +184,7 @@ or equal to those of the children and the lowest key is in the root node
  (u -> v), this does *not* imply that there exists an edge from node v to node u (v -> u)
 
 
-<img src="https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/graph.png" alt="Graph" width="400" height="500">
+<img src="../../_assets/2038a2081b88b6c5a9956bad.webp" alt="Graph" width="400" height="500">
 
 ## Algorithms
 
@@ -197,7 +197,7 @@ or equal to those of the children and the lowest key is in the root node
   * Worst Case: `O(n^2)`
   * Average Case: `O(nlog(n))`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/quicksort.gif "Quicksort")
+![Alt text](../../_assets/39409c5aaa43d0f70eb084f1.webp "Quicksort")
 
 #### Mergesort
 * *Mergesort* is also a divide and conquer algorithm. It continuously divides an array into two halves, recurses on both the
@@ -208,7 +208,7 @@ or equal to those of the children and the lowest key is in the root node
   * Worst Case: `O(nlog(n))`
   * Average Case: `O(nlog(n))`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/mergesort.gif "Mergesort")
+![Alt text](../../_assets/074304eece549f6fe07eaf54.webp "Mergesort")
 
 #### Bucket Sort
 * *Bucket Sort* is a sorting algorithm that works by distributing the elements of an array into a number of buckets. Each bucket
@@ -218,7 +218,7 @@ or equal to those of the children and the lowest key is in the root node
   * Worst Case: `O(n^2)`
   * Average Case:`Θ(n + k)`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/bucketsort.png "Bucket Sort")
+![Alt text](../../_assets/48126010517ec0bc660c1f4e.webp "Bucket Sort")
 
 #### Radix Sort
 * *Radix Sort* is a sorting algorithm that like bucket sort, distributes elements of an array into a number of buckets. However, radix
@@ -234,14 +234,14 @@ or equal to those of the children and the lowest key is in the root node
 * *Depth First Search* is a graph traversal algorithm which explores as far as possible along each branch before backtracking
 * Time Complexity: `O(|V| + |E|)`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/dfsbfs.gif "DFS / BFS Traversal")
+![Alt text](../../_assets/def16be9722e73610c538048.gif "DFS / BFS Traversal")
 
 #### Breadth First Search
 * *Breadth First Search* is a graph traversal algorithm which explores the neighbor nodes first, before moving to the next
   level neighbors
 * Time Complexity: `O(|V| + |E|)`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/dfsbfs.gif "DFS / BFS Traversal")
+![Alt text](../../_assets/def16be9722e73610c538048.gif "DFS / BFS Traversal")
 
 #### Topological Sort
 * *Topological Sort* is the linear ordering of a directed graph's nodes such that for every edge from node u to node v, u
@@ -262,7 +262,7 @@ or equal to those of the children and the lowest key is in the root node
   * Best Case: `O(|E|)`
   * Worst Case: `O(|V||E|)`
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/bellman-ford.gif "Bellman-Ford")
+![Alt text](../../_assets/81caab5427e0ab0a8e50fd5d.gif "Bellman-Ford")
 
 #### Floyd-Warshall Algorithm
 * *Floyd-Warshall Algorithm* is an algorithm for finding the shortest paths in a weighted graph with positive or negative edge weights, but
@@ -333,7 +333,7 @@ or equal to those of the children and the lowest key is in the root node
 #### Big O Notation
 * *Big O Notation* is used to describe the upper bound of a particular algorithm. Big O is used to describe worst case scenarios
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/bigO.png "Theta Notation")
+![Alt text](../../_assets/942aa4d8f9e91401414f67c5.png "Theta Notation")
 
 #### Little O Notation
 * *Little O Notation* is also used to describe an upper bound of a particular algorithm; however, Little O provides a bound
@@ -342,7 +342,7 @@ or equal to those of the children and the lowest key is in the root node
 #### Big Ω Omega Notation
 * *Big Omega Notation* is used to provide an asymptotic lower bound on a particular algorithm
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/bigOmega.png "Theta Notation")
+![Alt text](../../_assets/02b064f92157f3cf53c557ce.png "Theta Notation")
 
 #### Little ω Omega Notation
 * *Little Omega Notation* is used to provide a lower bound on a particular algorithm that is not asymptotically tight
@@ -351,7 +351,7 @@ or equal to those of the children and the lowest key is in the root node
 * *Theta Notation* is used to provide a bound on a particular algorithm such that it can be "sandwiched" between
   two constants (one for an upper limit and one for a lower limit) for sufficiently large values
 
-![Alt text](https://raw.githubusercontent.com/kdn251/interviews/03fdcb2703ce72dc0606748733d0c13f09d41d21/images/theta.png "Theta Notation")
+![Alt text](../../_assets/798f5afb121932437cf778fa.png "Theta Notation")
 
 ## Video Lectures
 * Data Structures

@@ -35,11 +35,11 @@ Wikipedia says
 
 Mind map
 
-![Private Class Data mind map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/private-class-data/etc/private-class-data-mind-map.png)
+![Private Class Data mind map](../../../_assets/ac2be802acff8befed60cfa5.webp)
 
 Flowchart
 
-![Private Class Data flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/private-class-data/etc/private-class-data-flowchart.png)
+![Private Class Data flowchart](../../../_assets/f0eafbf878c709a97aca793e.webp)
 
 ## Programmatic Example of Private Class Data Pattern in Java
 

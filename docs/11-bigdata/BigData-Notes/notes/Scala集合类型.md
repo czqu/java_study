@@ -44,19 +44,19 @@ res0: scala.collection.immutable.Set[Int] = Set(5, 1, 2, 3, 4)
 
 scala.collection 包中所有集合如下图：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/scala-collection.png"/> </div>
+<div align="center"> <img  src="../../../_assets/496d2dce674df1b38cc4830f.webp"/> </div>
 
 ### 3.2 scala.collection.mutable
 
 scala.collection.mutable 包中所有集合如下图：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/scala-collection-m.png"/> </div>
+<div align="center"> <img  src="../../../_assets/b17eba2ad7d290a7038f2d33.webp"/> </div>
 
 ### 3.2 scala.collection.immutable
 
 scala.collection.immutable 包中所有集合如下图：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/scala-collection-imm.png"/> </div>
+<div align="center"> <img  src="../../../_assets/eb36bbefd21b2963f6b94a64.webp"/> </div>
 
 ## 三、Trait Traversable
 
@@ -259,4 +259,4 @@ res8: Boolean = false
 3. https://docs.scala-lang.org/overviews/collections/trait-iterable.html
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

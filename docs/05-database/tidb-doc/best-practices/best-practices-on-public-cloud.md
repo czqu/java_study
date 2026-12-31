@@ -161,8 +161,8 @@ Google Cloud 的[实时迁移功能](https://cloud.google.com/compute/docs/insta
 
 以下图表展示了一个由三个 PD Server 组成的大规模 TiDB 集群的特征，其中每个 PD Server 均配置了 56 核的 CPU。可以看出，当每秒查询数（QPS）超过 100 万次且每秒 TSO 请求数超过 162,000 次时，CPU 利用率达到约 4600%。这一高 CPU 利用率表明 PD Leader 的负载已经相当高且可用的 CPU 资源即将耗尽。
 
-![pd-server-cpu](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/public-cloud-best-practice/baseline_cpu.png)
-![pd-server-metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/public-cloud-best-practice/baseline_metrics.png)
+![pd-server-cpu](../../../_assets/785c6325998ca45d286a7f96.webp)
+![pd-server-metrics](../../../_assets/d345f12fef292d28bc3e341d.webp)
 
 ### 优化 PD 性能
 
@@ -203,5 +203,5 @@ set global tidb_tso_client_batch_max_wait_time = 2; # 默认值为 0
 
 以上性能提升表明，这些调整措施成功地降低了 PD Server 的 CPU 利用率，同时保持了稳定的 TSO 处理性能。
 
-![pd-server-cpu](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/public-cloud-best-practice/after_tuning_cpu.png)
-![pd-server-metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/public-cloud-best-practice/after_tuning_metrics.png)
+![pd-server-cpu](../../../_assets/3c9a79cdcdc009b3f993d95b.webp)
+![pd-server-metrics](../../../_assets/2e785cdd275163166dda841b.webp)

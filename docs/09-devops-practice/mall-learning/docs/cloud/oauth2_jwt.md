@@ -44,7 +44,7 @@ eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE1NzI2ODI4MzEsInVzZXJfbmFtZSI6Im1
 
 - 可以在该网站上获得解析结果：https://jwt.io/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_12.png)
+![](../../../../_assets/5d3779754b6dbec59d95f675.png)
 
 ## 创建oauth2-jwt-server模块
 
@@ -134,11 +134,11 @@ public class AuthorizationServerConfig extends AuthorizationServerConfigurerAdap
 
 - 运行项目后使用密码模式来获取令牌，访问如下地址：http://localhost:9401/oauth/token
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_09.png)
+![](../../../../_assets/3af82636d93b7c4e6c882883.webp)
 
 - 进行获取令牌操作，可以发现令牌已经被存储到Redis中。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_10.png)
+![](../../../../_assets/dac3b16f39ddc9a3d3f03a94.png)
 
 ### 使用JWT存储令牌
 
@@ -211,7 +211,7 @@ public class AuthorizationServerConfig extends AuthorizationServerConfigurerAdap
 
 - 运行项目后使用密码模式来获取令牌，访问如下地址：http://localhost:9401/oauth/token
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_11.png)
+![](../../../../_assets/199e0504ec1ddb1f2eca300d.png)
 
 - 发现获取到的令牌已经变成了JWT令牌，将access_token拿到https://jwt.io/ 网站上去解析下可以获得其中内容。
 
@@ -376,7 +376,7 @@ public class UserController {
 
 - 将令牌放入`Authorization`头中，访问如下地址获取信息：http://localhost:9401/user/getCurrentUser
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_13.png)
+![](../../../../_assets/e7fbca90f353180ef1afa886.webp)
 
 ## 刷新令牌
 
@@ -410,7 +410,7 @@ public class AuthorizationServerConfig extends AuthorizationServerConfigurerAdap
 
 - 使用刷新令牌模式来获取新的令牌，访问如下地址：http://localhost:9401/oauth/token
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_14.png)
+![](../../../../_assets/43871edcffc9c1b85b034d79.png)
 
 ## 使用到的模块
 

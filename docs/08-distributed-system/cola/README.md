@@ -19,7 +19,7 @@
 如何用Harness工程，使用COLA作为AI友好的应用架构，请阅读[《Harness工程实战》](https://item.jd.com/10233699155932.html) 
 
 > - 想了解更多COLA信息，请关注微信公众号：  
-> <a href="#dummy"><img src="https://img-blog.csdnimg.cn/2020110314110321.png" width="25%" alt="qrcode" /></a>
+> <a href="#dummy"><img src="../../_assets/e78a28308e34b4ad79c6d532.webp" width="25%" alt="qrcode" /></a>
 > - 想了解更多COLA背后的故事，请支持我的新书[《程序员的底层思维》](https://item.jd.com/13652002.html)
 
 COLA分为两个部分，COLA架构和COLA组件。
@@ -39,15 +39,15 @@ COLA分为两个部分，COLA架构和COLA组件。
 - 治理应用复杂度，降低系统熵值；
 - 从随心所欲的混乱状态，走向井井有条的有序状态。
 
-<a href="#dummy"><img src="https://img-blog.csdnimg.cn/e27c22d706084ead900c8838326135f3.png" alt="arch why" /></a>
+<a href="#dummy"><img src="../../_assets/bab660eab51f7fb4d2c7ca88.webp" alt="arch why" /></a>
 
 COLA架构就是为此而生，其核心职责就是定义良好的应用结构，提供最佳应用架构的最佳实践。通过不断探索，我们发现良好的分层结构，良好的包结构定义，可以帮助我们治理混乱不堪的业务应用系统。
 
-<a href="#dummy"><img src="https://img-blog.csdnimg.cn/2020120918285068.png" alt="cure" /></a>
+<a href="#dummy"><img src="../../_assets/72b27dc7367eb2a48ff24b37.webp" alt="cure" /></a>
 
 经过多次迭代，我们定义出了相对稳定、可靠的应用架构：
 
-<a href="#dummy"><img src="https://img-blog.csdnimg.cn/6549230c6723448fb3ab51ca74829e80.png" alt="cola arch" /></a>
+<a href="#dummy"><img src="../../_assets/7bc95f3b2cb62f0bcbba0c59.webp" alt="cola arch" /></a>
 
 ## COLA Archetypes
 
@@ -95,7 +95,7 @@ mvn archetype:generate \
 
 命令执行成功的话，会看到如下的应用代码结构：
 
-<a href="#dummy"><img src="https://img-blog.csdnimg.cn/20201209192258840.png" alt="demo struture" /></a>
+<a href="#dummy"><img src="../../_assets/09e2b6e542c19e2372355a90.webp" alt="demo struture" /></a>
 
 ## 2. 运行应用
 

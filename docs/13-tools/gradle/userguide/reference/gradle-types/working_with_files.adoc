@@ -338,7 +338,7 @@ A _file tree_ is a file collection that retains the directory structure of the f
 This means all the paths in a file tree must have a shared parent directory.
 The following diagram highlights the distinction between file trees and file collections in the typical case of copying files:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/file-collection-vs-file-tree.png[]
+image::../../../../../_assets/ba04ce306bd2dab8a14f052e.webp[]
 
 NOTE: Although `FileTree` extends `FileCollection` (an is-a relationship), their behaviors differ.
 In other words, you can use a file tree wherever a file collection is required, but remember that a file collection is a flat list/set of files, while a file tree is a file and directory hierarchy.
@@ -446,7 +446,7 @@ If you only use a single copy spec, the file filtering and renaming will apply t
 Sometimes, this is what you want, but not always.
 Consider the following example that copies files into a directory structure that a Java Servlet container can use to deliver a website:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/exploded-war-child-copy-spec-example.png[]
+image::../../../../../_assets/b929c752f582d3ad34951a53.webp[]
 
 This is not a straightforward copy as the `WEB-INF` directory and its subdirectories don't exist within the project, so they must be created during the copy.
 In addition, we only want HTML and image files going directly into the root folder — `build/explodedWar` — and only JavaScript files going into the `js` directory.
@@ -584,7 +584,7 @@ include::sample[dir="snippets/reference/gradle-types/copy/groovy",files="build.g
 
 One thing to note, as demonstrated in the following diagram, is that only the PDFs that reside directly in the `reports` directory are copied:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/copy-with-flat-filter-example.png[]
+image::../../../../../_assets/f8218ec5d45c3fcecc6f3300.webp[]
 
 You can include files in subdirectories by using an Ant-style glob pattern (`\**/*`), as done in this updated example:
 
@@ -595,7 +595,7 @@ include::sample[dir="snippets/reference/gradle-types/copy/groovy",files="build.g
 
 This task has the following effect:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/copy-with-deep-filter-example.png[]
+image::../../../../../_assets/250209a061e32315de394fee.webp[]
 
 Remember that a deep filter like this has the side effect of copying the directory structure below `reports` and the files.
 If you want to copy the files without the directory structure, you must use an explicit `fileTree(_dir_) { _includes_ }.files` expression.

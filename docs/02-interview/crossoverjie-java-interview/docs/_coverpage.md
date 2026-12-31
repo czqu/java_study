@@ -1,6 +1,6 @@
 
 
-<img src="https://raw.githubusercontent.com/crossoverJie/Java-Interview/fc4c6e5f6d1772c2aec4c0f94cb3c8e7eb04018f/docs/_media/icon-left-font-monochrome-black.png"  width="400" />
+<img src="../../../_assets/dd79e3d0f56ff01443acfa73.webp"  width="400" />
 
 
 > `Java Core Sprout`：处于萌芽阶段的 Java 核心知识库。

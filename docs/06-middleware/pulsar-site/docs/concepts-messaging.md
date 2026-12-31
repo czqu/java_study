@@ -13,7 +13,7 @@ import TabItem from '@theme/TabItem';
 
 Pulsar is built on the [publish-subscribe](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern) pattern (often abbreviated to pub-sub). In this pattern, [producers](concepts-clients.md#producer) publish messages to [topics](#topics); [consumers](concepts-clients.md#consumer) [subscribe](#subscriptions) to those topics, process incoming messages, and send [acknowledgments](#acknowledgment) to the broker when processing is finished.
 
-![publish-subscribe pattern in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pub-sub-border.svg)
+![publish-subscribe pattern in Pulsar](../../../_assets/a9786bffae2f5bc0dfc3f1b8.svg)
 
 When a subscription is created, Pulsar [retains](concepts-architecture-overview.md#persistent-storage) all messages, even if the consumer is disconnected. The retained messages are discarded only when a consumer acknowledges that all these messages are processed successfully.
 
@@ -234,7 +234,7 @@ consumer.acknowledge(message);
 Retry letter topic allows you to store the messages that failed to be consumed and retry consuming them later. With this method, you can customize the interval at which the messages are redelivered. Consumers on the original topic are automatically subscribed to the retry letter topic as well. Once the maximum number of retries has been reached, the unconsumed messages are moved to a [dead letter topic](#dead-letter-topic) for manual processing. The functionality of a retry letter topic is implemented by consumers.
 
 The diagram below illustrates the concept of the retry letter topic.
-![Concept of retry letter topic](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/retry-letter-topic.svg)
+![Concept of retry letter topic](../../../_assets/588bf79f7386537b786e1744.svg)
 
 The intention of using retry letter topic is different from using [delayed message delivery](#delayed-message-delivery), even though both are aiming to consume a message later. Retry letter topic serves failure handling through message redelivery to ensure critical data is not lost, while delayed message delivery is intended to deliver a message with a specified time delay.
 
@@ -440,7 +440,7 @@ client.newProducer()
 
 When batching is enabled, the producer accumulates and sends a batch of messages in a single request. The batch size is defined by the maximum number of messages and the maximum publish latency. Therefore, the backlog size represents the total number of batches instead of the total number of messages.
 
-![Batching in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/batching.svg)
+![Batching in Pulsar](../../../_assets/24af6363164c0c94378495c3.svg)
 
 In Pulsar, batches are tracked and stored as single units rather than as individual messages. Consumers unbundle a batch into individual messages. However, scheduled messages (configured through the `deliverAt` or the `deliverAfter` parameter) are always sent as individual messages even when batching is enabled.
 
@@ -489,13 +489,13 @@ With message chunking enabled, when the size of a message exceeds the allowed ma
 
 The following figure shows a topic with one producer that publishes a large message payload in chunked messages along with regular non-chunked messages. The producer publishes message M1 in three chunks labeled M1-C1, M1-C2 and M1-C3. The broker stores all the three chunked messages in the [managed ledger](concepts-architecture-overview.md#managed-ledgers) and dispatches them to the ordered (exclusive/failover) consumer in the same order. The consumer buffers all the chunked messages in memory until it receives all the chunked messages, aggregates them into one message and then hands over the original message M1 to the client.
 
-![Consecutive chunked messages in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/chunking-01.png)
+![Consecutive chunked messages in Pulsar](../../../_assets/056168e338c1cd1a6258e9e3.png)
 
 #### Handle interwoven chunked messages with one ordered consumer
 
 When multiple producers publish chunked messages into a single topic, the broker stores all the chunked messages coming from different producers in the same [managed ledger](concepts-architecture-overview.md#managed-ledgers). The chunked messages in the managed ledger can be interwoven with each other. As shown below, Producer 1 publishes message M1 in three chunks M1-C1, M1-C2 and M1-C3. Producer 2 publishes message M2 in three chunks M2-C1, M2-C2 and M2-C3. All chunked messages of the specific message are still in order but might not be consecutive in the managed ledger.
 
-![Interwoven chunked messages in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/chunking-02.png)
+![Interwoven chunked messages in Pulsar](../../../_assets/7c95f2d289b04ea9926ae466.webp)
 
 :::note
 
@@ -553,7 +553,7 @@ A Pulsar subscription is a named configuration rule that determines how messages
 
 These types are illustrated in the figure below.
 
-![Subscription types in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-subscription-types.png)
+![Subscription types in Pulsar](../../../_assets/4b0a5897a80c514de5d4404d.webp)
 
 :::tip
 
@@ -581,7 +581,7 @@ Exclusive is the default subscription type.
 
 :::
 
-![Exclusive subscription type in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-exclusive-subscriptions.svg)
+![Exclusive subscription type in Pulsar](../../../_assets/7d142365f64d6f69a25a8f18.svg)
 
 #### Failover
 
@@ -621,7 +621,7 @@ A consumer is selected by running a module operation `mod (partition index, cons
 
       - for P1: Consumer D is the active consumer and Consumer C is the stand-by consumer.
 
-  ![Workflow of failover subscription type in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-failover-subscriptions-5.png)
+  ![Workflow of failover subscription type in Pulsar](../../../_assets/e98698fefbfbdd3f6f20f2a3.webp)
 
 - If the number of partitions in a partitioned topic is **greater** than the number of consumers:
 
@@ -633,7 +633,7 @@ A consumer is selected by running a module operation `mod (partition index, cons
 
   - P2, P5, and P8 are assigned to Consumer C. Consumer C is their active consumer. Consumer A and Consumer B are their stand-by consumers.
 
-  ![Workflow of failover subscription type in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-failover-subscriptions-1.svg)
+  ![Workflow of failover subscription type in Pulsar](../../../_assets/f151e99991b52e5da355dd84.svg)
 
 ##### Failover | Non-partitioned topics
 
@@ -645,7 +645,7 @@ A consumer is selected by running a module operation `mod (partition index, cons
 
   Consumer A is the master consumer, while consumer B would be the next consumer in line to receive messages if consumer A is disconnected.
 
-  ![Workflow of failover subscription type in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-failover-subscriptions-2.svg)
+  ![Workflow of failover subscription type in Pulsar](../../../_assets/b561af4fdd756515514c93bd.svg)
 
 - If there are multiple non-partitioned topics, a consumer is selected based on **consumer name hash** and **topic name hash**. The client uses the same consumer name to subscribe to all the topics.
 
@@ -655,7 +655,7 @@ A consumer is selected by running a module operation `mod (partition index, cons
 
   - The non-partitioned topic 2 and non-partitioned topic 3 are assigned to Consumer B. Consumer A is their stand-by consumer.
 
-  ![Workflow of failover subscription type in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-failover-subscriptions-3.svg)
+  ![Workflow of failover subscription type in Pulsar](../../../_assets/46b051ffb4ef7b6444083a39.svg)
 
 #### Shared
 
@@ -669,7 +669,7 @@ Shared subscriptions do not guarantee message ordering or support cumulative ack
 
 :::
 
-![Shared subscription type in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-shared-subscriptions.svg)
+![Shared subscription type in Pulsar](../../../_assets/b8004dade31a4244654fc11a.svg)
 
 #### Key_Shared
 
@@ -683,7 +683,7 @@ See [Batching for Key_Shared Subscriptions](#batching-for-key_shared-subscriptio
 
 :::
 
-![Key_Shared subscription type in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-key-shared-subscriptions.svg)
+![Key_Shared subscription type in Pulsar](../../../_assets/8308a1f366e867cfa27eb72c.svg)
 
 :::note
 
@@ -1196,7 +1196,7 @@ A partitioned topic is implemented as N internal topics, where N is the number o
 
 The diagram below illustrates this:
 
-![Partition distribution in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/partitioning.png)
+![Partition distribution in Pulsar](../../../_assets/e920523cc38c5761dce54349.webp)
 
 The **Topic1** topic has five partitions (**P0** through **P4**) split across three brokers. Because there are more partitions than brokers, two brokers handle two partitions a piece, while the third handles only one (again, Pulsar handles this distribution of partitions automatically).
 
@@ -1364,7 +1364,7 @@ All message retention and expiry are managed at the [namespace](#namespaces) lev
 
 :::
 
-![Message retention and expiry](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/retention-expiry.svg)
+![Message retention and expiry](../../../_assets/6acaf132792c49c3b48fac5e.svg)
 
 With message retention, shown at the top, a retention policy applied to all topics in a namespace dictates that some messages are durably stored in Pulsar even though they've already been acknowledged. Acknowledged messages that are not covered by the retention policy are deleted. Without a retention policy, all of the acknowledged messages would be deleted.
 
@@ -1376,7 +1376,7 @@ Message duplication occurs when a message is [persisted](concepts-architecture-o
 
 The following diagram illustrates what happens when message deduplication is disabled vs. enabled:
 
-![Pulsar message deduplication](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/message-deduplication.svg)
+![Pulsar message deduplication](../../../_assets/d142256617f1ba04c0a7e6bd.svg)
 
 Message deduplication is disabled in the scenario shown at the top. Here, a producer publishes message 1 on a topic; the message reaches a Pulsar broker and is [persisted](concepts-architecture-overview.md#persistent-storage) to BookKeeper. The producer then sends message 1 again (in this case due to some retry logic), and the message is received by the broker and stored in BookKeeper again, which means that duplication has occurred.
 
@@ -1409,7 +1409,7 @@ Only shared and key-shared subscriptions support delayed message delivery. In ot
 
 The diagram below illustrates the concept of delayed message delivery:
 
-![Delayed Message Delivery](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/message-delay.svg)
+![Delayed Message Delivery](../../../_assets/e7b468e4b68b3a6df103e5b4.svg)
 
 A broker saves a message without any check. When a consumer consumes a message, if the message is set to delay, then the message is added to `DelayedDeliveryTracker`. A subscription checks and gets timeout messages from `DelayedDeliveryTracker`.
 

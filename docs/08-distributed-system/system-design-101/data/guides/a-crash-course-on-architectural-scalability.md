@@ -11,7 +11,7 @@ tags:
   - "Architecture"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0293-a-crash-course-on-architectural-scalability.png)
+![](../../../../_assets/b5f6ceac06627be53cadbc0d.webp)
 
 Scalability is the ability of a system to handle an increased workload without losing performance.
 

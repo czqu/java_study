@@ -49,7 +49,7 @@ public class FeatureToggleExample {
 El código muestra lo sencillo que es aplicar este patrón de diseño, y los criterios pueden refinarse o ampliarse aún más si los desarrolladores así lo deciden.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/feature-toggle/etc/feature-toggle.png "Feature Toggle")
+![alt text](../../../../../_assets/ca7d80c5fb8237397501f20f.webp "Feature Toggle")
 
 ## Aplicabilidad
 Utilice el patrón de alternancia de funciones cuando

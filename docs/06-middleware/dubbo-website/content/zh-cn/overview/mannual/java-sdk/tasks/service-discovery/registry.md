@@ -59,7 +59,7 @@ dubbo:
 
 	预热的计算主要有两个因素，第一个是实例启动时间 timestamp，第二个是预热的总时长 warmup，预热总时长可通过 `` 参数设置。计算公式类似：
 
-	<img style="max-width:150px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/registry/formula.png"/>
+	<img style="max-width:150px;height:auto;" src="../../../../../../../../../_assets/62d971686959a13c918857ca.webp"/>
 
 ### 优雅下线
 优雅下线的推荐步骤如下：
@@ -140,7 +140,7 @@ dubbo:
 
 为方便开发测试，经常会在线下共用一个所有服务可用的注册中心，这时，如果一个正在开发中的服务提供者注册，可能会影响消费者不能正常运行。可以让服务提供者开发方，只订阅服务(开发的服务可能依赖其它服务)，而不注册正在开发的服务，通过直连测试正在开发的服务。
 
-![/user-guide/images/subscribe-only.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/subscribe-only.jpg)
+![/user-guide/images/subscribe-only.jpg](../../../../../../../../../_assets/4790e0ef2f682580ac5b209c.webp)
 
 ```yaml
 dubbo:
@@ -151,7 +151,7 @@ dubbo:
 ## 权限控制
 通过令牌验证在注册中心控制权限，以决定要不要下发令牌给消费者，可以防止消费者绕过注册中心访问提供者。另外通过注册中心可灵活改变授权方式，而不需修改或升级提供者。
 
-![/user-guide/images/dubbo-token.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-token.jpg)
+![/user-guide/images/dubbo-token.jpg](../../../../../../../../../_assets/49711a9e5691f826a5d34fa4.webp)
 
 增加以下配置：
 ```yaml

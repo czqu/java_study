@@ -11,7 +11,7 @@ tags:
   - Design Patterns
 ---
 
-![](https://assets.bytebytego.com/diagrams/0381-top-6-multithreading-design-patterns-you-must-know.png)
+![](../../../../_assets/913026261c404755b90d2116.webp)
 
 Multithreading enables a single program or process to execute multiple tasks concurrently. Each task is a thread. Think of threads as lightweight units of execution that share the resources of the process such as memory space.
 

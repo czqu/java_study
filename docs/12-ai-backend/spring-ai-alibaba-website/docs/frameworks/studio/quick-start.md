@@ -8,7 +8,7 @@ keywords: [Studio, Agent Chat, UI, Spring AI Alibaba]
 
 Agent Chat UI provides a visualized way for developers to chat with any Spring AI Alibaba developed Agents.
 
-![Agent Chat UI](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/chatui/agent-chat-ui.gif)
+![Agent Chat UI](../../../../../_assets/0b3f6758e0fab35fad953783.webp)
 
 ## Quick Experience
 

@@ -31,7 +31,7 @@ JAVA_HOME=D:\developer\env\Java\jdk1.8.0_91
 
 - 运行成功后，访问`http://localhost:8848/nacos`可以查看Nacos的主页，默认账号密码都是nacos。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_nacos_01.png)
+![](../../../../_assets/804867bdfe64421d3e9fb076.webp)
 
 ### 创建应用注册到Nacos
 
@@ -85,7 +85,7 @@ management:
 
 - 运行两个nacos-user-service和一个nacos-ribbon-service，在Nacos页面上可以看到如下信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_nacos_02.png)
+![](../../../../_assets/8d4c3e3df27c31fa254e385c.webp)
 
 ### 负载均衡功能
 
@@ -184,7 +184,7 @@ config:
 
 - 填写配置示意图：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_nacos_03.png)
+![](../../../../_assets/0a4dfd74d2057041cc6e087b.webp)
 
 - 启动nacos-config-client，调用接口查看配置信息：http://localhost:9101/configInfo
 

@@ -16,7 +16,7 @@ summary: 介绍 TiCDC 新架构的主要特性、架构设计、升级部署指�
 
 ## 架构设计
 
-![TiCDC 新架构](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-1.png)
+![TiCDC 新架构](../../../_assets/c0f01e41f8dcc34d80475525.webp)
 
 TiCDC 新架构由 Log Service 和 Downstream Adapter 两大核心组件构成。
 
@@ -41,7 +41,7 @@ TiCDC 新架构通过将整体架构拆分成有状态和无状态的两部分�
 | **扩展能力**              | 受限于 CPU 数量，扩展性差                | 通过多线程消费和事件队列，可扩展性强     |
 | **Changefeed 干扰问题**   | 中央控制节点 (Owner) 会造成 Changefeed 之间的干扰 | 事件驱动模式避免了 Changefeed 之间的干扰 |
 
-![TiCDC 新老架构对比](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-2.png)
+![TiCDC 新老架构对比](../../../_assets/cd945a80d15fe587be5d167a.webp)
 
 ## 新老架构选择
 

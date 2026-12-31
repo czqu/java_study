@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Data Access Object sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/data-access-object/etc/dao-sequence-diagram.png)
+![Data Access Object sequence diagram](../../../_assets/a1332d2cd8ba96b486de73d8.webp)
 
 ## Programmatic Example of DAO Pattern in Java
 

@@ -13,7 +13,7 @@ tags:
 
 Please note those are not accurate numbers. They are based on some online benchmarks (Jeff Dean’s latency numbers + some other sources).
 
-![](https://assets.bytebytego.com/diagrams/0250-latency-numbers.jpg)
+![](../../../../_assets/da9537e42d8a3167daa422bd.webp)
 
 *   **L1 and L2 caches: 1 ns, 10 ns**
 

@@ -2,7 +2,7 @@
 
 
 
-![](https://labuladong.online/algo/images/souyisou1.png)
+![](../../../_assets/d910a2369d0b43aa8b79cfe4.webp)
 
 **通知：为满足广大读者的需求，网站上架 [速成目录](https://labuladong.online/algo/intro/quick-learning-plan/)，如有需要可以看下，谢谢大家的支持~另外，建议你在我的 [网站](https://labuladong.online/algo/) 学习文章，体验更好。**
 
@@ -175,7 +175,7 @@ class State {
 
 加权图中的 Dijkstra 算法和无权图中的普通 BFS 算法不同，在 Dijkstra 算法中，你第一次经过某个节点时的路径权重，不见得就是最小的，所以对于同一个节点，我们可能会经过多次，而且每次的 `distFromStart` 可能都不一样，比如下图：
 
-![](https://labuladong.online/algo/images/dijkstra/3.jpeg)
+![](../../../_assets/de07701b33500f2574af4ef2.webp)
 
 我会经过节点 `5` 三次，每次的 `distFromStart` 值都不一样，那我取 `distFromStart` 最小的那次，不就是从起点 `start` 到节点 `5` 的最短路径权重了么？
 
@@ -276,7 +276,7 @@ if (distTo[nextNodeID] > distToNextNode) {
 
 
 
-![](https://labuladong.online/algo/images/dijkstra/4.jpeg)
+![](../../../_assets/1482fd01b47f324a6b72c0e8.webp)
 
 
 
@@ -409,4 +409,4 @@ Dijkstra 算法的时间复杂度是多少？你去网上查，可能会告诉�
 
 
 
-![](https://labuladong.online/algo/images/souyisou2.png)
+![](../../../_assets/3d660ab7c2d8ba036d680927.webp)

@@ -39,7 +39,7 @@ ShenYu 2.6.0
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -53,7 +53,7 @@ ShenYu 2.6.0
 
 ### 2.4.1 插件配置
 
-### ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/plugin-config-zh.png)
+### ![](../../../../../../../../_assets/64e449654e41706b4c0e235d.webp)
 
 | 配置项                    | 描述                                                         | 类型    | 备注 |
 | ------------------------- | ------------------------------------------------------------ | ------- | ---- |
@@ -77,7 +77,7 @@ ShenYu 2.6.0
 
 - 获取 `regionName`
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-regionName.png)
+![](../../../../../../../../_assets/e1a2d8b56c6032129853bc36.webp)
 
 | **区域名称** | **RegionName** |
 | ------------ | -------------- |
@@ -93,17 +93,17 @@ ShenYu 2.6.0
 - 获取 `projectId`
 
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-projectId.png)
+![](../../../../../../../../_assets/59e35e99da2f590416afcca6.png)
 
 - 获取 `accessKeyId`与`accessKeySecret`
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-access.png)
+![](../../../../../../../../_assets/83c33cc5fc38e5a3a0fcc8c7.png)
 
 - 获取 `logGroupId`与`logStreamId`
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-logGroupId.png)
+![](../../../../../../../../_assets/ecfc0e8c8227549f0ae4f7a2.webp)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-logStreamId.png)
+![](../../../../../../../../_assets/6901fbd2e7def01b91a1e3d6.webp)
 
 ### 2.4.2 规则和选择器配置
 
@@ -143,23 +143,23 @@ ShenYu 2.6.0
 
 - 开启插件，并配置 huawei lts插件,配置如下：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/plugin-config-zh.png)
+![](../../../../../../../../_assets/64e449654e41706b4c0e235d.webp)
 
 #### 2.6.1.2 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-log-selector-zh.png)
+![](../../../../../../../../_assets/885c90c52b842ba7fb1f25e9.webp)
 
 #### 2.6.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-log-rule-zh.png)
+![](../../../../../../../../_assets/d8cf44030ca849a91a0630e9.webp)
 
 #### 2.6.1.4 发送请求
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/call-service.png)
+![](../../../../../../../../_assets/d6999850b8ffd3cc2308b53d.webp)
 
 #### 2.6.1.5 hauwei lts日志平台展示
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-huawei-lts/huawei-lts-log.png)
+![](../../../../../../../../_assets/affc071843061b8189aa65ae.png)
 
 # 3. 如何禁用插件
 

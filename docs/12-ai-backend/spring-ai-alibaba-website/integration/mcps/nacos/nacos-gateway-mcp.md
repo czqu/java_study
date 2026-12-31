@@ -67,7 +67,7 @@ _        _streamable-http:
 - 填写工具名称、工具描述 -> 时间服务
 - 选择对应工具对应的接口
 - 根据 restful 接口响应，选择响应模版
-![nacos-gateway-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-1.png)
+![nacos-gateway-1](../../../../../_assets/069db9611412470a9d5efa9e.webp)
 
 ### 使用SAA Distributed MCP Client连接
 
@@ -108,34 +108,34 @@ spring:
 ### 使用普通MCP Client
 启动 gateway 服务，我们发现 restful 服务的工具已经被添加了
 
-![nacos-gateway-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-2.png)
+![nacos-gateway-2](../../../../../_assets/772b82cb75016cb6cb47e7d1.webp)
 
 启动一个 mcp client 连接 Gateway 提供的 mcp 服务，触发时间工具
 
-![nacos-gateway-3](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-3.png)
+![nacos-gateway-3](../../../../../_assets/32e3a3e22e82bb6aeba7ff23.webp)
 
 Gateway 被触发调用 restful 服务
 
-![nacos-gateway-4](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-4.png)
+![nacos-gateway-4](../../../../../_assets/4266d7527524b4152cfb1c8b.webp)
 
 restful 接收请求
 
-![nacos-gateway-5](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-5.png)
+![nacos-gateway-5](../../../../../_assets/1eac6adf7e01bd33344c1225.webp)
 
 ### 使用SAA Distributed MCP Client
 
 启动gateway服务，可以看到gateway已经通过registry模块自动注册为nacos服务，endpoint 信息也已经正确注册
 
-![nacos-gateway-registry-nacos-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-registry-nacos-1.png)
-![nacos-gateway-registry-nacos-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-registry-nacos-2.png)
+![nacos-gateway-registry-nacos-1](../../../../../_assets/7723f7649edb1fe2883c4286.webp)
+![nacos-gateway-registry-nacos-2](../../../../../_assets/1dd4e3dd64a18aa0d902e54f.webp)
 
 启动一个Distributed MCP Client 连接 Gateway 提供的 MCP 服务，触发时间工具
 
-![nacos-gateway-6](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-6.png)
+![nacos-gateway-6](../../../../../_assets/f39c06cac1beca4e53dc0d29.webp)
 
 Gateway 被触发调用 restful 服务
 
-![nacos-gateway-7](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-gateway-7.png)
+![nacos-gateway-7](../../../../../_assets/53b72b81ecbfda4a187b3dc4.webp)
 
 
 ## 与 Modern MCP 服务共存

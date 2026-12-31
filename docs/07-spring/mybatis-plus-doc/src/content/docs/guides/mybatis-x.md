@@ -27,32 +27,32 @@ MybatisX 是一款专为 IntelliJ IDEA 设计的快速开发插件，旨在提�
 
 MybatisX 提供了便捷的 XML 映射文件与 Java 接口之间的跳转功能，让开发者能够快速地在两者之间切换，提高开发效率。
 
-![XML 跳转示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-jump.gif)
+![XML 跳转示例](../../../../../../_assets/b8ecb92104a607273a129d14.gif)
 
 ### 代码生成
 
 通过 MybatisX，您可以轻松地根据数据库表结构生成对应的 Java 实体类、Mapper 接口及 XML 映射文件。
 
-![代码生成示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-generate.gif)
+![代码生成示例](../../../../../../_assets/8cd93f4551160eb5450f3557.webp)
 
 ### 重置模板
 
 MybatisX 允许您重置代码生成模板，以恢复到默认设置或自定义模板内容。
 
-![重置模板示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-reset-template.gif)
+![重置模板示例](../../../../../../_assets/0cd7e0a038086068d983aaba.webp)
 
 ### JPA 风格提示
 
 MybatisX 支持 JPA 风格的代码提示，包括新增、查询、修改和删除操作的自动代码生成。
 
 - 生成新增操作
-  ![生成新增示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-insert.gif)
+  ![生成新增示例](../../../../../../_assets/7d60d9c705defb6d1a2b6d2b.gif)
 - 生成查询操作
-  ![生成查询示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-select.gif)
+  ![生成查询示例](../../../../../../_assets/09a00911c9f95606dd8ec028.webp)
 - 生成修改操作
-  ![生成修改示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-update.gif)
+  ![生成修改示例](../../../../../../_assets/fce5263217f51537d4e74bca.gif)
 - 生成删除操作
-  ![生成删除示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-delete.gif)
+  ![生成删除示例](../../../../../../_assets/5f65c91c48f743270ba74e52.gif)
 
 ## 常见问题解答
 
@@ -85,7 +85,7 @@ MybatisX 提供了灵活的模板配置选项，允许开发者根据需要自�
 
 如需重置模板到默认设置，右键点击 MybatisX 目录，选择 `Restore Default Extensions`。
 
-![代码生成模板配置示例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-template-setting.webp)
+![代码生成模板配置示例](../../../../../../_assets/0d772a95ed9cb79641068edd.webp)
 
 ### 自定义模板内容
 

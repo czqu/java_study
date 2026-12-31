@@ -21,15 +21,15 @@ type: docs
 
 - 根配置
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/3.0/config-root-config.png)
+![img](../../../../../../../../../_assets/051fcd4df1bd56f8560081cd.webp)
 
 - ProviderConfig
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/3.0/config-provider-config.png)
+![img](../../../../../../../../../_assets/d96904ec698755f2ffd4ebf1.webp)
 
 - ConsumerConfig
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/3.0/config-consumer-config.png)
+![img](../../../../../../../../../_assets/1e65efb50538a5ba9c67780a.webp)
 
 ### 1.2 配置例子
 

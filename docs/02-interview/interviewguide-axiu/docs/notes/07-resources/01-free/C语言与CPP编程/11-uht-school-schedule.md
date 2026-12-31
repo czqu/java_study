@@ -36,7 +36,7 @@ comment: false
 
 扫描下方二维码，后台回复 “**计算机基础**” 即可获取。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202301191549506.jpg" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/c2376c8c316be6318907d51c.webp" style="width: 300px; height: 300px;" /></div>
 
 
 
@@ -121,15 +121,15 @@ comment: false
 
 比如**大一上的全部课程**
 
-![image-20221129095308194](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211290953733.png)
+![image-20221129095308194](../../../../../../../_assets/0474d948cc33eba9e1db0084.webp)
 
 比如**大一下的全部课程**
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211290953428.png)
+![](../../../../../../../_assets/f459fdbcce1e9bf415490c18.webp)
 
 而这是**全部大学四年**的课程总览
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211290954414.png)
+![](../../../../../../../_assets/05c9e3a9188f087b64ca5b46.webp)
 
 
 
@@ -142,7 +142,7 @@ comment: false
 
 扫描下方二维码，后台回复 “**计算机基础**” 即可获取。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202301191549506.jpg" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/c2376c8c316be6318907d51c.webp" style="width: 300px; height: 300px;" /></div>
 
 
 

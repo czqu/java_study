@@ -134,7 +134,7 @@ curl 'http://localhost:7700/indexes/movies/search' \
 }
 ```
 
-![MeiliSearch UI](https://raw.githubusercontent.com/halo-dev/halo/ee52cd97d6c9ed4f012c2e9d6300acb32dcd84c3/docs/full-text-search/meilisearch.jpg)
+![MeiliSearch UI](../../../../_assets/bd17da29f6fd2668096084ae.webp)
 
 #### Algolia
 
@@ -253,7 +253,7 @@ curl 'https://og53ly1oqh-dsn.algolia.net/1/indexes/*/queries?x-algolia-agent=Alg
 }
 ```
 
-![Algolia UI](https://raw.githubusercontent.com/halo-dev/halo/ee52cd97d6c9ed4f012c2e9d6300acb32dcd84c3/docs/full-text-search/algolia.png)
+![Algolia UI](../../../../_assets/da1e8b6537c9c49f6b3bde28.webp)
 
 #### Wiki
 

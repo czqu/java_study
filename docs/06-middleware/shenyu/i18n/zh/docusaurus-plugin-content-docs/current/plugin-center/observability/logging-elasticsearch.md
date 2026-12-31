@@ -35,13 +35,13 @@ description: Logging-ElasticSearch插件
 
 * 架构图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/logging-elasticsearch-arch.png)
+![](../../../../../../../../_assets/fddffe003f545c798615f6c9.webp)
 
 # 2. 如何使用插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -65,7 +65,7 @@ description: Logging-ElasticSearch插件
 
 ### 2.4.1 开启插件，并配置elasticsearch,配置如下：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/logging-elasticsearch-config-cn.png)
+![](../../../../../../../../_assets/2b31d2b071ba32743677e819.webp)
 
 * 各个配置项说明如下：
 
@@ -86,7 +86,7 @@ description: Logging-ElasticSearch插件
 另外有时候一个大网关集群对应多个应用程序（业务），不同应用程序（业务）对应不同的主题，相关隔离，这时候可以按选择器配置不同的主题(可选)和采样率(可选)，配置项的含义如上表所示。  
 操作如下图：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/logging-elasticsearch-option.png)
+![](../../../../../../../../_assets/f3741299aca542a5a61a8d51.webp)
 
 ## 2.5 Logging信息
 
@@ -129,7 +129,7 @@ description: Logging-ElasticSearch插件
 - 下载安装包后解压，进入`bin`目录下,双击执行`elasticsearch.bat`进行启动
 - 默认启动端口为 `9200`，访问 `http://localhost:9200`，验证是否成功
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/elasticsearch-success.png)
+![](../../../../../../../../_assets/7cbfa7f9642e36c283b6c51c.png)
 
 ##### 2.6.1.1.2 macos 环境下安装ElasticSearch
 
@@ -137,7 +137,7 @@ description: Logging-ElasticSearch插件
 - 下载安装包后解压，进入`bin`目录下,在终端执行启动命令:  `./elasticsearch`
 - 默认启动端口为 `9200`，访问 `http://localhost:9200`，验证是否成功
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/elasticsearch-success.png)
+![](../../../../../../../../_assets/7cbfa7f9642e36c283b6c51c.png)
 
 #### 2.6.1.2 安装Kibana
 
@@ -147,7 +147,7 @@ description: Logging-ElasticSearch插件
 - 下载安装包后解压，进入`bin`目录下,双击执行`kibana.bat`进行启动
 - 默认启动端口为 `5601`，访问 `http://localhost:5601`，验证是否成功（前提是ElasticSearch已打开）
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/kibana-success.png)
+![](../../../../../../../../_assets/576d54a6c13ad2b32cac345a.png)
 
 ##### 2.6.1.2.2 macos 环境下安装Kibana
 
@@ -155,11 +155,11 @@ description: Logging-ElasticSearch插件
 - 下载安装包后解压，进入`bin`目录下,在终端执行启动命令: `./kibana`
 - 默认启动端口为 `5601`，访问 `http://localhost:5601`，验证是否成功（前提是ElasticSearch已打开）
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/kibana-success.png)
+![](../../../../../../../../_assets/576d54a6c13ad2b32cac345a.png)
 
 #### 2.6.1.3 插件配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/logging-elasticsearch-config-cn.png)
+![](../../../../../../../../_assets/2b31d2b071ba32743677e819.webp)
 
 #### 2.6.1.4 选择器和规则的配置
 
@@ -167,15 +167,15 @@ description: Logging-ElasticSearch插件
 
 #### 2.6.1.5 使用postman发起请求
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/postman-request.png)
+![](../../../../../../../../_assets/cdeb745af1998c7869852933.webp)
 
 #### 2.6.1.6 使用Kibana查询数据
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/index.png)
+![](../../../../../../../../_assets/182500abbaa85e3c6f43de62.webp)
 
 - 第一次使用插件会自动创建`shenyu-access-logging`索引
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-elasticsearch/data.png)
+![](../../../../../../../../_assets/b8fe91ffe8029bee8e921606.webp)
 
 - 利用es查询语句可以查询到请求的日志信息
 

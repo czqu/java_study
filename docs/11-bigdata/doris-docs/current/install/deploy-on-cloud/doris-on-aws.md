@@ -61,7 +61,7 @@ Doris 官方提供了 Doris CloudFormation Template，用户可以直接使用�
 
 在 AWS 控制台上进入 CloudFormation，点击 **Create stack**。
 
-![开始部署-AWS 控制台 进入 CloudFormation](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/start-deployment.jpeg)
+![开始部署-AWS 控制台 进入 CloudFormation](../../../../../_assets/cc3f78b2c3896cf1340c2e9c.webp)
 
 选择 **Amazon S3 URL** 作为 Template source，并填写 Amazon S3 URL 为以下模板链接：
 
@@ -71,11 +71,11 @@ https://sdb-cloud-third-party.s3.amazonaws.com/doris-cf/cloudformation_doris.tem
 
 ### 步骤 2：配置模板参数
 
-![配置模板的具体参数](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/configure-specific-parameters-1.jpeg)
+![配置模板的具体参数](../../../../../_assets/3378a0a84069d152dcf1ae55.webp)
 
-![配置模板的具体参数](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/configure-specific-parameters-2.jpeg)
+![配置模板的具体参数](../../../../../_assets/95f5f8c834e9fa25ea8b5c76.webp)
 
-![配置模板的具体参数](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/configure-specific-parameters-3.jpeg)
+![配置模板的具体参数](../../../../../_assets/9ed3b83f54fa09861720cba5.webp)
 
 主要参数说明如下：
 
@@ -100,17 +100,17 @@ https://sdb-cloud-third-party.s3.amazonaws.com/doris-cf/cloudformation_doris.tem
 
 部署成功后，CloudFormation 会展示如下结果。
 
-![如何连接数据库](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/how-to-connect-to-the-database.jpeg)
+![如何连接数据库](../../../../../_assets/73539ad7e57558ec781f779b.webp)
 
 ### 步骤 2：获取 FE 的连接地址
 
 按照下面的截图步骤，进入 Stack 的 **Outputs** 标签页，从 FE Outputs 中获取 FE 的连接地址。在以下示例中，FE 的地址为 `172.16.0.97`。
 
-![找到 FE 的连接地址](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/find-connection-address-for-fe-1.jpeg)
+![找到 FE 的连接地址](../../../../../_assets/c5238bf22743b2afdc4ecf2a.webp)
 
-![找到 FE 的连接地址](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/find-connection-address-for-fe-2.jpeg)
+![找到 FE 的连接地址](../../../../../_assets/ce87a7bb4309975455147758.webp)
 
-![找到 FE 的连接地址](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/find-connection-address-for-fe-3.jpeg)
+![找到 FE 的连接地址](../../../../../_assets/ffed055a481457f374aeff5f.webp)
 
 ### 步骤 3：连接 Doris 集群
 

@@ -11,7 +11,7 @@ description: "插件的结构。内容进一步围绕Skywalking流程分析_4等
 
 之前我们介绍了插件的加载，接下来就是真正开始进行插件的执行了，首先要看下插件的结构是怎么样的，以阿里的`druid`数据源为例
 
-![插件的结构：阿里的druid数据源插件](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/skywalkiing/%E9%98%BF%E9%87%8C%E7%9A%84druid%E6%95%B0%E6%8D%AE%E6%BA%90%E6%8F%92%E4%BB%B6.png)
+![插件的结构：阿里的druid数据源插件](../../../../../_assets/411d917507527888aef7479d.webp)
 
 skywalking-plugin.def:
 
@@ -226,7 +226,7 @@ skywalking对这个问题的处理很巧妙，就是判断当前的类加载器�
 ## 类识别
 
 判断是否存在一个或多个类仅同时存在于某一个版本中
-![类识别](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/skywalkiing/%E7%B1%BB%E8%AF%86%E5%88%AB.jpeg)
+![类识别](../../../../../_assets/b8176c11a59715340793cac4.webp)
 
 - 在插件生效前会判断当前的版本是否存在对应的类
 - 假设应用中使用的是Spring 5.x，那么Srping-5.x-plugin判断确实存在C类，那么此版本就会生效
@@ -237,7 +237,7 @@ skywalking对这个问题的处理很巧妙，就是判断当前的类加载器�
 ## 方法识别
 
 当判断版本之间的类都相同是，类识别就没有办法了，这时就需要方法识别
-![方法识别](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/skywalkiing/%E6%96%B9%E6%B3%95%E8%AF%86%E5%88%AB.png)
+![方法识别](../../../../../_assets/aa588e963cd37c4ea6cc9c7d.png)
 
 - 如图，假设只有Spring3.x存在A类，Spring4.x和Spring5.x类都相同，但Spring4.x的A类存在`test`方法，返回类型为`Integer`，入参类型为`Integer`、`String`。Spring5.x的A类也存在`test`方法，但返回类型为`String`，入参类型为`String`
 - 在插件生效前就会判断如何当前A类存在`Intger test(Integer,String)`，那么Spring-4.x-plugin生效

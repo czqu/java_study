@@ -65,7 +65,7 @@ Detailed steps are as follow:
 
 1. As we can see in the following formula, users can acquire the SQL route result set to be executed by each database instance within the `maxConnectionSizePerQuery` permission range and calculate the optimal connection mode of this request.
 
-![Connection mode calculate formula](https://shardingsphere.apache.org/document/current/img/sharding/connection_mode_en.png)
+![Connection mode calculate formula](../../../../../../../_assets/66533aa4964961af4fc4c70f.png)
 
 Within the scope of the maxConnectionSizePerQuery allowed, when the request number that one connection needs to execute is more than 1, the current database connection cannot hold the corresponding data result set, so it must use memory merger. On the contrary, when the number equals 1, the current database connection can hold the corresponding data result set, and it can use stream merger.
 
@@ -76,7 +76,7 @@ For example, suppose that a query requires obtaining two database connections at
 
 Query B has also acquired a database connection at the data source and is also waiting for another database connection to be acquired. If the maximum number of connections allowed in the database connection pool is 2, then the two query requests will wait forever. The following diagram depicts a deadlock situation.
 
-![Dead lock](https://shardingsphere.apache.org/document/current/img/sharding/dead_lock_en.png)
+![Dead lock](../../../../../../../_assets/a3ddf1f79a9ca4d83c81f023.webp)
 
 ShardingSphere synchronizes database connections to avoid deadlocks. When it creates the execution unit, it atomically obtains all the database connections required by the SQL request at one time, eliminating the possibility of obtaining partial resources in each query request. 
 
@@ -96,4 +96,4 @@ ShardingSphere generates memory merger result sets or stream merger result sets 
 
 The overall structure of the execution engine is divided as shown below.
 
-![Execute engine architecture](https://shardingsphere.apache.org/document/current/img/sharding/execute_architecture_en.png)
+![Execute engine architecture](../../../../../../../_assets/d169723486f91cd77aae627e.webp)

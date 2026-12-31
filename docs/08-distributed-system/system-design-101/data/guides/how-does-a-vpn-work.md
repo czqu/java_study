@@ -11,7 +11,7 @@ tags:
   - "Security"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0052-how-a-vpn-works.png)
+![](../../../../_assets/e55e411463cd6dbdd76b5e78.webp)
 
 This diagram below shows how we access the internet with and without VPNs.
 

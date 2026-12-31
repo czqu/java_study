@@ -11,7 +11,7 @@ tag:
 生产者消费者设计模式是一种经典的并发模式，通过将工作与执行工作任务分开来减少生产者与消费者之间的耦合。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/producer-consumer/etc/producer-consumer.png "Producer Consumer")
+![alt text](../../../../../_assets/c74113e1dea2f2294c08fd79.webp "Producer Consumer")
 
 ## 适用性
 在以下情况下使用生产者消费者

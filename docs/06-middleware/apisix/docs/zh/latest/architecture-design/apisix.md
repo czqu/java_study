@@ -28,7 +28,7 @@ description: 云原生网关 Apache APISIX 的软件架构
 
 Apache APISIX 是一个动态、实时、高性能的云原生 API 网关。它构建于 NGINX + ngx_lua 的技术基础之上，充分利用了 LuaJIT 所提供的强大性能。 [为什么 Apache APISIX 选择 NGINX+Lua 技术栈？](https://apisix.apache.org/zh/blog/2021/08/25/why-apache-apisix-chose-nginx-and-lua/)。
 
-![软件架构](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/flow-software-architecture.png)
+![软件架构](../../../../../../_assets/7fcd7a09fc3cfb22c32afab9.webp)
 
 APISIX 主要分为两个部分：
 
@@ -41,8 +41,8 @@ APISIX 目前也内置了各类插件，覆盖了 API 网关的各种领域，�
 
 ## 插件加载流程
 
-![插件加载流程](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/flow-load-plugin.png)
+![插件加载流程](../../../../../../_assets/84116867137870beebef6ebc.webp)
 
 ## 插件内部结构
 
-![插件内部结构](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/flow-plugin-internal.png)
+![插件内部结构](../../../../../../_assets/47cb157bada8dc0a7eb7dbff.webp)

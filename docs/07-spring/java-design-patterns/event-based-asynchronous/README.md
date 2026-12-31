@@ -34,7 +34,7 @@ In Plain Words
 
 Sequence diagram
 
-![Event-Based Asynchronous sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/event-based-asynchronous/etc/event-based-asynchronous-sequence-diagram.png)
+![Event-Based Asynchronous sequence diagram](../../../_assets/264881b10c1d3fef39aa2bd8.webp)
 
 ## Programmatic Example of Event-Based Asynchronous Pattern in Java
 

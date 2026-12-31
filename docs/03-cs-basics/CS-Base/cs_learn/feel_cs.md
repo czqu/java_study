@@ -4,7 +4,7 @@
 
 有位关注我一年的读者找我，他去年关注我公众后，开始自学 CS，主要是计算机基础这一块。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/d3692e2197fb0d020ca4f13a4d3a1b42.png)
+![图片](../../../_assets/83c84f4f0e298bc665dfcf85.webp)
 
 他从那时起，就日复一日的学习，并在 Github 有做笔记的习惯，你看他的提交记录，每天都有，一天都没拉下，就这样坚持了一年。
 
@@ -12,11 +12,11 @@
 
 这位读者去年的时候，也只是会用 python 输出 hello world 初学者，而如今能开始啃 Redis 源码了，并且还记录了学习 Redis 数据结构的源码笔记。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/459e34ac553f5c7d43b022c3bf132afc.png)
+![图片](../../../_assets/f2342b8aeea3a0de093ba2dd.webp)
 
 我也跟他讨论了我学计算基础的感受，他也有相同的感受，看来是同道中人。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/28b130de1b3131bbb80255bdb8a525aa.png)
+![图片](../../../_assets/63987c3582bdf786faf08ec1.webp)
 
 之前有很多读者问我学计算机基础有啥用？不懂算法、计算机网络、操作系统这些东西，也可以完成工作上的 CRUD 业务开发，那为什么要花时间去学？
 
@@ -28,7 +28,7 @@
 
 **我以如何设计一个「\*高性能的单机管理主机的心跳服务\*」的方式，让大家感受计算基础之美，这里会涉及到数据结构与算法 + 操作系统 + 计算机组成 + 计算机网络这些知识。**
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1605e8908f606b4856cb2ab18783ea61.png)
+![图片](../../../_assets/9cb7ff9ad4a5e10a05ba2631.webp)
 
 大家耐心看下去，你会发现原来计算机基础知识的用处，相信我，你会感触很深刻。
 
@@ -38,13 +38,13 @@
 
 后台通常是由多台服务器对外提供服务的，也就是所谓的集群。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/950f3c4267ec15a866d4d2eeae4c913d.png)
+![图片](../../../_assets/4047a6f35f50664a64c934f8.webp)
 
 如果集群中的某一台主机宕机了，我们必须要感知到这台主机宕机了，这样才做容灾处理，比如该宕机的主机的业务迁移到另外一台主机等等。
 
 那如何感知呢？那就需要**心跳服务**了。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/9f08aedac70921f6979ef9fd18c3efc3.png)
+![图片](../../../_assets/fd567716fbd0514ef3df353f.webp)
 
 要求每台主机都要向一台主机上报心跳包，这样我们就能在这台主机上看到每台主机的在线情况了。
 
@@ -73,7 +73,7 @@
 
 心跳包里的内容是有主机上报的时间信息的，也就是有时间关系的，那么可以**用「双向链表」构成先入先出的队列**，这样就保存了心跳包的时序关系。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/6b91f788ed74f2ec673e1e9951439e39.png)
+![图片](../../../_assets/28d8903cd4b8cfa813a046eb.webp)
 
 **由于采用的数据结构是双向链表，所以队尾插入和队头删除操作的时间复杂度是 O(1)。**
 
@@ -89,7 +89,7 @@
 
 哈希表的 Key 是主机的 IP 地址，Value 包含**主机在双向链表里的节点**，这样我们就可以通过哈希表轻松找到该主机在双向链表中的位置。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/4eb462ff8fc7ca8333d58097cbafd1a6.png)
+![图片](../../../_assets/65e5f85b737299ad0f860131.webp)
 
 这样，每当收到心跳包时，先判断其在不在哈希表里。
 
@@ -106,7 +106,7 @@
 
 双向链表存储的内容必须包含主机的 IP 信息，那**为了更快查询到主机的 IP，双向链表存储的内容可以是一个键值对（Key-Value），其 Key 就是主机的 IP，Value 就是主机的信息。**
 
-![图片](https://img-blog.csdnimg.cn/img_convert/afb535960d1b9fb6bd19611111b2c139.png)
+![图片](../../../_assets/6c01df69a753541916c721ca.webp)
 
 这样，在发现双向链表中头部的节点超时了，由于节点的内容是键值对，于是就能快速地从该节点获取主机的 IP，知道了主机的 IP 信息，就能把哈希表中该主机信息删除。
 
@@ -148,7 +148,7 @@
 
 分发的规则可以用哈希函数，这样在接收到心跳包后，解析出主机的 IP 地址，然后通过哈希函数分发给工作线程处理。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/da0477685f5310bbf44b3a65aa755504.png)
+![图片](../../../_assets/98327a107f6244a98cfdd839.webp)
 
 于是**每个工作线程只会处理特定主机的心跳包，多个工作线程间互不干扰，不用在多个工作线程间加锁，从而实现了无锁编程**。
 
@@ -164,7 +164,7 @@
 
 第二点，缓冲队列是会被分发线程和工作线程同时操作，所以在操作该队列要加锁，为了避免线程获取锁失而主动放弃 CPU，可以**选择自旋锁，因为自旋锁在获取锁失败后，CPU 还在执行该线程，只不过 CPU 在空转，效率比互斥锁高**。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/b63f3afb0bf1db3811f78a7cae8b16ca.png)
+![图片](../../../_assets/ca50fc3e1850e85e0db7dac3.webp)
 
 更多关于锁的讲解可以看这篇：「[互斥锁、自旋锁、读写锁、悲观锁、乐观锁的应用场景](https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ==&mid=2247485583&idx=1&sn=412546e55f9f5cf394bdda633fcc2b1c&scene=21#wechat_redirect)」
 
@@ -178,7 +178,7 @@
 
 在 Linux 上提供了 `sched_setaffinity` 方法，来实现将线程绑定到某个 CPU 核心这一功能。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/e43def3d28d7bf38c58447782d07b560.png)
+![图片](../../../_assets/58004c86d8c6821145b042aa.webp)
 
 更多关于 CPU Cache 的介绍，可以看这篇：「[如何写出让 CPU 跑得更快的代码？](https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ==&mid=2247486022&idx=1&sn=8bb5a066d81f77523a06cd09251055da&scene=21#wechat_redirect)」
 
@@ -190,7 +190,7 @@ Linux 默认的内存分配器是 PtMalloc2，它有一个缺点在申请小内�
 
 下图是 TCMalloc 作者给出的性能测试数据，可以看到线程数越多，二者的速度差距越大，**显然 TCMalloc 更具有优势。**
 
-![图片](https://img-blog.csdnimg.cn/img_convert/ecbde763ec855f0d08ce0785afb040f8.png)
+![图片](../../../_assets/e317c7fe7494eea0a0cf7603.jpg)
 
 我暂时就想到这么多了，**这里每一个点都跟「计算机组成和操作系统」知识密切相关**。
 
@@ -206,7 +206,7 @@ Linux 默认的内存分配器是 PtMalloc2，它有一个缺点在申请小内�
 
 所以，**TCP 协议就选择自己做拆包组包的事情，当心跳包的长度大于 MSS 时就会在 TCP 层拆包，且保证 TCP 层拆包的报文长度不会 MTU**。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/7e88ec21809ce5601527ca81e9944384.png)MTU 与 MSS
+![图片](../../../_assets/8d9433f5d134fd7fe4e7f266.webp)MTU 与 MSS
 
 选择了 TCP 协议后，我们还要解决一些事情，因为 TCP 协议是复杂的。
 
@@ -232,7 +232,7 @@ Linux 默认的内存分配器是 PtMalloc2，它有一个缺点在申请小内�
 
 传统的拥塞控制分为四个部分：慢启动、拥塞避免、快速重传、快速恢复，如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/930207409b70829914a5c4ee39a5f807.png)TCP 拥塞控制
+![图片](../../../_assets/1a3c7bd719e69049802d260f.webp)TCP 拥塞控制
 
 当 TCP 连接建立成功后，拥塞控制算法就会发生作用，首先进入慢启动阶段。决定连接此时网速的是初始拥塞窗口，默认值是 `10 MSS`。
 
@@ -240,7 +240,7 @@ Linux 默认的内存分配器是 PtMalloc2，它有一个缺点在申请小内�
 
 **传统的拥塞控制算法是基于丢包作为判断拥塞的依据**。不过实际上，网络刚出现拥塞时并不会丢包，而真的出现丢包时，拥塞已经非常严重了，比如像理由器里都有缓冲队列应对突发流量：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/2f9a1866b956d767bbe8a97e4ca9b48f.png)
+![图片](../../../_assets/f573783ae8c2431df613c1dd.webp)
 
 上图中三种情况：
 

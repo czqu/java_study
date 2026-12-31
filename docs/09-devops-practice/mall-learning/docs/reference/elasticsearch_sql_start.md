@@ -23,7 +23,7 @@ Elasticsearch SQL具有如下特性：
 
 直接在Kibana的Dev Tools中运行如下命令即可：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_01.png)
+![](../../../../_assets/ad5663594505ba22ca283b61.png)
 
 ## 第一个SQL查询
 
@@ -40,7 +40,7 @@ POST /_sql?format=txt
 
 查询结果显示如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_02.png)
+![](../../../../_assets/249146511cf7c61b3420f18c.png)
 
 ## 将SQL转化为DSL
 
@@ -57,7 +57,7 @@ POST /_sql/translate
 
 最终获取到Query DSL结果如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_03.png)
+![](../../../../_assets/5f503dc8667d17431919c793.png)
 
 ## SQL和DSL混合使用
 
@@ -83,7 +83,7 @@ POST /_sql?format=txt
 
 查询结果展示如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_04.png)
+![](../../../../_assets/dc38ffa4f2ff8759a5fbc57b.png)
 
 ## SQL和ES对应关系
 
@@ -123,7 +123,7 @@ POST /_sql?format=txt
 
 查询结果展示如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_05.png)
+![](../../../../_assets/7e95ecbb836fdfd42a349daf.png)
 
 ### GROUP BY
 
@@ -136,7 +136,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_06.png)
+![](../../../../_assets/822b0a8e6c5c7f6b9bbe16a6.png)
 
 ### HAVING
 
@@ -149,7 +149,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_07.png)
+![](../../../../_assets/93e0bbee5c88c98f96b94021.png)
 
 ### ORDER BY
 
@@ -162,7 +162,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_08.png)
+![](../../../../_assets/f09fb0dc28439eaa1524c2d7.png)
 
 ### DESCRIBE
 
@@ -175,7 +175,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_09.png)
+![](../../../../_assets/b2863abe0224364a6e72a39c.png)
 
 ### SHOW TABLES
 
@@ -188,7 +188,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_10.png)
+![](../../../../_assets/f516ca575747a415ce4651de.png)
 
 ## 支持的函数
 
@@ -205,7 +205,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_11.png)
+![](../../../../_assets/07a48c7392dab2b463af71a6.png)
 
 ### 全文搜索函数
 
@@ -222,7 +222,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_12.png)
+![](../../../../_assets/c3e33b6d34f7ddae27bb8302.png)
 
 #### QUERY()
 
@@ -235,7 +235,7 @@ POST /_sql?format=txt
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_13.png)
+![](../../../../_assets/15d1fd5a1a6cea74a6d9a3eb.png)
 
 ## SQL CLI
 
@@ -247,7 +247,7 @@ POST /_sql?format=txt
 elasticsearch-sql-cli http://localhost:9200
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_14.png)
+![](../../../../_assets/87a1190fed223f84ec4b277a.png)
 
 然后直接输入SQL命令即可查询了，注意要加分号。
 
@@ -255,7 +255,7 @@ elasticsearch-sql-cli http://localhost:9200
 SELECT account_number,address,age,balance FROM account LIMIT 10;
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/es_sql_start_15.png)
+![](../../../../_assets/fb0f8b650d82e798beb1aad1.png)
 
 ## 局限性
 

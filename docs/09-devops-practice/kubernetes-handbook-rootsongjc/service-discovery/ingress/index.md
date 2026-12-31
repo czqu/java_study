@@ -25,7 +25,7 @@ Ingress 在 Kubernetes 1.9 正式发布，目前仍被广泛使用。但对于�
 
 Ingress 的工作原理如下图所示，展示了客户端流量如何通过 Ingress 控制器路由到后端服务和 Pod。
 
-![Ingress 运作的架构图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/ingress/ingress-architecture.svg)
+![Ingress 运作的架构图](../../../../_assets/c436e35256612b33750db936.svg)
 
 Ingress 提供以下核心功能：
 

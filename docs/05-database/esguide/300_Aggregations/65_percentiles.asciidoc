@@ -15,14 +15,14 @@ Elasticsearch 提供的另外一个近似度量就是 `percentiles` 百分位数
 
 [[percentile-mean-median]]
 .Average request latency over time
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_33in01.png["Assessing website latency using mean/median"]
+image::../../../_assets/09bdfc14b04da67e6497d000.webp["Assessing website latency using mean/median"]
 
 一切正常。((("percentiles", "assessing website latency with"))) 图上有轻微的波动，但没有什么值得关注的。
 但如果我们加载 99 百分位数时（这个值代表最慢的 1% 的延时），我们看到了完全不同的一幅画面，如图 <<percentile-mean-median-percentile>> 。
 
 [[percentile-mean-median-percentile]]
 .Average request latency with 99th percentile over time
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_33in02.png["Assessing website latency using percentiles"]
+image::../../../_assets/8770be92b2eb3e4ff78a79ac.webp["Assessing website latency using percentiles"]
 
 令人吃惊！在上午九点半时，均值只有 75ms。如果作为一个系统管理员，我们都不会看他第二眼。 一切正常！但 99 百分位告诉我们有 1% 的用户碰到的延时超过 850ms，这是另外一幅场景。
 在上午4点48时也有一个小波动，这甚至无法从平均值和中位数曲线上观察到。

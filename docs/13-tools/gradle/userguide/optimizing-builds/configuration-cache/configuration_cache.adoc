@@ -24,7 +24,7 @@
 
 The Configuration Cache improves build performance by caching the result of the <<build_lifecycle_intermediate.adoc#build_lifecycle,configuration phase>> and reusing it for subsequent builds.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache-4.png[]
+image::../../../../../_assets/2c144ee1b30dfc1b18a3def4.webp[]
 
 [IMPORTANT]
 ====
@@ -79,7 +79,7 @@ The Configuration Cache and the Build Cache store different types of data:
 - *Build Cache*: Stores outputs and intermediate files of the build (e.g., task outputs, artifact transform outputs).
 - *Configuration Cache*: Stores the build configuration for a particular set of tasks, capturing the output of the configuration phase.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache-2.png[]
+image::../../../../../_assets/e56ae04dd1eb9cfe9b460566.webp[]
 
 [[config_cache:intro:how_does_it_work]]
 == How It Works
@@ -110,7 +110,7 @@ But **whether they run, and when they do, depends on a cache hit or miss**.
 | Runs the scheduled tasks against the deserialized task graph. Tasks are isolated from each other through serialization (see <<config_cache:intro:serialization, Serialization>>), which enables parallel task execution, including tasks in the same project.
 |===
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache-6.png[]
+image::../../../../../_assets/427ee251f9db053f0f24d69c.webp[]
 
 === The Hit-or-Miss Decision
 
@@ -120,7 +120,7 @@ A **hit** means every recorded input still matches; a **miss** means at least on
 
 === Cache Miss
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache-1.png[]
+image::../../../../../_assets/53a3f0629e93471725eab70b.webp[]
 
 On a cache miss (the first build with the Configuration Cache enabled, or any build whose configuration inputs have changed), Gradle runs the configuration phase as it would without the cache:
 
@@ -145,7 +145,7 @@ This is why we recommend testing your plugin with `--configuration-cache` from t
 [[subsequent_runs]]
 === Cache Hit
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache-3.png[]
+image::../../../../../_assets/b23b8e7683fe43a7e0651258.webp[]
 
 On a cache hit (a subsequent invocation of the same tasks where no configuration inputs have changed), Gradle skips the configuration phase entirely.
 Instead, Gradle restores the task graph by deserializing the cache entry, then proceeds straight to execution.
@@ -209,7 +209,7 @@ The serialized task graph is stored alongside a separate **fingerprint**: the re
 The two are distinct: the entry holds the *result* of configuration, the fingerprint holds the *evidence* that the result is still valid.
 Loading an entry on a hit uses both: Gradle replays the fingerprint to confirm validity, then deserializes the entry to reconstruct the task graph.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache-7.png[]
+image::../../../../../_assets/339defd079c4d55347aa628b.webp[]
 
 ==== How Gradle serializes task state
 
@@ -240,7 +240,7 @@ Serialization gives each task its **own** deserialized copy of the state it refe
 Two tasks that, before serialization, both held a reference to the same `ArrayList` will end up holding independent (but equal) lists after the cache is loaded.
 This isolation is what makes parallel task execution safe: tasks cannot leak mutable state to each other through a shared reference.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache-8.png[]
+image::../../../../../_assets/29c6a73f70f4709000a7d57f.webp[]
 
 Reference equality *is* preserved for instances of user-defined classes, but *is not* preserved for `String`, `File`, or many `java.util.Collection` types.
 <<configuration_cache_requirements.adoc#config_cache:requirements:shared_objects, Sharing Mutable Objects>> walks through the implications with a runnable example.
@@ -267,7 +267,7 @@ To capture those reads without requiring plugins to declare them, Gradle uses a 
 Beyond skipping the configuration phase on a cache hit, the Configuration Cache enables two performance optimizations that are not available without it.
 
 [[config_cache:in_action]]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache/running-help.gif[]
+image::../../../../../_assets/c0098232844f1e86ec8557d3.webp[]
 
 [[config_cache:intro:parallel_task_execution]]
 === Parallel Task Execution

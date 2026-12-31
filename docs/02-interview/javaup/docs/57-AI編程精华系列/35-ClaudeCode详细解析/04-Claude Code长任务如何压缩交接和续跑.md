@@ -46,7 +46,7 @@ keywords: ["Claude Code长任务", "Context Compaction", "AutoCompact", "Handoff
 
 文件系统、Git、测试报告和任务系统保存的是工程事实。压缩摘要写着“已经修改库存服务”，仍要回到 diff 确认；摘要写着“测试通过”，仍应保留实际命令和结果。
 
-![长任务信息分流图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/long-task-information-stream.png)
+![长任务信息分流图](../../../../../_assets/2f56e711b077b772094690dc.webp)
 
 ## 压缩前先找阶段边界
 
@@ -84,7 +84,7 @@ Claude Code 当前官方文档还明确了规则恢复边界：
 
 压缩完成后，继续处理某个子目录前，可以先读一遍相关文件，让局部规则重新进入上下文。
 
-![ClaudeCode的compact命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84compact%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的compact命令](../../../../../_assets/ec3e3bcd7b0f46fc1c86ff56.webp)
 
 ## 自动压缩与手动压缩怎么配合
 
@@ -151,7 +151,7 @@ Claude Code 会在接近上下文限制时进行自动处理。当前版本还�
 6. **排除记录**：尝试过什么，为什么放弃。
 7. **启动动作**：新会话接手后的第一条命令或第一个文件。
 
-![Handoff接力流程图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/handoff-relay.png)
+![Handoff接力流程图](../../../../../_assets/d3a97c18e5aefb47fe16c479.webp)
 
 ## 一份可直接使用的Handoff模板
 

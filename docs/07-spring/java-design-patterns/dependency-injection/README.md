@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Dependency Injection sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/dependency-injection/etc/dependency-injection-sequence-diagram.png)
+![Dependency Injection sequence diagram](../../../_assets/f19f129780d1f4e5f6097bf9.webp)
 
 ## Programmatic Example of Dependency Injection Pattern in Java
 

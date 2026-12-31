@@ -18,7 +18,7 @@
 
 我们知道，一个类的对象的产生是由类构造函数来完成的。如果一个类对外提供了`public`的构造方法，那么外界就可以任意创建该类的对象。所以，如果想限制对象的产生，一个办法就是将构造函数变为私有的(至少是受保护的)，使外面的类不能通过引用来产生对象。同时为了保证类的可用性，就必须提供一个自己的对象以及访问这个对象的静态方法。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160406-0.png" alt="QQ20160406-0" width="325" height="232" class="alignnone size-full wp-image-1388" />][4]
+[<img src="../../../../../_assets/30c18d85f40e3f8ad9d77bff.webp" alt="QQ20160406-0" width="325" height="232" class="alignnone size-full wp-image-1388" />][4]
 
 ### 饿汉式
 
@@ -316,7 +316,7 @@ code 7是对于code 6的一种改进写法，通过使用同步代码块的方�
  [1]: http://www.hollischuang.com/archives/category/%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F
  [2]: http://www.hollischuang.com/archives/1368
  [3]: http://s.click.taobao.com/t?e=m%3D2%26s%3DT5l23XuxzMIcQipKwQzePOeEDrYVVa64K7Vc7tFgwiHjf2vlNIV67sqCcISrC8hOF%2FSaKyaJTUZpS4hLH%2FP02ckKYNRBWOBBey11vvWwHXSniyi5vWXIZhtlrJbLMDAQihpQCXu2JnMU7C4KV%2Fo0CcYMXU3NNCg%2F&pvid=10_42.120.73.203_2589754_1459955095482
- [4]: http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160406-0.png
+ [4]: ../../../../../_assets/30c18d85f40e3f8ad9d77bff.webp
  [5]: http://www.hollischuang.com/archives/197
  [6]: http://www.hollischuang.com/archives/201
  [7]: http://www.hollischuang.com/archives/1003

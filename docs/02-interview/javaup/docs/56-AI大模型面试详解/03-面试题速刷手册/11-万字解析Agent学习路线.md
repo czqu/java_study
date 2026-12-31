@@ -38,7 +38,7 @@ keywords: [AI Agent 学习路线, Agent 学习路线, Java AI, Spring AI, Prompt
 | Agent 编排和记忆            | 让系统能处理多步任务         | 能理解 ReAct、Plan-and-Execute、Workflow、Memory、状态流转 |
 | 生产级工程化                | 让 Demo 变成能上线的系统     | 能做网关、观测、成本、测试、安全、灰度和故障兜底           |
 
-![后端工程师的 Agent 学习全景：七层能力、五个项目与最终交付目标](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/backend-agent-learning-map.png)
+![后端工程师的 Agent 学习全景：七层能力、五个项目与最终交付目标](../../../../../_assets/1b87b687ec6ff3971d75196f.webp)
 
 把 Agent 系统理解成一个“会调用模型的后端平台”。模型只是其中一环，真正决定项目效果的，是模型外面这一整圈工程能力。
 
@@ -66,7 +66,7 @@ keywords: [AI Agent 学习路线, Agent 学习路线, Java AI, Spring AI, Prompt
 8. **观测层记录 Token、延迟、检索证据、模型输入输出、工具调用。**
 9. **输出层用 SSE 推给前端，最后补引用来源、推荐追问或错误提示。**
 
-![一次 Agent 请求的完整链路：从接入、路由、上下文装配到模型推理和 SSE 响应](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/agent-request-lifecycle.png)
+![一次 Agent 请求的完整链路：从接入、路由、上下文装配到模型推理和 SSE 响应](../../../../../_assets/91a7830620ebb193da67077d.webp)
 
 :::warning 两条不能交给模型越过的边界
 
@@ -160,7 +160,7 @@ keywords: [AI Agent 学习路线, Agent 学习路线, Java AI, Spring AI, Prompt
 5. **输出格式明确到字段级，最好有 JSON Schema。**
 6. **最后再做校验、修复和回退。**
 
-![稳定模型接入与 Prompt 治理：模型网关、规则装配、供应商切换和输出校验](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/model-prompt-governance.png)
+![稳定模型接入与 Prompt 治理：模型网关、规则装配、供应商切换和输出校验](../../../../../_assets/a3f4ac6426651b7fb077b127.webp)
 
 图里的上下两条线需要一起看：上面是一次请求怎样从业务进入模型，下面是版本、Token、延迟、成本和审计怎样贯穿整个调用过程。这样设计以后，业务代码只依赖统一网关和结构化契约，不需要跟某一家模型 SDK 绑死。
 
@@ -230,7 +230,7 @@ RAG 可以说是后端转 AI Agent 最该认真，也是最难学的部分了。
 | 离线链路 | 文档解析、清洗、切片、向量化、索引构建、增量更新 | 垃圾文本入库、标题层级丢失、权限元数据缺失、更新不及时 |
 | 在线链路 | 问题改写、意图路由、混合检索、重排序、证据拼装、生成回答 | 召回不准、证据太长、无证据还硬答、日志里看不出错在哪 |
 
-![生产级 RAG 离线与在线双链路：知识构建、混合检索、证据回答、评估和增量更新](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/production-rag-dual-pipeline.png)
+![生产级 RAG 离线与在线双链路：知识构建、混合检索、证据回答、评估和增量更新](../../../../../_assets/2592e9a7a2129b10fb24fa4c.webp)
 
 离线链路决定“知识是否被正确保存”，在线链路决定“问题是否找到正确证据”。评估结果还要反向推动解析、分片、检索参数和索引更新，所以生产级 RAG 是持续迭代的闭环，不是一条跑完就不再变化的流水线。
 
@@ -420,7 +420,7 @@ MCP 要解决的就是工具标准化接入问题。你可以把 MCP Server 理�
 - Reference / Script：[Reference 和 Script 实战指南](/ai-interview/skills/reference-script)
 - Codex 管理：[使用 Codex 安装和管理 Skills](/ai-interview/skills/codex-install)
 
-![Tool Calling、MCP 与 Skills 的协作关系：工具选择、能力连接、方法加载和业务执行边界](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/tool-mcp-skills-collaboration.png)
+![Tool Calling、MCP 与 Skills 的协作关系：工具选择、能力连接、方法加载和业务执行边界](../../../../../_assets/4819835f1af249aeb762f969.webp)
 
 这三个概念解决的是不同层面的问题：**Tool Calling** 规定模型怎样表达一次工具调用，**MCP** 负责把分散的外部能力标准化接进来，**Skills** 则把完成某类任务的方法、参考资料和脚本按需交给 Agent。无论入口来自哪里，鉴权、参数校验、幂等和审计仍然必须由业务执行层负责。
 
@@ -522,7 +522,7 @@ MCP 要解决的就是工具标准化接入问题。你可以把 MCP Server 理�
 - 每一步输出 Trace，能看到计划、工具、Observation、最终回答
 - 支持暂停、继续和取消，不要只依赖内存里的循环
 
-![可控 Agent 执行闭环：计划、白名单工具、人工确认、观察重规划和状态持久化](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/controllable-agent-loop.png)
+![可控 Agent 执行闭环：计划、白名单工具、人工确认、观察重规划和状态持久化](../../../../../_assets/5108f73153cb8d8f3bb9cbb9.webp)
 
 这里的重点不是让它完全自主执行，而是让它在你能控制的范围内完成任务。
 
@@ -565,7 +565,7 @@ AI 应用上线后，最容易翻车的地方其实是边缘防护和工程治�
 | 数据泄露 | PII 脱敏、权限过滤、审计日志、私有模型 |
 | 集群重复处理 | 分布式锁、租约续期、幂等任务 |
 
-![生产级 Agent 五层治理：可观测性、成本、安全、测试评估、发布运行和故障闭环](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/production-agent-governance.png)
+![生产级 Agent 五层治理：可观测性、成本、安全、测试评估、发布运行和故障闭环](../../../../../_assets/b53ff2d2f0c753f9c15c54f3.webp)
 
 这五层能力都横跨 Agent 的路由、RAG、工具、模型和输出链路。单独给某个节点加一条日志或一个超时还不够，治理信息要能够按同一个请求 ID 串联，才能在出错时完成发现、定位、隔离、恢复和复盘。
 
@@ -678,7 +678,7 @@ AI 应用上线后，最容易翻车的地方其实是边缘防护和工程治�
 
 :::
 
-![30、60、90 天 Agent 学习与交付路线：从能面试、能交付到能上线](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/agent-learn/agent-learning-30-60-90.png)
+![30、60、90 天 Agent 学习与交付路线：从能面试、能交付到能上线](../../../../../_assets/fd45ad1c404e4727ab6cd0d5.webp)
 
 ### 30 天：目标是能面试、能讲清项目
 

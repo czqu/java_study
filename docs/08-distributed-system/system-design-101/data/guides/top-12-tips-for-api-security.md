@@ -11,7 +11,7 @@ tags:
   - Web Security
 ---
 
-![](https://assets.bytebytego.com/diagrams/0027-12-tips-for-api-security.png)
+![](../../../../_assets/bc06e7ac61d1de2042bea189.webp)
 
 *   Use HTTPS
 *   Use OAuth2

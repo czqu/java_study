@@ -192,7 +192,7 @@ The item's glow fades.
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/bridge/etc/bridge.urm.png "Bridge class diagram")
+![alt text](../../../../../_assets/1e709c164259919f9177883f.webp "Bridge class diagram")
 
 ## प्रयोज्यता
 

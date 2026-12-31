@@ -2,7 +2,7 @@
 
 ## 前言
 
-![架构图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/controller_design_2.png)
+![架构图](../../../../../_assets/0cd6f647389f3746d3227684.webp)
 
 该文档主要介绍如何快速构建自动主从切换的 RocketMQ 集群，其架构如上图所示，主要增加支持自动主从切换的Controller组件，其可以独立部署也可以内嵌在NameServer中。
 
@@ -64,7 +64,7 @@ $ sh bin/mqadmin getSyncStateSet -a localhost:9878 -b broker-a
 
 如果顺利的话，可以看到以下内容：
 
-![image-20220605205259913](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/quick-start/syncstateset.png)
+![image-20220605205259913](../../../../../_assets/cf12f8f6291f81f354bc4623.png)
 
 ### 查看 BrokerEpoch
 
@@ -78,7 +78,7 @@ $ sh bin/mqadmin getBrokerEpoch -n localhost:9876 -b broker-a
 
 如果顺利的话，可以看到以下内容：
 
-![image-20220605205247476](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/quick-start/epoch.png)
+![image-20220605205247476](../../../../../_assets/67180f776a751fdefe0dffa9.png)
 
 ## 切换
 
@@ -101,7 +101,7 @@ $ sh bin/mqadmin getSyncStateSet -a localhost:9878 -b broker-a
 
 可以发现 Master 已经发生了切换。
 
-![image-20220605211244128](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/quick-start/changemaster.png)
+![image-20220605211244128](../../../../../_assets/fc24efe50e95e74d90b148b2.png)
 
 
 

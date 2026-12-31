@@ -22,7 +22,7 @@ import VipInline from '@site/src/components/VipInline';
 
 这里根据 MQ的发送组件，在发送失败的扩展里进行了详细的处理
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp-plus/%E9%AB%98%E5%B9%B6%E5%8F%91%E4%B8%8B%E7%9A%84%E7%BC%93%E5%AD%98%E4%BD%93%E7%B3%BB%E8%AE%BE%E8%AE%A1%E4%B8%8E%E9%A3%8E%E9%99%A9/%E6%AD%BB%E4%BF%A1%E9%98%9F%E5%88%97%E6%B5%81%E7%A8%8B.png" alt="表关系" width="70%" />
+<img src="../../../../../_assets/1a9a1b30f9cb9c595e5806e5.webp" alt="表关系" width="70%" />
 
 ### 1.1 代码实现
 

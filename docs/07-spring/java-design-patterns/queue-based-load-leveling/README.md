@@ -42,7 +42,7 @@ Wikipedia says
 
 Flowchart
 
-![Queue-Based Load Leveling flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/queue-based-load-leveling/etc/queue-based-load-leveling-flowchart.png)
+![Queue-Based Load Leveling flowchart](../../../_assets/be88f4f7fef6b2516cae87d5.webp)
 
 ## Programmatic Example of Queue-Based Load Leveling Pattern in Java
 

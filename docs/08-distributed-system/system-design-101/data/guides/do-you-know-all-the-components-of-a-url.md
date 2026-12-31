@@ -11,7 +11,7 @@ tags:
   - web-development
 ---
 
-![](https://assets.bytebytego.com/diagrams/0116-structure-of-url.png)
+![](../../../../_assets/ba9b4a88efca327ece8fc56f.webp)
 
 Uniform Resource Locator (URL) is a term familiar to most people, as it is used to locate resources on the internet. When you type a URL into a web browser's address bar, you are accessing a "resource", not just a webpage.
 

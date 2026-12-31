@@ -33,7 +33,7 @@
 - 迁移期间新写入的键只放入 ht_table[1]，查找和删除时两张表都可能要查；
 - 全部迁移完成后，ht_table[1] 变为 ht_table[0]，rehashidx 恢复为 -1。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-rehash.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/b34860905d875c6b89ab452d.webp" width="760px"/> </div><br>
 
 以上依据 Redis 7.4 的 dict.c。Redis 7.0 之前的两张表是 dict 中的 dictht ht[2]，渐进式 rehash 的过程相同。
 
@@ -47,7 +47,7 @@
 
 Redis 基于 [Reactor 模式](Socket.md#应用场景)开发了自己的网络事件处理器，使用 [I/O 多路复用](Socket.md#二io-复用)程序来同时监听多个套接字，并将到达的事件传送给文件事件分派器，分派器会根据套接字产生的事件类型调用相应的事件处理器。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-file-event.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/00c96041288d14cb14de4c41.webp" width="760px"/> </div><br>
 
 ### 时间事件
 
@@ -100,7 +100,7 @@ def main():
 
 从事件处理的角度来看，服务器运行流程如下：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-event-loop.png" width="600px"/> </div><br>
+<div align="center"> <img src="../../../_assets/c5af673836c56a4f6192f0a2.webp" width="600px"/> </div><br>
 
 ## 附录：实测
 

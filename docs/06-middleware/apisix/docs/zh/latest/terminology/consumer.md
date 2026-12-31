@@ -33,7 +33,7 @@ description: 本文介绍了 Apache APISIX Consumer 对象的作用以及如何�
 
 Route 可以根据请求域名、客户端 IP 地址等属性匹配请求，但这些属性不一定能识别发起请求的应用或用户。
 
-![Consumer](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/consumer-who.png)
+![Consumer](../../../../../../_assets/abf3e0034f3457b8f52d8447.webp)
 
 Consumer 可以配置插件，也可以引用 Consumer Group 以共享插件配置。当多个局部对象配置了同一插件时，APISIX 会按照[插件合并优先顺序](./plugin.md#插件合并优先顺序)合并这些配置。
 

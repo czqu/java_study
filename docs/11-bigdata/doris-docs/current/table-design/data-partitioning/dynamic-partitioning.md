@@ -33,7 +33,7 @@
 
 依据以上规则，随着时间推移，总会保留 4 个分区：过去一天分区、当天分区与未来两天分区。
 
-![dynamic-partition](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/getting-started/dynamic-partition.png)
+![dynamic-partition](../../../../../_assets/58401b2e8cfc4b5e57a3bbdc.webp)
 
 ## 使用限制
 

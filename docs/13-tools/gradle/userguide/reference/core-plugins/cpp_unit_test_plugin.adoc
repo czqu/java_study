@@ -49,7 +49,7 @@ include::sample[dir="snippets/reference/platforms/native/cppUnitTest/groovy",fil
 The following diagram shows the relationships between tasks added by this plugin.
 
 .{cpp} Unit Test Plugin default task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-unit-test-task-graph.png[]
+image::../../../../../_assets/f556c6dbd0ccb30203237a31.png[]
 
 [[sec:cpp_unit_test_task_variants]]
 === Variant-dependent Tasks
@@ -59,7 +59,7 @@ Read the <<building_cpp_projects.adoc#sec:introducing_build_variants-cpp,introdu
 The following diagrams show the relationship between variant-dependent tasks.
 
 .{cpp} Unit Test Plugin variant-dependent task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-unit-test-variant-task-graph.png[]
+image::../../../../../_assets/c38c42715eaa048b1777d0a8.png[]
 
 `compileTest__Variant__Cpp` (e.g. `compileTestCpp`)  - link:{groovyDslPath}/org.gradle.language.cpp.tasks.CppCompile.html[CppCompile]::
 Depends on: All tasks that contribute source files to the compilation
@@ -121,7 +121,7 @@ Read the <<building_cpp_projects.adoc#sec:introducing_build_variants-cpp,introdu
 The following graph describes the configurations added by the {cpp} Unit Test Plugin:
 
 .{cpp} Unit Test Plugin configurations
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-unit-test-configurations.png[]
+image::../../../../../_assets/7c95aae0fd0920cfd1321201.png[]
 
 * The configurations in white are the ones a user should use to declare dependencies
 * The configurations in blue, also known as resolvable denoted by \(R), are internal to the component, for its own use

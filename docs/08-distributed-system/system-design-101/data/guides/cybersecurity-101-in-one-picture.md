@@ -11,7 +11,7 @@ tags:
   - "Fundamentals"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0156-cybersecurity-101-in-one-picture.png)
+![](../../../../_assets/9cf8198627e23179225d4abc.webp)
 
 ## Introduction to Cybersecurity
 

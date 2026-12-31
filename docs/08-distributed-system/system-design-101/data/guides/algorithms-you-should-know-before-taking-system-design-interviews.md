@@ -11,7 +11,7 @@ tags:
   - Algorithms
 ---
 
-![](https://assets.bytebytego.com/diagrams/0068-algorithms-geo-hash-linkedin.jpg)
+![](../../../../_assets/06a50eddfed4615e1bfd8c65.webp)
 
 What are some of the algorithms you should know before taking system design interviews?
 

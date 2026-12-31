@@ -56,7 +56,7 @@ V3 从三个维度对存储格式进行重构：
 
 V3 把列元数据从 Footer 中拆出，放到文件中独立的区域，Footer 只保留指向各列元数据的轻量指针。
 
-![宽表存储格式 — Segment 文件布局对比](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/storage-format-v3-layout.png)
+![宽表存储格式 — Segment 文件布局对比](../../../../_assets/2c6bb21bc767809cbb60a4a7.webp)
 
 打开 Segment 时，系统只读一个精简的 Footer；真正用到哪些列，再去拉取对应列的元数据。**这是宽表场景下性能提升的主要来源**，在对象存储上尤为明显。
 
@@ -72,7 +72,7 @@ V3 将 `INT`、`BIGINT` 等数值类型的默认编码从 BitShuffle 切换为 `
 
 测试条件：一张 7,000 列的宽表，共 10,000 个 Segment。
 
-![宽表存储格式 — 元数据打开效率](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/storage-format-v3-benchmark.png)
+![宽表存储格式 — 元数据打开效率](../../../../_assets/c8d5f8061d8e870e927277e0.webp)
 
 | 指标             |  旧格式 |  V3 格式 | 提升幅度       |
 | ---------------- | -----: | ------: | -------------- |

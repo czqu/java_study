@@ -46,7 +46,7 @@ Multiple policies can be applied directly to multiple upstreams. Policies can be
 Address federation is similar to full multicast over the connected brokers. Every message sent to address on `Broker-A` will be delivered to every queue on that broker, but also will be delivered to `Broker-B` and all their attached queues.
 
 .Address Federation
-image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federation-address.png[Address Federation]
+image:../../../../_assets/e71274cbaa157e412f75d2d4.webp[Address Federation]
 
 For further details please see xref:federation-address.adoc#address-federation[Address Federation].
 
@@ -57,7 +57,7 @@ They can be used for load balancing.
 If brokers are in the same Availability Zone you would look to cluster them. The advantage of queue federation is that it does not require clustering, so it is suitable for over WAN, cross-region or on/off-premises usage.
 
 .Queue Federation
-image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federated-queue-symmetric.png[Queue Federation]
+image:../../../../_assets/219ba84bee04a49779c25155.webp[Queue Federation]
 
 For further details please see xref:federation-queue.adoc#queue-federation[Queue Federation].
 
@@ -70,7 +70,7 @@ It is also possible to provide a WAN mesh of brokers, which can
  * link distant producers and consumers
 
 .Example of possible full federation mesh
-image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federated-world-wide-mesh.png[WAN Full Mesh]
+image:../../../../_assets/50e0c6c3a623cfb46c02e870.webp[WAN Full Mesh]
 
 
 == Configuring Federation

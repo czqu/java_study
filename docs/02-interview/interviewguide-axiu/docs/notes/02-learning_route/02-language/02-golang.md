@@ -44,7 +44,7 @@ comment: false
 
 这是阿秀原创的学习路线以及项目推荐系列文章，如下图：
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202208220047450-20250321160729741.png)
+![](../../../../../../_assets/9dc45cb3e34940ad182fb7f9.webp)
 
 如有盗版，必回拿起法律武器捍卫自己的正当权利，《学习路线&项目推荐》的全部内容我将它放在了阿秀的学习圈中，欢迎了解[阿秀的学习圈](/notes/05-xiustar/01-xiustar_reading_guide/01-introduce.html#阿秀组建了一个校招学习圈子)。
 
@@ -52,14 +52,14 @@ comment: false
 
 
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162058437.png" alt="Golang求职版学习路线" style="zoom:50%;" />
+<img src="../../../../../../_assets/2e6d0385fc7a54c3ffd855d9.webp" alt="Golang求职版学习路线" style="zoom:50%;" />
 
 
 ### 1、导读
 
 这篇学习路线写完其实很久了，不过前段时间又请组内的Go后端资深研发工程师吃了一顿烤羊腿。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205052313472.png" style="zoom:50%;" /></div>
+<div align="center"><img src="../../../../../../_assets/7d9f814473a0b85f26ecd3c5.webp" style="zoom:50%;" /></div>
 
 
 
@@ -67,7 +67,7 @@ comment: false
 
   
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162056636.png" alt="听，是我的钱包在哭泣。。。" style="zoom:33%;" /></div>
+<div align="center"><img src="../../../../../../_assets/27f2cb1f02113e1b513218b7.webp" alt="听，是我的钱包在哭泣。。。" style="zoom:33%;" /></div>
 
 
 
@@ -88,7 +88,7 @@ comment: false
 
 与以前给大家安排的C++学习路线类似，Golang学习路线也一共有四个阶段:
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162058065.png" alt="Golang求职版学习路线" style="zoom:50%;" />
+<img src="../../../../../../_assets/2e6d0385fc7a54c3ffd855d9.webp" alt="Golang求职版学习路线" style="zoom:50%;" />
 
 
 第一阶段为计算机基础学习，第二阶段是基础语法，第三阶段是进阶编程，第四阶段是比较热门的微服务相关。
@@ -121,17 +121,17 @@ comment: false
 
 推荐入门书籍《Go程序设计语言》或者《Go 语言学习笔记》，如果你是语言小白，没学过其余语言，那就去看《Go程序设计语言》；如果你有其余语言基础，比如Java或者C++，那就去看《Go 语言学习笔记》即可。
 
-![小白可以看这本](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057920.png)
+![小白可以看这本](../../../../../../_assets/0738bbcdea1f3be8bf8a1fa7.webp)
 
 
 
-![有基础就可以看这本](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057423.png)
+![有基础就可以看这本](../../../../../../_assets/7f2b14ca2e3b73e51d5fc24d.webp)
 
 你需要做的就是跟着书籍多敲敲代码，多动手才能学会。
 
 或者也可以直接跟我一样看视频入门也是ok的，我看的是某马的20小时入门视频，我觉得这门课程挺不错的，一共分为上中下三个部分。
 
-![黑马Golang培训班](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057355.png)
+![黑马Golang培训班](../../../../../../_assets/680811f93a950aedc446c75d.webp)
 
 言简意赅，不多BB，上来就带你实操，手底下见真章。
 
@@ -151,7 +151,7 @@ comment: false
 
 直接跟着gitbook链接去练就ok了。比如下面这样：
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057325.png)
+![](../../../../../../_assets/eb55102f0b729c8552c5b54c.webp)
 
 ### 2、练手项目
 
@@ -161,7 +161,7 @@ comment: false
 
 生成一个github上的star趋势图，如下
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057210.png)
+![](../../../../../../_assets/131f51e49835ded2ff0d2f9f.webp)
 
 在这个项目中，你能学到最基本的网络请求，解析等等，代码量也不多，对新手比较友好。
 
@@ -198,11 +198,11 @@ comment: false
 
 这里我推荐的《Go语言高级编程》这本书以及《Go Web 编程》。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057522.png)
+![](../../../../../../_assets/4fbcd31f32caecdc7a631be2.webp)
 
 
 
-![Go Web 编程](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057223.png)
+![Go Web 编程](../../../../../../_assets/6f95ec173b7dc9baa708e595.webp)
 
 其中前者是一些高级用法，其中会涉及一些CGO编程以及Go汇编的知识，还有一些是RPC相关，比较杂。
 
@@ -307,7 +307,7 @@ Gin框架不需要你去仔细学，但是需要你会用，这里推荐一下�
 
 推荐一本书《微服务架构设计模式》，这本书我在学校的时候就买了，不过没看完，只看了一半就已经觉得非常不错了。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/02-golang.assets/202205162057930.png)
+![](../../../../../../_assets/bf97281de311b3be8c41d73a.webp)
 
 这本书粗看是一个设计模式的目录，细看之后就会发现在设计模式中也可以帮助你设计、实现、测试和部署基于微服务的应用程序。
 

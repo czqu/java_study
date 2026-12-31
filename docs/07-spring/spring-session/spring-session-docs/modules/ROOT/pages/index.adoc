@@ -26,14 +26,14 @@ However, sessions can be problematic in a distributed environment, as they are t
 To better understand the problem that Spring Session solves, let's first visualize the following diagram:
 
 .In-Memory Sessions
-image::https://raw.githubusercontent.com/spring-projects/spring-session/a39fb1a9229b13b6786c52bc8a54418f068ab297/spring-session-docs/modules/ROOT/assets/images/inmemory-sessions.png[In-Memory Sessions]
+image::../../../../../../_assets/882d4a9bffa2ad760569a2cb.webp[In-Memory Sessions]
 
 In the diagram above, each Spring application is storing its sessions in a place where only themselves can access them, usually in the server's memory, but this can be a problem in a distributed environment.
 Imagine a situation where Spring App #2 receives a request with Session #3, the application will not be able to read the session data because it is stored in Spring App #1's memory.
 To solve this problem we need to implement some kind of Shared Session Storage as we can see in the diagram below:
 
 .Shared Session Storage
-image::https://raw.githubusercontent.com/spring-projects/spring-session/a39fb1a9229b13b6786c52bc8a54418f068ab297/spring-session-docs/modules/ROOT/assets/images/shared-session-storage.png[Shared Session Storage]
+image::../../../../../../_assets/093e46fb259e5322492d17f2.webp[Shared Session Storage]
 
 With the above setup, the sessions become available for every application that has access to the session storage.
 

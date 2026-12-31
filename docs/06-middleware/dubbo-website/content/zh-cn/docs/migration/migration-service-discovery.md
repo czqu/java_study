@@ -37,7 +37,7 @@ weight: 2
 
 同时新的地址发现模型（注册应用级别的地址）也将会自动注册。
 
-![//imgs/v3/migration/provider-registration.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/provider-registration.png)
+![//imgs/v3/migration/provider-registration.png](../../../../../../_assets/6ec682d6f915281a32723213.webp)
 
 通过 -D 参数，可以指定 provider 启动时的注册行为
 
@@ -88,7 +88,7 @@ dubbo.application.service-discovery.migration=APPLICATION_FIRST
 
 
 
-![//imgs/v3/migration/consumer-subscription.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/consumer-subscription.png)
+![//imgs/v3/migration/consumer-subscription.png](../../../../../../_assets/dbc4eeaa81352fad09c19f10.webp)
 
 
 接下来，我们就具体看一下，如何通过双订阅模式（APPLICATION_FIRST）让升级到 3.x 的消费端迁移到应用级别的地址。在具体展开之前，先明确一条消费端的选址行为：**对于双订阅的场景，消费端虽然可同时持有 2.x 地址与 3.x 地址，但选址过程中两份地址是完全隔离的：要么用 2.x 地址，要么用 3.x 地址，不存在两份地址混合调用的情况，这个决策过程是在收到第一次地址通知后就完成了的。**
@@ -99,7 +99,7 @@ dubbo.application.service-discovery.migration=APPLICATION_FIRST
 
 首先，提前在全局配置中心 Nacos 配置一条配置项（所有消费端都将默认执行这个选址策略）：
 
-![//imgs/v3/migration/nacos-migration-item.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/nacos-migration-item.png)
+![//imgs/v3/migration/nacos-migration-item.png](../../../../../../_assets/9f3458d95a1b7f934a9d1232.webp)
 
 
 
@@ -112,7 +112,7 @@ dubbo.application.service-discovery.migration=APPLICATION_FIRST
 * 先进行地址列表（ClusterInvoker）筛选（接口级地址 or 应用级地址）
 * 再进行实际的 provider 地址（Invoker）筛选。
 
-![//imgs/v3/migration/migration-cluster-item.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/migration-cluster-invoker.png)
+![//imgs/v3/migration/migration-cluster-item.png](../../../../../../_assets/4bdf0e2300853ef9d1338b79.webp)
 
 ClusterInvoker 筛选的依据，可以通过 MigrationAddressComparator SPI 自行定义，目前官方提供了一个简单的地址数量比对策略，即当 `应用级地址数量 == 接口级地址数量` 满足时则进行迁移。
 

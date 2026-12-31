@@ -47,7 +47,7 @@ SHOW max_connections;
 
 在 Google Cloud 控制台打开 **Cloud SQL > 实例**，选择主实例并点击**修改**。在**标志**中添加或修改 `cloudsql.logical_decoding`，将值设为 **On**，点击 **Done** 并保存。此操作会重启主实例，也可能重启只读副本，请安排维护窗口。重连后再次执行查询，确认 `wal_level = logical`。
 
-![Cloud SQL 逻辑解码标志与 PostgreSQL WAL 级别的对应关系](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/cloud-sql-postgresql.svg)
+![Cloud SQL 逻辑解码标志与 PostgreSQL WAL 级别的对应关系](../../../../../../../../_assets/4034fac402d72a30a0d86833.svg)
 
 Doris 自动使用 PostgreSQL 内置的 `pgoutput`，无需手动配置该插件，也无需安装 `pglogical` 扩展。参见 [Cloud SQL 逻辑复制配置](https://docs.cloud.google.com/sql/docs/postgres/replication/configure-logical-replication)。
 

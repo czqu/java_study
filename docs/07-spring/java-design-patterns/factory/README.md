@@ -28,7 +28,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Factory sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/factory/etc/factory-sequence-diagram.png)
+![Factory sequence diagram](../../../_assets/fb1d17b2674055884e1c1b7e.webp)
 
 ## Programmatic Example of Factory Pattern in Java
 

@@ -76,7 +76,7 @@ Git 的 pre-commit [钩子](https://git-scm.com/book/en/v2/Customizing-Git-Git-H
 
 代码仓库通常在 README 中包含[状态徽章](https://docs.github.com/en/actions/how-tos/monitor-workflows/add-a-status-badge)，展示 CI 状态及代码覆盖率等信息。下面就是 Missing Semester 当前的构建状态。
 
-[![Build Status](https://github.com/missing-semester/missing-semester/actions/workflows/build.yml/badge.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/build.yml) [![Links Status](https://github.com/missing-semester/missing-semester/actions/workflows/links.yml/badge.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/links.yml)
+[![Build Status](../../../_assets/3b39c55110f11a97d10cda63.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/build.yml) [![Links Status](../../../_assets/0866273168bc6cdaae4084bf.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/links.yml)
 
 > 我们的[链接检查器](https://github.com/missing-semester/missing-semester/blob/master/.github/workflows/links.yml)使用 [proof-html](https://github.com/anishathalye/proof-html) GitHub Action，它经常失败，通常是因为第三方网站出了问题。即便如此，它仍然帮助我们发现并修复了许多失效链接（有时是因为拼写错误，但更多时候是因为网站在没有加重定向的情况下移动了内容，或者网站直接消失了）。
 

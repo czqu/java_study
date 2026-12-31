@@ -182,7 +182,7 @@ No Message ... waiting
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/priority-queue/etc/priority-queue.urm.png "Priority Queue pattern class diagram")
+![alt text](../../../../../_assets/723386c71933474822218dca.webp "Priority Queue pattern class diagram")
 
 ## Aplicabilidad
 

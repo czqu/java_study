@@ -34,7 +34,7 @@ description: Logging-RocketMQ插件
 ## 1.6 技术方案
 
 * 架构图  
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/shenyu-agent-logging-arch.png)
+  ![](../../../../../../../../_assets/208174c04f794cfacd814b53.webp)
 
 * 在 `Apache ShenYu` 网关里面进行 `Logging` 全程异步采集、异步发送
 
@@ -44,7 +44,7 @@ description: Logging-RocketMQ插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -68,7 +68,7 @@ description: Logging-RocketMQ插件
 
 ### 2.4.1 开启插件，并配置rocketmq,配置如下
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-config.png)
+![](../../../../../../../../_assets/58bc4c4295a451e49281d41f.webp)
 
 * 各个配置项说明如下：
 
@@ -90,7 +90,7 @@ description: Logging-RocketMQ插件
 
 另外有时候一个大网关集群对应多个应用程序（业务），不同应用程序（业务）对应不同的主题，相关隔离，这时候可以按选择器配置不同的主题(可选)和采样率(可选)，配置项的含义如上表所示。  
 操作如下图：  
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-option-topic.png)
+![](../../../../../../../../_assets/f21c96393f427cd874544db2.webp)
 
 
 ## 2.5 Logging信息
@@ -127,7 +127,7 @@ description: Logging-RocketMQ插件
 
 开启插件，并配置rocketmq,配置如下：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-config.png)
+![](../../../../../../../../_assets/58bc4c4295a451e49281d41f.webp)
 
 #### 2.6.1.2 选择器配置
 
@@ -135,15 +135,15 @@ description: Logging-RocketMQ插件
 
 另外有时候一个大网关集群对应多个应用程序（业务），不同应用程序（业务）对应不同的主题，相关隔离，这时候可以按选择器配置不同的主题(可选)和采样率(可选)，配置项的含义如上表所示。  
 操作如下图：  
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-option-topic.png)
+![](../../../../../../../../_assets/f21c96393f427cd874544db2.webp)
 
 #### 2.6.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-rocketmq/log-rule-zh.jpg)
+![](../../../../../../../../_assets/a626aef1ccb5fcc5b96e2ad3.webp)
 
 #### 2.6.1.4 请求服务
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-rocketmq/call-service.png)
+![](../../../../../../../../_assets/32995938fecb2c4153be4ebf.webp)
 
 #### 2.6.1.5 消费以及展示Logging
 
@@ -156,12 +156,12 @@ Logging-RocketMQ插件利用RocketMQ进行生产和消费解耦，同时以json�
 下面展示下 `Grafana` 效果：
 [Grafana沙盒体验](https://play.grafana.org)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/grafana-loki-gateway.png)
+![](../../../../../../../../_assets/ad264a7b7513ee1bf2073ac0.webp)
 
 # 3. 如何禁用插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理-> loggingRocketMQ ，设置为关闭。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-rocketmq/logging-rocket-disabled-zh.jpg)
+![](../../../../../../../../_assets/5bfa2292dc573215cfd4c571.webp)
 
 

@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Gateway sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/gateway/etc/gateway-sequence-diagram.png)
+![Gateway sequence diagram](../../../_assets/905e0379eeb7ec7658253b18.webp)
 
 ## Programmatic Example of Gateway Pattern in Java
 

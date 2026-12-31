@@ -141,15 +141,15 @@ Insert Into 可以直接在 `SELECT` 语句中完成数据转换，使用 `WHERE
 
 #### 导入 CSV 格式数据
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/load-data-convert-csv-en.png)
+![](../../../../../_assets/af8f2ba4a0febc354945f8a9.webp)
 
 #### 指定 jsonpaths 导入 JSON 格式数据
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/load-data-convert-json1-en.png)
+![](../../../../../_assets/382d5ebfa8aecbba802be241.webp)
 
 #### 不指定 jsonpaths 导入 JSON 格式数据
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/load-data-convert-json2-en.png)
+![](../../../../../_assets/fafe71f179698dbce02fcd05.webp)
 
 ### 场景一：指定 jsonpaths 导入 JSON 数据
 

@@ -1,6 +1,6 @@
 # 栈与队列
 
-![栈与队列](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_stack_and_queue.jpg)
+![栈与队列](../../../../_assets/5d7657183130f956ca8123d7.webp)
 
 !!! abstract
 

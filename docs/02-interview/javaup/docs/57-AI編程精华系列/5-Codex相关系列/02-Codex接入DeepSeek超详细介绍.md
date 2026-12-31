@@ -40,7 +40,7 @@ irm https://cdn.deepseek.com/api-docs/codex-deepseek-setup-en.ps1 | iex
 
 运行后按菜单选模型，脚本里包含 `deepseek-v4-flash` 和 `deepseek-v4-pro` 两个模型。第一次跑会提示输入 API Key（以 `sk-` 开头，去 [DeepSeek Platform](https://platform.deepseek.com/api_keys) 的 API Keys 页面拿）。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/deepseek-apikey%E6%88%AA%E5%9B%BE.png" alt="deepseek-apikey截图" width="100%" />
+<img src="../../../../../_assets/40240aa2b6adebaa7a3060b1.webp" alt="deepseek-apikey截图" width="100%" />
 
 脚本背后做了四件事，我列出来，方便小伙伴知道它动了哪些文件：
 
@@ -284,13 +284,13 @@ Windows 去 Releases 页面下载 `CC-Switch-v{版本号}-Windows.msi`；macOS �
 4. 填你的 DeepSeek API Key
 5. 点「添加」
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/cc-switch%E9%85%8D%E7%BD%AE-1.png" alt="cc-switch配置" width="100%" />
+<img src="../../../../../_assets/63695c987db212643f323bcc.webp" alt="cc-switch配置" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/cc-switch%E9%85%8D%E7%BD%AE-2.png" alt="cc-switch配置" width="100%" />
+<img src="../../../../../_assets/4e04dd5039e0b59d14287ddb.webp" alt="cc-switch配置" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/cc-switch%E9%85%8D%E7%BD%AE-3.png" alt="cc-switch配置" width="100%" />
+<img src="../../../../../_assets/cd6da6292e226506d18b8f29.webp" alt="cc-switch配置" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/cc-switch%E9%85%8D%E7%BD%AE-4.png" alt="cc-switch配置" width="100%" />
+<img src="../../../../../_assets/9268d52ffbe617fb87f0adcd.webp" alt="cc-switch配置" width="100%" />
 
 首次启动 CC Switch 时，它会把现有 CLI 配置导入成默认供应商，接管之前不会弄丢你原来的配置。
 
@@ -317,7 +317,7 @@ DeepSeek 支持的是 Responses API 里的常用能力，跟 OpenAI 的完整实
 
 在供应商卡片上点「启用」，CC Switch 会把对应的认证信息和配置切换到 `~/.codex/auth.json`、`~/.codex/config.toml`。已经打开的 Codex 进程不会马上读取新配置，所以切完以后退出 Codex，再启动一次。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/cc-switch%E9%85%8D%E7%BD%AE-5.png" alt="cc-switch配置" width="100%" />
+<img src="../../../../../_assets/2d2498331fead9a84326ae6a.webp" alt="cc-switch配置" width="100%" />
 
 :::warning 切完记得重启 Codex
 
@@ -350,9 +350,9 @@ wire_api = "responses"
 - **Codex CLI**：进项目目录执行 `codex`，启动信息里显示 `model: deepseek-v4-flash`（或你选的模型）就对了
 - **VS Code 的 Codex 插件**：跟 Codex CLI 共用一份配置，装好插件直接用
 
-![Codex-Deepseek-桌面端](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/Codex-Deepseek-%E6%A1%8C%E9%9D%A2%E7%AB%AF.png)
+![Codex-Deepseek-桌面端](../../../../../_assets/1d4e3566de98b8cebd3705bb.webp)
 
-![Codex-Deepseek-Cli](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/deepseek/Codex-Deepseek-Cli.png)
+![Codex-Deepseek-Cli](../../../../../_assets/b3ceab3550d8361361656c65.webp)
 
 ## 切换后历史会话不见了？不要慌
 

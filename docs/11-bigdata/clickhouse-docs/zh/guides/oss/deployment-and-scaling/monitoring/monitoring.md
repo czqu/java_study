@@ -22,7 +22,7 @@ doc_type: 'reference'
 
 <div className="ch-image-md">
   <Frame>
-    ![原生高级可观测性仪表板](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/manage/monitoring/native_advanced_dashboard.webp)
+    ![原生高级可观测性仪表板](../../../../../../../_assets/52adad0cc80853a0461d1e61.webp)
   </Frame>
 </div>
 

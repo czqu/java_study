@@ -17,5 +17,5 @@ complex `Step` might have complicated business rules that are applied as part of
 processing, as the following image shows:
 
 .Step
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/step.png[Step, scaledwidth="60%"]
+image::../../../../../../_assets/f75797de839cc9c1f2fe3d93.webp[Step, scaledwidth="60%"]
 

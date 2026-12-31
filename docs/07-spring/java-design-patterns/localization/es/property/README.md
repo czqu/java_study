@@ -131,7 +131,7 @@ Character{name='null', type=WARRIOR, properties={ARMOR=15, AGILITY=5, ATTACK_POW
 
 ## Diagrama de Clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/property/etc/property.png "Property")
+![alt text](../../../../../_assets/b77110ac158d1da09908862f.png "Property")
 
 ## Aplicabilidad
 

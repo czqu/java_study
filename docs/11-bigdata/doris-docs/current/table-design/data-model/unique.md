@@ -42,7 +42,7 @@ DISTRIBUTED BY HASH(user_id) BUCKETS 10;
 
 无论使用哪种导入方式，Doris 都会按 Key 进行 upsert：Key 已存在的记录会被更新，Key 不存在的记录会被插入。Key 列同时用于排序和去重。下面的示例使用 `INSERT`，Stream Load、Broker Load、Routine Load 等方式的行为相同。
 
-![unique-key-model-insert](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/table-desigin/unique-key-model-insert.png)
+![unique-key-model-insert](../../../../../_assets/12670d094d0eb49850036aa4.webp)
 
 下面的示例中，原表有 4 行。以已存在的 Key 重新写入 2 行后，它们被就地更新：
 

@@ -160,11 +160,11 @@ UI 界面支持在运行时修改日志级别，无需重启 FE 节点。操作�
 1. 在浏览器打开 FE 节点的 HTTP 端口（默认为 8030），并登录 UI 界面。
 2. 点击上方导航栏的 `Log` 标签。
 
-    ![通过 FE UI 界面](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/log_manage/fe_web_log1.png)
+    ![通过 FE UI 界面](../../../../../_assets/e80a51b6793bf685415a48da.webp)
 
 3. 在 Add 输入框中输入包名或具体的类名，即可打开对应的 DEBUG 日志。例如输入 `org.apache.doris.catalog.Catalog`，可以打开 Catalog 类的 DEBUG 日志：
 
-    ![通过 FE UI 界面](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/log_manage/fe_web_log2.png)
+    ![通过 FE UI 界面](../../../../../_assets/8a470ebdaed69f781387f8e7.webp)
 
 4. 在 Delete 输入框中输入包名或具体的类名，可以关闭对应的 DEBUG 日志。
 

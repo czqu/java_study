@@ -184,7 +184,7 @@ Prometheus integrates with remote storage systems in four ways:
 - Prometheus can read (back) sample data from a remote URL in a [Remote Read format](https://github.com/prometheus/prometheus/blob/main/prompb/remote.proto#L31).
 - Prometheus can return sample data requested by clients in a [Remote Read format](https://github.com/prometheus/prometheus/blob/main/prompb/remote.proto#L31).
 
-![Remote read and write architecture](https://raw.githubusercontent.com/prometheus/prometheus/cd2d6af3ef6ac7f206541a03581df807ad6aff1f/docs/images/remote_integrations.png)
+![Remote read and write architecture](../../../../_assets/8e982e0cd0cc8be8624a6eee.png)
 
 The remote read and write protocols both use a snappy-compressed protocol buffer encoding over
 HTTP. The Remote Write 2.0 receiver also accepts `gzip` and `zstd` `Content-Encoding` values.

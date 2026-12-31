@@ -346,7 +346,7 @@ select ST_DISTANCE_SPHERE(116.4074, 39.9042, 121.4737, 31.2304);
 ```
 
 
-![alt text](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/BeijingToShanghai.png)
+![alt text](../../../../../../../_assets/f076f86a292e2dd645a40d38.webp)
 
 计算北京到纽约的距离，北京经度和纬度是（116.4074, 39.9042），纽约的经度和纬度是(-74.0060, 40.7128),通过下面的sql计算两地的距离
 
@@ -360,7 +360,7 @@ select ST_DISTANCE_SPHERE(116.4074, 39.9042, -74.0060, 40.7128);
 ```
 
 
-![alt text](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/BeijingToNewyork.png)
+![alt text](../../../../../../../_assets/fe21fd6e7dd66ca82f0f5d83.webp)
 
 
 ### 计算地球球面上的一定区域面积
@@ -390,4 +390,4 @@ SELECT ST_AREA_SQUARE_KM(
 +-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 ```
 
-![alt text](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Newyork.png)
+![alt text](../../../../../../../_assets/9be2546041ee7617c8449b56.webp)

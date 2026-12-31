@@ -65,7 +65,7 @@ helm install canal-admin -f ./admin-values.yaml ./canal-admin
 
 ### 配置集群信息
 
-![cluster](https://raw.githubusercontent.com/alibaba/canal/89ce385dd94a8d48bf5916ed914b8be67da2e172/charts/images/cluster.png)
+![cluster](../../../_assets/f8eb1d6b77ee29855a700ba9.webp)
 
 等待pod启动后，使用默认账户`admin`密码`123456`登录
 
@@ -138,7 +138,7 @@ helm install canal-server -f ./server-values.yaml ./canal-server
 
 全量参数见：[canal-server/values.yaml](./canal-server/values.yaml)，测试用例见：[tests/server-values.yaml](./tests/server-values.yaml)
 
-![server](https://raw.githubusercontent.com/alibaba/canal/89ce385dd94a8d48bf5916ed914b8be67da2e172/charts/images/server.png)
+![server](../../../_assets/41c46bbfce75839f855e6ce1.webp)
 
 至此，canal-server已自动创建，并自动注册。
 

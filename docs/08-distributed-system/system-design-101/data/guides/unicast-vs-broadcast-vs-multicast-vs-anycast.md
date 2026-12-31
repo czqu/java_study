@@ -11,7 +11,7 @@ tags:
   - Protocols
 ---
 
-![Unicast vs Broadcast vs Multicast vs Anycast](https://assets.bytebytego.com/diagrams/0125-unicast-vs-broadcast-vs-multicast-vs-anycast.png)
+![Unicast vs Broadcast vs Multicast vs Anycast](../../../../_assets/41f875d770e090d05bca89f8.webp)
 
 These are 4 network communication methods you must know.
 

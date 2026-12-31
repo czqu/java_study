@@ -18,28 +18,28 @@ Dubbo 提供动态调整服务超时时间的能力，在无需重启应用的�
 
 商城项目通过 `org.apache.dubbo.samples.UserService` 提供用户信息管理服务，访问 `http://localhost:8080/` 打开商城并输入任意账号密码，点击 `Login` 即可以正常登录到系统。
 
-![timeout1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout1.png)
+![timeout1.png](../../../../../../../../../_assets/82568a744c789e8b9cc3b0a7.webp)
 
 有些场景下，User 服务的运行速度会变慢，比如存储用户数据的数据库负载过高导致查询变慢，这时就会出现 `UserService` 访问超时的情况，导致登录失败。
 
-![timeout2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout2.png)
+![timeout2.png](../../../../../../../../../_assets/7c2f2e0372eb77fc5ca87dcd.webp)
 
 在示例系统中，可通过下图 `Timeout Login` 模拟突发的 `UserService` 访问超时异常
 
-![timeout4.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout4.png)
+![timeout4.png](../../../../../../../../../_assets/8fa1161b62a261d056f372c0.webp)
 
 ### 通过规则动态调整超时时间
 
 为了解决突发的登录超时问题，我们只需要适当增加 `UserService` 服务调用的等待时间即可。
 
-![timeout3.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout3.png)
+![timeout3.png](../../../../../../../../../_assets/264d8ec315b6079f0622d99a.webp)
 
 #### 操作步骤
 1. 打开 Dubbo Admin 控制台；
 2. 在左侧导航栏选择【资源详情】>【服务】，进入 `org.apache.dubbo.samples.UserService` 的【场景配置】>【超时时间】；
 3. 将超时时间调整为 `2000` 并保存（详见 [服务 - 超时时间](/zh-cn/overview/mannual/admin/tutorial/service/#超时时间)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 超时时间设置截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-timeout.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 超时时间设置截图" src="../../../../../../../../../_assets/8852ad0031f91cf8328ad953.webp"/>
 
 保存后，再次点击 `Timeout Login`，此时在经过短暂的等待后系统可以正常登录。
 

@@ -35,7 +35,7 @@ Wikipedia Says
 
 Flowchart
 
-![Template View Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/templateview/etc/template-view-flowchart.png)
+![Template View Pattern Flowchart](../../../_assets/24bae2f51f76645a6e755f3a.webp)
 
 ## Programmatic Example of Template View Pattern in Java
 

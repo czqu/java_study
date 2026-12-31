@@ -28,7 +28,7 @@ Elasticsearch 的 `standard` 标准分析器（ `string` 字段默认使用）�
 
 [[img-bm25-saturation]]
 .TF/IDF 与 BM25 的词频饱和度
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1706.png[TF/IDF 与 BM25 的词频饱和度]
+image::../../../_assets/a9de426320f7b1ffbcb080db.webp[TF/IDF 与 BM25 的词频饱和度]
 
 [[bm25-normalization]]
 ===== 字段长度归一化（Field-length normalization）

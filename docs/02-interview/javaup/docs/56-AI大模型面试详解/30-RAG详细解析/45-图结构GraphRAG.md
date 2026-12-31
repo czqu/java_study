@@ -151,7 +151,7 @@ docker run -d \
 
 启动后访问 `http://localhost:7474` 可以打开Neo4j的Web管理界面，直接在里面写Cypher查询。
 
-![Docker部署Neo4j：Neo4j界面](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/Neo4j%E7%95%8C%E9%9D%A2.png)
+![Docker部署Neo4j：Neo4j界面](../../../../../_assets/c3bedbd556fa75242dcec54f.webp)
 
 ## Spring Boot集成Neo4j实战
 

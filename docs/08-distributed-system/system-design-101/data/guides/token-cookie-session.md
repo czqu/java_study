@@ -11,7 +11,7 @@ tags:
   - "Authorization"
 ---
 
-![Token, Cookie, Session](https://assets.bytebytego.com/diagrams/0331-session-cookie-jwt.jpg)
+![Token, Cookie, Session](../../../../_assets/bfdb43ee45f15aa829dc5306.webp)
 
 Session, cookie, JWT, token, SSO, and OAuth 2.0 - what are they?!
 

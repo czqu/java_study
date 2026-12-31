@@ -2,7 +2,7 @@
 
 
 
-![](https://labuladong.online/algo/images/souyisou1.png)
+![](../../../_assets/d910a2369d0b43aa8b79cfe4.webp)
 
 **通知：为满足广大读者的需求，网站上架 [速成目录](https://labuladong.online/algo/intro/quick-learning-plan/)，如有需要可以看下，谢谢大家的支持~另外，建议你在我的 [网站](https://labuladong.online/algo/) 学习文章，体验更好。**
 
@@ -83,11 +83,11 @@ int dp(String s1, int i, String s2, int j) {
 
 **接下来，咱不要看 `s1` 和 `s2` 两个字符串，而是要具体到每一个字符，思考每个字符该做什么**。
 
-![](https://labuladong.online/algo/images/LCS/1.jpeg)
+![](../../../_assets/890b89546f650629bacc5eb2.webp)
 
 我们只看 `s1[i]` 和 `s2[j]`，**如果 `s1[i] == s2[j]`，说明这个字符一定在 `lcs` 中**：
 
-![](https://labuladong.online/algo/images/LCS/2.jpeg)
+![](../../../_assets/d45d1b57d21407b7ec27c3ec.webp)
 
 这样，就找到了一个 `lcs` 中的字符，根据 `dp` 函数的定义，我们可以完善一下代码：
 
@@ -108,7 +108,7 @@ int dp(String s1, int i, String s2, int j) {
 
 **`s1[i] != s2[j]` 意味着，`s1[i]` 和 `s2[j]` 中至少有一个字符不在 `lcs` 中**：
 
-![](https://labuladong.online/algo/images/LCS/3.jpeg)
+![](../../../_assets/da3a874687775cf061ddb731.webp)
 
 如上图，总共可能有三种情况，我怎么知道具体是那种情况呢？
 
@@ -413,4 +413,4 @@ base case 有一定区别，计算 `lcs` 长度时，如果一个字符串为空
 
 
 
-![](https://labuladong.online/algo/images/souyisou2.png)
+![](../../../_assets/3d660ab7c2d8ba036d680927.webp)

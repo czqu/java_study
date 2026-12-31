@@ -56,7 +56,7 @@ java.lang.ArithmeticException: / by zero
 ```
 启动 SkyWalking OAP 服务，一切顺利的话，你会在 SkyWalking 日志面板中看到 demo 服务上报的日志信息：
 
-![log-dashboard](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-09-skywalking-in-practice-s01e02/log-dashboard.jpg)
+![log-dashboard](../../../../../_assets/95af08eba570b9ca2f803c82.webp)
 
 # 2. 配置 LAL 解析上报的日志并提取指标
 默认情况下，SkyWalking只会保存原始的日志数据，不做任何的处理分析，我们修改 `config/lal/default.xml`:
@@ -111,7 +111,7 @@ log-analyzer:
 ```
 最后我们打开 skywalking-ui，在 dashboard 中添加指标 `instance_log_exception_count` 并验证指标结果正确性:
 
-![log-metrics](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-09-skywalking-in-practice-s01e02/log-metrics.jpg)
+![log-metrics](../../../../../_assets/c88f8d273217b15d5bcddec9.webp)
 
 # 4. 配置指标告警规则
 有了指标数据后，我们可以在 `config/alarm-settings.yml` 添加对应的告警规则，该规则定义如果一分钟内日志异常数量超过 5 就会发出告警信息：
@@ -124,9 +124,9 @@ instance_error_log_rule:
 ```
 配置好以上规则后，我们稍等 1 分钟，便可以在告警记录面板查看到响应的告警信息：
 
-![log-metrics-alerting](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-09-skywalking-in-practice-s01e02/log-metrics-alerting.jpg)
+![log-metrics-alerting](../../../../../_assets/a783af157d02cf2f4b296f3b.webp)
 
 ---
 *附：想参与直播的小伙伴，可以关注后续的直播安排和我们的B站直播预约*
 
-![schedule](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-26-skywalking-in-practice-s01e01/schedule.png)
+![schedule](../../../../../_assets/359d8534a5e0773f0c6ed68b.webp)

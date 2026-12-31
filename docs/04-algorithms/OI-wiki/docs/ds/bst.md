@@ -171,7 +171,7 @@ author: 2323122, aofall, AtomAlpaca, Bocity, CoelacanthusHex, countercurrent-tim
 
 在这里先介绍右旋，右旋也称为「右单旋转」或「LL 平衡旋转」．对于结点 $A$ 的右旋操作是指：将 $A$ 的左孩子 $B$ 向右上旋转，代替 $A$ 成为根节点，将 $A$ 结点向右下旋转成为 $B$ 的右子树的根结点，$B$ 的原来的右子树变为 $A$ 的左子树．
 
-![bst-rotate](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/bst-rotate.svg)
+![bst-rotate](../../../../_assets/b6ec00e5607d195ff4d55d90.svg)
 
 右旋操作只改变三组结点关联，相当于循环置换三组边，因此需要暂存一个结点再轮换更新．
 
@@ -196,22 +196,22 @@ LL 型：T 的左孩子的左子树过长导致平衡性破坏．
 
 调整方式：右旋节点 T．
 
-![bst-LL](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/bst-LL.svg)
+![bst-LL](../../../../_assets/e1011ee3fb786894b864a946.svg)
 
 RR 型：与 LL 型类似，T 的右孩子的右子树过长导致平衡性破坏．
 
 调整方式：左旋节点 T．
 
-![bst-RR](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/bst-RR.svg)
+![bst-RR](../../../../_assets/b1268d11b728f4827806bd2c.svg)
 
 LR 型：T 的左孩子的右子树过长导致平衡性破坏．
 
 调整方式：先左旋节点 L，成为 LL 型，再右旋节点 T．
 
-![bst-LR](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/bst-LR.svg)
+![bst-LR](../../../../_assets/a1baf46da25310ef349faf66.svg)
 
 RL 型：与 LR 型类似，T 的右孩子的左子树过长导致平衡性破坏．
 
 调整方式：先右旋节点 R，成为 RR 型，再左旋节点 T．
 
-![bst-RL](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/bst-RL.svg)
+![bst-RL](../../../../_assets/ab0998c6c02a423d13762bdc.svg)

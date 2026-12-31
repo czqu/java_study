@@ -361,7 +361,7 @@ docker logs prometheus
 # 访问 Web UI
 # 浏览器打开：http://localhost:9090
 ```
-![Prometheus](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Prometheus.png)
+![Prometheus](../../../../../_assets/af055310f71df0b927817c86.webp)
 
 ### 启动 Grafana
 **macOS / Linux / Windows**
@@ -409,7 +409,7 @@ docker logs grafana
 + 账号：`admin`
 + 密码：`admin123`
 
-![登录 Grafana：Grafana 1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-1.png)
+![登录 Grafana：Grafana 1](../../../../../_assets/0e981a05996004679b2b8697.webp)
 
 ### 添加 Prometheus 数据源
 1. 进入 **Connections** → **Data sources** → **Add data source**
@@ -425,35 +425,35 @@ http://prometheus:9090
 4. 点击 **Save & Test**
 5. 确认显示：✅ **Successfully queried the Prometheus API**
 
-![添加 Prometheus 数据源：Grafana 2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-2.png)
+![添加 Prometheus 数据源：Grafana 2](../../../../../_assets/b2bb53cb10b220c30f61a21b.webp)
 
 #### 配置 Prometheus 地址
-![配置 Prometheus 地址：Grafana 3](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-3.png)
+![配置 Prometheus 地址：Grafana 3](../../../../../_assets/f4cea4c62a4d6312e1dfe1c4.webp)
 
 #### 往下拉到底，进行保存
-![往下拉到底，进行保存：Grafana 4](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-4.png)
+![往下拉到底，进行保存：Grafana 4](../../../../../_assets/878f67a44c17facc38d1e1c3.webp)
 
 #### 点击保存后会接着让你构建仪表板配置
-![点击保存后会接着让你构建仪表板配置：Grafana 5](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-5.png)
+![点击保存后会接着让你构建仪表板配置：Grafana 5](../../../../../_assets/7a3897d16f91520b2d48494d.webp)
 
 #### 导入仪表板配置
-![导入仪表板配置：Grafana 6](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-6.png)
+![导入仪表板配置：Grafana 6](../../../../../_assets/48b33272d6157480de9c6c9f.webp)
 
 #### 把模板地址粘贴进去
 我这里是用的监控jvm的模板，地址：
 
 https://grafana.com/grafana/dashboards/4701-jvm-micrometer/
 
-![把模板地址粘贴进去：Grafana 7](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-7.png)
+![把模板地址粘贴进去：Grafana 7](../../../../../_assets/2a72affe3ce031fbb2107a94.webp)
 
 #### 继续选择Prometheus
-![继续选择Prometheus：Grafana 8](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-8.png)
+![继续选择Prometheus：Grafana 8](../../../../../_assets/559969a898f6974a13873cb6.webp)
 
 #### 选择Import导入
-![选择Import导入：Grafana 9](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-9.png)
+![选择Import导入：Grafana 9](../../../../../_assets/69104ddf6ac0ffc8372794de.webp)
 
 #### 能看到相关信息了
-![能看到相关信息了：Grafana 10](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E9%A1%B9%E7%9B%AE%E5%90%AF%E5%8A%A8%E8%AE%B2%E8%A7%A3/prometheus%E5%92%8Cgrafana/Grafana-10.png)
+![能看到相关信息了：Grafana 10](../../../../../_assets/c65cb421293895dafc5b047a.webp)
 
 ## 导入其他预制的监控模板
 除了 JVM 监控模板外，还可以监控其他的数据。

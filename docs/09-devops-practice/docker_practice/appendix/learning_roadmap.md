@@ -335,7 +335,7 @@ DevOps 工程化
 
 图 A-2 从上到下表示建议的学习顺序，同一行并列的蓝色主题可以同时学习。
 
-![学习顺序：基础概念、镜像构建、数据与网络和 Compose、实战项目、安全与性能和监控、生产环境、Kubernetes、企业级平台设计](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/appendix/_images/learning-roadmap.svg)
+![学习顺序：基础概念、镜像构建、数据与网络和 Compose、实战项目、安全与性能和监控、生产环境、Kubernetes、企业级平台设计](../../../_assets/c05a39950a0e9dd529ed3e9b.svg)
 
 图 A-2：Docker 学习顺序
 

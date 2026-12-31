@@ -47,7 +47,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open API 端点](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/0_endpoints.webp)
+        ![Open API 端点](../../../../../../../_assets/dc54e3253e1f1d4759b1d97c.webp)
       </Frame>
     </div>
 
@@ -55,7 +55,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI 设置](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/1_settings.webp)
+        ![Open WebUI 设置](../../../../../../../_assets/c292aea1f9fd292a068ef009.webp)
       </Frame>
     </div>
 
@@ -63,7 +63,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI 工具](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/2_tools_page.webp)
+        ![Open WebUI 工具](../../../../../../../_assets/b2dee2f3839551a964bab847.webp)
       </Frame>
     </div>
 
@@ -71,7 +71,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI 工具](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/3_add_tool.webp)
+        ![Open WebUI 工具](../../../../../../../_assets/f1812cf942901e35d836ee8c.webp)
       </Frame>
     </div>
 
@@ -79,7 +79,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI 可用工具](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/4_tools_available.webp)
+        ![Open WebUI 可用工具](../../../../../../../_assets/aad2bb0cae7f9f113b7761b1.webp)
       </Frame>
     </div>
 
@@ -87,7 +87,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI 工具列表](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/5_list_of_tools.webp)
+        ![Open WebUI 工具列表](../../../../../../../_assets/24e8c87eefe57a6c0dcb36ff.webp)
       </Frame>
     </div>
   </Step>
@@ -98,7 +98,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI 连接](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/6_connections.webp)
+        ![Open WebUI 连接](../../../../../../../_assets/862fdb1f62fe293f81b81807.webp)
       </Frame>
     </div>
 
@@ -106,7 +106,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI - 添加 OpenAI 作为连接](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/7_add_connection.webp)
+        ![Open WebUI - 添加 OpenAI 作为连接](../../../../../../../_assets/2d153c506169a0a6619a2248.webp)
       </Frame>
     </div>
 
@@ -114,7 +114,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI - 模型](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/8_openai_models_more.webp)
+        ![Open WebUI - 模型](../../../../../../../_assets/ee0018ae12ebb2a1523e6165.webp)
       </Frame>
     </div>
   </Step>
@@ -124,7 +124,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![Open WebUI - 与 ClickHouse MCP 服务器聊天](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/9_conversation.webp)
+        ![Open WebUI - 与 ClickHouse MCP 服务器聊天](../../../../../../../_assets/1cb8d61270936e1ad26a6fd7.webp)
       </Frame>
     </div>
   </Step>

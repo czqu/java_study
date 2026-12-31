@@ -12,7 +12,7 @@ this iterator will return nodes according to "In Order" binary tree traversal.
 This means that given a binary search tree like the following, the iterator would 
 return values in order: 1, 3, 4, 6, 7, 8, 10, 13, 14. 
 
-![BST](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/iterator/etc/bst.jpg "Binary Search Tree")  
+![BST](../../../../../../../../../../_assets/c7bb8287c81ff6152329b291.webp "Binary Search Tree")  
 
 ### How It's Done
 

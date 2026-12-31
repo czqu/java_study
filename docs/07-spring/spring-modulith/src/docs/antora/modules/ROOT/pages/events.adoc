@@ -204,7 +204,7 @@ By default, all event listeners (meta-)annotated with `@TransactionalEventListen
 If you want to customize this, check out the xref:appendix.adoc#configuration-properties[ `spring.modulith.events.registry-trigger-annotation` property].
 
 .The transactional event listener arrangement before execution
-image::https://raw.githubusercontent.com/spring-projects/spring-modulith/9115f1d89ff292f97c2d5db7f771d3611af9834b/src/docs/antora/modules/ROOT/assets/images/event-publication-registry-start.png[]
+image::../../../../../../../../_assets/79cc4fbf314a301b5d03e78a.webp[]
 
 Each transactional event listener that triggers such a log entry is wrapped into an aspect that marks the entry as completed if the execution of the listener succeeds.
 Listeners excluded via the trigger annotation described above are left untouched entirely.
@@ -212,7 +212,7 @@ In case the listener fails, the log entry stays untouched so that retry mechanis
 Automatic re-publication of the events can be enabled via the xref:appendix.adoc#configuration-properties[`spring.modulith.events.republish-outstanding-events-on-restart`] property.
 
 .The transactional event listener arrangement after execution
-image::https://raw.githubusercontent.com/spring-projects/spring-modulith/9115f1d89ff292f97c2d5db7f771d3611af9834b/src/docs/antora/modules/ROOT/assets/images/event-publication-registry-end.png[]
+image::../../../../../../../../_assets/48892628f44c7022d9f7c153.webp[]
 
 [[publication-registry.lifecycle]]
 === Event Publication Lifecycle (since 2.0)

@@ -255,23 +255,23 @@ $x$ 可以是复数．
 
 如果不使用 [右手坐标系](#图-4)，而使用 [左手坐标系](#图-5)，则应在之前明确强调，以免符号误用．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/intro/images/symbol-1.svg)
+![](../../../../_assets/e4274c37db738d367ac25b75.svg)
 
 <span id="图-1">**图 1**</span>右手笛卡尔坐标系
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/intro/images/symbol-2.svg)
+![](../../../../_assets/7e108aaea10b0153592d5973.svg)
 
 <span id="图-2">**图 2**</span>右手柱坐标系
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/intro/images/symbol-3.svg)
+![](../../../../_assets/cc9a98998968d0eeb7c4361a.svg)
 
 <span id="图-3">**图 3**</span>右手球坐标系
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/intro/images/symbol-4.svg)
+![](../../../../_assets/8bda39bff7b8ff6fb2b6437b.svg)
 
 <span id="图-4">**图 4**</span>右手坐标系
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/intro/images/symbol-5.svg)
+![](../../../../_assets/bc072794fdee719f4bebe418.svg)
 
 <span id="图-5">**图 5**</span>左手坐标系
 

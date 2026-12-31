@@ -10,7 +10,7 @@
 
 本文介绍如何使用 Apache Doris Routine Load 消费 AutoMQ Kafka 兼容 Topic 中的 JSON 数据，并将数据持续导入 Doris 表。
 
-![AutoMQ Storage Architecture](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/automq-arch.jpg)
+![AutoMQ Storage Architecture](../../../../../_assets/5f2ad18db0c9fee8dbf90c13.webp)
 
 ## 使用场景
 

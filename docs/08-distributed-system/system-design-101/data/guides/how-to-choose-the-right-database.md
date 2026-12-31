@@ -11,7 +11,7 @@ tags:
   - "data storage"
 ---
 
-![How to Choose the Right Database](https://assets.bytebytego.com/diagrams/0227-how-to-choose-the-right-database.png)
+![How to Choose the Right Database](../../../../_assets/76f273e0c67425c37687f472.webp)
 
 *   OLTP: For transactional systems requiring strong consistency
 

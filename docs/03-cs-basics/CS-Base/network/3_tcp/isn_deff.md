@@ -18,7 +18,7 @@
 
 假设每次建立连接，客户端和服务端的初始化序列号都是从 0 开始：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/tcp/isn相同.png)
+![](../../../../_assets/51f9f9d8b60c8f127a597499.webp)
 
 过程如下：
 
@@ -36,7 +36,7 @@
 
 如果每次建立连接客户端和服务端的初始化序列号都「不一样」，就有大概率因为历史报文的序列号「不在」对方接收窗口，从而很大程度上避免了历史报文，比如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/tcp/isn不相同.png)
+![](../../../../_assets/ab1c5bc5b6f72f48d34ae155.webp)
 
 相反，如果每次建立连接客户端和服务端的初始化序列号都「一样」，就有大概率遇到历史报文的序列号刚「好在」对方的接收窗口内，从而导致历史报文被新连接成功接收。
 
@@ -62,7 +62,7 @@ RFC793 提到初始化序列号 ISN 随机生成算法：ISN = M + F(localhost, 
 
 给大家抓了一个包，下图中的 Seq 就是序列号，其中红色框住的分别是客户端和服务端各自生成的初始序列号。
 
-![](https://img-blog.csdnimg.cn/img_convert/ed84bb4aa742a33f50d8035da2867ca2.png)
+![](../../../../_assets/9c46c961d6a6a64fc1b82ed8.webp)
 
 通过前面我们知道，**序列号和初始化序列号并不是无限递增的，会发生回绕为初始值的情况，这意味着无法根据序列号来判断新老数据**。
 
@@ -72,7 +72,7 @@ RFC793 提到初始化序列号 ISN 随机生成算法：ISN = M + F(localhost, 
 
 试看下面的示例，假设 TCP 的发送窗口是 1 GB，并且使用了时间戳选项，发送方会为每个 TCP 报文分配时间戳数值，我们假设每个报文时间加 1，然后使用这个连接传输一个 6GB 大小的数据流。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1d497c38621ebc44ee3d8763fd03da67.png)
+![图片](../../../../_assets/0f83206b87be1016fc1e3e03.webp)
 
 32 位的序列号在时刻 D 和 E 之间回绕。假设在时刻 B 有一个报文丢失并被重传，又假设这个报文段在网络上绕了远路并在时刻 F 重新出现。如果 TCP 无法识别这个绕回的报文，那么数据完整性就会遭到破坏。
 
@@ -129,4 +129,4 @@ static inline bool tcp_paws_check(const struct tcp_options_received *rx_opt, int
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

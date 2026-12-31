@@ -42,13 +42,13 @@ DBeaver 需要升级到 26.1.1 或更高版本。
 
 在窗口左上角单击加号（`+`）图标，或在菜单栏选择 `Database` > `New Database Connection`，打开 `Connect to a database` 界面。
 
-![新建数据库连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-doris-add-connection.jpg)
+![新建数据库连接](../../../../../_assets/8e2a2f2593eb927a66d9cc29.webp)
 
 #### 步骤 2：选择 Apache Doris 驱动
 
 在 `Select your database` 窗口中搜索或选择 `Apache Doris`，然后单击 `Next`。
 
-![选择 Apache Doris 驱动](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-doris-select-driver.jpg)
+![选择 Apache Doris 驱动](../../../../../_assets/0831f6805c3e7bbfcc0ee4cb.webp)
 
 #### 步骤 3：配置 Doris 连接信息
 
@@ -74,11 +74,11 @@ DBeaver 需要升级到 26.1.1 或更高版本。
 
 连接 internal catalog：
 
-![连接 internal catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-doris-internal-catalog.jpg)
+![连接 internal catalog](../../../../../_assets/281f0eae3bb381ba2802a6e2.webp)
 
 连接 external catalog：
 
-![连接 external catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-doris-external-catalog.jpg)
+![连接 external catalog](../../../../../_assets/68d0f096781d2c929e7c134a.webp)
 
 如需通过 DBeaver 内置 SSH 功能连接，可以单击右上角 `SSH, Proxy` 配置 SSH 隧道。如果已在本机提前建立端口转发，则在 `Host` 和 `Port` 中填写本地转发地址和端口。
 
@@ -90,13 +90,13 @@ DBeaver 弹出确认对话框后，单击 `OK` 确认配置无误。
 
 单击右下角 `Finish` 完成连接配置。
 
-![测试 Apache Doris 驱动连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-doris-test-connection.jpg)
+![测试 Apache Doris 驱动连接](../../../../../_assets/46f15ecb5a457c39beb2109c.webp)
 
 #### 步骤 5：连接并管理数据库
 
 数据库连接建立完成后，可在左侧的数据库连接导航栏看到已创建的数据源，并通过 DBeaver 浏览 Doris catalog、database、table、view 等对象。
 
-![浏览 Doris 数据库对象](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-doris-navigator.jpg)
+![浏览 Doris 数据库对象](../../../../../_assets/86203744e0c0f5508f2c23eb.webp)
 
 #### 配置 Driver Properties
 
@@ -121,7 +121,7 @@ useSSL=false
 enabledTLSProtocols=TLSv1.2,TLSv1.3
 ```
 
-![配置 Apache Doris 驱动属性](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-doris-driver-properties.jpg)
+![配置 Apache Doris 驱动属性](../../../../../_assets/316ff218d959f2169ac3fbbf.webp)
 
 `useSSL=false` 表示默认不启用 TLS/SSL。若 Doris FE 的 MySQL 协议端口已正确开启 TLS，并且证书链配置正确，可在 DBeaver 的 `Driver properties` 中配置 MySQL Connector/J 的 SSL 参数，例如：
 
@@ -156,7 +156,7 @@ sslMode=VERIFY_IDENTITY
 
 在窗口左上角单击加号（`+`）图标，或在菜单栏选择 `Database` > `New Database Connection`，打开 `Connect to a database` 界面。
 
-![新建 MySQL 数据库连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-mysql-add-connection.jpg)
+![新建 MySQL 数据库连接](../../../../../_assets/4b1e6637e7e988ae41d16617.webp)
 
 #### 步骤 2：选择 MySQL 驱动
 
@@ -187,11 +187,11 @@ sslMode=VERIFY_IDENTITY
 
 连接 internal catalog：
 
-![通过 MySQL 驱动连接 internal catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-mysql-internal-catalog.jpg)
+![通过 MySQL 驱动连接 internal catalog](../../../../../_assets/f1f12bb26045cb305a15f76b.webp)
 
 连接 external catalog：
 
-![通过 MySQL 驱动连接 external catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-mysql-external-catalog.jpg)
+![通过 MySQL 驱动连接 external catalog](../../../../../_assets/d4fdde67411ff9ce30a489eb.webp)
 
 #### 步骤 4：测试并保存连接
 
@@ -199,7 +199,7 @@ sslMode=VERIFY_IDENTITY
 
 DBeaver 弹出确认对话框后，单击 `OK` 确认配置无误。
 
-![测试 MySQL 驱动连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-mysql-test-connection.jpg)
+![测试 MySQL 驱动连接](../../../../../_assets/fd35d8c8ed02a9e76937dca5.webp)
 
 单击右下角 `Finish` 完成连接配置。
 
@@ -207,7 +207,7 @@ DBeaver 弹出确认对话框后，单击 `OK` 确认配置无误。
 
 数据库连接建立完成后，可在左侧的数据库连接导航栏看到已创建的数据源，并通过 DBeaver 进行连接与管理。
 
-![通过 MySQL 驱动管理数据库](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbeaver-new/dbeaver-mysql-navigator.jpg)
+![通过 MySQL 驱动管理数据库](../../../../../_assets/4c162f8fc6af97ad9af6f7eb.webp)
 
 ## 驱动选择与功能支持
 

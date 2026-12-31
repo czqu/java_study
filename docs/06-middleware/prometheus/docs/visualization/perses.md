@@ -12,7 +12,7 @@ use, community-driven development, GitOps capabilities and dashboard as code app
 
 Here is an example of a Perses dashboard querying Prometheus for data:
 
-[![Perses screenshot](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/perses_prometheus.png)](/assets/docs/perses_prometheus.png)
+[![Perses screenshot](../../../../_assets/3587661777bab750cb3af1f1.webp)](/assets/docs/perses_prometheus.png)
 
 ## Installing
 

@@ -55,7 +55,7 @@ author: HeRaNO, Zhoier, Ir1d, Xeonacid, wangdehu, ouuan, ranwen, ananbaobeichicu
 
 下面这张图展示了树状数组的工作原理：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/fenwick.svg)
+![](../../../../_assets/7bab17fc85b26d231a019a14.svg)
 
 最下面的八个方块代表原始数据数组 $a$．上面参差不齐的方块（与最上面的八个方块是同一个数组）代表数组 $a$ 的上级——$c$ 数组．
 
@@ -83,7 +83,7 @@ $c$ 数组存储原始数组 $a$ 某段区间的和．这些区间的信息已�
 
 那不妨考虑最开始，就将查询 $a[4 \ldots 7]$ 的和转化为查询 $a[1 \ldots 7]$ 的和，以及查询 $a[1 \ldots 3]$ 的和，最终将两个结果作差．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/fenwick-query.svg)
+![](../../../../_assets/e4f5cc968d51cfa8107cff2d.svg)
 
 ### 管辖区间
 
@@ -209,7 +209,7 @@ $c$ 数组存储原始数组 $a$ 某段区间的和．这些区间的信息已�
 
 有了这三条性质的铺垫，我们接下来看树状数组的树形态（请忽略 $a$ 向 $c$ 的连边）．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/fenwick.svg)
+![](../../../../_assets/7bab17fc85b26d231a019a14.svg)
 
 事实上，树状数组的树形态是 $x$ 向 $x + \operatorname{lowbit}(x)$ 连边得到的图，其中 $x + \operatorname{lowbit}(x)$ 是 $x$ 的父亲．
 

@@ -32,16 +32,16 @@ configs:
 
 以下是使用Dubbo Admin前端的操作过程：
 1.  在流量管控这个一级菜单中选择“动态配置”，点击“新增动态配置”
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="dynamic-configurator-list" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/dynamic-configurator/dynamic-configurator-list.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="dynamic-configurator-list" src="../../../../../../../../_assets/a3033570831fbfea2c1aa89b.webp"/>
 2. 对表单进行操作，填写好规则的基本信息与配置项
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="dynamic-configurator-form" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/dynamic-configurator/dynamic-configurator-form.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="dynamic-configurator-form" src="../../../../../../../../_assets/cea460d19406f32b07e3ba51.webp"/>
 3.  点击保存后，可以验证这个规则是否下发成功
 4.  新增的规则，可以在列表中看到，并可以对它进行查看/修改/删除操作
 
 ## 删除动态配置规则
 返回规则列表，在列表中找到要删除的指定规则，点击规则，删除即可：
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="delte" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/dynamic-configurator/delete.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="delte" src="../../../../../../../../_assets/6ce994e1d2d1ef41423d76f2.webp"/>
 
 ## 历史版本与回滚
 动态配置规则同样支持版本历史管理：可在历史记录中对比不同版本的 YAML 差异，并填写回滚原因回滚到指定历史版本。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/rule-version/rule-history.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="../../../../../../../../_assets/62b846d46728ebb7ecc5098d.webp"/>

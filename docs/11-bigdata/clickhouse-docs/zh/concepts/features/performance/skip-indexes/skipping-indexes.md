@@ -102,7 +102,7 @@ ClickHouse 不必处理 800 MB 的 1 亿行数据，而只读取并分析了 327
 
 <div className="ch-image-md">
   <Frame>
-    ![简单跳过](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/simple_skip.webp)
+    ![简单跳过](../../../../../../../_assets/4c522245503a07458cece1cc.webp)
   </Frame>
 </div>
 
@@ -216,7 +216,7 @@ SET send_logs_level='trace';
 
 <div className="ch-image-md">
   <Frame>
-    ![糟糕的跳过示例](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/bad_skip.webp)
+    ![糟糕的跳过示例](../../../../../../../_assets/32b33454b7952035c86afbd7.webp)
   </Frame>
 </div>
 

@@ -19,7 +19,7 @@ weight: 3
 - 可查看提供该服务及消费该服务的应用名、实例数量、实例地址（IP:Port）、分组/版本及调用参数等元数据；
 - 点击对应的应用或实例可快速跳转查看更细粒度的运行状态。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-distribution" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-distribution.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-distribution" src="../../../../../../../../_assets/7f241d6136f9d039c4d52b97.webp"/>
 
 ## 调试
 
@@ -29,7 +29,7 @@ weight: 3
 - **参数与调用**：顶部选择目标提供者实例，页面自动解析并展示入参 / 出参类型结构，填写 JSON 请求参数即可发起调用；
 - **多协议支持**：同时支持传统 Dubbo 泛化调用以及基于反射的 Triple IDL 一元调用，执行后实时展示响应结果与调用耗时。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-debug" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-debug.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-debug" src="../../../../../../../../_assets/4b13cc7cb424cd5c513fdb47.webp"/>
 
 ## 拓扑
 
@@ -38,7 +38,7 @@ weight: 3
 - 帮助快速梳理单个核心接口的上下游影响面，辅助变更评估与故障定位；
 - 支持拖拽与缩放画布查看完整依赖链路。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-topology" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-topology.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-topology" src="../../../../../../../../_assets/7797c5c22964454d4dd37c63.webp"/>
 
 ## 监控
 
@@ -47,7 +47,7 @@ weight: 3
 - 覆盖当前服务的请求量（QPS）、响应耗时分布（RT）、成功率与异常统计；
 - 便于针对核心业务接口观察流量波动和 SLO 达成情况。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-metric-dashboard" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-metric.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-metric-dashboard" src="../../../../../../../../_assets/94afafd23400edd4702f9eca.webp"/>
 
 ## 链路追踪
 
@@ -56,7 +56,7 @@ weight: 3
 - 支持筛选最近调用该接口的 Trace 列表，快速定位慢请求或报错调用；
 - 点击单条记录可查看端到端 Span 瀑布图及跨服务调用耗时。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-trace-dashboard" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-trace.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-trace-dashboard" src="../../../../../../../../_assets/7e793fc9cb8289e7e81fa015.webp"/>
 
 ## 事件
 
@@ -65,7 +65,7 @@ weight: 3
 - 涵盖消费者订阅变更、元数据更新及配置变更等事件记录；
 - 支持按「全部 / 正常 / 告警」筛选，便于追溯接口侧的变化时间点。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-event" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-event.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-event" src="../../../../../../../../_assets/338503466f699939f7b6008a.webp"/>
 
 ## 场景配置
 
@@ -78,15 +78,15 @@ weight: 3
 ### 超时时间
 Dubbo 提供动态调整服务超时时间的能力，在无需重启应用的情况下调整服务的超时时间，这对于临时解决一些服务上下游依赖不稳定而导致的调用失败问题非常有效
 商城项目通过`org.apache.dubbo.samples.UserService`提供用户信息管理服务，访问 http://localhost:8080/ 打开商城并输入任意账号密码，点击 Login 即可以正常登录到系统。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout1" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout1.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout1" src="../../../../../../../../_assets/82568a744c789e8b9cc3b0a7.webp"/>
 有些场景下，User 服务的运行速度会变慢，比如存储用户数据的数据库负载过高导致查询变慢，这时就会出现 UserService 访问超时的情况，导致登录失败。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout2" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout2.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout2" src="../../../../../../../../_assets/7c2f2e0372eb77fc5ca87dcd.webp"/>
 
 在示例系统中，可通过下图 Timeout Login 模拟突发的 UserService 访问超时异常
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout4" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout4.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout4" src="../../../../../../../../_assets/8fa1161b62a261d056f372c0.webp"/>
 
 为了解决突发的登录超时问题，我们只需要适当增加 UserService 服务调用的等待时间即可。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout3" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/timeout/timeout3.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="timeout3" src="../../../../../../../../_assets/264d8ec315b6079f0622d99a.webp"/>
 
 在新版Dubbo Admin的控制台中，可以通过如下两种途径来调整超时时间。
 
@@ -100,7 +100,7 @@ Dubbo 提供动态调整服务超时时间的能力，在无需重启应用的�
         timeout: 2000
   ```
 2. 找到`org.apache.dubbo.samples.UserService`的这个服务，在场景配置中，配置对应的超时时间。事实上，场景配置背后也是转化成了同样的动态配置规则下发到dubbo服务的。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-timeout" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-timeout.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-timeout" src="../../../../../../../../_assets/8852ad0031f91cf8328ad953.webp"/>
 
 保存后，尝试多次刷新页面，发现用户详情数据总是能正常显示，虽然有时由于重试的缘故加载时间会明显变长。
 
@@ -110,12 +110,12 @@ Dubbo 提供动态调整服务超时时间的能力，在无需重启应用的�
 在服务初次调用失败后，通过重试能有效的提升总体调用成功率。但也要注意重试可能带来的响应时间增长，系统负载升高等，另外，重试一般适用于只读服务，或者具有幂等性保证的写服务。
 
 成功登录商城项目后，商城会默认在首页展示当前登录用户的详细信息。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="retry1" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/retry/retry1.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="retry1" src="../../../../../../../../_assets/ceba869d66e765bd00dac65b.webp"/>
 但有些时候，提供用户详情的 Dubbo 服务也会由于网络不稳定等各种原因变的不稳定，比如我们提供用户详情的 User 服务就很大概率会调用失败，导致用户无法看到账户的详细信息。用户账户详情查询失败后的系统界面如下：
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="retry4" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/retry/retry4.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="retry4" src="../../../../../../../../_assets/209a88335a1d4cc6659862f7.webp"/>
 商城为了获得带来更好的使用体验，用户信息的加载过程是异步的，因此用户信息加载失败并不会影响对整个商城页面的正常访问，但如果能始终展示完整的用户信息总能给使用者留下更好的印象。
 考虑到访问用户详情的过程是异步的（隐藏在页面加载背后），只要最终数据能加载出来，适当的增加等待时间并不是大的问题。因此，我们可以考虑通过对每次用户访问增加重试次数的方式，提高服务详情服务的整体访问成功率。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="retry3" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/retry/retry3.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="retry3" src="../../../../../../../../_assets/f40ef7ef565dfe40afefaadf.webp"/>
 
 同样，我们有两种途径来动态调整重试次数
 1. 在动态配置中，新增如下规则:
@@ -128,7 +128,7 @@ Dubbo 提供动态调整服务超时时间的能力，在无需重启应用的�
           retries: 5
   ```
 2. 找到`org.apache.dubbo.samples.UserService`的服务，在场景配置中，配置重试次数为5即可。Admin背后会转化成同样的动态配置规则下发到Dubbo 服务。
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-retry" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-retry.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-retry" src="../../../../../../../../_assets/0e1ff21c29dbc5b611fd986b.webp"/>
 
 ### 同区域优先
 为了保证服务的整体高可用，我们经常会采用把服务部署在多个可用区(机房)的策略，通过这样的冗余/容灾部署模式，当一个区域出现故障的时候，我们仍可以保证服务整体的可用性。
@@ -137,12 +137,12 @@ Dubbo 提供动态调整服务超时时间的能力，在无需重启应用的�
 
 
 Detail 应用和 Comment 应用都有双区域部署，其中 Detail v1 与 Comment v1 部署在区域 Beijing，Detail v2 与 Comment v2 部署在区域 Hangzhou 区域。为了保证服务调用的响应速度，我们需要增加同区域优先的调用规则，确保 Beijing 区域内的 Detail v1 始终默认调用 Comment v1，Hangzhou 区域内的 Detail v2 始终调用 Comment v2。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region1" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region1.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region1" src="../../../../../../../../_assets/f11eb12eccd605abe86d18b0.webp"/>
 当同区域内的服务出现故障或不可用时，则允许跨区域调用。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region2" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region2.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region2" src="../../../../../../../../_assets/1834f571a496edc41cde275a.webp"/>
 
 正常登录商城系统后，首页默认展示商品详情信息，多次刷新页面，发现商品详情 (description) 与评论 (comment) 选项会出现多个不同版本的组合，结合上面 Detail 和 Comment 的部署结构，这说明服务调用并没有遵循同区域优先的原则。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region3" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region3.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region3" src="../../../../../../../../_assets/d3e020e9c0ab8c3e8d1c693e.webp"/>
 
 因此，接下来我们需要添加同区域优先规则，保证：
 
@@ -150,10 +150,10 @@ beijing 区域的 Detail 服务调用同区域的 Comment 服务，即 descripti
 hangzhou 区域的 Detail 服务调用同区域的 Comment 服务，即 description v2 与 comment v2 始终组合展示
 
 在新版admin console上，找到对应服务的场景配置也，一键开启同区域优先即可
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="same-region-first" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/same-region-first.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="same-region-first" src="../../../../../../../../_assets/52c04a8dea42a9d3a9778c39.webp"/>
 
 同区域优先开启后，此时再尝试刷新商品详情页面，可以看到 description 与 comment 始终保持 v1 或 v2 的同步。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region4" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region4.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="region4" src="../../../../../../../../_assets/871a46fa6464ac6c22abab4b.webp"/>
 
 这个开关对应admin下发的规则如下：
 ```yml
@@ -175,7 +175,7 @@ conditions:
 2. **指定方法参数**：填写参数索引（从 `0` 开始）、匹配关系（如 `=`）和目标值；
 3. **配置路由目的地**：通过提供者实例标签（如 `detailVersion = v2` 或 `region = hangzhou`）筛选目标实例子集。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-param-route" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-param-route.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="service-param-route" src="../../../../../../../../_assets/b5055c201c96039f0eb67207.webp"/>
 
 提交后，Dubbo Admin 会自动将其转化为对应的服务级条件路由规则（`ConditionRoute`）下发到配置中心。
 

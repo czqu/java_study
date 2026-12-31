@@ -65,7 +65,7 @@
 
 上述happens before 关系的图形化表现形式如下：
 
-![](http://blog.itpub.net/ueditor/php/upload/image/20190811/1565506398748401.png)
+![](../../../../../_assets/90d255aba15cb844a53bb3f5.webp)
 
 在上图中，每一个箭头链接的两个节点，代表了一个happens before 关系。黑色箭头表示程序顺序规则；橙色箭头表示监视器锁规则；蓝色箭头表示组合这些规则后提供的happens before保证。
 
@@ -75,11 +75,11 @@
 
 当线程释放锁时，JMM会把该线程对应的本地内存中的共享变量刷新到主内存中。以上面的MonitorExample程序为例，A线程释放锁后，共享数据的状态示意图如下：
 
-![](http://blog.itpub.net/ueditor/php/upload/image/20190811/1565506402638665.png)
+![](../../../../../_assets/eef5d1f4e519ea07532e2f7d.png)
 
 当线程获取锁时，JMM会把该线程对应的本地内存置为无效。从而使得被监视器保护的临界区代码必须要从主内存中去读取共享变量。下面是锁获取的状态示意图：
 
-![](http://blog.itpub.net/ueditor/php/upload/image/20190811/1565506405253375.png)
+![](../../../../../_assets/036c887a38e0a7f8351040db.png)
 
 对比锁释放-获取的内存语义与volatile写-读的内存语义，可以看出：锁释放与volatile写有相同的内存语义；锁获取与volatile读有相同的内存语义。
 
@@ -123,7 +123,7 @@
 
 ReentrantLock的实现依赖于java同步器框架AbstractQueuedSynchronizer（本文简称之为AQS）。AQS使用一个整型的volatile变量（命名为state）来维护同步状态，马上我们会看到，这个volatile变量是ReentrantLock内存语义实现的关键。 下面是ReentrantLock的类图（仅画出与本文相关的部分）：
 
-![](http://blog.itpub.net/ueditor/php/upload/image/20190811/1565506414141304.png)
+![](../../../../../_assets/555592bf5472e3512b371254.webp)
 
 ReentrantLock分为公平锁和非公平锁，我们首先分析公平锁。
 
@@ -287,7 +287,7 @@ Java的CAS会使用现代处理器上提供的高效机器级别原子指令，�
 
 AQS，非阻塞数据结构和原子变量类（java.util.concurrent.atomic包中的类），这些concurrent包中的基础类都是使用这种模式来实现的，而concurrent包中的高层类又是依赖于这些基础类来实现的。从整体来看，concurrent包的实现示意图如下：
 
-![](http://blog.itpub.net/ueditor/php/upload/image/20190811/1565506416227137.png)
+![](../../../../../_assets/6fb1d34f455ea60bac4cc729.png)
 
 ## synchronized实现原理
 
@@ -365,7 +365,7 @@ Hotspot虚拟机的对象头主要包括两部分数据：**Mark Word（标记�
 
 对象头信息是与对象自身定义的数据无关的额外存储成本，但是考虑到虚拟机的空间效率，Mark Word被设计成一个非固定的数据结构以便在极小的空间内存存储尽量多的数据，它会根据对象的状态复用自己的存储空间，也就是说，Mark Word会随着程序的运行发生变化，变化状态如下（32位虚拟机）：
 
-![](https://images2018.cnblogs.com/blog/1169376/201807/1169376-20180726111757632-1279497345.png)
+![](../../../../../_assets/9b6502c54535ca50bbb01e1b.webp)
 
 简单介绍了Java对象头，我们下面再看Monitor。
 

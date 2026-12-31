@@ -185,7 +185,7 @@ Scheduler Framework 插件可以通过三种方式运行：
 
 下图展示了 AI 原生调度的插件协作关系：
 
-![AI 原生调度插件协作关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/scheduler-extension/ai-scheduling-plugin-collaboration.svg)
+![AI 原生调度插件协作关系](../../../../_assets/7d4bc7718710b8af4c2301fb.svg)
 
 这些插件协同工作，实现了面向 AI 任务的智能调度。
 

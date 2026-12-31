@@ -9,7 +9,7 @@
 
 下面这个动图，是我们平时客户端和服务端建立连接时的代码流程。
 
-![握手建立连接流程](https://img-blog.csdnimg.cn/img_convert/e0d405a55626eb8e4a52553a54680618.gif)
+![握手建立连接流程](../../../../_assets/eea0948caf94542906131613.webp)
 
 对应的是下面一段简化过的服务端伪代码。
 
@@ -67,7 +67,7 @@ int main()
 
 其实只要在执行 `accept()` 之前执行一个 `sleep(20)`，然后立刻执行客户端相关的方法，同时抓个包，就能得出结论。
 
-![不执行 accept 时抓包结果](https://img-blog.csdnimg.cn/img_convert/2cfc1d028f3e37f10c2f81375ddb998a.png)
+![不执行 accept 时抓包结果](../../../../_assets/108655213cf7115caeb9150b.webp)
 
 从抓包结果看来，**就算不执行 `accept()` 方法，三次握手照常进行，并顺利建立连接。**
 
@@ -81,15 +81,15 @@ int main()
 
 我们先看面试八股文的老股，三次握手。
 
-![TCP 三次握手](https://img-blog.csdnimg.cn/img_convert/8d55a06f2efa946921ff61a008c76b00.png)
+![TCP 三次握手](../../../../_assets/78c1ff6c1090fafddabff9a1.webp)
 
 服务端代码，对 socket 执行 bind 方法可以绑定监听端口，然后执行 `listen` 方法后，就会进入监听（`LISTEN`）状态。内核会为每一个处于 `LISTEN` 状态的 `socket` 分配两个队列，分别叫**半连接队列和全连接队列**。
 
-![每个 listen Socket 都有一个全连接和半连接队列](https://img-blog.csdnimg.cn/img_convert/d7e2d60b28b0f9b460aafbf1bd6e7892.png)
+![每个 listen Socket 都有一个全连接和半连接队列](../../../../_assets/c511d95771cd4d581e026909.webp)
 
 ### 半连接队列、全连接队列是什么
 
-![半连接队列和全连接队列](https://img-blog.csdnimg.cn/img_convert/36242c85809865fcd2da48594de15ebb.png)
+![半连接队列和全连接队列](../../../../_assets/b5ef6fdbb6515cb09fdcd78c.webp)
 
 - **半连接队列（`SYN` 队列）**，服务端收到**第一次握手**后，会将 `sock` 加入到这个队列中，队列内的 `sock` 都处于 `SYN_RECV` 状态。
 - **全连接队列（`ACCEPT` 队列）**，在服务端收到**第三次握手**后，会将半连接队列的 `sock` 取出，放到全连接队列中。队列里的 `sock` 都处于 `ESTABLISHED` 状态。这里面的连接，就**等着服务端执行 `accept()` 后被取出了。**
@@ -100,7 +100,7 @@ int main()
 
 虽然都叫**队列**，但其实**全连接队列（icsk_accept_queue）是个链表**，而**半连接队列（syn_table）是个哈希表**。
 
-![半连接全连接队列的内部结构](https://img-blog.csdnimg.cn/img_convert/6f964fb09d6971dab1762a45dfa30b3b.png)
+![半连接全连接队列的内部结构](../../../../_assets/f0d5c9dfc22ea4f55443a63b.webp)
 
 ### 为什么半连接队列要设计成哈希表
 
@@ -186,13 +186,13 @@ Fri Sep 17 08:36:38 2021
 
 - `tcp_abort_on_overflow` 设置为 `0`，全连接队列满了之后，会丢弃这个第三次握手 ACK 包，并且开启定时器，重传第二次握手的 SYN+ACK，如果重传超过一定限制次数，还会把对应的**半连接队列里的连接**给删掉。
 
-![tcp_abort_on_overflow 为 0](https://img-blog.csdnimg.cn/img_convert/874f2fb7108020fd4dcfa021f377ec66.png)
+![tcp_abort_on_overflow 为 0](../../../../_assets/49bba7db10aadd3dbf33a0c5.webp)
 
 - `tcp_abort_on_overflow`设置为 `1`，全连接队列满了之后，就直接发 RST 给客户端，效果上看就是连接断了。
 
 这个现象是不是很熟悉，服务端**端口未监听**时，客户端尝试去连接，服务端也会回一个 RST。这两个情况长一样，所以客户端这时候收到 RST 之后，其实无法区分到底是**端口未监听**，还是**全连接队列满了**。
 
-![tcp_abort_on_overflow 为 1](https://img-blog.csdnimg.cn/img_convert/6a01c5df74748870a69921da89825d9c.png)
+![tcp_abort_on_overflow 为 1](../../../../_assets/2cb96b8bd5d40325a7732e88.webp)
 
 ### 半连接队列要是满了会怎么样
 
@@ -202,7 +202,7 @@ Fri Sep 17 08:36:38 2021
 
 所谓 **SYN Flood 攻击**，可以简单理解为，攻击方模拟客户端疯狂发第一次握手请求过来，在服务端憨憨地回复第二次握手过去之后，客户端死活不发第三次握手过来，这样做，可以把服务端半连接队列打满，从而导致正常连接不能正常进来。
 
-![syn 攻击](https://img-blog.csdnimg.cn/img_convert/d894de5374a12bd5d75d86d4a718d186.png)
+![syn 攻击](../../../../_assets/fecc3fd7c426b24b51b6edd7.webp)
 
 那这种情况怎么处理？有没有一种方法可以**绕过半连接队列**？
 
@@ -215,7 +215,7 @@ Fri Sep 17 08:36:38 2021
 
 当它被设置为 `1` 的时候，客户端发来**第一次握手** SYN 时，服务端**不会将其放入半连接队列中**，而是直接生成一个 `cookies`，这个 `cookies` 会跟着**第二次握手**，发回客户端。客户端在发**第三次握手**的时候带上这个 `cookies`，服务端验证到它就是当初发出去的那个，就会建立连接并放入到全连接队列中。可以看出整个过程不再需要半连接队列的参与。
 
-![tcp_syncookies=1](https://img-blog.csdnimg.cn/img_convert/d696b8b345526533bde8fa990e205c32.png)
+![tcp_syncookies=1](../../../../_assets/28cd3fcfc7b2bda872323cbe.webp)
 
 #### 会有一个 cookies 队列吗
 
@@ -225,7 +225,7 @@ Fri Sep 17 08:36:38 2021
 
 实际上 `cookies` 并不会有一个专门的队列保存，它是通过**通信双方的 IP 地址端口、时间戳、MSS**等信息进行**实时计算**的，保存在 **TCP 报头**的 `seq` 里。
 
-![tcp 报头_seq 的位置](https://img-blog.csdnimg.cn/img_convert/6d280b0946a73ea6185653cbcfcc489f.png)
+![tcp 报头_seq 的位置](../../../../_assets/e26eb1686b41b19562051f65.webp)
 
 当服务端收到客户端发来的第三次握手包时，会通过 seq 还原出**通信双方的 IP 地址端口、时间戳、MSS**，验证通过则建立连接。
 
@@ -239,7 +239,7 @@ Fri Sep 17 08:36:38 2021
 
 这种通过构造大量 `ACK 包`去消耗服务端资源的攻击，叫 **ACK 攻击**，受到攻击的服务器可能会因为 **CPU 资源耗尽**导致没能响应正经请求。
 
-![ack 攻击](https://img-blog.csdnimg.cn/img_convert/15a0a5f7fe15ee2bc5e07492eda5a8ea.gif)
+![ack 攻击](../../../../_assets/9636924f70b2e8965e3a6318.webp)
 
 ### 没有 listen，为什么还能建立连接
 
@@ -277,4 +277,4 @@ TCP 同时打开的情况也类似，只不过从一个客户端变成了两个�
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

@@ -69,7 +69,7 @@ Dashboard 是基于网页的 Kubernetes 用户界面。
 
 Dashboard 同时展示了 Kubernetes 集群中的资源状态信息和所有报错信息。
 
-![Kubernetes Dashboard UI](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/ui-dashboard.png)
+![Kubernetes Dashboard UI](../../../../_assets/3b430d8bf9cebadfdd6ac300.webp)
 
 <!-- body -->
 
@@ -175,9 +175,9 @@ In addition, you can view which system applications are running by default in th
 [名字空间](/zh-cn/docs/tasks/administer-cluster/namespaces/) 中，比如 Dashboard 自己。
 
 <!--
-![Kubernetes Dashboard welcome page](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/ui-dashboard-zerostate.png)
+![Kubernetes Dashboard welcome page](../../../../_assets/e8872518c0e8343a174554d6.webp)
  -->
-![Kubernetes Dashboard 欢迎页面](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/ui-dashboard-zerostate.png)
+![Kubernetes Dashboard 欢迎页面](../../../../_assets/e8872518c0e8343a174554d6.webp)
 
 <!--
 ## Deploying containerized applications
@@ -541,9 +541,9 @@ Pod 列表和详细信息页面可以链接到 Dashboard 内置的日志查看�
 查看器可以深入查看属于同一个 Pod 的不同容器的日志。
 
 <!--
-![Logs viewer](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/ui-dashboard-logs-view.png)
+![Logs viewer](../../../../_assets/101be5737acec8415f464157.webp)
  -->
-![日志浏览](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/ui-dashboard-logs-view.png)
+![日志浏览](../../../../_assets/101be5737acec8415f464157.webp)
 
 ## {{% heading "whatsnext" %}}
 

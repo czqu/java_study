@@ -18,16 +18,16 @@ description: 通过宝塔面板部署
 ### 部署
 
 1. 登录宝塔面板，在左侧菜单栏中点击 `Docker`
-![Docker](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/deployment/baota/20241010103723.png) 
+![Docker](../../../../../../../_assets/596bab613f5d2b503329e238.webp) 
 
 2. 首次会提示安装`Docker`和`Docker Compose`服务，点击立即安装，若已安装请忽略。
-![安装环境](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/deployment/baota/20241010104431.png)
+![安装环境](../../../../../../../_assets/707fa7dcc01cfd7103c5a717.webp)
 
 3. 安装完成后在`Docker-应用商店`中找到 `ShenYu`，点击`安装`
-![安装](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/deployment/baota/20241010204817.png)
+![安装](../../../../../../../_assets/2059e4544fd1e197352ec4bf.webp)
 
 4. 设置域名等基本信息，点击`确定`
-![设置](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/deployment/baota/20241010100617.png)
+![设置](../../../../../../../_assets/499900f227a217dc3b2d4f49.webp)
 - 名称：应用名称，默认`shenyu_随机字符`
 - 版本选择：默认`latest`
 - 允许外部访问：如您需通过`IP+Port`直接访问，请勾选，如您已经设置了域名，请不要勾选此处
@@ -40,6 +40,6 @@ description: 通过宝塔面板部署
 ### 访问 ShenYu
 
 - 请在浏览器地址栏中输入域名访问 `http://<宝塔面板IP>:9095`，即可访问 `ShenYu` 控制台。
-![控制台](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/deployment/baota/20241010102246.png)
+![控制台](../../../../../../../_assets/cde7eadeddefb42c3b887c78.webp)
 
 > 默认用户名`admin`默认密码`123456`

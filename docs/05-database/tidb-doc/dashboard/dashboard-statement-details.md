@@ -12,7 +12,7 @@ aliases: ['/docs-cn/dev/dashboard/dashboard-statement-details/','/docs-cn/dev/da
 - 执行计划列表：如果一个 SQL 语句有多个执行计划，则显示执行计划列表。除了文本信息显示，TiDB 自 v6.2.0 开始引入图形化执行计划，通过图形化的执行计划，你可以更清晰地了解一个语句的具体算子和对应的内容。可以选择不同的执行计划，在列表和图形下方会显示该执行计划详情（下图区域 2）
 - 执行计划详情：显示选中的执行计划的详细信息，具体见下一小节（下图区域 3）
 
-![详情](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-statement-detail-v660.png)
+![详情](../../../_assets/273c649f349b52518a2e96fb.webp)
 
 ## 快速绑定执行计划
 
@@ -24,29 +24,29 @@ aliases: ['/docs-cn/dev/dashboard/dashboard-statement-details/','/docs-cn/dev/da
 
 1. 点击**执行计划绑定** (Plan Binding)，弹出弹窗。
 
-    ![快速绑定执行计划-未绑定-入口](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-quick-binding-entry-notbound.png)
+    ![快速绑定执行计划-未绑定-入口](../../../_assets/571d725348a4f6fa01ac40c7.webp)
 
 2. 选择一个需要绑定的执行计划，点击**绑定** (Bind)。
 
-    ![快速绑定执行计划-弹窗](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-quick-binding-popup-notbound.png)
+    ![快速绑定执行计划-弹窗](../../../_assets/91a531dbb1f21868e6eeb86a.webp)
 
 3. 绑定成功后，可以看到**已绑定** (Bound) 提示。
 
-    ![快速绑定执行计划-弹窗-绑定成功](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-quick-binding-popup-bound.png)
+    ![快速绑定执行计划-弹窗-绑定成功](../../../_assets/ad416d0677a7c4774be026d3.webp)
 
 #### 取消已有的执行计划绑定
 
 1. 在已经绑定了执行计划的 SQL 语句页面上，点击**执行计划绑定** (Plan Binding)，弹出弹窗。
 
-    ![快速绑定执行计划-已绑定-入口](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-quick-binding-entry-bound.png)
+    ![快速绑定执行计划-已绑定-入口](../../../_assets/1df6c96f9ea9f8de8dd2328d.webp)
 
 2. 点击**取消绑定** (Drop)。
 
-    ![快速绑定执行计划-弹窗-绑定成功](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-quick-binding-popup-bound.png)
+    ![快速绑定执行计划-弹窗-绑定成功](../../../_assets/ad416d0677a7c4774be026d3.webp)
 
 3. 取消成功后，可以看到**未绑定** (Not Bound) 提示。
 
-    ![快速绑定执行计划-弹窗](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-quick-binding-popup-notbound.png)
+    ![快速绑定执行计划-弹窗](../../../_assets/91a531dbb1f21868e6eeb86a.webp)
 
 ### 使用限制
 
@@ -67,7 +67,7 @@ aliases: ['/docs-cn/dev/dashboard/dashboard-statement-details/','/docs-cn/dev/da
 - 执行计划：执行计划的完整内容，有表格、图形和文本三种展示形式。参阅[理解 TiDB 执行计划](/explain-overview.md)文档了解如何解读执行计划。如果选择了多个执行计划，则显示的是其中任意一个。
 - 其他关于该 SQL 的基本信息、执行时间、Coprocessor 读取、事务、慢查询等信息，可点击相应标签页标题切换。
 
-![执行计划详情](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-statement-plans-detail.png)
+![执行计划详情](../../../_assets/ecf8a5d3538da5203a1bd286.webp)
 
 ### SQL 样本
 
@@ -81,7 +81,7 @@ TiDB Dashboard 提供三种方式查看执行计划：表格、文本和图形�
 
 表格形态的执行计划提供详细的执行计划信息，便于你快速识别算子指标的异常情况，以及对比不同算子的状态。下图是一个表格形态的执行计划示例：
 
-![表格形态的执行计划](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-table-plan.png)
+![表格形态的执行计划](../../../_assets/3a51c90dd968df7c2d248162.webp)
 
 表格形态展示的内容与文本形态类似，但具有更易用的交互：
 
@@ -90,13 +90,13 @@ TiDB Dashboard 提供三种方式查看执行计划：表格、文本和图形�
 - 如果执行计划内容较多，可以下载 txt 格式到本地分析
 - 允许隐藏任意列，并且能够在列选择中进行管理
 
-![表格形态的执行计划-选择列](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-table-plan-columnpicker.png)
+![表格形态的执行计划-选择列](../../../_assets/6701688bccf2fd245be7e78f.webp)
 
 #### 图形形态的执行计划
 
 图形形态的执行计划更适合宏观地查看一个复杂 SQL 的执行计划树，并且详细了解每个算子及对应的内容。下图是一个图形形态的执行计划示例：
 
-![图形形态的执行计划](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-visual-plan-2.png)
+![图形形态的执行计划](../../../_assets/ac7aa2be5f7b7925ae689680.webp)
 
 - 执行计划的展示顺序是从左到右，从上到下。
 - 上面的节点是父算子，下面的节点是子算子。
@@ -105,19 +105,19 @@ TiDB Dashboard 提供三种方式查看执行计划：表格、文本和图形�
 
 点击节点区域，右侧将弹出算子的详细信息。
 
-![图形形态的执行计划-侧栏](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-visual-plan-popup.png)
+![图形形态的执行计划-侧栏](../../../_assets/ba26a5635e031d963be66e90.webp)
 
 ### SQL 执行相关信息
 
 其他关于该 SQL 的基本信息、执行时间、Coprocessor 读取、事务、慢查询等信息，可点击相应标签页标题切换。
 
-![显示不同分类执行信息](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-slow-queries-detail2-v620.png)
+![显示不同分类执行信息](../../../_assets/0cb5d2fa7d592d3ac050ebf6.webp)
 
 #### 基本信息
 
 包含关于表名、索引名、执行次数、累计耗时等信息。**描述** (Description) 列对各个字段进行了具体描述。
 
-![基本信息](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-statement-plans-basic.png)
+![基本信息](../../../_assets/931f28e47ed799ba7d167180.webp)
 
 #### 执行时间
 
@@ -127,24 +127,24 @@ TiDB Dashboard 提供三种方式查看执行计划：表格、文本和图形�
 >
 > 由于单个 SQL 语句内部可能有并行执行的操作，因此各阶段累加时间可能超出该 SQL 语句的实际执行时间。
 
-![执行时间](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-statement-plans-time.png)
+![执行时间](../../../_assets/bc0b38468074575a519db9f1.webp)
 
 #### Coprocessor 读取
 
 显示 Coprocessor 读取的相关信息。
 
-![Coprocessor 读取](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-statement-plans-cop-read.png)
+![Coprocessor 读取](../../../_assets/564056702f630848fdf54007.webp)
 
 #### 事务
 
 显示执行计划与事务相关的信息，比如平均写入 key 个数，最大写入 key 个数等。
 
-![事务](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-statement-plans-transaction.png)
+![事务](../../../_assets/8cf87827ff42bfe1da251ce7.webp)
 
 #### 慢查询
 
 如果该执行计划执行过慢，则在慢查询标签页下可以看到其关联的慢查询记录。
 
-![慢查询](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-statement-plans-slow-queries.png)
+![慢查询](../../../_assets/8631d03ff5498236af2e9dde.webp)
 
 该区域显示的内容结构与慢查询页面一致，详见[慢查询页面](/dashboard/dashboard-slow-query.md)。

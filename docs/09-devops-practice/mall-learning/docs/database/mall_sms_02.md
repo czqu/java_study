@@ -92,37 +92,37 @@ create table sms_coupon_product_category_relation
 ## 管理端展现
 
 ### 优惠券列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_84.png)
+![](../../../../_assets/a60cf1c4b465ab9308de01f7.webp)
 
 ### 编辑优惠券
 
 #### 全场通用
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_85.png)
+![](../../../../_assets/ec6b3c84470468aa22c96bc8.webp)
 
 #### 指定商品
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_86.png)
+![](../../../../_assets/4e718ed971840f71f6aafbd2.webp)
 
 #### 指定分类
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_87.png)
+![](../../../../_assets/eacf8ae5621836c9ab13e754.webp)
 
 ### 查看优惠券
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_88.png)
+![](../../../../_assets/9454a02463963bbf044bfd7c.webp)
 
 ## 移动端展现
 
 ### 我的优惠券
 
 #### 未使用
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_89.png)
+![](../../../../_assets/446b69a6754c39486a2d2d12.webp)
 
 #### 已使用
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_90.png)
+![](../../../../_assets/f9c9727e6e4401d342fd1057.webp)
 
 #### 已过期
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_91.png)
+![](../../../../_assets/0c1a721130e2bab4bab86834.webp)
 
 ### 优惠券详情
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_92.png)
+![](../../../../_assets/41aa51528daa625e9ce67cec.webp)
 
 ## 公众号
 

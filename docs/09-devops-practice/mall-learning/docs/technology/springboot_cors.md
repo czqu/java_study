@@ -15,9 +15,9 @@ CORS全称Cross-Origin Resource Sharing，意为跨域资源共享。当一个�
 ### 点击前端登录按钮
 >此时发现调用登录接口时出现跨域问题。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_35.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_28.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_29.png)
+![](../../../../_assets/a5cdc12563b45be424497f31.webp)
+![](../../../../_assets/c25fccf6f04046a2794ee1af.webp)
+![](../../../../_assets/ab3cc70d57e8720a37873ab1.png)
 
 ### 覆盖默认的CorsFilter来解决该问题
 > 添加GlobalCorsConfig配置文件来允许跨域访问。
@@ -63,8 +63,8 @@ public class GlobalCorsConfig {
 ### 重新运行代码，点击登录按钮
 >发现需要登录认证的/admin/info接口的OPTIONS请求无法通过认证，那是因为复杂的跨越请求需要先进行一次OPTIONS请求进行预检，我们的应用整合了SpringSecurity，对OPTIONS请求并没有放开登录认证。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_30.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_31.png)
+![](../../../../_assets/834faa38397422929e1b7521.webp)
+![](../../../../_assets/3bb9e2bf34f7d49d416e8b30.png)
 
 ### 设置SpringSecurity允许OPTIONS请求访问
 > 在SecurityConfig类的configure(HttpSecurity httpSecurity)方法中添加如下代码。
@@ -73,13 +73,13 @@ public class GlobalCorsConfig {
 .antMatchers(HttpMethod.OPTIONS)//跨域请求会先进行一次options请求
 .permitAll()
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_32.png)
+![](../../../../_assets/f1c2d68cc46fc88e5207e8e3.webp)
 
 ### 重新运行代码，点击登录按钮
 > 发现已经可以正常访问。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_33.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_34.png)
+![](../../../../_assets/19a3fb89f2c2b6205fae81c7.webp)
+![](../../../../_assets/81be9e98ec3b11a095be8e2b.webp)
 
 ## 一次完整的跨域请求
 

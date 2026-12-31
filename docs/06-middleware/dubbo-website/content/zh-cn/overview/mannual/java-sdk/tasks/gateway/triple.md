@@ -23,7 +23,7 @@ weight: 3
 
 ## 原生 HTTP 接入
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gateway/http-to-triple.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/f3eaf2a6681d251e5b850770.webp"/>
 
 如上图所示，从浏览器、手机或 Web 服务器过来的 HTTP 请求，网关可直接转发给后端 Dubbo 服务，后端服务之间则继续走 triple 二进制协议。**由于进出网关的都是标准的 HTTP 流量，网关不需要做任何的私有协议转换工作，不需要任何定制化逻辑，只需专注于流量路由等职责即可。**
 
@@ -31,7 +31,7 @@ weight: 3
 
 以下我们以 `Higress + Nacos + Dubbo` 的典型用法为例，详细说明整套机制的工作流程。
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gateway/triple-higress.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/8d88beecd3fa3f366559f7e5.webp"/>
 
 ### 启动示例应用
 

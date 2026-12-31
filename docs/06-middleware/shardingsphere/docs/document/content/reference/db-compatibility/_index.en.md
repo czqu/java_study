@@ -4,7 +4,7 @@ title = "Database Compatibility"
 weight = 1
 +++
 
-![The core of SQL parsing: Abstract Syntax Tree (AST)](https://shardingsphere.apache.org/document/current/img/db-compatibility/principle1.png)
+![The core of SQL parsing: Abstract Syntax Tree (AST)](../../../../../../../_assets/356d49891910599a97c2f6c6.webp)
 
 - SQL compatibility
 

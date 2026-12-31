@@ -12,7 +12,7 @@
 
 Doris 通过可扩展的连接器框架、存算分离架构、高性能的数据处理引擎和数据生态开放性，为用户提供了优秀的湖仓一体解决方案。
 
-![doris-lakehouse-arch](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/lakehouse-arch-1.jpeg)
+![doris-lakehouse-arch](../../../../_assets/e6dcead1b183101d95167463.webp)
 
 ### 灵活的数据接入
 
@@ -77,17 +77,17 @@ Doris 作为分析型数据仓库，在湖仓数据处理和计算方面做了�
 
 如下所示，在基于 Iceberg 表格式的 1TB 的 TPCDS 标准测试集上，Doris 执行 99 个查询的总体运行仅为 Trino 的 1/3。
 
-![doris-tpcds](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/tpcds1000.jpeg)
+![doris-tpcds](../../../../_assets/576990569c7d9006a90734b2.webp)
 
 实际用户场景中，Doris 在使用一半资源的情况下，相比 Presto 平均查询延迟降低了 20%，95 分位延迟更是降低 50%。在提升用户体验的同时，极大降低了资源成本。
 
-![doris-performance](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/performance.jpeg)
+![doris-performance](../../../../_assets/dbbd74669d9b2f27b6307cbd.webp)
  
 ### 现代化的部署架构
 
 自 3.0 版本以来，Doris 支持面向云原生的 [存算分离架构](../install/choosing-deployment-mode)。这一架构凭借低成本和高弹性的特点，能够有效提高资源利用率，实现计算和存储的独立扩展。
 
-![compute-storage-decouple](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/compute-storage-decouple.png)
+![compute-storage-decouple](../../../../_assets/b3b26d9b6724fab179f8d207.webp)
 
 上图是 Doris 存算分离的系统架构，对计算与存储进行了解耦，计算节点不再存储主数据，底层共享存储层（HDFS 与对象存储）作为统一的数据主存储空间，并支持计算资源和存储资源独立扩缩容。存算分离架构为湖仓一体解决方案带来了显著的优势：
 
@@ -113,7 +113,7 @@ Doris 在湖仓一体方案中，主要用于 **湖仓查询加速**、**多源�
 
 在该场景中，Doris 作为 **计算引擎**，对湖仓中数据进行查询分析加速。
 
-![query-acceleration](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/query-acceleration.jpeg)
+![query-acceleration](../../../../_assets/e9d8900ff363feffd73bb150.webp)
 
 #### 缓存加速
 
@@ -129,7 +129,7 @@ Doris 支持对外部数据源创建物化视图。物化视图根据 SQL 定义
 
 Doris 可以作为 **统一 SQL 查询引擎**，连接不同数据源进行联邦分析，解决数据孤岛。
 
-![federation-query](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/federation-query.png)
+![federation-query](../../../../_assets/efb1daabcf7f5a4c4d82d2dd.webp)
 
 用户可以在 Doris 中动态创建多个 Catalog 连接不同的数据源。并使用 SQL 语句对不同数据源中的数据进行任意关联查询。具体可参阅 [数据目录概述](catalog-overview.md)。
 
@@ -137,7 +137,7 @@ Doris 可以作为 **统一 SQL 查询引擎**，连接不同数据源进行联�
 
 在该场景中，**Doris 作为数据处理引擎**，对湖仓数据进行加工处理。
 
-![data-management](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/data-management.jpeg)
+![data-management](../../../../_assets/7559efe5b28e5e2537c4ad86.webp)
 
 #### 定时任务调度
 

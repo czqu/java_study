@@ -2,7 +2,7 @@
 
 ## 配置 Database 组件的数据库连接
 
-![配置 Database 组件的数据库连接](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxv-a-database-connection-1.gif)
+![配置 Database 组件的数据库连接](../../_assets/4ce4990cc37c6e91dcac205e.webp)
 
 > * 表面上很多人认为配置 Database 就是为了有一个 GUI 管理数据库功能，但是这并不是 IntelliJ IDEA 的 Database 最重要特性。数据库的 GUI 工具有很多，IntelliJ IDEA 的 Database 也没有太明显的优势。IntelliJ IDEA 的 Database 最大特性就是对于 Java Web 项目来讲，常使用的 ORM 框架，如 Hibernate、Mybatis 有很好的支持，比如配置好了 Database 之后，IntelliJ IDEA 会自动识别 domain 对象与数据表的关系，也可以通过 Database 的数据表直接生成 domain 对象等等。 
 
@@ -10,7 +10,7 @@
 
 ## Database 设置
 
-![Database 设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxv-b-database-settings-1.jpg)
+![Database 设置](../../_assets/12f2e6d2b78b374bdb50c8d5.webp)
 
 > * 如上图标注的红圈所示，这是 Database 常用的四个操作。
 >

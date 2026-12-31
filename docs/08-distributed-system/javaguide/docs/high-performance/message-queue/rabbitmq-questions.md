@@ -37,7 +37,7 @@ RabbitMQ 整体上是一个生产者与消费者模型，主要负责接收、�
 
 RabbitMQ 的整体模型架构如下：
 
-![RabbitMQ 4.0 核心架构与消息生命周期流转图](https://oss.javaguide.cn/github/javaguide/high-performance/rabbitmq/rabbitmq-core-architecture-and-message-lifecycle-flow.png)
+![RabbitMQ 4.0 核心架构与消息生命周期流转图](../../../../../_assets/acac746d5ef8dd8a1be5b87c.png)
 
 下面看几个主要对象。
 
@@ -86,7 +86,7 @@ RabbitMQ 中通过 **Binding(绑定)** 将 **Exchange(交换器)** 与 **Queue(�
 
 RabbitMQ 常用的 Exchange Type 有 **fanout**、**direct**、**topic**、**headers** 这四种（AMQP 规范里还提到两种 Exchange Type，分别为 system 与自定义，这里不予以描述）。
 
-![RabbitMQ Exchange 四种类型对比](https://oss.javaguide.cn/github/javaguide/high-performance/rabbitmq/rabbitmq-exchange-types.png)
+![RabbitMQ Exchange 四种类型对比](../../../../../_assets/6b6c997fee0449b6b0514a1c.png)
 
 | 类型    | 路由规则                                           | 常见场景                                     |
 | ------- | -------------------------------------------------- | -------------------------------------------- |
@@ -154,7 +154,7 @@ DLX，全称为 `Dead-Letter-Exchange`（死信交换器），当消息在一个
 
 逐条设置 TTL 时，要注意[队头阻塞](https://www.rabbitmq.com/docs/ttl#per-message-ttl-and-dead-lettering)。假设 A、B 紧接着进入同一个 Quorum Queue，TTL 分别为 60 秒和 5 秒。B 虽然先过期，仍要等前面的 A 被移走，自己到达队头，才会触发死信处理。
 
-![RabbitMQ 等待队列中，B 已过期但被 A 挡住，到达队头后才作为死信经 DLX 路由到业务队列](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rabbitmq-questions/rabbitmq-ttl-head-of-line.svg)
+![RabbitMQ 等待队列中，B 已过期但被 A 挡住，到达队头后才作为死信经 DLX 路由到业务队列](../../../../../_assets/9980cefd5965e1f64f1325d0.svg)
 
 按延迟时长分别建队列，同一队列使用相同的 TTL，可以避免短延迟消息排在长延迟消息后面。延迟档位越多，要维护的队列也越多。
 
@@ -186,7 +186,7 @@ Classic Queue 可以通过 `x-max-priority` 参数声明优先级队列，Quorum
 
 ## 如何保证消息的可靠性？
 
-![RabbitMQ 4.0 消息可靠性与队列架构全景图](https://oss.javaguide.cn/github/javaguide/high-performance/rabbitmq/rabbitmq-message-reliability-and-queue-architecture-overview.png)
+![RabbitMQ 4.0 消息可靠性与队列架构全景图](../../../../../_assets/c4fc2983dc91ddfd89cca0fc.png)
 
 消息可能在三个环节出问题：生产者到 Broker、Broker 存储期间、Broker 到消费者。
 

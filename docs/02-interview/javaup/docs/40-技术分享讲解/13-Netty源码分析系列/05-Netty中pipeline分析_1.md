@@ -17,11 +17,11 @@ description: "概述。内容进一步围绕Netty中pipeline分析_1等关键主
 - 事件是通过`handler`对象进行处理的, 里面封装着事件的处理逻辑.而每个`handler`, 是由`HandlerContext`进行包装的, 里面封装了对事件传输的操作。
 - 每一个`channel`绑定一个`pipeline`, 那么`pipeline`和`handler`又是什么关系? 
    - `pipeline`可以理解成是一个双向链表, 只是存放的并不是数据而是`HandlerContext`, 而`HandlerContext`又包装了`handler`, 事件传输时, 从头结点(或者尾节点)开始, 找到下一个`HandlerContext`, 执行`Handler`的业务逻辑, 然后再继续往下走, 直到执行到尾节点(或者头结点, 反向)为止。
-  ![概述：channel](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/channel.webp)
+  ![概述：channel](../../../../../_assets/0409ce116077de86fb864867.webp)
 
 ## 继承关系
 
-![继承关系](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/%E7%BB%A7%E6%89%BF%E5%85%B3%E7%B3%BB.png)
+![继承关系](../../../../../_assets/1ca8ff9e7767dc6832acca51.webp)
 
 - 如果属于`ChannelInboundHandler`的子类, 则属于`Inbound`类型的`handler`。
 - 如果属于`ChannelOutboundHandler`的子类, 则属于`Outbound`类型的`handler`。

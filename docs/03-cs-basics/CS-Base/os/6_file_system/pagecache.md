@@ -4,13 +4,13 @@
 
 前几天，有位读者问了我这么个问题：
 
-![](https://img-blog.csdnimg.cn/img_convert/23eb7000c28fb8135e0947620a75d946.png)
+![](../../../../_assets/0dcf2c9de9d913660b2a0fe1.webp)
 
 大概就是，进程写文件（使用缓冲 IO）过程中，写一半的时候，进程发生了崩溃，已写入的数据会丢失吗？
 
 答案，是不会的。
 
-![](https://img-blog.csdnimg.cn/img_convert/1541c881598f554920355f0a3c5780fd.png)
+![](../../../../_assets/5286380d1e28623899676fa7.webp)
 
 因为进程在执行 write（使用缓冲 IO）系统调用的时候，实际上是将文件数据写到了内核的 page cache，它是文件系统中用于缓存文件数据的缓冲，所以即使进程崩溃了，文件数据还是保留在内核的 page cache，我们读数据的时候，也是从内核的 page cache 读取，因此还是依然读的进程崩溃前写入的数据。
 
@@ -30,7 +30,7 @@
 
 为了理解 Page Cache，我们不妨先看一下 Linux 的文件 I/O 系统，如下图所示：
 
-![](https://img-blog.csdnimg.cn/img_convert/72568a29816fa9b505f15edac68adee2.png)
+![](../../../../_assets/c7d71b4d9df1877fe2cf355f.webp)
 
 上图中，红色部分为 Page Cache。可见 Page Cache 的本质是由 Linux 内核管理的内存区域。我们通过 mmap 以及 buffered I/O 将文件读取到内存空间实际上都是读取到 Page Cache 中。
 
@@ -119,7 +119,7 @@ Linux 通过一个 swappiness 参数来控制 Swap 机制：这个参数值可�
 
 这是因为当匿名页（Inactive(anon) 以及 Active(anon)）先被交换（swap out）到磁盘上后，然后再加载回（swap in）内存中，由于读入到内存后原来的 Swap File 还在，所以 SwapCached 也可以认为是 File-backed page，即属于 Page Cache。这个过程如下图所示。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/cbba24cac4668625c4e32d8cf641cf9c.png)
+![图片](../../../../_assets/8a9a50d2ccb5c48a8df7caa3.webp)
 
 ### Page Cache 与 buffer cache
 
@@ -153,11 +153,11 @@ Page Cache 与 buffer cache 的**共同目的都是加速数据 I/O**：
 
 下图近似地示出 32-bit Linux 系统中可能的一种 Page Cache 结构，其中 block size 大小为 1KB，page size 大小为 4KB。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/c81ffa0b7d11506ffad3c33001385444.png)
+![图片](../../../../_assets/e4e540e6b4609dd5beb3482f.webp)
 
 Page Cache 中的每个文件都是一棵基数树（radix tree，本质上是多叉搜索树），树的每个节点都是一个页。根据文件内的偏移量就可以快速定位到所在的页，如下图所示。关于基数树的原理可以参见英文维基，这里就不细说了。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/cfda154558181c4af27a34c1d4a97552.png)
+![图片](../../../../_assets/0db0154169c4c2fa2ee8e06d.webp)
 
 ### Page Cache 与预读
 
@@ -168,7 +168,7 @@ Page Cache 中的每个文件都是一棵基数树（radix tree，本质上是�
 
 下图代表了操作系统的预读机制：
 
-![](https://img-blog.csdnimg.cn/img_convert/ae8252378169c8c14b8b9907983f7d8b.png)
+![](../../../../_assets/3d63b6e2acc06c0547ab6c06.webp)
 
 上图中，应用程序利用 read 系统调动读取 4KB 数据，实际上内核使用 readahead 机制完成了 16KB 数据的读取。
 
@@ -245,7 +245,7 @@ Direct I/O 即直接 I/O。其名字中的”直接”二字用于区分使用 p
 
 Direct I/O 模式如下图所示：
 
-![directIO](https://img-blog.csdnimg.cn/img_convert/503d7d5d3f330d64fcade48b312f767d.png)
+![directIO](../../../../_assets/1362c8df1c3b4029e6307864.webp)
 
 此时用户空间直接通过 DMA 的方式与磁盘以及网卡进行数据拷贝。
 
@@ -267,4 +267,4 @@ Direct I/O 模式如下图所示：
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

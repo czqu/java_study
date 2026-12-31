@@ -38,7 +38,7 @@ The simplest agent is a model in a loop.
 The model answers or asks for tools, the tools run and their results go back to the model, and the loop starts over until the model answers without asking for any tool.
 This is remarkably capable, and for open-ended problems where nobody can predict the steps, it is exactly what you want.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/control-vs-autonomy.svg[A model in a loop versus a graph]
+image::../../../../../../../../../../_assets/27297ba4a92cb54d743af36a.svg[A model in a loop versus a graph]
 
 The trouble starts when an application needs more control than that:
 
@@ -75,7 +75,7 @@ A `GraphAgent` is the agent for this job: it has no model of its own, only nodes
 At the small scale, the graph is the harness around a single model: the tool calling loop, a validation of the answer, a question to a person.
 This is what a `ModelGraphAgent` is: it owns a model and its tools, and its graph decides every model call and every tool execution.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/big-and-small.svg[The same graph model at three scales]
+image::../../../../../../../../../../_assets/84f95d1d25cfed4b6761b1a5.svg[The same graph model at three scales]
 
 These are not two different technologies: they use the same `Node`, `Graph`, execution context and features.
 A workflow step can be a subagent, which is itself a graph, whose own steps include a subgraph, which is again a graph, like the tool calling loop.
@@ -133,7 +133,7 @@ The edges of the graph carry business data that you can test, serialize and reas
 A graph is made of nodes and of edges between them, from a `start` to an `end`.
 A `Node<I, O>` turns an `I` into an `O`, and a `Graph<I, O>` is itself typed by what enters at `start` and what comes out at `end`.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/graph-anatomy.svg[Anatomy of a typed graph]
+image::../../../../../../../../../../_assets/43f00567cefa13479da95fdd.svg[Anatomy of a typed graph]
 
 Edges are typed too: the output of a node connects to the input of another one only if the types fit.
 Connecting `forecast` straight to `pack` doesn't compile, since a `Forecast` is not an `Approval`.
@@ -286,7 +286,7 @@ A tool that fails with a runtime exception does not fail the run: its message is
 
 The `ToolCallLoop` used above is not special machinery inside the agent: it is a plain graph, built from three ready-made nodes.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/tool-loop-graph.svg[The tool call loop as a graph]
+image::../../../../../../../../../../_assets/e45a94904d76c93b8722d86d.svg[The tool call loop as a graph]
 
 `nodeSendInput` calls the model with the input.
 If the model asks for tools, `nodeExecuteTool` runs them and `nodeSendToolResult` sends their results back, which may ask for more tools, and so on.
@@ -309,7 +309,7 @@ It holds everything a run shares: the run identification, the conversation, the 
 
 Contexts form a tree:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/context-tree.svg[Tree of execution contexts]
+image::../../../../../../../../../../_assets/06dd3b7e577e149aebc99325.svg[Tree of execution contexts]
 
 * The root context belongs to the top-level agent.
 * A subgraph gets a nested context: as a fragment of the same agent, it shares the conversation of its parent, with a storage of its own.
@@ -324,7 +324,7 @@ Events carry that path, so you can always tell where in the tree something happe
 
 Graphs compose with other graphs and agents in exactly three ways.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/composition.svg[Three ways to compose]
+image::../../../../../../../../../../_assets/9e696b93b0e4e097c246f737.svg[Three ways to compose]
 
 * A graph as a subgraph: `AgentNodes.subgraph(name, graph)` embeds a `Graph<A, B>` as a node of another graph.
 It is part of the same agent, and uses its model, tools, instructions and conversation, like the tool calling loop of the trip assistant.
@@ -377,14 +377,14 @@ This is what makes a run durable.
 If the process crashes, running the agent again with the same run identification picks it up after the last completed node, without executing again the model calls and tools of the finished nodes.
 It works at any depth, inside subgraphs and subagents, and the checkpoints of a run are deleted once it completes.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/crash-recovery.svg[Crash recovery with checkpoints]
+image::../../../../../../../../../../_assets/a9f620e5f191ae5b3555f69f.svg[Crash recovery with checkpoints]
 
 It is also what makes human in the loop possible, with no further machinery.
 `AgentNodes.interrupt(..)` pauses the run with a question.
 Nothing runs while the question waits for an answer, which can take minutes or days, even across a restart of the application with a durable store like the `FileCheckpointStore`.
 Answering resumes the run where it left off.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/human-in-the-loop.svg[Human in the loop]
+image::../../../../../../../../../../_assets/1eda2774e46712f44870d0a8.svg[Human in the loop]
 
 The complete trip assistant, with its approval step and the `CheckpointFeature`:
 

@@ -47,11 +47,11 @@ weight: 27
 
 1. 请求线程的 applicationContext.getBean() 调用，先同步 singletonObjects 判断 Bean 是否存在，不存在就同步 beanDefinitionMap 进行初始化，并再次同步 singletonObjects 写入 Bean 实例缓存。 
 
-    ![deadlock](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/lock-get-bean.jpg)  
+    ![deadlock](../../../../../../_assets/7d4ee24ae6fafe0482933d8c.webp)  
 
 2. 而 Spring 初始化线程，因不需要判断 Bean 的存在，直接同步 beanDefinitionMap 进行初始化，并同步 singletonObjects 写入 Bean 实例缓存。
   
-    ![/user-guide/images/lock-init-context.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/lock-init-context.jpg)  
+    ![/user-guide/images/lock-init-context.jpg](../../../../../../_assets/855e2683ef04ccc0e9c48b90.webp)  
 
     这样就导致 getBean 线程，先锁 singletonObjects，再锁 beanDefinitionMap，再次锁 singletonObjects。  
 而 Spring 初始化线程，先锁 beanDefinitionMap，再锁 singletonObjects。反向锁导致线程死锁，不能提供服务，启动不了。  

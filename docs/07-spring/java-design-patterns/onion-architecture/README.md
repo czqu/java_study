@@ -46,7 +46,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Onion Architecture class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/onion-architecture/etc/onion-architecture.png)
+![Onion Architecture class diagram](../../../_assets/2d91340a2503eb48169f91c1.webp)
 
 Request flow in this implementation:
 

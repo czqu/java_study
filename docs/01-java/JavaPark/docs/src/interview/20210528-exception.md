@@ -12,7 +12,7 @@
 
 ### 异常类层次结构
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/interview/assets/20210528-exception/1c84229f69d297378acbb67640945140.webp)
+![](../../../../../_assets/011d5bbe1942c6e9a91dc061.webp)
 
 从结构图可以看出，所有异常均继承自 `Throwable` 类，它有两个重要的子类：`Exception` 和 `Error` ，各自又包含大量子类。
 
@@ -95,7 +95,7 @@ try (Scanner scanner = new Scanner(new File("D:/demo.txt"))) {
 
 Java 中，异常处理机制分为 **声明异常、抛出异常和捕获异常**，根据异常的情况，可以对异常进行不同处理：
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/interview/assets/20210528-exception/f0e6de0123d88bb0f33ef3e5048de1ed.webp)
+![](../../../../../_assets/6855ac9b276edf438534e800.webp)
 
 ### 声明异常
 

@@ -216,7 +216,7 @@ APISIX 中一些插件添加了自己的 control API。如果你对他们感兴�
 
 如果你使用浏览器访问该 API，你将得到一个网页：
 
-![Health Check Status Page](https://raw.githubusercontent.com/apache/apisix/master/docs/assets/images/health_check_status_page.png)
+![Health Check Status Page](../../../../../_assets/bb73c053fbca7c367a5ed229.webp)
 
 ### GET /v1/healthcheck/{src_type}/{src_id}/checkers
 

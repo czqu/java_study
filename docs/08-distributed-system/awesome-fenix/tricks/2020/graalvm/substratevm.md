@@ -17,9 +17,9 @@
 Substrate VM 带来的好处是能显著降低内存占用及启动时间，由于 HotSpot 本身就会有一定的内存消耗（通常约几十 MB），这对最低也从几 GB 内存起步的大型单体应用来说并不算什么，但在微服务下就是一笔不可忽视的成本。根据 Oracle 官方给出的[测试数据](https://www.infoq.com/presentations/graalvm-performance/)，运行在 Substrate VM 上的小规模应用，其内存占用和启动时间与运行在 HotSpot 相比有了 5 倍到 50 倍的下降，具体结果如下图所示：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/graalvm/images/substrate1.png)
+![](../../../../../_assets/62318e6c14d93f3a56b6c807.webp)
 内存占用对比
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/graalvm/images/substrate2.png)
+![](../../../../../_assets/555e53be52cf82e74855c295.webp)
 启动时间对比
 :::
 

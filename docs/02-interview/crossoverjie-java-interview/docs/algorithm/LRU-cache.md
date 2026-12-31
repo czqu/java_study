@@ -1,4 +1,4 @@
-![](https://i.loli.net/2019/06/26/5d13931b1ef2443865.jpg)
+![](../../../../_assets/322862e5940f84df5ff0f727.webp)
 
 ## 前言
 LRU 是 `Least Recently Used` 的简写，字面意思则是`最近最少使用`。
@@ -676,7 +676,7 @@ public class LRUMap<K, V> {
 
 ### 初始化时
 
-![](https://i.loli.net/2019/06/26/5d13931b9416744111.jpg)
+![](../../../../_assets/521a01bb0272abe11f4c6c20.webp)
 
 ### 写入数据时
 
@@ -685,24 +685,24 @@ LRUMap<String,Integer> lruMap = new LRUMap(3) ;
 lruMap.put("1",1) ;
 ```
 
-![](https://i.loli.net/2019/06/26/5d13931c136d238581.jpg)
+![](../../../../_assets/78bc9cb1f086d1433359d2d9.webp)
 
 
 ```java
 lruMap.put("2",2) ;
 ```
-![](https://i.loli.net/2019/06/26/5d1393217488285452.jpg)
+![](../../../../_assets/b47efcae16a226aaa014f3df.webp)
 
 
 ```java
 lruMap.put("3",3) ;
 ```
-![](https://i.loli.net/2019/06/26/5d139321e34f996391.jpg)
+![](../../../../_assets/bb0d42e2b3abdd991461317f.webp)
 
 ```java
 lruMap.put("4",4) ;
 ```
-![](https://i.loli.net/2019/06/26/5d139322609e214433.jpg)
+![](../../../../_assets/c869801f9fbab35e4670e4cb.webp)
 
 
 ### 获取数据时
@@ -713,7 +713,7 @@ lruMap.put("4",4) ;
 Integer integer = lruMap.get("2");
 ```
 
-![](https://i.loli.net/2019/06/26/5d139322ea89567527.jpg)
+![](../../../../_assets/83741d89f22d178dec29274c.webp)
 
 通过以上几张图应该是很好理解数据是如何存放的了。
 

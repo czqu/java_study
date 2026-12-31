@@ -78,7 +78,7 @@ MySQL 是一种关系型数据库，说到关系，那么就离不开表与表�
 
 下面就开始我们的 SQL 语句学习之旅，首先你需要启动 MySQL 服务，我这里是 mac 电脑，所以我直接可以启动 
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184210825-1964780663.png)
+![](../../../../_assets/276f6ce747c807ded8a10a20.webp)
 
 然后我们使用命令行的方式连接数据库，打开 `iterm`，输入下面
 
@@ -88,7 +88,7 @@ MacBook:~ mr.l$ mysql -uroot -p
 
 就可以连接到数据库了
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184229549-872839062.png)
+![](../../../../_assets/21a4c3d882cd8463fcc69290.webp)
 
 在上面命令中，`mysql` 代表客户端命令，`- u` 表示后面需要连接的用户，`-p` 表示需要输入此用户的密码。在你输入用户名和密码后，如果成功登陆，会显示一个欢迎界面（如上图 ）和 `mysql>` 提示符。
 
@@ -101,7 +101,7 @@ MacBook:~ mr.l$ mysql -uroot -p
 
 然后需要做的事情是什么？我们最终想要学习 SQL 语句，SQL 语句肯定是要查询数据，通过数据来体现出来表的关联关系，所以我们需要数据，那么数据存在哪里呢？数据存储的位置被称为 `表(table)`，表存储的位置被称为 `数据库(database)`，所以我们需要先建数据库后面再建表然后插入数据，再进行查询。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184512447-345525712.png)
+![](../../../../_assets/530f9d814fa64a6377930e38.webp)
 
 所以我们首先要做的就是创建数据库，创建数据库可以直接使用指令
 
@@ -117,13 +117,13 @@ create database cxuandb;
 
 注意最后的 `;` 结束语法一定不要丢掉，否则 MySQL 会认为你的命令没有输出完，敲 enter 后会直接换行输出
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184520645-1022906469.png)
+![](../../../../_assets/14ebe5056141c1ed204664f6.webp)
 
 创建完成后，会提示 **Query OK, 1 row affected**，这段语句什么意思呢？ Query OK 表示的就是查询完成，为什么会显示这个？因为所有的 DDL 和 DML 操作执行完成后都会提示这个， 也可以理解为操作成功。后面跟着的 **1 row affected ** 表示的是影响的行数，`()` 内显示的是你执行这条命令所耗费的时间，也就是 0.03 秒。
 
 上图我们成功创建了一个 cxuandb 的数据库，此时我们还想创建一个数据库，我们再执行相同的指令，结果提示
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184527809-1419513101.png)
+![](../../../../_assets/7e0ea5c8312448b28f0f6cc0.webp)
 
 提示我们不能再创建数据库了，数据库已经存在。这时候我就有疑问了，我怎么知道都有哪些数据库呢？别我再想创建一个数据库又告诉我已经存在，这时候可以使用 `show databases` 命令来查看你的 MySQL 已有的数据库
 
@@ -133,7 +133,7 @@ show databases;
 
 执行完成后的结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184541874-282083027.png)
+![](../../../../_assets/c5be8415d759f87ca5d7bd79.webp)
 
 因为数据库我之前已经使用过，这里就需要解释一下，除了刚刚新创建成功的 cxuandb 外，`informationn_schema` 、`performannce_schema` 和 `sys` 都是系统自带的数据库，是安装 MySQL 默认创建的数据库。它们各自表示
 
@@ -151,7 +151,7 @@ use cxuandb
 
 这样就成功切换为了 cxuandb 数据库，我们可以在此数据库下进行建表、查看基本信息等操作。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184549507-1466480536.png)
+![](../../../../_assets/122fe4917ba7f909b795ddaa.webp)
 
 比如想要看康康我们新建的数据库里面有没有其他表
 
@@ -195,7 +195,7 @@ CREATE TABLE 表名称
 
 这样就很清楚了吧，列名称就是列的名字，紧跟着列名后面就是数据类型，然后是约束，为什么要这么设计？举个例子你就清楚了，比如 cxuan 刚被生出来就被打印上了标签
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184602326-2133867639.png)
+![](../../../../_assets/72ecba3b44ea87edc184858e.webp)
 
 比如我们创建一个表，里面有 5 个字段，姓名(name)、性别(sex)、年龄(age)、何时雇佣(hiredate)、薪资待遇(wage)，建表语句如下
 
@@ -205,7 +205,7 @@ create table job(name varchar(20), sex varchar(2), age int(2), hiredate date, wa
 
 事实证明这条建表语句还是没问题的，建表完成后可以使用 `DESC tablename` 查看表的基本信息
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184612352-1291930831.png)
+![](../../../../_assets/44e7f7b9d93a5473e257f17b.webp)
 
 `DESC` 命令会查看表的定义，但是输出的信息还不够全面，所以，如果想要查看更全的信息，还要通过查看表的创建语句的 SQL 来得到
 
@@ -213,11 +213,11 @@ create table job(name varchar(20), sex varchar(2), age int(2), hiredate date, wa
 show create table job \G;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184619547-752099944.png)
+![](../../../../_assets/c9e8ca067e67f3d7fa70d7c7.webp)
 
 可以看到，除了看到表定义之外，还看到了表的 `engine(存储引擎)` 为 InnoDB 存储引擎，`\G` 使得记录能够竖着排列，如果不用 `\G` 的话，效果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184627261-1437313767.png)
+![](../../../../_assets/15d74790400e7673fae28793.webp)
 
 #### 删除表
 
@@ -251,7 +251,7 @@ ALTER TABLE tb MODIFY [COLUMN] column_definition [FIRST | AFTER col_name];
 alter table job modify name varchar(25);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184638641-2062081207.png)
+![](../../../../_assets/59686de47287bfee0f2d1b41.webp)
 
 也可以对表结构进行修改，比如增加一个字段
 
@@ -259,7 +259,7 @@ alter table job modify name varchar(25);
 alter table job add home varchar(30);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184649104-1621585768.png)
+![](../../../../_assets/e94a3bda6c8aa04d74f4abc4.webp)
 
 将新添加的表的字段进行删除
 
@@ -267,7 +267,7 @@ alter table job add home varchar(30);
 alter table job drop column home;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184657039-1599824555.png)
+![](../../../../_assets/59fbf304b6d3b1b2f0511700.webp)
 
 可以对表中字段的名称进行修改，比如吧 wage 改为 salary
 
@@ -275,7 +275,7 @@ alter table job drop column home;
 alter table job change wage salary decimal(10,2);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184729122-359547656.png)
+![](../../../../_assets/b18b2afcca152d3fcb82ed26.webp)
 
 修改字段的排列顺序，我们前面介绍过修改语法涉及到一个顺序问题，都有一个可选项 **first | after ** column_name，这个选项可以用来修改表中字段的位置，默认 ADD 是在添加为表中最后一个字段，而 **CHANGE/MODIFY** 不会改变字段位置。比如 
 
@@ -283,7 +283,7 @@ alter table job change wage salary decimal(10,2);
 alter table job add birthday after hiredate;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184737821-1296328742.png)
+![](../../../../_assets/0a33575571a88eea1665aba1.webp)
 
 可以对表名进行修改，例如将 job 表改为 worker
 
@@ -325,11 +325,11 @@ insert into job values("cxuan02","男",25,"2020-06-01","1995-04-23",12000);
 insert into job(name,sex,birthday,salary) values("cxuan03","男","1992-08-23",15000);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184753144-137670219.png)
+![](../../../../_assets/64b07fc91ce238a36cfcb45b.webp)
 
 我们看一下实际插入的数据
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184800553-229122934.png)
+![](../../../../_assets/4ac69aa4f2c0be8bf0fcb01a.webp)
 
 我们可以看到有一行两个字段显示 NULL。在 MySQL 中，insert 语句还有一个很好的特性，就是一次可以插入多条记录
 
@@ -373,7 +373,7 @@ DELETE FROM tablename [WHERE CONDITION]
 delete from job where name = 'cxuan03';
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184811486-2027517336.png)
+![](../../../../_assets/503de501eae1ba6ae0c0a7d4.webp)
 
 在 MySQL 中，删除语句也可以不指定 where 条件，直接使用
 
@@ -401,7 +401,7 @@ SELECT * FROM tablename;
 select * from job;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184822392-1352714360.png)
+![](../../../../_assets/e9687880fafdff3ab731289e.webp)
 
 其中 * 是查询出所有的数据，当然，你也可以查询出指定的数据项
 
@@ -419,11 +419,11 @@ select name,sex,age,hiredate,birthday,salary from job;
 
 为了演示效果，我们先向数据库中插入批量数据，插入完成后的表结构如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184832074-424163971.png)
+![](../../../../_assets/f5cf204a756ee6ad2a61a589.webp)
 
 下面我们使用 distinct 来对 age 去重来看一下效果
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184838690-1316693279.png)
+![](../../../../_assets/f14f86e51c5d09494428d028.webp)
 
 你会发现只有两个不同的值，其他和 25 重复的值被过滤掉了，所以我们使用 distinct 来进行去重
 
@@ -435,7 +435,7 @@ select name,sex,age,hiredate,birthday,salary from job;
 select * from job where age = 24;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184847396-1752526738.png)
+![](../../../../_assets/168d18b86b0ddfca0ff37541.webp)
 
 where 条件语句后面会跟一个判断的运算符 `=`，除了 `=` 号比较外，还可以使用 **>、<、>=、<=、!=** 等比较运算符；例如
 
@@ -451,7 +451,7 @@ select * from job where age >= 24;
 select * from job where age >= 24 and salary > 8000;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184902515-191573122.png)
+![](../../../../_assets/e160dea446b99e40a069f4bb.webp)
 
 多个条件之间还可以使用 or、and 等逻辑运算符进行多条件联合查询，运算符会在以后章节中详细讲解。
 
@@ -467,7 +467,7 @@ SELECT * FROM tablename [WHERE CONDITION] [ORDER BY field1 [DESC|ASC] ， field2
 
 为了演示功能，我们先把表中的 `salary` 工资列进行修改，修改完成后的表记录如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621184912300-2134566316.png)
+![](../../../../_assets/4c2b85b6635adf3a47685c3f.webp)
 
 下面我们按照工资进行排序，SQL 语句如下
 
@@ -477,7 +477,7 @@ select * from job order by salary desc;
 
 语句执行完成后的结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185833027-2107613390.png)
+![](../../../../_assets/8d3d1e0e95f740adf33fd1a7.webp)
 
 这是对一个字段进行排序的结果，也可以对多个字段进行排序，但是需要注意一点
 
@@ -493,7 +493,7 @@ select * from job order by salary desc;
 select * from job limit 3;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185840912-364045756.png)
+![](../../../../_assets/a1701ef278d16648db43eb60.webp)
 
 或者我们对排序后的字段取前三条记录
 
@@ -501,7 +501,7 @@ select * from job limit 3;
 select * from job order by salary limit 3;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185849789-1909637341.png)
+![](../../../../_assets/eafbafee2c02e66b8c3b8214.webp)
 
 上面这种 limit 是从表记录的第 0 条开始取，如果从指定记录开始取，比如从第二条开始取，取三条记录，SQL 如下
 
@@ -509,7 +509,7 @@ select * from job order by salary limit 3;
 select * from job order by salary desc limit 2,3;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185857156-532520688.png)
+![](../../../../_assets/4fd0450c89efe4bebc0eac87.webp)
 
 limit 一般经常和 order by 语法一起实现分页查询。
 
@@ -532,13 +532,13 @@ limit 一般经常和 order by 语法一起实现分页查询。
 select sum(salary) from job;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185906084-899006342.png)
+![](../../../../_assets/5d21b9d39027dee6fb0d41c3.webp)
 
 ```mysql
 select max(salary),min(salary) from job;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185912764-1097248441.png)
+![](../../../../_assets/33b2f3e19bca7aefe4a02b76.webp)
 
 
 比如我们要统计 job 表中人员的数量
@@ -549,7 +549,7 @@ select count(1) from job;
 
 统计完成后的结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185922642-1036865007.png)
+![](../../../../_assets/aff3e33fbd0e97a6d022b5c9.webp)
 
 我们可以按照 job 表中的年龄来进行对应的统计
 
@@ -557,7 +557,7 @@ select count(1) from job;
 select age,count(1) from job group by age;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185934545-786151024.png)
+![](../../../../_assets/9d2a4f66410444f37d0ff6da.webp)
 
 既要统计各年龄段的人数，又要统计总人数
 
@@ -565,7 +565,7 @@ select age,count(1) from job group by age;
 select age,count(1) from job group by age with rollup;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185943252-402965983.png)
+![](../../../../_assets/d747db778bafb2c9df60ef0f.webp)
 
 在此基础上进行分组，统计数量大于 1 的记录
 
@@ -573,7 +573,7 @@ select age,count(1) from job group by age with rollup;
 select age,count(1) from job group by age with rollup having count(1) > 1;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621185950119-1582146780.png)
+![](../../../../_assets/83747d098f9b22a8b3e435dc.webp)
 
 #### 表连接
 
@@ -583,7 +583,7 @@ select age,count(1) from job group by age with rollup having count(1) > 1;
 
 为了演示表连接的功能，我们为 job 表加一个 `type` 字段表示工作类型，增加一个 job_type 表表示具体的工作种类，如下所示
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190004692-1801174732.png)
+![](../../../../_assets/95f3072be846593bc4627ba0.webp)
 
 下面开始我们的演示
 
@@ -593,7 +593,7 @@ select age,count(1) from job group by age with rollup having count(1) > 1;
 select job.name,job_type.name from job,job_type where job.type = job_type.type;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190013350-1456980617.png)
+![](../../../../_assets/fe5db063cd3a6987be644fa1.webp)
 
 上面这种连接使用的是内连接，除此之外，还有外连接。那么它们之间的区别是啥呢？
 
@@ -608,7 +608,7 @@ select job.name,job_type.name from job,job_type where job.type = job_type.type;
 
 为了演示效果我们在 job 表和 job_type 表中分别添加记录，添加完成后的两表如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190025870-1497583931.png)
+![](../../../../_assets/e44af2f156c0b1443c4ed147.webp)
 
 下面我们进行左外连接查询：查询出 job 表中的 type 和 job_type 表中的 type 匹配的姓名和工作类型
 
@@ -618,7 +618,7 @@ select job.name,job_type.name from job left join job_type on job.type = job_type
 
 查询出来的结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190033766-404494970.png)
+![](../../../../_assets/ddf6e6cea9668ec457fbe86d.webp)
 
 可以看出 cxuan06 也被查询出来了，而 cxuan06 他没有具体的工作类型。
 
@@ -628,7 +628,7 @@ select job.name,job_type.name from job left join job_type on job.type = job_type
 select job.name,job_type.name from job right join job_type on job.type = job_type.type;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190042465-1491793793.png)
+![](../../../../_assets/b9f176ddaf4f65275117f161.webp)
 
 可以看出，job 表中并没有 waiter 和 manager 的角色，但是也被查询出来了。
 
@@ -640,7 +640,7 @@ select job.name,job_type.name from job right join job_type on job.type = job_typ
 select job.* from job where type in (select type from job_type);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190051433-2119390609.png)
+![](../../../../_assets/937e26929facca3c5936f884.webp)
 
 如果自查询数量唯一的话，还可以用 `=` 来替换 `in`
 
@@ -648,7 +648,7 @@ select job.* from job where type in (select type from job_type);
 select * from job where type = (select type from job_type);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190058440-874256119.png)
+![](../../../../_assets/3e6f7f57a5027b5211ccdf74.webp)
 
 意思是自查询不唯一，我们使用 limit 限制一下返回的记录数
 
@@ -656,7 +656,7 @@ select * from job where type = (select type from job_type);
 select * from job where type = (select type from job_type limit 1,1);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190108022-1089820475.png)
+![](../../../../_assets/bc68b7316f63b9bb49fc98f6.webp)
 
 在某些情况下，子查询可以转换为表连接
 
@@ -672,7 +672,7 @@ select type from job union all select type from job_type;
 
 它的结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190116994-1328305683.png)
+![](../../../../_assets/b967ea5f24d645eb0b853fc0.webp)
 
 上述结果是查询 job 表中的 type 字段和 job_type 表中的 type 字段，并把它们进行汇总，可以看出 UNION ALL 只是把所有的结果都列出来了
 
@@ -682,7 +682,7 @@ select type from job union all select type from job_type;
 select type from job union select type from job_type;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190125720-87435274.png)
+![](../../../../_assets/53d295e037bc758257458195.webp)
 
 可以看出 UNION 是对 UNION ALL 使用了 `distinct` 去重处理。
 
@@ -704,7 +704,7 @@ DCL 语句主要是管理数据库权限的时候使用，这类操作一般是 
 ? contents;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190135086-757744875.png)
+![](../../../../_assets/6f6d98c9e1b436e56d42ec55.webp)
 
 我们输入 
 
@@ -714,7 +714,7 @@ DCL 语句主要是管理数据库权限的时候使用，这类操作一般是 
 
 可以查询具体关于权限管理的命令
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190145718-1496109057.png)
+![](../../../../_assets/35b1a9a22a7e1dfaba95ca8c.webp)
 
 比如我们想了解一下数据类型
 
@@ -722,7 +722,7 @@ DCL 语句主要是管理数据库权限的时候使用，这类操作一般是 
 ? Data Types
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190200331-871724438.png)
+![](../../../../_assets/7bb98dbef49afac69890567e.webp)
 
 然后我们想了解一下 `VARCHAR` 的基本定义，可以直接使用
 
@@ -730,7 +730,7 @@ DCL 语句主要是管理数据库权限的时候使用，这类操作一般是 
 ? VARCHAR
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190210416-615312676.png)
+![](../../../../_assets/11e535a388d1d93851b1a7da.webp)
 
 可以看到有关于 VARCHAR 数据类型的详细信息，然后在最下面还有 MySQL 的官方文档，方便我们快速查阅。
 
@@ -742,7 +742,7 @@ DCL 语句主要是管理数据库权限的时候使用，这类操作一般是 
 ? show
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190228856-239291805.png)
+![](../../../../_assets/b928e97fc33355c159c209a9.webp)
 
 能够快速列出一些命令
 
@@ -752,7 +752,7 @@ DCL 语句主要是管理数据库权限的时候使用，这类操作一般是 
 SHOW CREATE DATABASE cxuandb;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190240385-1481651847.png)
+![](../../../../_assets/cba3bb836a363911af0b9de6.webp)
 
 ## MySQL 数据类型
 
@@ -784,13 +784,13 @@ MySQL 支持所有标准的 SQL 数据类型，这些数据类型包括严格数
 
 下面是所有数据类型的汇总
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190251081-1815236873.png)
+![](../../../../_assets/73f1c52684b6bfd46bcd541a.webp)
 
 #### 整数
 
 在整数类型中，按照取值范围和存储方式的不同，分为 
 
-![image-20200613091331344](https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg)
+![image-20200613091331344](../../../../_assets/893dc4f1e696fa350d480647.svg)
 
 * TINYINT ，占用 1 字节
 * SMALLINT，占用 2 字节
@@ -819,7 +819,7 @@ create table test1(aId int, bId int(5));
 desc test1;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190301132-1027215608.png)
+![](../../../../_assets/93a9598615285110590a3794.webp)
 
 整数类型一般配合 `zerofill` 来使用，顾名思义，就是用 0 进行填充，也就是数字位数不够的空间使用 0 进行填充。
 
@@ -830,20 +830,20 @@ alter table test1 modify aId int zerofill;
 
 alter table test1 modify bId int(5) zerofill;
 ```
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190334327-1470129427.png)
+![](../../../../_assets/47a51bab3890d3a9a6cd6514.webp)
 
 
 然后插入两条数据，执行查询操作
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190341271-1155486515.png)
+![](../../../../_assets/d5eaa4f0b7df94443ebff8ed.webp)
 
 如上图所示，使用`zerofill` 可以在数字前面使用 `0` 来进行填充，那么如果宽度超过指定长度后会如何显示？我们来试验一下，向 aId 和 bId 分别插入超过字符限制的数字
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190350832-339742735.png)
+![](../../../../_assets/d8f595814a5537ca98aac77d.webp)
 
 会发现 aId 已经超出了指定范围，那么我们对 aId 插入一个在其允许范围之内的数据
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190357601-2074949238.png)
+![](../../../../_assets/374e3bd6e8e72039051fc820.webp)
 
 会发现，aId 已经插进去了，bId 也插进去了，为什么 bId 显示的是 int(5) 却能够插入 7 位长度的数值呢？
 
@@ -855,7 +855,7 @@ alter table test1 modify bId int(5) zerofill;
 
 小数说的是啥？它其实有两种类型；一种是`浮点数`类型，一种是`定点数`类型；
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190405106-992441313.png)
+![](../../../../_assets/8a10111014e8a518e4497197.webp)
 
 浮点数有两种
 
@@ -882,7 +882,7 @@ insert into test2 values(1234.12,1234.12,1234.12);
 
 这个时候显示的数据就是
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190414326-759308447.png)
+![](../../../../_assets/a76cbc593f17adee03e68906.webp)
 
 然后再向表中插入一些约束之外的数据
 
@@ -890,7 +890,7 @@ insert into test2 values(1234.12,1234.12,1234.12);
 insert into test2 values(1234.123,1234.123,1234.123);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190421622-416039391.png)
+![](../../../../_assets/dd89ca7598c95da6109cb6b3.webp)
 
 发现插入完成后还显示的是 `1234.12`，小数位第三位的值被舍去了。
 
@@ -906,7 +906,7 @@ alter table test2 modify cId decimal;
 
 先查询一下，发现 cId 舍去了小数位。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190429830-10342039.png)
+![](../../../../_assets/396edbcdeb2dea23dc050588.webp)
 
 然后再次插入 1.23，SQL 语句如下
 
@@ -916,7 +916,7 @@ insert into test2 values(1.23,1.23,1.23);
 
 结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190436767-560862744.png)
+![](../../../../_assets/d705ba84693e26517b622e29.webp)
 
 这个时候可以验证
 
@@ -943,11 +943,11 @@ insert into test3 values(1);
 
 发现无法查询出对应结果。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190447290-1479258561.png)
+![](../../../../_assets/937f18207a0ca423d1b2fd6e.webp)
 
 然后我们使用 `hex()` 和 `bin()` 函数进行查询
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190453246-1619452025.png)
+![](../../../../_assets/23985d4a6b035f96b2de7d14.webp)
 
 发现能够查询出对应结果。
 
@@ -959,23 +959,23 @@ insert into test3 values(2);
 
 那么会报错
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190500121-830278688.png)
+![](../../../../_assets/9177f205330a4a72ef0f6ce0.webp)
 
 因为 2 的二进制数表示是 `10`，而表中定义的是 `bit(1)` ，所以无法插入。
 
 那么我们将表字段修改一下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190507326-264451235.png)
+![](../../../../_assets/f9c83154ae0329fe39e1d917.webp)
 
 然后再进行插入，发现已经能够插入了
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190513796-984004702.png)
+![](../../../../_assets/a0cf52a78a4b4152e460c4fd.webp)
 
 ### 日期时间类型
 
 MySQL 中的日期与时间类型，主要包括：**YEAR、TIME、DATE、DATETIME、TIMESTAMP**，每个版本可能不同。下表中列出了这几种类型的属性。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190521314-868311859.png)
+![](../../../../_assets/2562d44e7b6ec230e614a83d.webp)
 
 下面分别来介绍一下
 
@@ -995,7 +995,7 @@ create table test4(id year);
 
 然后我们看一下 test4 的表结构
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190530325-1919999137.png)
+![](../../../../_assets/a3889e8c245edf69453d1c9b.webp)
 
 默认创建的 year 就是 4 位，下面我们向 test4 中插入数据
 
@@ -1005,7 +1005,7 @@ insert into test4 values(2020),('2020');
 
 然后进行查询，发现表示形式是一样的
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190537293-1566418843.png)
+![](../../../../_assets/94422e86de343c46c648d0ee.webp)
 
 使用两位字符串来表示
 
@@ -1015,7 +1015,7 @@ delete from test4;
 insert into test4 values ('0'),('00'),('11'),('88'),('20'),('21');
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190546370-966339455.png)
+![](../../../../_assets/92b8a54c7488dbf69bfb33b9.webp)
 
 使用两位数字来表示
 
@@ -1025,7 +1025,7 @@ delete from test4;
 insert into test4 values (0),(00),(11),(88),(20),(21);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190553517-1568010492.png)
+![](../../../../_assets/478053a8b799df2f15ee04e9.webp)
 
 发现只有前两项不一样。
 
@@ -1043,7 +1043,7 @@ insert into test4 values ('15:11:23'),('20:13'),('2 11:11'),('3 05'),('33');
 
 结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190601105-1909797132.png)
+![](../../../../_assets/38f8b421f1e882903f73c354.webp)
 
 #### DATE 
 
@@ -1055,7 +1055,7 @@ create table test5 (id date);
 
 查看一下 test5 表
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190608660-1023795202.png)
+![](../../../../_assets/d6254b014553e9ba2eb6690e.webp)
 
 然后插入部分数据
 
@@ -1063,7 +1063,7 @@ create table test5 (id date);
 insert into test5 values ('2020-06-13'),('20200613'),(20200613);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190617456-218340680.png)
+![](../../../../_assets/6eae180404454feb45b70712.webp)
 
 DATE 的表示一般很多种，如下所示 DATE 的所有形式
 
@@ -1086,7 +1086,7 @@ create table test6 (id datetime);
 insert into test4 values ('2020-06-13 11:11:11'),(20200613111111),('20200613111111'),(20200613080808);
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190632549-1567105901.png)
+![](../../../../_assets/0f2f5f5a743c01cf4bd6d842.webp)
 
 #### TIMESTAMP
 
@@ -1113,7 +1113,7 @@ select @@sql_mode;
 
 一共有下面这几种模式
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190643347-883134868.png)
+![](../../../../_assets/6aed14d5bcc4803af41d7552.webp)
 
 来源于 https://www.cnblogs.com/Zender/p/8270833.html
 
@@ -1121,7 +1121,7 @@ select @@sql_mode;
 
 MySQL 提供了很多种字符串类型，下面是字符串类型的汇总
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190652649-1363650823.png)
+![](../../../../_assets/a05e947efbfbacce6163f0fa.webp)
 
 下面我们对这些数据类型做一个详细的介绍
 
@@ -1139,7 +1139,7 @@ select length(vc),length(ch) from vctest1;
 
 结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190702555-2071823368.png)
+![](../../../../_assets/5a15033f08ebb6e953133e27.webp)
 
 可以看到 vc 的字符串类型是 varchar ，长度是 5，ch 的字符串类型是 char，长度是 3。可以得出结论，varchar 会保留最后的空格，char 会去掉最后的空格。
 
@@ -1196,7 +1196,7 @@ MySQL 支持的算术运算符包括加、减、乘、除和取余，这类运�
 
 下面简单描述了这些运算符的使用方法
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190714753-1761573897.png)
+![](../../../../_assets/79a3af7ddd5aa3d1bfb22a54.webp)
 
 * `+` 用于获得一个或多个值的和
 * `-` 用于从一个值减去另一个值
@@ -1230,19 +1230,19 @@ MySQL 支持的算术运算符包括加、减、乘、除和取余，这类运�
 
 * = 号运算符，用于比较运算符两侧的操作数是否相等，如果相等则返回 1， 如果不相等则返回 0 ，下面是具体的示例，NULL 不能用于比较，会直接返回 NULL
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190725237-690063826.png)
+![](../../../../_assets/cc5c7ef85e5d425f47487642.webp)
 
 * `<>` 号用于表示不等于，和 `=` 号相反，示例如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190734861-248457477.png)
+![](../../../../_assets/28b29a57f4cdfdfab48cab6f.webp)
 
 * `<=>` NULL-safe 的等于运算符，与 = 号最大的区别在于可以比较 NULL 值
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190741587-1156465888.png)
+![](../../../../_assets/b9b683ddee28aa71d75eaa88.webp)
 
 * `<` 号运算符，当左侧操作数小于右侧操作数时，返回值为 1， 否则其返回值为 0。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190747851-2073502192.png)
+![](../../../../_assets/5851732b9fafb3aec8324a66.webp)
 
 * 和上面同理，只不过是满足 <= 的时候返回 1 ，否则 > 返回 0。这里我有个疑问，为什么
 
@@ -1258,27 +1258,27 @@ select 'a' >= 'b'; /* 返回 0 呢*/
 
 * `BETWEEN` 运算符的使用格式是 **a BETWEEN min AND max** ，当 a 大于等于 min 并且小于等于 max 时，返回 1，否则返回 0 。操作数类型不同的时候，会转换成相同的数据类型再进行处理。比如
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190755804-142006031.png)
+![](../../../../_assets/e15fa5b08e433b374c73b8a7.webp)
 
 * `IS NULL` 和 `IS NOT NULL` 表示的是是否为 NULL，ISNULL 为 true 返回 1，否则返回 0 ；IS NOT NULL 同理
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190803065-445657190.png)
+![](../../../../_assets/49e3ced1225196160c43d701.webp)
 
 * `IN` 这个比较操作符判断某个值是否在一个集合中，使用方式是 xxx in (value1,value2,value3) 
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190810645-1482604201.png)
+![](../../../../_assets/114c684ab79ebd7367781606.webp)
 
 * `LIKE` 运算符的格式是 `xxx LIKE %123%`，比如如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190817373-1291407388.png)
+![](../../../../_assets/b2bbf98a794a083eba9a16a6.webp)
 
 当 like 后面跟的是 `123%` 的时候， xxx 如果是 123 则返回 1，如果是 123xxx 也返回 1，如果是 12 或者 1 就返回 0 。123 是一个整体。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190829886-66771842.png)
+![](../../../../_assets/fe5255938a9555bf56987722.webp)
 
 * `REGEX` 运算符的格式是 `s REGEXP str` ，匹配时返回值为 1，否则返回 0 。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190836498-182047263.png)
+![](../../../../_assets/40fb6b36268a4067522afa97.webp)
 
 后面会详细介绍 regexp 的用法。
 
@@ -1297,19 +1297,19 @@ select 'a' >= 'b'; /* 返回 0 呢*/
 
 * `NOT` 或者是 `!` 表示的是逻辑非，当操作数为 0（假） ，则返回值为 1，否则值为 0。但是有一点除外，那就是 NOT NULL 的返回值为 NULL
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190844738-1081528893.png)
+![](../../../../_assets/ecc1df96c31ca537723f63ce.webp)
 
 * `AND` 和 `&&` 表示的是逻辑与的逻辑，当所有操作数为非零值并且不为 NULL 时，结果为 1，但凡是有一个 0 则返回 0，操作数中有一个 null 则返回 null
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190852959-2058062871.png)
+![](../../../../_assets/fa14585ed0cddfb20ac4e824.webp)
 
 * `OR` 和 `||` 表示的是逻辑或，当两个操作数均为非 NULL 值时，如有任意一个操作数为非零值，则结果为 1，否则结果为 0。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190859798-1861461229.png)
+![](../../../../_assets/6464918d6308f2f20ce0ad8c.webp)
 
 * `XOR` 表示逻辑异或，当任意一个操作数为 NULL 时，返回值为 NULL。对于非 NULL 的操作数，如果两个的逻辑真假值相异，则返回结果 1；否则返回 0。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190907258-1147804699.png)
+![](../../../../_assets/d7afbfbdcc69dde3f8d0b0b1.webp)
 
 ### 位运算符
 
@@ -1328,35 +1328,35 @@ select 'a' >= 'b'; /* 返回 0 呢*/
 
 * `位与` 指的就是按位与，把 & 双方转换为二进制再进行 & 操作
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190917512-1880792103.png)
+![](../../../../_assets/6e472cd3fec5813f856d4430.webp)
 
 按位与是一个数值减小的操作
 
 * `位或` 指的就是按位或，把 | 双方转换为二进制再进行 | 操作
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190923763-645636210.png)
+![](../../../../_assets/ef10803949bad42622d44532.webp)
 
 位或是一个数值增大的操作
 
 * `位异或` 指的就是对操作数的二进制位做异或操作
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190931813-835487680.png)
+![](../../../../_assets/e4c9ce8820c810c1870351d2.webp)
 
 * `位取反` 指的就是对操作数的二进制位做 `NOT` 操作，这里的操作数只能是一位，下面看一个经典的取反例子：对 1 做位取反，具体如下所示：
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190937941-219612738.png)
+![](../../../../_assets/ce90996292b6c3911a2aa881.webp)
 
 为什么会有这种现象，因为在 MySQL 中，常量数字默认会以 8 个字节来显示，8 个字节就是 64 位，常量 1 的二进制表示 63 个 `0`，加 1 个 `1` ， 位取反后就是 63 个 `1` 加一个 `0` ， 转换为二进制后就是 18446744073709551614，我们可以使用 **select bin()** 查看一下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621190945479-1261639588.png)
+![](../../../../_assets/aada78cd32745a0b1c2b6ebd.webp)
 
 * `位右移` 是对左操作数向右移动指定位数，例如 50 >> 3，就是对 50 取其二进制然后向右移三位，左边补上 0 ，转换结果如下
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191002650-1790158533.png)
+![](../../../../_assets/04717ebb63251e6647340c86.webp)
 
 * `位左移` 与位右移相反，是对左操作数向左移动指定位数，例如 20 << 2
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191013463-112700213.png)
+![](../../../../_assets/49e2f204b243679ecec4ee0c.webp)
 
 ## MySQL 常用函数
 
@@ -1388,51 +1388,51 @@ select 'a' >= 'b'; /* 返回 0 呢*/
 
 * LOWER(str) 和 UPPER(str) 函数：用于转换大小写
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191023868-1180414321.png)
+![](../../../../_assets/2aed95f855638737f9542c0b.webp)
 
 * CONCAT(s1,s2 ... sn) ：把传入的参数拼接成一个字符串
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191029939-1245733967.png)
+![](../../../../_assets/f09b16c20eb375401e0a0790.webp)
 
 上面把 `c xu an` 拼接成为了一个字符串，另外需要注意一点，任何和 NULL 进行字符串拼接的结果都是 NULL。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191036527-900368959.png)
+![](../../../../_assets/d44e4cd8004a413032264f23.webp)
 
 * LEFT(str,x) 和 RIGHT(str,x) 函数：分别返回字符串最左边的 x 个字符和最右边的 x 个字符。如果第二个参数是 NULL，那么将不会返回任何字符串
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191048132-2112982563.png)
+![](../../../../_assets/2791691f285aa4254b7edfaa.webp)
 
 * INSERT(str,x,y,instr) ： 将字符串 str 从指定 x 的位置开始， 取 y 个长度的字串替换为 instr。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191055230-407223724.png)
+![](../../../../_assets/13393679964269017acc9896.webp)
 
 * LTRIM(str) 和 RTRIM(str) 分别表示去掉字符串 str 左侧和右侧的空格
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191103526-1822256316.png)
+![](../../../../_assets/9d852252dadb96dde9ea6bce.webp)
 
 * REPEAT(str,x) 函数：返回 str 重复 x 次的结果
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191111685-440396397.png)
+![](../../../../_assets/adbe9741489cc09024cf8377.webp)
 
 * TRIM(str) 函数：用于去掉目标字符串的空格
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191119119-1227375535.png)
+![](../../../../_assets/a09addbcc02cddc11366379e.webp)
 
 * SUBSTRING(str,x,y) 函数：返回从字符串 str 中第 x 位置起 y 个字符长度的字符串
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191125284-1785064004.png)
+![](../../../../_assets/1aaac9e82c60ff53b565e04d.webp)
 
 * LPAD(str,n,pad) 和 RPAD(str,n,pad) 函数：用字符串 pad 对 str 左边和右边进行填充，直到长度为 n 个字符长度
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191131796-1920054468.png)
+![](../../../../_assets/be4778af120953262e797caf.webp)
 
 * STRCMP(s1,s2) 用于比较字符串 s1 和 s2 的 ASCII 值大小。如果 s1 < s2，则返回 -1；如果 s1 = s2 ，返回 0 ；如果 s1 > s2 ，返回 1。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191139600-1982730833.png)
+![](../../../../_assets/ddfe24c527dc417906891700.webp)
 
 * REPLACE(str,a,b) : 用字符串 b 替换字符串 str 种所有出现的字符串 a
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191146695-991154817.png)
+![](../../../../_assets/9f21db094e3521c8ffddfaf1.webp)
 
 ### 数值函数
 
@@ -1452,31 +1452,31 @@ MySQL 支持数值函数，这些函数能够处理很多数值运算。下面�
 
 * ABS(x) 函数：返回 x 的绝对值
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191159438-1901367850.png)
+![](../../../../_assets/46d2b343f0166e7ebe93dcd4.webp)
 
 * CEIL(x) 函数： 返回大于 x 的整数
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191206305-1318889217.png)
+![](../../../../_assets/fa43dd8012af45bb78427906.webp)
 
 * MOD(x,y)，对 x 和 y 进行取模操作
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191213840-1660963808.png)
+![](../../../../_assets/b4d65450109dda997e26b12e.webp)
 
 * ROUND(x,y) 返回 x 四舍五入后保留 y 位小数的值；如果是整数，那么 y 位就是 0 ；如果不指定 y ，那么 y 默认也是 0 。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191223700-871496702.png)
+![](../../../../_assets/f2a22d8f7886c9e16ebabd11.webp)
 
 * FLOOR(x) : 返回小于 x 的最大整数，用法与 CEIL 相反
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191230311-1725783253.png)
+![](../../../../_assets/bb46964ef90d233cd3d1f4a0.webp)
 
 * TRUNCATE(x,y): 返回数字 x 截断为 y 位小数的结果， TRUNCATE 知识截断，并不是四舍五入。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191237831-1256203391.png)
+![](../../../../_assets/4db06cdef8ee8a639f0f2a16.webp)
 
 * RAND() ：返回 0 到 1 的随机值
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191244983-1131057062.png)
+![](../../../../_assets/0e94a008787eb6b030904e54.webp)
 
 ### 日期和时间函数
 
@@ -1502,35 +1502,35 @@ MySQL 支持数值函数，这些函数能够处理很多数值运算。下面�
 
 * NOW(): 返回当前的日期和时间
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191253918-1526292639.png)
+![](../../../../_assets/f02ae231714a38d9744ea2ed.webp)
 
 * WEEK(DATE) 和 YEAR(DATE) ：前者返回的是一年中的第几周，后者返回的是给定日期的哪一年
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191302742-1840072675.png)
+![](../../../../_assets/07494c31aba7ccaf46a6d26a.webp)
 
 * HOUR(time) 和 MINUTE(time) : 返回给定时间的小时，后者返回给定时间的分钟
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191309666-329841314.png)
+![](../../../../_assets/bfcb04bf8f480b1392630128.webp)
 
 * MONTHNAME(date) 函数：返回 date 的英文月份
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191317786-1909780427.png)
+![](../../../../_assets/5f6716b98aad4df44ce51645.webp)
 
 * CURDATE() 函数：返回当前日期，只包含年月日
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191328117-1591627113.png)
+![](../../../../_assets/d34b4682dd8fe4e1d1f46de4.webp)
 
 * CURTIME() 函数：返回当前时间，只包含时分秒
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191334745-1209893325.png)
+![](../../../../_assets/e6b62c7297029fe78edd8e7b.webp)
 
 * UNIX_TIMESTAMP(date) : 返回 UNIX 的时间戳
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191341908-130213625.png)
+![](../../../../_assets/b0175dbddc28a2987b04dc37.webp)
 
 * FROM_UNIXTIME(date) : 返回 UNIXTIME 时间戳的日期值，和 UNIX_TIMESTAMP 相反
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191349445-723883543.png)
+![](../../../../_assets/3255e28a1ec030cc5539bd7b.webp)
 
 * DATE_FORMAT(date,fmt) 函数：按照字符串 fmt 对 date 进行格式化，格式化后按照指定日期格式显示
 
@@ -1538,7 +1538,7 @@ MySQL 支持数值函数，这些函数能够处理很多数值运算。下面�
 
 我们演示一下将当前日期显示为**年月日**的这种形式，使用的日期格式是 **%M %D %Y**。
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191357587-989325473.png)
+![](../../../../_assets/ebf4129106ab681e0866859f.webp)
 
 * DATE_ADD(date, interval, expr type) 函数：返回与所给日期 date 相差 interval 时间段的日期
 
@@ -1562,7 +1562,7 @@ interval 表示间隔类型的关键字，expr 是表达式，这个表达式对
 
 * DATE_DIFF(date1, date2) 用来计算两个日期之间相差的天数
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191407239-2014544934.png)
+![](../../../../_assets/3c32be94e1edf147f83db26c.webp)
 
 查看离 2021 - 01 - 01 还有多少天
 
@@ -1595,35 +1595,35 @@ interval 表示间隔类型的关键字，expr 是表达式，这个表达式对
 
 * VERSION: 返回当前数据库版本
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191416707-2068012968.png)
+![](../../../../_assets/b3c21d08eb1185deadbc81e7.webp)
 
 * DATABASE: 返回当前的数据库名
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191423533-702299399.png)
+![](../../../../_assets/c284c1273628e235e9bdc1e6.webp)
 
 * USER : 返回当前登录用户名
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191429628-580411417.png)
+![](../../../../_assets/9952e6af5b1b3802f34d6e75.webp)
 
 * PASSWORD(str) : 返回字符串的加密版本，例如
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191436903-282181600.png)
+![](../../../../_assets/68bffef44cfe655171bdfea5.webp)
 
 * MD5(str) 函数：返回字符串 str 的 MD5 值
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191443736-91163215.png)
+![](../../../../_assets/d891e3aa112b58d5a11e24d7.webp)
 
 * INET_ATON(IP): 返回 IP 的网络字节序列
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191449939-1519184089.png)
+![](../../../../_assets/f479c89d5a20d5e5565218f2.webp)
 
 * INET_NTOA(num)函数：返回网络字节序列代表的 IP 地址，与 INET_ATON 相对
 
-![](https://img2020.cnblogs.com/blog/1515111/202006/1515111-20200621191456179-1463478735.png)
+![](../../../../_assets/23b3996a504b838fc64e0bf5.webp)
 
 
 
-![image-20210716163352584](https://tva1.sinaimg.cn/large/008i3skNly1gsivkbczxoj31l20t8al5.jpg)
+![image-20210716163352584](../../../../_assets/7b8c66e3a29bc29bca0f3cd5.webp)
 
-![image-20210716163433337](https://tva1.sinaimg.cn/large/008i3skNly1gsivl4khz9j31d60h8mze.jpg)
+![image-20210716163433337](../../../../_assets/2371f14dbf9dbadfc6ffd37b.webp)
 

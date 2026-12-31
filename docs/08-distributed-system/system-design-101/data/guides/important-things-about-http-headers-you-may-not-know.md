@@ -11,7 +11,7 @@ tags:
   - Headers
 ---
 
-![](https://assets.bytebytego.com/diagrams/0231-http-header.png)
+![](../../../../_assets/035ee79ea52d136099b0f4ca.webp)
 
 HTTP requests are like asking for something from a server, and HTTP responses are the server's replies. It's like sending a message and receiving a reply.
 

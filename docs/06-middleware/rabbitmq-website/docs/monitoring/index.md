@@ -240,19 +240,19 @@ tool provides.
 An overview page with key runtime metrics:
 
 <figure>
-![rabbitmq-diagnostics observer overview](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/monitoring/diagnostics-observer-overview.png)
+![rabbitmq-diagnostics observer overview](../../../../_assets/09be1dca9dcac263b5bb8802.webp)
 </figure>
 
 Memory allocator stats:
 
 <figure>
-![rabbitmq-diagnostics memory breakdown](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/monitoring/diagnostics-observer-heap-inspector.png)
+![rabbitmq-diagnostics memory breakdown](../../../../_assets/00b53ecebe9a0b6288c1b009.webp)
 </figure>
 
 A client connection process metrics:
 
 <figure>
-![rabbitmq-diagnostics connection process](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/monitoring/diagnostics-observer-connection-process.png)
+![rabbitmq-diagnostics connection process](../../../../_assets/9321574226539827d3adf5be.webp)
 </figure>
 
 

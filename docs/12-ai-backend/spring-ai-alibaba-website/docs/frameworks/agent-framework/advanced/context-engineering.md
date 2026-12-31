@@ -35,7 +35,7 @@ keywords:
 1. **模型调用** - 使用提示和可用工具调用 LLM，返回响应或执行工具的请求
 2. **工具执行** - 执行 LLM 请求的工具，返回工具结果
 
-![reactagent](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/agents/reactagent.png)
+![reactagent](../../../../../../_assets/3d9951fa9bb9bbab2ee5132e.webp)
 
 此循环持续进行，直到 LLM 决定任务完成并退出。
 

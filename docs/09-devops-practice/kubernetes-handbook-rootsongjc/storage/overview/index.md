@@ -15,7 +15,7 @@ Kubernetes 存储系统通过抽象与解耦，实现了持久化存储的灵活
 
 下图展示了 Kubernetes 存储系统的主要组件及其协作关系。
 
-![Kubernetes 存储系统架构图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/storage-system-architecture.svg)
+![Kubernetes 存储系统架构图](../../../../_assets/89e9f9c5defae84c76cd2660.svg)
 
 Kubernetes 存储系统由控制面、节点组件、存储资源和外部插件等部分组成，共同实现持久化存储的全生命周期管理。
 
@@ -30,7 +30,7 @@ Kubernetes 存储系统由控制面、节点组件、存储资源和外部插件
 
 卷在 Pod 规范中声明，并挂载到容器。不同类型的卷有不同的生命周期和后端介质。
 
-![Pod 与卷的挂载关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/pod-volume-mounts.svg)
+![Pod 与卷的挂载关系](../../../../_assets/898eb382a6c3703e186c37b8.svg)
 
 卷类型主要包括：
 
@@ -45,7 +45,7 @@ Kubernetes 通过 PV/PVC 子系统实现存储的“提供”与“消费”解�
 - **PersistentVolume（PV）**：由管理员预先创建或通过 StorageClass 动态供应的存储资源
 - **PersistentVolumeClaim（PVC）**：用户对存储的请求
 
-![PV/PVC 绑定与卷类型关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/pv-pvc-binding-and-types.svg)
+![PV/PVC 绑定与卷类型关系](../../../../_assets/88995b7ea78b05298da5f9e0.svg)
 
 PV 与 PVC 的生命周期：
 
@@ -77,7 +77,7 @@ PV 与 PVC 的生命周期：
 
 StorageClass 允许管理员定义不同的存储“类别”，如性能、备份策略等。
 
-![StorageClass 关系图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/storageclass-relationships.svg)
+![StorageClass 关系图](../../../../_assets/58188e1d15e2951731eba889.svg)
 
 StorageClass 主要字段：
 
@@ -104,7 +104,7 @@ StorageClass 主要字段：
 
 快照可为卷创建时间点副本，常用于备份等场景。
 
-![卷快照资源关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/volume-snapshot-resources.svg)
+![卷快照资源关系](../../../../_assets/4944ff3075774556f53aec90.svg)
 
 关键资源：
 
@@ -150,7 +150,7 @@ CSI 驱动可上报卷异常，分为：
 
 CSI 标准化了存储系统与编排器的集成方式，便于供应商开发通用插件。
 
-![CSI 组件交互图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/csi-component-interaction.svg)
+![CSI 组件交互图](../../../../_assets/4368b5378b05472a7df7527b.svg)
 
 CSI 优势：
 
@@ -180,7 +180,7 @@ CSI 支持：供应/删除、挂载/卸载、快照、扩容、指标、健康�
 
 {{< /table >}}
 
-![通用临时卷生命周期](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/ephemeral-volume-lifecycle.svg)
+![通用临时卷生命周期](../../../../_assets/ecd9f9cd1cea6f5e180053c7.svg)
 
 Generic Ephemeral Volume 的 PVC 生命周期与 Pod 绑定，Pod 删除后 PVC 及底层卷也被删除。
 
@@ -210,7 +210,7 @@ Kubernetes 还支持动态卷限制，自动识别节点类型和驱动上报的
 
 ## 存储系统生命周期
 
-![持久存储生命周期流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/overview/persistent-storage-lifecycle.svg)
+![持久存储生命周期流程](../../../../_assets/d73fb08103a6af1dcca63b52.svg)
 
 主要阶段：
 

@@ -32,7 +32,7 @@
 
 以下是几种排序算法的比较．
 
-![几种排序算法的比较](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/sort-intro-1.apng)
+![几种排序算法的比较](../../../../_assets/9ce23fc313f3f5b776b9aa23.png)
 
 ### 空间复杂度
 

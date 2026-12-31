@@ -16,7 +16,7 @@
 热部署组件支持一键将编辑器中修改的 Java 源码快速编译，并更新到远端应用服务中，免去手动 dump、mc 的过程。此外，也可以一键还原 retransform 的类文件。
 :::
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/alibabacloud_hotreload.png)
+![](../../../../../_assets/aa379da4ae869671f9542801.webp)
 
 - Jetbrains 插件获取地址： [https://plugins.jetbrains.com/plugin/11386-alibaba-cloud-toolkit](https://plugins.jetbrains.com/plugin/11386-alibaba-cloud-toolkit)
 - 使用文档：[https://help.aliyun.com/document_detail/381077.html](https://help.aliyun.com/document_detail/381077.html)

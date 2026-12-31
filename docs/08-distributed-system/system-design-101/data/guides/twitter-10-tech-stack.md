@@ -11,7 +11,7 @@ tags:
   - Social Media
 ---
 
-![](https://assets.bytebytego.com/diagrams/0122-twitter1-0-tech-stack.jpg)
+![](../../../../_assets/c6165ba6442749a984cab46f.webp)
 
 *   **Mobile:** Swift, Kotlin, PWA
 *   **Web:** JS, React, Redux

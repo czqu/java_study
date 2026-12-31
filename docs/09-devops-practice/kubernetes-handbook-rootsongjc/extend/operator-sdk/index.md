@@ -28,7 +28,7 @@ Operator SDK 基于 Kubernetes controller-runtime 库构建，并通过与 Opera
 
 Operator SDK 的架构基于 controller-runtime，并通过插件和 OLM 集成实现多样化 Operator 支持。
 
-![Operator SDK 总体架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/operator-sdk/operator-sdk-architecture.svg)
+![Operator SDK 总体架构](../../../../_assets/73f0e579166f838a675f2370.svg)
 
 ## 安装 Operator SDK
 
@@ -80,7 +80,7 @@ operator-sdk version
 
 Operator SDK CLI 采用模块化、插件化架构，支持多种 Operator 类型和技术。下图展示了插件系统的结构：
 
-![Operator SDK CLI 插件系统](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/operator-sdk/cli-plugin-system.svg)
+![Operator SDK CLI 插件系统](../../../../_assets/93670f76c1d6baa3ea306e26.svg)
 
 每个插件包负责为特定的 Operator 实现类型（Go、Ansible 或 Helm）提供功能。核心命令与所有 Operator 类型配合，提供一致的功能体验。
 
@@ -167,13 +167,13 @@ Helm Operator 基于现有 Helm charts，适合已有 Helm charts 的应用，�
 
 Operator SDK 与 OLM 深度集成，实现 Operator 的打包、部署和生命周期管理。下图展示了典型的集成流程：
 
-![Operator SDK 与 OLM 集成流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/operator-sdk/olm-integration-flow.svg)
+![Operator SDK 与 OLM 集成流程](../../../../_assets/71a40e311f068a828459b417.svg)
 
 ## 开发工作流
 
 Operator SDK 推荐的开发流程如下：
 
-![Operator SDK 开发工作流](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/operator-sdk/development-workflow.svg)
+![Operator SDK 开发工作流](../../../../_assets/50c0ae10a97d500dfdc63851.svg)
 
 ## 开发 Operator
 
@@ -317,7 +317,7 @@ Operator SDK 依赖 controller-runtime、kubebuilder、kustomize、OLM 及 Helm/
 
 ### 测试策略
 
-![Operator SDK 测试策略](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/operator-sdk/testing-strategy.svg)
+![Operator SDK 测试策略](../../../../_assets/7486c0b66616ad16deb9629d.svg)
 
 ### 打包和分发
 

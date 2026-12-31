@@ -11,7 +11,7 @@ tags:
   - Netflix
 ---
 
-![](https://assets.bytebytego.com/diagrams/0290-netflix-api.png)
+![](../../../../_assets/3e1b2b8d87fdc6b1e589b34b.webp)
 
 The Netflix API architecture went through 4 main stages.
 

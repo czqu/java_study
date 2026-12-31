@@ -182,7 +182,7 @@ public boolean publish(Event event) {
 
 ## 分析事件放入队列成功后，如何从队列中取出事件的流程
 
-![从队列中取出事件的流程](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/%E4%BB%8E%E9%98%9F%E5%88%97%E4%B8%AD%E5%8F%96%E5%87%BA%E4%BA%8B%E4%BB%B6%E7%9A%84%E6%B5%81%E7%A8%8B.png)
+![从队列中取出事件的流程](../../../../../_assets/33da728860c4e0ded6ac16c2.webp)
 可以看出`DistroClientComponentRegistry`被`@Component`修饰，`doRegister()`被`@PostConstruct`修饰，spring容器启动后会执行此方法。一直会调动到`NamingEventPublisher.run()`。
 
 **NamingEventPublisher.run()**

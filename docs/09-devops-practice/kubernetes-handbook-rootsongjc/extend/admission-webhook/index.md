@@ -29,7 +29,7 @@ Kubernetes 已内建声明式的 `ValidatingAdmissionPolicy`（v1.30 GA）与 `M
 
 理解 Admission Webhook 前，需了解请求在 API Server 的完整处理流程。下图展示了请求生命周期及 Webhook 的作用位置。
 
-![Kubernetes API 请求生命周期与 Webhook 的位置](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/admission-webhook/api-request-lifecycle.svg)
+![Kubernetes API 请求生命周期与 Webhook 的位置](../../../../_assets/a6b13d6c7dd1be637c77e5ff.svg)
 
 > Mutating Webhook 在验证之前执行，可用于注入默认字段或修改配置；Validating Webhook 仅用于验证，不能修改对象。
 
@@ -248,7 +248,7 @@ Webhook 失败时的处理策略如下表所示。
 
 下图展示了 Webhook 在请求生命周期中的“前置守卫”作用。
 
-![Admission Webhook 架构：写入 etcd 前的前置守卫](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/admission-webhook/admission-webhook-architecture.svg)
+![Admission Webhook 架构：写入 etcd 前的前置守卫](../../../../_assets/5113a8a7137dd13b2131775a.svg)
 
 ## 总结
 

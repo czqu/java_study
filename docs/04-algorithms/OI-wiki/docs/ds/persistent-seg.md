@@ -21,7 +21,7 @@
 
 观察可知，每次修改操作修改的点数相同．  
 （例如下图，修改了 $[1,8]$ 中对应权值为 1 的结点，红色的点即为更改的点）  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/persistent-seg.svg)
+![](../../../../_assets/d5b4add2dbd1cb817e5c6f14.svg)
 
 只更改了 $O(\log{n})$ 个结点，形成一条链，也就是说每次更改的结点数 = 树的高度．  
 注意主席树不能使用堆式存储法，就是说不能用 $x\times 2$，$x\times 2+1$ 来表示左右儿子，而是应该动态开点，并保存每个节点的左右儿子编号．  

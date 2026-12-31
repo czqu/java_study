@@ -14,7 +14,7 @@ SpringCloud为开发人员提供了快速构建分布式系统架构的工具，
 
 ## 整体架构
 
-![来自Spring官网](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_arch.png)
+![来自Spring官网](../../../../_assets/07677f956a77263838af3fe8.webp)
 
 ## SpringCloud的版本关系
 

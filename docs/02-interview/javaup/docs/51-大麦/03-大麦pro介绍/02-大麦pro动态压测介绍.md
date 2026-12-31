@@ -24,10 +24,10 @@ keywords: ["动态压测", "Jmeter", "阶梯加压", "性能测试", "延迟关�
 - **消息消费的核心线程数**：通过调整消费的核心线程数，来压测不同线程数下的消息消费能力
 
 ### 参数1：
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E5%8E%8B%E6%B5%8B/%E5%BB%B6%E8%BF%9F%E5%85%B3%E5%8D%95%E5%8E%8B%E6%B5%8B-1.png" alt="表关系" width="60%" />
+<img src="../../../../../_assets/48ced0ee7f225ac88e97f777.webp" alt="表关系" width="60%" />
 
 ### 参数2：
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E5%8E%8B%E6%B5%8B/%E5%BB%B6%E8%BF%9F%E5%85%B3%E5%8D%95%E5%8E%8B%E6%B5%8B-2.png" alt="表关系" width="60%" />
+<img src="../../../../../_assets/fd7baa3fdea829669a3ea5c8.webp" alt="表关系" width="60%" />
 
 通过每次调整不同的参数，来进行压测，得出不同参数下的执行效率的提升指标
 
@@ -35,7 +35,7 @@ keywords: ["动态压测", "Jmeter", "阶梯加压", "性能测试", "延迟关�
 为了模拟生产中的实际业务特点，比如：从某个值开始不断增加压力，直至达到某个值，然后持续运行一段时间,
 这就是属于 **阶梯加压** 的类型，而 Jmeter 中的线程组 Stepping Thread Group 就支持这种阶梯加压
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E5%8E%8B%E6%B5%8B/%E8%8A%82%E7%9B%AE%E8%AF%A6%E6%83%85%E5%8E%8B%E6%B5%8B.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/d1c754ecff6fbafbb306c4e3.webp" alt="表关系" width="100%" />
 
 ### 参数解释：
 - **this group will start**：表示总共要启动的线程数；若设置为 100，表示总共会加载到 100 个线程
@@ -68,4 +68,4 @@ keywords: ["动态压测", "Jmeter", "阶梯加压", "性能测试", "延迟关�
 
 CSV Data Set Config 是 JMeter 提供的压测组件，可以读取 CSV 中的动态数据，来实现动态参数的压测
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E5%8E%8B%E6%B5%8B/%E4%B8%8B%E5%8D%95%E5%8E%8B%E6%B5%8B.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/5a3527263b51164b815597d5.webp" alt="表关系" width="100%" />

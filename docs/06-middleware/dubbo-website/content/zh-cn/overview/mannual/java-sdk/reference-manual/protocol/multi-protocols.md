@@ -108,7 +108,7 @@ dubbo:
 
 基于以上配置，如果应用中有服务 DemoService，则既可以通过 dubbo 协议访问 DemoService，也可以通过 triple 协议访问 DemoService，其工作原理图如下：
 
-<img alt="多协议" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/protocol/multiple-protocols.png"/>
+<img alt="多协议" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/7418486eb8f560eb59d6b18d.webp"/>
 
 1. 提供者实例同时监听两个端口 20880 和 50051
 2. 同一个实例，会在注册中心注册两条地址 url
@@ -126,7 +126,7 @@ dubbo:
 
 除了以上发布多个端口、注册多条 url 到注册中心的方式。对于 dubbo、triple 这两个内置协议，框架提供了在单个端口上同时发布 dubbo 和 triple 协议的能力。这对于老用户来说是一个非常重要的能力，因为它可以做到不增加任何负担的情况下，让使用 dubbo 协议的用户可以额外发布 triple 协议，这样当所有的应用都实现多协议发布之后，我们就可以设置消费端去通过 triple 协议发起调用了。
 
-<img alt="单端口多协议" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/protocol/multiple-protocols-on-same-port.png"/>
+<img alt="单端口多协议" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/b76699fb37f8b39648d003cf.webp"/>
 
 单端口多协议的基本配置如下：
 

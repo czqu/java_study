@@ -2,13 +2,13 @@
 
 直接开讲！
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/3-%E6%8F%90%E7%BA%B2.jpg)
+![](../../../../_assets/89b818274bb3f36bdff9f190.webp)
 
 ---
 
 每个进程的用户地址空间都是独立的，一般而言是不能互相访问的，但内核空间是每个进程都共享的，所以进程之间要通信必须通过内核。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/4-%E8%BF%9B%E7%A8%8B%E7%A9%BA%E9%97%B4.jpg)
+![](../../../../_assets/12b5de90fd3ed56f3d0bfb6b.webp)
 
 Linux 内核提供了不少进程间通信的机制，我们来一起瞧瞧有哪些？
 
@@ -69,7 +69,7 @@ int pipe(int fd[2])
 
 这里表示创建一个匿名管道，并返回了两个描述符，一个是管道的读取端描述符 `fd[0]`，另一个是管道的写入端描述符 `fd[1]`。注意，这个匿名管道是特殊的文件，只存在于内存，不存于文件系统中。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/5-%E7%AE%A1%E9%81%93-pipe.jpg)
+![](../../../../_assets/59e01de989ee59b70e2b7fb9.webp)
 
 
 其实，**所谓的管道，就是内核里面的一串缓存**。从管道的一段写入的数据，实际上是缓存在内核中的，另一端读取，也就是从内核中读取这段数据。另外，管道传输的数据是无格式的流且大小受限。
@@ -78,7 +78,7 @@ int pipe(int fd[2])
 
 我们可以使用 `fork` 创建子进程，**创建的子进程会复制父进程的文件描述符**，这样就做到了两个进程各有两个「 `fd[0]` 与 `fd[1]`」，两个进程就可以通过各自的 fd 写入和读取同一个管道文件实现跨进程通信了。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/6-%E7%AE%A1%E9%81%93-pipe-fork.jpg)
+![](../../../../_assets/3a4cf7e8108afade7747665e.webp)
 
 管道只能一端写入，另一端读出，所以上面这种模式容易造成混乱，因为父进程和子进程都可以同时写入，也都可以读出。那么，为了避免这种情况，通常的做法是：
 
@@ -86,7 +86,7 @@ int pipe(int fd[2])
 - 子进程关闭写入的 fd[1]，只保留读取的 fd[0]；
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/7-%E7%AE%A1%E9%81%93-pipe-fork-%E5%8D%95%E5%90%91%E9%80%9A%E4%BF%A1.jpg)
+![](../../../../_assets/f5d5291835ace692e0e8e90b.webp)
 
 所以说如果需要双向通信，则应该创建两个管道。
 
@@ -94,7 +94,7 @@ int pipe(int fd[2])
 
 在 shell 里面执行 `A | B`命令的时候，A 进程和 B 进程都是 shell 创建出来的子进程，A 和 B 之间不存在父子关系，它俩的父进程都是 shell。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/8-%E7%AE%A1%E9%81%93-pipe-shell.jpg)
+![](../../../../_assets/17f7f6e6dac2603806b97b1b.webp)
 
 所以说，在 shell 里通过「`|`」匿名管道将多个命令连接在一起，实际上也就是创建了多个子进程，那么在我们编写 shell 脚本时，能使用一个管道搞定的事情，就不要多用一个管道，这样可以减少创建子进程的系统开销。
 
@@ -134,7 +134,7 @@ int pipe(int fd[2])
 
 **共享内存的机制，就是拿出一块虚拟地址空间来，映射到相同的物理内存中**。这样这个进程写入的东西，另外一个进程马上就能看到了，都不需要拷贝来拷贝去，传来传去，大大提高了进程间通信的速度。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/9-%E5%85%B1%E4%BA%AB%E5%86%85%E5%AD%98.jpg)
+![](../../../../_assets/68cb5cfa098f1386f880ff4e.webp)
 
 ---
 
@@ -155,7 +155,7 @@ P 操作是用在进入共享资源之前，V 操作是用在离开共享资源�
 
 接下来，举个例子，如果要使得两个进程互斥访问共享内存，我们可以初始化信号量为 `1`。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/10-%E4%BF%A1%E5%8F%B7%E9%87%8F-%E4%BA%92%E6%96%A5.jpg)
+![](../../../../_assets/9a2a8ac93f693e5c8c233381.webp)
 
 具体的过程如下：
 
@@ -171,7 +171,7 @@ P 操作是用在进入共享资源之前，V 操作是用在离开共享资源�
 
 那么这时候，就可以用信号量来实现多进程同步的方式，我们可以初始化信号量为 `0`。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/11-%E4%BF%A1%E5%8F%B7%E9%87%8F-%E5%90%8C%E6%AD%A5.jpg)
+![](../../../../_assets/10d635160da6934c66581f83.webp)
 
 具体过程：
 
@@ -257,7 +257,7 @@ int socket(int domain, int type, int protocol)
 
 > 针对 TCP 协议通信的 socket 编程模型
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/12-TCP%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B.jpg)
+![](../../../../_assets/288d6035eabf0f55a07a6290.webp)
 
 - 服务端和客户端初始化 `socket`，得到文件描述符；
 - 服务端调用 `bind`，将绑定在 IP 地址和端口;
@@ -276,7 +276,7 @@ int socket(int domain, int type, int protocol)
 
 > 针对 UDP 协议通信的 socket 编程模型
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E8%BF%9B%E7%A8%8B%E9%97%B4%E9%80%9A%E4%BF%A1/13-UDP%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B.jpg)
+![](../../../../_assets/5122e714aa5ead1fc6554632.webp)
 
 UDP 是没有连接的，所以不需要三次握手，也就不需要像 TCP 调用 listen 和 connect，但是 UDP 的交互仍然需要 IP 地址和端口号，因此也需要 bind。
 
@@ -330,6 +330,6 @@ Linux 内核提供了不少进程间通信的方式，其中最简单的方式�
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 
 ----

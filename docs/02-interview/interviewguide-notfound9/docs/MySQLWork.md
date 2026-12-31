@@ -79,7 +79,7 @@ on a.id=b.id;
 
 （详细了解可以看看这篇文章[深度好文带你读懂MySQL和InnoDB](https://mp.weixin.qq.com/s?src=11&timestamp=1588316993&ver=2311&signature=wlqIQrV2ZK4JJhqP4E1hqr8j3SBaQSEaiPoPM2KlAF9z-*jpWnwYiORweW3LDIWfY2J6LY8coaqXDMFezKZvEIEGRIaMEs5G*0N4naBh9DBCmUjRQnvuluU8Q5LOPttc&new=1)）
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/171cf4968afd910e.jpeg)
+![img](../../../_assets/a79078f3b6a4c1010a999af7.jpg)
 
 这样再从content表里面查询连续的100行数据时，读取每行数据时，还需要去读溢出页的数据，这样就需要大量随机IO，因为机械硬盘的硬件特性，随机IO会比顺序IO慢很多。所以我们后来又进行了测试，
 

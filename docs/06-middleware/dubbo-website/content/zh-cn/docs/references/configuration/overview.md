@@ -67,7 +67,7 @@ provider的属性是service属性的默认值，覆盖规则类似上面的consu
 
 下图展示了配置覆盖关系的优先级，从上到下优先级依次降低：
 
-![覆盖关系](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/configuration.jpg)
+![覆盖关系](../../../../../../../_assets/a904669c75202a090c1b2025.webp)
 
 请参考相关内容：[属性覆盖](../properties#属性覆盖)。
 
@@ -100,7 +100,7 @@ provider的属性是service属性的默认值，覆盖规则类似上面的consu
 
 ## 配置加载流程
 
-![配置加载流程](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/config/config-load.svg)
+![配置加载流程](../../../../../../../_assets/1f2e6b8d1d4a71c00f384edb.svg)
 
 从上图可以看出，配置加载大概分为两个阶段：
 

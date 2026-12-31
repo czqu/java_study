@@ -15,7 +15,7 @@ description: 客户端接入原理
 将应用客户端接入到`Apache ShenYu`网关是通过注册中心来实现的，涉及到客户端注册和服务端同步数据。注册中心支持`Http`。
 
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/register/register-center-dir-zh.png" width="70%" height="60%" />
+<img src="../../../../../../../_assets/c5b48715aa1a8913afdac67c.webp" width="70%" height="60%" />
 
 客户端接入的相关配置请参考用户文档中的 [客户端接入配置](../user-guide/property-config/register-center-access.md) 。
 
@@ -24,7 +24,7 @@ description: 客户端接入原理
 
 ### 注册中心客户端
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/register/client.png)
+![](../../../../../../../_assets/e54d2a869d73a2ae2bca998f.webp)
 
 在你的微服务配置中声明注册中心客户端类型，如`Http`。
 应用程序启动时使用`SPI`方式加载并初始化对应注册中心客户端，通过实现`Spring Bean`相关的后置处理器接口，在其中获取需要进行注册的服务接口信息，将获取的信息放入`Disruptor`中。
@@ -33,7 +33,7 @@ description: 客户端接入原理
 
 ### 注册中心服务端
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/register/server.png)
+![](../../../../../../../_assets/ab3a95299865e178709e6577.webp)
 
 在`shenyu-admin`配置中声明注册中心服务端类型，如`Http`。当`shenyu-admin`启动时，读取配置类型，加载并初始化对应的注册中心服务端，注册中心服务端收到`shenyu-client`注册的接口信息后，将其放入`Disruptor`中，然后会触发注册处理逻辑，将服务接口信息更新并发布同步事件。
 

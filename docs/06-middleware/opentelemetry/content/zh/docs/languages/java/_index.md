@@ -1,7 +1,7 @@
 ---
 title: Java
 description: >-
-  <img width="35" class="img-initial" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/Java_SDK.svg"
+  <img width="35" class="img-initial" src="../../../../../../../_assets/6a326f999a22d17de83219a5.svg"
   alt="Java"> 以 Java 语言实现特定的 OpenTelemetry。
 aliases: [/java, /java/metrics, /java/tracing]
 default_lang_commit: c392c714849921cd56aca8ca99ab11e0e4cb16f4

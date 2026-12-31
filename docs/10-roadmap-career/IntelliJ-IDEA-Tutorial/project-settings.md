@@ -2,16 +2,16 @@
 
 ## Hello World 项目创建
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-1.jpg)
+![Hello World 项目创建](../../_assets/76af048a9a2bfaf9fbad6eae.webp)
 
 > * 如上图标注 1 所示，点击 `Create New Project` 进入向导式创建项目
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-2.jpg)
+![Hello World 项目创建](../../_assets/71c8e49eb3647b38a1748302.webp)
 
 > * 如上图标注 1 所示，如果此时 IntelliJ IDEA 还没有配置任何一个 SDK 的话，可以点击 `New...` 先进行 SDK 的配置。
 > * 如上图标注 2 所示，配置好 SDK 或选择好 SDK 之后，点击 `Next` 进入下一步。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-3.jpg)
+![Hello World 项目创建](../../_assets/474683bb2dfc97b83418b2f0.webp)
 
 > * 如上图标注 1 所示，可以选择模板快速创建项目。
 >
@@ -19,7 +19,7 @@
 >> * `Java Hello World` 会自动创建一个带有 main 方法的并且会打印输出 Hello World 的类。
 > * 我们这里不勾选使用模板，而是手工创建，所以我们点击上图标注 2，进入下一步。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-4.jpg)
+![Hello World 项目创建](../../_assets/2647b1efaf5a03c4d5d3fb97.webp)
 
 > * 如上图标注 1 所示，默认 `More Settings` 是没有展开的，点击此处可以展开更多细节的信息。
 > * 如上图标注 2 所示，IntelliJ IDEA 的项目格式文件主要提供两种方式
@@ -28,35 +28,35 @@
 >> * `.ipr (file based)` 创建项目的时候自动创建一个 `.ipr` 的项目配置文件来保存项目的配置信息。
 > * 需要特别注意的是，我这边默认创建的项目编码是 GBK，而如果你需要 UTF-8 的话，修改编码的方式请看第 10 讲。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-5.jpg)
+![Hello World 项目创建](../../_assets/f83bb8b3c088ee7836946303.webp)
 
 > * 如上图标注 1 所示，根据《常见文件类型的图标介绍》章节我们知道，`src` 目录为蓝色表示 `Source root`，我们可以再此目录下创建包和类。
 > * 如上图标注 2 所示，由于该项目使用的是 JDK 7，所以项目是基于 JDK 7，我们可以调用 JDK 7 中的类。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-6.jpg)
+![Hello World 项目创建](../../_assets/d1ff9fcf757d9fbf33f0f54b.webp)
 
 > * 如上图标注 1，2 所示，在 `src` 目录右键，选择 `New` 创建包目录。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-7.jpg)
+![Hello World 项目创建](../../_assets/e27dc6986acc5bd140979d13.webp)
 
 > * 如上图标注 1 所示，在没有文件的情况下包目录默认是连在一起的，这不方便看目录层级关系。
 > * 如上图标注 箭头 所示，点击此齿轮，在弹出的菜单中去掉选择标注 2 选项：`Compact Empty Middle Packages`。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-8.jpg)
+![Hello World 项目创建](../../_assets/ed62bb45626c187d91fc9456.webp)
 
 > * 如上图所示，在包下可以直接创建 `Class`、`Interface`、`Enum`、`Annotation` 等常见类型文件。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-9.gif)
+![Hello World 项目创建](../../_assets/7ef499b142727b63d979a02a.webp)
 
 > * 如上图 Gif 演示，写一个 main 方法，打印输出 Hello world。
 
-![Hello World 项目创建](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-a-project-create-10.gif)
+![Hello World 项目创建](../../_assets/cfae70780a9cbb4cd4a3ec98.webp)
 
 > * 如上图 Gif 演示，运行 main 方法，打印输出 Hello world。
 
 ## 项目配置文件介绍
 
-![项目配置文件介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xv-b-project-introduce-1.jpg)
+![项目配置文件介绍](../../_assets/803dabe88ffe28a3e4de8f55.webp)
 
 > * 如上图标注 1 所示，`.idea` 即为 `Project` 的配置文件目录。
 > * 如上图标注 2 所示，`.iml` 即为 `Module` 的配置文件。

@@ -203,25 +203,25 @@ Sentinel 的控制台可以作为流量控制、熔断降级规则统一配置�
 
 - **单台设备监控**：当在机器列表中看到您的机器，就代表着已经成功接入控制台，可以查看单台设备的设备名称、IP地址、端口号、健康状态和心跳时间等信息。
 
-![sentinel-dashboard](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/sentinel/dashboard-1.png)
+![sentinel-dashboard](../../../../../../../../../_assets/d5fde37e46f80213574e64b4.webp)
 
 - **链路监控**：簇点链路实时的去拉取指定客户端资源的运行情况，它提供了两种展示模式，一种用树状结构展示资源的调用链路；另外一种则不区分调用链路展示资源的运行情况。通过链路监控，可以查看到每个资源的流控和降级的历史状态。
 
 树状链路
 
-![sentinel-dashboard](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/sentinel/dashboard-2.png)
+![sentinel-dashboard](../../../../../../../../../_assets/83ba6acbbd9052bf6c17c6f4.webp)
 
 平铺链路
 
-![sentinel-dashboard](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/sentinel/dashboard-3.png)
+![sentinel-dashboard](../../../../../../../../../_assets/78a1ee78ee5a3d19c6da638a.webp)
 
 - **聚合监控**：同一个服务下的所有机器的簇点信息会被汇总，实现实时监控，精确度达秒级。
 
-![sentinel-dashboard](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/sentinel/dashboard-4.png)
+![sentinel-dashboard](../../../../../../../../../_assets/bbbc16ddad51926fde776b14.webp)
 
 - **规则配置**：可以查看已有的限流、降级和系统保护规则，并实时地进行配置。
 
-![sentinel-dashboard](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/sentinel/dashboard-5.png)
+![sentinel-dashboard](../../../../../../../../../_assets/3484414390aa19149d7cfc55.webp)
 
 ## 参考链接
 

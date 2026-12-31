@@ -29,7 +29,7 @@ APISIX 支持使用 Lua 语言编写插件，这种类型的插件在 APISIX 内
 
 ## 它是如何工作的
 
-![external-plugin](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/external-plugin.png)
+![external-plugin](../../../../../_assets/e44b7f74d4c3fd4f217e30f9.webp)
 
 当你在 APISIX 中配置了一个 Plugin Runner，APISIX 将以子进程的方式运行该 Plugin Runner。
 

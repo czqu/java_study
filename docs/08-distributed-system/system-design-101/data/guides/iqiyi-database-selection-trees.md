@@ -11,7 +11,7 @@ tags:
   - iQIYI
 ---
 
-![](https://assets.bytebytego.com/diagrams/0215-how-to-choose-db.png)
+![](../../../../_assets/bf8a5323353292a244c18ea2.webp)
 
 One picture is worth a thousand words.
 

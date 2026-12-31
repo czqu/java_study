@@ -25,14 +25,14 @@ weight: 3
 
 Dubbo 通过 `accesslog` 标记识别访问日志的开启状态，我们可以指定日志文件的输出位置，也可以单独打开某台机器的访问日志。
 
-![accesslog.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/accesslog/accesslog1.png)
+![accesslog.png](../../../../../../../../../_assets/5727784b79a3b69d99caaa44.webp)
 
 #### 操作步骤
 1. 打开 Dubbo Admin 控制台；
 2. 在左侧导航栏选择【资源详情】>【应用】，进入 `shop-user` 的【场景配置】>【执行日志】；
 3. 打开执行日志开关并提交（详见 [应用 - 访问日志](/zh-cn/overview/mannual/admin/tutorial/application/#访问日志)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 访问日志设置截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-accesslog-switch.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 访问日志设置截图" src="../../../../../../../../../_assets/0c796dd0cec8ed696a58623d.webp"/>
 
 再次访问登录页面，登录到 `User` 应用的任意一台机器，可以看到如下格式的访问日志。
 

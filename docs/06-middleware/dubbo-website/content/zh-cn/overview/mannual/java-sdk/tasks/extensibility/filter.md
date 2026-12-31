@@ -91,4 +91,4 @@ public class AppendedFilter implements Filter {}
 ## 运行结果
 以**使用本地IDE**的方式来运行任务，结果如下：
 
-![dubbo-samples-extensibility-filter-output.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/extensibility/dubbo-samples-extensibility-filter-output.jpg)
+![dubbo-samples-extensibility-filter-output.jpg](../../../../../../../../../_assets/a27ec85ece117a9e0f56f88c.webp)

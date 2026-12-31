@@ -10,7 +10,7 @@ summary: TiFlash 是 TiDB HTAP 形态的关键组件，提供了良好的隔离�
 
 ## 整体架构
 
-![TiFlash 架构](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tidb-storage-architecture-1.png)
+![TiFlash 架构](../../../_assets/5ad41b30b684f37433a65209.webp)
 
 上图为 TiDB HTAP 形态架构，其中包含 TiFlash 节点。
 

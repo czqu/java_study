@@ -12,19 +12,19 @@
 - **初始化**：传入 $n$ 个顶点，初始化长度为 $n$ 的顶点列表 `vertices` ，使用 $O(n)$ 时间；初始化 $n \times n$ 大小的邻接矩阵 `adjMat` ，使用 $O(n^2)$ 时间。
 
 === "<1>"
-    ![邻接矩阵的初始化、增删边、增删顶点](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_matrix_step1_initialization.svg)
+    ![邻接矩阵的初始化、增删边、增删顶点](../../../../_assets/61aae8df3ab689efd4a42fcc.svg)
 
 === "<2>"
-    ![adjacency_matrix_add_edge](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_matrix_step2_add_edge.svg)
+    ![adjacency_matrix_add_edge](../../../../_assets/85fc926c40e505f71637bc82.svg)
 
 === "<3>"
-    ![adjacency_matrix_remove_edge](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_matrix_step3_remove_edge.svg)
+    ![adjacency_matrix_remove_edge](../../../../_assets/1021e002a4c19e31839a3194.svg)
 
 === "<4>"
-    ![adjacency_matrix_add_vertex](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_matrix_step4_add_vertex.svg)
+    ![adjacency_matrix_add_vertex](../../../../_assets/0c91deba9d11d65ac15185d6.svg)
 
 === "<5>"
-    ![adjacency_matrix_remove_vertex](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_matrix_step5_remove_vertex.svg)
+    ![adjacency_matrix_remove_vertex](../../../../_assets/1ea63f912099345a833cfe38.svg)
 
 以下是基于邻接矩阵表示图的实现代码：
 
@@ -43,19 +43,19 @@
 - **初始化**：在邻接表中创建 $n$ 个顶点和 $2m$ 条边，使用 $O(n + m)$ 时间。
 
 === "<1>"
-    ![邻接表的初始化、增删边、增删顶点](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_list_step1_initialization.svg)
+    ![邻接表的初始化、增删边、增删顶点](../../../../_assets/ccb90bbf92dd1a2fa3f6200b.svg)
 
 === "<2>"
-    ![adjacency_list_add_edge](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_list_step2_add_edge.svg)
+    ![adjacency_list_add_edge](../../../../_assets/27817cdae6231ae93c71e6b8.svg)
 
 === "<3>"
-    ![adjacency_list_remove_edge](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_list_step3_remove_edge.svg)
+    ![adjacency_list_remove_edge](../../../../_assets/f2df3ddf6909d5307f3c44ce.svg)
 
 === "<4>"
-    ![adjacency_list_add_vertex](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_list_step4_add_vertex.svg)
+    ![adjacency_list_add_vertex](../../../../_assets/b8dbe36324b2994ae9c1cdde.svg)
 
 === "<5>"
-    ![adjacency_list_remove_vertex](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_graph/graph_operations.assets/adjacency_list_step5_remove_vertex.svg)
+    ![adjacency_list_remove_vertex](../../../../_assets/44c58be504c62155e95e8302.svg)
 
 以下是邻接表的代码实现。对比上图，实际代码有以下不同。
 

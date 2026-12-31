@@ -1,7 +1,7 @@
 
 [**我帮阿里云推广服务器 买来送自己，现在最低89/年（很便宜了！），送女朋友马上过年再合适不过了，买了搭建个项目给面试官看也香，还可以熟悉技术栈，(老用户用家人账号买就好了，我用我女朋友的 ）。扫码或者点击购买**](https://www.aliyun.com/minisite/goods?userCode=pfn5xpli&share_source=copy_link)
 
-![img](https://pic1.zhimg.com/80/v2-89648b1863fd1160a780b7bf3d01d345_hd.jpg)
+![img](../../../_assets/1cccbd8b7cad7ed3467a405f.png)
 
 
 我写了一篇教程：[**搭建教程，从0开始一步一步带你搭建**](http://link.zhihu.com/?target=https%3A//mp.weixin.qq.com/s/MQqasjPs4Y-OCjQLuFj4ew)
@@ -221,7 +221,7 @@ export PATH=$PATH:$MAVEN_HOME/bin
 
 添加我的微信备注“**加群**”，即可加入技术交流群,里面的都是人才,各个说话都好听,回到这里就像回到家一样。技术交流为主，拒绝营销广告，开发学习工作中遇到问题可以在微信群交流。欢迎有需要的朋友加群。
 
-<img src='https://img-blog.csdnimg.cn/20191113141315386.png' width=300px height=300px />
+<img src='../../../_assets/4298d668bf562eb7d127d961.webp' width=300px height=300px />
 
 
 
@@ -238,4 +238,4 @@ export PATH=$PATH:$MAVEN_HOME/bin
 
 在公众号下回复「**888**」即可获取！！
 
-<img src='https://tva1.sinaimg.cn/large/006tNbRwly1gb0nzpn8z7g30go0gokbp.gif' width=400px height=400px />
+<img src='../../../_assets/7cca970fa10b064b2e1f609f.webp' width=400px height=400px />

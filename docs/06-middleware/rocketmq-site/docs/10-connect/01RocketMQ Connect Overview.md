@@ -4,7 +4,7 @@ RocketMQ Connect是RocketMQ数据集成重要组件，可将各种系统中的�
 它具备低延时，高可靠性，高性能，低代码，扩展性强等特点，可以实现各种异构数据系统的连接，以及构建数据管道，ETL，CDC，数据湖等能力。
 
 
-![RocketMQ Connect Overview](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/32rocketmq-connect/overview.png)
+![RocketMQ Connect Overview](../../../../_assets/8ea8bed31f0e7873d23e271b.webp)
 
 ### Connector工作原理
 
@@ -14,7 +14,7 @@ RocketMQ Connect是一个独立的的分布式，可伸缩，容错的系统，�
 
 ##### 构建流式数据管道
 
-![RocketMQ Connect使用场景](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/32rocketmq-connect/scene.png)
+![RocketMQ Connect使用场景](../../../../_assets/96557817daea721fe1663166.png)
 
 在业务系统中，利用MySQL完善的事务支持，处理数据的增删改，使用ElasticSearch，Solr等实现强大的搜索能力,或者将产生的业务数据同步到数据分析系统，数据湖中（例如hudi），对数据进一步处理从而让数据产生更高的价值。使用RocketMQ Connect很容易实现这样的数据管道的能力，只需要配置3个任务，第一个是从MySQL获取数据的任务，第二，三个是从RocketMQ消费数据到ElasticSearch，Hudi的任务，配置3个任务就实现了从MySQL到ElasticSearch，MySQL到hudi的两条数据管道，既可以满足业务对事务、搜索的需求，也可以用于构建数据湖。
 
@@ -26,17 +26,17 @@ CDC作为ETL模式之一，可以近乎实时的捕获增量数据库INSERT、UP
 
 创建Connector，一般通过配置即可完成，Connector包含逻辑的Connector连接器和执行数据复制的Task(即物理线程)，如下图所示，两个Connector连接器和它们对应的运行Task任务。
 
-![RocketMQ Connect任务模型1](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/32rocketmq-connect/deploy1.png)
+![RocketMQ Connect任务模型1](../../../../_assets/111ef91f398c4aa63f1170f8.png)
 
 一个Connector也可以同时运行多个任务，提高Connector的并行度，例如下图所示的Hudi Sink Connector有2个任务，每个任务处理不同的分片数据，从而提高Connector的并行度，进而提高处理性能。
 
-![RocketMQ Connect任务模型2](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/32rocketmq-connect/deploy2.png)
+![RocketMQ Connect任务模型2](../../../../_assets/bb24bae1973fb725037fa21d.png)
 
 RocketMQ Connect Worker支持两种运行模式，集群和单机
 集群模式，顾名思义，由多个Worker节点组成，推荐最少有2个Worker节点，组成高可用集群。集群间的配置信息，offset信息，status信息则通过指定的RocketMQ Topic进行存储，新增Worker节点也会获取到集群中的这些配置，offset，status信息，并且触发负载均衡，重新分配集群中的任务，使集群达到均衡的状态，减少Woker节点或者Worker宕机也会触发负载均衡，从而保障集群中所有的任务都可以均衡的在集群中存活的节点中正常运行。
 
-![RocketMQ Connect部署模型集群](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/32rocketmq-connect/deploy3.png)
+![RocketMQ Connect部署模型集群](../../../../_assets/9afd51427352a906d556c968.webp)
 
 单机模式，Connector任务运行在单机上，Worker本身没有高可用，任务offset信息持久化在本地。适合一些对高可没有什么要求或者不需要Worker保障高可用的场景，例如部署在k8s集群中，由k8s集群保障高可用。
 
-![RocketMQ Connect部署模型单机](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/32rocketmq-connect/deploy4.png)
+![RocketMQ Connect部署模型单机](../../../../_assets/1f47596007c1ad2d65ff3079.png)

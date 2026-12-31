@@ -94,7 +94,7 @@ Embarcadero Dev-C++[^ref1]是 Bloodshed Dev-C++ 和 Orwell Dev-C++ 的继任者�
 
 选择 "代码生成" 子选项卡中的 "优化级别（-Ox）" 选项标签．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-11.png)
+![](../../../../../_assets/6c1d381f7f836a67fefbeec6.png)
 
 #### 更换语言标准
 
@@ -102,7 +102,7 @@ Embarcadero Dev-C++[^ref1]是 Bloodshed Dev-C++ 和 Orwell Dev-C++ 的继任者�
 
 选择 "代码生成" 子选项卡中的 "语言标准（-std）" 选项标签．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-12.png)
+![](../../../../../_assets/05154e437f9ef379307e3163.png)
 
 #### 显示最多警告信息
 
@@ -110,7 +110,7 @@ Embarcadero Dev-C++[^ref1]是 Bloodshed Dev-C++ 和 Orwell Dev-C++ 的继任者�
 
 选择 "代码警告" 子选项卡中的 "显示最多警告信息（-Wall）" 选项标签．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-13.png)
+![](../../../../../_assets/a8fcdce936d98156daedcfe4.png)
 
 #### 生成调试信息
 
@@ -118,7 +118,7 @@ Embarcadero Dev-C++[^ref1]是 Bloodshed Dev-C++ 和 Orwell Dev-C++ 的继任者�
 
 选择 "连接器" 子选项卡中的 "产生调试信息" 选项标签．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-14.png)
+![](../../../../../_assets/f8126854822992412f4c98c1.png)
 
 ### 编译小 trick
 
@@ -132,7 +132,7 @@ Embarcadero Dev-C++[^ref1]是 Bloodshed Dev-C++ 和 Orwell Dev-C++ 的继任者�
 
 此命令将栈开到了约 128MB 的大小，有需要可以自行增加．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-15.png)
+![](../../../../../_assets/981ab462af1394111332c455.webp)
 
 #### 定义宏
 
@@ -144,7 +144,7 @@ Embarcadero Dev-C++[^ref1]是 Bloodshed Dev-C++ 和 Orwell Dev-C++ 的继任者�
 
 如图，当开启编译选项后便可将以下代码从 `test.in` 文件读入数据并在 `test.out` 文件中输出．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-16.png)
+![](../../../../../_assets/14aa98015fe59b40a3b06a44.png)
 
 ```cpp
 #ifdef LOCAL
@@ -157,7 +157,7 @@ freopen("test.out", "w", stdout);
 
 点击 Astyle-> 格式化当前文件 或 按 Ctrl+Shift+A 格式化代码．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-17.png)
+![](../../../../../_assets/e01ecc620d2bc09a134e6a10.png)
 
 ### 美化
 
@@ -165,13 +165,13 @@ freopen("test.out", "w", stdout);
 
 点击工具 -> 编辑器选项，然后选择 "显示" 选项卡．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-9.png)
+![](../../../../../_assets/438eb271cc1376b56e5bb13a.png)
 
 #### 主题
 
 点击工具 -> 编辑器选项，然后选择 "语法" 选项卡，可以使用预设主题，也可以自行调整．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/Dev-C%2B%2B-10.png)
+![](../../../../../_assets/16bb1fc827fda017a618b444.png)
 
 ## 参考资料
 

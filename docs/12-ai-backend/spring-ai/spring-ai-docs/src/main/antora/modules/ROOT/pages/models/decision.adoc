@@ -91,13 +91,13 @@ The rest of this page explains each part, and the provider pages use the same ex
 The following diagram shows the example as a whole: the prompt with its input and three questions, the answers with the probability that the model reports for each possible result, and what the code reads from each answer.
 The probabilities, and what the code does with the results, are examples.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/decision/decision-triage-example.svg["The support triage example: one input, three questions, one call of the decision model, three answers with their probabilities, and what the code reads from them",780,opts=inline]
+image::../../../../../../../../../../_assets/bb1d6109a1e94a401189a2ea.svg["The support triage example: one input, three questions, one call of the decision model, three answers with their probabilities, and what the code reads from them",780,opts=inline]
 
 == Asking Questions
 
 A `DecisionPrompt` holds the input, the questions to ask about it and, optionally, the settings of the call.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/decision/decision-request-classes.svg[The prompt, its input kinds and its question kinds, width=800, align="center"]
+image::../../../../../../../../../../_assets/e12c9705ee5aaaa9c39f589b.svg[The prompt, its input kinds and its question kinds, width=800, align="center"]
 
 When you have only a text and one or two questions, `call(String, Map)` is shorter, because you don't need to build a prompt:
 
@@ -224,7 +224,7 @@ Each provider has its own options class with more settings, described on its pag
 
 A `DecisionResponse` holds one answer for each question, and the metadata of the call.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/decision/decision-response-classes.svg[The response, its metadata and its answer kinds, width=700, align="center"]
+image::../../../../../../../../../../_assets/8b9dd062b79ab7f212b0c792.svg[The response, its metadata and its answer kinds, width=700, align="center"]
 
 Get the answer to a question by its name, with the method for its kind: `getYesNo(name)`, `getChoice(name)` or `getScore(name)`.
 `getAnswer(name, Class)` does the same for any kind of answer.

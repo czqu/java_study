@@ -52,7 +52,7 @@ head:
 
 一图胜千言，各平台上的编译器支持如下表所示，按平台选择即可：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-3b66d5b6-272f-47bd-88f7-47146a06ef06.png)
+![](../../../../../_assets/e046550177127b63fba1f6b8.webp)
 
 
 ### **4、其他工具**
@@ -91,7 +91,7 @@ head:
 
 `Mercurial`可以理解为和`Git`一样，是另外一种代码管理工具，安装好之后就有一个`hg`命令可用。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-cd8a19ba-e9f5-4a4a-a23c-17688f0f459d.png)
+![](../../../../../_assets/58a49de075e83b16fe4c2ab3.webp)
 
 
 而`OpenJDK`的源码已经提前托管到`http://hg.openjdk.java.net/`。
@@ -112,7 +112,7 @@ head:
 
 下载地址：`https://jdk.java.net/`
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-1bbbb1f8-da01-46e1-a793-487a25193c68.png)
+![](../../../../../_assets/f6ff750ab60e314aaa70c9e1.webp)
 
 
 选择你想要的版本下载即可。
@@ -134,27 +134,27 @@ head:
 
 **配置JDK 8完成：**
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-27593edc-03e2-4a42-baf3-ed5e5096b3cb.png)
+![](../../../../../_assets/b80b6a01ffb260ebba852f0e.webp)
 
 
 **配置JDK 11完成：**
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-8526d944-a36e-4d37-93a0-9ad4ad53f927.png)
+![](../../../../../_assets/21925ee452260ecbf3194687.webp)
 
 
 **注：** 如果这一步出错，大概率是某个软件环境未装，或者即使装了，但版本不匹配，控制台打印日志里一般是会提醒的。
 
 比如我在配置`JDK 8`的时候，就遇到了一个`errof：GCC compiler is required`的问题：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-2957399f-6451-46dc-a003-76e5159265e9.png)
+![](../../../../../_assets/cda6075df12498cb1a72fe7e.webp)
 
 
 明明系统里已经有编译器，但还是报这个错误。通过后来修改 `jdk源码根目录/common/autoconf/generated-configure.sh`文件，将相关的两行代码注释后就配置通过了
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-ffa10d36-3a77-48aa-ae0c-d3daf67f9a19.png)
+![](../../../../../_assets/c63c46d4090be4b4057b41db.webp)
 
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-a6f6e416-639e-4706-8b40-6152eb3cf85d.png)
+![](../../../../../_assets/babd7e043bbdaee3655560ee.webp)
 
 
 配置完成，接下来开始执行真正的编译动作了！
@@ -172,12 +172,12 @@ head:
 
 **JDK 8编译完成：**
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-89020f5a-0909-4c57-8c88-f655293a42a4.png)
+![](../../../../../_assets/efb5f9a2c95dac940597c74d.webp)
 
 
 **JDK 11编译完成：**
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-993fac94-2473-4f3b-9737-959510d2fe98.png)
+![](../../../../../_assets/43435a657a41665ce1af15af.webp)
 
 
 从两张图的对比可以看出，编译`JDK 8`和`JDK 11`完成时在输出上还是有区别的。时间上的区别很大程度上来源于`JDK 11`的编译机配置要高不少。
@@ -200,7 +200,7 @@ head:
 
 进入该目录后，可以输入`./java -version`命令验证：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-f02dff40-f27e-476c-998b-bd6cdb5d3559.png)
+![](../../../../../_assets/612157a473e3fc53c5e8f34b.webp)
 
 
 其次，编译生成的成品`JDK`套装，可以在目录
@@ -210,7 +210,7 @@ head:
 
 下找到，如图所示：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-1c781d34-776e-4acc-8d2b-b34bc59fda61.png)
+![](../../../../../_assets/f5a539e0f469ea828af728d2.webp)
 
 
 其中：
@@ -220,7 +220,7 @@ head:
 
 进入`j2sdk-image`目录会发现，里面的内容和我们平时从网络上下载的成品`JDK`内容一致。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-7b7f147e-58c9-4eb5-b407-b8984cd72e1d.png)
+![](../../../../../_assets/3561893acee74e4095ba25e4.webp)
 
 
 ### **2、JDK 11的编译输出**
@@ -235,7 +235,7 @@ head:
 
 下看到，进入该目录后，也可以输入`./java -version`命令验证：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-f9b55425-f308-44e8-8812-ac59b2707c81.png)
+![](../../../../../_assets/c11f1bf70ee532c57b005b90.webp)
 
 
 其次，编译生成的成品`JDK 11`套装，可以在目录
@@ -245,7 +245,7 @@ head:
 
 下找到，如图所示：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-4e96858f-f681-4498-b1c4-282d317a6a32.png)
+![](../../../../../_assets/dfaad5fdb9b9094fa6066ae1.webp)
 
 
 其中`jdk`目录就是编译生成的成品`JDK 11`套装。
@@ -258,20 +258,20 @@ head:
 
 新建一个最最基本的`Java`工程，比如命名为`JdkTest`，目的是把我们自己编译出的`JDK`给用上。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-2cf54b29-9b7e-46b2-8cde-4c36960aa09b.png)
+![](../../../../../_assets/3edb1c5d56cb91392faf0484.webp)
 
 
 我们点开`Project Structure`，选到`SDKs`选项，新添加上自己刚刚编译生成的JDK，并选为项目的JDK，看看是否能正常工作
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-ad8023d0-fbb7-48b1-856e-a8818677a0a5.png)
+![](../../../../../_assets/320cc256e3fb72f0012ae5ad.webp)
 
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-b8d87f09-6178-44c7-9572-a2852e81318d.png)
+![](../../../../../_assets/541a7463ab2c6e8f73e6f8d0.webp)
 
 
 点击确定之后，我们运行之：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-3164cf31-8078-46d7-bee0-22e05b0c08de.png)
+![](../../../../../_assets/69dc2afcad588c41e7760826.webp)
 
 
 可以看到我们自己编译出的JDK已经用上了。
@@ -282,31 +282,31 @@ head:
 
 我们继续在上一步`JdkTest`项目的`Project Structure` → `SDKs`里将`JDK`源码关联到自行下载的JDK源码路径上：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-129ede68-c368-461e-92d6-38a8e5dee344.png)
+![](../../../../../_assets/773e8457210360e65b9bb594.webp)
 
 
 这样方便我们对自己下载的`JDK源码`进行**阅读**、**调试**、**修改**、以及在源码里随意**做笔记**和**加注释**。
 
 举个最简单的例子，比如我们打开`System.out.println()`这个函数的底层源码：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-c406b2a2-208a-4a54-a869-b3f526e93ccd.png)
+![](../../../../../_assets/45a91fcddc7730f7371d3451.webp)
 
 
 我们随便给它修改一下，加两行简单的标记，像这样：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-2a46b215-04e5-458a-b475-4dc31d7fe326.png)
+![](../../../../../_assets/0e165e8f3863e4a08c010742.webp)
 
 
 为了使我们新加的代码行生效，我们必须要重新去JDK源码的根目录中再次执行 `make images`重新编译生成JDK方可生效：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-fd3cf88d-007e-4615-99b5-a3499c35ef40.png)
+![](../../../../../_assets/c44dad21d6a8e29949a2f8d1.webp)
 
 
 因为之前已经全量编译过了，所以再次`make`的时候增量编译一般很快。
 
 重新编译之后，我们再次运行`JdkTest`项目，就可以看到改动的效果了：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-33dc0de6-2690-4ba2-9fe7-0e450c44c07b.png)
+![](../../../../../_assets/1f1182a53dc6341bbc38d325.webp)
 
 
 * * *
@@ -321,14 +321,14 @@ head:
 
 比如，还是以上面例子中最简单的`System.out.println()`源码为例，我们添加几行中文注释：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-d6a44833-b908-4824-8862-1679bfdddfa3.png)
+![](../../../../../_assets/2d9fc1093de61df4b9647f77.webp)
 
 
 这时候我们去JDK源码目录下编译会发现满屏类似这样的报错：
 
 > 错误: 编码 ascii 的不可映射字符
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-ad0ca5a3-36c7-477d-bd58-d6731a87d762.png)
+![](../../../../../_assets/7eeaedbb176dc9aad003267b.webp)
 
 
 顿时有点懵，毕竟仅仅是加了几行注释。对于我们来说，源码里写点多行的中文注释基本是**刚需**，然而编译竟会报错，这还能不能让人愉快的玩耍了... 当时后背有点发凉。
@@ -341,12 +341,12 @@ head:
 
 `jdk源码根目录/make/common/SetupJavaCompilers.gmk`文件中有两处指定了`ascii`相关的编码方式：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-a86933af-f6d5-4d45-b4ca-33069a212c52.png)
+![](../../../../../_assets/e5677a8f963f887cda5ecce4.webp)
 
 
 于是尝试将这两处`-encoding ascii`的均替换成`-encoding utf-8`：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/compile-jdk-c8117faf-d027-48d3-869b-32d0e98e8372.png)
+![](../../../../../_assets/3c9ee10dcfe58bb5773bc7ae.webp)
 
 
 然后再次执行`make images`编译，编译顺利通过！
@@ -367,5 +367,5 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)
 

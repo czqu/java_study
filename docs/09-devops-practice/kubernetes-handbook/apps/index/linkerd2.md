@@ -57,7 +57,7 @@ http://127.0.0.1:37737/api/v1/namespaces/linkerd/services/grafana:http/proxy/
 Opening Linkerd dashboard in the default browser
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/linkerd2%20%283%29.png)
+![](../../../../_assets/d5c547ba50e5940aa8e46c59.webp)
 
 ## 示例应用
 

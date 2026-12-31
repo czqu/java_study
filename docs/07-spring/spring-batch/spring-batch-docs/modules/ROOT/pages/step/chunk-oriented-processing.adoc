@@ -9,7 +9,7 @@ items read equals the commit interval, the entire chunk is written out by the
 process:
 
 .Chunk-oriented Processing
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/chunk-oriented-processing.png[Chunk Oriented Processing, scaledwidth="60%"]
+image::../../../../../../../_assets/a48cef91b7e9f6a18f0f7123.webp[Chunk Oriented Processing, scaledwidth="60%"]
 
 The following pseudo code shows the same concepts in a simplified form:
 
@@ -30,7 +30,7 @@ to process items before passing them to the `ItemWriter`. The following image
 shows the process when an `ItemProcessor` is registered in the step:
 
 .Chunk-oriented Processing with Item Processor
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/chunk-oriented-processing-with-item-processor.png[Chunk Oriented Processing With Item Processor, scaledwidth="60%"]
+image::../../../../../../../_assets/e3282864f881c7e015e66c45.webp[Chunk Oriented Processing With Item Processor, scaledwidth="60%"]
 
 The following pseudo code shows how this is implemented in a simplified form:
 

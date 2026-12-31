@@ -17,7 +17,7 @@ Kubernetes 通过多层认证、鉴权与准入控制机制，确保 API 访问�
 
 Kubernetes API Server 在处理每个请求时，依次经过认证、鉴权和准入控制三个阶段，确保请求的合法性与合规性。
 
-![Kubernetes API 请求安全处理流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/api-request-security-pipeline.svg)
+![Kubernetes API 请求安全处理流程](../../../../_assets/b8f00fe3e6e9b2211281b46b.svg)
 
 ## 用户类型与身份来源
 
@@ -28,7 +28,7 @@ Kubernetes 区分两类用户：
 
 下图展示了用户身份来源与 API Server 的关系：
 
-![Kubernetes 用户身份来源](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/user-identity-sources.svg)
+![Kubernetes 用户身份来源](../../../../_assets/db384173079d07b7cce52fb7.svg)
 
 ## 认证机制（Authentication）
 
@@ -51,7 +51,7 @@ Kubernetes 区分两类用户：
 
 #### 认证流程示意
 
-![多认证模块短路流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/authn-module-short-circuit.svg)
+![多认证模块短路流程](../../../../_assets/0e31cda52e86ce95fa4774c8.svg)
 
 ### 典型认证方式说明
 
@@ -94,7 +94,7 @@ Kubernetes 区分两类用户：
 
 每个鉴权器依次判定，首个明确允许/拒绝即返回结果，否则最终拒绝。鉴权链既可以用 `--authorization-mode=Node,RBAC,Webhook` 参数声明，也可以用 v1.32 起 GA 的结构化鉴权配置文件（`--authorization-config`）声明——后者支持多个 Webhook、CEL 预过滤条件与失败策略，详见 [结构化认证与鉴权配置](../structured-authentication-authorization)。
 
-![多鉴权器判定流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/authorizer-chain-decision.svg)
+![多鉴权器判定流程](../../../../_assets/e4189d959428cd04861ab659.svg)
 
 ## RBAC 授权机制
 
@@ -105,7 +105,7 @@ RBAC（基于角色的访问控制）是 Kubernetes 推荐的权限管理方式�
 - **Role/ClusterRole**：定义权限规则（命名空间/集群级）
 - **RoleBinding/ClusterRoleBinding**：将用户/组/服务账号绑定到角色
 
-![RBAC 对象关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/rbac-object-relations.svg)
+![RBAC 对象关系](../../../../_assets/3fc5bdefecbf25391ed8d062.svg)
 
 ### 角色与绑定示例
 
@@ -116,7 +116,7 @@ RBAC（基于角色的访问控制）是 Kubernetes 推荐的权限管理方式�
 
 准入控制器在认证与鉴权后、对象持久化前拦截请求，分为变更型（Mutating）和校验型（Validating）两阶段。
 
-![准入控制流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/admission-control-phases.svg)
+![准入控制流程](../../../../_assets/f5989415a04d98f3cdd7c67a.svg)
 
 常用准入控制器包括 PodSecurity、ResourceQuota、LimitRanger、ServiceAccount、MutatingAdmissionWebhook、ValidatingAdmissionWebhook 等。
 
@@ -143,11 +143,11 @@ Kubernetes 支持对 etcd 中敏感资源静态加密：
 
 下图展示了用户从身份认证到资源持久化的全流程：
 
-![Kubernetes 认证与鉴权全流程（总览）](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/full-flow-overview.svg)
+![Kubernetes 认证与鉴权全流程（总览）](../../../../_assets/5710025419183670d3cf4f35.svg)
 
 步骤 5–10 发生在 API Server 内部，下图展开认证器、鉴权器与准入控制器之间的交互：
 
-![API Server 内部安全处理链（步骤 5–10）](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authn-and-authz/api-server-security-chain-sequence.svg)
+![API Server 内部安全处理链（步骤 5–10）](../../../../_assets/abc18f5f348a239e0df403ae.svg)
 
 ## 最佳实践
 

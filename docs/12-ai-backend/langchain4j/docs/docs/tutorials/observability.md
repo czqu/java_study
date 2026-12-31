@@ -1043,7 +1043,7 @@ This creates one span for each chat model call, named `chat <model name>`, insid
 application, if there is one.
 
 Example:
-![Example trace: a span named chat gpt-6-luna inside a span of the application, with its attributes](https://raw.githubusercontent.com/langchain4j/langchain4j/68c40fcf15f731665588ce838c5dc97bb56c7583/docs/static/img/observation-trace.svg)
+![Example trace: a span named chat gpt-6-luna inside a span of the application, with its attributes](../../../../../_assets/8709b05f075fc5d8511a0ecf.svg)
 
 The chat span has these attributes:
 
@@ -1160,6 +1160,6 @@ With the dependency on the classpath, the starter locates `ChatModel` beans auto
 
 #### Observability view
 
-![Grafana latency panel](https://github.com/dineshkumarkummara/otel-genai-bridges/raw/main/docs/screenshots/grafana-latency.png)
+![Grafana latency panel](../../../../../_assets/955c8fea0c58f9002bd1268a.webp)
 
 For a full working example (including the observability stack and Semantic Kernel parity), see [dineshkumarkummara/otel-genai-bridges](https://github.com/dineshkumarkummara/otel-genai-bridges).

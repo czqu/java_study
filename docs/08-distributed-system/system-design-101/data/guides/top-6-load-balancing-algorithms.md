@@ -11,7 +11,7 @@ tags:
   - "Algorithms"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0251-lb-algorithms.png)
+![](../../../../_assets/6ffd8fc456eddf8c90190c14.webp)
 
 ## Top 6 Load Balancing Algorithms
 

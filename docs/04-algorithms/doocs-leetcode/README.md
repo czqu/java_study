@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/doocs/leetcode"><img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/leetcode%40main/images/doocs-leetcode.png" alt="LeetCode-GitHub-Doocs"></a>
+  <a href="https://github.com/doocs/leetcode"><img src="../../_assets/0d8f539dccd91585839a4542.webp" alt="LeetCode-GitHub-Doocs"></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 <table>
 <tr>
-<td width="180"><a href="https://apinebula.ai/ref/lMbidCQZ"><img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/leetcode%40main/images/sponsor-apinebula.png" alt="APINEBULA" width="150"></a></td>
+<td width="180"><a href="https://apinebula.ai/ref/lMbidCQZ"><img src="../../_assets/4d3c8bd7ff842df7805ab42a.webp" alt="APINEBULA" width="150"></a></td>
 <td>感谢 APINEBULA 赞助本项目！APINEBULA 是银河录像局旗下的企业级 AI 聚合平台，背靠大平台资源，面向开发者、团队与企业用户提供稳定、高性价比的大模型 API 接入服务。平台聚合 Claude、GPT、Gemini 等主流满血模型，一个接口，接入全球顶尖 AI 大模型，各大模型价格低至 1 折起，支持企业级高并发、正式合同、对公打款与开票服务，适合 AI 编程、Agent 开发、业务系统集成等多种场景！使用<a href="https://apinebula.ai/ref/lMbidCQZ">此链接</a>注册并在充值时填写 "leetcode" 优惠码可享九折优惠！</td>
 </tr>
 </table>
@@ -198,22 +198,22 @@
 1. 你也可以参考 [`CONTRIBUTING.md`](/CONTRIBUTING.md) 或帮助文档 <https://help.github.com/cn> 了解更多细节。
 
 <div align="center">
-  <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/leetcode%40main/images/pr.svg" width="320px"/>
+  <img src="../../_assets/87e1eea8da4619de6dd8ec09.svg" width="320px"/>
 </div>
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=149001365&machine=basicLinux32gb&location=SoutheastAsia)
+[![Open in GitHub Codespaces](../../_assets/420ddeb50c67e8a211b122a8.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=149001365&machine=basicLinux32gb&location=SoutheastAsia)
 
 ## Stars 趋势
 
 <p align="center">
-  <a href="https://github.com/doocs/leetcode/stargazers" target="_blank"><img src="https://raw.githubusercontent.com/doocs/leetcode/48529ea4cfe7a273fba2bf43747157e0fff9522e/images/starcharts.svg" alt="Stargazers over time" /></a>
+  <a href="https://github.com/doocs/leetcode/stargazers" target="_blank"><img src="../../_assets/95dc55a5d1579f363029b901.svg" alt="Stargazers over time" /></a>
 </p>
 
 ## 贡献者
 
 感谢以下所有朋友对本项目的贡献！
 
-<a href="https://github.com/doocs/leetcode/graphs/contributors" target="_blank"><img src="https://contrib.rocks/image?repo=doocs/leetcode&max=500" /></a>
+<a href="https://github.com/doocs/leetcode/graphs/contributors" target="_blank"><img src="../../_assets/517d12a82bde363db6d87715.svg" /></a>
 
 ## 版权
 
@@ -225,7 +225,7 @@
 
 如果你觉得这个项目对你有帮助，也欢迎通过微信扫码赞赏我们 ☕️ ～
 
-| <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-yanglbme.png" width="260px" align="center"/> | <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/leetcode%40main/images/support1.jpg" width="260px" align="center"/> |
+| <img src="../../_assets/0b1da55feae6daef63a27463.webp" width="260px" align="center"/> | <img src="../../_assets/7b2959c6b691bbb4f8b8d8c6.webp" width="260px" align="center"/> |
 | -------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 
 ## 许可证

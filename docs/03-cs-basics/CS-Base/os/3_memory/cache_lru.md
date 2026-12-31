@@ -4,7 +4,7 @@
 
 上周群里看到有位小伙伴面试时，被问到这两个问题：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/操作系统/缓存/提问.png)
+![](../../../../_assets/d14195cb0698735144bf7bfe.webp)
 
 咋一看，以为是在问操作系统的问题，其实这两个题目都是在问**如何改进 LRU 算法**。
 
@@ -21,7 +21,7 @@ MySQL 和 Linux 操作系统是通过**改进 LRU 算法**来避免「预读失�
 
 好了，开始发车，坐稳了！
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/操作系统/缓存/缓存污染提纲.png)
+![](../../../../_assets/0b855d53ec76ffba209076a8.webp)
 
 ## Linux 和 MySQL 的缓存
 
@@ -29,7 +29,7 @@ MySQL 和 Linux 操作系统是通过**改进 LRU 算法**来避免「预读失�
 
 在应用程序读取文件的数据的时候，Linux 操作系统是会对读取的文件数据进行缓存的，会缓存在文件系统中的 **Page Cache**（如下图中的页缓存）。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F/%E8%99%9A%E6%8B%9F%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F.png)
+![](../../../../_assets/f261152fe4a963e6c2e96416.webp)
 
 Page Cache 属于内存空间里的数据，由于内存访问比磁盘访问快很多，在下一次访问相同的数据就不需要通过磁盘 I/O 了，命中缓存就直接返回数据即可。
 
@@ -39,7 +39,7 @@ Page Cache 属于内存空间里的数据，由于内存访问比磁盘访问快
 
 MySQL 的数据是存储在磁盘里的，为了提升数据库的读写性能，Innodb 存储引擎设计了一个**缓冲池**（Buffer Pool），Buffer Pool 属于内存空间里的数据。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/%E7%BC%93%E5%86%B2%E6%B1%A0.drawio.png)
+![](../../../../_assets/0bc86674614246952d7604be.webp)
 
 有了缓冲池后：
 
@@ -63,15 +63,15 @@ LRU 算法一般是用「链表」作为数据结构来实现的，链表头部�
 
 比如下图，假设 LRU 链表长度为 5，LRU 链表从左到右有编号为 1，2，3，4，5 的页。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lru.png)
+![](../../../../_assets/6c65365738cb6a3df0fbc947.webp)
 
 如果访问了 3 号页，因为 3 号页已经在内存了，所以把 3 号页移动到链表头部即可，表示最近被访问了。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lru2.png)
+![](../../../../_assets/a61c22dd99776b46e6f2744c.webp)
 
 而如果接下来，访问了 8 号页，因为 8 号页不在内存里，且 LRU 链表长度为 5，所以必须要淘汰数据，以腾出内存空间来缓存 8 号页，于是就会淘汰末尾的 5 号页，然后再将 8 号页加入到头部。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lru3.png)
+![](../../../../_assets/3ebdfb3dd7d9fc5b73bc4eda.webp)
 
 传统的 LRU 算法并没有被 Linux 和 MySQL 使用，因为传统的 LRU 算法无法避免下面这两个问题：
 
@@ -89,7 +89,7 @@ Linux 操作系统为基于 Page Cache 的读缓存机制提供**预读机制**�
 
 下图代表了操作系统的预读机制：
 
-![](https://img-blog.csdnimg.cn/img_convert/ae8252378169c8c14b8b9907983f7d8b.png)
+![](../../../../_assets/3d63b6e2acc06c0547ab6c06.webp)
 
 上图中，应用程序利用 read 系统调动读取 4KB 数据，实际上内核使用预读机制（ReadaHead）机制完成了 16KB 数据的读取，也就是通过一次磁盘顺序读将多个 Page 数据装入 Page Cache。
 
@@ -135,17 +135,17 @@ Linux 操作系统实现两个了 LRU 链表：**活跃 LRU 链表（active_list
 
 假设 active list 和 inactive list 的长度为 5，目前内存中已经有如下 10 个页：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/操作系统/缓存/active_inactive_list.drawio.png)
+![](../../../../_assets/9dc2240897ceea262925f7f8.webp)
 
 现在有个编号为 20 的页被预读了，这个页只会被插入到 inactive list 的头部，而 inactive list 末尾的页（10 号）会被淘汰掉。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/操作系统/缓存/active_inactive_list1.drawio.png)
+![](../../../../_assets/fa372099e071c67f966c9cab.webp)
 
 **即使编号为 20 的预读页一直不会被访问，它也没有占用到  active list 的位置**，而且还会比 active list 中的页更早被淘汰出去。
 
 如果 20 号页被预读后，立刻被访问了，那么就会将它插入到  active list 的头部，active list 末尾的页（5 号），会被**降级**到 inactive list，作为 inactive list 的头部，这个过程并不会有数据被淘汰。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/操作系统/缓存/active_inactive_list2.drawio.png)
+![](../../../../_assets/f20e9751b668d5a861f6274d.webp)
 
 > MySQL 是如何避免预读失效带来的影响？
 
@@ -153,7 +153,7 @@ MySQL 的 Innodb 存储引擎是在一个 LRU 链表上划分来 2 个区域，*
 
 young 区域在 LRU 链表的前半部分，old 区域则是在后半部分，这两个区域都有各自的头和尾节点，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/young%2Bold.png)
+![](../../../../_assets/90aa298201b5193d3fb12934.webp)
 
 young 区域与 old 区域在 LRU 链表中的占比关系并不是一比一的关系，而是是 7 比 3（默认比例）的关系。
 
@@ -163,17 +163,17 @@ young 区域与 old 区域在 LRU 链表中的占比关系并不是一比一的�
 
 假设有一个长度为 10 的 LRU 链表，其中 young 区域占比 70 %，old 区域占比 30 %。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lrutwo.drawio.png)
+![](../../../../_assets/60a11a07ce94848e3d6eae72.webp)
 
 现在有个编号为 20 的页被预读了，这个页只会被插入到 old 区域头部，而 old 区域末尾的页（10 号）会被淘汰掉。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lrutwo2.png)
+![](../../../../_assets/38bfcf541c1748e02852228c.webp)
 
 如果 20 号页一直不会被访问，它也没有占用到 young 区域的位置，而且还会比 young 区域的数据更早被淘汰出去。
 
 如果 20 号页被预读后，立刻被访问了，那么就会将它插入到 young 区域的头部，young 区域末尾的页（7 号），会被挤到 old 区域，作为 old 区域的头部，这个过程并不会有页被淘汰。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lrutwo3.png)
+![](../../../../_assets/f558aa909364ed5e0b7a893f.webp)
 
 ## 缓存污染，怎么办？
 
@@ -212,11 +212,11 @@ select * from t_user where name like "%xiaolin%";
 
 举个例子，假设需要批量扫描：21，22，23，24，25 这五个页，这些页都会被逐一访问（读取页里的记录）。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lruthree.drawio.png)
+![](../../../../_assets/5c295a3c96c12d540f407c4d.webp)
 
 在批量访问这些页的时候，会被逐一插入到 young 区域头部。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/mysql/innodb/lruthree1.png)
+![](../../../../_assets/0003eea2217b9a3c2d8f85fa.webp)
 
 可以看到，原本在 young 区域的 6 和 7 号页都被淘汰了，而批量扫描的页基本占满了 young 区域，如果这些页在很长一段时间都不会被访问，那么就对 young 区域造成了污染。
 
@@ -268,5 +268,5 @@ Linux 操作系统和 MySQL Innodb 存储引擎分别是这样提高门槛的：
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 

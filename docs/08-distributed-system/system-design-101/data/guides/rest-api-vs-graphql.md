@@ -11,7 +11,7 @@ tags:
   - GraphQL
 ---
 
-![](https://assets.bytebytego.com/diagrams/0036-rest-vs-graphql.png)
+![](../../../../_assets/bbf6dcd789ff5177a08a9b2a.webp)
 
 When it comes to API design, REST and GraphQL each have their own strengths and weaknesses.
 

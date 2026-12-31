@@ -418,7 +418,7 @@ curl -X GET "http://localhost:6161/actuator/health"
 ```
 
 ## Diagrama de clases
-![Health Check Pattern](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/health-check/etc/health-check.png)
+![Health Check Pattern](../../../../../_assets/691de9a041dd3cec0c4a9262.webp)
 
 ## Aplicabilidad
 Utilice el Patrón de Comprobación de Salud cuando:

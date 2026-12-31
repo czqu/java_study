@@ -13,7 +13,7 @@
 
 当 $n$ 或 $m$ 规模不大时，这类问题可以使用 [状压 DP](./state.md) 解决．逐行划分阶段，设 $dp(i,s)$ 表示当前已考虑过前 $i$ 行，且第 $i$ 行的状态为 $s$ 的方案数．这里的状态 $s$ 的每一位可以表示这个位置是否已被上一行覆盖．
 
-![domino](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/domino.svg)
+![domino](../../../../_assets/9b0df6c37c37805695a0a957.svg)
 
 另一种划分阶段的方法是逐格 DP，或者称之为轮廓线 DP．$dp(i,j,s)$ 表示已经考虑到第 $i$ 行第 $j$ 列，且当前轮廓线上的状态为 $s$ 的方案数．
 
@@ -45,11 +45,11 @@
 
 轮廓线：已决策状态和未决策状态的分界线．
 
-![contour line](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/contour_line.svg)
+![contour line](../../../../_assets/a5e72b969242e88c9019faeb.svg)
 
 插头：一个格子某个方向的插头存在，表示这个格子在这个方向与相邻格子相连．
 
-![plug](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/plug.svg)
+![plug](../../../../_assets/77a0ae98bba633b861582696.svg)
 
 ## 路径模型
 
@@ -203,7 +203,7 @@
 ???+ note "例题 [「UVa 10572」Black & White](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1513)"
     题目大意：在 $N\times M$ 的棋盘内对未染色的格点进行黑白染色，要求所有黑色区域和白色区域连通，且任意一个 $2\times 2$ 的子矩形内的颜色不能完全相同（例如下图中的情况非法），求合法的方案数，并构造一组合法的方案．
     
-    ![black\_and\_white1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/black_and_white1.svg)
+    ![black\_and\_white1](../../../../_assets/f4d765c1c8c6e6e8fdbebe0e.svg)
 
 ### 状态编码
 
@@ -311,7 +311,7 @@ o#
 
 有一类插头 DP 问题要求我们在棋盘上构造一组墙，以分割棋盘上的某些元素．不妨称之为修墙问题，这类问题既可视作染色模型，也可视作路径模型．
 
-![greatwall](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/greatwall.svg)
+![greatwall](../../../../_assets/d17611c5776cec27e3503766.svg)
 
 在本题中，如果视作染色模型，不仅需要额外讨论染色区域的周长，还要判断在角上触碰而导致不合法的情况（图 2）．另外与 [「UVa 10572」Black & White](https://onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=1513) 不同的是，本题中要求围墙为简单多边形，因此下面的回字形不合法．
 
@@ -339,7 +339,7 @@ o#
 ??? note "习题 [「HDU 4796」Winter's Coming](https://acm.hdu.edu.cn/showproblem.php?pid=4796)"
     题目大意：在 $N\times M$ 的棋盘内对未染色的格点进行黑白灰染色，要求所有黑色区域和白色区域连通，且黑色区域与白色区域分别与棋盘的上下边界连通，且其中黑色区域与白色区域不能相邻．每个格子有对应的代价，求一组染色方案，最小化灰色区域的代价．
     
-    ![4796](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/4796.jpg)
+    ![4796](../../../../_assets/1f297e8573760ffa46656416.webp)
 
 ??? note "习题 [「ZOJ 2125」Rocket Mania](https://pintia.cn/problem-sets/91827364500/exam/problems/type/7?page=11&problemSetProblemId=91827365624)"
     题目大意：$9\times6$ 的地图上每个格子里是一种管道（`-`,`T`,`L`,`+` 型或没有），可以把管道旋转 0°,90°,180°,270°, 问地图最多能有几行的右边界与第 X 行的左边界通过管道相连．
@@ -363,7 +363,7 @@ o#
 ??? note "习题 [「Aizu 2452」Pipeline Plans](https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=2452)"
     题目大意：现有一共 12 种图案的瓷砖，每种瓷砖数量给定．要求铺到一块可视为 $R\times C$ 网格图的矩形地板上，一个格子铺一块瓷砖，且左上角格子的中心与右下角格子的中心通过瓷砖图案上的线连通．$(2 \le R \times C \le 15)$
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/plug-tiles.svg)
+    ![](../../../../_assets/3ec2c195ae4af288c35016a4.svg)
 
 ??? note "习题 [「SDOI 2014」电路板](https://www.luogu.com.cn/problem/P3314)"
     题目大意：一块 $N\times M$ 的电路板，上面有些位置是电线不能走的障碍，给定 $K$ 个格子对，要求每对格子都有电线相连，且电线之间互不相交（允许一条电路线从上边界进入当前格子，从左边界离开这个格子，另外一条电路线可以从下边界进入格子，从右边界出去）．视电线为无向边，求满足要求的最短电线长度和方案数．
@@ -386,7 +386,7 @@ o#
 
 当 $m\le 10,n\le 10^9$ 时，可以将转移方程预处理成矩阵形式，并使用 [矩阵乘法进行加速](http://www.matrix67.com/blog/archives/276)．
 
-![domino\_v2\_transform\_matrix](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/domino_v2_transform_matrix.svg)
+![domino\_v2\_transform\_matrix](../../../../_assets/649157d5bd24d44889431e3d.svg)
 
 当 $n,m\le 100$，可以用 [FKT Algorithm](https://en.wikipedia.org/wiki/FKT_algorithm) 计算其所对应平面图的完美匹配数．
 

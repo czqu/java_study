@@ -59,11 +59,11 @@ hash = hashfunc(key)
 index = hash % array_size
 ```
 
-![](https://oss.javaguide.cn/github/javaguide/database/mysql20210513092328171.png)
+![](../../../_assets/a90f6ceac0db76c3f0a6eecd.png)
 
 但是！哈希算法有个 **Hash 冲突** 问题，也就是说多个不同的 key 最后得到的 index 相同。通常情况下，我们常用的解决办法是 **链地址法**。链地址法就是将哈希冲突数据存放在链表中。就比如 JDK1.8 之前 `HashMap` 就是通过链地址法来解决哈希冲突的。不过，JDK1.8 以后`HashMap`为了提高链表过长时的搜索效率，引入了红黑树。
 
-![](https://oss.javaguide.cn/github/javaguide/database/mysql20210513092224836.png)
+![](../../../_assets/3e5b7006d32298acba51c81c.png)
 
 为了减少 Hash 冲突的发生，一个好的哈希函数应该“均匀地”将数据分布在整个可能的哈希值集合中。
 
@@ -89,7 +89,7 @@ SELECT * FROM tb1 WHERE id < 500;
 
 当二叉查找树是平衡的时候，也就是树的每个节点的左右子树深度相差不超过 1 的时候，查询的时间复杂度为 O(log2(N))，具有比较高的效率。然而，当二叉查找树不平衡时，例如在最坏情况下（有序插入节点），树会退化成线性链表（也被称为斜树），导致查询效率急剧下降，时间复杂退化为 O(N)。
 
-![斜树](https://oss.javaguide.cn/github/javaguide/cs-basics/data-structure/oblique-tree.png)
+![斜树](../../../_assets/487a2022680908bb3469cf2c.png)
 
 也就是说，**二叉查找树的性能非常依赖于它的平衡程度，这就导致其不适合作为 MySQL 底层索引的数据结构。**
 
@@ -99,7 +99,7 @@ SELECT * FROM tb1 WHERE id < 500;
 
 AVL 树是计算机科学中最早被发明的自平衡二叉查找树，它的名称来自于发明者 G.M. Adelson-Velsky 和 E.M. Landis 的名字缩写。AVL 树的特点是保证任何节点的左右子树高度之差不超过 1，因此也被称为高度平衡二叉树，它的查找、插入和删除在平均和最坏情况下的时间复杂度都是 O(logn)。
 
-![](https://oss.javaguide.cn/github/javaguide/cs-basics/data-structure/avl-tree.png)
+![](../../../_assets/5c3fd99c2a99dbedf2c1a754.png)
 
 AVL 树采用了旋转操作来保持平衡。主要有四种旋转操作：LL 旋转、RR 旋转、LR 旋转和 RL 旋转。其中 LL 旋转和 RR 旋转分别用于处理左左和右右失衡，而 LR 旋转和 RL 旋转则用于处理左右和右左失衡。
 
@@ -117,7 +117,7 @@ AVL 树采用了旋转操作来保持平衡。主要有四种旋转操作：LL �
 4. 如果节点是红色的，则它的子节点必须是黑色的（反之不一定）；
 5. 从任意节点到它的叶子节点或空子节点的每条路径，必须包含相同数目的黑色节点（即相同的黑色高度）。
 
-![查找 11 时从根 12 向左到 5，再向右经过 9 找到 11。省略的 NIL 叶子均为黑色](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index/red-black-search.svg)
+![查找 11 时从根 12 向左到 5，再向右经过 9 找到 11。省略的 NIL 叶子均为黑色](../../../_assets/9ab5f0b7f606763f21d7200c.svg)
 
 和 AVL 树不同的是，红黑树并不追求严格的平衡，而是大致的平衡。正因如此，红黑树的查询效率稍有下降，因为红黑树的平衡性相对较弱，可能会导致树的高度较高，这可能会导致一些数据需要进行多次磁盘 IO 操作才能查询到，这也是 MySQL 没有选择红黑树的主要原因。也正因如此，红黑树的插入和删除操作效率大大提高了，因为红黑树在插入和删除节点时只需进行 O(1) 次数的旋转和变色操作，即可保持基本平衡状态，而不需要像 AVL 树一样进行 O(logn) 次数的旋转操作。
 
@@ -140,7 +140,7 @@ B 树也称 B- 树，全称为 **多路平衡查找树**，B+ 树是 B 树的一
 
 同样查找 20 到 50 的记录，B 树从根节点取出 30，B+ 树根节点中的 40 是分隔键。键为 40 的记录存在哪里？
 
-![查找 20 至 50 时，B 树要回到根取出 30，B+ 树找到 20 后沿叶子链表读取后续记录](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index/btree-range-scan.svg)
+![查找 20 至 50 时，B 树要回到根取出 30，B+ 树找到 20 后沿叶子链表读取后续记录](../../../_assets/e23cedaa2e5802f66018b899.svg)
 
 综上，B+ 树与 B 树相比，具备更少的 IO 次数、更稳定的查询效率和更适于范围查询这些优势。
 
@@ -192,7 +192,7 @@ MySQL 8.x 中实现的索引新特性：
 
 在有显式主键的 InnoDB 表中，普通二级索引（Secondary Index，也叫辅助索引）的叶子记录包含**索引列和主键值**。例如，假设 `cus_order` 表中有 `id`、`score`、`name` 三列，`id` 是主键，`score` 上建有普通索引。下图用同一组数据展示两棵索引树的叶子页，每页只画两条记录。
 
-![InnoDB 聚簇索引按 id 存放行记录，二级索引保存 score 和 id，各自的相邻叶子页双向连接](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index/innodb-leaf-pages.svg)
+![InnoDB 聚簇索引按 id 存放行记录，二级索引保存 score 和 id，各自的相邻叶子页双向连接](../../../_assets/a1ea919a99293ce325a935a6.svg)
 
 看图中标绿的记录。沿着下排的 `score` 索引找到 80 分，可以读出主键 `12`。如果还要查姓名，就用 `12` 去上排的聚簇索引中查到 `Bo`，这个过程叫**回表**。两排的横向箭头都连接同一棵树的相邻页。
 
@@ -246,7 +246,7 @@ MyISAM 的索引记录通过数据地址定位行。在上面的 InnoDB 示例�
 
 这是 MySQL 的表的文件截图：
 
-![MySQL 表的文件](https://oss.javaguide.cn/github/javaguide/database/mysql20210420165311654.png)
+![MySQL 表的文件](../../../_assets/2b8285f5276be2c07c9491c8.png)
 
 #### 非聚簇索引一定回表查询吗（覆盖索引）？
 
@@ -257,7 +257,7 @@ SELECT id FROM cus_order WHERE score = 80;
 SELECT name FROM cus_order WHERE score = 80;
 ```
 
-![同一个 score 二级索引能直接返回 id，查询 name 时还需用 id 到聚簇索引回表](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index/innodb-covering-index.svg)
+![同一个 score 二级索引能直接返回 id，查询 name 时还需用 id 到聚簇索引回表](../../../_assets/bdc13de09c2dd5143cd19fe1.svg)
 
 第一条查询可以直接从二级索引读出 `id`。第二条需要的 `name` 没有存放在这个索引里，得用主键回表。
 
@@ -315,7 +315,7 @@ SELECT `score`,`name` FROM `cus_order` ORDER BY `score` DESC;
 
 此时表上只有主键索引。执行 `EXPLAIN` 可以看到 `Extra` 列中的 `Using filesort`，表示需要额外排序。
 
-![](https://oss.javaguide.cn/github/javaguide/mysql/not-using-covering-index-demo.png)
+![](../../../_assets/e9cc2489a0b3054324349930.png)
 
 我们这里以 `score` 和 `name` 两个字段建立联合索引：
 
@@ -325,7 +325,7 @@ ALTER TABLE `cus_order` ADD INDEX id_score_name(score, name);
 
 创建完成后，再用 `EXPLAIN` 查看同一条查询的执行计划。
 
-![](https://oss.javaguide.cn/github/javaguide/mysql/using-covering-index-demo.png)
+![](../../../_assets/e9561f8d8f6a9cd0edb3c6c3.png)
 
 通过 `Extra` 这一列的 `Using index`，说明这条 SQL 语句成功使用了覆盖索引。
 
@@ -337,7 +337,7 @@ ALTER TABLE `cus_order` ADD INDEX id_score_name(score, name);
 
 上面创建的 `(score, name)` 就是联合索引。回到前面六条记录的例子，沿这个索引从小到大扫描时，同为 90 分的两条记录会怎样排列？
 
-![联合索引的相邻叶子页双向连接，分数相同时先按 name 排序，Ada 的主键值更大却排在 Cy 前面](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-index/innodb-composite-order.svg)
+![联合索引的相邻叶子页双向连接，分数相同时先按 name 排序，Ada 的主键值更大却排在 Cy 前面](../../../_assets/2636a2fbfe16401f969323aa.svg)
 
 对照前面的单列索引，原先同分时按主键排列，`11` 在 `13` 前。现在先按 `score` 排，再按 `name` 排，所以 `Ada` 排在 `Cy` 前。这个非唯一二级索引仍然包含主键 `id`，只有分数和姓名都相同时，才按 `id` 区分先后。
 
@@ -367,7 +367,7 @@ CREATE TABLE `student` (
 
 2、下面我们分别测试三条不同的 SQL 语句。
 
-![](https://oss.javaguide.cn/github/javaguide/database/mysql/leftmost-prefix-matching-rule.png)
+![](../../../_assets/90428cde3822cac556a7ec31.png)
 
 ```sql
 # 可以命中索引
@@ -410,13 +410,13 @@ SELECT * FROM user WHERE zipcode = '431200' AND MONTH(birthdate) = 3;
 - 没有索引下推之前，即使 `zipcode` 字段利用索引可以帮助我们快速定位到 `zipcode = '431200'` 的用户，但我们仍然需要对每一个找到的用户进行回表操作，获取完整的用户数据，再去判断 `MONTH(birthdate) = 3`。
 - 有了索引下推之后，存储引擎会在使用 `zipcode` 字段索引查找 `zipcode = '431200'` 的用户时，同时判断 `MONTH(birthdate) = 3`。这样，只有同时满足条件的记录才会被返回，减少了回表次数。
 
-![](https://oss.javaguide.cn/github/javaguide/database/mysql/index-condition-pushdown.png)
+![](../../../_assets/be0678b1b101f958df808f72.png)
 
-![](https://oss.javaguide.cn/github/javaguide/database/mysql/index-condition-pushdown-graphic-illustration.png)
+![](../../../_assets/85bc8ac9435e9c3ce27c7066.png)
 
 再来讲讲索引下推的具体原理，先看下面这张 MySQL 简要架构图。
 
-![](https://oss.javaguide.cn/javaguide/13526879-3037b144ed09eb88.png)
+![](../../../_assets/a29e1b4b00b1e16126a98882.png)
 
 MySQL 可以简单分为 Server 层和存储引擎层这两层。Server 层处理查询解析、分析、优化、缓存以及与客户端的交互等操作，而存储引擎层负责数据的存储和读取，MySQL 支持 InnoDB、MyISAM、Memory 等多种存储引擎。
 

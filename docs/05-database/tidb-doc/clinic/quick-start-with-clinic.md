@@ -55,7 +55,7 @@ PingCAP Clinic 由 [Diag 诊断客户端](https://github.com/pingcap/diag)（以
 
     点击 Cluster 页面右下角的图标，选择 **Get Access Token For Diag Tool**，在弹出窗口中点击 **+** 符号获取 Token 后，复制并保存 Token 信息。
 
-    ![Token 示例](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/clinic-get-token.png)
+    ![Token 示例](../../../_assets/a1b1584695fcc4b9704ae22f.webp)
 
     > **注意：**
     >

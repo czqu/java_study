@@ -67,7 +67,7 @@ Nacos 的关键特性包括:
 
 ## Nacos 生态图
 
-![nacos_landscape.png](https://cdn.nlark.com/lark/0/2018/png/11189/1533045871534-e64b8031-008c-4dfc-b6e8-12a597a003fb.png)
+![nacos_landscape.png](../../../../../../../_assets/76d6592b4ced79d99b7b9b11.webp)
 
 如 Nacos 全景图所示，Nacos 无缝支持一些主流的开源生态，例如
 

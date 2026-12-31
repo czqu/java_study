@@ -26,7 +26,7 @@ A single data migration mainly consists of the following phases:
 3. The synchronization of incremental data.
 4. Traffic switching .
 
-![Illustration](https://shardingsphere.apache.org/document/current/img/migration/principle.png)
+![Illustration](../../../../../../../_assets/a4e651a710b2846fe7368e85.webp)
 
 ## Execution Stage Explained
 

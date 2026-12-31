@@ -18,7 +18,7 @@ The admin interfaces cover three kinds of work:
 
 Below are the most common tasks you may want to do. For the interfaces you can use to perform them, see [Get started](admin-get-started.md).
 
-![Features of Pulsar admin APIs](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/admin-api-features.svg)
+![Features of Pulsar admin APIs](../../../_assets/bff86e31b01302216ab16e7c.svg)
 
 The tasks are grouped by the Pulsar component they act on. Each link leads to the section that shows the task with the Admin CLI, the REST API and the Java API; tasks that are only documented in the CLI reference link there.
 

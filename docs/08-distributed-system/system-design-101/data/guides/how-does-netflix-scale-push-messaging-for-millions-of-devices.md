@@ -13,7 +13,7 @@ tags:
 
 This post draws from an article published on Netflix’s engineering blog. Here’s my understanding of how the online streaming giant’s system works.
 
-![](https://assets.bytebytego.com/diagrams/0291-netflix-pn.png)
+![](../../../../_assets/45d7eec93eada432ea175e69.webp)
 
 **Requirements & Scale**
 

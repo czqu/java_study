@@ -142,7 +142,7 @@ try {
 
 来看一下结果：
 
-![](https://cdn.paicoding.com/studymore/stream-20230318105229.png)
+![](../../../../../_assets/dc83512d6f285cffc6be2cd6.png)
 
 果然是 3 个 x。
 
@@ -367,4 +367,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

@@ -19,7 +19,7 @@ Some cases as below.
 In this PIP, we reduce the number of producers to use system resources (e.g. Broker memory) more efficiently.
 Here is an image of concept (second one is new concept). As you can see, each partitioned producer connects to part of partitions and the number of producers is less than or equal to 24.
 
-![limit_num_of_partitions_diff_v2](https://user-images.githubusercontent.com/22067228/106077321-b19dfb80-6154-11eb-8e5c-d3dddee0b0b5.png)
+![limit_num_of_partitions_diff_v2](../../../_assets/77215dc98d6a3a490b46a422.webp)
 
 Also, this change allows us to scale producers by increasing partitions even where limit number of partition config is set.
 For example, suppose system has producer limit. Currently, if topic reaches to its limit, then we have to create new topics or increase limit config. But suppose all producers connect to system with using above features, we can avoid producers from connecting to all partitions and thus scale producers by only increasing partitions (without increasing the max producer limit or creating new topics).

@@ -54,7 +54,7 @@ A[开发环境搭建及入门程序] --> I[4. 知识点解析]
 
 1.  首先进入 [Oracle 官网](https://www.oracle.com/java/technologies/javase-downloads.html)，然后找到自己想要的 JDK 版本，这边以 JDK 17 为例（推荐初学者使用 LTS 版本）；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/jdk11.png)
+![](../../../../../_assets/bf56a386c3f0b8bc46bed91d.png)
 
 ::: tip 国内镜像加速下载
 如果觉得 Oracle 官网下载速度较慢，可以使用国内镜像源：
@@ -64,19 +64,19 @@ A[开发环境搭建及入门程序] --> I[4. 知识点解析]
 
 2.  点击 JDK Download 后，它会跳转到具体下载页面，然后根据自己的系统来进行选择，此处以 Windows 10 64 位为例；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/download.png)
+![](../../../../../_assets/170a939cd34697881567934f.png)
 
 3.  点击最后的连接后，它会让你同意协议，勾选同意，然后登陆你的 Oracle 账户即可开始下载，若是没有 Oracle 账户，点击下面的创建一个即可；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/agree.png)
+![](../../../../../_assets/c436e931a67f154db66c8176.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/login.png)
+![](../../../../../_assets/9063d0e9f74b3a0cd1f05fd8.png)
 
 #### 1.2 安装
 
 4.  下载完成后，进行安装即可，安装流程和我们平常安装软件的一样，就再赘述，需要注意的是要记住如下的安装路径，因为一般我们都不会安装到默认路径，所以一定要记住你所安装到的路径，这关系到后续的配置步骤；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/install-path.png)
+![](../../../../../_assets/ec523f1b7b09491d43a4966c.png)
 
 ::: tip 安装路径建议
 - 安装路径最好不要包含中文或特殊字符
@@ -92,19 +92,19 @@ A[开发环境搭建及入门程序] --> I[4. 知识点解析]
 
 1.  **Windows + R** 快捷键组合唤醒 Windows 运行窗口，然后输入 `sysdm.cpl`，紧接着回车即可，一般会打开如下界面，然后点击最上方的 **高级**；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/jdk-config.png)
+![](../../../../../_assets/9b275346f6eddb19d0a0321c.png)
 
 2.  点击高级后，就会打开如下界面，然后打开环境变量；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/envi-vari.png)
+![](../../../../../_assets/d73cbe4a38da689f865d3cd9.png)
 
 3.  新建环境变量 **JAVA_HOME**，然后变量值填入刚才安装 JDK 的路径（刚才提醒过要记住！）；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/java-home.png)
+![](../../../../../_assets/532e7af606806eabafadc82b.png)
 
 4.  编辑 **Path** 环境变量，然后新建一个变量值，填入如下内容：`%JAVA_HOME%\bin`；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/path-bin.png)
+![](../../../../../_assets/76386b65ca4a8cc97d8fdd9e.png)
 
 5.  各种确定，然后突出系统属性即可，到这一步，理论上我们的 JDK 就安装并配置成功了，接下来我们就去确认一下到底安装好了没；
 
@@ -125,11 +125,11 @@ java
 
 打开命令控制台（**Windows + R，然后输入 cmd 回车**），然后输入如上三个命令，如果安装成功，一般是会出现如下内容的；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/java-version.png)
+![](../../../../../_assets/4e3f05057ee9a8ae3ad94425.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/javac.png)
+![](../../../../../_assets/3467dda5f41e851a337cdaf1.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/java.png)
+![](../../../../../_assets/fd701e0456e1dbc6ce506de4.png)
 
 ::: tip 常见问题排查
 如果出现 `'java' 不是内部或外部命令` 之类的错误，请检查：
@@ -176,21 +176,21 @@ java -version
 
 1.  首先去 [官网下载](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html) 对应安装包；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/macos-jdk.png)
+![](../../../../../_assets/2b48241a3b24f595247d0a6c.png)
 
 2.  接受相关协议并登录下载；
 
 3.  双击下载好的 `.dmg` 安装包，然后开始安装；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/install-macos.png)
+![](../../../../../_assets/62419d6a32f2794c4f163ff5.png)
 
 4.  安装过程中会让你输入密码，也就是你本机的密码。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/pwd.png)
+![](../../../../../_assets/7ed11580ead28a0ae4156724.png)
 
 5.  安装成功；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/success.png)
+![](../../../../../_assets/05b18e183dcacfedc4a9742f.png)
 
 #### 2.3 验证
 
@@ -202,15 +202,15 @@ java -version
 java -version
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/macos-jdk-v.png)
+![](../../../../../_assets/e7387cde878a8df6b412bd53.png)
 
 2.  编译命令；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/macos-javac.png)
+![](../../../../../_assets/963e934299875ddcfda88018.png)
 
 3.  运行命令；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/macos-java.png)
+![](../../../../../_assets/a8e8e4927978f79cd02b5ec6.png)
 
 ### 3. Linux
 
@@ -347,7 +347,7 @@ Eclipse 是经典的开源 IDE，虽然市场份额有所下降，但在传统�
 2.  **编译代码** — 使用 `javac` 命令将 .java 文件编译成 .class 字节码文件
 3.  **运行代码** — 使用 `java` 命令执行编译后的字节码文件
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/sequence.png)
+![](../../../../../_assets/e359d74fd90066a9c4ce166a.png)
 
 我们不需要任何的基础，只需要按照上面的步骤配置好 JDK 之后，然后以上三个步骤逐一来进行就可以了。下面就来进行具体实践：
 
@@ -379,9 +379,9 @@ public class Main {
 javac Main.java
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/helloworld.png)
+![](../../../../../_assets/da1baa15b42b5efa5887ef1a.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/java-class.png)
+![](../../../../../_assets/b1a5acf4bf4b7d55a98a91a3.png)
 
 编译成功后，会在同目录下生成 `Main.class` 文件，这是 Java 字节码文件，可以被 Java 虚拟机（JVM）执行。
 
@@ -393,7 +393,7 @@ javac Main.java
 java Main
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220702-jdk-install-and-hello-world/console-compiler.png)
+![](../../../../../_assets/fc24b59fe1544cfbc19c359f.png)
 
 ::: tip 注意事项
 - 运行命令中使用的是类名 `Main`，而不是文件名 `Main.class`

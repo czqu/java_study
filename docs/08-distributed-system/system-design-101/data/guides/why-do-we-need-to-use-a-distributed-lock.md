@@ -11,7 +11,7 @@ tags:
   - "concurrency"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0383-top-6-use-cases-of-distributed-lock.png)
+![](../../../../_assets/d57d27f5944063e0e2aaf001.webp)
 
 A distributed lock is a mechanism that ensures mutual exclusion across a distributed system.
 

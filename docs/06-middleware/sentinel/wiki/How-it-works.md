@@ -1,6 +1,6 @@
 When an entry is created, a series of slots are created as well. These slots have different responsibilities, some for tracing, some for collecting and calculating run-time information, some for flow control, some for circuit breaking, and so on. You can customize your own logic by adding slots based on the following fundamental slots.
 
-![image](https://user-images.githubusercontent.com/9434884/69955207-1e5d3c00-1538-11ea-9ab2-297efff32809.png)
+![image](../../../_assets/967dabccfd2036b230a4643a.webp)
 
 ##  NodeSelectorSlot: Trace nodes and form a calling tree in the memory
 
@@ -85,4 +85,4 @@ idx origin  threadNum passedQps blockedQps totalQps aRt   1m-passed 1m-blocked 1
 
 The StatisticNode is backed by sliding window data structure (LeapArray):
 
-![sliding-window](https://user-images.githubusercontent.com/9434884/51955215-0af7c500-247e-11e9-8895-9fc0e4c10c8c.png)
+![sliding-window](../../../_assets/087c3ba88a7b13e62056d4c1.webp)

@@ -117,7 +117,7 @@ list.forEach(new Consumer<Integer>() {
 
 如果我们仔细观察ArrayList 或者 LinkedList 的“户口本”就会发现，并没有直接找到 Iterator 的影子。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/collection/iterator-iterable-01.png)
+![](../../../../../_assets/3257eb67adc7e114f660246a.webp)
 
 反而找到了 Iterable！
 
@@ -346,4 +346,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

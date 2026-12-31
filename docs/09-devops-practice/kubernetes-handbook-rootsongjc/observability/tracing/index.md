@@ -16,7 +16,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 下图对比了传统监控与链路追踪的优势。
 
-![链路追踪与传统监控对比：传统监控无法关联请求，链路追踪可快速定位问题](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/tracing/tracing-vs-traditional-monitoring.svg)
+![链路追踪与传统监控对比：传统监控无法关联请求，链路追踪可快速定位问题](../../../../_assets/5f3402b750eb992e976019ee.svg)
 
 链路追踪能够实现：
 
@@ -32,7 +32,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Span 是分布式追踪的基本单位，表示一个操作的时间跨度。
 
-![Span 结构：操作名称、开始时间、持续时间、标签、日志、父 Span](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/tracing/span-structure.svg)
+![Span 结构：操作名称、开始时间、持续时间、标签、日志、父 Span](../../../../_assets/2855f0d558ceccba72994604.svg)
 
 #### Trace（链路）
 
@@ -68,7 +68,7 @@ Jaeger 是 CNCF 毕业项目，广泛用于分布式链路追踪。
 
 下图展示了 Jaeger 的核心架构及数据流转。
 
-![Jaeger 架构总览：应用经 Client、Agent、Collector 写入存储，Query 读取存储供 UI 展示](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/tracing/jaeger-architecture.svg)
+![Jaeger 架构总览：应用经 Client、Agent、Collector 写入存储，Query 读取存储供 UI 展示](../../../../_assets/40307b58877cca3a239c973c.svg)
 
 ### 核心组件
 
@@ -109,7 +109,7 @@ OpenTelemetry 是 CNCF 主推的可观测性标准，支持 Trace、Metrics、Lo
 
 下图展示了 OpenTelemetry 的核心架构。
 
-![OpenTelemetry 架构：应用 API/SDK 与自动插桩经 OTLP 送入 Collector 的接收器、处理器、导出器，再导出到 Jaeger、Prometheus、Elasticsearch](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/tracing/opentelemetry-architecture.svg)
+![OpenTelemetry 架构：应用 API/SDK 与自动插桩经 OTLP 送入 Collector 的接收器、处理器、导出器，再导出到 Jaeger、Prometheus、Elasticsearch](../../../../_assets/4d649a8056133072f1e73783.svg)
 
 ### 核心特性
 

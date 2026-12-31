@@ -20,7 +20,7 @@ weight: 1
 - **基础信息**：应用名、应用类型、RPC 协议、Dubbo 端口、序列化协议、Dubbo 框架版本等；
 - **部署信息**：该应用关联的容器镜像列表及 Kubernetes 工作负载（Deployment / StatefulSet）列表，支持一键复制。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-detail" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-detail.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-detail" src="../../../../../../../../_assets/e79807faa6b6e8c3e666edbc.webp"/>
 
 ## 拓扑
 
@@ -30,7 +30,7 @@ weight: 1
 - 点击拓扑图中的任意应用节点，可在右侧抽屉中查看该应用的详细信息；
 - 如需完整展示上下游连线，应用需开启消费端 URL 注册（例如 `-Ddubbo.registry.parameters.register-consumer-url=true`）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-topology" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-topology.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-topology" src="../../../../../../../../_assets/07e153b39737424f8bc778dc.webp"/>
 
 ## 实例
 
@@ -39,7 +39,7 @@ weight: 1
 - 可直观查看各实例的 IP 地址、部署状态、注册状态、启动时间及 CPU / 内存占用；
 - 支持按关键字快速筛选目标实例，点击实例名称可进入[实例详情](../instance/)页进一步排查或治理。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-instances" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-instances.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-instances" src="../../../../../../../../_assets/084dc0ecf24fd174447e4455.webp"/>
 
 ## 服务
 
@@ -48,7 +48,7 @@ weight: 1
 - 支持切换提供者 / 消费者视角，并按服务名、QPS、RT 等字段快速筛选；
 - 点击任意服务名可直接跳转到[服务详情](../service/)页，进行在线调试或流量治理配置。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-services" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-services.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-services" src="../../../../../../../../_assets/3501d4b711a0c935b3640040.webp"/>
 
 ## 监控
 
@@ -57,7 +57,7 @@ Dubbo Admin 通过嵌入 Grafana Dashboard 展示应用维度的核心监控指�
 - 聚合呈现该应用的请求量（QPS）、平均响应时间（RT）、调用成功率、线程池等指标走势；
 - 如需下钻到单机或单接口维度，可分别前往[实例](../instance/)和[服务](../service/)的监控面板查看。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-metric-dashboard" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-metric.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-metric-dashboard" src="../../../../../../../../_assets/ae8a36b20a5685ce1ed2217a.webp"/>
 
 ## 链路追踪
 
@@ -66,7 +66,7 @@ Dubbo Admin 通过嵌入 Grafana Dashboard 展示应用维度的核心监控指�
 - 支持按时间区间筛选经过当前应用的调用链记录，快速定位慢调用与异常请求；
 - 点击单条 Trace 可展开完整 Span 耗时瀑布图，并支持关联查看对应的 RPC 指标。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-trace-dashboard" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-trace.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-trace-dashboard" src="../../../../../../../../_assets/7e793fc9cb8289e7e81fa015.webp"/>
 
 ## 日志
 
@@ -75,7 +75,7 @@ Dubbo Admin 通过嵌入 Grafana Dashboard 展示应用维度的核心监控指�
 - 按时间倒序展示该应用各 Pod 的日志级别、Pod 名称、Trace ID 及日志内容；
 - 支持在顶部输入框填写 16 位或 32 位 Trace ID 精准反查整条调用链的关联日志，并可在 `Message` 列展开查看完整日志详情。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-log" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-log.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-log" src="../../../../../../../../_assets/c1c8c67aade5b56ae08fee1e.webp"/>
 
 ## 事件
 
@@ -85,7 +85,7 @@ Dubbo Admin 通过嵌入 Grafana Dashboard 展示应用维度的核心监控指�
 - 查看 Kubernetes Pod 事件需要 Dubbo Admin 的 ServiceAccount 具备核心 API 组 `events` 资源的 `list`/`watch` 权限（最新部署清单已内置）；
 - 支持按「全部 / 正常 / 告警」分类筛选；其中 Kubernetes 事件默认由集群保留 1 小时，过期事件不会持久化存储。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-event" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-event.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-event" src="../../../../../../../../_assets/d2fd34c09cb9b627454491b0.webp"/>
 
 ## 场景配置
 场景配置是根据常见的场景，在对原子的路由规则进行封装后，开放给用户的便捷入口。就应用这个维度而言，Dubbo Admin封装了三种常见的配置，即访问日志，流量权重以及灰度隔离。
@@ -98,10 +98,10 @@ Dubbo Admin 通过嵌入 Grafana Dashboard 展示应用维度的核心监控指�
 访问日志可以很好的记录某台机器在某段时间内处理的所有服务请求信息，包括请求接收时间、远端 IP、请求参数、响应结果等，运行态动态的开启访问日志对于排查问题非常有帮助。
 
 商城的所有用户服务都由 User 应用的 UserService 提供，通过这个任务，我们为 User 应用的某一台或几台机器开启访问日志，以便观察用户服务的整体访问情况:
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-accesslog" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-accesslog.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-accesslog" src="../../../../../../../../_assets/15cfdd5668e5d1e3836a12d6.webp"/>
 
 在新版Dubbo Admin中，如果你想要开启某个特定应用的执行日志，只需要在应用列表中选中应用，然后在配置页面打开执行日志的开关即可。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-accesslog-switch" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-accesslog-switch.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-accesslog-switch" src="../../../../../../../../_assets/0c796dd0cec8ed696a58623d.webp"/>
 
 开启开关这一动作的背后其实是Dubbo Admin下发了一个如下的动态配置规则，其中accesslog: true就是开启访问日志的配置项
 ```yaml
@@ -127,14 +127,14 @@ Dubbo 提供了基于权重的负载均衡算法，可以实现按比例的流�
 
 示例项目中，我们发布了 Order 服务 v2 版本，并在 v2 版本中优化了下单体验：用户订单创建完成后，显示订单收货地址信息。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-shop-order-v2" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-shop-order-v2.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-shop-order-v2" src="../../../../../../../../_assets/34def26ee7343a1317c61871.webp"/>
 
 现在如果你体验疯狂下单 (不停的点击 “Buy Now”)，会发现 v1 与 v2 总体上是 50% 概率出现，说明两者目前具有相同的默认权重。但我们为了保证商城系统整体稳定性，接下来会先控制引导 20% 流量到 v2 版本，80% 流量依然访问 v1 版本。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-shop-order-v2-structure" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-shop-order-v2-structure.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-shop-order-v2-structure" src="../../../../../../../../_assets/955f165293b41c370c9efa8d.webp"/>
 使用新版Dubbo Admin，选中shop-order应用后，选择配置Tab的的流量权重，配置实例v2的权重为25（Dubbo默认流量权重为100）：
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-traffic-weight" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-traffic-weight.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-traffic-weight" src="../../../../../../../../_assets/9ec3148d59cce6cc6ddd7402.webp"/>
 
 再次疯狂点击 “Buy Now” 尝试多次创建订单，现在大概只有 20% 的机会看到 v2 版本的订单详情信息
 
@@ -165,10 +165,10 @@ configs:
 
 以线上商城为例，我们决定为商城系统建立一套完整的线上灰度验证环境，灰度环境和线上环境共享一套物理集群，需要我们通过 Dubbo 标签路由从逻辑上完全隔离出一套环境，做到灰度流量和线上流量互不干扰。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-traffic-gray-structure" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-traffic-gray-structure.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-traffic-gray-structure" src="../../../../../../../../_assets/9b6ddeb938a57aea3f3e582e.webp"/>
 
 使用新版Dubbo Admin，选中shop-user应用后，选择配置Tab的“灰度隔离”，点击“添加灰度环境”，指定env=gray的实例划入到gray这个灰度环境中：（其他应用操作类似）
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-traffic-gray" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-traffic-gray.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="application-traffic-gray" src="../../../../../../../../_assets/16950862688ab8ea2eb965f8.webp"/>
 
 
 在这个表单操作的背后，Dubbo Admin下发了一个标签路由规则：
@@ -187,7 +187,7 @@ tags:
 以上规则为每个应用隔离出了一套独立的灰度环境，所有带有 env=gray 的标签都属于灰度环境。等待一小会确保规则下发完成，接下来就可以验证灰度流量在隔离环境中运行。
 
 为了模拟灰度流量，我们为商城示例首页设置了一个 Login To Gray 的入口来模拟从灰度环境进入商城的流量，在真实环境中这可以通过在入口网关根据某些规则识别流量并自动打标实现。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="shop-gray" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gray/gray2.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="shop-gray" src="../../../../../../../../_assets/2d15ea1af56d984727428cbe.webp"/>
 
 通过 Login To Gray 登录后，之后所有请求 Detail、Comment、Order、User 服务的流量都会自动带有 dubbo.tag=gray 的标识，Dubbo 标签路由组件会识别这个标识，并将流量路由到刚才圈定的灰度环境（即所有 env=gray 的实例）。系统运行效果如下：
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="shop-gray-3" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gray/gray3.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="shop-gray-3" src="../../../../../../../../_assets/81a852059398d41d75a9f4f1.webp"/>

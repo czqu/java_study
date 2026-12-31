@@ -26,7 +26,7 @@ java -jar rocketmq-dashboard-*.jar --rocketmq.config.namesrvAddr=localhost:9876
 
 操作面板：
 
-![1657630174311](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/1_dashboard.png)
+![1657630174311](../../../../_assets/a01ea8cf4a455d73b69d8d0d.webp)
 
 ## 快速开始
 
@@ -102,19 +102,19 @@ $ java -jar target/rocketmq-dashboard-1.0.1-SNAPSHOT.jar
 
 主题 ```>``` 新增/更新
 
-![1657547091545](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/2_createTopic.png)
+![1657547091545](../../../../_assets/83a1d72b6ce57f6b2d90b670.webp)
 
 ### 2. 创建消费者组 consumer
 
 消费者 ```>``` 新增/更新
 
-![1657547745254](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/3_createConsumer.png)
+![1657547745254](../../../../_assets/e988b7bcecf405288060eca3.webp)
 
 ### 3. 重置消费位点
 
 主题 ```>``` 重置消费位点
 
-![1657547891994](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/4_resetOffset.png)
+![1657547891994](../../../../_assets/6f43d0ee8967f385c10bd528.webp)
 
 **tips**:
 
@@ -125,19 +125,19 @@ $ java -jar target/rocketmq-dashboard-1.0.1-SNAPSHOT.jar
 
 主题 ```>``` TOPIC配置
 
-![1657548375401](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/5_enlargeTopic.png)
+![1657548375401](../../../../_assets/1147fa5a1dd46eb8ae8e7942.webp)
 
 ### 5. 扩容 Broker
 
 - 安装部署一个新的 broker, nameserver 地址和当前集群一样
 
-![1657549432610](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/6_cluster.png)
+![1657549432610](../../../../_assets/eebb14e5c8f2a3e5002ce765.webp)
 
 - 更新 Topic 的BROKER_NAME
 
   主题 ```>``` 新增/更新 ```>``` BROKER_NAME
 
-![1657549599728](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/7_enlargeBroker.png)
+![1657549599728](../../../../_assets/38b07f2eb35f062282055a9e.webp)
 
 ### 6. 发送消息
 
@@ -145,11 +145,11 @@ $ java -jar target/rocketmq-dashboard-1.0.1-SNAPSHOT.jar
 
   主题 ```>``` 发送消息
 
-![1657550506673](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/8_sendMessage.png)
+![1657550506673](../../../../_assets/2c33e97491df56935ca4daa2.webp)
 
 - 发送结果
 
-![1657550592049](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/17Dashboard/9_sendResult.png)
+![1657550592049](../../../../_assets/e41c681d2ee7432e2fefec33.webp)
 
 更多操作详情： [阿里云知行动手实验室-在浏览器沉浸式学习最新云原生技术 (aliyun.com)](https://start.aliyun.com/?accounttraceid=8fda44777a19460a925d871eb408e704qoln) 
 

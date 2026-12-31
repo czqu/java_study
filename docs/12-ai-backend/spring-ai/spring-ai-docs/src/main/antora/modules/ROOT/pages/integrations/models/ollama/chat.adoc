@@ -449,7 +449,7 @@ ChatResponse response = chatModel.call(new Prompt(userMessage,
 
 The example shows a model taking as an input the `multimodal.test.png` image:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/multimodal.test.png[Multimodal Test Image, 200, 200, align="left"]
+image::../../../../../../../../../../../../_assets/bee78df4bc980281868e7ce0.webp[Multimodal Test Image, 200, 200, align="left"]
 
 along with the text message "Explain what do you see on this picture?", and generating a response like this:
 
@@ -647,7 +647,7 @@ For this, you need to configure the OpenAI base URL to your Ollama instance: `sp
 TIP: When using the OpenAI client with Ollama, you can pass Ollama-specific parameters (like `top_k`, `repeat_penalty`, `num_predict`) using the xref:integrations/models/openai-compatible/index.adoc[`extraBody` option].
 This allows you to leverage Ollama's full capabilities while using the OpenAI client.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-ollama-over-openai.jpg[Ollama OpenAI API compatibility, 800, 600, align="center"]
+image::../../../../../../../../../../../../_assets/efeccc3ee6e7b0ccc5e3a339.webp[Ollama OpenAI API compatibility, 800, 600, align="center"]
 
 === Reasoning Content via OpenAI Compatibility
 
@@ -828,7 +828,7 @@ The link:https://github.com/spring-projects/spring-ai/blob/main/models/spring-ai
 
 The following class diagram illustrates the `OllamaApi` chat interfaces and building blocks:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/ollama-chat-completion-api.jpg[OllamaApi Chat Completion API Diagram, 800, 600]
+image::../../../../../../../../../../../../_assets/5924d9920651e22edb9856e5.webp[OllamaApi Chat Completion API Diagram, 800, 600]
 
 NOTE: The `OllamaApi` is a low-level API and is not recommended for direct use.
 Use the `OllamaChatModel` instead.

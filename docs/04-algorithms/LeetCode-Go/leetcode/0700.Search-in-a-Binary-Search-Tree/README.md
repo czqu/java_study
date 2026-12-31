@@ -8,14 +8,14 @@ Find the node in the BST that the node's value equals val and return the subtree
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2021/01/12/tree1.jpg](https://assets.leetcode.com/uploads/2021/01/12/tree1.jpg)
+![https://assets.leetcode.com/uploads/2021/01/12/tree1.jpg](../../../../_assets/b4ba7c25f3532994577054a7.jpg)
 
     Input: root = [4,2,7,1,3], val = 2
     Output: [2,1,3]
 
 **Example 2**:
 
-![https://assets.leetcode.com/uploads/2021/01/12/tree2.jpg](https://assets.leetcode.com/uploads/2021/01/12/tree2.jpg)
+![https://assets.leetcode.com/uploads/2021/01/12/tree2.jpg](../../../../_assets/31c9cb9152702612e4f17b85.jpg)
 
     Input: root = [4,2,7,1,3], val = 5
     Output: []

@@ -13,7 +13,7 @@ tags:
 
 The diagram above shows Web 1.0/Web 2.0/Web 3.0 from a bird's-eye view.
 
-![](https://assets.bytebytego.com/diagrams/0416-what-is-web-3.png)
+![](../../../../_assets/41019bc39b3c9a2708de05e7.webp)
 
 *   Web 1.0 - Read Only
 

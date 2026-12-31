@@ -306,7 +306,7 @@ df.show()
 While building the DataFrame step by step, each time a new DataFrame is generated with an empty schema, which is lazily computed and cached on access. However, if a user's code accesses the schema of a large number of **new** DataFrames using methods such as `df.columns`, it will result in a large number of analysis requests to the server.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/spark-connect-gotchas-antipattern.png"
+  <img src="../../_assets/71931187837aa075a157dbce.webp"
        title="Triggering too many analysis of new DataFrames"
        alt="Triggering too many analysis of new DataFrames"
        width="50%" />

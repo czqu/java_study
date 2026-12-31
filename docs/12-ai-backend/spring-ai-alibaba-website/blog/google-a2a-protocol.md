@@ -10,7 +10,7 @@ category: article
 
 昨晚，谷歌在Google Cloud Next 25大会上，开源了首个标准智能体交互协议——Agent2Agent Protocol（简称A2A）。
 
-![announce-a2a](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/a2a/a2a-announce.png)
+![announce-a2a](../../../_assets/61705785ab91e30e9d553074.webp)
 
 A2A 将彻底打破系统孤岛，对智能体的能力、跨平台、执行效率产生质的改变，A2A 协议当前有 50 多家著名企业参与共建。随着加入的企业越来越多，会极大提升A2A的商业价值以及推动整个智能体生态的快速发展。
 
@@ -44,7 +44,7 @@ A2A 的工作原理是通过促进客户端Agent和远程Agent之间的通信来
 
 一旦确定了合适的远程Agent，客户端Agent就可以利用A2A协议与之进行通信，将任务分配给它。
 
-![A2A Architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/a2a/a2a-arch1.png)
+![A2A Architecture](../../../_assets/2899363e94c23e598b0f59fb.webp)
 
 然后，任务管理是A2A协议中的一个重要环节。客户端和远程Agent之间的通信都是围绕完成任务展开的。协议定义了一个“任务”对象，这个对象具有自己的生命周期。
 
@@ -52,7 +52,7 @@ A2A 的工作原理是通过促进客户端Agent和远程Agent之间的通信来
 
 此外，A2A还支持Agent之间的协作。Agent们可以相互发送消息，这些消息可以包含上下文信息、回复、工件或者用户指令。通过这种方式，Agent们能够更好地协同工作，共同完成复杂的任务。
 
-![A2A Architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/a2a/a2a-arch2.png)
+![A2A Architecture](../../../_assets/b7d5f467835e8fe520b57ab6.webp)
 
 最后，A2A还具备用户体验协商的功能。每条消息都包含“部分”，这些部分是完整的内容片段，例如，生成的图像。
 

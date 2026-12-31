@@ -24,7 +24,7 @@ Apache Doris 是一款基于 MPP 架构的高性能、实时分析型数据库�
 
 <div align="center">
 
-![Apache Doris 产品概览图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/what-is-apache-doris/01-apache-doris-overview.jpg)
+![Apache Doris 产品概览图](../../../../_assets/730340da4e1ce52943714a33.webp)
 
 </div>
 
@@ -57,7 +57,7 @@ Apache Doris 广泛应用于以下三大类场景：
 
 <div align="center">
 
-![湖仓一体架构图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/what-is-apache-doris/04-lakehouse-architecture.jpg)
+![湖仓一体架构图](../../../../_assets/89a7b761feeb4280ccced554.webp)
 
 </div>
 
@@ -79,7 +79,7 @@ Apache Doris 高度兼容 MySQL 协议，支持标准 SQL，可通过各类客�
 
 <div align="center">
 
-![存算一体与存算分离架构图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/what-is-apache-doris/06-07-compute-storage-architecture.jpg)
+![存算一体与存算分离架构图](../../../../_assets/46fcde5fb52508137c3bbe40.webp)
 
 </div>
 
@@ -146,7 +146,7 @@ Apache Doris 与主流数据生态深度集成。
 
 <div align="center">
 
-![生态集成图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/what-is-apache-doris/12-ecosystem-integration.jpg)
+![生态集成图](../../../../_assets/f29ae8309d4663f804761108.webp)
 
 </div>
 

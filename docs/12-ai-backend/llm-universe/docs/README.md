@@ -1,7 +1,7 @@
 # 动手学大模型应用开发
 
 <div align=center>
-<img src="https://raw.githubusercontent.com/datawhalechina/llm-universe/a1d24dd38f70521e0537a4aac1e91709d3795b1b/docs/figures/C0-0-logo.png" width = "1000">
+<img src="../../../_assets/2ed39a98b3f943d3b166d02d.webp" width = "1000">
 </div>
 
 ## 项目简介
@@ -163,12 +163,12 @@ LLM 正逐步成为信息世界的新革命力量，其通过强大的自然语�
 4. 特别感谢以下为教程做出贡献的同学！
 
 <a href="https://github.com/datawhalechina/llm-universe/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=datawhalechina/llm-universe" />
+  <img src="../../../_assets/30f85d4f4046ec58253bceaf.svg" />
 </a>
 
 Made with [contrib.rocks](https://contrib.rocks).
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=datawhalechina/llm-universe&type=Date)](https://star-history.com/#datawhalechina/llm-universe&Date)
+[![Star History Chart](../../../_assets/34caac222450353183528416.svg)](https://star-history.com/#datawhalechina/llm-universe&Date)
 

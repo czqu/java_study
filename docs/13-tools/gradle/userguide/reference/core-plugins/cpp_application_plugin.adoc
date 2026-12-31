@@ -54,7 +54,7 @@ include::sample[dir="snippets/reference/platforms/native/cppApplication/groovy",
 The following diagram shows the relationships between tasks added by this plugin.
 
 .{cpp} Application Plugin default task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-application-task-graph.png[]
+image::../../../../../_assets/4ff98734c4c7c89f9b28eb53.png[]
 
 [[sec:cpp_application_task_variants]]
 === Variant-dependent Tasks
@@ -64,7 +64,7 @@ Read the <<building_cpp_projects.adoc#sec:introducing_build_variants-cpp,introdu
 The following diagram shows the relationship between variant-dependent tasks.
 
 .{cpp} Application Plugin variant-dependent task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-application-variant-task-graph.png[]
+image::../../../../../_assets/fc5ad06a08b9e038eb3d400e.png[]
 
 `compile__Variant__Cpp` (e.g. `compileDebugCpp` and `compileReleaseCpp`)  - link:{groovyDslPath}/org.gradle.language.cpp.tasks.CppCompile.html[CppCompile]::
 Depends on: All tasks that contribute source files to the compilation
@@ -121,7 +121,7 @@ Read the <<building_cpp_projects.adoc#sec:introducing_build_variants-cpp,introdu
 The following graph describes the configurations added by the {cpp} Application Plugin:
 
 .{cpp} Application Plugin configurations
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-application-configurations.png[]
+image::../../../../../_assets/455787ec6c6e63629a8ddaea.png[]
 
 * The configurations in white are the ones a user should use to declare dependencies
 * The configurations in pink, also known as consumable denoted by \(C), are the ones used when a component runs against the library

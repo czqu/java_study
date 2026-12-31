@@ -23,7 +23,7 @@ Map 是 Java 容器框架中用于存储键值对（key-value）的接口，每�
 
 ### Map 架构
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/Map-diagrams.png)
+![](../../../../../../_assets/124e61391dc458ad25b796f5.webp)
 
 Map 家族主要成员功能如下：
 
@@ -204,7 +204,7 @@ static final int hash(Object key) {
 
 在 `get` 和 `put` 的过程中，计算下标时，先对 `hashCode` 进行 `hash` 操作，然后再通过 `hash` 值进一步计算下标，如下图所示：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/HashMap-hash.png)
+![](../../../../../../_assets/1642dfd48d24e947e45ac8c9.png)
 
 在对 `hashCode()` 计算 hash 时具体实现是这样的：
 
@@ -382,15 +382,15 @@ final Node<K,V> getNode(int hash, Object key) {
 
 怎么理解呢？例如我们从 16 扩展为 32 时，具体的变化如下所示：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/HashMap-resize-01.png)
+![](../../../../../../_assets/1cc7d75973fe3035273e5a61.png)
 
 因此元素在重新计算 hash 之后，因为 n 变为 2 倍，那么 n-1 的 mask 范围在高位多 1bit(红色)，因此新的 index 就会发生这样的变化：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/HashMap-resize-02.png)
+![](../../../../../../_assets/bddaaa270170e4554f0f8557.png)
 
 因此，我们在扩充 HashMap 的时候，不需要重新计算 hash，只需要看看原来的 hash 值新增的那个 bit 是 1 还是 0 就好了，是 0 的话索引没变，是 1 的话索引变成“原索引+oldCap”。可以看看下图为 16 扩充为 32 的 resize 示意图：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/HashMap-resize-03.png)
+![](../../../../../../_assets/89535f5466c6e22bda900a17.webp)
 
 这个设计确实非常的巧妙，既省去了重新计算 hash 值的时间，而且同时，由于新增的 1bit 是 0 还是 1 可以认为是随机的，因此 resize 的过程，均匀的把之前的冲突的节点分散到新的 bucket 了。
 
@@ -745,15 +745,15 @@ WeakHashMap 的 key 是**弱键**，即是 WeakReference 类型的；ReferenceQu
 
 ### Map 简介
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/02/77da6846741c4d19a78e192297a014d0.png)
+![](../../../../../../_assets/80629186a2cfcc288ec23713.png)
 
 ### HashMap
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/02/7ee29c9dc71347e4b716665a41caf1ac.png)
+![](../../../../../../_assets/b4a2c2866ceabf658c994f99.png)
 
 ### 其他 Map
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/02/fb207a4ff9074a19a28be24f2e18d91c.png)
+![](../../../../../../_assets/ed7b0e73e56e28dbd708b44f.png)
 
 ## 典型应用场景
 

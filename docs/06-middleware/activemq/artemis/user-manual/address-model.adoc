@@ -86,7 +86,7 @@ Multiple Java applications sharing a JMS queue is a classic example of this use-
 In this use-case the broker is configured, for example, with an address,  `address.foo` using the `anycast` routing type with just one queue, `q1`.
 When a producer sends a message to `address.foo` it is then routed to `q1` and finally dispatched to one of the consumers.
 
-image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/anycast.png[Anycast] Figure 1.
+image:../../../../_assets/65e8558bbb109f7886603ee8.webp[Anycast] Figure 1.
 Anycast
 
 This is what the configuration for this use-case would look like in  `etc/broker.xml`:
@@ -125,7 +125,7 @@ MQTT subscriptions is another supported example of multicast semantics.
 In this use-case the broker is configured with an address, `address.foo` using the `multicast` routing type with two queues, `q1` & `q2`.
 When a producer sends a message to `address.foo` it is then routed to _both_ `q1` & `q2` so that ultimately both consumers receive the same messages.
 
-image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/multicast.png[Multicast] Figure 2.
+image:../../../../_assets/5b0df6d94a8de46b55eb6490.webp[Multicast] Figure 2.
 Multicast
 
 This is what the configuration for this use-case would look like in `etc/broker.xml`:

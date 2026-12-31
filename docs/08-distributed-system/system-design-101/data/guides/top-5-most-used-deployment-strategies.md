@@ -11,7 +11,7 @@ tags:
   - "software deployment"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0358-the-most-popular-deployment-strategies.png)
+![](../../../../_assets/a4061f11add37b73cbddc6ea.webp)
 
 Here are the top 5 most-used deployment strategies:
 

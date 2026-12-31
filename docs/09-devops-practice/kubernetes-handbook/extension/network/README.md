@@ -38,11 +38,11 @@ kubenet 是一个基于 CNI bridge 的网络插件，它为每个容器建立一
 
 下图是一个 Kubernetes on Azure 多节点的 Pod 之间相互通信的原理：
 
-![image-20190316183639488](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/image-20190316183639488%20%281%29.png)
+![image-20190316183639488](../../../../_assets/da1b34dba367b82154e75c84.webp)
 
 跨节点 Pod 之间相互通信时，会通过云平台或者交换机配置的路由转发到正确的节点中：
 
-![image-20190316183650404](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/image-20190316183650404.png)
+![image-20190316183650404](../../../../_assets/ffba0fb2c5e8b82f2ecb65ec.webp)
 
 未来 kubenet 插件会迁移到标准的 CNI 插件（如 ptp），具体计划见 [这里](https://docs.google.com/document/d/1glJLMHrE2eqwRrAN4fdsz4Vg3R1Iqt6bm5GJQ4GdjlQ/edit#)。
 

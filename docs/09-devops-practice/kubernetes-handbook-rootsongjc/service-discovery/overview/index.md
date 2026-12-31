@@ -15,7 +15,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Service 是 Kubernetes 中用于定义一组逻辑 Pod 及其访问策略的抽象，提供稳定的访问入口，实现应用间的解耦。
 
-![Service 层次结构与访问流程：客户端经 Service 和 EndpointSlice 访问 Pod](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/service-access-layers.svg)
+![Service 层次结构与访问流程：客户端经 Service 和 EndpointSlice 访问 Pod](../../../../_assets/7d0e37a0ef6a4c939418ea8e.svg)
 
 ## Service 类型
 
@@ -34,7 +34,7 @@ Kubernetes 支持多种 Service 类型，满足不同场景下的访问需求。
 
 ClusterIP（默认）仅集群内可访问，NodePort 和 LoadBalancer 均基于 ClusterIP 增加了外部访问能力。
 
-![不同 Service 类型的流量路径：负载均衡器与 NodePort 汇入 ClusterIP Service 再路由到 Pod](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/service-type-traffic-paths.svg)
+![不同 Service 类型的流量路径：负载均衡器与 NodePort 汇入 ClusterIP Service 再路由到 Pod](../../../../_assets/769b181d97dc88eae05753b8.svg)
 
 ## Service 选择器与端点
 
@@ -44,13 +44,13 @@ Service 通过标签选择器确定后端 Pod，Kubernetes 自动生成 Endpoint
 
 Service 支持多端口暴露，需为每个端口命名。Headless Service（`clusterIP: None`）不提供统一 IP，而是直接暴露所有后端 Pod 的 IP，适用于需要点对点连接的有状态应用。
 
-![普通 Service 与 Headless Service 对比](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/normal-vs-headless-service.svg)
+![普通 Service 与 Headless Service 对比](../../../../_assets/01dd7e4e87a87403105c89c2.svg)
 
 ## EndpointSlice 机制
 
 EndpointSlice 是 Kubernetes 跟踪网络端点的高效机制，适合大规模 Service。
 
-![EndpointSlice 结构与关联：Service 拥有 EndpointSlice，EndpointSlice 引用 Pod，kube-proxy 监听](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/endpointslice-structure.svg)
+![EndpointSlice 结构与关联：Service 拥有 EndpointSlice，EndpointSlice 引用 Pod，kube-proxy 监听](../../../../_assets/f922e97a3acaa46ea8625767.svg)
 
 控制面自动为带选择器的 Service 创建和维护 EndpointSlice，每个 Slice 包含一组端点的地址、端口和状态。
 
@@ -70,7 +70,7 @@ Pod 的 DNS 记录格式如下：
 pod-ip-address.my-namespace.pod.cluster.local
 ```
 
-![Kubernetes DNS 解析流程：Pod 查询 CoreDNS 返回 Service 与 Pod 记录](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/dns-resolution-flow.svg)
+![Kubernetes DNS 解析流程：Pod 查询 CoreDNS 返回 Service 与 Pod 记录](../../../../_assets/eb1db882c0382692e09a08b0.svg)
 
 ### Pod DNS 配置
 
@@ -85,7 +85,7 @@ pod-ip-address.my-namespace.pod.cluster.local
 
 Ingress 用于将集群外部的 HTTP/HTTPS 流量路由到集群内 Service，支持基于主机名和路径的转发。
 
-![Ingress 流量路由示意：Ingress Controller 按 host 与 path 把请求路由到 Service 和 Pod](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/ingress-routing.svg)
+![Ingress 流量路由示意：Ingress Controller 按 host 与 path 把请求路由到 Service 和 Pod](../../../../_assets/eb734370d42ac00c860588de.svg)
 
 常见 Ingress Controller 包括 AWS Load Balancer Controller、GCE Ingress、Traefik、HAProxy 等；曾经最流行的社区 Ingress NGINX 已于 2026 年 3 月退役。Ingress API 自 v1.19 GA 后特性已冻结，不再新增功能，其继任者是 [Gateway API](../gateway)：以 GatewayClass、Gateway、HTTPRoute 等角色分离的资源提供更丰富、可移植的路由能力，新项目应优先采用。
 
@@ -107,7 +107,7 @@ Ingress 支持多种路径匹配方式：
 
 NetworkPolicy 允许基于标签选择器定义 Pod 的网络访问规则，实现细粒度的流量隔离。
 
-![NetworkPolicy 流量控制示意：允许 frontend 与 other 命名空间入站，拒绝 backend，允许出站到外部服务](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/networkpolicy-traffic-control.svg)
+![NetworkPolicy 流量控制示意：允许 frontend 与 other 命名空间入站，拒绝 backend，允许出站到外部服务](../../../../_assets/74baf814bb1165a99d150e81.svg)
 
 NetworkPolicy 支持：
 
@@ -120,7 +120,7 @@ NetworkPolicy 支持：
 
 Kubernetes 支持双栈网络，可为 Pod 和 Service 分配 IPv4 与 IPv6 地址（1.21+ 默认启用）。
 
-![双栈网络配置与流量：控制面 CIDR、kubelet 节点 IP、Pod 与 Service 的 IPv4/IPv6 地址](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/overview/dual-stack-network.svg)
+![双栈网络配置与流量：控制面 CIDR、kubelet 节点 IP、Pod 与 Service 的 IPv4/IPv6 地址](../../../../_assets/a48ca5caa1d94dcc27b28132.svg)
 
 Service 的 `ipFamilyPolicy` 可设为：
 

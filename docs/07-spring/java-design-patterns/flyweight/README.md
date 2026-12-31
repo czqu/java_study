@@ -32,7 +32,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Flyweight sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/flyweight/etc/flyweight-sequence-diagram.png)
+![Flyweight sequence diagram](../../../_assets/37e04037adbe36decc2a24b0.webp)
 
 ## Programmatic Example of Flyweight Pattern in Java
 

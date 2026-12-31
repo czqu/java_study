@@ -30,7 +30,7 @@ CNI 设计只关注网络设置、连接和资源清理，便于实现和与各�
 
 CNI 架构设计简洁，容器运行时可直接实现 CNI 规范或通过 `libcni` 库调用插件，完成容器网络配置。
 
-![CNI 高层架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/cni/cni-high-level-architecture.svg)
+![CNI 高层架构](../../../../_assets/705eb98a0a650a18eb735bd2.svg)
 
 CNI 仓库同时提供规范和辅助代码，方便运行时和插件开发者实现。
 
@@ -38,7 +38,7 @@ CNI 仓库同时提供规范和辅助代码，方便运行时和插件开发者�
 
 下图展示了 CNI 关键组件之间的关系：
 
-![CNI 组件关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/cni/cni-component-relationships.svg)
+![CNI 组件关系](../../../../_assets/9db0403c0c5fc45b4c25e578.svg)
 
 ## 关键概念
 
@@ -90,7 +90,7 @@ CNI 规范要求插件实现如下操作：
 
 下图展示了 CNI 操作的典型流程，包括 IP 地址管理插件的委托调用：
 
-![CNI 插件执行流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/cni/cni-plugin-execution-flow.svg)
+![CNI 插件执行流程](../../../../_assets/d53b5f4811fed2a19f555f60.svg)
 
 ### 插件类型
 
@@ -135,7 +135,7 @@ CNI 操作返回结构化结果，定义于 `pkg/types`，主要类型包括：
 
 下图为主要类型关系：
 
-![CNI 结果类型关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/cni/cni-result-types-class-diagram.svg)
+![CNI 结果类型关系](../../../../_assets/f9c7c0701eea49966728f982.svg)
 
 ## 生态系统与应用
 

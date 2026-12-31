@@ -55,7 +55,7 @@ ClickHouse 支持多种 JOIN 算法，它们在速度与内存之间各有取舍
 
 <div className="ch-image-lg">
   <Frame>
-    ![连接性能优化决策树](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/joins-4.webp)
+    ![连接性能优化决策树](../../../../../_assets/1aa99b6035b88fe5f91e1d1a.webp)
   </Frame>
 </div>
 
@@ -151,7 +151,7 @@ SETTINGS max_bytes_before_external_join = '10Gi';
 
 <div className="ch-image-lg">
   <Frame>
-    ![连接内存优化决策树](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/joins-5.webp)
+    ![连接内存优化决策树](../../../../../_assets/f0919cbf361262076574662a.webp)
   </Frame>
 </div>
 

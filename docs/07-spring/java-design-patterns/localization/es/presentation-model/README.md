@@ -170,11 +170,11 @@ public class PresentationModel {
 
 Podemos ejecutar la clase `App` para iniciar esta demo. la casilla de verificación es el álbum clásico; el primer campo de texto es el nombre del artista del álbum; el segundo es el nombre del título del álbum; el último es el nombre del compositor:
 
-![](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/presentation-model/etc/result.png)
+![](../../../../../_assets/b8b748560efd4153aa44bfc8.png)
 
 
 ## Diagrama de clases
-![](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/presentation-model/etc/presentation-model.urm.png "presentation model")
+![](../../../../../_assets/6ed4c2bc420f2255f216a696.webp "presentation model")
 
 ## Aplicabilidad
 Utilice el patrón de modelo de presentación cuando

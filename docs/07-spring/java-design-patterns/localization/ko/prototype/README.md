@@ -65,7 +65,7 @@ System.out.println(cloned.getName()); // Dolly
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/prototype/etc/prototype.urm.png)
+![alt text](../../../../../_assets/08d32df67031b72fb43f43e9.webp)
 
 ## 적용 가능성
 

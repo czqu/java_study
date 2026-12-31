@@ -16,7 +16,7 @@
 
 在 Linux 操作系统中，虚拟地址空间的内部又被分为**内核空间和用户空间**两部分，不同位数的系统，地址空间的范围也不同。比如最常见的 32 位和 64 位系统，如下所示：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1db038e1d2e5325b05e2bb80475d962a.png)
+![图片](../../../../_assets/38496f5b3e3753be31486521.webp)
 
 
 
@@ -32,7 +32,7 @@
 
 虽然每个进程都各自有独立的虚拟内存，但是**每个虚拟内存中的内核地址，其实关联的都是相同的物理内存**。这样，进程切换到内核态后，就可以很方便地访问内核空间内存。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/c88bda5db60029f3ea57e4306e7da936.png)
+![图片](../../../../_assets/11934990bc7e456745764f15.webp)
 
 
 
@@ -42,7 +42,7 @@
 
 通过这张图你可以看到，用户空间内存从**低到高**分别是 6 种不同的内存段：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/7b5b6b3728acde8df019350df3cb85c1.png)
+![图片](../../../../_assets/fd0d6b3a44c5b1c7f3cc4168.webp)
 
 
 
@@ -66,11 +66,11 @@ malloc 申请内存的时候，会有两种方式向操作系统申请堆内存�
 
 方式一实现的方式很简单，就是通过 brk() 函数将「堆顶」指针向高地址移动，获得新的内存空间。如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/brk申请.png)
+![](../../../../_assets/0d85ef20f0990929ebca8d9d.webp)
 
 方式二通过 mmap() 系统调用中「私有匿名映射」的方式，在文件映射区分配一块内存，也就是从文件映射区“偷”了一块内存。如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost/操作系统/内存管理/mmap申请.png)
+![](../../../../_assets/e079d93504e45d0b3405d4ff.webp)
 
 > 什么场景下 malloc()  会通过 brk() 分配内存？又是什么场景下通过 mmap() 分配内存？
 
@@ -123,7 +123,7 @@ int main() {
 
 执行代码（**先提前说明，我使用的 glibc 库的版本是 2.17**）：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/080ee187c8c92db45092b6688774e8da.png)
+![图片](../../../../_assets/9362887eb100af1a19c52c72.webp)
 
 我们可以通过 /proc//maps 文件查看进程的内存分布情况。我在 maps 文件通过此 1 字节的内存起始地址过滤出了内存地址的范围。
 
@@ -142,11 +142,11 @@ int main() {
 
 我们在上面的进程往下执行，看看通过 free() 函数释放内存后，堆内存还在吗？
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1a9337f8f6b83fbc186f257511b5ce67.png)
+![图片](../../../../_assets/0c1e3438d70aa904d7aee29a.webp)
 
 从下图可以看到，通过 free 释放内存后，堆内存还是存在的，并没有归还给操作系统。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/2b8f63892830553ec04c5f05f336ae8b.png)
+![图片](../../../../_assets/bda9a5c607015cff89fb367f.webp)
 
 这是因为与其把这 1 字节释放给操作系统，不如先缓存着放进 malloc 的内存池里，当进程再次申请 1 字节的内存时就可以直接复用，这样速度快了很多。
 
@@ -182,19 +182,19 @@ int main() {
 
 执行代码：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/500fdc021d956f60963f308760f511d0.png)
+![图片](../../../../_assets/47a6f4d6e5fc426f45686bb6.webp)
 
 查看进程的内存的分布情况，可以发现最右边没有 [head] 标志，说明是通过 mmap 以匿名映射的方式从文件映射区分配的匿名内存。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/501f458b8d35abe5e378a0f14c667797.png)
+![图片](../../../../_assets/d484b548d7238e1a0e2576bc.webp)
 
 然后我们释放掉这个内存看看：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/fcdbe91cc03b6a2f6e93dd1971d1b438.png)
+![图片](../../../../_assets/dcfbc8ea2841393c9e77f396.webp)
 
 再次查看该 128 KB 内存的起始地址，可以发现已经不存在了，说明归还给了操作系统。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/3f63c56b131d92806b5aabca29d33a38.png)
+![图片](../../../../_assets/3d3490220d3c4a79ff5b507a.webp)
 
 对于「malloc 申请的内存，free 释放内存会归还给操作系统吗？」这个问题，我们可以做个总结了：
 
@@ -221,7 +221,7 @@ int main() {
 
 如果我们连续申请了 10k，20k，30k 这三片内存，如果 10k 和 20k 这两片释放了，变为了空闲内存空间，如果下次申请的内存小于 30k，那么就可以重用这个空闲内存空间。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/75edee0cb75450e7987a8a482b975bda.png)
+![图片](../../../../_assets/2ad2699fcaa9eab590fabf80.webp)
 
 但是如果下次申请的内存大于 30k，没有可用的空闲内存空间，必须向 OS 申请，实际使用内存继续增大。
 
@@ -235,7 +235,7 @@ int main() {
 
 这个多出来的 16 字节就是保存了该内存块的描述信息，比如有该内存块的大小。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/cb6e3ce4532ff0a6bfd60fe3e52a806e.png)
+![图片](../../../../_assets/4f8ed38edeade396da88428e.webp)
 
 这样当执行 free() 函数时，free 会对传入进来的内存地址向左偏移 16 字节，然后从这个 16 字节的分析出当前的内存块的大小，自然就知道要释放多大的内存了。
 
@@ -243,4 +243,4 @@ int main() {
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

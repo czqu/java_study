@@ -14,7 +14,7 @@ description: ShenYu Admin数据结构
 * 规则：每个选择器可设置多个规则，对流量进行更细粒度的控制。
 * 数据库 `UML` 类图:
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/db/shenyu-plugin-table.png" width="80%" height="60%" />
+<img src="../../../../../../../_assets/479c98ac1025a0367c462e3a.webp" width="80%" height="60%" />
 
 * 设计详解:
   
@@ -32,7 +32,7 @@ description: ShenYu Admin数据结构
    
 * 数据库 `UML` 类图：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/db/shenyu-permission-table.png" width="80%" height="60%" />
+<img src="../../../../../../../_assets/959ef32a87717f5f0f4cd33f.webp" width="80%" height="60%" />
 
 * 设计详解:
   * 一个用户对应多个角色，一个角色对应多个资源。
@@ -43,7 +43,7 @@ description: ShenYu Admin数据结构
 * 数据权限表用来存储用户，选择器、规则对应关系。
 * 数据库 `UML` 类图：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/db/shenyu-data_permission-table.png" width="80%" height="60%" />
+<img src="../../../../../../../_assets/8c5b4d4f90222bdcc8d4445e.webp" width="80%" height="60%" />
 
 * 设计详解：
   * 数据权限的表为： `data_permission`，一个用户对应多条数据权限。
@@ -56,7 +56,7 @@ description: ShenYu Admin数据结构
 * 每个接口方法，对应一条元数据。
 * 数据库 `UML` 类图：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/db/mata_data_table.png" width="30%" height="30%" />
+<img src="../../../../../../../_assets/0d32b49ec182f22f2279af75.webp" width="30%" height="30%" />
 
 
 * 设计详解：
@@ -69,7 +69,7 @@ description: ShenYu Admin数据结构
 * 字典管理主要用来维护和管理公用数据字典。
 * 数据库 `UML` 类图：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/db/shenyu_dict.png" width="30%" height="30%" />
+<img src="../../../../../../../_assets/0950b0d656d08e592be090fa.png" width="30%" height="30%" />
 
 ## API文档
 
@@ -78,7 +78,7 @@ description: ShenYu Admin数据结构
 * 通过API文档表可以生成其他常见规范的api doc。
 * 数据库 `UML` 类图：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/db/shenyu-api-doc-table.png" width="105%" height="105%" />
+<img src="../../../../../../../_assets/6ea2442116e7175d5e5c45b9.webp" width="105%" height="105%" />
 
 * 设计详解：
   * 一个tag可以有多个子tag，tag的层级无限，最下面的叶子节点是API。

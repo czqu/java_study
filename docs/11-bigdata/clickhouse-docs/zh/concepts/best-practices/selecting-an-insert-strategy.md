@@ -32,7 +32,7 @@ import BulkInserts from '/snippets/zh/_bulk_inserts.mdx';
 
 <div className="ch-image-lg ch-image-background-black">
   <Frame>
-    ![插入过程](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/insert_process.webp)
+    ![插入过程](../../../../../_assets/42aac6d30dce291613b5dab4.webp)
   </Frame>
 </div>
 

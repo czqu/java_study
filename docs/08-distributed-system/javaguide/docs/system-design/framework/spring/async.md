@@ -483,7 +483,7 @@ protected Object doSubmit(Callable<Object> task, AsyncTaskExecutor executor, Cla
 
 ### 总结
 
-![Spring 代理拦截 @Async 方法调用并向线程池提交任务，直接通过 this 调用会绕过代理](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/async/async-proxy.svg)
+![Spring 代理拦截 @Async 方法调用并向线程池提交任务，直接通过 this 调用会绕过代理](../../../../../../_assets/b8f13d5934fb927b5caaa056.svg)
 
 理解 `@Async` 原理的核心在于理解 `@EnableAsync` 注解，该注解开启了异步任务的功能。
 
@@ -699,7 +699,7 @@ public class AsyncTransactionalService {
 
 假设线程 A 在外层事务中通过 Spring 代理调用上面的方法，执行器把任务交给线程 B。下面是一种可能的执行顺序。
 
-![异步线程 B 提交独立事务后，调用线程 A 回滚外层事务，B 的写入仍然保留](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/async/spring-async-transaction-boundary.svg)
+![异步线程 B 提交独立事务后，调用线程 A 回滚外层事务，B 的写入仍然保留](../../../../../../_assets/3e5bda5871baeeb9c7f2a8bf.svg)
 
 线程 B 的事务已经独立提交，线程 A 随后回滚也撤销不了 B 的写入。
 

@@ -15,7 +15,7 @@ zh_tags:
 
 ## "你感觉怎么样" 比 "你的症状是什么" 更重要
 
-![alt_text](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-07-26-apdex-and-skywalking/0081Kckwly1gkl5813wt9j33200tcb2b.jpg "Intro to Apdex")
+![alt_text](../../../../../_assets/d3354a225f77667012d78ea5.webp "Intro to Apdex")
 
 ### **背景**
 
@@ -34,7 +34,7 @@ zh_tags:
 
 为了建立任何服务的上下文环境并观察它们，理想的做法是将网格可视化为一个拓扑结构。
 
-![alt_text](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-07-26-apdex-and-skywalking/0081Kckwly1gkl5821d3vj316z0u0hdt.jpg "Topology")
+![alt_text](../../../../../_assets/1b0688f2d0d607d8a8dfbf89.webp "Topology")
 
 网格的拓扑结构可视化不仅允许使用者挑选任意服务并观察其指标，还可以提供有关服务依赖和特定服务在网格上的潜在影响这些重要信息。
 
@@ -98,7 +98,7 @@ Apdex规范推荐了以下Apdex质量评级，将Apdex得分分为优秀（0.94 
 
 让我们将这种着色融入到我们的拓扑可视化中，并将其可用性提升到一个新的水平。如果实施，我们将看到下图所示的情况。
 
-![alt_text](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-07-26-apdex-and-skywalking/0081Kckwly1gkl58088b6j316z0u0kjl.jpg "Health For Services")
+![alt_text](../../../../../_assets/4c37fd85888b0fcb9cb7611a.webp "Health For Services")
 
 ### **更进一步**
 
@@ -116,7 +116,7 @@ Apdex为客户对我们服务响应性的满意度提供了可见性。更有甚
 
 实施这种包括了交互的健康状况和吞吐量的可视化，我们会看到下图所示的情况:
 
-![image-20201111125919085](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-07-26-apdex-and-skywalking/0081Kckwly1gkl5alrth6j316z0u0kjl.jpg)
+![image-20201111125919085](../../../../../_assets/8111514a5c212247e8211127.webp)
 
 ### **这一天即将到来**
 
@@ -130,7 +130,7 @@ HUD随着时间的推移收集了解到的信息和模式，并将预测各种�
 
 可视化效果如下图所示。
 
-![image-20201111125853233](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-07-26-apdex-and-skywalking/0081Kckwly1gkl5a5be9tj316z0u0qv5.jpg)
+![image-20201111125853233](../../../../../_assets/b82b20945cfee3f71deb14d7.webp)
 
 ### **总结**
 

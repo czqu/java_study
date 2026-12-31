@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Decorator sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/decorator/etc/decorator-sequence-diagram.png)
+![Decorator sequence diagram](../../../_assets/bb3ae87a0672541f31236618.webp)
 
 ## Programmatic Example of Decorator Pattern in Java
 

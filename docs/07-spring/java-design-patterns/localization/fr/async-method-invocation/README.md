@@ -148,7 +148,7 @@ Voici la sortie de la console du programme.
 
 # Diagramme de classes
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/fr/async-method-invocation/etc/async-method-invocation.png "Async Method Invocation")
+![alt text](../../../../../_assets/93a424d0c2a7c29894d2c5f4.png "Async Method Invocation")
 
 ## Application
 

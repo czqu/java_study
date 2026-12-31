@@ -9,7 +9,7 @@
 
 ### HTTPS建立连接的过程是怎么样的？
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/watermark%2Ctype_ZmFuZ3poZW5naGVpdGk%2Cshadow_10%2Ctext_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3p1b3lpZ2VoYWl6ZWk%3D%2Csize_16%2Ccolor_FFFFFF%2Ct_70.png)
+![img](../../../_assets/78d43d5dbcdbebff6af0c968.webp)
 
 在发起连接之前，服务器会向证书机构申请SSL证书，流程是服务器将自己的公钥发给CA证书机构，CA证书机构会用自己的私钥对服务器的公钥加密，生成SSL证书给服务器，服务器将SSL证书存储后供之后建立安全连接使用。
 
@@ -51,7 +51,7 @@ HTTP 缓存主要分为强缓存和对比缓存两种，从优先级上看，强
 
 #### 强缓存
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/13002258-3191bc567f09cd99.png)
+![img](../../../_assets/dceadf0d33b34f45a2a2f055.webp)
 
  强缓缓存就是浏览器缓存数据库里有缓存数据就不再去向服务器发请求了
 
@@ -72,7 +72,7 @@ Cache-Control：该字段表示缓存最大有效时间，该时间是一个相�
 
 #### 对比缓存
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/13002258-488a103decf49453.png)
+![img](../../../_assets/2d3421f19105a8b1af5bd4fa.webp)
 
 对比缓存的实现原理时，先给给服务器发请求，并且带上缓存的资源文件的缓存标识，让服务端进行对比，如果资源文件没有更改，就只返回header部分，body为空，状态码是304，浏览器使用缓存的资源文件。如果数据有更改，就返回更新后的资源文件。
 
@@ -103,7 +103,7 @@ TCP是一个面向连接的可靠的传输协议。建立连接前需要进行�
 
 流程如下：
 
-![太厉害了，终于有人能把TCP/IP 协议讲的明明白白了](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/f8ac11f0ec8942c597943f7ca1cbc150.jpeg)
+![太厉害了，终于有人能把TCP/IP 协议讲的明明白白了](../../../_assets/0621356caa38de0ee18cca7d.webp)
 
 1.客户端首先会生成一个随机数J作为数据包的序号，给服务端发送一个SYN包，包的序号seq设置为J，发送成功后，自己进入SYN_SENT 状态，代表发送SYN包成功，等待服务端的确认。
 
@@ -115,7 +115,7 @@ TCP是一个面向连接的可靠的传输协议。建立连接前需要进行�
 
 #### 四次挥手
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-5050715.png)
+![img](../../../_assets/d75698e0e96b257d0f3d4009.webp)
 
 TCP是全双工的连接，断开每一方向的连接都需要发送断开请求，断开确认。所以总共需要发送4个包才能确定连接的断开。
 
@@ -148,7 +148,7 @@ TCP主要提供了**检验和**、**序列号/确认应答**、**超时重传**�
 
 就是发送方在发送一个包时，不需要等到收到接收方对上一个包的确认应答后，才能发。只需要当前发送的包在滑动窗口内就行了。发送方每接收到一个确认应答，就会向后移动一位。 对于接收方而言，只会给客户端返回当前需要的包的序号，也就是对目前已收到的包的确认应答。（在拥塞控制里面，一般判断是否是网络拥塞导致丢包，有两种机制，超时重传，超过重传时间，还没有收到回应，另一个是收到三个重复确认ACK，就是比如中间某个数据包N丢了，那么后面发送的3个数据包如果被服务端接收到了，返回的确认回答ACK=N，代表没有收到数据包N，需要发送方重传，重复确认ACK超过3个，就认为发送了网络拥塞）
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-4460300.jpeg)
+![img](../../../_assets/ceac1e3e26c51cda2621e0b8.webp)
 
 ### 流量控制是怎么实现的？
 
@@ -156,7 +156,7 @@ TCP主要提供了**检验和**、**序列号/确认应答**、**超时重传**�
 
 ### TCP拥塞控制怎么实现？
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20200711182519652.jpeg)
+![img](../../../_assets/72d1fef4d8e2a1fb2ccbe700.webp)
 
 拥塞控制主要由**慢启动**，**拥塞避免**，**拥塞发生时算法**，**快速恢复**四个算法组成。
 
@@ -242,7 +242,7 @@ HTTP2还在一定程度上改变了传统的“请求-应答”工作模式，�
 
 请求报文结构如下：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-4553045.png)
+![img](../../../_assets/5f5dae622db22fa3a35b3a35.webp)
 
 
 
@@ -286,7 +286,7 @@ Cookie: 存储在客户端的扩展字段
 
 #### 响应报文
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20200712194015324.png)
+![img](../../../_assets/339c60af509ae271328be55e.webp)
 
 HTTP响应报文由状态行、响应头、空行和响应内容4个部分构成。第一行是状态行，由HTTP协议版本，状态码，状态描述组成，第二行开始是响应头，响应头后面是一个空行，用于区分响应头和响应内容。
 
@@ -348,7 +348,7 @@ Connection: 连接方式。
 
 下面是一个实际的例子：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-4554190.jpeg)
+![img](../../../_assets/09f660c35210001064933b0d.webp)
 
 ##### HTTP状态码502，503，504各自代表着什么？
 

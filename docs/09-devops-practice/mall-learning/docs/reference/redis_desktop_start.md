@@ -8,13 +8,13 @@
 
 以前一直使用的是RedisDesktopManager这款Redis客户端工具，由于很久没更新界面有点古老，最近想更新升级下，进到官网一看，发现收费了......
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_01.png)
+![](../../../../_assets/458b0d9321952637d9f6fcc9.png)
 
 ## AnotherRedisDesktopManager
 
 于是就去Github上找了下，发现了`另一个`RedisDesktopManager，界面漂亮而且免费，一看Star数量8K+，有点厉害！就决定用它了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_02.png)
+![](../../../../_assets/2f8c7a24587bdeb3072410b8.png)
 
 ## 使用
 
@@ -22,41 +22,41 @@
 
 - 首先我们需要下载安装包，然后双击安装即可，下载地址：https://github.com/qishibo/AnotherRedisDesktopManager/releases
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_03.png)
+![](../../../../_assets/21a392d79708274558bfa216.png)
 
 - 安装完成后，点击`新建连接`可以连接到Redis，可以发现`Cluster`这个选项，之前使用的旧版RedisDesktopManager并不支持Redis集群，这个工具支持了很不错！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_04.png)
+![](../../../../_assets/764683db81c7a905d561388e.png)
 
 ### 深色模式
 
 我们现在使用的界面模式为浅色模式，可以从设置中打开深色模式，还是很炫酷的！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_05.png)
+![](../../../../_assets/82f7f2ddf5c87c9e44dc6d0f.webp)
 
 ### 命令行
 
 支持使用Redis命令行，点击`Redis控制台`按钮即可打开。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_06.png)
+![](../../../../_assets/1e2e063d03388f696c25c95b.png)
 
 ### Redis数据操作
 
 - 使用`新增Key`功能可以往Redis中存储键值对数据，目前支持5种数据结构；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_07.png)
+![](../../../../_assets/ba505514c64b54bd03023df9.png)
 
 - 我们先来存储`String`类型的键值对数据，可以发现支持文本、JSON、反序列化三种显示，而且JSON支持效果不错；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_08.png)
+![](../../../../_assets/616655e8c415c3fdf4596fba.png)
 
 - 再来存储`List`类型的键值对，发现可以像操作表格一样操作List中的数据；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_09.png)
+![](../../../../_assets/e960a6ed18ab29532c7b3eaf.png)
 
 - 再来存储`Hash`类型的键值对，依然可以像操作表格一样操作HashMap中的数据。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_10.png)
+![](../../../../_assets/f57ec9edeb7d4786f5331b33.png)
 
 ### 集群模式
 
@@ -64,15 +64,15 @@
 
 - 创建好Redis集群之后，连接任意一个Redis服务即可访问集群，注意我们的Redis服务运行端口为`6391~6396`，我们先连接到`6391`的服务；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_11.png)
+![](../../../../_assets/315d8972ffb6103971b833ee.png)
 
 - 往Redis集群中存储一个键值对数据后，连接另一个Redis服务`6392`，发现依然可以查看到该数据；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_12.png)
+![](../../../../_assets/bf8fb862a1d11d6249f21ec4.png)
 
 - 删除该数据后，两个连接都已经看不见该数据了，证明可以正常操作Redis集群；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_desktop_start_13.png)
+![](../../../../_assets/4455873ad3c7a7e40a1ba0ed.png)
 
 ## 公众号
 

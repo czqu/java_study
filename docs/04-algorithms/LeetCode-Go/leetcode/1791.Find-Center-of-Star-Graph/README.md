@@ -8,7 +8,7 @@ You are given a 2D integer array edges where each edges[i] = [ui, vi] indicates 
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/02/24/star_graph.png:w](https://assets.leetcode.com/uploads/2021/02/24/star_graph.png)
+![https://assets.leetcode.com/uploads/2021/02/24/star_graph.png:w](../../../../_assets/834d3a136952e20a8c6dfdbb.webp)
 
     Input: edges = [[1,2],[2,3],[4,2]]
     Output: 2

@@ -14,7 +14,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 每个 namespace 默认存在名为 `default` 的 ServiceAccount。Pod 若需访问 Kubernetes API，会自动使用 ServiceAccount 的凭证进行身份验证。
 
-![ServiceAccount 与 Pod 认证关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/serviceaccount/pod-serviceaccount-binding.svg)
+![ServiceAccount 与 Pod 认证关系](../../../../_assets/3a69a08a55ca47bc1eeb080d.svg)
 
 ## 使用默认的 ServiceAccount
 
@@ -135,7 +135,7 @@ volumes:
 
 借助 `audience` 字段与集群暴露的 OIDC 发现端点（`/.well-known/openid-configuration`、`/openid/v1/jwks`），ServiceAccount Token 还可直接作为工作负载身份与 AWS IAM、GCP、Vault 等外部系统做联合认证，无需再分发长期凭据。
 
-![ServiceAccount Token 生命周期](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/serviceaccount/serviceaccount-token-lifecycle.svg)
+![ServiceAccount Token 生命周期](../../../../_assets/3d51560ad24de3c055d35a18.svg)
 
 > **注意**  
 >

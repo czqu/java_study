@@ -20,7 +20,7 @@ description: dubbo插件
 
 * 自`2.4.3版本`起dubbo插件新增字段及含义：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/dubbo/dubbo_plugin.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/d976b7f308e424263ba028a7.webp" width="80%" height="80%" />
 
   * `corethreads`：业务线程池核心线程数。
 
@@ -36,7 +36,7 @@ description: dubbo插件
 
 #### 选择器处理
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/dubbo/selector_zh_new.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/acf94f3501d35e09b221e73f.webp" width="80%" height="80%" />
 
 选择器处理，即`handle`字段，是网关匹配到流量以后，可以进行处理的操作。更多信息请参考插件管理中的 [插件处理管理](../../user-guide/admin-usage/plugin-handle-explanation) 。
 
@@ -74,7 +74,7 @@ description: dubbo插件
 
 #### 规则处理
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/dubbo/rule_zh.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/6f05ac41ceb4beaa0c88dd2b.webp" width="80%" height="80%" />
 
 规则处理，即`handle`字段，是网关对流量完成最终匹配后，可以进行处理的操作。更多信息请参考插件管理中的 [插件处理管理](../../user-guide/admin-usage/plugin-handle-explanation) 。
 
@@ -88,7 +88,7 @@ description: dubbo插件
 
 每一个`dubbo`接口方法，都会对应一条元数据，当`dubbo`应用客户端接入到`Apache ShenYu`网关时，会自动注册，可以在 `shenyu-admin`后台管理系统的基础配置 `-->` 元数据管理中查看。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/dubbo/dubbo-metadata-zh.jpg" width="50%"/>
+<img src="../../../../../../../../_assets/e09503742cd33f528388c609.webp" width="50%"/>
 
 * 应用名称：该条元数据所属的应用名称。
 

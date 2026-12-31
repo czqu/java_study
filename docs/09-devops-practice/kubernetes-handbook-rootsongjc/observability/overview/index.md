@@ -17,7 +17,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 下图展示了可观测性的三大核心支柱及其作用。
 
-![可观测性三支柱：Metrics、Logs、Traces 及各自作用](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/overview/observability-three-pillars.svg)
+![可观测性三支柱：Metrics、Logs、Traces 及各自作用](../../../../_assets/3e0dbb1b42bb6e35a10106e6.svg)
 
 #### Metrics（指标）
 
@@ -41,7 +41,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Kubernetes 提供了丰富的可观测性原语和集成点。下图展示了各层组件与数据流动关系。
 
-![Kubernetes 可观测性架构：控制面与节点组件产出指标、日志、链路，由 Prometheus、Loki、Tempo 采集，Grafana 可视化](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/overview/kubernetes-observability-architecture.svg)
+![Kubernetes 可观测性架构：控制面与节点组件产出指标、日志、链路，由 Prometheus、Loki、Tempo 采集，Grafana 可视化](../../../../_assets/ed5c89b098ae77cc9caddd03.svg)
 
 ### Kubernetes 原生可观测性
 
@@ -94,7 +94,7 @@ kubectl logs -f <pod-name>
 
 下图展示了可观测性分层策略，从基础设施到业务层逐步覆盖。
 
-![分层观测策略：基础设施层、平台层、应用层、业务层自下而上逐层覆盖](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/overview/layered-observability-strategy.svg)
+![分层观测策略：基础设施层、平台层、应用层、业务层自下而上逐层覆盖](../../../../_assets/73986ba2a2af168c3fec7e7d.svg)
 
 ### 指标层次结构
 
@@ -120,7 +120,7 @@ kubectl logs -f <pod-name>
 
 Kubernetes 可观测性生态丰富，CNCF 毕业和孵化项目为主流选择。
 
-![常用可观测性工具栈：CNCF 毕业项目、孵化项目与第三方工具](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/overview/cncf-observability-projects.svg)
+![常用可观测性工具栈：CNCF 毕业项目、孵化项目与第三方工具](../../../../_assets/2e3764a99d3915d4e93472c2.svg)
 
 ### 推荐工具组合
 

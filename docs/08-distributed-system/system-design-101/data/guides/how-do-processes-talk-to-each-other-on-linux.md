@@ -11,7 +11,7 @@ tags:
   - "IPC"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0234-inter-process-communication.png)
+![](../../../../_assets/4296d7ed4e1c27368f5edb11.webp)
 
 The diagram above shows 5 ways of Inter-Process Communication.
 

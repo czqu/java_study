@@ -21,7 +21,7 @@
 
 单向链表中包含数据域和指针域，其中数据域用于存放数据，指针域用来连接当前结点和下一节点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list.svg)
+![](../../../../_assets/5194b6f87c850a84275efff1.svg)
 
 ???+ note "实现"
     === "C++"
@@ -38,7 +38,7 @@
 
 双向链表中同样有数据域和指针域．不同之处在于，指针域有左右（或上一个、下一个）之分，用来连接上一个结点、当前结点、下一个结点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/double-list.svg)
+![](../../../../_assets/9cdd787dbf277523d9cbff00.svg)
 
 ???+ note "实现"
     === "C++"
@@ -63,9 +63,9 @@
 
 具体过程可参考下图：
 
-1.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-insert-1.svg)
-2.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-insert-2.svg)
-3.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-insert-3.svg)
+1.  ![](../../../../_assets/473538226fc155e3ffa110d1.svg)
+2.  ![](../../../../_assets/48cdf133ae93b77242b8fb4f.svg)
+3.  ![](../../../../_assets/37215e5cffa8766d025d5e55.svg)
 
 代码实现如下：
 
@@ -92,9 +92,9 @@
 
 具体过程可参考下图：
 
-1.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-insert-cyclic-1.svg)
-2.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-insert-cyclic-2.svg)
-3.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-insert-cyclic-3.svg)
+1.  ![](../../../../_assets/cfbfe305e9a02ef0d9b0d32b.svg)
+2.  ![](../../../../_assets/4d04be88704c23f416158593.svg)
+3.  ![](../../../../_assets/2cc94ff5ee05cb44472a8985.svg)
 
 代码实现如下：
 
@@ -152,9 +152,9 @@
 
 具体过程可参考下图：
 
-1.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-delete-1.svg)
-2.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-delete-2.svg)
-3.  ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/list-delete-3.svg)
+1.  ![](../../../../_assets/915c90785b7100fe46986e1b.svg)
+2.  ![](../../../../_assets/c9afc8e92e832575bd6f9bf9.svg)
+3.  ![](../../../../_assets/390c1091100e4cb5b47582f3.svg)
 
 代码实现如下：
 

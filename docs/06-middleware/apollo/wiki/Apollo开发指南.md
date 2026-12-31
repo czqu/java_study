@@ -39,10 +39,10 @@ Apollo本地开发需要以下组件：
 
 下面以Intellij Community 2016.2版本为例来说明如何在本地启动`apollo-configservice`和`apollo-adminservice`。
 
-![ConfigAdminApplication-Overview](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/ConfigAdminApplication-Overview.png)
+![ConfigAdminApplication-Overview](../../../_assets/5871bc26cd8a7d8763d46271.webp)
 
 ### 2.1.1 新建运行配置
-![NewConfiguration-Application](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/NewConfiguration-Application.png)
+![NewConfiguration-Application](../../../_assets/1b316ca51e480d919e0ee8e8.webp)
 
 ### 2.1.2 Main class配置
 `com.ctrip.framework.apollo.assembly.ApolloApplication`
@@ -52,7 +52,7 @@ Apollo本地开发需要以下组件：
 > `com.ctrip.framework.apollo.adminservice.AdminServiceApplication`
 
 ### 2.1.3 VM options配置
-![ConfigAdminApplication-VM-Options](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/ConfigAdminApplication-VM-Options.png)
+![ConfigAdminApplication-VM-Options](../../../_assets/daac07157d2931cf5ae9191d.webp)
 
 	-Dapollo_profile=github
 	-Dspring.datasource.url=jdbc:mysql://localhost:3306/ApolloConfigDB?characterEncoding=utf8
@@ -71,26 +71,26 @@ Apollo本地开发需要以下组件：
 ### 2.1.5 运行
 对新建的运行配置点击Run或Debug皆可。
 
-![ConfigAdminApplication-Run](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/ConfigAdminApplication-Run.png)
+![ConfigAdminApplication-Run](../../../_assets/a83737a72e1f0da8d825e988.png)
 
 启动完后，打开[http://localhost:8080](http://localhost:8080)可以看到`apollo-configservice`和`apollo-adminservice`都已经启动完成并注册到Eureka。
 
-![ConfigAdminApplication-Eureka](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/ConfigAdminApplication-Eureka.png)
+![ConfigAdminApplication-Eureka](../../../_assets/5b203e8af274f349f43fbc02.webp)
 
 ## 2.2 Apollo-Portal
 
 下面以Intellij Community 2016.2版本为例来说明如何在本地启动`apollo-portal`。
 
-![PortalApplication-Overview](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/PortalApplication-Overview.png)
+![PortalApplication-Overview](../../../_assets/6ad2a788fbad9cdffbd40876.webp)
 
 ### 2.2.1 新建运行配置
-![NewConfiguration-Application](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/NewConfiguration-Application.png)
+![NewConfiguration-Application](../../../_assets/1b316ca51e480d919e0ee8e8.webp)
 
 ### 2.2.2 Main class配置
 `com.ctrip.framework.apollo.portal.PortalApplication`
 
 ### 2.2.3 VM options配置
-![PortalApplication-VM-Options](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/PortalApplication-VM-Options.png)
+![PortalApplication-VM-Options](../../../_assets/c6645b3317c52c262b4a2892.webp)
 
 	-Dapollo_profile=github,auth
 	-Ddev_meta=http://localhost:8080/
@@ -114,11 +114,11 @@ Apollo本地开发需要以下组件：
 ### 2.2.4 运行
 对新建的运行配置点击Run或Debug皆可。
 
-![PortalApplication-Run](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/PortalApplication-Run.png)
+![PortalApplication-Run](../../../_assets/1a239ffb37934eebeedea8d7.png)
 
 启动完后，打开[http://localhost:8070](http://localhost:8070)就可以看到Apollo配置中心界面了。
 
-![PortalApplication-Home](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/PortalApplication-Home.png)
+![PortalApplication-Home](../../../_assets/1ad5ae8973fd21e14fb77d71.webp)
 
 >注：如果启用了`auth` profile的话，默认的用户名是apollo，密码是admin
 
@@ -148,7 +148,7 @@ Apollo本地开发需要以下组件：
 > 更多配置AppId的方式可以参考[1.2.1 AppId](https://github.com/ctripcorp/apollo/wiki/Java%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97#121-appid)
 
 ### 2.3.2 新建运行配置
-![NewConfiguration-Application](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/NewConfiguration-Application.png)
+![NewConfiguration-Application](../../../_assets/1b316ca51e480d919e0ee8e8.webp)
 
 ### 2.3.3 Main class配置
 `SimpleApolloConfigDemo`
@@ -169,7 +169,7 @@ Apollo本地开发需要以下组件：
 ### 2.3.6 运行
 对新建的运行配置点击Run或Debug皆可。
 
-![apollo-demo-run](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/local-development/apollo-demo-run.png)
+![apollo-demo-run](../../../_assets/d93c106de8516faeb342a743.png)
 
 启动完后，忽略前面的调试信息，可以看到如下提示：
 
@@ -195,7 +195,7 @@ Apollo本地开发需要以下组件：
 ### 2.4.1 配置项目AppId
 在`2.2.5 Demo应用接入`中创建Demo项目时，系统会要求填入一个全局唯一的AppId，我们需要把这个AppId配置到`ApolloDemo`项目的APP.config文件中：`apollo.net\ApolloDemo\App.config`。
 
-![apollo-demo-app-config](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/apollo-net-app-config.png)
+![apollo-demo-app-config](../../../_assets/fe73fdf5d7079e9984fff836.webp)
 
 如我们自己的demo项目使用的AppId是100004458，那么文件内容就是：
 ```xml
@@ -209,7 +209,7 @@ Apollo本地开发需要以下组件：
 ### 2.4.2 配置服务地址
 Apollo客户端针对不同的环境会从不同的服务器获取配置，所以我们需要在app.config或web.config配置服务器地址(Apollo.{ENV}.Meta)。假设DEV环境的配置服务(apollo-configservice)地址是11.22.33.44，那么我们就做如下配置：
 
-![apollo-net-server-url-config](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/apollo-net-server-url-config.png)
+![apollo-net-server-url-config](../../../_assets/c597fcd56acafeec920bf818.png)
 
 ### 2.4.3 运行
 运行`ApolloConfigDemo.cs`即可。

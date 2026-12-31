@@ -24,7 +24,7 @@ ClickHouse [速度很快](/zh/get-started/about/why-clickhouse-is-so-fast)，不
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_01.webp)
+    ![数据分片合并](../../../../../_assets/db2d8947f8392311328b4fcb.webp)
   </Frame>
 </div>
 
@@ -69,7 +69,7 @@ ORDER BY name ASC;
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges-dashboard.webp)
+    ![数据分片合并](../../../../../_assets/0a1135cb81578484ec0eb85d.webp)
   </Frame>
 </div>
 
@@ -89,7 +89,7 @@ ORDER BY name ASC;
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_02.webp)
+    ![数据分片合并](../../../../../_assets/66ee729784e37cbb215f93fe.webp)
   </Frame>
 </div>
 
@@ -125,7 +125,7 @@ ClickHouse 不一定会像[前面的示例](/zh/concepts/core-concepts/merges#co
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_03.webp)
+    ![数据分片合并](../../../../../_assets/41091747eeafc92b8bc03de5.webp)
   </Frame>
 </div>
 
@@ -163,7 +163,7 @@ ClickHouse 不一定会像[前面的示例](/zh/concepts/core-concepts/merges#co
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_04.webp)
+    ![数据分片合并](../../../../../_assets/c049d12ca5ce3416d2b26f6e.webp)
   </Frame>
 </div>
 
@@ -179,7 +179,7 @@ ClickHouse 不一定会像[前面的示例](/zh/concepts/core-concepts/merges#co
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_05.webp)
+    ![数据分片合并](../../../../../_assets/746e09a055b52a215cf0b411.webp)
   </Frame>
 </div>
 
@@ -199,7 +199,7 @@ ClickHouse 不一定会像[前面的示例](/zh/concepts/core-concepts/merges#co
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_06.webp)
+    ![数据分片合并](../../../../../_assets/86736ed55bd37257eebdbf0a.webp)
   </Frame>
 </div>
 
@@ -215,7 +215,7 @@ ClickHouse 不一定会像[前面的示例](/zh/concepts/core-concepts/merges#co
 
 <div className="ch-image-lg">
   <Frame>
-    ![数据分片合并](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges_07.webp)
+    ![数据分片合并](../../../../../_assets/6c7643129aeeb00549302454.webp)
   </Frame>
 </div>
 

@@ -114,7 +114,7 @@ Redis 的优势在于开销小（原因见 [单线程为什么快](#单线程为
 
 ### STRING
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-string.png" width="480px"/> </div><br>
+<div align="center"> <img src="../../../_assets/653a77c54324b8f0fccfcc3c.webp" width="480px"/> </div><br>
 
 ```text
 > set user:1001:name alice
@@ -133,7 +133,7 @@ OK
 
 ### LIST
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-list.png" width="480px"/> </div><br>
+<div align="center"> <img src="../../../_assets/2fe3c2cf7bbbc5ba5dc72bcd.webp" width="480px"/> </div><br>
 
 ```text
 > rpush orders:queue 1024 1025 1026
@@ -157,7 +157,7 @@ OK
 
 ### SET
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-set.png" width="480px"/> </div><br>
+<div align="center"> <img src="../../../_assets/2ff6507299925e460df101eb.webp" width="480px"/> </div><br>
 
 ```text
 > sadd article:7:tags redis cache nosql redis
@@ -182,7 +182,7 @@ OK
 
 ### HASH
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-hash.png" width="480px"/> </div><br>
+<div align="center"> <img src="../../../_assets/bb960973926e794eb72a19b9.webp" width="480px"/> </div><br>
 
 ```text
 > hset user:1001 name alice age 25 city hangzhou
@@ -202,7 +202,7 @@ OK
 
 ### ZSET
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-zset.png" width="480px"/> </div><br>
+<div align="center"> <img src="../../../_assets/d0e877b98e5c0055e8e59ce3.webp" width="480px"/> </div><br>
 
 ```text
 > zadd rank:score 92 alice 85 bob 97 carol
@@ -250,7 +250,7 @@ OK
 
 每个用户每月一个键 sign:{用户 ID}:{年月}，第 n 号签到就把 offset n − 1 置为 1，一个月最多 31 位，只占 4 个字节。下图是用户 1001 十月 1 号到 28 号的签到情况：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-bitmap-sign.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/1f2b622518e9c01cf70ec826.webp" width="760px"/> </div><br>
 
 ```text
 > setbit sign:1001:202610 27 1          -- 28 号签到，返回原来的值 0
@@ -412,7 +412,7 @@ Set 可以实现交集、并集等操作，从而实现共同好友等功能。
 
 例如一个 HASH 有 512 个字段时编码为 listpack，再写入一个字段就变为 hashtable。ZSET 转换后同时使用跳跃表和字典：字典按成员查分数，跳跃表按分数排序和范围查询。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-hash-encoding.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/554f3570a93a4dc61c404813.webp" width="760px"/> </div><br>
 
 转换后内存明显增加：512 个字段的 HASH 用 listpack 约占 10 KB，再写入一个字段转为 hashtable 后约占 37 KB（Redis 7.4 实测，见[附录 A14](#a14-hash-编码的转换)）。
 
@@ -448,7 +448,7 @@ Redis 用一个线程执行命令，一个有几百万个键的字典一次性 r
 
 查找时从最高层开始向右走，下一个节点比目标大时下降一层，直到最底层。每层平均只走几步，查找、插入和删除的期望时间复杂度都是 O(logN)。下图演示了查找 26 的过程。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-skiplist.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/ea7d87222abc2c86a12382ac.webp" width="760px"/> </div><br>
 
 与红黑树等平衡树相比，跳跃表有以下优点：
 
@@ -561,7 +561,7 @@ SAVE 命令在主进程中生成快照，期间不处理其它命令，所以一
 
 执行 BGSAVE 或满足 save 配置的条件时，Redis fork 一个子进程把内存中的数据写入 RDB 文件，主进程继续处理命令。fork 之后父子进程共享同一份内存页，主进程修改某一页时操作系统才复制这一页（写时复制），所以子进程写出的是 fork 那一刻的数据，代价是快照期间写入越多，额外占用的内存越多。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-rdb-cow.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/4df1d4daf50f06cc915f02ac.webp" width="760px"/> </div><br>
 
 RDB 文件是紧凑的二进制文件，便于备份，[全量复制](#连接过程)发送的也是 RDB 快照。系统发生故障时，最后一次快照之后的写入都会丢失。
 
@@ -587,7 +587,7 @@ RDB 文件是紧凑的二进制文件，便于备份，[全量复制](#连接过
 
 以上同步时机以默认的 no-appendfsync-on-rewrite no 为前提；设为 yes 时，后台持久化子进程运行期间即使配置了 always 或 everysec，也会跳过主动 fsync，故障时可能丢失更多数据。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-aof-fsync.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/953f7d24cf11990db7937bae.webp" width="760px"/> </div><br>
 
 需要注意的是，丢失一秒左右指的是机器断电或操作系统崩溃。只有 Redis 进程崩溃时，已经 write() 的数据还在页缓存中，由操作系统写回磁盘，不会丢失；但 everysec 因磁盘繁忙推迟 write()（最多约 2 秒）时，还在 AOF 缓冲区中的写入会丢失。
 
@@ -599,7 +599,7 @@ Redis 7.0 起 AOF 由多个文件组成：重写生成的基础文件，以及�
 
 7.0 之前只有一个 AOF 文件，重写期间的写命令先保存在内存的重写缓冲区中，子进程完成后再追加到新文件的末尾。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-aof-rewrite.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/aa3615f3810246de849a575c.webp" width="760px"/> </div><br>
 
 配置项 aof-use-rdb-preamble 在 4.0 引入、5.0 起默认开启，重写生成的基础文件使用 RDB 格式，称为混合持久化：重启时先载入 RDB 部分，再重放增量文件中的命令，兼顾了 RDB 恢复快和 AOF 丢失数据少的优点。两种持久化都开启时，重启后使用 AOF 恢复，因为它的数据通常更完整。
 
@@ -686,7 +686,7 @@ Redis 用一个线程执行所有命令，仍然很快，原因主要有以下�
 
 用 redis-benchmark 测试，50 个连接逐条发送 GET，每秒约 16 万次；每次连续发送 16 条命令（流水线）时，每秒约 160 万次。逐条发送 100 万次 GET 时，服务器消耗的 CPU 时间中内核态 5.1 秒、用户态 1.0 秒：大部分时间花在网络读写的系统调用上，平均每条命令的用户态时间只有约 1 微秒（Redis 7.4 实测，见[附录 A3](#a3-单线程的吞吐量和-cpu-时间)）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-single-thread.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/d5eebdf3b737f99b3470dc9c.webp" width="760px"/> </div><br>
 
 所以执行命令本身很少成为瓶颈，开销主要在网络读写上：流水线减少了系统调用的次数，吞吐量就提高到原来的 10 倍。
 
@@ -694,7 +694,7 @@ Redis 6.0 加入的 I/O 多线程（io-threads，默认关闭）分担的也是�
 
 8.0 重新实现后，每个 I/O 线程有自己的事件循环，负责普通客户端的读取、解析和写回；命令仍由主线程执行，主从复制、订阅、MONITOR 和阻塞中的连接这类特殊连接的读写也由主线程处理（8.6 起主从复制的连接在完成全量同步后也交给 I/O 线程）。io-threads 把主线程也算作一个（6.0 起都是这样），例如 io-threads 4 表示主线程加 3 个 I/O 线程。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-io-threads.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e1b7e6c337a4932cb2c9999f.webp" width="760px"/> </div><br>
 
 除了主线程和 I/O 线程，关闭文件、everysec 模式下的 AOF 刷盘和 UNLINK 的异步释放由后台线程完成；always 模式下的 AOF 刷盘由主线程在回复客户端之前执行，两种模式均受 no-appendfsync-on-rewrite 配置限制。BGSAVE 生成快照和重写 AOF 由 fork 出的子进程完成。UNLINK 先从键空间移除键，仅当对象预计释放工作量超过阈值 64 时才交后台线程，例如单个大 STRING 仍可能同步释放。
 
@@ -722,7 +722,7 @@ Redis 6.0 加入的 I/O 多线程（io-threads，默认关闭）分担的也是�
 
 下图是三次连接的结果（Redis 7.4 实测，见[附录 A15](#a15-主从复制的全量复制与部分重同步)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-psync.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/1ca6826fbcfb3ac58a9ffce9.webp" width="760px"/> </div><br>
 
 积压缓冲区的大小可以按“最长断线时间 × 每秒写入的字节数”估算，例如每秒写入 1 MB、要容忍 60 秒的断线，repl-backlog-size 至少设为 60 MB，避免断线后频繁全量复制。
 
@@ -730,7 +730,7 @@ Redis 6.0 加入的 I/O 多线程（io-threads，默认关闭）分担的也是�
 
 随着负载不断上升，主服务器可能无法很快地更新所有从服务器，或者重新连接和重新同步从服务器将导致系统超载。为了解决这个问题，可以创建一个中间层来分担主服务器的复制工作。中间层的服务器是最上层服务器的从服务器，又是最下层服务器的主服务器。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-replica-chain.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/c9a427765b434d29458e1031.webp" width="720px"/> </div><br>
 
 ## 十二、Sentinel
 
@@ -746,7 +746,7 @@ Sentinel（哨兵）可以监听集群中的服务器，并在主服务器进入
 4. 选择新的主服务器：排除断线太久的从服务器，再依次比较优先级（replica-priority，越小越优先，为 0 的不参与选举）、复制偏移量（数据越新越好）和运行 ID；
 5. 切换：让选中的从服务器执行 REPLICAOF NO ONE，其它从服务器改为复制它，客户端从哨兵查询到新的地址；原来的主服务器恢复后成为从服务器。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-sentinel-failover.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/27b270ddc28a610baf44935c.webp" width="760px"/> </div><br>
 
 down-after-milliseconds 为 5 秒时，从主服务器宕机到客户端查到新地址约 6 秒，其中 5 秒是超时检测。新的主服务器保留了旧的复制 ID，另一个从服务器转向它时只需要部分重同步，只发送了 156 字节的积压数据；重启的旧主服务器复制 ID 不匹配，只能全量复制（Redis 7.4 实测，见[附录 A5](#a5-sentinel-故障转移)）。
 
@@ -785,7 +785,7 @@ Redis Cluster 把键空间分为 16384 个哈希槽，每个主节点负责一�
 
 取 16384 是因为节点每次心跳（下文集群总线上的 PING、PONG）都带着一张 16384 位（2 KB）的槽位图，65536 个槽就要 8 KB；而集群建议不超过约 1000 个主节点，16384 个槽已经够分。下图是一个 3 主 3 从的集群（Redis 7.4 实测，见[附录 A4](#a4-redis-cluster)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-cluster.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/eba1804fdf70ca0a08ce196f.webp" width="720px"/> </div><br>
 
 - 客户端向不负责这个槽的节点发送命令时，会收到 MOVED 重定向。例如 user:1001 所在的槽 5712 属于 7002，发给 7001 会收到 MOVED 5712 127.0.0.1:7002。客户端会缓存槽与节点的对应关系，之后直接访问正确的节点；
 - 一条命令涉及多个键时，这些键必须在同一个槽中，否则报错 CROSSSLOT，Lua 脚本也是如此。可以用哈希标签（hash tag）让相关的键落到同一个槽：当键名中第一个 { 与其后第一个 } 之间存在非空内容时，只用这部分内容计算哈希槽（否则使用完整键名），例如 {user:1001}:cart 和 {user:1001}:orders 都在槽 5712，但大量键共用同一个哈希标签会造成数据倾斜；
@@ -811,7 +811,7 @@ Redis Cluster 不需要哨兵，节点之间通过集群总线（默认是端口
 - 一条命令的多个键分散在两个节点上时，返回 TRYAGAIN，客户端稍后重试；
 - 所有键迁移完后，先在目标节点 7003、再在源节点 7002 执行 CLUSTER SETSLOT 5712 NODE <目标节点 ID> 完成槽归属切换（也可向其它主节点更新），之后访问 7002 收到 MOVED 5712 127.0.0.1:7003。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-slot-migration.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/941520daea3e5440d9f6dbc4.webp" width="760px"/> </div><br>
 
 MOVED 与 ASK 的区别在于：MOVED 表示槽已经归属新的节点，客户端更新本地缓存的槽映射；ASK 只把这一次请求转到新节点，下一次仍然先访问源节点，因为槽中其它的键可能还没有迁走。因此迁移期间单键请求通常可通过 ASK 重定向继续处理，部分跨节点的多键命令会收到 TRYAGAIN 而需稍后重试；迁移大 Key 时 MIGRATE 耗时较长，期间两个节点都会阻塞。
 
@@ -829,7 +829,7 @@ MOVED 与 ASK 的区别在于：MOVED 表示槽已经归属新的节点，客户
 
 Redis 没有关系型数据库中的表这一概念来将同种类型的数据存放在一起，而是使用命名空间的方式来实现这一功能。键名的前面部分存储命名空间，后面部分的内容存储 ID，通常使用 : 来进行分隔。例如下面的 HASH 的键名为 article:1001，其中 article 为命名空间，ID 为 1001。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-article-hash.png" width="560px"/> </div><br>
+<div align="center"> <img src="../../../_assets/51085db7ab69aa147d95b431.webp" width="560px"/> </div><br>
 
 ### 点赞功能
 
@@ -839,13 +839,13 @@ Redis 没有关系型数据库中的表这一概念来将同种类型的数据�
 
 集合被删除后 SADD 会重新创建它，所以点赞前还要用 ZSCORE 从发布时间的有序集合 time: 中查出发布时间（见[对文章进行排序](#对文章进行排序)）。并发点赞时，应把有效期检查、SADD 去重（仅返回 1 时才增加票数）和票数更新放进同一个 Lua 脚本原子执行，避免竞态条件或在过期临界点重建集合；集群模式下相关键需落在同一个槽中。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-article-vote.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/331354c7ec52c903bda5a161.webp" width="760px"/> </div><br>
 
 ### 对文章进行排序
 
 为了按发布时间和点赞数进行排序，可以建立一个文章发布时间的有序集合和一个文章点赞数的有序集合。两个有序集合的成员都是文章 ID，分值分别是发布时间和点赞数，按分值倒序取前 10 个就是首页要显示的文章。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/redis-article-zsets.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/02e8b7c9497268566752895e.webp" width="760px"/> </div><br>
 
 ## 附录：实测
 

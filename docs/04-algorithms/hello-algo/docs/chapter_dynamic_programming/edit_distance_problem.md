@@ -10,7 +10,7 @@
 
 如下图所示，将 `kitten` 转换为 `sitting` 需要编辑 3 步，包括 2 次替换操作与 1 次添加操作；将 `hello` 转换为 `algo` 需要 3 步，包括 2 次替换操作和 1 次删除操作。
 
-![编辑距离的示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_example.svg)
+![编辑距离的示例数据](../../../../_assets/c3d4bbc1921bb83589c5fc52.svg)
 
 **编辑距离问题可以很自然地用决策树模型来解释**。字符串对应树节点，一轮决策（一次编辑操作）对应树的一条边。
 
@@ -18,7 +18,7 @@
 
 从决策树的角度看，本题的目标是求解节点 `hello` 和节点 `algo` 之间的最短路径。
 
-![基于决策树模型表示编辑距离问题](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_decision_tree.svg)
+![基于决策树模型表示编辑距离问题](../../../../_assets/3ea7406d611f3f12fa5650cd.svg)
 
 ### 动态规划思路
 
@@ -45,7 +45,7 @@
 2. 删除 $s[i-1]$ ，则剩余子问题 $dp[i-1, j]$ 。
 3. 将 $s[i-1]$ 替换为 $t[j-1]$ ，则剩余子问题 $dp[i-1, j-1]$ 。
 
-![编辑距离的状态转移](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_state_transfer.svg)
+![编辑距离的状态转移](../../../../_assets/b90059568c058cd746b35b3c.svg)
 
 根据以上分析，可得最优子结构：$dp[i, j]$ 的最少编辑步数等于 $dp[i, j-1]$、$dp[i-1, j]$、$dp[i-1, j-1]$ 三者中的最少编辑步数，再加上本次的编辑步数 $1$ 。对应的状态转移方程为：
 
@@ -74,49 +74,49 @@ $$
 如下图所示，编辑距离问题的状态转移过程与背包问题非常类似，都可以看作填写一个二维网格的过程。
 
 === "<1>"
-    ![编辑距离的动态规划过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step1.svg)
+    ![编辑距离的动态规划过程](../../../../_assets/61a995582292be8648829eb9.svg)
 
 === "<2>"
-    ![edit_distance_dp_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step2.svg)
+    ![edit_distance_dp_step2](../../../../_assets/80a8fc700458ff34a98316c7.svg)
 
 === "<3>"
-    ![edit_distance_dp_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step3.svg)
+    ![edit_distance_dp_step3](../../../../_assets/7e38cff25d5b8d9cb251d537.svg)
 
 === "<4>"
-    ![edit_distance_dp_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step4.svg)
+    ![edit_distance_dp_step4](../../../../_assets/36f4e7d5a2555161e7285133.svg)
 
 === "<5>"
-    ![edit_distance_dp_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step5.svg)
+    ![edit_distance_dp_step5](../../../../_assets/be79f11c782b75a954ea0d02.svg)
 
 === "<6>"
-    ![edit_distance_dp_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step6.svg)
+    ![edit_distance_dp_step6](../../../../_assets/52649c1e32a21f12793a06a2.svg)
 
 === "<7>"
-    ![edit_distance_dp_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step7.svg)
+    ![edit_distance_dp_step7](../../../../_assets/8d22bddfe77f337c588c2907.svg)
 
 === "<8>"
-    ![edit_distance_dp_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step8.svg)
+    ![edit_distance_dp_step8](../../../../_assets/5035f3efceafdc8cc64f0295.svg)
 
 === "<9>"
-    ![edit_distance_dp_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step9.svg)
+    ![edit_distance_dp_step9](../../../../_assets/faefc30b1dbcdd46430e2556.svg)
 
 === "<10>"
-    ![edit_distance_dp_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step10.svg)
+    ![edit_distance_dp_step10](../../../../_assets/0093d78c4ee103fb0cb69bb4.svg)
 
 === "<11>"
-    ![edit_distance_dp_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step11.svg)
+    ![edit_distance_dp_step11](../../../../_assets/136077bff6f27febfc337c69.svg)
 
 === "<12>"
-    ![edit_distance_dp_step12](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step12.svg)
+    ![edit_distance_dp_step12](../../../../_assets/ee3187ddf001022fbd7a3d20.svg)
 
 === "<13>"
-    ![edit_distance_dp_step13](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step13.svg)
+    ![edit_distance_dp_step13](../../../../_assets/322b85e93b18270b16e1044f.svg)
 
 === "<14>"
-    ![edit_distance_dp_step14](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step14.svg)
+    ![edit_distance_dp_step14](../../../../_assets/57ded1a1bf601f70ccc425ad.svg)
 
 === "<15>"
-    ![edit_distance_dp_step15](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/edit_distance_problem.assets/edit_distance_dp_step15.svg)
+    ![edit_distance_dp_step15](../../../../_assets/49c23a5641ca2e5716cef5fb.svg)
 
 ### 空间优化
 

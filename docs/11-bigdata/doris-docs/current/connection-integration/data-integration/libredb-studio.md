@@ -45,7 +45,7 @@ docker run --name libredb-studio -p 3000:3000 ghcr.io/libredb/libredb-studio:lat
 
 在浏览器中打开 LibreDB Studio，登录后点击 **+** 按钮新增一个连接。
 
-![新增连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/libredb-studio/libredb-studio-add-connection.png)
+![新增连接](../../../../../_assets/e955825cf192d3e328aa6beb.webp)
 
 ### 2. 配置 Doris 连接
 
@@ -59,19 +59,19 @@ docker run --name libredb-studio -p 3000:3000 ghcr.io/libredb/libredb-studio:lat
 | User | Doris 集群的用户名。 |
 | Password | Doris 集群的密码。 |
 
-![配置连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/libredb-studio/libredb-studio-connection-form.png)
+![配置连接](../../../../../_assets/5fff2c1a2ab6f18c24f37d85.webp)
 
 ### 3. 测试并建立连接
 
 点击 **Test Connection** 进行验证，再点击 **Establish Connection** 保存连接。Test Connection 会提示 `Connected successfully`，点击一次 **Establish Connection** 即可保存该连接，保存后顶部状态标识显示为 **Online**。
 
-![连接已建立](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/libredb-studio/libredb-studio-connected.png)
+![连接已建立](../../../../../_assets/cd6d7794065619f9d62c1b2e.webp)
 
 ### 4. 浏览与查询
 
 在对象浏览器中展开该连接，即可查看 Doris 的数据库和表，并使用 SQL 编辑器对 internal catalog 执行查询。
 
-![浏览并查询 Doris](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/libredb-studio/libredb-studio-editor.png)
+![浏览并查询 Doris](../../../../../_assets/18c721b369b8b628476c95a0.webp)
 
 可以在 SQL 编辑器中执行以下查询验证连接：
 

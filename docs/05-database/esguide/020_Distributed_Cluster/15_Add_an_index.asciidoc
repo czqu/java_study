@@ -44,7 +44,7 @@ PUT /blogs
 
 [[cluster-one-node]]
 .拥有一个索引的单节点集群
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0202.png["拥有一个索引的单节点集群"]
+image::../../../_assets/eacefa0f180339c3b64ecae5.png["拥有一个索引的单节点集群"]
 
 如果我们现在查看<<cluster-health, `集群健康`>>，((("cluster health", "checking after adding an index")))我们将看到如下内容：
 

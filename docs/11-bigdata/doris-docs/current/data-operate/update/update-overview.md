@@ -53,7 +53,7 @@ Doris 提供三种表模型，对更新和删除的支持差异较大。选型�
 - 主键已存在：用新行覆盖旧行；
 - 主键不存在：插入新行。
 
-![Upsert](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/upsert.jpg)
+![Upsert](../../../../../_assets/e97df2475b173846075bbe0e.webp)
 
 不同表模型的导入更新行为存在差异，详见：
 
@@ -155,7 +155,7 @@ PROPERTIES (
 2. **查询过滤**：查询时 Doris 自动追加过滤条件 `WHERE __DORIS_DELETE_SIGN__ = 0`，从结果中隐藏被标记删除的行。
 3. **后台 Compaction**：Compaction 进程发现某主键同时存在正常记录与删除标记记录时，在合并过程中物理移除两条记录，释放存储空间。
 
-![Delete Sign](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/delete-sign.jpg)
+![Delete Sign](../../../../../_assets/8e5f7443dddd3d8e1539dafb.webp)
 
 ### 2.4 部分列更新
 
@@ -210,7 +210,7 @@ PROPERTIES (
 
 通过 Flink CDC 等工具捕获上游数据库（MySQL、PostgreSQL、Oracle 等）的 Binlog，写入 Doris 主键模型表。
 
-![Flink CDC](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/cdc.jpg)
+![Flink CDC](../../../../../_assets/1e6ee2137339cbba8204c7f1.webp)
 
 关键能力：
 
@@ -248,7 +248,7 @@ PROPERTIES (
 
 Doris 3.0 引入存算分离架构。该架构下 BE 无状态，Merge-on-Write 需通过 Meta Service 维护全局状态以解决导入、Compaction、Schema Change 之间的写写冲突，主键模型 MoW 依赖基于 Meta Service 的**分布式表锁**保证写一致性。
 
-![Distribute Lock](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/distribute-lock.jpg)
+![Distribute Lock](../../../../../_assets/2aee2c80a4ad436bc5fcfdba.webp)
 
 高频导入与 Compaction 会引发表锁竞争，使用时建议：
 

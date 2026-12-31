@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Adapter sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/adapter/etc/adapter-sequence-diagram.png "Adapter sequence diagram")
+![Adapter sequence diagram](../../../_assets/c49b6dd874ab732b7b6bf025.webp "Adapter sequence diagram")
 
 ## Programmatic Example of Adapter Pattern in Java
 

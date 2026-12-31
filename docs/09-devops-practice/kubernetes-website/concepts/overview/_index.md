@@ -254,9 +254,9 @@ Let's take a look at why Kubernetes is so useful by going back in time.
 让我们回顾一下为何 Kubernetes 能够裨益四方。
 
 <!--
-![Deployment evolution](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/Container_Evolution.svg)
+![Deployment evolution](../../../../_assets/c49097f98759a4bcf2182a1f.svg)
 -->
-![部署演进](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/content/zh-cn/docs/images/Container_Evolution.svg)
+![部署演进](../../../../_assets/fe7a1f3e675f147566ee2aa8.svg)
 
 <!--
 **Traditional deployment era:**

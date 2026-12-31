@@ -1,5 +1,5 @@
 <p>
-  <a href="https://blog.bytebytego.com/?utm_source=site"><img src="https://raw.githubusercontent.com/ByteByteGoHq/system-design-101/8b7c2856bda8ab4d71a0473d9a13bfe8aecff854/.github/banner.jpg" /> </a>
+  <a href="https://blog.bytebytego.com/?utm_source=site"><img src="../../_assets/e2b0dcdcdd7348b8d0037c0e.webp" /> </a>
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   </a> 】
 </p>
 
-<a href="https://trendshift.io/repositories/3709" target="_blank"><img src="https://trendshift.io/api/badge/repositories/3709" alt="ByteByteGoHq%2Fsystem-design-101 | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/3709" target="_blank"><img src="../../_assets/f4647687d813ebdaeb7da501.svg" alt="ByteByteGoHq%2Fsystem-design-101 | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 # System Design 101
 
@@ -449,4 +449,4 @@ Whether you're preparing for a System Design Interview or you simply want to und
 
 ## License
 
-<p xmlns:cc="http://creativecommons.org/ns#" >This work is licensed under <a href="http://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nd.svg?ref=chooser-v1"></a></p>
+<p xmlns:cc="http://creativecommons.org/ns#" >This work is licensed under <a href="http://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="../../_assets/97111c7c4815658fb79dae43.svg"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="../../_assets/fabf6080e1e50597f2b81498.svg"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="../../_assets/116e6fd11e7f8ece1572f7ba.svg"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="../../_assets/3b3f6994e4a2ab0de3f6614f.svg"></a></p>

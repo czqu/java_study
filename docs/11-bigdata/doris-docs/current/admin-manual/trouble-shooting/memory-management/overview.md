@@ -17,7 +17,7 @@ Apache Doris 作为基于 MPP 架构的 OLAP 数据库，数据从磁盘加载�
 
 ## Doris BE 内存结构
 
-![Memory Structure](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/memory-structure.png)
+![Memory Structure](../../../../../../_assets/57e7201ccc6858b161eccf48.webp)
 
 ```
 Server physical memory: 供服务器上所有进程使用的的物理内存，`cat /proc/meminfo` 或 `free -h` 看到的 MemTotal。
@@ -63,7 +63,7 @@ Doris BE 使用内存跟踪器（Memory Tracker）记录进程内存使用，支
 
 实时的内存统计结果通过 Doris BE 的 Web 页面查看 `http://{be_host}:{be_web_server_port}/mem_tracker`，展示 `type=overview` 的 Memory Tracker 当前跟踪的内存大小和峰值内存大小，包括 Query/Load/Compaction/Global 等，`be_web_server_port` 默认 8040。
 
-![image](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/memory-used-by-subsystem.png)
+![image](../../../../../../_assets/b1dca6f341b7c9f0f7d94fa8.webp)
 
 Memory Tracker 分为不同的类型，其中 `type=overview` 的 Memory Tracker 中除 `process resident memory`、`process virtual memory`、`sum of all trackers` 外，其他 `type=overview` 的 Memory Tracker 都可以通过 `http://{be_host}:{be_web_server_port}/mem_tracker?type=Lable` 查看详情。
 
@@ -82,7 +82,7 @@ Memory Tracker 拥有如下的属性：
 
 历史的内存统计结果通过 Doris BE 的 Bvar 页面查看 `http://{be_host}:{brpc_port}/vars/*memory_*`，用实时内存统计页面 `http://{be_host}:{be_web_server_port}/mem_tracker` 中 Memory Tracker 的 Label 搜索 Bvar 页面，即可得到对应 Memory Tracker 跟踪的内存大小变化趋势，`brpc_port` 默认 8060。
 
-![Bvar Memory](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/bvar-memory.png)
+![Bvar Memory](../../../../../../_assets/65be331cae74ed05ae158465.webp)
 
 当报错进程内存超限或可用内存不足时，在 `be/log/be.INFO` 日志中可以找到 `Memory Tracker Summary`，包含所有 `Type=overview` 和 `Type=global` 的 Memory Tracker，帮助使用者分析当时的内存状态，具体参考 [内存日志分析](./memory-analysis/memory-log-analysis.md)
 

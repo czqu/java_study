@@ -144,7 +144,7 @@ X-Cache: HIT
 
 HTTP 使用 URL（Uniform Resource Locator，统一资源定位符）来定位资源，它是 URI（Uniform Resource Identifier，统一资源标识符）的子集，URL 在 URI 的基础上增加了定位能力。URI 除了包含 URL，还包含 URN（Uniform Resource Name，统一资源名称），它只是用来定义一个资源的名称，并不具备定位该资源的能力。例如 urn:isbn:0451450523 用来定义一个书籍名称，但是却没有表示怎么找到这本书。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/http-uri.png" width="700px"/> </div><br>
+<div align="center"> <img src="../../../_assets/89418a415baec51e38a381b2.webp" width="700px"/> </div><br>
 
 需要注意的是，# 之后的片段（fragment，例如 /a?q=1#part2 中的 part2）不会发给服务器，由浏览器自己用来定位页面中的位置或者给前端路由使用；? 之后的查询参数会随请求发出。
 
@@ -219,7 +219,7 @@ CONNECT www.example.com:443 HTTP/1.1
 Host: www.example.com:443
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/http-connect.png" width="740px"/> </div><br>
+<div align="center"> <img src="../../../_assets/a5956df20ae83c0dbb4527d9.webp" width="740px"/> </div><br>
 
 ### TRACE
 
@@ -364,7 +364,7 @@ TRACE 用于回环测试：最终收到请求的服务器把收到的请求报�
 
 ### 连接管理
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/http-connections.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/c4c7b0c5922950bce2e2adcc.webp" width="760px"/> </div><br>
 
 #### 1. 短连接与长连接
 
@@ -479,7 +479,7 @@ Session 可以存储在服务器上的文件、数据库或者内存中。也可
 - 服务器返回的响应报文的 Set-Cookie 首部字段包含了这个 Session ID，客户端收到响应报文之后将该 Cookie 值存入浏览器中；
 - 客户端之后对同一个服务器进行请求时会包含该 Cookie 值，服务器收到之后提取出 Session ID，从 Redis 中取出用户信息，继续之前的业务操作。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/http-session-login.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/4bae086ba827bfdec42049fe.webp" width="760px"/> </div><br>
 
 Session 的过期由服务器控制，通常是一段时间没有访问就失效，例如 Tomcat 和 Spring Boot 默认 30 分钟；存在 Redis 中时给 Key 设置 TTL，每次访问时刷新，例如 session:9f2c7a41 → {"uid":1024}，TTL 1800 秒。关闭浏览器后，即使会话期 Cookie 被删除，服务器上的 Session 也要等到超时才被清除；用户主动退出时，服务器直接删除这个 Session。
 
@@ -524,7 +524,7 @@ JWT 与 Session 的区别：
 
 无法主动失效是 JWT 最常被追问的问题，常用的解决方法是双令牌：访问令牌（Access Token）的有效期很短，例如 15 分钟，每次请求都携带；刷新令牌（Refresh Token）的有效期较长，服务器记录已签发的刷新令牌，只在访问令牌过期时用它换取新的访问令牌。用户退出或者被封禁时撤销刷新令牌，已经发出的访问令牌最多 15 分钟后自然失效：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jwt-refresh-timeline.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/510065bdbd63c48989212351.webp" width="760px"/> </div><br>
 
 需要立即失效时，可以把令牌的 ID（签发时写入载荷的唯一编号 jti）放入 Redis 黑名单，过期时间设为令牌的剩余有效期，但这又回到了在服务器保存状态。
 
@@ -572,7 +572,7 @@ JWT 只是令牌的格式，而 OAuth 2.0 是授权框架，规定第三方应�
 
 OAuth 2.0 解决的是另一个问题：授权第三方应用访问用户在某个服务上的数据，而不把密码交给它，例如笔记网站读取用户在账号中心的昵称和头像。“用微信登录”这类功能就是基于 OAuth 2.0 实现的，最常用的是授权码模式：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/oauth-code-flow.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/89881ccb1ffac108ff5dfc8d.webp" width="760px"/> </div><br>
 
 按上图走一遍，第 ③ 步浏览器访问的地址和第 ⑥ 步笔记网站后端发送的请求如下（用 Python 实现的最小授权服务器实测，见[附录 A1](#a1-oauth-20-授权码模式)，域名已替换，省略了部分字段）：
 
@@ -719,7 +719,7 @@ If-Modified-Since: Wed, 21 Oct 2015 07:28:00 GMT
 - 强缓存：缓存还在 max-age（或 Expires）规定的有效期内，直接使用，不发送请求；两者都没有时，浏览器可以按 Last-Modified 估算有效期，例如取距上次修改时间的 10%；
 - 协商缓存：缓存已经过期，或者响应中有 no-cache，浏览器带上 If-None-Match 或 If-Modified-Since 向服务器确认，资源没有变化就返回 304，只传输首部，浏览器继续使用本地的缓存。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/http-cache-flow.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/7d325f7c9d740344a720f7ff.webp" width="760px"/> </div><br>
 
 例如 a.js 返回 Cache-Control: max-age=600，b.js 返回 Cache-Control: no-cache，两者都带 ETag，用浏览器打开同一个页面两次，服务器收到的请求如下（Edge 156 实测，见[附录 A2](#a2-强缓存与协商缓存)）：
 
@@ -854,7 +854,7 @@ HTTP/1.1 使用虚拟主机技术，使得一台服务器拥有多个域名，�
 - 正向代理代表客户端访问外部的服务器，用户察觉得到它的存在，需要在客户端配置；
 - 反向代理代表服务器接收请求，一般位于内部网络中，用户察觉不到。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/http-proxy.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/bb533091acec629fdaac7eec.webp" width="760px"/> </div><br>
 
 #### 2. 网关
 
@@ -868,7 +868,7 @@ HTTP/1.1 使用虚拟主机技术，使得一台服务器拥有多个域名，�
 
 HTTP 是请求-响应模式，服务器不能主动给客户端发消息。聊天、实时通知这类场景以前只能轮询：短轮询定时发请求，大部分请求都是空的；长轮询让服务器挂起请求，直到有新消息再响应，但每条消息仍要一次新的请求。WebSocket 在一个 TCP 连接上提供全双工通信，建立连接后双方随时都可以发送消息。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/server-push-compare.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/3186ace2b53fbcb88fe44dae.webp" width="760px"/> </div><br>
 
 传统 WebSocket 连接由一次 HTTP/1.1 Upgrade 请求升级而来（HTTP/2 和 HTTP/3 也支持通过 Extended CONNECT 在单个流上承载 WebSocket）：
 
@@ -976,7 +976,7 @@ Fetch 的 credentials 默认为 same-origin，因此跨域请求默认不携带 
 
 用两个端口模拟两个源验证（Edge 156 实测，见[附录 A3](#a3-跨域)）：服务器不返回 Access-Control-Allow-Origin 时，fetch 失败，但服务器的日志显示请求已经执行了；预检请求没有允许 PUT 时，浏览器不再发送 PUT；携带 Cookie 而服务器返回 * 时，fetch 同样失败。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/cors-cases.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/54c411f0034d2804fa1a2ff9.webp" width="760px"/> </div><br>
 
 需要注意的是，CORS 并不是服务器的安全措施：简单请求在服务器上已经执行，只是响应不交给脚本（只有需要预检的请求，预检失败后才不会发送），curl 这类不经过浏览器的工具也完全不受限制，权限要靠认证和 [CSRF 防护](攻击技术.md#二跨站请求伪造) 保证。
 
@@ -1008,7 +1008,7 @@ HTTPS 并不是新协议，而是在 HTTP 和 TCP 之间加了一层 SSL（Secur
 
 需要注意的是，HTTPS 保护的是报文的内容，访问了哪个 IP、传输了多少数据，仍然可以被网络中的设备看到，未启用 ECH 时域名也是如此（DNS 查询未加密时同样会暴露域名）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/https-layers.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/783a532ace08d8c9042d63da.webp" width="720px"/> </div><br>
 
 HTTPS 只防网络中的窃听、冒充服务器和篡改。SQL 注入、XSS、CSRF 利用的是网站本身的漏洞，HTTPS 无法防范。
 
@@ -1027,7 +1027,7 @@ HTTP 严格传输安全（HTTP Strict Transport Security, HSTS）用来解决这
 - 优点：运算速度快；
 - 缺点：无法安全地将密钥传输给通信方。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/crypto-symmetric.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/75a665e1e13c8c56083e7573.webp" width="720px"/> </div><br>
 
 #### 2. 非对称密钥加密
 
@@ -1046,7 +1046,7 @@ Ed25519 这类签名算法只能用公钥、消息和签名一起验证，不提
 
 例如在 Apple M1 Pro 上，RSA-2048 用私钥解密每秒约 1600 次，每次只能处理两百多字节，合计不到 0.4 MB/s；对称加密 AES-128-GCM 每秒能加密约 6 GB（OpenSSL 3.6 实测，见[附录 A14](#a14-对称加密与非对称加密的速度)）。所以非对称加密只适合处理密钥、签名这类很短的数据。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/crypto-asymmetric.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/ace6a57e8a06aed6d700cca8.webp" width="720px"/> </div><br>
 
 #### 3. HTTPS 采用的加密方式
 
@@ -1055,7 +1055,7 @@ HTTPS 采用混合的加密机制，用非对称加密解决密钥的传输，�
 - 使用非对称密钥加密方式，传输对称密钥加密方式所需要的 Secret Key，从而保证安全性；
 - 获取到 Secret Key 后，再使用对称密钥加密方式进行通信，从而保证效率。下图中公钥加密传递的是预主密钥，双方再由它和两个随机数派生出会话密钥，也就是这里的 Secret Key。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/https-hybrid.png" width="740px"/> </div><br>
+<div align="center"> <img src="../../../_assets/2cefb0da28487a86781d64fe.webp" width="740px"/> </div><br>
 
 需要注意的是，用公钥加密传输密钥是 TLS 1.2 的 RSA 密钥交换，现在的握手大多改用 ECDHE 协商会话密钥，证书的密钥只用于签名，TLS 1.3 已删除 RSA 密钥交换，见 [TLS 握手](#tls-握手)。
 
@@ -1078,7 +1078,7 @@ TLS 1.3 的套件名称只包含后两项，例如访问 www.jd.com 时为 TLS_A
 
 进行 HTTPS 通信时，服务器会把证书发送给客户端。客户端先验证证书上 CA 的签名，验证通过才相信证书中的公钥属于这个域名，再用它完成握手。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/cert-chain.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e1914799b39c1d075e9a59fe.webp" width="760px"/> </div><br>
 
 证书中的签名是 CA 用自己的私钥对证书内容（域名、公钥、有效期、签发者等）的哈希值计算出来的。客户端用上一级证书中的公钥验证签名：证书内容只要被改动一个字节，哈希值就会变化，签名验证就会失败。例如把 baidu.com 证书中的 CN 改成 baidu.con，再用中间证书验证，结果为 certificate signature failure（OpenSSL 3.0 实测，见[附录 A9](#a9-证书验证)）。
 
@@ -1104,7 +1104,7 @@ TLS 握手完成三件事：协商加密算法、验证服务器的证书、协�
 
 下图是用 openssl s_client 连接两个网站时记录的握手报文（见[附录 A4](#a4-tls-握手)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/tls-handshake.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/295795315a0e8a6218fd7c20.webp" width="760px"/> </div><br>
 
 常规完整握手中，TLS 1.2 需要 2 个往返时间（Round-Trip Time, RTT）之后才能发送 HTTP 请求；TLS 1.3 把 ECDHE 公钥直接放在 ClientHello 中，服务器回复 ServerHello 时双方就能算出密钥，之后的握手报文（图中花括号内）都已加密，通常 1 个 RTT 后就能发送请求。
 
@@ -1211,7 +1211,7 @@ HTTP/1.x 实现简单是以牺牲性能为代价的：
 
 HTTP/2.0 将报文分成 HEADERS 帧和 DATA 帧，它们都是二进制格式的。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/h2-frames.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/7a5225955e1fb933a66d0fa9.webp" width="760px"/> </div><br>
 
 在通信过程中，客户端与同一个服务器通常只建立一个 TCP 连接，它承载了任意数量的双向数据流（Stream）。
 
@@ -1219,7 +1219,7 @@ HTTP/2.0 将报文分成 HEADERS 帧和 DATA 帧，它们都是二进制格式�
 - 消息（Message）是与逻辑请求或响应对应的完整的一系列帧；
 - 帧（Frame）是最小的通信单位，来自不同数据流的帧可以交错发送，然后再根据每个帧头的数据流标识符重新组装。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/h2-streams.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/9aac3ec8989e3c3a92b09185.webp" width="760px"/> </div><br>
 
 一个连接上的并发流数也有上限，由对方在 SETTINGS 帧（双方在连接开始时用来声明配置参数的帧）的 SETTINGS_MAX_CONCURRENT_STREAMS 中声明，规范建议不小于 100，例如 Nginx 默认为 128，www.example.com 声明的是 256（2026-10-30 实测，见[附录 A12](#a12-http2-的并发流上限)）。超过上限的请求要等前面的流结束，但仍然不需要新建连接。
 
@@ -1229,7 +1229,7 @@ HTTP/2.0 将报文分成 HEADERS 帧和 DATA 帧，它们都是二进制格式�
 
 HTTP/2.0 允许服务端在客户端请求一个资源时，把相关的资源一起发送给客户端，客户端就不需要再次发起请求了。例如客户端请求 page.html 页面，服务端就把 script.js 和 style.css 等与之相关的资源一起发给客户端。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/h2-push.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/41295ba68872062cbfcdd0b6.webp" width="720px"/> </div><br>
 
 需要注意的是，Chrome 106 起默认禁用了服务端推送，其它基于 Chromium 的浏览器也随之跟进，Firefox 132（2024 年 10 月）也默认禁用了这个功能。需要提前加载资源时，常用 103 Early Hints 或者 preload 提示浏览器，由浏览器决定是否请求。
 
@@ -1241,7 +1241,7 @@ HTTP/2.0 的首部压缩称为 HPACK，每个通信方向维护独立的编码�
 
 例如在同一个连接上先后请求 /index.html 和 /style.css，第二次请求的 User-Agent 等首部都已经在动态表中，编码后只有 21 字节，同样的内容用 HTTP/1.1 的文本格式是 148 字节：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/hpack.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/a287b689a98a31bc137144e1.webp" width="760px"/> </div><br>
 
 ### HTTP/3
 
@@ -1257,7 +1257,7 @@ HTTP/3 改为基于 UDP 的 QUIC 协议：
 
 主动连接迁移时，客户端从新地址继续发包，不能复用已在旧地址用过的连接 ID，而是换用服务器事先发给它的另一个连接 ID，避免旁观者关联新旧路径；服务器先用 PATH_CHALLENGE 和 PATH_RESPONSE 帧验证新地址，验证完成前发往这个地址的数据不超过从它收到的 3 倍。迁移只能由客户端在握手确认之后发起（RFC 9000 §8、§9）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/http3-quic.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/91b8b508ca75cf8741489d61.webp" width="760px"/> </div><br>
 
 UDP 本身不保证可靠，QUIC 在它之上自己实现了确认、重传和拥塞控制。之所以不直接改进 TCP，是因为 TCP 实现在操作系统内核中，中间设备还会检查 TCP 首部，新特性很难普及，见 [在 UDP 上实现可靠传输](计算机网络%20-%20传输层.md#在-udp-上实现可靠传输)。
 

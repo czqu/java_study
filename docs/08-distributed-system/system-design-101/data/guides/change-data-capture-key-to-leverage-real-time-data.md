@@ -11,7 +11,7 @@ tags:
   - "Data Synchronization"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0133-change-data-capture-key-to-leverage-real-time-data.png)
+![](../../../../_assets/2d1f2117686f231fe86f8ac8.webp)
 
 90% of the world’s data was created in the last two years and this growth will only get faster.
 

@@ -25,7 +25,7 @@ Function instance is the core element of the function execution framework, consi
 
 The following figure illustrates the internal workflow of a function instance.
 
-![Workflow of a function instance in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-instance.svg)
+![Workflow of a function instance in Pulsar](../../../_assets/bf23e15e8cec1032e09c2cb7.svg)
 
 A function can have multiple instances, and each instance executes one copy of a function. You can specify the number of instances in the configuration file.
 
@@ -42,7 +42,7 @@ Within function workers, each [function instance](#function-instance) can be exe
 
 The following figure illustrates the internal architecture and workflow of function workers.
 
-![Workflow of function workers in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-worker-workflow.svg)
+![Workflow of function workers in Pulsar](../../../_assets/e0afe9ce20ccb91ff7923d92.svg)
 
 Function workers form a cluster of worker nodes and the workflow is described as follows.
 1. User sends a request to the REST server to execute a function instance.
@@ -178,7 +178,7 @@ Currently, window functions are only available in Java, and do not support `MANU
 
 A window function is a function that performs computation across a data window, that is, a finite subset of the event stream. As illustrated below, the stream is split into "buckets" where functions can be applied.
 
-![A window of data within an event stream](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-data-window.svg)
+![A window of data within an event stream](../../../_assets/fd53a0b633de9bd604abfa20.svg)
 
 The definition of a data window for a function involves two policies:
 * Eviction policy: Controls the amount of data collected in a window.
@@ -206,11 +206,11 @@ A tumbling window assigns elements to a window of a specified time length or cou
 
 In a tumbling window with a count-based trigger policy, as illustrated in the following example, the trigger policy is set to 2. Each function is triggered and executed when two items are in the window, regardless of the time.
 
-![A tumbling window with a count-based trigger policy](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-count-based-tumbling-window.svg)
+![A tumbling window with a count-based trigger policy](../../../_assets/21f99c7a96c6072ca11a0b44.svg)
 
 In contrast, as illustrated in the following example, the window length of the tumbling window is 10 seconds, which means the function is triggered when the 10-second time interval has elapsed, regardless of how many events are in the window.
 
-![A tumbling window with a time-based trigger policy](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-time-based-tumbling-window.svg)
+![A tumbling window with a time-based trigger policy](../../../_assets/58a6e4314fbbff2f65c30fc5.svg)
 
 #### Sliding window
 
@@ -218,4 +218,4 @@ The sliding window method defines a fixed window length by setting the eviction 
 
 As illustrated in the following example, the window length is 2 seconds, which means that any data older than 2 seconds will be evicted and not used in the computation. The sliding interval is configured to be 1 second, which means that function is executed every second to process the data within the entire window length.
 
-![Sliding window with an overlap](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-sliding-window.svg)
+![Sliding window with an overlap](../../../_assets/0d661b056a0179def994fc31.svg)

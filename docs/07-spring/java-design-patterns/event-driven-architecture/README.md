@@ -40,7 +40,7 @@ Wikipedia says
 
 Architecture diagram
 
-![EDA Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/event-driven-architecture/etc/eda-architecture-diagram.png)
+![EDA Architecture Diagram](../../../_assets/25e423ce10868fad04f7379c.webp)
 
 ## Programmatic Example of Event-Driven Architecture in Java
 

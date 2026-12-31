@@ -21,7 +21,7 @@
 
 我们的 slogan 是： **只有熟练掌握基础的数据结构与算法，才能对复杂问题迎刃有余。**
 
-[![Star History Chart](https://api.star-history.com/svg?repos=azl397985856/leetcode&type=Date)](https://star-history.com/#azl397985856/leetcode&Date)
+[![Star History Chart](../../_assets/36f179b149b3dce42c50ece8.svg)](https://star-history.com/#azl397985856/leetcode&Date)
 
 ## 🔥🔥🔥 我的《算法通关之路》出版了 🔥🔥🔥
 

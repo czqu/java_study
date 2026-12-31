@@ -2,7 +2,7 @@
 
 ## Kubernetes 集群架构
 
-![ha](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/ha%20%283%29.png)
+![ha](../../../../_assets/a4d7e30f35f4304e05b239e8.webp)
 
 ### etcd 集群
 

@@ -62,7 +62,7 @@ DRA driver 通过 `ResourceSlice` 向集群发布其管理的设备清单与属�
 
 DRA 采用“声明式 + 多阶段协商”流程，整体工作流如下：
 
-![DRA 工作流](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/dynamic-resource-allocation/dra-workflow.svg)
+![DRA 工作流](../../../../_assets/5a6c3335839f80682fd08a84.svg)
 
 流程要点包括：
 

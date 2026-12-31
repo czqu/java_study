@@ -30,7 +30,7 @@ Gateway API Inference Extension 是 Kubernetes Gateway API 的一个扩展，专
 
 下图展示了 Gateway API Inference Extension 的整体架构：
 
-![Gateway API Inference Extension 系统架构总览](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/gateway-api-inference/inference-extension-architecture.svg)
+![Gateway API Inference Extension 系统架构总览](../../../../_assets/a6f28716fddd7f6fb9c926fc.svg)
 
 ### 组件说明
 
@@ -84,17 +84,17 @@ EPP 是核心智能组件，实现调度和路由逻辑。其主要子模块包�
 
 下图展示了资源之间的关系：
 
-![Inference Extension 的 Kubernetes 资源关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/gateway-api-inference/inference-resource-relations.svg)
+![Inference Extension 的 Kubernetes 资源关系](../../../../_assets/1596e3071a0830e5e3d66cbf.svg)
 
 ## 请求处理流程
 
 推理请求的处理流程分为两段：下图先展示网关、BBR 与 EPP 之间的 ext-proc 交互。
 
-![推理请求处理时序（一）：网关、BBR 与 EPP](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/gateway-api-inference/inference-request-sequence-gateway.svg)
+![推理请求处理时序（一）：网关、BBR 与 EPP](../../../../_assets/b1606721b579657999e736f2.svg)
 
 EPP 收到请求后，内部由 StreamingServer、Director、Scheduler 与 Datastore 协作完成饱和检测与调度：
 
-![推理请求处理时序（二）：EPP 内部的饱和检测与调度](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/gateway-api-inference/inference-request-sequence-epp.svg)
+![推理请求处理时序（二）：EPP 内部的饱和检测与调度](../../../../_assets/d34b16c5c120ea0c6f25d7b1.svg)
 
 **关键阶段说明：**
 
@@ -115,7 +115,7 @@ EPP 收到请求后，内部由 StreamingServer、Director、Scheduler 与 Datas
 
 下图展示了 EPP 应用的主要子系统及其关系：
 
-![EPP 内部组件结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/gateway-api-inference/epp-internal-components.svg)
+![EPP 内部组件结构](../../../../_assets/3bfcd011072b967a5334000c.svg)
 
 **主要职责：**
 
@@ -131,7 +131,7 @@ EPP 收到请求后，内部由 StreamingServer、Director、Scheduler 与 Datas
 
 EPP 采用三阶段调度算法，受 Kubernetes 调度器启发：
 
-![EPP 三阶段调度算法流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-discovery/gateway-api-inference/inference-scheduling-pipeline.svg)
+![EPP 三阶段调度算法流程](../../../../_assets/f11a69307ce16cfbdf5e3780.svg)
 
 **评分权重说明：**
 

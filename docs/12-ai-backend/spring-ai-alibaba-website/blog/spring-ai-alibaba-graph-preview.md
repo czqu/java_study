@@ -23,7 +23,7 @@ Spring AI Alibaba Graph 内核与示例完整源码请参见：[https://github.c
 ## 示例一：基于工作流编排的客户评价处理系统
 以下是系统架构图：
 
-![Spring AI Alibaba Graph Workflow](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/graph-preview/workflow-comment-review.png)
+![Spring AI Alibaba Graph Workflow](../../../_assets/7b8869d0a5130f3a2bf98649.webp)
 
 本示例实现了一个客户评价处理系统，系统首先接收用户评论，根据评论内容自动进行问题分类，总共有两级问题分类：
 
@@ -68,7 +68,7 @@ StateGraph stateGraph = new StateGraph("Consumer Service Workflow Demo", stateFa
 ## 示例二：基于 ReAct Agent 的天气预报查询系统
 以下是 React Agent 架构图：
 
-![Spring AI Alibaba Graph react](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/graph-preview/react.png)
+![Spring AI Alibaba Graph react](../../../_assets/5369f7196ccfcf8916822458.webp)
 
 在本示例中，我们仅为 Agent 绑定了一个天气查询服务，接收到用户的天气查询服务后，流程会在 AgentNode 和 ToolNode 之间循环执行，直到完成用户指令。示例中判断指令完成的条件（即 ReAct 结束条件）也很简单，模型 AssistantMessage 无 tool_call 指令则结束（采用默认行为）。
 
@@ -105,7 +105,7 @@ Spring AI Alibaba 曾发布了业界首个 OpenManus 的 Java 版本实现方案
 
 如今在 Spring AI Alibaba Graph 的帮助下，我们这次可以低于之前 80% 的代码量实现同样的 OpenManus 系统，以下是 OpenManus 实现的架构图：
 
-![Spring AI Alibaba Graph OpenManus](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/graph-preview/openmanus.png)
+![Spring AI Alibaba Graph OpenManus](../../../_assets/7ccd770093e112d606d2b454.webp)
 
 在 OpenManus 示例中，我们实现了一个 multi-agent 系统。其中，有三个核心 agent 互相协作完成用户任务：
 
@@ -115,7 +115,7 @@ Spring AI Alibaba 曾发布了业界首个 OpenManus 的 Java 版本实现方案
 
 请注意，上图中的 Planning Agent、Executor Agent 都分别是一个嵌套的 ReAct Agent 实现，这两个 Agent 可以理解为是一个嵌套的 Graph，并且与父 Graph 具有隔离的上下文状态。他们展开后的架构如下：
 
-![Spring AI Alibaba Graph React](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/graph-preview/react.png)
+![Spring AI Alibaba Graph React](../../../_assets/5369f7196ccfcf8916822458.webp)
 
 可下载本示例源码并运行，打开浏览器访问如下示例链接，查看运行效果：
 

@@ -74,7 +74,7 @@ Aurora MySQL 不能直接修改运行参数，必须通过 **DB Cluster Paramete
 3. 类型选择 **DB Cluster Parameter Group**，并选择与目标集群匹配的 Aurora MySQL 版本族。
 4. 编辑新建的集群参数组，搜索 `binlog_format`，将值设置为 `ROW`：
 
-    ![MySQL Binlog Format Setting](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/mysql-binlog-setting.png)
+    ![MySQL Binlog Format Setting](../../../../../../../../_assets/1f07ded28a288ede4a32c2d6.webp)
 
 5. 搜索 `binlog_row_image`，将值设置为 `FULL`。
 6. 点击 **Save Changes** 保存。

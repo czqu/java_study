@@ -110,7 +110,7 @@ fighter1.fight(fighter3); // This will raise a compilation error
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/crtp/etc/crtp.png "CRTP class diagram")
+![alt text](../../../../../_assets/bfcfbee32da938fc811bd673.webp "CRTP class diagram")
 
 ## 适用性
 

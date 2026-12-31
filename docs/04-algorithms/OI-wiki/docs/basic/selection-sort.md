@@ -4,7 +4,7 @@
 
 选择排序（Selection sort）是一种简单直观的排序算法．它的工作原理是每次找出第 $i$ 小的元素（也就是 $A_{i..n}$ 中最小的元素），然后将这个元素与数组第 $i$ 个位置上的元素交换．
 
-![selection sort animate example](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/selection-sort-animate.svg)
+![selection sort animate example](../../../../_assets/07a9e0427896d9d0154a1ae1.svg)
 
 ## 性质
 

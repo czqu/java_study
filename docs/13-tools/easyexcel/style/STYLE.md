@@ -14,14 +14,14 @@
 * 选择`style/eclipse/codestyle.xml`文件 确定
 * 默认在`Active profile`中选择新导入的`P3C-CodeStyle`，如未选择，请手动选择
 * 点击`Apply`完成配置
-![step](https://raw.githubusercontent.com/alibaba/easyexcel/aae9c61ab603c04331333782eedd2896d7bc5386/img/style/eclipse/step.jpg)
+![step](../../../_assets/b50f318e3a227904bbec8bc0.webp)
 #### idea
 * 依次点击进入插件界面：`File->Settings->Plugins`，搜索 eclipse code formatter，如已有插件则不需安装，如没有，点击Search in repositories自动搜索线上插件。
-![step1](https://raw.githubusercontent.com/alibaba/easyexcel/aae9c61ab603c04331333782eedd2896d7bc5386/img/style/idea/step1.png)
+![step1](../../../_assets/6c013100485e0ebf5a563ce2.png)
 * 导入`style/eclipse/codestyle.xml` 这里记住用的也是eclipse里面的 点击OK
-![step1](https://raw.githubusercontent.com/alibaba/easyexcel/aae9c61ab603c04331333782eedd2896d7bc5386/img/style/idea/step2.png)
+![step1](../../../_assets/847fc1e96be1648bc4eeef1f.png)
 * 依次点击进入插件界面：`File->Settings->Editor->Code Style->Java->Import Scheme->Intellij IDEA code style XML`，导入`style/idea/codestyle.xml` 这里用的是idea的配置文件
-![step1](https://raw.githubusercontent.com/alibaba/easyexcel/aae9c61ab603c04331333782eedd2896d7bc5386/img/style/idea/step3.png)
+![step1](../../../_assets/43a75629ac037cb4e1db6d38.png)
 * 完成
 
 ### 附

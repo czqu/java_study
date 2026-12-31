@@ -11,7 +11,7 @@ tags:
 
 *以 SkyWalking GraalVM Distro 为例，看 AI Coding 如何把一批探索性 PoC 打磨成一条可重复的迁移流水线。*
 
-![graph.jpg](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-03-13-how-ai-changed-the-economics-of-architecture/graph.jpg)
+![graph.jpg](../../../../../_assets/be772a57a2faa07ca145c893.jpg)
 
 这个项目给我最大的启发，不是 AI 能写多少代码，而是 AI Coding 改变了架构设计的试错成本。当一个想法可以很快做成 PoC、跑起来验证、不行就推翻重来时，架构师就更有机会逼近自己真正想要的设计，而不是过早停在“团队现在做得出来”的折中方案上。
 

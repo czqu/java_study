@@ -66,7 +66,7 @@ As Zuul run as per thread per connection block model, we add filters around rout
 - `SentinelZuulPostFilter`: When the response has no exception caught, the post filter will complete the entries.
 - `SentinelZuulErrorFilter`:  When an exception is caught, the filter will trace the exception and complete the entries.
 
-<img width="792" src="https://raw.githubusercontent.com/alibaba/Sentinel/a3f40ba8e900c8489bd520274739f17235a7721c/sentinel-adapter/sentinel-zuul-adapter/image/sentinel-zuul.png" alt="sentinel zuul">
+<img width="792" src="../../../../_assets/675c2d7bce24dcc715cdfe14.webp" alt="sentinel zuul">
 
 The order of filters can be changed via the constructor.
 

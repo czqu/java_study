@@ -19,7 +19,7 @@ tag:
 要了解更多关于游戏循环是如何运行的，以及何时调用更新方法，请参考“游戏循环模式”。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/update-method/etc/update-method.urm.png "Update Method pattern class diagram")
+![alt text](../../../../../_assets/283f732ba904dde96f6d280b.webp "Update Method pattern class diagram")
 
 ## 应用 
 如果说游戏循环模式是自切面包以来最好的东西，那么更新方法模式就是它的黄油。有很多玩家与动态实体互动的游戏都以某种形式使用这个模式。如果游戏里有宇航兵、龙、火星人、幽灵或运动员，那么它很可能使用了这种模式。

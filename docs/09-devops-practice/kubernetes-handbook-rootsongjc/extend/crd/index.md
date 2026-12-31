@@ -31,7 +31,7 @@ API Server 会自动生成该类型的 REST 接口，并提供以下支持：
 
 整个过程不需要编写或部署额外的 API Server。
 
-![CRD 工作原理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/crd/crd-api-extension.svg)
+![CRD 工作原理](../../../../_assets/d60c4622f8d169436588959b.svg)
 
 ## CRD 的定义结构
 
@@ -124,7 +124,7 @@ CRD 通常与 **控制器（Controller）** 搭配使用。
 
 CRD 负责定义“期望状态”，控制器负责**实现状态收敛**。
 
-![CRD 与控制器协作流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/crd/crd-controller-sequence.svg)
+![CRD 与控制器协作流程](../../../../_assets/c81e2a86141967eecec1c46b.svg)
 
 这种模式被称为 **Operator 模式**，是构建云原生自动化系统的标准做法。
 

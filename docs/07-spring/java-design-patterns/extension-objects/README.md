@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Extension Objects sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/extension-objects/etc/extension-objects-sequence-diagram.png)
+![Extension Objects sequence diagram](../../../_assets/e2b7ead51457705df866165d.webp)
 
 ## Programmatic Example of Extension Objects Pattern in Java
 

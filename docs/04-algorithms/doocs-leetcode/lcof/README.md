@@ -4,7 +4,7 @@ comments: true
 
 # 《剑指 Offer（第 2 版）》系列
 
-![](https://raw.githubusercontent.com/doocs/leetcode/48529ea4cfe7a273fba2bf43747157e0fff9522e/lcof/lcof.png)
+![](../../../_assets/1dd5c899d694d871a7f4af38.png)
 
 本书精选谷歌、微软等知名 IT 企业的典型面试题，系统地总结了如何在面试时写出高质量代码，如何优化代码效率，以及分析、解决难题的常用方法。
 
@@ -102,7 +102,7 @@ comments: true
 
 欢迎各位小伙伴们添加 @yanglbme 的个人微信（微信号：YLB0109），备注 「**leetcode**」。后续我们会创建算法、技术相关的交流群，大家一起交流学习，分享经验，共同进步。
 
-| <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-yanglbme.png" width="260px" align="left"/> |
+| <img src="../../../_assets/0b1da55feae6daef63a27463.webp" width="260px" align="left"/> |
 | ------------------------------------------------------------------------------------------------------------------------------ |
 
 ## 许可证

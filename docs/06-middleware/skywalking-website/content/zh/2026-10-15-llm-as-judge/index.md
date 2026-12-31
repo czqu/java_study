@@ -24,7 +24,7 @@ SkyWalking 已经基于 OpenTelemetry 提供 GenAI 可观测性，可以查看�
 
 ## 数据流转
 
-![LLM-as-Judge 数据流：采样到且消息完整的 GenAI Span 经异步队列交给 Judge 模型，解析后的结果存为评估记录，SCORE 结果还会上报指标](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-10-15-llm-as-judge/data-process.svg)
+![LLM-as-Judge 数据流：采样到且消息完整的 GenAI Span 经异步队列交给 Judge 模型，解析后的结果存为评估记录，SCORE 结果还会上报指标](../../../../../_assets/adf962ee4b8cc1fb685e7c99.svg)
 
 评估是异步的：符合条件的 GenAI Span 先进入队列，Trace 接收不用等待 Judge 返回。只有 `gen_ai.input.messages` 和 `gen_ai.output.messages` 都非空的 GenAI Span 才会参与评估，缺任何一个就直接跳过。
 
@@ -182,7 +182,7 @@ export SW_PLUGIN_SPRINGAI_COLLECT_OUTPUT_MESSAGES=true
 
 ### 4. 查看评估记录
 
-![Horizon UI 中 Virtual GenAI 的评估记录页面](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-10-15-llm-as-judge/evaluation-record-list.png)
+![Horizon UI 中 Virtual GenAI 的评估记录页面](../../../../../_assets/7604d2c02859c7626f690359.webp)
 
 在 Horizon UI 中打开 **Virtual GenAI > Evaluation records**，可以按任务、值类型、Trace ID 等条件筛选记录。每条记录还保留了服务、模型服务商、模型、操作、任务、评估值、等级、原因、Judge 模型和评估时间。
 
@@ -190,17 +190,17 @@ export SW_PLUGIN_SPRINGAI_COLLECT_OUTPUT_MESSAGES=true
 
 点击一条记录，查看评估详情：
 
-![评估记录详情，右上角是 trace 链接](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-10-15-llm-as-judge/record-detail.png)
+![评估记录详情，右上角是 trace 链接](../../../../../_assets/90de719eaacbe105c50c145a.webp)
 
 记录来自 SkyWalking 原生 Trace 时，有 `traces:read` 权限即可点击右上角的 **trace** 链接，打开原始 Trace（如下图）。在 Trace 中可以查看采集到的 Agent 交互、LLM 调用和外部工具调用。
 
-![本次评估对应的 GenAI Span 及其原始 Trace](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-10-15-llm-as-judge/jump-to-trace.png)
+![本次评估对应的 GenAI Span 及其原始 Trace](../../../../../_assets/76d2da366498b2829baa7902.webp)
 
 Horizon UI 的 `main` 分支目前还不支持从 OTLP 评估记录跳转到原生存储的原始 Trace。这项 UI 限制不影响评估记录的生成和查询。
 
 ### 6. 在 Dashboard 中查看质量指标
 
-![Virtual GenAI Models 页面中的 Evaluation Score 图表](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-10-15-llm-as-judge/model-dashboard.png)
+![Virtual GenAI Models 页面中的 Evaluation Score 图表](../../../../../_assets/ceea2d9d744593dc77406801.webp)
 
 Virtual GenAI 的 Models 页面展示了 `gen_ai_model_evaluation_score_ppm` 指标。在 Virtual GenAI 中，模型服务商对应服务，模型对应服务实例，所以这里看到的是按模型和任务划分的 `SCORE` 趋势。你也可以基于这个指标配置告警。
 

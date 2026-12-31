@@ -51,11 +51,11 @@ Windows 系统选择 exe 安装包；Mac 系统选择 dmp 安装包；Linux 系�
 
 a. 安装完成后，右击"我的电脑"，点击"属性"，选择"高级系统设置"；
 
-![img](https://www.runoob.com/wp-content/uploads/2013/12/win-java1.png)
+![img](../../../../../_assets/0f9732fd421869e7501bb8f9.webp)
 
 b. 选择"高级"选项卡，点击"环境变量"；
 
-![img](https://www.runoob.com/wp-content/uploads/2013/12/java-win2.png)
+![img](../../../../../_assets/d5e2b5d267ee6a063b9dc66c.webp)
 
 然后就会出现如下图所示的画面：
 
@@ -78,7 +78,7 @@ a. "开始"->"运行"，键入"cmd"；
 
 b. 键入命令: **java -version**、**java**、**javac** 几个命令，出现以下信息，说明环境变量配置成功；
 
-![img](https://www.runoob.com/wp-content/uploads/2013/12/java-win9.png)
+![img](../../../../../_assets/00b04f0153e2668979ff371a.png)
 
 ## Linux 系统安装方法
 

@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Resource Acquisition Is Initialization sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/resource-acquisition-is-initialization/etc/raii-sequence-diagram.png)
+![Resource Acquisition Is Initialization sequence diagram](../../../_assets/100576e86366ca264e653896.webp)
 
 ## Programmatic Example of RAII Pattern in Java
 

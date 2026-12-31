@@ -19,7 +19,7 @@ author: fudonglai, AngelKitty, labuladong
 1.  [什么是递归？](./divide-and-conquer.md)
 2.  如何给一堆数字排序？答：分成两半，先排左半边再排右半边，最后合并就行了，至于怎么排左边和右边，请重新阅读这句话．
 3.  你今年几岁？答：去年的岁数加一岁，1999 年我出生．
-4.  ![一个用于理解递归的例子](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/divide-and-conquer-1.png)
+4.  ![一个用于理解递归的例子](../../../../_assets/cbbd3fe984b62f61f5b09312.webp)
 
 递归在数学中非常常见．例如，集合论对自然数的正式定义是：1 是一个自然数，每个自然数都有一个后继，这一个后继也是自然数．
 
@@ -60,7 +60,7 @@ int func(传入数值) {
 --8<-- "docs/basic/code/divide-and-conquer/divide-and-conquer_2.cpp:core"
 ```
 
-[![二者的对比](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/divide-and-conquer-2.svg)](https://quick-bench.com/q/rZ7jWPmSdltparOO5ndLgmS9BVc)
+[![二者的对比](../../../../_assets/125c4863c1bc5bb48d2dcb17.svg)](https://quick-bench.com/q/rZ7jWPmSdltparOO5ndLgmS9BVc)
 
 ### 递归的优化
 

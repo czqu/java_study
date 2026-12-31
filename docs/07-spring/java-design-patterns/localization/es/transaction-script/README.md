@@ -89,7 +89,7 @@ si está reservada, calcula el importe del reembolso y actualiza la base de dato
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/transaction-script/etc/transaction-script.png "Transaction script model")
+![alt text](../../../../../_assets/88386d9ec1a949ab9e0ac934.webp "Transaction script model")
 
 ## Aplicabilidad
 

@@ -2,7 +2,7 @@
 
 1.  客户端和服务器端
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps306F.tmp.jpg) 
+![img](../../../../_assets/ba5af55c51dce30dbf59f766.webp) 
 
  
 
@@ -60,7 +60,7 @@ Header-Name:value
 
  
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3080.tmp.jpg) 
+![img](../../../../_assets/5a429820c11f21e52c2ddb30.webp) 
 
  
 
@@ -77,7 +77,7 @@ body
 
  
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3081.tmp.jpg) 
+![img](../../../../_assets/92964b2aed564d61714dbb93.webp) 
 
  
 
@@ -125,7 +125,7 @@ ISOC  在 SSL 的基础上发布了升级版本 TLS1.2（最新）
 
 ## HTTPS的工作原理
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3082.tmp.jpg) 
+![img](../../../../_assets/354a14b30f474e381f110a23.webp) 
 
  
 
@@ -133,19 +133,19 @@ ISOC  在 SSL 的基础上发布了升级版本 TLS1.2（最新）
 
  
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3083.tmp.jpg) 
+![img](../../../../_assets/81359c41f0237544554d1d5e.webp) 
 
  
 
 ### 第二步，密钥是公开的，所有的客户端都可以拿到
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3093.tmp.jpg) 
+![img](../../../../_assets/31e6793dda0cf35e0735c24e.webp) 
 
  
 
 ### 第三步 针对不同的客户端使用不同的密钥
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3094.tmp.jpg) 
+![img](../../../../_assets/bd7495359c1a6592f830078c.webp) 
 
  
 
@@ -157,7 +157,7 @@ ISOC  在 SSL 的基础上发布了升级版本 TLS1.2（最新）
 
 非对称：公钥和私钥的概念 
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3095.tmp.jpg) 
+![img](../../../../_assets/a6581f407e0f5d27b126ed2b.webp) 
 
  
 
@@ -173,7 +173,7 @@ ISOC  在 SSL 的基础上发布了升级版本 TLS1.2（最新）
 
 ### 第五步 公钥被调包的问题按照上面的方案，永远存在。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps3096.tmp.jpg) 
+![img](../../../../_assets/5ece379a2d4dc1d245301a15.webp) 
 
  
 
@@ -201,7 +201,7 @@ ISOC  在 SSL 的基础上发布了升级版本 TLS1.2（最新）
 
 连接过程
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/DistributedSystem/assets/wps30A7.tmp.jpg) 
+![img](../../../../_assets/dba2b8e6016b4cbf828bdad3.webp) 
 
  
 

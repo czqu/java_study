@@ -136,11 +136,11 @@ Apache Ranger 是一个用来在 Hadoop 平台上进行监控、启用服务以�
 
 安装完毕后，打开 Ranger WebUI，可在 Service Manager 界面看到 Apache Doris 插件：
 
-![ranger](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/ranger1.png)
+![ranger](../../../../../../_assets/70ed6cbba1cce77625c92888.webp)
 
 点击插件旁边的 `+` 号添加一个 Doris 服务：
 
-![ranger2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/ranger2.png)
+![ranger2](../../../../../../_assets/aef76fb7b5fb42e0e9ce82a7.webp)
 
 Config Properties 部分参数含义如下：
 
@@ -345,19 +345,19 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 - Catalog 同级下拉框可以找到 `global` 选项。
 - 输入框里只能输入 `*`。
 
-![global](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/global.png)
+![global](../../../../../../_assets/4a9d595714f5eee0282c35a8.webp)
 
 ### Catalog 权限
 
 相当于 Doris 内部授权语句的 `grant select_priv on hive.*.* to user1`：
 
-![catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/catalog.png)
+![catalog](../../../../../../_assets/e53b1f7e8f44ab70ab230f68.webp)
 
 ### Database 权限
 
 相当于 Doris 内部授权语句的 `grant select_priv on hive.tpch.* to user1`：
 
-![database](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/database.png)
+![database](../../../../../../_assets/92f687d0169e90cbb208afa0.webp)
 
 ### Table 权限
 
@@ -365,13 +365,13 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 
 相当于 Doris 内部授权语句的 `grant select_priv on hive.tpch.user to user1`：
 
-![table](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/table.png)
+![table](../../../../../../_assets/075b65fcbf63ebd0f029e770.webp)
 
 ### 列权限
 
 相当于 Doris 内部授权语句的 `grant select_priv(name,age) on hive.tpch.user to user1`：
 
-![column](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/column.png)
+![column](../../../../../../_assets/ad891dd9db1638ee49e12f79.webp)
 
 ### Resource 权限
 
@@ -379,7 +379,7 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 
 - Catalog 同级下拉框可以找到 `resource` 选项。
 
-![resource](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/resource.png)
+![resource](../../../../../../_assets/8a2dddea2d25da9bf1b61c51.webp)
 
 ### Workload Group 权限
 
@@ -387,7 +387,7 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 
 - Catalog 同级下拉框可以找到 `workload group` 选项。
 
-![group1](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/group1.png)
+![group1](../../../../../../_assets/d65f020449ff7f792bd4cbb3.webp)
 
 ### Compute Group 权限
 
@@ -397,7 +397,7 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 
 - Catalog 同级下拉框可以找到 `compute group` 选项。
 
-![compute group](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/compute-group.png)
+![compute group](../../../../../../_assets/538d3c21e383b4337cb06d76.webp)
 
 ### Storage Vault 权限
 
@@ -407,7 +407,7 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 
 - Catalog 同级下拉框可以找到 `storage vault` 选项。
 
-![storage vault](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/storage-vault.png)
+![storage vault](../../../../../../_assets/66d203cada8b5cc9b9595a3b.webp)
 
 ## 行权限示例
 
@@ -416,7 +416,7 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 1. 参考 [权限示例](#权限示例) 给 `user1` 分配 `internal.db1.user` 表的 `select` 权限。
 2. 在 Ranger 中添加一个 Row Level Filter policy：
 
-    ![Row Policy 示例](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/ranger-row-policy.jpeg)
+    ![Row Policy 示例](../../../../../../_assets/523e9c6fcf5b1f0c0e93efae.webp)
 
 3. 使用 `user1` 登录 Doris。执行 `select * from internal.db1.user`，只能看到满足 `id > 3` 且 `age = 2` 的数据。
 
@@ -427,7 +427,7 @@ Ranger 中可为 Doris 配置的权限范围如下表所示：
 1. 参考 [权限示例](#权限示例) 给 `user1` 分配 `internal.db1.user` 表的 `select` 权限。
 2. 在 Ranger 中添加一个 Masking policy：
 
-    ![Data Mask 示例](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/ranger-data-mask.png)
+    ![Data Mask 示例](../../../../../../_assets/09304204a689a0c09db64bfb.webp)
 
 3. 使用 `user1` 登录 Doris。执行 `select * from internal.db1.user`，看到的 `phone` 字段是按照指定规则脱敏后的数据。
 
@@ -469,7 +469,7 @@ Row Level Filter policy 仅用来限制用户访问表中数据的特定记录�
 
 如图所示，创建服务的时候，添加配置 `default.policy.users`。如需配置多个用户拥有全部权限，用 `,` 分隔。
 
-![default policy](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/ranger/default-policy.png)
+![default policy](../../../../../../_assets/558759eea210e57418507178.webp)
 
 ### Q: 使用 Ranger 鉴权后，Doris 内部授权还有用吗？
 

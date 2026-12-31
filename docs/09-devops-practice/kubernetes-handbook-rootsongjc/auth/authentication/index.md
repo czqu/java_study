@@ -188,7 +188,7 @@ spec:
 
 下图展示了 OIDC 认证流程：
 
-![Kubernetes OIDC 认证流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/auth/authentication/kubernetes-oidc-login.svg)
+![Kubernetes OIDC 认证流程](../../../../_assets/8543062f664dbb460c80f94c.svg)
 
 **认证流程**：
 

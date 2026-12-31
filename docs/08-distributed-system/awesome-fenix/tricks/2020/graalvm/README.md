@@ -13,7 +13,7 @@
 2018 年 4 月，Oracle Labs 新公开了一项黑科技：[Graal VM](https://www.graalvm.org/)，从它的口号“Run Programs Faster Anywhere”就能感觉到一颗蓬勃的野心，这句话显然是与 1995 年 Java 刚诞生时的“Write Once，Run Anywhere”在遥相呼应。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/graalvm/images/grallvm.png)
+![](../../../../../_assets/8b83b7f2118b2d5e748fd193.webp)
 Graal VM
 :::
 

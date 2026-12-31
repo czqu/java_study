@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Double Dispatch sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/double-dispatch/etc/double-dispatch-sequence-diagram.png)
+![Double Dispatch sequence diagram](../../../_assets/0fee3adc33a2903bcad70c48.webp)
 
 ## Programmatic Example of Double Dispatch Pattern in Java
 

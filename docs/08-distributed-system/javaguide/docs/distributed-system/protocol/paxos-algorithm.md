@@ -27,7 +27,7 @@ Paxos 算法是 Leslie Lamport（莱斯利·兰伯特）在 **1990** 年提出�
 
 《Paxos Made Simple》这篇论文就 14 页，相比于 《The Part-Time Parliament》的 33 页精简了不少。最关键的是这篇论文的摘要就一句话：
 
-![《Paxos Made Simple》](https://oss.javaguide.cn/github/javaguide/distributed-system/protocol/paxos-made-simple.png)
+![《Paxos Made Simple》](../../../../../_assets/64103a5914006cf0b65cffcf.png)
 
 > The Paxos algorithm, when presented in plain English, is very simple.
 
@@ -62,11 +62,11 @@ Basic Paxos 中存在 3 个重要的角色：
 2. **接受者（Acceptor）**：也可以叫做投票员（voter），负责对提案进行投票，同时需要记住自己的投票历史。
 3. **学习者（Learner）**：负责学习（learn）已被选定的值。在复制状态机（RSM）实现中，该值通常对应一条待执行的命令，由状态机按序 apply 后再由对外服务层返回结果。
 
-![Basic Paxos中的角色](https://oss.javaguide.cn/github/javaguide/distributed-system/protocol/up-890fa3212e8bf72886a595a34654918486c.png)
+![Basic Paxos中的角色](../../../../../_assets/296cc70c156ef6a7d3ef25b6.webp)
 
 **角色交互关系图**：
 
-![提议者向接受者发出 Prepare 和 Accept，确认多数接受者已接受同一提案后，通知学习者](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/paxos-algorithm/paxos-roles.svg)
+![提议者向接受者发出 Prepare 和 Accept，确认多数接受者已接受同一提案后，通知学习者](../../../../../_assets/57d10c4df64b0058ca3f228b.svg)
 
 为了减少实现该算法所需的节点数，一个节点可以身兼多个角色。并且，一个提案被选定需要被半数以上的 Acceptor 接受。这样的话，Basic Paxos 算法还具备容错性，在少于一半的节点出现故障时，集群仍能正常工作。
 
@@ -74,7 +74,7 @@ Basic Paxos 中存在 3 个重要的角色：
 
 Basic Paxos 通过两个阶段达成共识：**Prepare/Promise（准备/承诺）阶段**和 **Accept/Accepted（接受/已接受）阶段**。
 
-![A1 和 A2 都承诺并接受了编号 N 的提案，已超过半数，即使 A3 未响应也能选定 Set X=1](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/paxos-algorithm/paxos-majority.svg)
+![A1 和 A2 都承诺并接受了编号 N 的提案，已超过半数，即使 A3 未响应也能选定 Set X=1](../../../../../_assets/f20cf454153b69d79050bbf4.svg)
 
 #### Phase 1: Prepare/Promise（准备/承诺阶段）
 
@@ -134,7 +134,7 @@ Basic Paxos 存在**活锁（Livelock）**风险：
 
 **活锁时序图**：
 
-![P1 和 P2 交替提高提案编号，接受者不断承诺更大的编号，始终没有提案获得多数派确认](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/paxos-algorithm/dueling-proposers.svg)
+![P1 和 P2 交替提高提案编号，接受者不断承诺更大的编号，始终没有提案获得多数派确认](../../../../../_assets/d878756662ea663a0e7f745d.svg)
 
 **解决方案**：通过 Multi-Paxos 引入稳定的 Leader 机制。
 
@@ -182,7 +182,7 @@ Multi-Paxos 的核心优化思想是**复用 Leader**：通过 Basic Paxos 选�
 
 **性能优化对比图**：
 
-![Basic Paxos 需要准备和接受两轮往返，Multi-Paxos 在 Leader 稳定后可跳过准备阶段，节省一轮](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/paxos-algorithm/paxos-round-trips.svg)
+![Basic Paxos 需要准备和接受两轮往返，Multi-Paxos 在 Leader 稳定后可跳过准备阶段，节省一轮](../../../../../_assets/79285b7657fc7e653705d14d.svg)
 
 #### 3. 日志序号
 
@@ -220,7 +220,7 @@ Index 4: 提交 Value=C (正常业务日志)
 
 **空洞与已接受值恢复流程**：
 
-![新 Leader 从 A1 收到已接受值 X，沿用 X 重新提案，获得多数确认后交由状态机执行](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/paxos-algorithm/leader-value-recovery.svg)
+![新 Leader 从 A1 收到已接受值 X，沿用 X 重新提案，获得多数确认后交由状态机执行](../../../../../_assets/d2581dd2fb4b12201279aaf1.svg)
 
 ### Multi-Paxos 执行流程
 
@@ -238,7 +238,7 @@ Index 4: 提交 Value=C (正常业务日志)
 
 **新 Leader 恢复流程图**：
 
-![新 Leader 先取得多数派承诺，复用已有提案值，只在没有已接受值的空洞填入 NOP，状态机跳过 NOP](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/paxos-algorithm/leader-gap-recovery.svg)
+![新 Leader 先取得多数派承诺，复用已有提案值，只在没有已接受值的空洞填入 NOP，状态机跳过 NOP](../../../../../_assets/1325971c66990e4000b366eb.svg)
 
 ⚠️ **注意**：Multi-Paxos 只是一种思想，这种思想的核心就是通过多个 Basic Paxos 实例就一系列值达成共识。也就是说，Basic Paxos 是 Multi-Paxos 思想的核心，Multi-Paxos 就是多执行几次 Basic Paxos。
 

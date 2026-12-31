@@ -33,7 +33,7 @@ weight: 5
 
 下图展示了配置覆盖关系的优先级，从上到下优先级依次降低：
 
-![覆盖关系](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/configuration.jpg)
+![覆盖关系](../../../../../../../_assets/a904669c75202a090c1b2025.webp)
 
 点此查看[外部化配置详情](../config-center)
 

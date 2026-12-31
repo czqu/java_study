@@ -25,7 +25,7 @@ license: |
 
 Asynchronous progress tracking allows streaming queries to checkpoint progress asynchronously and in parallel to the actual data processing within a micro-batch, reducing latency associated with maintaining the offset log and commit log.
 
-![Async Progress Tracking](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/async-progress.png)
+![Async Progress Tracking](../../../_assets/578777e950467fa7636d0ecc.webp)
 
 ## How does it work?
 

@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Data Transfer Object sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/data-transfer-object/etc/dto-sequence-diagram.png)
+![Data Transfer Object sequence diagram](../../../_assets/31112d2ba361979937233dfb.webp)
 
 ## Programmatic Example of DTO Pattern in Java
 

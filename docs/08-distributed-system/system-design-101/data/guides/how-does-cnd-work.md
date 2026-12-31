@@ -11,7 +11,7 @@ tags:
   - "Networking"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0230-how-cdn-works.png)
+![](../../../../_assets/d85c0d7632e775789e338be1.webp)
 
 A content delivery network (CDN) refers to geographically distributed servers (also called edge servers) that provide fast delivery of static and dynamic content. Let’s take a look at how it works.
 

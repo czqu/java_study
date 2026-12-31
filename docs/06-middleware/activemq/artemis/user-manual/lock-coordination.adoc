@@ -98,7 +98,7 @@ This ensures only one broker actively processes client requests, replicates data
 
 WARNING: When mixing bridges or federations with mirrors in the same configuration, message duplication is possible during failover transitions. When a message arrives at a mirror target and that node's broker connections are active, the message may be forwarded even though it was already processed by the original source. Lock coordination significantly reduces this risk but cannot completely eliminate it during the brief window when locks are being transferred between brokers.
 
-image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/lock-coordination-example.png[HA with mirroring]
+image:../../../../_assets/b858997d59b425e8a5d386f8.webp[HA with mirroring]
 
 You can find a https://github.com/apache/artemis-examples/tree/main/examples/features/broker-connection/ha-with-mirroring[working example] on how to run HA with Mirroring.
 

@@ -92,7 +92,7 @@ call. Consequently, the number of total queries performed per second
 initially increases almost linearly with longer pipelines, and eventually
 reaches 10 times the baseline obtained without pipelining, as shown in this figure.
 
-![Pipeline size and IOPs](https://raw.githubusercontent.com/redis/redis-doc/1044224477fceacc5af56a636b0a7495d19e533c/docs/manual/pipelining/pipeline_iops.png)
+![Pipeline size and IOPs](../../../../../_assets/d4e39c5a1b690025a396fddc.png)
 
 ## A real world code example
 

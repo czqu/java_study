@@ -19,7 +19,7 @@ ClickHouse 完全支持标准 SQL JOIN，可实现高效的数据分析。
 
 <div className="ch-image-lg">
   <Frame>
-    ![IMDB Schema](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/imdb_schema.webp)
+    ![IMDB Schema](../../../../../_assets/b225f729e7e2b1f0d5aa7dca.webp)
   </Frame>
 </div>
 
@@ -55,7 +55,7 @@ ClickHouse 支持以下 JOIN 类型：
 
 <div className="ch-image-lg">
   <Frame>
-    ![内连接](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/inner_join.webp)
+    ![内连接](../../../../../_assets/e1510eedb94aecac6c8794c8.webp)
   </Frame>
 </div>
 
@@ -105,7 +105,7 @@ LIMIT 10;
 
 <div className="ch-image-lg">
   <Frame>
-    ![Outer Join](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/outer_join.webp)
+    ![Outer Join](../../../../../_assets/705c7269368e2e2c2bf89e83.webp)
   </Frame>
 </div>
 
@@ -152,7 +152,7 @@ LIMIT 10;
 
 <div className="ch-image-lg">
   <Frame>
-    ![交叉连接](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/cross_join.webp)
+    ![交叉连接](../../../../../_assets/2ee32f9f23b99e0d50ecff45.webp)
   </Frame>
 </div>
 
@@ -254,7 +254,7 @@ ALL
 
 <div className="ch-image-lg">
   <Frame>
-    ![半连接](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/semi_join.webp)
+    ![半连接](../../../../../_assets/dd7ca8d39db7b1c9888900da.webp)
   </Frame>
 </div>
 
@@ -295,7 +295,7 @@ LIMIT 10;
 
 <div className="ch-image-lg">
   <Frame>
-    ![ANTI JOIN](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/anti_join.webp)
+    ![ANTI JOIN](../../../../../_assets/ca0131574ccb364986fe1608.webp)
   </Frame>
 </div>
 
@@ -337,7 +337,7 @@ LIMIT 10;
 
 <div className="ch-image-lg">
   <Frame>
-    ![Any Join](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/any_join.webp)
+    ![Any Join](../../../../../_assets/414f4c8168891ae013f57755.webp)
   </Frame>
 </div>
 
@@ -414,7 +414,7 @@ INNER ANY JOIN right_table AS r ON l.c = r.c;
 
 <div className="ch-image-lg">
   <Frame>
-    ![Asof Join](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/asof_join.webp)
+    ![Asof Join](../../../../../_assets/156ec67912a55a0add532809.webp)
   </Frame>
 </div>
 
@@ -425,7 +425,7 @@ INNER ANY JOIN right_table AS r ON l.c = r.c;
 
 <div className="ch-image-lg">
   <Frame>
-    ![Asof Example](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/starter_guides/joins/asof_example.webp)
+    ![Asof Example](../../../../../_assets/ef0e9a2c9f68581dedb82b73.webp)
   </Frame>
 </div>
 

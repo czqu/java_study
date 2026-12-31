@@ -29,7 +29,7 @@ When will perform best when there is some degree of locality.
 e.g. as many messages as possible are consumed from the same broker as they were published to, where federation only needs to move messages around in order to perform load balancing.
 
 .Federated Queue Symmetric
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federated-queue-symmetric.gif[]
+image::../../../../_assets/d88dfa2ce43432478ee4819a.webp[]
 
 * Supporting multi region or venue
 +
@@ -37,7 +37,7 @@ In a multi region setup you may have producers in one region or venue and the co
 typically you want producers and consumer to keep their connections local to the region, in such as case you can deploy brokers in each region where producers and consumer are, and use federation to move messages over the WAN between regions.
 
 .Federated Queue
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federated-queue.gif[]
+image::../../../../_assets/b20e548e4533acc66405dbb1.gif[]
 
 * Communication between the secure enterprise lan and the DMZ.
 +

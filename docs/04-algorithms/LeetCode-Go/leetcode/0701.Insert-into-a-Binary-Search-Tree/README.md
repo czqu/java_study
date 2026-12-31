@@ -9,7 +9,7 @@ You are given the `root` node of a binary search tree (BST) and a `value` to
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/10/05/insertbst.jpg](https://assets.leetcode.com/uploads/2020/10/05/insertbst.jpg)
+![https://assets.leetcode.com/uploads/2020/10/05/insertbst.jpg](../../../../_assets/6e37e2c9394ca38e01746f7a.webp)
 
 ```
 Input: root = [4,2,7,1,3], val = 5
@@ -18,7 +18,7 @@ Explanation: Another accepted tree is:
 
 ```
 
-![https://assets.leetcode.com/uploads/2020/10/05/bst.jpg](https://assets.leetcode.com/uploads/2020/10/05/bst.jpg)
+![https://assets.leetcode.com/uploads/2020/10/05/bst.jpg](../../../../_assets/56f2d88f377a0c9793dd9a55.jpg)
 
 **Example 2:**
 

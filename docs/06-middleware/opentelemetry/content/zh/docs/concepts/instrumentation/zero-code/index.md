@@ -10,7 +10,7 @@ default_lang_commit: deb98d0648c4833d9e9d77d42e91e2872658b50c
 OpenTelemetry 允许你快速为某个服务增加一定程度的可观测性，而无需使用 OpenTelemetry API 和
 SDK 进行[基于代码的插桩](/docs/concepts/instrumentation/code-based)。
 
-![零代码](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/instrumentation/zero-code/zero-code.svg)
+![零代码](../../../../../../../../_assets/6900210d4211f7acec38d05d.svg)
 
 零代码插桩通常以代理或类似代理的安装方式，将 OpenTelemetry API 和 SDK 的能力添加到你的应用中。
 所涉及的具体机制可能因语言而异，包括字节码操作、猴子补丁或 eBPF，用于将对

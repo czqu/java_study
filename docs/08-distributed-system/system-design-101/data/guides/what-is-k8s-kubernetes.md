@@ -11,7 +11,7 @@ tags:
   - "Containers"
 ---
 
-[![k8s](https://assets.bytebytego.com/diagrams/0245-k8s.png)](https://assets.bytebytego.com/diagrams/0245-k8s.png)
+[![k8s](../../../../_assets/fb781b5aff2824ba8403e538.webp)](https://assets.bytebytego.com/diagrams/0245-k8s.png)
 
 k8s is a container orchestration system. It is used for container deployment and management. Its design is greatly impacted by Google’s internal system Borg.
 

@@ -11,7 +11,7 @@ slug: /getting-started/key-authentication
 
 API 网关主要作用是连接 API 消费者和提供者。出于安全考虑，在访问内部资源之前，应先对消费者进行身份验证和授权。
 
-![身份验证](https://static.apiseven.com/uploads/2023/02/08/8mRaK3v1_consumer.png)
+![身份验证](../../../../../../_assets/f74db8e55d6f07c37f59d1ca.png)
 
 APISIX 拥有灵活的插件扩展系统，目前有很多可用于用户身份验证和授权的插件。例如：
 

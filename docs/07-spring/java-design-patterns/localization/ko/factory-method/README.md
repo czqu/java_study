@@ -86,7 +86,7 @@ public static void main(String[] args) {
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/factory-method/etc/factory-method.urm.png "Factory Method Class Diagram")
+![alt text](../../../../../_assets/50c19de5ec2e82ef63ea59b1.webp "Factory Method Class Diagram")
 
 ## 적용 가능성
 

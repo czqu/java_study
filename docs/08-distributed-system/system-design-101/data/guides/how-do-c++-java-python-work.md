@@ -11,7 +11,7 @@ tags:
   - "compilers"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0003-how-python-works.png)
+![](../../../../_assets/56f613de6c124fed4a4ad59d.webp)
 
 The diagram shows how the compilation and execution work.
 

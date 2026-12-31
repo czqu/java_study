@@ -30,7 +30,7 @@ docker run -d -p 9411:9411 --name zipkin openzipkin/zipkin
 
 紧接着，你可以通过如下链接确认 Zipkin 正常工作 `[http://localhost:9411](http://localhost:9411)`
 
-![zipkin_home](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/zipkin_home.png)
+![zipkin_home](../../../../../../../../../../_assets/84bed2eb8b7e10de563785c8.webp)
 
 ### 安装 & 启动 Nacos
 
@@ -48,7 +48,7 @@ docker run -d -p 9411:9411 --name zipkin openzipkin/zipkin
 
 在浏览器中打开 `http://localhost:9411/zipkin/` 查看效果。
 
-![zipkin.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/zipkin.png)
+![zipkin.png](../../../../../../../../../../_assets/f4cb94fede9f8f9fb0f0ebde.webp)
 
 ## 如何在SpringBoot项目中使用 Dubbo Tracing
 

@@ -7,7 +7,7 @@ tags:
   - Agents
 ---
 
-![icon](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-monitoring-activemq-through-skywalking/activemq_logo.png)
+![icon](../../../../../_assets/fe5677e2674b8116f82f8cb3.png)
 
 ## 引言
 
@@ -180,7 +180,7 @@ rules:
 
 ### Cluster 指标
 
-![activemq_cluster_panel](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-monitoring-activemq-through-skywalking/activemq_cluster_panel.png)
+![activemq_cluster_panel](../../../../../_assets/5586e940f61b6f14efc81392.webp)
 
 - System Load：[0, 100]的值来反馈系统负载。
 - Thread Count：JVM 当前使用的线程数。
@@ -191,7 +191,7 @@ rules:
 
 ### Broker 指标
 
-![activemq_broker_panel](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-monitoring-activemq-through-skywalking/activemq_broker_panel.png)
+![activemq_broker_panel](../../../../../_assets/92ddeeda7f9be7d30ae8aca2.webp)
 
 - Uptime：节点存活时长。
 - State：是否为从节点，1=从节点，0=主节点。
@@ -208,7 +208,7 @@ rules:
 
 ### Destination 指标
 
-![activemq_destination_panel](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-monitoring-activemq-through-skywalking/activemq_destination_panel.png)
+![activemq_destination_panel](../../../../../_assets/3333ec4e0cf1719f89d11578.webp)
 
 - Producer/Consumer Count：生产者/消费者数量。
 - Queue Size：队列的未消费数量。

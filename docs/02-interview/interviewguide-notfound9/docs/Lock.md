@@ -72,15 +72,15 @@ public class SyncTest {
 
 这是网上看到的一个流程图：
 
-![sychronize](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/sychronize.png)
+![sychronize](../../../_assets/5c60079045be9e3686a6f44b.webp)
 
 就是Java对象的内存布局其实由对象头+实例数据+对齐填充三部分组成，而对象头主要包含Mark Word+指向对象所属的类的指针组成。Mark Word主要用于存储对象自身的运行时数据，哈希码，GC分代年龄，锁标志等。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640%E7%9A%84%E5%89%AF%E6%9C%AC)
+![img](../../../_assets/28a2d9bd7ba5e2e4b0f9ef3e.webp)
 
 下面就是Mark Word的数据映射表
 
-![image](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/68747470733a2f2f757365722d676f6c642d63646e2e786974752e696f2f323031382f31312f32382f313637353964643162306239363236383f773d37323026683d32353026663d6a70656726733d3337323831.jpeg)
+![image](../../../_assets/e88756aca7d7795f2e101aa1.webp)
 
 #### 偏向锁
 
@@ -107,7 +107,7 @@ public class SyncTest {
 
 #### 偏向锁的解锁过程
 
-因此偏向锁的解锁很简单，其仅仅将线程的栈中的最近一条 `lockrecord`的 `obj`字段设置为null。需要注意的是，偏向锁的解锁步骤中**并不会修改锁对象Mark Word中的thread id，简单的说就是锁对象处于偏向锁时，Mark Word中的thread id 可能是正在执行同步块的线程的id，也可能是上次执行完已经释放偏向锁的thread id**，主要是为了上次持有偏向锁的这个线程在下次执行同步块时，判断Mark Word中的thread id相同就可以直接执行，而不用通过CAS操作去将自己的thread id设置到锁对象Mark Word中。**这是偏向锁执行的大概流程：**![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20201128120828308)
+因此偏向锁的解锁很简单，其仅仅将线程的栈中的最近一条 `lockrecord`的 `obj`字段设置为null。需要注意的是，偏向锁的解锁步骤中**并不会修改锁对象Mark Word中的thread id，简单的说就是锁对象处于偏向锁时，Mark Word中的thread id 可能是正在执行同步块的线程的id，也可能是上次执行完已经释放偏向锁的thread id**，主要是为了上次持有偏向锁的这个线程在下次执行同步块时，判断Mark Word中的thread id相同就可以直接执行，而不用通过CAS操作去将自己的thread id设置到锁对象Mark Word中。**这是偏向锁执行的大概流程：**![img](../../../_assets/d7526a47c9b9cf0f9034d67a.webp)
 
 #### 轻量级锁
 
@@ -131,7 +131,7 @@ JDK采用了适应性自旋，简单来说就是线程如果自旋成功了，�
 
 在释放锁时，当前线程会使用CAS操作将Displaced Mark Word的内容复制回锁的Mark Word里面。如果没有发生竞争，那么这个复制的操作会成功。如果有其他线程因为自旋多次导致轻量级锁升级成了重量级锁，那么CAS操作会失败，此时会释放锁并唤醒被阻塞的线程。**轻量级锁的加锁解锁流程图：**
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20201128120828359)
+![img](../../../_assets/7e89962ea93b044abb747fb4.webp)
 
 #### 重量级锁
 
@@ -151,7 +151,7 @@ JDK采用了适应性自旋，简单来说就是线程如果自旋成功了，�
 
 ##### 重量级锁执行流程：
 
-流程图如下：![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-6536508.png)
+流程图如下：![img](../../../_assets/1dad464f8b28c73835820439.webp)
 
 **步骤1**是线程在进入Contention List时阻塞等待之前，程会先尝试自旋使用CAS操作获取锁，如果获取不到就进入Contention List队列的尾部(所以不是公平锁)。
 
@@ -191,7 +191,7 @@ JDK采用了适应性自旋，简单来说就是线程如果自旋成功了，�
 
 重量级锁：使用到了底层操作系统的互斥量来加锁解锁，但是会涉及到用户态和内核态的切换和线程阻塞和唤醒造成的线程上下文切换，但是不会自旋空耗CPU。
 
-![image-20200516203659737](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200516203659737.png)
+![image-20200516203659737](../../../_assets/4adc358667b7a7628637f194.webp)
 
 参考文章：
 
@@ -264,7 +264,7 @@ ReentrantLock非公平锁的加锁流程：
 
 3.抢锁没成功，也不是持有锁的线程，那么就会添加到等待队列然后调用Lock.Support.park()方法进行阻塞等待，然后被唤醒。
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-3893313.png)
+![图片](../../../_assets/86bf64696afec25536a27d04.webp)
 
 公平锁加锁过程：
 
@@ -276,7 +276,7 @@ ReentrantLock非公平锁的加锁流程：
 
 非公平锁解锁流程
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20210221154207974.png)
+![图片](../../../_assets/3682550eecdeafe7518383fb.webp)
 
 https://blog.csdn.net/qq_14996421/article/details/102967314
 

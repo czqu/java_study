@@ -6,7 +6,7 @@ This chapter explains how containers communicate with one another, with the host
 
 On Linux, Docker creates the default `docker0` bridge at startup. Containers join it unless you specify a network.
 
-![Containers A and B connect to the docker0 bridge on the host through veth pairs. Internet traffic is forwarded by the host and leaves through the physical interface eth0](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/09_network/_images/bridge-overview.svg)
+![Containers A and B connect to the docker0 bridge on the host through veth pairs. Internet traffic is forwarded by the host and leaves through the physical interface eth0](../../../../_assets/3b80a247d802d468275c5eba.svg)
 
 ## Chapter Contents
 

@@ -64,7 +64,7 @@
 
 **子列列式提取（Subcolumnization）。** 写入 `VARIANT` 列时，Doris 会自动发现 JSON Path，并对热点路径执行子列列式提取，使其以独立子列的形式参与分析。
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-default-storage.png" alt="默认 VARIANT：自动子列提取" width="720" />
+<img src="../../../../../../../_assets/7ed012f89e1f963f6de35341.webp" alt="默认 VARIANT：自动子列提取" width="720" />
 
 **Schema Template。** 一种在 `VARIANT` 列上的声明，用来把部分路径固定为稳定类型。它适合少量关键业务字段，让这些路径的类型、索引和行为更可控；不应试图穷举所有可能路径。
 
@@ -72,23 +72,23 @@
 
 **Sparse columns（稀疏列）。** 当宽 JSON 有明显的冷热分布时，Sparse 让热点路径继续保留子列列式提取（Subcolumnization）的结果，而冷门（长尾）路径进入共享的稀疏存储。稀疏存储支持分片，将对多个物理列进行分散存储以提升读并行度。
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-sparse-storage.png" alt="Sparse Columns：冷热路径分离" width="720" />
+<img src="../../../../../../../_assets/892d18d533cdea7ea135d054.webp" alt="Sparse Columns：冷热路径分离" width="720" />
 
 如上图所示，热点路径（如 `user_id`、`page`）继续以独立列式子列的形式保持高性能分析能力，而数千个长尾路径则汇入共享稀疏存储。阈值通过 `variant_max_subcolumns_count` 控制。
 
 **Sparse sharding（稀疏分片）。** 当长尾路径数量非常大时，单个稀疏列可能成为读取瓶颈。稀疏分片通过哈希将长尾路径分散到多个物理列（`variant_doc_hash_shard_count`），从而可以并行扫描。
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-sparse-sharding.png" alt="Sparse Sharding：长尾路径并行读取" width="720" />
+<img src="../../../../../../../_assets/d6ede7210e7bb283051ef7ee.webp" alt="Sparse Sharding：长尾路径并行读取" width="720" />
 
 **DOC mode。** 额外存储一份 map 格式的原始 JSON（即 **doc map**），整条文档查询直接读取它，代价是额外存储。子列列式提取（Subcolumnization）与默认模式一样由 `variant_max_subcolumns_count` 和 `variant_doc_materialization_min_rows` 控制：数据文件达到行数阈值后，最多提取 `variant_max_subcolumns_count` 个路径。调大行数阈值时，小批量写入只写 doc map，导入更快，Subcolumnization 推迟到后续 Compaction。
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-doc-mode.png" alt="DOC Mode：延迟提取 + 快速文档返回" width="700" />
+<img src="../../../../../../../_assets/b3a80ef0b60b1d6eae07b2ba.webp" alt="DOC Mode：延迟提取 + 快速文档返回" width="700" />
 
 如上图所示，写入时 JSON 被原样保存到 Doc Store 以实现快速导入。设置了行数阈值时，子列在后续 Compaction 过程中提取。读取时，按路径查询（如 `SELECT v['user_id']`）从物化子列中以列式速度读取；而整条文档查询（`SELECT v`）则直接从 Doc Store 中读取，无需从大量子列重组文档。
 
 DOC mode 的读取路径取决于被查询的路径是否已经物化：
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-doc-mode-readpaths.png" alt="DOC Mode：读取路径详情" width="720" />
+<img src="../../../../../../../_assets/5bd8cab92182a8d54db76935.webp" alt="DOC Mode：读取路径详情" width="720" />
 
 - **DOC Materialized**：被查询的路径已经提取为 subcolumn（Compaction 后或 `variant_doc_materialization_min_rows` 条件满足后）。以列式速度读取，与默认 VARIANT 一样快。
 - **DOC Map**：被查询的路径尚未物化。查询回退到扫描整个 doc map 来查找值 —— 在宽 JSON 上显著变慢。
@@ -98,7 +98,7 @@ DOC mode 的读取路径取决于被查询的路径是否已经物化：
 
 ## 推荐决策路径
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-decision-flowchart.png" alt="VARIANT 模式决策路径" width="520" />
+<img src="../../../../../../../_assets/88da39d5cfb39dbe0ec094f8.webp" alt="VARIANT 模式决策路径" width="520" />
 
 ## 存储模式
 
@@ -251,7 +251,7 @@ PROPERTIES (
 
 下图对比了 10K 路径宽列数据集上的单路径提取耗时（200K 行，提取 key5000，16 CPU，3 次取中位数）。
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-bench-query-time.svg" alt="宽列单路径提取：查询耗时" width="720" />
+<img src="../../../../../../../_assets/9d2d179fb0a35b14e567ee47.svg" alt="宽列单路径提取：查询耗时" width="720" />
 
 | 模式 | 查询耗时 | 峰值内存 |
 |---|---:|---:|

@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://javaup.chat">
-    <img src="https://multimedia-javaup.cn/java-up/logo.png" width="200px" alt="JavaUp技术&实战">
+    <img src="../../_assets/d089774bcbf83731659abda7.webp" width="200px" alt="JavaUp技术&实战">
   </a>
 </p>
 
@@ -20,7 +20,7 @@
   <a href="https://v.douyin.com/GqOL-QOUVaE/">抖音</a>
 </p>
 
-![](https://multimedia-javaup.cn/super-baguwen/homePage.png)
+![](../../_assets/0e8cad3329477d801ee51e9b.webp)
 
 # ⭐ 请给个Star
 

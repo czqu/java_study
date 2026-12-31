@@ -365,7 +365,7 @@ Class.forName("com.mysql.jdbc.Driver")
 
   - Mysql：在 mysql 的 Java 驱动包 `mysql-connector-java-XXX.jar` 中，可以找到 `META-INF/services` 目录，该目录下会有一个名字为`java.sql.Driver` 的文件，文件内容是 `com.mysql.cj.jdbc.Driver`。 `com.mysql.cj.jdbc.Driver` 正是 Mysql 版的 `java.sql.Driver` 实现。如下图所示：
 
-  ![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/05/ab4cfe39d63544d5ae4d8e2862538b26.png)
+  ![](../../../../../../_assets/236c152b0d2416ce96223e0a.webp)
 
   - PostgreSQL 实现：在 PostgreSQL 的 Java 驱动包 `postgresql-42.0.0.jar` 中，也可以找到同样的配置文件，文件内容是 `org.postgresql.Driver`，`org.postgresql.Driver` 正是 PostgreSQL 版的 `java.sql.Driver` 实现。
 
@@ -800,19 +800,19 @@ Spring Boot 有各种 starter 包，可以根据实际项目需要，按需取�
 
 从 spring-boot-autoconfigure 包的结构来看，它有一个 `META-INF/spring.factories` ，显然利用了 Spring Boot SPI，来自动装配其中的配置类。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/05/57d08375e26e46e9bc3dddefb3bc782d.png)
+![](../../../../../../_assets/154f9367e3027aa418843041.webp)
 
 下图是 spring-boot-autoconfigure 的 `META-INF/spring.factories` 文件的部分内容，可以看到其中注册了一长串会被自动加载的 `AutoConfiguration` 类。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/05/e412d15d23fd4cd78115c9460cdb2056.png)
+![](../../../../../../_assets/8521d32c62972c440f3b6e84.webp)
 
 以 `RedisAutoConfiguration` 为例，这个配置类中，会根据 `@ConditionalXXX` 中的条件去决定是否实例化对应的 Bean，实例化 Bean 所依赖的重要参数则通过 `RedisProperties` 传入。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/05/e880f2fc06d14b2f908ec78c8cd3c636.png)
+![](../../../../../../_assets/60243cd677d43c51f5b4ccb6.webp)
 
 `RedisProperties` 中维护了 Redis 连接所需要的关键属性，只要在 yml 或 properties 配置文件中，指定 spring.redis 开头的属性，都会被自动装载到 `RedisProperties` 实例中。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/05/601c9954ae574f9fad486ef860d58666.png)
+![](../../../../../../_assets/2534d2144a92caaee255cd6d.webp)
 
 通过以上分析，已经一步步解读出 Spring Boot 自动装载的原理。
 

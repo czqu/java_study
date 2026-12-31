@@ -15,7 +15,7 @@ xref:tools/tool-search.adoc[Tool Search] is the reference for all options.
 
 `ToolSearchToolCallingAdvisor` extends the xref:tools/tool-calling-advisor.adoc[`ToolCallingAdvisor`], so it runs the tool calling loop too:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/tools/spring-ai-tool-search-tool-calling-flow.png[Tool search flow,600]
+image::../../../../../../../../../../_assets/b55ad7bddcc577dd2fa68eab.webp[Tool search flow,600]
 
 . *Indexing.* The tools of the request are indexed in a `ToolIndex`, once per session.
 They are indexed again only when the set of tools changes.

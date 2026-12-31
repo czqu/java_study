@@ -56,7 +56,7 @@ represents the file system tree as in Figure 1. Notice that the tree is
 usually shown upended, that is, with the root at the top and the various
 branches descending below.
 
-![](https://raw.githubusercontent.com/billie66/TLCL/f4d81b3ce24b14b80ca5c689a8be58338d728bda/book/images/3.png) \\
+![](../../../_assets/03ed2402ff3191516806efd5.png) \\
 图1: 由图形化文件管理器显示的文件系统树
 {: .figure}
 

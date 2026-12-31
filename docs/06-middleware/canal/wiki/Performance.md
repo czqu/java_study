@@ -14,7 +14,7 @@
 1. 整个canal流程处理binlog，分为这么5步操作(4+1)，整个优化和评测对这5步分别进行.  
 
 
-![image.png | left | 747x237](https://cdn.yuque.com/lark/0/2018/png/5565/1532057042091-3ad852d4-6346-4c7d-b94b-327baba85010.png "")
+![image.png | left | 747x237](../../../_assets/c93e8081a2270a4444d9f12e.webp "")
 
 2. 构造了两个测试场景，批量Insert/Update/Delete 和 普通业务DB(单条操作为主)
 
@@ -28,7 +28,7 @@
     * 并发解析模型 (引入ringbuffer，拆分了几个阶段：网络接收、Event基本解析、DML解析和protobuf构造、加入memory store，针对瓶颈点protobuf构造采用了多线程的模式提升吞吐)
         
 
-![image.png | left | 392x245](https://cdn.yuque.com/lark/0/2018/png/5565/1532070926759-d7c61fdc-f650-43ac-b503-80879600922d.png "")
+![image.png | left | 392x245](../../../_assets/be62f8c5d40aad1db6bb6f6d.webp "")
 
 3. 序列化和传输优化
     * 提前序列化，避免在SessionHandler里主线程里串行序列化

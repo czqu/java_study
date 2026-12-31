@@ -39,7 +39,7 @@
 
 对于受支持的语句，Doris 会在 `afterAnalyze` 规划 Hook 中记录 Nereids 已分析的逻辑计划。DML 成功后，系统从该逻辑计划提取血缘并将事件提交到 FE 本地队列。单个 daemon 工作线程会检查每个已加载插件，并将事件分发给 `eventFilter()` 返回 `true` 的插件。
 
-![数据血缘采集架构：受支持的 DML 成功后，由 Nereids 分析并提取为 LineageInfo，经 FE 队列和插件投递到外部治理系统。](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/data-lineage/lineage-architecture-zh-CN.svg)
+![数据血缘采集架构：受支持的 DML 成功后，由 Nereids 分析并提取为 LineageInfo，经 FE 队列和插件投递到外部治理系统。](../../../../_assets/c55c3048d3b436e152470b69.svg)
 
 在提取前，Doris 会对已加载插件调用 `eventFilter()`。如果没有插件愿意接收事件，则跳过提取。工作线程在分发前也会再次判断 `eventFilter()`。
 
@@ -231,7 +231,7 @@ ORDER BY customer_id;
 
 在插件的下游系统中确认已收到事件。首次部署时，还应检查 `fe.log` 是否出现 `Loaded lineage plugin`，以及插件自身错误或队列满 warning。
 
-![LineageInfo 事件模型：目标和源表形成直接、间接血缘，并与查询上下文一起由插件转换为下游系统事件。](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/data-lineage/lineage-event-model-zh-CN.svg)
+![LineageInfo 事件模型：目标和源表形成直接、间接血缘，并与查询上下文一起由插件转换为下游系统事件。](../../../../_assets/c9535cf8e63d838d91909943.svg)
 
 提取器会在事件到达插件前解析 CTE 生产者表达式，并展开 `UNION` 的各分支。下游插件需要将 `TableIf`、`SlotReference` 和 `Expression` 等 Doris Java 对象转换为稳定标识或自身事件格式。
 

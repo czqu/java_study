@@ -286,7 +286,7 @@ properties(
 
 该配置表示只保留历史分区日期值最大的 3 个分区。假设当前日期为 `2025-10-21`，插入 `2025-10-16` 至 `2025-10-23` 中每一天的数据。经过一次回收后，剩余 6 个分区，如下图所示：
 
-![Recycle](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/blogs/auto-partition-lifetime1.png)
+![Recycle](../../../../../_assets/87c0d14f337958fe9c700255.webp)
 
 剩余分区列表：
 

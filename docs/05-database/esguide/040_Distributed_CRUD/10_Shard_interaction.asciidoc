@@ -6,7 +6,7 @@
 
 [[img-distrib]]
 .有三个节点和一个索引的集群
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0401.png["有三个节点和一个索引的集群"]
+image::../../../_assets/15a48ce06f55e3e7922a85fb.webp["有三个节点和一个索引的集群"]
 
 我们可以发送请求到集群中的任一节点。((("nodes", "sending requests to"))) 每个节点都有能力处理任意请求。
 每个节点都知道集群中任一文档位置，所以可以直接将请求转发到需要的节点上。

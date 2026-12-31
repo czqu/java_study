@@ -12,7 +12,7 @@ Operator 基于 CustomResourceDefinition(CRD) 扩展了新的应用资源，并�
 2. 分析当前状态与期望状态的差别；
 3. 调用 etcd 集群管理 API 或 Kubernetes API 消除这些差别。
 
-![etcd](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/etcd%20%282%29.png)
+![etcd](../../../../_assets/8065bbf238611f8478c928e7.webp)
 
 ## 如何创建 Operator
 

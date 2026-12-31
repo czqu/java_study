@@ -11,7 +11,7 @@ tags:
   - "Read Scalability"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0312-read-replica-pattern.png)
+![](../../../../_assets/316dec0dba2634be6b17aa42.webp)
 
 In this post, we talk about a simple yet commonly used database design pattern (setup): **Read replica pattern**.
 

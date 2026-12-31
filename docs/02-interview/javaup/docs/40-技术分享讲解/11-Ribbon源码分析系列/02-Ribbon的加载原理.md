@@ -643,7 +643,7 @@ public void updateListOfServers() {
 </dependency>
 ```
 
-![serverListImpl注入过程：RibbonNacosAutoConfiguration](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/ribbon/RibbonNacosAutoConfiguration.png)
+![serverListImpl注入过程：RibbonNacosAutoConfiguration](../../../../../_assets/365b14b0ae48c5190927e675.webp)
 springboot自动装配中加载`RibbonNacosAutoConfiguration`
 
 ```java

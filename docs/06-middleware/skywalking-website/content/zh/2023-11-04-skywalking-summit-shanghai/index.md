@@ -9,7 +9,7 @@ zh_tags:
 ---
 
 # SkyWalking Summit 2023 @ Shanghai
-<img src="https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-11-04-skywalking-summit-shanghai/banner.jpg">
+<img src="../../../../../_assets/16213afaafcfe1b802075a82.webp">
 
 会议时间：2023年11月4日 全天
 地点：上海大华虹桥假日酒店

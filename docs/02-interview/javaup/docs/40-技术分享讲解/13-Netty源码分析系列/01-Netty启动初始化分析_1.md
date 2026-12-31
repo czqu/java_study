@@ -41,8 +41,8 @@ public class MyServer {
 
 - 默认情况下 `bossGroup` 和 `workerGroup` 中的线程个数都为cpu核数的2倍
 - 每一个 NioEventLoop 包含如下的属性（比如自己的 Selector、任务队列、执行器等）
-![首先看下执行后的结构：bossGroup1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/bossGroup1.png)
-![首先看下执行后的结构：bossGroup2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/bossGroup2.png)
+![首先看下执行后的结构：bossGroup1](../../../../../_assets/dc591e2a1097d684d4c40f18.webp)
+![首先看下执行后的结构：bossGroup2](../../../../../_assets/3a9c61f7958121afb7f406ac.webp)
 
 ### EventLoopGroup
 

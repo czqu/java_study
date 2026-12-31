@@ -147,7 +147,7 @@ Voici la sortie affichée dans la console.
 
 ## Diagramme de classe 
 
-![Business Delegate](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/fr/business-delegate/etc/business-delegate.urm.png "Business Delegate")
+![Business Delegate](../../../../../_assets/c770e4add0aac3a2c3fc6c37.webp "Business Delegate")
 
 ## Quand utiliser ce modèle de conception 
 

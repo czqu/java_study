@@ -11,7 +11,7 @@ tags:
   - "Best Practices"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0028-12-factor-app.png)
+![](../../../../_assets/5e448f7f7633840f7566f963.webp)
 
 The "12 Factor App" offers a set of best practices for building modern software applications. Following these 12 principles can help developers and teams in building reliable, scalable, and manageable applications.
 

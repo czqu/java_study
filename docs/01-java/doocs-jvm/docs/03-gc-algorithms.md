@@ -57,7 +57,7 @@ GC Roots 并不包括堆中对象所引用的对象，这样就不会有循环�
 
 ### 判定 finalize() 是否有必要执行
 
-![](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/finalize-method-process.jpg)
+![](../../../_assets/36e5a9ee74fe656d943a1675.webp)
 
 JVM 会判断此对象是否有必要执行 finalize() 方法，如果对象没有覆盖 finalize() 方法，或者 finalize() 方法已经被虚拟机调用过，那么视为“没有必要执行”。那么对象基本上就真的被回收了。
 
@@ -96,7 +96,7 @@ JVM 会判断此对象是否有必要执行 finalize() 方法，如果对象没�
 
 ### 标记-清除算法
 
-![](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/mark-and-sweep.jpg)
+![](../../../_assets/a345b1fdf471a969dd528fa0.webp)
 
 **标记**的过程是：遍历所有的 `GC Roots`，然后将所有 `GC Roots` 可达的对象**标记为存活的对象**。
 
@@ -109,7 +109,7 @@ JVM 会判断此对象是否有必要执行 finalize() 方法，如果对象没�
 
 ### 复制算法（新生代）
 
-![](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/mark-and-copy.jpg)
+![](../../../_assets/d3ffd4ce1d1b729cc3a1aee3.webp)
 
 为了解决效率问题，“复制”收集算法出现了。它将可用内存按容量划分为大小相等的两块，每次只使用其中的一块。当这一块内存用完，需要进行垃圾收集时，就将存活者的对象复制到另一块上面，然后将第一块内存全部清除。这种算法有优有劣：
 
@@ -126,7 +126,7 @@ JVM 会判断此对象是否有必要执行 finalize() 方法，如果对象没�
 
 ### 标记-整理算法（老年代）
 
-![](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/mark-and-compact.jpg)
+![](../../../_assets/258186050db1ef0475558a33.webp)
 
 **标记**：它的第一个阶段与**标记-清除算法**是一模一样的，均是遍历 `GC Roots`，然后将存活的对象标记。
 

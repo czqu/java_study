@@ -11,7 +11,7 @@ tags:
   - SDK
 ---
 
-![API vs SDK](https://assets.bytebytego.com/diagrams/0071-api-vs-sdk.png)
+![API vs SDK](../../../../_assets/70ce86f7d519d885776ab629.webp)
 
 API (Application Programming Interface) and SDK (Software Development Kit) are essential tools in the software development world, but they serve distinct purposes:
 

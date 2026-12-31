@@ -126,7 +126,7 @@ Salida del programa:
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/trampoline/etc/trampoline.urm.png "Trampoline pattern class diagram")
+![alt text](../../../../../_assets/50488f444abda2bba7a6652f.webp "Trampoline pattern class diagram")
 
 ## Aplicabilidad
 

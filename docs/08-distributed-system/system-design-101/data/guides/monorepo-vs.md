@@ -11,7 +11,7 @@ tags:
   - "Microservices"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0279-monorepo-microrepo.png)
+![](../../../../_assets/8ff5c0f4fcfac76e3c5578df.webp)
 
 Why do different companies choose different options?
 

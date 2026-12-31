@@ -127,7 +127,7 @@ Ring of armor
 
 ## Diagramma delle classi
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/iterator/etc/iterator_1.png "Iterator")
+![alt text](../../../../../_assets/efb0e9812f128ff282c443d1.webp "Iterator")
 
 ## Applicabilità
 

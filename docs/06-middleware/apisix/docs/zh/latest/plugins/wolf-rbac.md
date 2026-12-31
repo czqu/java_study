@@ -134,9 +134,9 @@ curl http://127.0.0.1:9180/apisix/admin/routes/1  \
 权限检查现在要求 `wolf-server` 返回的 `200` 响应中包含 `ok: true`。`ok` 为 `false` 或响应不是合法 JSON 的 `200` 响应会拒绝请求。
 
 <!--
-![add a consumer](https://raw.githubusercontent.com/apache/apisix/master/docs/assets/images/plugin/wolf-rbac-1.png)
+![add a consumer](../../../../../../_assets/c6ec85663e8cfe3bfdf96bd8.webp)
 
-![enable wolf-rbac plugin](https://raw.githubusercontent.com/apache/apisix/master/docs/assets/images/plugin/wolf-rbac-2.png)
+![enable wolf-rbac plugin](../../../../../../_assets/d72fe08a3a979e40457c8737.webp)
 -->
 
 ## 测试插件

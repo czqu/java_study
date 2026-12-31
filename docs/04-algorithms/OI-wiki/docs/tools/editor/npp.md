@@ -2,7 +2,7 @@ author: ouuan, CBW2007, partychicken, StudyingFather, Xeonacid, Henry-ZHR
 
 ## 软件简介
 
-Notepad++ 是 Windows 操作系统下的文本编辑器，支持多国语言、多种编码、多种编程语言的高亮和补全．它的 logo 也十分可爱，是一只变色龙（![npp-logo](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-logo.webp)）
+Notepad++ 是 Windows 操作系统下的文本编辑器，支持多国语言、多种编码、多种编程语言的高亮和补全．它的 logo 也十分可爱，是一只变色龙（![npp-logo](../../../../../_assets/e7cd09b8e1b7c281e0b10a99.webp)）
 
 其功能比其他许多编辑软件强大许多，打开大文件时更加稳定，不断撤销不会出问题．关闭时也不需要保存，它会自动为你保存在缓冲区中．（可能需要配置）而且，它十分小巧，只有 10MB+，甚至可以放在 U 盘中随身携带．
 
@@ -12,7 +12,7 @@ Notepad++ 是 Windows 操作系统下的文本编辑器，支持多国语言、�
 
 ## 更改界面语言
 
-![npp-lang](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-lang.gif)
+![npp-lang](../../../../../_assets/dbf4f2e593f73f4fb0337913.webp)
 
 语言改完了，就可以随心所欲地魔改编辑器啦！
 
@@ -24,11 +24,11 @@ Notepad++ 是 Windows 操作系统下的文本编辑器，支持多国语言、�
 
 依次单击「（菜单栏）搜索」->「查找」（快捷键 `CTRL`+`F`）即可打开「查找」页面（如下图）．
 
-![npp-search](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-search.png)
+![npp-search](../../../../../_assets/372bbf0722a9e141d7e3ca96.png)
 
 依次单击「（菜单栏）搜索」->「替换」（快捷键 `CTRL`+`H`）即可打开「替换」页面（如下图）．
 
-![npp-replace](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-replace.png)
+![npp-replace](../../../../../_assets/66c9fa83c6414b06ee53e92b.png)
 
 查找、替换之间其实是一个窗口，单击上面的标签页就可以完成切换．
 
@@ -42,7 +42,7 @@ Notepad++ 是 Windows 操作系统下的文本编辑器，支持多国语言、�
 
 ### 定期备份
 
-![npp-settings-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-settings-1.png)
+![npp-settings-1](../../../../../_assets/9d9d908fe81463549bf5c6e1.png)
 
 有了这个功能，就不用担心意外丢失代码啦！
 
@@ -66,7 +66,7 @@ Notepad++ 是 Windows 操作系统下的文本编辑器，支持多国语言、�
 
 ### 显示所有字符
 
-![npp-settings-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-settings-2.png)
+![npp-settings-2](../../../../../_assets/bdbe70937d1a8d7e97ff6a4e.png)
 
 点击红框所圈的按钮，就可以非（za）常（luan）清（wu）晰（zhang）地显示出「空格」、「TAB」、「换行」等原来不可见字符．
 
@@ -90,11 +90,11 @@ Notepad++ 可以自动识别当前文件编码是 `UTF-8` 还是 `GB2312` 甚至
 
 #### 录制宏
 
-![npp-macro-rec](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-macro-rec.gif)
+![npp-macro-rec](../../../../../_assets/e844f723a1198ce28644397c.webp)
 
 #### 使用宏
 
-![npp-macro-use](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/npp-macro-use.gif)
+![npp-macro-use](../../../../../_assets/8e3bc8b3f2ac173fb38fb880.webp)
 
 #### 大量处理，重复使用
 

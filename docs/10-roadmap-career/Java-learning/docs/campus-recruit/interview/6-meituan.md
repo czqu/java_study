@@ -70,9 +70,9 @@
 
 最后给大家分享**200多本计算机经典书籍PDF电子书**，包括**C语言、C++、Java、Python、前端、数据库、操作系统、计算机网络、数据结构和算法、机器学习、编程人生**等，感兴趣的小伙伴可以自取：
 
-![](http://img.topjavaer.cn/image/Image.png)
+![](../../../../../_assets/3c56522996522d88a57675e3.webp)
 
-![](http://img.topjavaer.cn/image/image-20221030094126118.png)
+![](../../../../../_assets/3ba42fa4d9e4bb25acc213a1.webp)
 
 **200多本计算机经典书籍PDF电子书**：https://pan.xunlei.com/s/VNlmlh9jBl42w0QH2l4AJaWGA1?pwd=j8eq#
 

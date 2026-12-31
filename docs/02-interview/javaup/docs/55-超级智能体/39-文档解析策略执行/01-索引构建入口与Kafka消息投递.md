@@ -13,7 +13,7 @@ import VipInline from '@site/src/components/VipInline';
 
 这篇文档讲的是：用户在页面上点击"构建索引"之后，后端同步做了哪些事情？从 Controller 接到请求开始，一直到把消息丢进 Kafka 队列，整条同步链路我们一步步拆开来看。
 
-<img alt="索引构建入口与Kafka消息投递：构建索引执行" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E6%88%AA%E5%9B%BE/%E6%9E%84%E5%BB%BA%E7%B4%A2%E5%BC%95%E6%89%A7%E8%A1%8C.png" width="100%" />
+<img alt="索引构建入口与Kafka消息投递：构建索引执行" src="../../../../../_assets/60e966062403b60ba997ce6f.webp" width="100%" />
 
 先上一张总览流程图，有个整体印象之后再逐段看源码。
 

@@ -50,7 +50,7 @@ public class Swagger2Config {
 
 - 访问API文档信息，访问地址：http://localhost:8088/swagger-ui/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_boot_starter_01.png)
+![](../../../../_assets/628fc45810c6d77e4d74c56c.webp)
 
 - 两步即可搞定SpringBoot集成Swagger，是不是很简单！
 
@@ -100,7 +100,7 @@ public class Swagger2Config {
 
 - 新版本中新增了一些SpringBoot配置，`springfox.documentation.enabled`配置可以控制是否启用Swagger文档生成功能；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_boot_starter_02.png)
+![](../../../../_assets/52171657abed3f3d4bb82f53.webp)
 
 - 比如说我们只想在`dev`环境下启用Swagger文档，而在`prod`环境下不想启用，旧版本我们可以通过`@Profile`注解实现；
 
@@ -233,11 +233,11 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 
 - 调用登录接口获取token，账号密码为`admin:123456`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_boot_starter_03.png)
+![](../../../../_assets/896ef9caaeba1983680a1c31.webp)
 
 - 点击`Authorize`按钮后输入`Authorization`请求头，之后就可以访问需要登录认证的接口了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_boot_starter_04.png)
+![](../../../../_assets/4c3cb23c3c5a032ea7f05cea.webp)
 
 ## 总结
 

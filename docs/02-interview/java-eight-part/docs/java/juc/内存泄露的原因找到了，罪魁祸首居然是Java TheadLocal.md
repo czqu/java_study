@@ -149,7 +149,7 @@ class ThreadLocal<T> {
 
 看了上面的分析是不是对Thread，ThreadLocal，ThreadLocalMap，Entry这几个类之间的关系有点晕了，没关系我专门画了一个UML类图来总结（忽略UML标准语法）。
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504233932-2021-05-04-23-39-33.png" alt="20210504233932-2021-05-04-23-39-33">
+<img src="../../../../../_assets/9186292987793716184d8332.webp" alt="20210504233932-2021-05-04-23-39-33">
 
 * 每个线程是一个Thread实例，其内部维护一个threadLocals的实例成员，其类型是ThreadLocal.ThreadLocalMap。
 * 通过实例化ThreadLocal实例，我们可以对当前运行的线程设置一些线程私有的变量，通过调用ThreadLocal的set和get方法存取。
@@ -160,7 +160,7 @@ class ThreadLocal<T> {
 
 经过上面的分析我们对ThreadLocal相关的类设计已经非常清楚了，下面通过一张图更加深入理解一下ThreadLocal的内存存储。
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504233947-2021-05-04-23-39-48.png" alt="20210504233947-2021-05-04-23-39-48">
+<img src="../../../../../_assets/6b5a728aefe398a445f418c9.webp" alt="20210504233947-2021-05-04-23-39-48">
 
 图中左边是栈，右边是堆。线程的一些局部变量和引用使用的内存属于Stack（栈）区，而普通的对象是存储在Heap（堆）区。
 

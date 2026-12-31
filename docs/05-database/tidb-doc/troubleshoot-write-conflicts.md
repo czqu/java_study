@@ -33,19 +33,19 @@ TiDB 会根据 `tidb_disable_txn_auto_retry` 和 `tidb_retry_limit` 参数设置
 
 * 通过 TiDB 监控面板中 KV Errors 监控栏中 KV Backoff OPS 监控指标项，查看 TiKV 中返回错误信息的数量
 
-    ![kv-backoff-ops](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/troubleshooting-write-conflict-kv-backoff-ops.png)
+    ![kv-backoff-ops](../../_assets/63f86460f19371780896def2.webp)
 
     txnlock 表示集群中存在写写冲突，txnLockFast 表示集群中存在读写冲突。
 
 * 通过 TiDB 监控面板中 KV Errors 监控栏中 Lock Resolve OPS 监控指标项，查看事务冲突相关的数量
 
-    ![lock-resolve-ops](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/troubleshooting-write-conflict-lock-resolve-ops.png)
+    ![lock-resolve-ops](../../_assets/22bf1003c899cb652b0b1a90.webp)
 
     expired、not_expired、wait_expired 表示对应的 lock 状态
 
 * 通过 TiDB 监控面板中 KV Errors 监控栏中 KV Retry Duration 监控指标项，查看 KV 重试请求的时间
 
-    ![kv-retry-duration](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/troubleshooting-write-conflict-kv-retry-duration.png)
+    ![kv-retry-duration](../../_assets/9907f00d567b191ceff366b1.webp)
 
 也可以通过 TiDB 日志查看是否有 `[kv:9007]Write conflict` 关键字，如果搜索到对应关键字，则可以表明集群中存在写写冲突。
 

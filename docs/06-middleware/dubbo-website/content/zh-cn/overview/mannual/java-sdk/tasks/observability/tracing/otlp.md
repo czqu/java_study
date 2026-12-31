@@ -22,7 +22,7 @@ weight: 2
 
 ## 案例架构图
 
-![案例架构图](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/otlp/demo_arch.png)
+![案例架构图](../../../../../../../../../../_assets/7e9a63df7389ce98f1235fb9.webp)
 
 ## 快速开始
 
@@ -42,15 +42,15 @@ Start `org.apache.dubbo.springboot.demo.consumer.ConsumerApplication` directly f
 
 在浏览器中打开zipkin看板 `http://localhost:9411/zipkin/` :
 
-![zipkin.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/otlp/zipkin_search.png)
+![zipkin.png](../../../../../../../../../../_assets/89d7616052f8ad6c9508501d.webp)
 
-![zipkin.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/otlp/zipkin_detail.png)
+![zipkin.png](../../../../../../../../../../_assets/be9c5146e809649c054cddd4.webp)
 
 在浏览器中打开Jaeger看板 `http://localhost:16686/search` :
 
-![jaeger_search.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/otlp/jaeger_search.png)
+![jaeger_search.png](../../../../../../../../../../_assets/135d215173778cbeed2c80f3.webp)
 
-![jaeger_detail.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/tracing/otlp/jaeger_detail.png)
+![jaeger_detail.png](../../../../../../../../../../_assets/7ab6b52640473be20051c416.webp)
 
 ## 如何在SpringBoot项目中使用
 

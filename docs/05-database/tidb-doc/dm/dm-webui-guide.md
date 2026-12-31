@@ -25,7 +25,7 @@ DM WebUI 主要包含以下界面：
 
 界面示例如下：
 
-![webui](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/dm-webui-preview-cn.png)
+![webui](../../../_assets/a297ed0ad75f314c6f5d993f.webp)
 
 ## 访问方式
 

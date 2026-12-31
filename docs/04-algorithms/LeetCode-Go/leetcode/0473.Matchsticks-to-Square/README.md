@@ -9,7 +9,7 @@ Return `true` if you can make this square and `false` otherwise.
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/04/09/matchsticks1-grid.jpg](https://assets.leetcode.com/uploads/2021/04/09/matchsticks1-grid.jpg)
+![https://assets.leetcode.com/uploads/2021/04/09/matchsticks1-grid.jpg](../../../../_assets/cc65cf77c81d167ed5834042.jpg)
 
 ```
 Input: matchsticks = [1,1,2,2,2]

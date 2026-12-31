@@ -33,7 +33,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Intercepting Filter Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/intercepting-filter/etc/intercepting-filter-architecture-diagram.png)
+![Intercepting Filter Architecture Diagram](../../../_assets/4684438dad05dacdf073c9ba.webp)
 
 ## Programmatic Example of Intercepting Filter Pattern in Java
 

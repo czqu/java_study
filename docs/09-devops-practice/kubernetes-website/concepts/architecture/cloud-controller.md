@@ -39,7 +39,7 @@ mechanism that allows different cloud providers to integrate their platforms wit
 <!--
 ## Design
 
-![Kubernetes components](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/components-of-kubernetes.svg)
+![Kubernetes components](../../../../_assets/78f007894bfc5d0eed047777.svg)
 
 The cloud controller manager runs in the control plane as a replicated set of processes
 (usually, these are containers in Pods). Each cloud-controller-manager implements

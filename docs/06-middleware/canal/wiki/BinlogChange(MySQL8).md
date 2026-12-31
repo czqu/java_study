@@ -81,5 +81,5 @@ set @@global.binlog_row_metadata='FULL';
 考虑binlog记录的信息，相比于canal之前定义的表元数据有缺失，比如uk/mysql type信息，即使开启binlog\_row\_metadata=FULL模式，更多是和TableMetaTSDB得到的元数据进行强校验.
 
 
-![image.png | left | 747x254](https://cdn.nlark.com/lark/0/2018/png/5565/1541401197160-2d0e6b5e-4b65-490e-8849-003d6d527186.png "")
+![image.png | left | 747x254](../../../_assets/d9aed8355644842ad0d9f36b.webp "")
 

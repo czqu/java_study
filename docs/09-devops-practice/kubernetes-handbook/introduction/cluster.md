@@ -1,6 +1,6 @@
 # Kubernetes 集群
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/architecture%20%287%29.png)
+![](../../../_assets/8a9d0868128bb9b2ca373001.webp)
 
 一个 Kubernetes 集群由分布式存储 etcd、控制节点 controller 以及服务节点 Node 组成。
 
@@ -14,7 +14,7 @@
 
 集群联邦（Federation）用于跨可用区的 Kubernetes 集群，需要配合云服务商（如 GCE、AWS）一起实现。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/federation%20%284%29.png)
+![](../../../_assets/463271d0ae066a59fb2845b8.webp)
 
 详细的介绍请参考 [Federation](../concepts/components/federation.md)。
 

@@ -517,7 +517,7 @@ deliberately failing health checks.
 
 Visually:
 
-![Source IP with externalTrafficPolicy](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/sourceip-externaltrafficpolicy.svg)
+![Source IP with externalTrafficPolicy](../../../../_assets/e1f1816aa1c64169352726ee.svg)
 -->
 然而，如果你在 Google Kubernetes Engine/GCE 上运行，
 将相同的 `service.spec.externalTrafficPolicy` 字段设置为 `Local`，
@@ -525,7 +525,7 @@ Visually:
 
 用图表示：
 
-![具有 externalTrafficPolicy 的源 IP](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/content/zh-cn/docs/images/sourceip-externaltrafficpolicy.svg)
+![具有 externalTrafficPolicy 的源 IP](../../../../_assets/31641bdacb9cc88214144924.svg)
 
 <!--
 You can test this by setting the annotation:

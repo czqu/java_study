@@ -11,7 +11,7 @@ Given `lights`, return *the **brightest** position on the street. If there 
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/09/28/image-20210928155140-1.png](https://assets.leetcode.com/uploads/2021/09/28/image-20210928155140-1.png)
+![https://assets.leetcode.com/uploads/2021/09/28/image-20210928155140-1.png](../../../../_assets/ce6393b64797c1f0223f9ce8.webp)
 
 ```
 Input: lights = [[-3,2],[1,2],[3,3]]

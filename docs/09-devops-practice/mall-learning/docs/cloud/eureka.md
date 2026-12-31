@@ -17,15 +17,15 @@
 
 - 创建一个eureka-server模块，并使用Spring Initializer初始化一个SpringBoot项目
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_01.png)
+![](../../../../_assets/1e92c459780bba47ca0b0416.webp)
 
 - 填写应用信息
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_02.png)
+![](../../../../_assets/24491ed88903c9a54a780348.webp)
 
 - 选择你需要的SpringCloud组件进行创建
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_03.png)
+![](../../../../_assets/51af18eeba965b005ffcfb0b.webp)
 
 - 创建完成后会发现pom.xml文件中已经有了eureka-server的依赖
 
@@ -76,15 +76,15 @@ eureka:
 
 - 打开Run Dashboard，默认情况下，当IDEA检查到你的项目中有SpringBoot应用时，会提示你开启，如果你没开启，可以用以下方法开启。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_04.png)
+![](../../../../_assets/a521546e2802da25628e3772.webp)
 
 - 运行SpringCloud应用
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_05.png)
+![](../../../../_assets/c68a0c6886b39b06855537d9.webp)
 
 - 运行完成后访问地址[http://localhost:8001/](http://localhost:8001/)可以看到Eureka注册中心的界面
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_06.png)
+![](../../../../_assets/d64e9e1cd04c426627e86380.webp)
 
 ## 搭建Eureka客户端
 
@@ -137,11 +137,11 @@ eureka:
 
 - 运行eureka-client
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_07.png)
+![](../../../../_assets/918e57ad227e7f0c86598bc8.webp)
 
 - 查看注册中心[http://localhost:8001/](http://localhost:8001/)发现Eureka客户端已经成功注册
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_08.png)
+![](../../../../_assets/337658270f7a246fcd68ce62.webp)
 
 ## 搭建Eureka注册中心集群
 
@@ -205,16 +205,16 @@ eureka:
 
 > 从原启动配置中复制一个出来
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_09.png)
+![](../../../../_assets/46d76f63a39b8658e7000661.webp)
 
 > 配置启动的配置文件
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_10.png)
+![](../../../../_assets/114462ef3567780939460aa7.webp)
 
 - 启动两个eureka-server，访问其中一个注册中心[http://replica1:8002/](http://replica1:8002/)发现另一个已经成为其备份
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_11.png)
+![](../../../../_assets/9131e971746d276436c33e09.webp)
 
 - 修改Eureka-client，让其连接到集群
 
@@ -236,7 +236,7 @@ eureka:
 
 > 以该配置文件启动后访问任意一个注册中心节点都可以看到eureka-client
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_12.png)
+![](../../../../_assets/9aa8e5b8a81d46420797151f.webp)
 
 ## 给Eureka注册中心添加认证
 
@@ -295,7 +295,7 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 ```
 
 ### 运行eureka-security-server，访问[http://localhost:8004](http://localhost:8004)发现需要登录认证
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_13.png)
+![](../../../../_assets/e3277835a3e48ff230f9b2aa.png)
 
 ### eureka-client注册到有登录认证的注册中心
 
@@ -325,7 +325,7 @@ eureka:
 
 - 以application-security.yml配置运行eureka-client，可以在注册中心界面看到eureka-client已经成功注册
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_eureka_14.png)
+![](../../../../_assets/8e6c7bd51147370862782bc1.webp)
 
 ## Eureka的常用配置
 

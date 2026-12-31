@@ -4,7 +4,7 @@
 
 这里实现了一个web交互、生成图片的Agent
 
-![](https://raw.githubusercontent.com/liuyueyi/spring-ai-demo/45b68a12ff725d2e0bf4dac358daa9f6cab6da30/docs/static/T03-1.gif)
+![](../../../../_assets/50f6d4e54c557a6d8ec2a9a3.webp)
 
 - [我用SpringAI造了个「微信红包封面设计师」](https://mp.weixin.qq.com/s/QyuWZ4EZ32pbcWn3fVphHQ)
 

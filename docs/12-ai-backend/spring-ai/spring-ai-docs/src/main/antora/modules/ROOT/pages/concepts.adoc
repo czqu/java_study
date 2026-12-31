@@ -13,7 +13,7 @@ The models that Spring AI works with are pre-trained: a provider has already tra
 
 Models differ in what they take in and what they return:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-model-types.svg["The model types of Spring AI, with their input and output",860,opts=inline]
+image::../../../../../../../../../_assets/7f8f15418be70e3a13c2da15.svg["The model types of Spring AI, with their input and output",860,opts=inline]
 
 Chat models, also called large language models (LLMs), are the most versatile, and most of Spring AI is built around them.
 The other types do one job each, and are often faster and cheaper for that job.
@@ -63,7 +63,7 @@ See xref:prompts/index.adoc[Prompts and Templates] and xref:prompts/patterns.ado
 Models do not read words, but tokens: pieces of words.
 In English, a token is about three quarters of a word on average, so 100 words are roughly 130 tokens.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-tokens.svg[A sentence split into tokens,860,opts=inline]
+image::../../../../../../../../../_assets/4c2d17f490252417eb850b68.svg[A sentence split into tokens,860,opts=inline]
 
 Tokens matter for two reasons:
 
@@ -95,7 +95,7 @@ Texts with a similar meaning get vectors that are close to each other.
 By measuring the distance between two vectors, an application can find out how similar two texts are, even when they use different words.
 This is the basis of semantic search, of recommendations, and of retrieval augmented generation.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-embeddings.svg["Texts, their embeddings, and their distance in the vector space",860,opts=inline]
+image::../../../../../../../../../_assets/bc3f958482c6fc569ac80002.svg["Texts, their embeddings, and their distance in the vector space",860,opts=inline]
 
 You don't need to know how the numbers are computed to use embeddings.
 It is enough to know that closeness of vectors means similarity of meaning.
@@ -115,7 +115,7 @@ This works with any model, but the model can still answer in another format.
 
 In both cases, the application can validate the answer against the schema, and ask the model to correct an invalid answer.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-structured-output.svg[Structured output with format instructions,860,opts=inline]
+image::../../../../../../../../../_assets/f67374509cdceacdb9e1f6da.svg[Structured output with format instructions,860,opts=inline]
 
 *In Spring AI:* `ChatClient` returns Java types with `.entity(...)`.
 See xref:structured-output/index.adoc[Structured Output], xref:structured-output/native.adoc[Provider-Native Structured Output] and xref:structured-output/validation.adoc[Schema Validation and Self-Correction].
@@ -147,7 +147,7 @@ A chunk should keep related content together, such as a whole paragraph or a who
 . *Retrieval*, done for each question.
 Find the chunks whose embeddings are closest to the question, add them to the prompt, and let the model answer from them.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-rag.svg[Retrieval augmented generation: ingestion and retrieval,860,opts=inline]
+image::../../../../../../../../../_assets/9e44c6d5d79e6ed9d6e80128.svg[Retrieval augmented generation: ingestion and retrieval,860,opts=inline]
 
 *In Spring AI:* the xref:rag/etl/index.adoc[ETL pipeline] does the ingestion, and the `QuestionAnswerAdvisor` and `RetrievalAugmentationAdvisor` do the retrieval.
 See xref:rag/index.adoc[Retrieval Augmented Generation] and the xref:tutorials/rag.adoc[Chat with Your Documents] tutorial.
@@ -160,7 +160,7 @@ The application describes its tools to the model: a name, a description and the 
 When the model needs a tool, it does not answer, but asks for the tool to be called, with the arguments it chose.
 The application runs the tool and sends the result back, and the model continues, until it can give a final answer.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-tool-calling.svg[The tool calling loop,800,opts=inline]
+image::../../../../../../../../../_assets/214670353b396efeb3f66467.svg[The tool calling loop,800,opts=inline]
 
 The model never runs code itself.
 It only asks, and your application decides what runs.

@@ -11,7 +11,7 @@ tags:
   - Version Control
 ---
 
-![](https://assets.bytebytego.com/diagrams/0201-git-commands-cheat-sheet.png)
+![](../../../../_assets/b83bb5444153a6f36ea64a6e.webp)
 
 ## Getting Started
 

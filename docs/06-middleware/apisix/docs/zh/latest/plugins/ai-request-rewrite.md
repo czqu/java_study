@@ -61,7 +61,7 @@ import TabItem from '@theme/TabItem';
 
 ## 工作原理
 
-![How ai-request-rewrite works](https://static.api7.ai/uploads/2026/04/20/8J021g07_how-ai-request-rewrite-plugin-works.webp)
+![How ai-request-rewrite works](../../../../../../_assets/c45f6024148d112fc6d86444.webp)
 
 ## 示例
 

@@ -18,7 +18,7 @@
 
 Apache Doris 采用 **Catalog → Database → Table** 三层层级结构来管理数据。
 
-![Catalog / Database / Table 层结构](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/product-concepts/catalog-db-tbl.jpg)
+![Catalog / Database / Table 层结构](../../../../_assets/3a6e50a37c83d42c1183223b.webp)
 
 | 层级 | 说明 |
 |------|------|
@@ -82,7 +82,7 @@ Apache Doris 采用 **Catalog → Database → Table** 三层层级结构来管�
 
 ### 分区和分桶（Partition & Bucket）
 
-![分区与分桶](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/product-concepts/partition-bucket.jpg)
+![分区与分桶](../../../../_assets/703e269e2dd70390e60c382b.webp)
 
 **分区**是将表中数据按某一列的值范围进行水平切分。一个表可以包含一个或多个分区，每个分区对应一段连续的数据区间。
 
@@ -124,7 +124,7 @@ Partition p20240103: date = '2024-01-03' 的数据
 
 ### 列式存储（Columnar Storage）
 
-![列式存储](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/product-concepts/columnar-storage.jpg)
+![列式存储](../../../../_assets/a811118a2e370edbece00ad1.webp)
 
 列式存储是将数据按**列**而非按**行**组织存放的格式。
 
@@ -178,7 +178,7 @@ Doris 支持三种数据模型，用于处理不同业务场景的数据合并�
 
 **MPP** 是大规模并行处理架构，用于执行复杂查询。
 
-![MPP 执行框架](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/product-concepts/mpp.jpg)
+![MPP 执行框架](../../../../_assets/b15161f3422bce56040d8bb3.webp)
 
 **核心概念：**
 
@@ -289,7 +289,7 @@ Instance 是查询的物理执行单元，运行在单个 BE 节点上，包含�
 
 **Runtime Filter** 是查询执行时动态生成的过滤条件，下推到扫描节点，在数据读取阶段就进行过滤。
 
-![Runtime Filter](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/product-concepts/runtime-filter.jpg)
+![Runtime Filter](../../../../_assets/d9a0b321a35c431830e6be5b.webp)
 
 **工作原理：**
 

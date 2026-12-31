@@ -22,7 +22,7 @@ BloomFilter 是 Bloom 在 1970 年提出的一种基于多哈希函数映射的�
 
 工作过程如下：
 
-![Bloomfilter Index](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/bloomfilter.jpg)
+![Bloomfilter Index](../../../../../_assets/61443651b99b69cb3a446826.webp)
 
 1.  二进制位数组初始全部为 0。
 2.  插入元素时，元素经过一系列哈希函数计算出多个偏移量，将位数组对应位置置为 1。
@@ -30,7 +30,7 @@ BloomFilter 是 Bloom 在 1970 年提出的一种基于多哈希函数映射的�
 
 下图展示了一个 m=18, k=3（m 是 Bit 数组大小，k 是 Hash 函数个数）的 BloomFilter 示例。集合中的 x、y、z 三个元素通过 3 个不同的哈希函数散列到位数组中。查询元素 w 时，由于至少有一个对应位为 0，因此 w 一定不在该集合中。
 
-![Bloom_filter.svg](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Bloom_filter.svg.png)
+![Bloom_filter.svg](../../../../../_assets/8cb867d582ec0368207418f8.webp)
 
 由于哈希碰撞的存在，BloomFilter 存在“假阳性”问题。因此，**基于 BloomFilter 的索引只能跳过一定不满足条件的数据，不能精确定位满足条件的数据**。
 

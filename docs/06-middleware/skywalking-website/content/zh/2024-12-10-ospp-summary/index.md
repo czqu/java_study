@@ -27,7 +27,7 @@ Aapche SkyWalking PMC 和 committer团队参加了"开源之夏 2024"活动，�
 
 2024年12月9日，郑子熠因此项目在结项优秀学生评比中，获得[**突出贡献奖**](https://summer-ospp.ac.cn/final/outstanding)。
 
-![award Screenshot](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-12-10-ospp-summary/award.png)
+![award Screenshot](../../../../../_assets/ba585c2d346df3997c8b8af1.webp)
 
 ## 在SkyWalking Go的toolkit中支持完整trace, log和meter APIs
 - 学生：李天源

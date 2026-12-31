@@ -83,7 +83,7 @@ SHOW rds.logical_replication;
 3. 类型选择 **DB Cluster Parameter Group**，并选择对应的 Aurora PostgreSQL 版本族。
 4. 编辑刚刚创建的集群参数组，搜索 `rds.logical_replication`，将值设置为 `1`：
 
-    ![PostgreSQL WAL Setting](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/pgwalsetting.png)
+    ![PostgreSQL WAL Setting](../../../../../../../../_assets/f417967f43311c4cdae7fbf0.webp)
 
 5. 点击 **Save Changes** 保存。
 

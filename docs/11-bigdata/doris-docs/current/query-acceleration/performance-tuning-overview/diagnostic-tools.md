@@ -40,7 +40,7 @@ Doris Manager 的日志模块提供慢 SQL 筛选能力。
 2.  命令：在日志页面选择特定 FE 节点的 `fe.audit.log`。
 3.  说明：搜索框输入 `slow_query`，即可在页面上查看慢 SQL 列表。
 
-![Doris Manager 监控与日志](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-manage-trace-log-2.png)
+![Doris Manager 监控与日志](../../../../../_assets/c19503a5cf7704e6de9e0645.webp)
 
 ## Audit Log
 

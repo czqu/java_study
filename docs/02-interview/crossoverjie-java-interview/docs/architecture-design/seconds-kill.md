@@ -1,4 +1,4 @@
-![](https://i.loli.net/2019/05/08/5cd1d713e19ed.jpg)
+![](../../../../_assets/f434e00172fe1af8e20cc2c5.webp)
 
 ## 前言
 
@@ -13,7 +13,7 @@
 
 最终架构图：
 
-![系统架构设计.png](https://i.loli.net/2018/05/08/5af079ea8618b.png)
+![系统架构设计.png](../../../../_assets/f9f9780cb2b105ac80fd6e45.webp)
 
 <!--more-->
 
@@ -37,7 +37,7 @@
 
 先看看实际项目的结构：
 
-![](https://i.loli.net/2019/05/08/5cd1d71693bb0.jpg)
+![](../../../../_assets/a3ef0ec4e30aebe3e4ed660f.webp)
 
 还是和以前一样：
 
@@ -173,24 +173,24 @@ public class OrderServiceImpl implements OrderService {
 手动调用下 `createWrongOrder/1` 接口发现：
 
 库存表：
-![](https://i.loli.net/2019/05/08/5cd1d7189c72f.jpg)
+![](../../../../_assets/232190624dddf5bf2b3050d1.webp)
 
 订单表：
-![](https://i.loli.net/2019/05/08/5cd1d721e9fd4.jpg)
+![](../../../../_assets/16c912858e59e87f6dda4a75.webp)
 
 一切看起来都没有问题，数据也正常。
 
 但是当用 `JMeter` 并发测试时：
 
-![](https://i.loli.net/2019/05/08/5cd1d7243c657.jpg)
+![](../../../../_assets/d21be8962ca7fe1c4d39aa35.webp)
 
 测试配置是：300个线程并发，测试两轮来看看数据库中的结果：
 
-![](https://i.loli.net/2019/05/08/5cd1d726cee79.jpg)
+![](../../../../_assets/9b060da3eaad363db80271d1.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d72816d67.jpg)
+![](../../../../_assets/452fb79749082979e5ac1fb3.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d72b9f26a.jpg)
+![](../../../../_assets/46695232630bf8fce34bc448.webp)
 
 请求都响应成功，库存确实也扣完了，但是订单却生成了 **124** 条记录。
 
@@ -251,17 +251,17 @@ public class OrderServiceImpl implements OrderService {
 
 同样的测试条件，我们再进行上面的测试 `/createOptimisticOrder/1`：
 
-![](https://i.loli.net/2019/05/08/5cd1d72dab853.jpg)
+![](../../../../_assets/b8946ff00f20cf0a424f82bc.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d730800b1.jpg)
+![](../../../../_assets/110d51df736b11ab951876c2.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d73324dd2.jpg)
+![](../../../../_assets/89a7f806df8c9bcfa911df06.webp)
 
 这次发现无论是库存订单都是 OK 的。
 
 查看日志发现：
 
-![](https://i.loli.net//2019//05//08//5cd1daafb70bc.jpg)
+![](../../../../_assets/c66273e176aca6dae21c2dd9.webp)
 
 很多并发请求会响应错误，这就达到了效果。
 
@@ -272,9 +272,9 @@ public class OrderServiceImpl implements OrderService {
 - web 利用 Nginx 进行负载。
 - Service 也是多台应用。
 
-![](https://i.loli.net/2019/05/08/5cd1d752909b9.jpg)
+![](../../../../_assets/b3f916d33c53e59f98ee450c.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d758c7714.jpg)
+![](../../../../_assets/e3964a76378942013b59b0af.webp)
 
 再用 JMeter 测试时可以直观的看到效果。
 
@@ -418,11 +418,11 @@ echo "start $appname success"
 通过 `Druid` 的监控来看看之前请求数据库的情况：
 
 因为 Service 是两个应用。
-![](https://i.loli.net/2019/05/08/5cd1d764221b5.jpg)
+![](../../../../_assets/02c016d9fe95a2faf8b40a90.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d7676e1d2.jpg)
+![](../../../../_assets/7c92cd5252ac3d4900bbcbfd.webp)
 
-![](https://i.loli.net//2019//05//08//5cd1daeb0c306.jpg)
+![](../../../../_assets/a86114c8af1c41645d2c0dc3.webp)
 
 数据库也有 20 多个连接。
 
@@ -554,15 +554,15 @@ Service 端就没什么更新了，依然是采用的乐观锁更新数据库。
 
 再压测看下效果 `/createOptimisticLimitOrderByRedis/1`：
 
-![](https://i.loli.net/2019/05/08/5cd1d776c39b7.jpg)
+![](../../../../_assets/2de13c009d5afb8309e2c9da.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d77ba16d2.jpg)
+![](../../../../_assets/fcdc7dfa4a5e61866ab9da69.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d780d5aa2.jpg)
+![](../../../../_assets/7f2b45878daa4a9f156edeca.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d784644d5.jpg)
+![](../../../../_assets/94d00ea6fa2fd5f759c449f0.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d787b3e49.jpg)
+![](../../../../_assets/3970a1d14510aadd59d1085b.webp)
 
 首先是看结果没有问题，再看数据库连接以及并发请求数都有**明显的下降**。
 
@@ -571,7 +571,7 @@ Service 端就没什么更新了，依然是采用的乐观锁更新数据库。
 
 其实仔细观察 Druid 监控数据发现这个 SQL 被多次查询：
 
-![](https://i.loli.net/2019/05/08/5cd1d78b3896a.jpg)
+![](../../../../_assets/2f3aee96ff78e3be6a853e96.webp)
 
 其实这是实时查询库存的 SQL，主要是为了在每次下单之前判断是否还有库存。
 
@@ -638,13 +638,13 @@ Service 端就没什么更新了，依然是采用的乐观锁更新数据库。
 
 压测看看实际效果 `/createOptimisticLimitOrderByRedis/1`：
 
-![](https://i.loli.net/2019/05/08/5cd1d78d659b6.jpg)
+![](../../../../_assets/7882297d4a928d86e3ee3a6e.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d790607a1.jpg)
+![](../../../../_assets/bce8ee93492c72de6b3b702e.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d79307676.jpg)
+![](../../../../_assets/8ee33c1d258a388d9f277bc5.webp)
 
-![](https://i.loli.net/2019/05/08/5cd1d7973de43.jpg)
+![](../../../../_assets/6bfb3aeccc1ae7af6b068597.webp)
 
 最后发现数据没问题，数据库的请求与并发也都下来了。
 

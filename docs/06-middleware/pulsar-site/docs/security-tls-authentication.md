@@ -16,7 +16,7 @@ Mutual TLS (mTLS) is a mutual authentication mechanism. Not only servers have ke
 
 The following figure illustrates how Pulsar processes mTLS authentication between clients and servers.
 
-![Pulsar mTLS authentication process](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/mTLS-authentication.svg)
+![Pulsar mTLS authentication process](../../../_assets/77a5b472b16b392eece2253f.svg)
 
 ## Enable mTLS authentication on brokers
 

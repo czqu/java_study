@@ -6,7 +6,7 @@
 
     给定一个长度为 $n$ 的数组 `nums` ，元素按从小到大的顺序排列且不重复。请查找并返回元素 `target` 在该数组中的索引。若数组不包含该元素，则返回 $-1$ 。示例如下图所示。
 
-![二分查找示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_example.svg)
+![二分查找示例数据](../../../../_assets/d6294b7c073d4dd01feb9db3.svg)
 
 如下图所示，我们先初始化指针 $i = 0$ 和 $j = n - 1$ ，分别指向数组首元素和尾元素，代表搜索区间 $[0, n - 1]$ 。请注意，中括号表示闭区间，其包含边界值本身。
 
@@ -21,25 +21,25 @@
 若数组不包含目标元素，搜索区间最终会缩小为空。此时返回 $-1$ 。
 
 === "<1>"
-    ![二分查找流程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_step1.svg)
+    ![二分查找流程](../../../../_assets/6eb3f0434e7fae352f15e178.svg)
 
 === "<2>"
-    ![binary_search_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_step2.svg)
+    ![binary_search_step2](../../../../_assets/78797df96105489e6c635160.svg)
 
 === "<3>"
-    ![binary_search_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_step3.svg)
+    ![binary_search_step3](../../../../_assets/88ee89fb2822653f1a9a0ccc.svg)
 
 === "<4>"
-    ![binary_search_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_step4.svg)
+    ![binary_search_step4](../../../../_assets/38c52aec8f131c4ed0a1bd96.svg)
 
 === "<5>"
-    ![binary_search_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_step5.svg)
+    ![binary_search_step5](../../../../_assets/4252e60b9a5bab9af61262b9.svg)
 
 === "<6>"
-    ![binary_search_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_step6.svg)
+    ![binary_search_step6](../../../../_assets/f048540c758e410eee90a6f2.svg)
 
 === "<7>"
-    ![binary_search_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_step7.svg)
+    ![binary_search_step7](../../../../_assets/154c0d95e9b38660a244eccf.svg)
 
 值得注意的是，由于 $i$ 和 $j$ 都是 `int` 类型，**因此 $i + j$ 可能会超出 `int` 类型的取值范围**。为了避免大数越界，我们通常采用公式 $m = \lfloor {i + (j - i) / 2} \rfloor$ 来计算中点。
 
@@ -67,7 +67,7 @@
 
 由于“双闭区间”表示中的左右边界都被定义为闭区间，因此通过指针 $i$ 和指针 $j$ 缩小区间的操作也是对称的。这样更不容易出错，**因此一般建议采用“双闭区间”的写法**。
 
-![两种区间定义](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search.assets/binary_search_ranges.svg)
+![两种区间定义](../../../../_assets/4a50a7108c90e9f6b1315a1a.svg)
 
 ## 优点与局限性
 

@@ -846,7 +846,7 @@ eureka.instance.preferIpAddress = true
 更多使用案例Demo可以参考[Apollo使用场景和示例代码](https://github.com/ctripcorp/apollo-use-cases)。
 
 # 四、客户端设计
-![client-architecture](https://github.com/ctripcorp/apollo/raw/master/doc/images/client-architecture.png)
+![client-architecture](../../../_assets/939cac1c7ade6c1eea6d729f.webp)
 
 上图简要描述了Apollo客户端的实现原理：
 
@@ -927,7 +927,7 @@ batch=2000
 
 文件名格式约定为`mockdata-{namespace}.properties`
 
-![image](https://user-images.githubusercontent.com/17842829/44515526-5e0e6480-a6f5-11e8-9c3c-4ff2ec737c8d.png)
+![image](../../../_assets/a1ad615c4908a3f7e69e2031.webp)
 
 ## 6.3 写测试类
 

@@ -15,7 +15,7 @@ weight: 32
 
 通过令牌验证在注册中心控制权限，以决定要不要下发令牌给消费者，可以防止消费者绕过注册中心访问提供者，另外通过注册中心可灵活改变授权方式，而不需修改或升级提供者
 
-![/user-guide/images/dubbo-token.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-token.jpg)
+![/user-guide/images/dubbo-token.jpg](../../../../../../_assets/49711a9e5691f826a5d34fa4.webp)
 
 可以全局设置开启令牌验证：
 

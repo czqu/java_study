@@ -168,7 +168,7 @@ private static BeanDefinition registerOrEscalateApcAsRequired(
 ```
 
 可以看到注册了名字`org.springframework.aop.config.internalAutoProxyCreator`，类型`org.springframework.aop.framework.autoproxy.InfrastructureAdvisorAutoProxyCreator`的bean
-![AopConfigUtils#registerOrEscalateApcAsRequired：InfrastructureAdvisorAutoProxyCreator](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/InfrastructureAdvisorAutoProxyCreator.png)
+![AopConfigUtils#registerOrEscalateApcAsRequired：InfrastructureAdvisorAutoProxyCreator](../../../../../_assets/408eb31fbd4400513d0322b9.webp)
 `AutoProxyRegistrar`的作用分析完毕，接下来分析`ProxyTransactionManagementConfiguration`
 
 ### ProxyTransactionManagementConfiguration
@@ -243,8 +243,8 @@ public class ProxyTransactionManagementConfiguration extends AbstractTransaction
 ```
 
 ### 相关继承结构：
-![相关继承结构：：BeanFactoryTransactionAttributeSourceAdvisor](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/BeanFactoryTransactionAttributeSourceAdvisor.png)
-![相关继承结构：：TransactionInterceptor](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/TransactionInterceptor.png)
+![相关继承结构：：BeanFactoryTransactionAttributeSourceAdvisor](../../../../../_assets/032b1a615943f537895b6156.webp)
+![相关继承结构：：TransactionInterceptor](../../../../../_assets/ad7d6382aacfada56ae142d1.webp)
 
 ### 此时beanDefinitionMap中的存储bean情况：
-![此时beanDefinitionMap中的存储bean情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/%E6%AD%A4%E6%97%B6beanDefinitionMap%E4%B8%AD%E7%9A%84%E5%AD%98%E5%82%A8bean%E6%83%85%E5%86%B5.png)
+![此时beanDefinitionMap中的存储bean情况](../../../../../_assets/cf9039a040463c803e667a69.webp)

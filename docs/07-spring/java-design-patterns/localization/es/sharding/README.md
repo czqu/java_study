@@ -13,7 +13,7 @@ El patrón sharding significa dividir el almacén de datos en particiones horizo
 Un fragmento es un almacén de datos en sí mismo (puede contener los datos de muchas entidades de diferentes tipos), que se ejecuta en un servidor que actúa como nodo de almacenamiento.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/sharding/etc/sharding.urm.png "Sharding pattern class diagram")
+![alt text](../../../../../_assets/fe18179b7468abc5881eee32.webp "Sharding pattern class diagram")
 
 ## Aplicabilidad
 Este patrón ofrece las siguientes ventajas:

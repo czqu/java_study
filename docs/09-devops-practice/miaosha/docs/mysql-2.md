@@ -21,7 +21,7 @@
      
 **执行计划内容**
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql1.png)
+![整体流程](../../../_assets/f5dd543bafd7386be62adb70.png)
 
      ID列：数据为一组数字表示执行select语句的顺序 
           id值相同的时候执行顺序由上至下
@@ -187,23 +187,23 @@
   
       EXPLAIN SELECT * FROM `miaosha_mysql_test` WHERE userid='2222' and mobile='166011'
  
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql2.png)
+![整体流程](../../../_assets/4b0eaeda17b374d7d1c4d71f.png)
      
       无索引可用
       
       EXPLAIN SELECT * FROM `miaosha_mysql_test` WHERE  mobile='166011' ; 
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql3.png)
+![整体流程](../../../_assets/61b4492c660213332d5673e7.png)
 
       有索引可用
       
       EXPLAIN SELECT * FROM `miaosha_mysql_test` WHERE  userid='2222' or mobile='166011' ; 
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql4.png)
+![整体流程](../../../_assets/98d3612d2df9400f37afa8e3.png)
 
       有索引可用
       
- ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql5.png)
+ ![整体流程](../../../_assets/c187c2ac0dbdd9c7ce0c944f.png)
 
       有索引可用 当然这才是正确的用法！！！
       
@@ -216,17 +216,17 @@
       CREATE INDEX monthsingle  ON miaosha_mysql_test(month);
      
      EXPLAIN SELECT * FROM `miaosha_mysql_test` WHERE userid='2222' and mobile='166011' and month=1;
- ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql7.png)
+ ![整体流程](../../../_assets/6bb42362c7a448c6ac53db30.png)
      
      只是用了useridsingle 有索引可用 
      
      EXPLAIN SELECT * FROM `miaosha_mysql_test` WHERE mobile='13281899972' AND month='2018-04'
 
- ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql8.png)
+ ![整体流程](../../../_assets/132dbced06d09cac59c18aa6.png)
 
      EXPLAIN SELECT * FROM `miaosha_mysql_test` WHERE  userid='2222' OR mobile='13281899972' 
      
- ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/mysql9.png)
+ ![整体流程](../../../_assets/d84828d995eb1fce91d8d0d8.png)
       
       有索引可用 都用上了
 **多个单列索引在多条件查询时只会生效第一个索引！所以多条件联合查询时最好建联合索引！**

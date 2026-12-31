@@ -11,7 +11,7 @@ tags:
   - "Database Design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0096-dbshards.png)
+![](../../../../_assets/12b0fc5bd2a22b9f3dc266cc.webp)
 
 In this concise and visually engaging resource, we break down the key concepts of database partitioning, explaining both vertical and horizontal strategies.
 

@@ -23,7 +23,7 @@
 Publishing your plugin is the primary way to make it available to other builds.
 While you can publish to private repositories to restrict access, publishing to the link:https://plugins.gradle.org[{portal}] makes your plugin discoverable and usable worldwide.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-portal-page.png[]
+image::../../../../../_assets/28a9066f2fc65a793fddf670.webp[]
 
 [[account_setup]]
 == Account setup
@@ -35,7 +35,7 @@ Before publishing, create a {portal} account and generate an API key:
 
 TIP: You can also retrieve your API key using the `login` task when the `plugin-publish` plugin is applied.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-portal-registration-page.png[]
+image::../../../../../_assets/76b4066928d84641468f1314.webp[]
 
 Provide the credentials as Gradle properties (`gradle.publish.key` and `gradle.publish.secret`), usually in <<build_environment.adoc#sec:gradle_configuration_properties,`$HOME/.gradle/gradle.properties`>>, or supply them via environment variables (`GRADLE_PUBLISH_KEY` and `GRADLE_PUBLISH_SECRET`), which is convenient for CI/CD.
 
@@ -96,7 +96,7 @@ include::sample[dir="snippets/reference/plugin-development/publishingPlugins/kot
 include::sample[dir="snippets/reference/plugin-development/publishingPlugins/groovy",files="build.gradle[tags=plugin_example]"]
 ====
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-portal-plugin-page.png[]
+image::../../../../../_assets/f44b079bd1706a4b7b81229c.webp[]
 
 [[sources_and_javadoc]]
 === Sources and Javadoc
@@ -120,7 +120,7 @@ The {portal} highlights plugins that declare support for opt-in Gradle features 
 Users are often hesitant to enable a feature like <<configuration_cache.adoc#config_cache,Configuration Cache>> or <<isolated_projects.adoc#isolated_projects,Isolated Projects>> when they can't tell whether their plugins support it.
 Declaring compatibility removes that uncertainty, making your plugin more discoverable and boosting its ranking in Portal search results.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-portal-example.png[]
+image::../../../../../_assets/7f1de2977e856847fcd587e7.webp[]
 
 NOTE: Declaring compatibility with Isolated Projects requires {publishplugin} v2.2.1 or later. There is currently no IP-compatible badge available.
 

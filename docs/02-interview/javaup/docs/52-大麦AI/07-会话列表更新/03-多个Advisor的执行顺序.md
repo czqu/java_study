@@ -16,7 +16,7 @@ import VipInline from '@site/src/components/VipInline';
 
 官网关于 advisor 的详细介绍：[https://docs.spring.io/spring-ai/reference/api/advisors.html](https://docs.spring.io/spring-ai/reference/api/advisors.html)
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E4%BC%9A%E8%AF%9D%E6%A0%87%E9%A2%98/advisor.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/a14a65af45ff765582379856.webp" alt="表关系" width="100%" />
 
 当涉及 **多个 Advisor** 的时候，理解 **before 和 after 的执行顺序** 是非常重要的。
 

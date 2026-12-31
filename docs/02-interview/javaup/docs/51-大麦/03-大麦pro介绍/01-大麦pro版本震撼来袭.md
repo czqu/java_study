@@ -42,14 +42,14 @@ damai_pro 是在原有的 damai 项目做了一次重大的升级！不仅保留
 
 为的就是让小伙伴去面试时，能做到无论面试问什么，问的多么的抠细节，用 damai_pro 项目全都能回答上来！
 
-![一、大麦pro介绍：架构难点问题解决](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E6%9E%B6%E6%9E%84%E9%9A%BE%E7%82%B9%E9%97%AE%E9%A2%98%E8%A7%A3%E5%86%B3.png)
+![一、大麦pro介绍：架构难点问题解决](../../../../../_assets/80dba4e0668e5af5fbfefd67.webp)
 
 ## 二、大麦pro细节的优化
 damai_pro 除了解决上述提到的各种中间件宕机和数据库丢失的问题外，还对原有的逻辑进一步做了优化，将逻辑进行再次解耦，学习起来更加的清晰！
 
 并且在数据方面也升级了可靠性，做到 **应该高可用的业务，那就高可用。应该强一致性的业务，那就强一致性。** 解决之前数据在极端的情况下可能会丢失的问题。
 
-![二、大麦pro细节的优化：对账](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AF%B9%E8%B4%A6.png)
+![二、大麦pro细节的优化：对账](../../../../../_assets/ae1bd94c97d6233292f26933.webp)
 
 ## 三、大麦pro的动态压测
 
@@ -122,7 +122,7 @@ damai_pro 除了解决上述提到的各种中间件宕机和数据库丢失的�
 大麦普通版本的代码量就已经很惊人了，不包含注释和空行，就只是Java代码本身，就达到了将近 <font size="5" color="#5575f6"> **2.5万行** </font> 代码
 
 因为是真正的企业级别项目，又是高并发业务，所以要考虑的细节有很多很多，又加上了很多的亮点设计，所以代码量就会比较多，也说明了不是其他的玩具项目能比的
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%A4%A7%E9%BA%A6%E4%BB%A3%E7%A0%81%E8%A1%8C%E6%95%B0.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/ecbcb772402dfeb8e9041f69.webp" alt="表关系" width="100%" />
 
 
 ### 6.2 大麦pro版本的代码数量
@@ -130,7 +130,7 @@ damai_pro 除了解决上述提到的各种中间件宕机和数据库丢失的�
 
 这是因为大麦pro解决了 **各种中间件宕机**、**数据不一致**、**数据丢失** 等问题，又加上了 **自动异常处理**、**消息记录**、**动态压测**、**后台管理系统**，**分库分表扩容**，所以代码量自然就会更多
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%A4%A7%E9%BA%A6pro%E4%BB%A3%E7%A0%81%E8%A1%8C%E6%95%B0.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/6b0c4a298a77aa2793f4517d.webp" alt="表关系" width="100%" />
 
 <br/>
 <br/>

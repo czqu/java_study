@@ -53,7 +53,7 @@ There are two special processors in the topology:
   * **Source Processor** : A source processor is a special type of stream processor that does not have any upstream processors. It produces an input stream to its topology from one or multiple Kafka topics by consuming records from these topics and forwarding them to its down-stream processors.
   * **Sink Processor** : A sink processor is a special type of stream processor that does not have down-stream processors. It sends any received records from its up-stream processors to a specified Kafka topic.
 
-Note that in normal processor nodes other remote systems can also be accessed while processing the current record. Therefore the processed results can either be streamed back into Kafka or written to an external system. ![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-architecture-topology.jpg)
+Note that in normal processor nodes other remote systems can also be accessed while processing the current record. Therefore the processed results can either be streamed back into Kafka or written to an external system. ![](../../../../../../_assets/7b9adf117bdcd6d44383406a.webp)
 
 Kafka Streams offers two ways to define the stream processing topology: the [**Kafka Streams DSL**](/{version}/streams/developer-guide/dsl-api/) provides the most common data transformation operations such as `map`, `filter`, `join` and `aggregations` out of the box; the lower-level [**Processor API**](/{version}/streams/developer-guide/processor-api/) allows developers define and connect custom processors as well as to interact with state stores. 
 
@@ -104,7 +104,7 @@ Before we discuss concepts such as [aggregations](/{version}/streams/developer-g
 
 A simple form of a table is a collection of key-value pairs, also called a map or associative array. Such a table may look as follows: 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-table-duality-01.png) The **stream-table duality** describes the close relationship between streams and tables. 
+![](../../../../../../_assets/3df39b82a161d024bd6cf14b.png) The **stream-table duality** describes the close relationship between streams and tables. 
 
   * **Stream as Table** : A stream can be considered a changelog of a table, where each data record in the stream captures a state change of the table. A stream is thus a table in disguise, and it can be easily turned into a "real" table by replaying the changelog from beginning to end to reconstruct the table. Similarly, in a more general analogy, aggregating data records in a stream - such as computing the total number of pageviews by user from a stream of pageview events - will return a table (here with the key and the value being the user and its corresponding pageview count, respectively).
   * **Table as Stream** : A table can be considered a snapshot, at a point in time, of the latest value for each key in a stream (a stream's data records are key-value pairs). A table is thus a stream in disguise, and it can be easily turned into a "real" stream by iterating over each key-value entry in the table.
@@ -113,11 +113,11 @@ A simple form of a table is a collection of key-value pairs, also called a map o
 
 Let's illustrate this with an example. Imagine a table that tracks the total number of pageviews by user (first column of diagram below). Over time, whenever a new pageview event is processed, the state of the table is updated accordingly. Here, the state changes between different points in time - and different revisions of the table - can be represented as a changelog stream (second column). 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-table-duality-02.png)
+![](../../../../../../_assets/664940d657324268f5c528a5.webp)
 
 Interestingly, because of the stream-table duality, the same stream can be used to reconstruct the original table (third column): 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-table-duality-03.png)
+![](../../../../../../_assets/341eca444a1efd592ef72428.webp)
 
 The same mechanism is used, for example, to replicate databases via change data capture (CDC) and, within Kafka Streams, to replicate its so-called state stores across machines for fault-tolerance. The stream-table duality is such an important concept that Kafka Streams models it explicitly via the KStream, KTable, and GlobalKTable interfaces. 
 

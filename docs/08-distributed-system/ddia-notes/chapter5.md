@@ -1,7 +1,7 @@
 作者：负雪明烛
 时间：2021 年 10 月 11 日
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1633923682686-beddb09a-ce6f-4b66-8f62-13638fd9e614.png)
+![image.png](../../_assets/391bc6ced99f0b04a6a782e0.webp)
 复制的目的：
 
 - 使得数据与用户在地理上接近（从而减少延迟）
@@ -35,13 +35,13 @@
    1. 每个追随者从领导者拉取日志，并相应更新其本地数据库副本，方法是按照领导者处理的相同顺序应用所有写入。
 3. 当客户想要从数据库中读取数据时，它可以向领导者或追随者查询。 但只有领导者才能接受写操作（从客户端的角度来看从库都是只读的）。
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1633924374819-0ece53d9-407b-4e36-85a9-fb86002e8813.png)
+![image.png](../../_assets/8bb4138d1e7782d29cebfadf.webp)
 
 ### 同步复制与异步复制
 
 复制系统的一个重要细节是：复制是 **同步（synchronously）** 发生还是 **异步（asynchronously）** 发生。 
 以用户更新头像为例：
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1633924579509-1a1cae9b-44e4-4b1d-8f99-c53605ae7d65.png)
+![image.png](../../_assets/bea8c78d01235f288d23f701.webp)
 
 - 从库 1 的复制是同步的
 - 从库 2 的复制是异步的
@@ -150,7 +150,7 @@ PostgreSQL和Oracle等使用这种复制方法。
 ### 读己之写
 
 如果用户把数据提交到了主库，但是主从有延迟，用户马上看数据的时候请求的从库，会感觉到数据丢失。
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634010046347-89c15b17-1b17-4529-ab81-020cd881c20e.png)
+![image.png](../../_assets/35937482c3e1d324d229abfa.webp)
 此时需要「读写一致性」，也成为读己之写一致性。
 技术：
 
@@ -168,7 +168,7 @@ PostgreSQL和Oracle等使用这种复制方法。
 
 用户可能会遇到**时光倒流**。
 第一次请求到从库看到了评论，第二次请求到另外一个从库发现评论消失。
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634010649056-d413d411-3b1d-4bd8-9702-79d182dee7af.png)
+![image.png](../../_assets/ee1bd0cb35c566ef5b6d325b.webp)
 单调读保证了这种异常不会发生。
 方法：
 
@@ -179,7 +179,7 @@ PostgreSQL和Oracle等使用这种复制方法。
 
 一系列事件可能出现前后顺序不一致问题。比如回答可能在提问之前发生。
 这是分区（分片）数据库中的一个特殊问题：不同分区之间独立，不存在全局写入顺序。
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634010909693-6cc91fe9-aa0c-4e73-82c9-585646a15281.png)
+![image.png](../../_assets/ffcdee444f1a2cbb8a60c116.webp)
 需要「一致前缀读」。
 方法：
 
@@ -208,7 +208,7 @@ PostgreSQL和Oracle等使用这种复制方法。
 - 每个数据中心内部使用常规的主从复制；
 - 数据中心之间，每个数据中心的主库都会将其更改复制到其他数据中心的主库中。
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634094581707-9d2d4ff2-0d5d-43b2-8210-2cf7b2d16684.png)
+![image.png](../../_assets/0b8a4a9dc2d59c490461e6da.webp)
 运维多个数据中心时，单主和多主的适应情况比较：
 _**性能**_
 
@@ -249,7 +249,7 @@ _**容忍网络问题**_
 
 - 多领导者复制的最大问题是可能发生写冲突，因此需要解决冲突。
 - 单主数据库没有这个问题。
-- 假如两个用户同时修改标题：![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634184003537-ae0266a3-83f2-43a1-ab73-37f83264c59c.png)
+- 假如两个用户同时修改标题：![image.png](../../_assets/eb70576a48fb18549a8e1277.webp)
 
 #### 同步与异步冲突检测
 
@@ -308,7 +308,7 @@ _**读时执行**_
 - 只有两个领导者时，只有一个合理的拓扑：互相写入。
 - 当有两个以上的领导，拓扑很多样：
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634524795875-25e044c1-fc7d-47dc-a871-1af2fb3f5edd.png)
+![image.png](../../_assets/36cd4b9207ee03af01ecaecb.webp)
 
 - 最普遍的是全部到全部；
 - MySQL 仅支持环形拓扑。
@@ -328,7 +328,7 @@ _**读时执行**_
 
 - 网络问题导致消息顺序错乱
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634525242078-5d57538c-fd13-4851-8962-c1934768e7fb.png)
+![image.png](../../_assets/232d227d80caad764fc3af14.webp)
 
 - 写入时添加时间戳是不够的的。
 - 解决办法是**版本向量技术**。
@@ -343,7 +343,7 @@ _**读时执行**_
 ### 当节点故障时写入数据库
 
 - 无主复制中，故障切换不存在。
-- ![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634525826378-4b5748b1-8aeb-432b-87c4-df37043b3093.png)
+- ![image.png](../../_assets/01af224d8e33804b346913c5.webp)
 - 如果一个副本故障或下线，重启后提供的数据是落后的。
 - 解决办法：客户端同时请求多个副本，根据版本号确定最新值。
 
@@ -371,7 +371,7 @@ _**反熵过程（Anti-entropy process）**_
 - （只要$w + r> n$，我们期望在读取时获得最新的值，因为r个读取中至少有一个节点是最新的。遵循这些r值，w值的读写称为**法定人数（quorum）**的读和写】。你
 - 可以认为，r和w是有效读写所需的最低票数。
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634526392535-4dbeee65-03f3-4e68-b773-a16de3ee6a6f.png)
+![image.png](../../_assets/94ff25ae21a7221da3863b5b.webp)
 
 ### 法定人数一致性的局限性
 
@@ -440,7 +440,7 @@ _**反熵过程（Anti-entropy process）**_
 - 读修复和提示移交期间也可能会发生冲突。
 
 写入顺序问题举例：
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634527751198-153aefb3-fe42-4de1-904a-97e272306e17.png)
+![image.png](../../_assets/b30613583d3b672b72467251.webp)
 
 #### 最后写入胜利（丢弃并发写入）
 
@@ -478,9 +478,9 @@ _**反熵过程（Anti-entropy process）**_
 
 一个算法，可以确定两个操作是否是并发的，还是先后关系。
 两个客户端同时向一个购物车添加项目，注意版本号：
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634529153036-dc1f314e-86a1-4686-8278-ffe21eeb0e8f.png)
+![image.png](../../_assets/f22e7305b243a53b2f1dd761.webp)
 操作依赖关系：
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1634529187023-f51ea218-f1b9-42a9-b432-ca95663bb44a.png)
+![image.png](../../_assets/35d0d54651da4e15835b2df5.webp)
 
 - 客户端永远不会完全掌握服务器上的数据，因为总是有另一个操作同时进行。 
 - 但是，旧版本的值最终会被覆盖，并且不会丢失任何写入。

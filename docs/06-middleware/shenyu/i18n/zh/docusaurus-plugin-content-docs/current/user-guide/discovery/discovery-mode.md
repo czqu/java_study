@@ -15,13 +15,13 @@ Discovery
 ### 1.2 设计
 
 - 模块设计图
-![discovery-design.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/discovery-design.png)
+![discovery-design.png](../../../../../../../../_assets/f6002481da7b129cb245e791.webp)
 
 
 
 - 数据库设计
 
-![db-design.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/db-design.png)
+![db-design.png](../../../../../../../../_assets/86ec3ea5c6fe3a0533334d9a.webp)
 
 
 ### 1.3 模块功能
@@ -58,16 +58,16 @@ LOCAL, ZOOKEEPER, NACOS, EUREKA, ETCD
   并填写服务发现名称、注册服务器URL、注册中心配置参数等：
 
 
-![config-discovery-plugin-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/config-discovery-plugin-zh.png)
+![config-discovery-plugin-zh.png](../../../../../../../../_assets/8da2bc358e228f6a509186e1.webp)
 
-![config-discovery-plugin-modal-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/config-discovery-plugin-modal-zh.png)
+![config-discovery-plugin-modal-zh.png](../../../../../../../../_assets/ec7d1a055f472ee792566323.webp)
 
 #### 2.1.2 在选择器中使用
 
 - 点击 `添加选择器`，在新增选择器页面中，我们发现 `类型` 强制选择刚才配置的插件级监听模式，表示所添加的选择器也将采用相同的配置。
   此时，仅需输入需要监听的 `监听节点` ：
 
-  ![add-selector-under-plugin-discovery-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/add-selector-under-plugin-discovery-zh.png)
+  ![add-selector-under-plugin-discovery-zh.png](../../../../../../../../_assets/51c11a4dca5d6d63474d7820.webp)
 
 - 这里的 `转换处理` 是指，ShenYu 规定的 upstream 注册数据是以下 JSON 格式传输，包括：
   - url: upstream 的 url
@@ -96,17 +96,17 @@ LOCAL, ZOOKEEPER, NACOS, EUREKA, ETCD
 - 在支持 Discovery 模块的插件中，点击 `添加选择器`，在 `服务发现` 标签页中，
   配置类型、监听节点、服务器URL列表、注册中心参数等字段内容，配置内容仅对当前选择器有效，每次新增选择器需要重新配置。
 
-![add-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/add-selector-zh.png)
+![add-selector-zh.png](../../../../../../../../_assets/1717ed714e576af0056729a6.webp)
 
 - 对于Divide、gRPC、Websocket插件，添加选择器页面有 `导入后台服务发现配置` 功能，
   指的是，如果服务接入 ShenYu 网关时配置了 shenyu-discovery 相关的属性（见配合shenyu-client使用），可以选择导入并沿用后台的配置，如下图我们首先点击 `导入后台服务发现配置` 查看后台配置:
 
-![config-import-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/config-import-zh.png)
+![config-import-zh.png](../../../../../../../../_assets/76374ababb8fc90cf0eccda7.webp)
 
 - 如果确认导入，点击后台配置弹出框中的 `导入` 按钮后，后台的服务发现属性将会自动填充进表单，
   此时仅需要再配置监听节点：
 
-![after-import-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/after-import-zh.png)
+![after-import-zh.png](../../../../../../../../_assets/9c5cc03add3e3e02f888b192.webp)
 
 > **注意**：如果确认导入后台配置，后台的服务发现属性将会自动填充进表单，并沿用之前的discovery对象，
 此时，在表单中修改服务发现属性将无效，依然保持后台配置。
@@ -121,7 +121,7 @@ LOCAL, ZOOKEEPER, NACOS, EUREKA, ETCD
 - local模式只支持**选择器级别**的配置。无需接入注册中心，用户需要手动维护 upstream 列表。这里的列表是一个可编辑表格，
   点击表格每行的 `编辑` 按钮，可以对 upstream 的每个参数进行修改：
 
-![local-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/local-selector-zh.png)
+![local-selector-zh.png](../../../../../../../../_assets/8686855ef40fac77ae25fd56.webp)
 
 #### 为 Divide 上游节点添加标签 {#divide-labels}
 
@@ -171,7 +171,7 @@ prepare_upstream 127.0.0.1:8082 '{"labels":{"release":"canary"}}' > canary.json
 - 这些模式下，网关会动态地从注册中心获取服务实例信息，服务实例的新增、下线、修改等，将会实时显示在 upstream 列表中。
 
 
-![zk_dict.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/zk_dict_zh.png)
+![zk_dict.png](../../../../../../../../_assets/a05b5d2d3003e60fe45a30fd.webp)
 
 ## 4. 配合 Shenyu-client 使用
 
@@ -188,22 +188,22 @@ prepare_upstream 127.0.0.1:8082 '{"labels":{"release":"canary"}}' > canary.json
 - shenyu-client 默认为 Local模式，无需进行特殊的 discovery 配置，便可以自动把当前服务注册上去；
 - 对于自动注册上来的服务，可以手动在页面的upstream列表进行添加、修改和删除：
 
-![local-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/local-selector-zh.png)
+![local-selector-zh.png](../../../../../../../../_assets/8686855ef40fac77ae25fd56.webp)
 
 #### 4.2.2 不使用shenyu-client
 
 
 - 如果不使用shenyu-client，也可以手动在 `添加选择器` 的 `服务发现` 标签页上添加、修改、删除服务信息：
 
-![add-selector-local-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/add-selector-local-zh.png)
+![add-selector-local-zh.png](../../../../../../../../_assets/48349019440a762cd450f7e9.webp)
 
 - 配置选择器其他信息：
 
-![add-selector-basic-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/add-selector-basic-zh.png)
+![add-selector-basic-zh.png](../../../../../../../../_assets/ac303664c17601231c5005e6.webp)
 
 - 配置规则：
 
-![rule-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/rule-zh.png)
+![rule-zh.png](../../../../../../../../_assets/a65fb81ddb63d21fa1d732d2.webp)
 
 - 测试连接
 
@@ -253,11 +253,11 @@ shenyu:
 - 启动服务 shenyu-examples-http
 - 服务注册成功，在选择器页面可以看到自动注册上来的服务实例列表：
 
-![zk-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/zk-selector-zh.png)
+![zk-selector-zh.png](../../../../../../../../_assets/966a7860b3d3e769a450c7e4.webp)
 
 - 用户可以点击服务实例列表中的 `编辑`，对服务实例信息进行编辑（非Local模式下，URL由注册中心维护，不可手动编辑）：
 
-![edit-zk-upstream-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/edit-zk-upstream-zh.png)
+![edit-zk-upstream-zh.png](../../../../../../../../_assets/db744f4b9ee7b35e032315d8.webp)
 
 - 测试连接
 
@@ -303,7 +303,7 @@ shenyu:
 
 - 启动服务 shenyu-examples-http，同样地，在选择器页面可以看到自动注册上来的服务实例列表，并可进行编辑：
 
-![etcd-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/etcd-selector-zh.png)
+![etcd-selector-zh.png](../../../../../../../../_assets/64ae31f1906c4a6ab85be022.webp)
 
 - 测试连接
 
@@ -349,7 +349,7 @@ shenyu:
 
 - 启动服务 shenyu-examples-http，同样地，在选择器页面可以看到自动注册上来的服务实例列表，并可进行编辑：
 
-![eureka-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/eureka-selector-zh.png)
+![eureka-selector-zh.png](../../../../../../../../_assets/7de6fc7c80af7cdf40451c93.webp)
 
 - 测试连接
 
@@ -392,7 +392,7 @@ shenyu:
 
 - 启动服务 shenyu-examples-http，同样地，在选择器页面可以看到自动注册上来的服务实例列表，并可进行编辑：
 
-![nacos-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/nacos-selector-zh.png)
+![nacos-selector-zh.png](../../../../../../../../_assets/1c940836d1e5e9513b72131e.webp)
 
 - 测试连接
 
@@ -406,7 +406,7 @@ hello! I'm Shenyu-Gateway System. Welcome!%
 实际上只有一个discovery对象（即：只能够配置同一套类型-服务器URL-服务发现参数），监听节点可以有多个。
 
 
-![ws-selector-zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/discovery/ws-selector-zh.png)
+![ws-selector-zh.png](../../../../../../../../_assets/6f8e9628eb43352f094794fa.webp)
 
 > **注意**：Divide插件和Grpc插件中，可以通过在application.yml文件中配置protocol来修改协议，Websocket
 插件的协议默认均为ws

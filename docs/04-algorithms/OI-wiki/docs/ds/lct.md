@@ -65,11 +65,11 @@ Splay Tree 是 LCT 的基础，但是 LCT 用的 Splay Tree 和普通的 Splay �
 
 现在我们有一棵原树，如图所示．（加粗边是实边，虚线边是虚边．）
 
-![tree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-atree-1.svg)
+![tree](../../../../_assets/5c6f6580f4bed626564b34fe.svg)
 
 由刚刚的定义，辅助树的结构如图所示．
 
-![auxtree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-atree-2.svg)
+![auxtree](../../../../_assets/a467375b9ae0c691177fa875.svg)
 
 ### 考虑原树和辅助树的结构关系
 
@@ -165,15 +165,15 @@ Splay Tree 是 LCT 的基础，但是 LCT 用的 Splay Tree 和普通的 Splay �
 
 -   我们有这样一棵树，实线为实边，虚线为虚边．
 
-    ![initial tree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-access-1.svg)
+    ![initial tree](../../../../_assets/3d8e8e254b16c9dcc9888627.svg)
 
 -   它的辅助树可能长成这样（构图方式不同可能 LCT 的结构也不同）．
 
-    ![initial auxtree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-access-2.svg)
+    ![initial auxtree](../../../../_assets/e73328ab6f3f9387fe1a7c5a.svg)
 
 -   现在我们要 `Access(N)`，把 $A$ 到 $N$ 路径上的边都变为实边，拉成一棵 Splay．
 
-    ![access tree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-access-3.svg)
+    ![access tree](../../../../_assets/ae53c38ee8126d11019db92b.svg)
 
 -   实现的方法是从下到上逐步更新 Splay．
 
@@ -185,25 +185,25 @@ Splay Tree 是 LCT 的基础，但是 LCT 用的 Splay Tree 和普通的 Splay �
 
 -   于是原来的 AuxTree 就从下图变成了下下图．
 
-    ![step 1 auxtree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-access-4.svg)
+    ![step 1 auxtree](../../../../_assets/9ac1611dfd520f6501200643.svg)
 
 -   下一步，我们把 $N$ 指向的 Father $I$ 也旋转到 $I$ 的 Splay 树根．
 
 -   原来的实边 $I$—$K$ 要去掉，这时候我们把 $I$ 的右儿子指向 $N$，就得到了 $I$—$L$ 这样一棵 Splay．
 
-    ![step 2 auxtree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-access-5.svg)
+    ![step 2 auxtree](../../../../_assets/dfc2d24820026cb0de62c25f.svg)
 
 -   接下来，按照刚刚的操作步骤，由于 $I$ 的 Father 指向 $H$，我们把 $H$ 旋转到它所在 Splay Tree 的根，然后把 $H$ 的 rs 设为 $I$．
 
 -   之后的树是这样的．
 
-    ![step 3 auxtree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-access-6.svg)
+    ![step 3 auxtree](../../../../_assets/6d83b5b82bbdb635935e3529.svg)
 
 -   同理我们 `Splay(A)`，并把 $A$ 的右儿子指向 $H$．
 
 -   于是我们得到了这样一棵 AuxTree．并且发现 $A$—$N$ 的整个路径已经在同一棵 Splay 中了．
 
-    ![step final auxtree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/lct-access-7.svg)
+    ![step final auxtree](../../../../_assets/1ac988f2aae604fe7435ce0e.svg)
 
 再回顾一下 `Access` 的代码．
 

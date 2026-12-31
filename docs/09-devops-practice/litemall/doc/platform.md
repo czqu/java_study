@@ -32,7 +32,7 @@ litemall-db模块是一个普通的Spring Boot应用，基于mybatis框架实现
 * Mybatis Generator
 * Mybatis Generator非官方插件mybatis-generator-plugin
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/platform/db-main.png)
+![](../../../_assets/688ed76bed91de7b8d5a6db8.webp)
 
 这里litemall-db模块可以分成以下几种代码：
 
@@ -55,7 +55,7 @@ mybatis数据库访问代码是指dao接口代码、dao数据库XML文件和doma
 
 #### 2.2.1.1 自动生成代码
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/platform/mybatis-generator.png)
+![](../../../_assets/dbcc4b2ccb42c234ecb9e67f.webp)
 
 如上图所示，双击`mybatis-generator:generate`，则mybatis generator插件会：
 

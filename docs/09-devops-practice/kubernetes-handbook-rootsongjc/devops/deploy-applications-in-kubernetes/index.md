@@ -23,7 +23,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 下图为推荐的端到端架构与数据流。
 
-![端到端发布架构：开发者推送到 Git，CI 构建镜像推送到 OCI 仓库并扫描，Argo CD 同步到 Kubernetes 集群并经策略引擎校验，Argo Rollouts 渐进发布，可观测性反馈回 Argo CD](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/deploy-applications-in-kubernetes/end-to-end-release-architecture.svg)
+![端到端发布架构：开发者推送到 Git，CI 构建镜像推送到 OCI 仓库并扫描，Argo CD 同步到 Kubernetes 集群并经策略引擎校验，Argo Rollouts 渐进发布，可观测性反馈回 Argo CD](../../../../_assets/103e72ca10f1e085ec9cb399.svg)
 
 ## 示例应用简介
 
@@ -38,7 +38,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 在本地优先进行快速迭代，建议使用轻量 Kubernetes（k3d / kind）或远程 dev-cluster，并结合 Skaffold 或 Tilt 实现代码到容器的快速循环。这样可以保持与生产相近的环境并显著缩短反馈时间。
 
-![本地开发工作流：编辑代码、本地构建、Skaffold / Tilt 自动部署到 k3d / kind 集群，再通过日志与端口转发调试](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/deploy-applications-in-kubernetes/local-dev-workflow.svg)
+![本地开发工作流：编辑代码、本地构建、Skaffold / Tilt 自动部署到 k3d / kind 集群，再通过日志与端口转发调试](../../../../_assets/309bb5665483d52c4785b342.svg)
 
 建议工具与理由：
 
@@ -119,7 +119,7 @@ jobs:
 
 整体 GitOps 流程示意：
 
-![GitOps 工作流：开发者提交 Pull Request，CI 构建扫描后推送镜像并更新 Git 仓库 manifests，Argo CD 同步到 Kubernetes 集群，由 Argo Rollouts 渐进发布](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/deploy-applications-in-kubernetes/gitops-workflow.svg)
+![GitOps 工作流：开发者提交 Pull Request，CI 构建扫描后推送镜像并更新 Git 仓库 manifests，Argo CD 同步到 Kubernetes 集群，由 Argo Rollouts 渐进发布](../../../../_assets/cf04632935ceadf3ec9dd7f8.svg)
 
 ArgoCD 优势：自动化同步、回滚、审计（历史记录）、多集群支持。实践中建议：
 

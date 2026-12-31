@@ -11,7 +11,7 @@ tags:
   - "Performance"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0406-how-wasm-work.jpeg)
+![](../../../../_assets/c453dd7d84930727fb29087b.webp)
 
 What is **web assembly** (WASM)? Why does it attract so much attention?
 

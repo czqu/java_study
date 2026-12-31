@@ -373,24 +373,24 @@ WHERE latitude IS NOT NULL AND longitude IS NOT NULL;
 
 <div className="ch-image-md">
   <Frame>
-    ![欧洲兴趣点密度图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/visualization_1.webp)
+    ![欧洲兴趣点密度图](../../../../../_assets/1dc85e48028bf2018b3fd48e.webp)
   </Frame>
 </div>
 
 <div className="ch-image-md">
   <Frame>
-    ![日本的清酒吧](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/visualization_2.webp)
+    ![日本的清酒吧](../../../../../_assets/54184c1c0b796d0f849800c6.webp)
   </Frame>
 </div>
 
 <div className="ch-image-md">
   <Frame>
-    ![ATM](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/visualization_3.webp)
+    ![ATM](../../../../../_assets/fb1b2766506638806da9dff7.webp)
   </Frame>
 </div>
 
 <div className="ch-image-md">
   <Frame>
-    ![按国家分类的欧洲兴趣点地图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/visualization_4.webp)
+    ![按国家分类的欧洲兴趣点地图](../../../../../_assets/507802c3b4b72dda8e146825.webp)
   </Frame>
 </div>

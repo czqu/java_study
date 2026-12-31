@@ -36,7 +36,7 @@ Wikipedia says
 
 Flowchart
 
-![Game Loop flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/game-loop/etc/game-loop-flowchart.png)
+![Game Loop flowchart](../../../_assets/ae0d17f6e2a6f9b8618409c2.webp)
 
 ## Programmatic Example of Game Loop Pattern in Java
 

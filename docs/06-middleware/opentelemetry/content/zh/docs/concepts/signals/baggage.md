@@ -25,7 +25,7 @@ Span、中间某个服务的指标，以及沿途的一些日志中都能使用�
 Baggage，`clientId` 就可以用于添加到任何额外的 Span、指标或日志中。此外，
 插桩会自动为你传播 Baggage。
 
-![OTel Baggage](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/signals/otel-baggage.svg)
+![OTel Baggage](../../../../../../../_assets/7affb118394f8620b5ea78c5.svg)
 
 ## OTel Baggage 应该用于什么？ {#why-should-otel-baggage-be-used-for}
 
@@ -37,7 +37,7 @@ Baggage 最适合用于将请求开始时通常可用的信息，传递到后续
 你就可以更轻松地回答“哪些用户遇到的数据库调用最慢？”这样的问题。
 你还可以在记录下游操作的日志时，将相同的用户 ID 包含在日志数据中。
 
-![OTel Baggage](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/signals/otel-baggage-2.svg)
+![OTel Baggage](../../../../../../../_assets/cca4123bd60da1269fd423e0.svg)
 
 ## Baggage 的安全注意事项 {#baggage-security-considerations}
 

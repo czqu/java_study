@@ -24,7 +24,7 @@ VARIANT 的基本调优需要回答三个问题：最多自动拆多少个子列
 
 `user_id` 和 `action` 每条记录都出现，其他字段只在部分记录中出现。如果自动拆列上限为 2，可以形成以下布局：
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-subcolumns-and-sparse-encoding.png" alt="user_id 和 action 拆成独立子列，其余路径按记录采用稀疏编码保存" width="720" />
+<img src="../../../../../../../_assets/fbca2124d14db6ef89609a43.webp" alt="user_id 和 action 拆成独立子列，其余路径按记录采用稀疏编码保存" width="720" />
 
 这里的“稀疏编码”指将未拆列路径及其值合并编码到稀疏列中，查询仍可按路径读取。Doris 表本身仍采用列式存储。
 
@@ -221,7 +221,7 @@ WHERE snapshot_time >= '2026-11-04 00:00:00'
 
 沿用之前的三条事件记录：`payload` 中都有 `user_id` 和 `action`，同时各自带有不同的活动、设备或实验字段。应用经常按 `user_id` 找到记录并返回整个 `payload`，也会按 `action` 做统计。
 
-<img src="https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/variant/variant-doc-mode-full-document.png" alt="开启 DOC mode 后，稀疏编码保存每条记录的完整 payload，user_id 和 action 同时拆成独立子列" width="720" />
+<img src="../../../../../../../_assets/a8c6cf7d84361ad7ad1dbe6e.webp" alt="开启 DOC mode 后，稀疏编码保存每条记录的完整 payload，user_id 和 action 同时拆成独立子列" width="720" />
 
 **建表配置。** 将自动子列上限设为 `2`，假设 `user_id` 和 `action` 被拆为独立子列。`variant_enable_doc_mode = true` 使稀疏编码保存每条记录的全部路径和值，包括已经拆出的 `user_id` 和 `action`：
 

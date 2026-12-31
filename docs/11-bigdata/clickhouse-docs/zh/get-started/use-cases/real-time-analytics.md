@@ -34,7 +34,7 @@ export const ExclusiveGroup = ({ name, children }) => {
 
 <div className="ch-image-lg">
   <Frame>
-    ![实时分析：摄取、转换和查询时间](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/rta-considerations.webp)
+    ![实时分析：摄取、转换和查询时间](../../../../../_assets/d46ad8d1c396133327ea5529.webp)
   </Frame>
 </div>
 
@@ -44,7 +44,7 @@ export const ExclusiveGroup = ({ name, children }) => {
   <div>
     <div className="ch-image-lg">
       <Frame>
-        ![ClickHouse 如何支撑实时分析](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/real-time-analytics-architecture.webp)
+        ![ClickHouse 如何支撑实时分析](../../../../../_assets/7e2e16b6b2a7b89ce42a5d6a.webp)
       </Frame>
     </div>
   </div>

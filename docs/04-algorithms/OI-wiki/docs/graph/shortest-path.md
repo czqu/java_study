@@ -279,13 +279,13 @@ Johnson 和 Floyd 一样，是一种能求出无负环图上任意两点间最�
 
 但这样的方法是错误的．考虑下图：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/shortest-path1.svg)
+![](../../../../_assets/90aabae267428db2af7e523b.svg)
 
 $1 \to 2$ 的最短路为 $1 \to 5 \to 3 \to 2$，长度为 $−2$．
 
 但假如我们把每条边的边权加上 $5$ 呢？
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/shortest-path2.svg)
+![](../../../../_assets/d8cf59436569fa95bc8035f7.svg)
 
 新图上 $1 \to 2$ 的最短路为 $1 \to 4 \to 2$，已经不是实际的最短路了．
 

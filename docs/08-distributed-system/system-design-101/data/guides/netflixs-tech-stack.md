@@ -13,7 +13,7 @@ tags:
 
 This post is based on research from many Netflix engineering blogs and open-source projects. If you come across any inaccuracies, please feel free to inform us.
 
-![](https://assets.bytebytego.com/diagrams/0286-netflix-tech-stack.png)
+![](../../../../_assets/fcdaf480a25d0935c06196b4.webp)
 
 *   Mobile and web: Netflix has adopted Swift and Kotlin to build native mobile apps. For its web application, it uses React.
 

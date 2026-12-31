@@ -271,11 +271,11 @@ Flags:
 
 DM 增量校验（validator）的简要架构如下所示：
 
-![validator summary](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/dm-validator-summary.jpg)
+![validator summary](../../../_assets/dee1fcd3acb43325935b46e3.webp)
 
 增量数据校验的工作生命周期如下所示：
 
-![validator lifecycle](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/dm-validator-lifecycle.jpg)
+![validator lifecycle](../../../_assets/4c586fb6574fb8783629ea20.webp)
 
 增量数据校验的具体处理流程如下：
 

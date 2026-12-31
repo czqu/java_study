@@ -4,7 +4,7 @@
 
 栈的特点是后入先出
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/stack.png)
+![image.png](../../../_assets/1fa9691a4a5c76f47bb8fec2.png)
 
 根据这个特点可以临时保存一些数据，之后用到依次再弹出来，常用于 DFS 深度搜索
 
@@ -297,11 +297,11 @@ func dfs(grid [][]byte,i,j int)int{
 
 思路：求以当前柱子为高度的面积，即转化为寻找小于当前值的左右两边值
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/stack_rain.png)
+![image.png](../../../_assets/6c64df54d181f9d7ee42716c.webp)
 
 用栈保存小于当前值的左的元素
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/stack_rain2.png)
+![image.png](../../../_assets/4b2d3f3bfc3858c30eb4ee64.webp)
 
 ```go
 func largestRectangleArea(heights []int) int {

@@ -279,7 +279,7 @@ WHERE AI_FILTER(CONCAT(
 
 ### 函数执行流程
 
-![AI 函数执行流程图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/LLM-function-flowchart.png)
+![AI 函数执行流程图](../../../../_assets/67b1140eda95d7c607471912.webp)
 
 执行流程要点：
 

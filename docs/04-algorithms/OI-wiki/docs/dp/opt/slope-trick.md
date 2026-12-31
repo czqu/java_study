@@ -21,7 +21,7 @@ $$
 
 凸函数较为一般的定义是在 $\mathbf R$ 上给出的．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/slope-trick/epigraph-convex-def.svg)
+![](../../../../../_assets/1213831247c265e7eb1e7818.svg)
 
 ???+ abstract "$\mathbf R$ 上的凸函数"
     如果函数 $f:\mathbf R\rightarrow\mathbf R\cup\{\pm\infty\}$ 对于所有 $x,y\in\mathbf R$ 和 $\alpha\in(0,1)$ 都满足
@@ -59,7 +59,7 @@ $$
 
 算法竞赛中，很多函数仅在部分整数值处有定义．它们在一般情况下并不是（上文定义的）凸函数，因为它们的定义域不再是凸集．为了处理这种情形，需要单独定义离散点集上的函数的凸性．简单来说，需要首先对函数做线性插值，将其定义域拓展到区间，再判断它的凸性．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/slope-trick/epigraph-convex-discrete.svg)
+![](../../../../../_assets/e9aee4d278eaf6b620d61638.svg)
 
 ???+ abstract "离散点集上的凸函数"
     设 $S\subset\mathbf R$ 为离散点集，即对任意闭区间 $[a,b]$，$S\cap[a,b]$ 都是有限集．对于函数 $f:S\rightarrow\mathbf R\cup\{\pm\infty\}$，可以定义函数 $\tilde f:\mathbf R\rightarrow\mathbf R\cup\{\pm\infty\}$ 使得：
@@ -212,7 +212,7 @@ $$
 
 称为 $f$ 和 $g$ 的 **卷积下确界**[^inf-conv]（infimal convolution）．如果 $f$ 和 $g$ 都是凸函数，它们的卷积下确界也是凸函数．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/slope-trick/epigraph-convex-minkowski.svg)
+![](../../../../../_assets/dcaa0a2a18dd8688a61f1634.svg)
 
 ??? example "对图示的解释"
     如图所示，要求 $f$ 和 $g$ 的卷积下确界 $h$，可以将 $f$ 的图像（第三个图的红色虚线）上的每一个点都视作原点，在相应的坐标系内画出 $g$ 的图像（第三个图中的蓝色虚线）．当坐标系原点沿着 $f$ 的图像移动时，$g$ 的图像（上境图）移动的轨迹轮廓（即下凸壳），就是 $h$ 的图像．可以看出，$h$ 的每一个斜率段，都要么是 $f$ 的斜率段，要么是 $g$ 的斜率段：只是重新按照斜率大小排序了．这个过程中，$f$ 和 $g$ 的角色可以互换，即让 $f$ 的图像沿着 $g$ 的图像移动，得到的结果是一致的．
@@ -314,7 +314,7 @@ $$
 
 它的最小值就是 $f(\xi_{-1})=f(\xi_1)$，且可以在区间 $[\xi_{-1},\xi_1]$ 内任意位置取到．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/slope-trick/epigraph-convex-kinks.svg)
+![](../../../../../_assets/dc06aa0c76ed73a60c0025f9.svg)
 
 ### 例题：最小成本递增序列
 

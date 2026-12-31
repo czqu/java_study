@@ -52,7 +52,7 @@ _Depends on_: `war`
 The War plugin adds the following dependencies to tasks added by the Java plugin;
 
 .War plugin - tasks
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/warPluginTasks.png[]
+image::../../../../../_assets/2f6f0684092a9ebf53e8852a.png[]
 
 [[sec:war_dependency_management]]
 == Dependency management

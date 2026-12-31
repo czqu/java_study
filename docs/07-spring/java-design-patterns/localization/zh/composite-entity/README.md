@@ -108,7 +108,7 @@ Arrays.stream(console.getData()).forEach(LOGGER::info);
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/composite-entity/etc/composite_entity.urm.png "Composite Entity Pattern")
+![alt text](../../../../../_assets/c7d090d418f14f45b4544acd.webp "Composite Entity Pattern")
 
 ## 适用场景
 

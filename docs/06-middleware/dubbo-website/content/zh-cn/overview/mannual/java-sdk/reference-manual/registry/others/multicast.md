@@ -17,7 +17,7 @@ weight: 4
 
 Multicast 注册中心不需要启动任何中心节点，只要广播地址一样，就可以互相发现。
 
-![/user-guide/images/multicast.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/multicast.jpg)
+![/user-guide/images/multicast.jpg](../../../../../../../../../../_assets/c836126bf622e2823a570cf0.webp)
 
 ## 1 使用说明
 

@@ -12,7 +12,7 @@ Apache ShardingSphere 自动化 & 透明化了数据加密过程，让用户无�
 
 ### 整体架构
 
-![1](https://shardingsphere.apache.org/document/current/img/encrypt/1_cn_v2.png)
+![1](../../../../../../../_assets/9935261b864456e35b92b8ed.webp)
 
 加密模块将用户发起的 SQL 进行拦截，并通过 SQL 语法解析器进行解析、理解 SQL 行为，再依据用户传入的加密规则，找出需要加密的字段和所使用的加解密算法对目标字段进行加解密处理后，再与底层数据库进行交互。
 Apache ShardingSphere 会将用户请求的明文进行加密后存储到底层数据库；并在用户查询时，将密文从数据库中取出进行解密后返回给终端用户。
@@ -22,7 +22,7 @@ Apache ShardingSphere 会将用户请求的明文进行加密后存储到底层�
 
 在详解整套流程之前，我们需要先了解下加密规则与配置，这是认识整套流程的基础。加密配置主要分为三部分：数据源配置，加密算法配置，加密表配置，其详情如下图所示：
 
-![2](https://shardingsphere.apache.org/document/current/img/encrypt/2_cn_v3.png)
+![2](../../../../../../../_assets/c45c5820f4e382960355923a.webp)
 
 **数据源配置**：指数据源配置。
 
@@ -47,14 +47,14 @@ Apache ShardingSphere 接收到该 SQL，通过用户提供的加密配置，发
 **Apache ShardingSphere 将面向用户的逻辑列与面向底层数据库的密文列进行了列名以及数据的加密映射转换。** 
 如下图所示：
 
-![3](https://shardingsphere.apache.org/document/current/img/encrypt/3_cn_v2.png)
+![3](../../../../../../../_assets/41dc8180db7744d46dc8c518.webp)
 
 即依据用户提供的加密规则，将用户 SQL 与底层数据表结构割裂开来，使得用户的 SQL 编写不再依赖于真实的数据库表结构。
 而用户与底层数据库之间的衔接、映射、转换交由 Apache ShardingSphere 进行处理。
 
 下方图片展示了使用加密模块进行增删改查时，其中的处理流程和转换逻辑，如下图所示。
 
-![4](https://shardingsphere.apache.org/document/current/img/encrypt/4_cn_v3.png)
+![4](../../../../../../../_assets/fd745b435852d04705b1c696.png)
 
 ## 解决方案详解
 
@@ -88,7 +88,7 @@ Apache ShardingSphere 接收到该 SQL，通过用户提供的加密配置，发
 使用这套配置， Apache ShardingSphere 只需将 logicColumn 和 cipherColumn，assistedQueryColumn 进行转换，底层数据表不存储明文，只存储了密文，这也是安全审计部分的要求所在。
 整体处理流程如下图所示：
 
-![5](https://shardingsphere.apache.org/document/current/img/encrypt/5_cn_v2.png)
+![5](../../../../../../../_assets/cc604f2713b8f63a0ac733d5.webp)
 
 ## 中间件加密服务优势
 

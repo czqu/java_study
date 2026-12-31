@@ -73,7 +73,7 @@ false
 
 “我来画幅图，帮助你理解下。”看到三妹惊讶的表情，我耐心地说。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/string/intern-01.png)
+![](../../../../../_assets/0a4037d233e3fecb72b638ed.webp)
 
 “这下理解了吧？”我问三妹。
 
@@ -105,7 +105,7 @@ true
 
 “我再来画幅图，帮助你理解下。”
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/string/intern-02.png)
+![](../../../../../_assets/a8015dcd365388872ac6fd01.webp)
 
 “哇，我明白了！”三妹长舒一口气，大有感慨 intern 也没什么难理解的意味，“不过，我有一个疑惑，“二哥三妹”这个对象是什么时候创建的呢？”
 
@@ -149,4 +149,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

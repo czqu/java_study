@@ -15,7 +15,7 @@ description: generalContext插件
 * 如果用户不需要，可以把插件禁用。
 
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/general-context/general-context-open-zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/45a585221d7e8dffd4adb970.webp" width="70%" height="60%" />
 
 
 * 在网关的 `pom.xml` 文件中添加 `generalContext` 的支持。

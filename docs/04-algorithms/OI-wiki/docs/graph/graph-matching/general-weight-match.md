@@ -102,7 +102,7 @@ $x_e=1$ 的边是匹配边，$x_e=0$ 的边是非匹配边．和二分图一样�
 3.  SHRINK（缩花）：把花缩成一个点．
 4.  EXPAND（展开）：把花拆开．
 
-![general-weight-match-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/general-weight-match-1.svg)
+![general-weight-match-1](../../../../../_assets/fb8c9803a87fc53d0228d5ac.svg)
 
 在 AUGMENT 阶段时，因为所有未匹配点都会在不同的交错树上，所以当增广时两棵交错树的偶点连在一起，就表示找到了一条增广路．
 
@@ -168,7 +168,7 @@ vertex labeling 为 $0$ 的点最后将成为未匹配点．
 
 下面是嵌套花的例子．
 
-![general-weight-match-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/general-weight-match-2.svg)
+![general-weight-match-2](../../../../../_assets/decfd24509e0ed2145291681.svg)
 
 其中 $\{ 6, 5, 8\} \in b1,\{ b1, 4, 3, 2, 11, 10, 9\} \in b2$．存储为：
 
@@ -177,7 +177,7 @@ flower[b2] = {b1, 4, 3, 2, 11, 10, 9}
 flower[b1] = {6, 5, 8}
 ```
 
-![general-weight-match-3](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/general-weight-match-3.svg)
+![general-weight-match-3](../../../../../_assets/3b8f584e85753525edfaf9cf.svg)
 
 ```text
 flower[b2] = {9, b1, 4, 3, 2, 11, 10} 
@@ -188,7 +188,7 @@ flower[b1] = {5, 8, 6}
 --8<-- "docs/graph/code/graph-matching/general-weight-match/general-weight-match_1.cpp:state"
 ```
 
-![general-weight-match-4](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/general-weight-match-4.svg)
+![general-weight-match-4](../../../../../_assets/decfd24509e0ed2145291681.svg)
 
 ```text
 flower_from[b2][6] = b1 
@@ -210,7 +210,7 @@ flower_from[b1][6] = 6
 --8<-- "docs/graph/code/graph-matching/general-weight-match/general-weight-match_1.cpp:order"
 ```
 
-![general-weight-match-5](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/general-weight-match-5.svg)
+![general-weight-match-5](../../../../../_assets/3b8f584e85753525edfaf9cf.svg)
 
 如果使用 `get_pr(b2,11)`，`flower[b2]` 会变成 `{9,10,11,2,3,4,b1}`，并返回 2．
 

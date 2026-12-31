@@ -9,7 +9,7 @@ Given the five integers `m`, `n`, `maxMove`, `startRow`, `startColumn`, ret
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_1.png](https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_1.png)
+![https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_1.png](../../../../_assets/a3f9cddd468b6c5fbedf3f19.webp)
 
 ```
 Input: m = 2, n = 2, maxMove = 2, startRow = 0, startColumn = 0
@@ -18,7 +18,7 @@ Output: 6
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_2.png](https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_2.png)
+![https://assets.leetcode.com/uploads/2021/04/28/out_of_boundary_paths_2.png](../../../../_assets/7babe404741d135f17a72be8.webp)
 
 ```
 Input: m = 1, n = 3, maxMove = 3, startRow = 0, startColumn = 1

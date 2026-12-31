@@ -19,7 +19,7 @@ Kubernetes 遵循结构化的发布周期，每年约发布三次，每个周期
 
 下图展示了发布流程与关键里程碑：
 
-![发布流程与关键里程碑](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/release-management/release-process-milestones.svg)
+![发布流程与关键里程碑](../../../../_assets/1d40c3768927d20db7602252.svg)
 
 - **功能定义**：确定本周期计划纳入的特性，约第 4 周前完成增强提案（Enhancements Freeze）。
 - **实现阶段**：主要开发、集成测试与文档完善。
@@ -31,7 +31,7 @@ Kubernetes 遵循结构化的发布周期，每年约发布三次，每个周期
 
 版本规划涉及特性负责人、SIG 领导与 Release Team。增强提案需在前 4 周内准备完毕。
 
-![发布规划与里程碑管理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/release-management/release-planning-tracking.svg)
+![发布规划与里程碑管理](../../../../_assets/ce822e017e50b2caaaa3c3a4.svg)
 
 每个面向发布的 Issue 或 PR 需包含：
 
@@ -56,7 +56,7 @@ Kubernetes 采用语义化版本（SemVer）格式 **x.y.z**：
 
 Kubernetes 维护最近三个小版本的 release 分支，每个版本约有 14 个月的补丁支持（12 个月标准支持 + 2 个月维护模式）。
 
-![版本支持生命周期](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/release-management/version-support-lifecycle.svg)
+![版本支持生命周期](../../../../_assets/84e97143239d89f27773410d.svg)
 
 - **标准支持期**：前 12 个月，常规补丁与安全更新
 - **维护模式**：最后 2 个月，仅修复安全漏洞、依赖项与核心组件关键问题
@@ -144,7 +144,7 @@ Release Management 团队与 Security Response Committee 紧密协作，安全�
 
 每次发布会产出多种制品，均需签名验证。下图展示了发布周期与支持关系：
 
-![Kubernetes 版本发布与支持周期](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/release-management/release-and-support-cycle.svg)
+![Kubernetes 版本发布与支持周期](../../../../_assets/830d1b0eae3202313be3c879.svg)
 
 **二进制与镜像签名**：采用 [sigstore](https://sigstore.dev) 签名，可用 `cosign` 工具验证
 

@@ -11,7 +11,7 @@ tags:
   - "System Design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0105-id-generator.png)
+![](../../../../_assets/b3ad7cdbf4f12892e39919ee.webp)
 
 IDs are very important for the backend. Do you know how to generate globally unique IDs?
 

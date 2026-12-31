@@ -50,12 +50,12 @@ Apache SkyWalking 自 10.4 版本引入的 Virtual GenAI 能力，正是为了�
 * **预估成本** (Estimated Cost)
 
 如图：
-![provider-dashboard-1.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-05-virtual-genai-monitoring/provider-dashboard-1.png)
-![provider-dashboard-2.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-05-virtual-genai-monitoring/provider-dashboard-2.png)
-![provider-dashboard-3.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-05-virtual-genai-monitoring/provider-dashboard-3.png)
-![model-dashboard-1.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-05-virtual-genai-monitoring/model-dashboard-1.png)
-![model-dashboard-2.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-05-virtual-genai-monitoring/model-dashboard-2.png)
-![model-dashboard-3.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-05-virtual-genai-monitoring/model-dashboard-3.png)
+![provider-dashboard-1.png](../../../../../_assets/dd2f9a99132a3d97d39987f3.webp)
+![provider-dashboard-2.png](../../../../../_assets/e27ff99a9f7b622709cec2f2.webp)
+![provider-dashboard-3.png](../../../../../_assets/7f056fdb281ecc424afc5a96.webp)
+![model-dashboard-1.png](../../../../../_assets/c9fb7255a3a1a32bf2cf92df.webp)
+![model-dashboard-2.png](../../../../../_assets/12c9974c439961b19f7f4d56.webp)
+![model-dashboard-3.png](../../../../../_assets/1b34b813f31a9d26c79ff08f.webp)
 
 # 原理
 
@@ -205,7 +205,7 @@ providers:
 ```
 
 针对OTLP/zipkin的数据，新增了单独的estimated tag, 可以在UI上看到这次GenAI调用消耗的cost。  
-![otlp-estimated-tag](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-05-virtual-genai-monitoring/otlp-estimated-tag.png)
+![otlp-estimated-tag](../../../../../_assets/a2fa7bdf5f9d7d5be11cf446.png)
 
 #   主要指标
 ## 1. Provider Level (服务商维度)

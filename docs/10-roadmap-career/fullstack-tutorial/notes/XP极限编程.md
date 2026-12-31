@@ -57,7 +57,7 @@ XP 包括写什么呢？如图，`XP 由价值观、原则、实践和行为四�
 
 
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/20150924172800834" width=""/></div>
+<div align="center"><img src="../../../_assets/eb6b5951e8e6371cef12849a.gif" width=""/></div>
 
 ## 四大价值观
 
@@ -318,7 +318,7 @@ Kent Beck 认为开发人员即使能够工作更长的时间，他们也不该�
 
 
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/20150924173757246" width="450"/></div>
+<div align="center"><img src="../../../_assets/b6204903ba000fd904e0aff0.webp" width="450"/></div>
 
 
 

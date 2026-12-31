@@ -33,7 +33,7 @@ description: divide插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/divide/procedure-cn.png)
+![](../../../../../../../../_assets/5bf7ad69e4f1210eea925e50.webp)
 
 ## 2.2 导入 pom
 
@@ -51,7 +51,7 @@ description: divide插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `divide` 设置为开启。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/divide/enable-cn.png)
+![](../../../../../../../../_assets/f6cdf9091deae56463f23cfa.webp)
 
 ## 2.4 配置插件
 
@@ -95,13 +95,13 @@ description: divide插件
 ### 2.4.3 在 shenyu-admin 配置 divide 插件的选择器和规则信息
 
 客户端启动之后会在 shenyu-admin -> 插件列表 -> Proxy -> Divide 自动注册[选择器和规则](../../user-guide/admin-usage/selector-and-rule)信息。
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/divide/select-and-rule-cn.png)
+![](../../../../../../../../_assets/31a2fa326223a66139c088cf.webp)
 
 #### 2.4.3.1 选择器的配置
 
 divide 选择器示例，通用选择器配置请参考[选择器和规则](../../user-guide/admin-usage/selector-and-rule)。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/divide/selector-cn.png)
+![](../../../../../../../../_assets/40f42717d5fd4f2f1fea0f16.webp)
 
 ##### 2.4.3.1.1 选择器处理信息配置
 
@@ -117,7 +117,7 @@ divide 选择器示例，通用选择器配置请参考[选择器和规则](../.
 
 divide 规则示例，通用规则配置请参考[选择器和规则](../../user-guide/admin-usage/selector-and-rule)。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/divide/rule-cn.png)
+![](../../../../../../../../_assets/37bac7d94d4f6dc30317d678.webp)
 
 ##### 2.4.3.2.1 规则处理信息配置
 
@@ -263,4 +263,4 @@ Divide **先确定上游池，再进行熔断准入检查**。若熔断器拦截
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `divide` 设置为禁用。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/divide/disable-cn.png)
+![](../../../../../../../../_assets/019068b7256d0c99a7cec09a.webp)

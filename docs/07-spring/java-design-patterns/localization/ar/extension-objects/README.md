@@ -134,7 +134,7 @@ Enemy has advanced towards you!
 في هذا المثال، يسمح نمط "كائنات التمديد" (Extension Objects) لكي يقوم الكائن العدو بتنفيذ إجراءات مبدئية فريدة وإجراءات متقدمة عند تطبيق التمديدات الخاصة. يوفر هذا النمط مرونة وقابلية تمديد لقاعدة الشيفرة مع تقليل الحاجة إلى إجراء تغييرات كبيرة في الشيفرة.
 
 ## مخطط الفئات
-![Extension_objects](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/extension-objects/etc/extension_obj.png "Extension objects")
+![Extension_objects](../../../../../_assets/333229044bcb803ac42cfd8a.png "Extension objects")
 
 ## قابلية التطبيق
 استخدم نمط "كائنات التمديد" (Extension objects) عندما:

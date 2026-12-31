@@ -117,7 +117,7 @@ var console=new CompositeEntity();
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/composite-entity/etc/composite_entity.urm.png "نمط الكائن المركب")
+![alt text](../../../../../_assets/c7d090d418f14f45b4544acd.webp "نمط الكائن المركب")
 
 ## القابلية للتطبيق
 

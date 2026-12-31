@@ -15,7 +15,7 @@ Hystrix 实现资源隔离，主要有两种技术：
 
 信号量的资源隔离只是起到一个开关的作用，比如，服务 A 的信号量大小为 10，那么就是说它同时只允许有 10 个 tomcat 线程来访问服务 A，其它的请求都会被拒绝，从而达到资源隔离和限流保护的作用。
 
-![hystrix-semphore](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-availability/images/hystrix-semphore.png)
+![hystrix-semphore](../../../../_assets/82e6a9b0918da380bf3857a1.png)
 
 ## 线程池与信号量区别
 
@@ -23,7 +23,7 @@ Hystrix 实现资源隔离，主要有两种技术：
 
 线程池隔离技术，是用 Hystrix 自己的线程去执行调用；而信号量隔离技术，是直接让 tomcat 线程去调用依赖服务。信号量隔离，只是一道关卡，信号量有多少，就允许多少个 tomcat 线程通过它，然后去执行。
 
-![hystrix-semphore-thread-pool](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-availability/images/hystrix-semphore-thread-pool.png)
+![hystrix-semphore-thread-pool](../../../../_assets/d29cb879969520fe3b5ffaaf.png)
 
 **适用场景**：
 

@@ -30,10 +30,10 @@ _注意：在一次通话过程中，通话控制系统可能会调用多次计�
 ## 统一语言
 我经常说，建模就是在分析语言，对于任何问题域，熟悉领域知识、理清概念、统一语言都是非常必要且重要的事情。
 对于这个系统也不例外。
-![img_1.png](https://raw.githubusercontent.com/alibaba/COLA/352e1a867538d9cd40e1b11e4028fa652fc97557/cola-archetypes/cola-archetype-light/src/main/resources/archetype-resources/img_1.png)
+![img_1.png](../../../../../../../../_assets/f83287500b85062798533c10.webp)
 
 ## 计费系统和周边系统的关系
-![img.png](https://raw.githubusercontent.com/alibaba/COLA/352e1a867538d9cd40e1b11e4028fa652fc97557/cola-archetypes/cola-archetype-light/src/main/resources/archetype-resources/img.png)
+![img.png](../../../../../../../../_assets/3705a7b8801031bd40613ab2.webp)
 
 
 

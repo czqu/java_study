@@ -11,7 +11,7 @@ tags:
   - "DevOps"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0141-ci-cd-workflow.png)
+![](../../../../_assets/f804ed9753569b53ead6d128.webp)
 
 Whether you're a developer, a DevOps specialist, a tester, or involved in any modern IT role, CI/CD pipelines have become an integral part of the software development process.
 

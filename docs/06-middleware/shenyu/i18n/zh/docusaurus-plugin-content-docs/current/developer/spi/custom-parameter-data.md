@@ -50,7 +50,7 @@ custom=xxx.xxx.xxx.CustomParameterData
 
 * 在`Apache ShenYu`网关管理系统 --> 基础配置 --> 字典管理， 找到字典编码为 `PARAM_TYPE`，新增一条数据，注意字典名称要为: `${spi name}`，图中的示例是`custom`。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/custom_parameter_data_zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/f18f33a5fff888795d44cfe4.webp" width="70%" height="60%" />
 
 > 字典类型：`paramType`；
 >
@@ -68,4 +68,4 @@ custom=xxx.xxx.xxx.CustomParameterData
 
 * 在添加选择器或规则时，就可以使用自定义的条件参数：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/use_custom_parameter_data_zh.png" width="80%" height="70%" />
+<img src="../../../../../../../../_assets/85d51499b447d4c1d4451f01.webp" width="80%" height="70%" />

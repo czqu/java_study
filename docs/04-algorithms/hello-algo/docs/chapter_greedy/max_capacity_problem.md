@@ -8,7 +8,7 @@
     
     请在数组中选择两个隔板，使得组成的容器的容量最大，返回最大容量。示例如下图所示。
 
-![最大容量问题的示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_example.svg)
+![最大容量问题的示例数据](../../../../_assets/9b38398f5a92ad74e6327f81.svg)
 
 容器由任意两个隔板围成，**因此本题的状态为两个隔板的索引，记为 $[i, j]$** 。
 
@@ -24,17 +24,17 @@ $$
 
 这道题还有更高效率的解法。如下图所示，现选取一个状态 $[i, j]$ ，其满足索引 $i < j$ 且高度 $ht[i] < ht[j]$ ，即 $i$ 为短板、$j$ 为长板。
 
-![初始状态](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_initial_state.svg)
+![初始状态](../../../../_assets/c6a7b224c2233604a9901787.svg)
 
 如下图所示，**若此时将长板 $j$ 向短板 $i$ 靠近，则容量一定变小**。
 
 这是因为在移动长板 $j$ 后，宽度 $j-i$ 肯定变小；而高度由短板决定，因此高度只可能不变（ $i$ 仍为短板）或变小（移动后的 $j$ 成为短板）。
 
-![向内移动长板后的状态](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_moving_long_board.svg)
+![向内移动长板后的状态](../../../../_assets/324fbb46f7f179a0d33db387.svg)
 
 反向思考，**我们只有向内收缩短板 $i$ ，才有可能使容量变大**。因为虽然宽度一定变小，**但高度可能会变大**（移动后的短板 $i$ 可能会变长）。例如在下图中，移动短板后面积变大。
 
-![向内移动短板后的状态](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_moving_short_board.svg)
+![向内移动短板后的状态](../../../../_assets/9b2a3d96c879c8be00bcfcc2.svg)
 
 由此便可推出本题的贪心策略：初始化两指针，使其分列容器两端，每轮向内收缩短板对应的指针，直至两指针相遇。
 
@@ -46,31 +46,31 @@ $$
 4. 循环执行第 `2.` 步和第 `3.` 步，直至 $i$ 和 $j$ 相遇时结束。
 
 === "<1>"
-    ![最大容量问题的贪心过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step1.svg)
+    ![最大容量问题的贪心过程](../../../../_assets/68281f8bb30a37908e082de8.svg)
 
 === "<2>"
-    ![max_capacity_greedy_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step2.svg)
+    ![max_capacity_greedy_step2](../../../../_assets/bd7da1c7144b8ad9d8fbe756.svg)
 
 === "<3>"
-    ![max_capacity_greedy_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step3.svg)
+    ![max_capacity_greedy_step3](../../../../_assets/d0cfa010c8872b27dd644771.svg)
 
 === "<4>"
-    ![max_capacity_greedy_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step4.svg)
+    ![max_capacity_greedy_step4](../../../../_assets/cb525eb654f66203d9368561.svg)
 
 === "<5>"
-    ![max_capacity_greedy_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step5.svg)
+    ![max_capacity_greedy_step5](../../../../_assets/f97571f14b765fd0ce6aca04.svg)
 
 === "<6>"
-    ![max_capacity_greedy_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step6.svg)
+    ![max_capacity_greedy_step6](../../../../_assets/743a2bcfc87a36d9df5a08d1.svg)
 
 === "<7>"
-    ![max_capacity_greedy_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step7.svg)
+    ![max_capacity_greedy_step7](../../../../_assets/04b33aaef648379a722fc9b2.svg)
 
 === "<8>"
-    ![max_capacity_greedy_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step8.svg)
+    ![max_capacity_greedy_step8](../../../../_assets/7f060dbf777e98194cb22ed3.svg)
 
 === "<9>"
-    ![max_capacity_greedy_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_greedy_step9.svg)
+    ![max_capacity_greedy_step9](../../../../_assets/ab5b7d941fabb2a2c3a8d95a.svg)
 
 ### 代码实现
 
@@ -92,7 +92,7 @@ $$
 cap[i, i+1], cap[i, i+2], \dots, cap[i, j-2], cap[i, j-1]
 $$
 
-![移动短板导致被跳过的状态](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_greedy/max_capacity_problem.assets/max_capacity_skipped_states.svg)
+![移动短板导致被跳过的状态](../../../../_assets/cf94fbf801723550b3e276fa.svg)
 
 观察发现，**这些被跳过的状态实际上就是将长板 $j$ 向内移动的所有状态**。前面我们已经证明内移长板一定会导致容量变小。也就是说，被跳过的状态都不可能是最优解，**跳过它们不会导致错过最优解**。
 

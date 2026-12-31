@@ -23,7 +23,7 @@ Dubbo 定义了一些中心化组件，这包括：
     * 接收 Provider 上报的服务接口元数据，为 Admin 等控制台提供运维能力（如服务测试、接口文档等）
     * 作为服务发现机制的补充，提供额外的接口/方法级别配置信息的同步能力，相当于注册中心的额外扩展
 
- ![//imgs/v3/concepts/threecenters.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/threecenters.png)
+ ![//imgs/v3/concepts/threecenters.png](../../../../../../_assets/6bfc16a5431cab7aae436aed.webp)
 
 上图完整的描述了 Dubbo 微服务组件与各个中心的交互过程。
 
@@ -41,7 +41,7 @@ Dubbo 定义了一些中心化组件，这包括：
 
 而注册中心并不依赖于配置中心和元数据中心，如下图所示：
 
-![//imgs/v3/concepts/centers-registry.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/centers-registry.png)
+![//imgs/v3/concepts/centers-registry.png](../../../../../../_assets/184d573d32372a2fdec872d6.webp)
 
 该图中没有部署配置中心和元数据中心，在Dubbo中会默认将注册中心的实例同时作为配置中心和元数据中心，这是Dubbo的默认行为，如果确实不需要配置中心或者元数据中心的能力，可在配置中关闭，在注册中心的配置中有两个配置分别为use-as-config-center和use-as-metadata-center，将配置置为false即可。
 
@@ -56,14 +56,14 @@ Dubbo 定义了一些中心化组件，这包括：
 
 元数据中心并不依赖于注册中心和配置中心，用户可以自由选择是否集成和部署元数据中心，如下图所示：
 
-![//imgs/v3/concepts/centers-metadata.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/centers-metadata.png)
+![//imgs/v3/concepts/centers-metadata.png](../../../../../../_assets/4a2eb04f6953f84d45da0861.webp)
 
 该图中不配备配置中心，意味着可以不需要全局管理配置的能力。该图中不配备注册中心，意味着可能采用了Dubbo mesh的方案，也可能不需要进行服务注册，仅仅接收直连模式的服务调用。
 
 ## 配置中心
 
 配置中心与其他两大中心不同，它无关于接口级还是应用级，它与接口并没有对应关系，它仅仅与配置数据有关，即使没有部署注册中心和元数据中心，配置中心也能直接被接入到Dubbo应用服务中。在整个部署架构中，整个集群内的实例（无论是Provider还是Consumer）都将会共享该配置中心集群中的配置，如下图所示：
-![//imgs/v3/concepts/centers-config.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/centers-config.png)
+![//imgs/v3/concepts/centers-config.png](../../../../../../_assets/06b5efa1e73b4d9752ecfecd.webp)
 
 该图中不配备注册中心，意味着可能采用了Dubbo mesh的方案，也可能不需要进行服务注册，仅仅接收直连模式的服务调用。
 
@@ -82,4 +82,4 @@ Dubbo SDK对三大中心都支持了Multiple模式。
 
 拿注册中心举例，下面是一个多活场景的部署架构示意图：
 
-![//imgs/v3/concepts/multiple-registry-deployment-architecture](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/multiple-registry-deployment-architecture.png)
+![//imgs/v3/concepts/multiple-registry-deployment-architecture](../../../../../../_assets/8d6db05ad190039d01fbeeac.webp)

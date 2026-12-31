@@ -101,11 +101,11 @@ public class LegacyMetaServerProvider {
 
 页面入口：
 
-![delete-app-cluster-namespace-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/delete-app-cluster-namespace-entry.png)
+![delete-app-cluster-namespace-entry](../../../../../_assets/89693b2744d160bc5616a8d4.webp)
 
 页面详情：
 
-![delete-app-cluster-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/delete-app-cluster-namespace-detail.png)
+![delete-app-cluster-namespace-detail](../../../../../_assets/862dab8e096dd2b10b04fe59.webp)
 
 ### 6. 客户端多块网卡造成获取IP不准，如何解决？
 
@@ -199,7 +199,7 @@ apollo的每个服务都有`/health`页面的，该页面是apollo用来做健�
 
 配置方式很简单，用超级管理员账号登录后，进入`管理员工具 - 系统参数`页面新增或修改`configView.memberOnly.envs`配置项即可。
 
-![configView.memberOnly.envs](https://user-images.githubusercontent.com/837658/46456519-c155e100-c7e1-11e8-969b-8f332379fa29.png)
+![configView.memberOnly.envs](../../../../../_assets/b63aa6a688317c7f4d2ef2b7.webp)
 
 ### 13. apollo如何放在独立的tomcat中跑？
 

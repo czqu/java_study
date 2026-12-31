@@ -3,7 +3,7 @@ author: xehoth
 在几何中，三角剖分是指将平面对象细分为三角形，并且通过扩展将高维几何对象细分为单纯形．
 对于一个给定的点集，有很多种三角剖分，如：
 
-![三种三角剖分](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-0.svg)
+![三种三角剖分](../../../../_assets/02bea54ba7e44159c251da43.svg)
 
 本文介绍二维 Delaunay 三角剖分（简称 DT）及其分治构造算法．
 
@@ -16,7 +16,7 @@ author: xehoth
 1.  空圆性：DT($P$) 是 **唯一** 的（任意四点不能共圆），在 DT($P$) 中，**任意** 三角形的外接圆范围内不会有其它点存在．
 2.  最大化最小角：在点集 $P$ 可能形成的三角剖分中，DT($P$) 所形成的三角形的最小角最大．从这个意义上讲，DT($P$) 是 **最接近于规则化** 的三角剖分．具体地说是在两个相邻的三角形构成凸四边形的对角线，在相互交换后，两个三角形的最小角不再增大．
 
-![一个显示了外接圆的 Delaunay 三角剖分](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-1.svg)
+![一个显示了外接圆的 Delaunay 三角剖分](../../../../_assets/e9753b6e3be23a1f209202e1.svg)
 
 ### 性质
 
@@ -33,23 +33,23 @@ DT 有多种构造算法，下面介绍时间复杂度为 $O(n \log n)$ 的分�
 
 分治构造 DT 的第一步是将给定点集按照 $x$ 坐标 **升序** 排列，$x$ 相同时按照 $y$ 坐标升序排列，并去除重合点．如下图是排好序的大小为 $10$ 的点集．
 
-![排好序的大小为 10 的点集](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-2.svg)
+![排好序的大小为 10 的点集](../../../../_assets/83ce9e51d7234d5ad3f46ac6.svg)
 
 若点数不足 $2$，无需连边．否则，将有序点集不断从中间分成两部分，直到子点集大小为 $2$ 或 $3$．其中两个点连成一条边，三个不共线的点连成一个三角形，三个共线的点只连接排序后相邻的两对点．
 
-![分治为包含 2 或 3 个点的点集](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-3.svg)
+![分治为包含 2 或 3 个点的点集](../../../../_assets/0c5ddca0c01499c54ce9d3f3.svg)
 
 然后在分治回溯时，依次合并左右子点集的剖分．合并后的边分为 LL-edge（左侧子点集内部的边）、RR-edge（右侧子点集内部的边）和 LR-edge（连接左右子点集的边），在下图中分别用灰色、红色和蓝色表示．为了维持 DT 性质，合并时 **可能** 需要删除部分 LL-edge 和 RR-edge，但 **不会** 增加这两类边．
 
-![合并后的三类边](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-4.svg)
+![合并后的三类边](../../../../_assets/a52a4a0a1144b69d64ba7661.svg)
 
 合并左右两个剖分的第一步是找到两个凸包的下公切线，并插入对应的 base LR-edge．分治时返回左右凸包的边界边，从左侧凸包的最右端、右侧凸包的最左端开始，沿凸包边界移动，直到所有点都不在从左端点指向右端点的有向直线右侧．
 
-![合并左右剖分](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-5.svg)
+![合并左右剖分](../../../../_assets/bb6ae38fda61ca4ddc4cc79a.svg)
 
 然后，我们需要确定下一条 **紧接在** base LR-edge 之上的 LR-edge．比如对于右侧点集，下一条 LR-edge 的可能端点（右端点）为与 base LR-edge 右端点相连的 RR-edge 的另一端点（$6, 7, 9$ 号点），左端点即为 $2$ 号点．
 
-![下一条 LR-edge](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-6.svg)
+![下一条 LR-edge](../../../../_assets/f2b8b11d66ec03093c0e2b25.svg)
 
 以右端点为例，从指向 base LR-edge 左端点的射线开始，按顺时针环绕顺序检查与右端点相连的 RR-edge：
 
@@ -57,23 +57,23 @@ DT 有多种构造算法，下面介绍时间复杂度为 $O(n \log n)$ 的分�
 2.  设当前候选点为 $c$，沿同一方向紧邻的下一个邻点为 $d$．若 $d$ 严格位于 base LR-edge 两端点与 $c$ 的外接圆内，则删除通向 $c$ 的 RR-edge，并继续检查通向 $d$ 的边．
 3.  否则保留当前候选点，停止这一侧的检查．由于这一侧已经是 Delaunay 三角剖分，只需按环绕顺序比较相邻的候选边即可．
 
-![检验有效候选点](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-7.svg)
+![检验有效候选点](../../../../_assets/e41f0ac4ac51c6edae316afe.svg)
 
 如上图，依次检查 $6,7,9$ 号点．$6$ 号点对应的绿色圆包含下一个邻点 $7$，因此删除通向 $6$ 的 RR-edge；$7$ 号点对应的紫色圆不包含下一个邻点 $9$，于是保留 $7$ 作为右侧候选点．之后还要将它与左侧候选点比较，才能确定下一条 LR-edge．
 
 对于左侧点集，从指向 base LR-edge 右端点的射线开始，按逆时针环绕顺序作镜像处理即可．
 
-![检验左侧有效候选点](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-8.svg)
+![检验左侧有效候选点](../../../../_assets/066bb85c4caca858aed8c00e.svg)
 
 当左右两侧都没有有效候选点时，当前 base LR-edge 就是上公切线，合并完成．若只有一侧有有效候选点，就将它与 base LR-edge 的另一端点连接，得到新的 LR-edge．
 
 当左右两侧都有有效候选点时，若右侧候选点严格位于左侧候选点与 base 两端点确定的外接圆内，则选择右侧候选点；否则选择左侧候选点．将选中的候选点与 base 的另一侧端点连接，得到新的 LR-edge．四点共圆时两者均可．
 
-![下一条 LR-edge](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-9.svg)
+![下一条 LR-edge](../../../../_assets/3ee7e2eff27601b68dabd823.svg)
 
 当这条 LR-edge 添加好后，将其作为 base LR-edge 重复以上步骤，继续添加下一条，直到合并完成．
 
-![合并](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-10.svg)
+![合并](../../../../_assets/b086e84905163167591fc5c1.svg)
 
 ### 实现
 
@@ -110,7 +110,7 @@ DT 有多种构造算法，下面介绍时间复杂度为 $O(n \log n)$ 的分�
 
 对于不全共线且任意四点不共圆的点集，Voronoi 图与 Delaunay 三角剖分互为对偶：每个三角面对应其外心，每条内部边对应连接两侧三角形外心的线段，每条凸包边对应从所在三角形外心出发、垂直于该边并朝凸包外侧延伸的射线．若存在四点共圆，构造后需合并重合的外心并去除零长对偶边．全部点共线时，Voronoi 边为排序后相邻点连线的垂直平分直线；只有一个点时，其区域为整个平面．
 
-![Voronoi 图与 Delaunay 三角剖分的对偶关系](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/triangulation-11.svg)
+![Voronoi 图与 Delaunay 三角剖分的对偶关系](../../../../_assets/061f0eb5831ad607d8b6e85c.svg)
 
 上图中，实心点 $P_i$ 为种子点，空心点 $O_i$ 为三角形外心；蓝色实线构成 Voronoi 图，橙色虚线构成 Delaunay 三角剖分．背景色区分各个 Voronoi 区域，箭头表示无界边；图中仅展示有限视窗内的部分．
 

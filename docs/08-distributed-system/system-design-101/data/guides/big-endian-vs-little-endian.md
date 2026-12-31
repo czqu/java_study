@@ -11,7 +11,7 @@ tags:
   - "Data Representation"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0084-big-endian-vs-little-endian.png)
+![](../../../../_assets/19e7b3aadef02767b2294b88.webp)
 
 Microprocessor architectures commonly use two different methods to store the individual bytes in memory. This difference is referred to as “byte ordering” or “endian nature”.
 

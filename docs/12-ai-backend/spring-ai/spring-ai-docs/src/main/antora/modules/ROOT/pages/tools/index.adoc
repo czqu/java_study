@@ -5,7 +5,7 @@
 _Tool calling_ — the ability for an AI model to invoke application-defined functions and act on their results — is the essential building block of agentic AI systems.
 A model that can only generate text is a chatbot; a model that can discover information, take action, and loop until a goal is reached is an agent.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/tools/spring-ai-agent-loop.png[The agent loop, width=300, float="right", align="center"]
+image::../../../../../../../../../../_assets/2a4f3f2372e9a439eff27faa.webp[The agent loop, width=300, float="right", align="center"]
 
 Tools are used for two broad purposes:
 

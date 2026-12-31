@@ -15,7 +15,7 @@ tag:
 用户体验会大大提升，因为他只能看到下一个步骤的方法，直到适当的时机才会出现构建对象的“build”方法。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/step-builder/etc/step-builder.png "Step Builder")
+![alt text](../../../../../_assets/ffc62db6fdfce0edd273383c.webp "Step Builder")
 
 ## 应用
 使用分布构建模式当创建复杂对象的算法需要独立于组成对象的部分以及它们的组装方式，且构造过程必须允许对象有不同的表示形式，并且在此过程中顺序很重要时。

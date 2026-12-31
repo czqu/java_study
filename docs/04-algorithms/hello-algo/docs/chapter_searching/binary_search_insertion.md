@@ -8,7 +8,7 @@
 
     给定一个长度为 $n$ 的有序数组 `nums` 和一个元素 `target` ，数组不存在重复元素。现将 `target` 插入数组 `nums` 中，并保持其有序性。若数组中已存在元素 `target` ，则插入到其左方。请返回插入后 `target` 在数组中的索引。示例如下图所示。
 
-![二分查找插入点示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_example.svg)
+![二分查找插入点示例数据](../../../../_assets/5fa1c56ce93cd3b5486c7fa8.svg)
 
 如果想复用上一节的二分查找代码，则需要回答以下两个问题。
 
@@ -39,7 +39,7 @@
 1. 执行二分查找，得到任意一个 `target` 的索引，记为 $k$ 。
 2. 从索引 $k$ 开始，向左进行线性遍历，当找到最左边的 `target` 时返回。
 
-![线性查找重复元素的插入点](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_naive.svg)
+![线性查找重复元素的插入点](../../../../_assets/62296845fe656c4028748722.svg)
 
 此方法虽然可用，但其包含线性查找，因此时间复杂度为 $O(n)$ 。当数组中存在很多重复的 `target` 时，该方法效率很低。
 
@@ -51,28 +51,28 @@
 循环完成后，$i$ 指向最左边的 `target` ，$j$ 指向最右一个小于 `target` 的元素，**因此索引 $i$ 就是插入点**。
 
 === "<1>"
-    ![二分查找重复元素的插入点的步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step1.svg)
+    ![二分查找重复元素的插入点的步骤](../../../../_assets/d7a02837e50b50bc2597cf6d.svg)
 
 === "<2>"
-    ![binary_search_insertion_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step2.svg)
+    ![binary_search_insertion_step2](../../../../_assets/dbdce6ab2bd49a7fed4cb6d1.svg)
 
 === "<3>"
-    ![binary_search_insertion_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step3.svg)
+    ![binary_search_insertion_step3](../../../../_assets/3b0ea547a4be04f1621e3f87.svg)
 
 === "<4>"
-    ![binary_search_insertion_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step4.svg)
+    ![binary_search_insertion_step4](../../../../_assets/e10e178eb9356bbf952bbbad.svg)
 
 === "<5>"
-    ![binary_search_insertion_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step5.svg)
+    ![binary_search_insertion_step5](../../../../_assets/b41a93cec74ff9da49b5bd97.svg)
 
 === "<6>"
-    ![binary_search_insertion_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step6.svg)
+    ![binary_search_insertion_step6](../../../../_assets/aacb90321ded420862539c80.svg)
 
 === "<7>"
-    ![binary_search_insertion_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step7.svg)
+    ![binary_search_insertion_step7](../../../../_assets/936df0844df8a11ee217108c.svg)
 
 === "<8>"
-    ![binary_search_insertion_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/binary_search_insertion.assets/binary_search_insertion_step8.svg)
+    ![binary_search_insertion_step8](../../../../_assets/0f29f509d295bd701dbc0f0a.svg)
 
 观察以下代码，判断分支 `nums[m] > target` 和 `nums[m] == target` 的操作相同，因此两者可以合并。
 

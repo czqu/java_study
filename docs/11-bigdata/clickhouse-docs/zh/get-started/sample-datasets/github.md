@@ -570,7 +570,7 @@ LIMIT 10
 
 <div className="ch-image-md">
   <Frame>
-    ![按新增和删除的行数](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/superset-github-lines-added-deleted.webp)
+    ![按新增和删除的行数](../../../../../_assets/e4404ae47111b73148ba7cb5.webp)
   </Frame>
 </div>
 
@@ -578,7 +578,7 @@ LIMIT 10
 
 <div className="ch-image-md">
   <Frame>
-    ![按提交和作者](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/superset-commits-authors.webp)
+    ![按提交和作者](../../../../../_assets/1464a2deaa8abb1150166a31.webp)
   </Frame>
 </div>
 
@@ -1369,7 +1369,7 @@ Sankey 图表 (SuperSet) 可以很好地展示这一点。注意，我们将 `LI
 
 <div className="ch-image-md">
   <Frame>
-    ![Superset 作者矩阵](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/superset-authors-matrix.webp)
+    ![Superset 作者矩阵](../../../../../_assets/8c393433c43ddfb7ec166248.webp)
   </Frame>
 </div>
 
@@ -1377,7 +1377,7 @@ Alexey 显然很喜欢删除别人的代码。为了让代码删除情况的视�
 
 <div className="ch-image-md">
   <Frame>
-    ![Superset 作者矩阵 v2](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/superset-authors-matrix_v2.webp)
+    ![Superset 作者矩阵 v2](../../../../../_assets/c98514f5fc5cde2bd548344d.webp)
   </Frame>
 </div>
 

@@ -14,14 +14,14 @@ weight: 30
 <!-- overview -->
 
 <!--
-<img src="https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/kubeadm-stacked-color.png" align="right" width="150px"></img>
+<img src="../../../../../../_assets/2502feff57ee0dfa2dd0bbd7.png" align="right" width="150px"></img>
 Using `kubeadm`, you can create a minimum viable Kubernetes cluster that conforms to best practices.
 In fact, you can use `kubeadm` to set up a cluster that will pass the
 [Kubernetes Conformance tests](/blog/2017/10/software-conformance-certification/).
 `kubeadm` also supports other cluster lifecycle functions, such as
 [bootstrap tokens](/docs/reference/access-authn-authz/bootstrap-tokens/) and cluster upgrades.
 -->
-<img src="https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/kubeadm-stacked-color.png" align="right" width="150px"></img>
+<img src="../../../../../../_assets/2502feff57ee0dfa2dd0bbd7.png" align="right" width="150px"></img>
 使用 `kubeadm`，你能创建一个符合最佳实践的最小化 Kubernetes 集群。
 事实上，你可以使用 `kubeadm` 配置一个通过
 [Kubernetes 一致性测试](/blog/2017/10/software-conformance-certification/)的集群。

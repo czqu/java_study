@@ -1,7 +1,7 @@
 
 <p align="center">
   <a href="https://javabetter.cn">
-    <img src="https://cdn.paicoding.com/tobebetterjavaer/images/logo.png" width="200px" alt="二哥的Java进阶之路">
+    <img src="../../_assets/0dbc2691eddabf999744b958.webp" width="200px" alt="二哥的Java进阶之路">
   </a>
 </p>
 
@@ -65,14 +65,14 @@
 
 > 知识库收录的核心内容就全在这里面了，大类分为 Java 核心、Java 企业级开发、数据库、计算机基础、求职面试、学习资源、程序人生，几乎你需要的这里都有。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/tobebetterjavaer-map.png)
+![](../../_assets/8d4b679228d5dc7dd469321f.webp)
 
 一个人可以走得很快，但一群人才能走得更远。[二哥的编程星球](https://javabetter.cn/zhishixingqiu/)已经有 **13000 多名** 球友加入了（马上涨价到 179 元，抓紧时间趁没涨价前加入吧），如果你也需要一个优质的学习环境，扫描下方的优惠券加入我们吧。
 
 <p align="center">
   <a href="https://javabetter.cn/zhishixingqiu/">
     <kbd>
-      <img src="https://cdn.paicoding.com/stutymore/paiflow-promotion-paiflow.png" width="400px" alt="星球优惠券">
+      <img src="../../_assets/adafdb621a663bde54e929b0.webp" width="400px" alt="星球优惠券">
     </kbd>
   </a>
 </p>
@@ -594,11 +594,11 @@
 
 >前提是你已经安装好 node.js 和 pnpm 环境。
 
-![pnpm 部署进阶之路](https://cdn.paicoding.com/stutymore/README-20241106103513.png)
+![pnpm 部署进阶之路](../../_assets/b292575732ef88d03f731a73.webp)
 
 点击链接就可以在本地看到运行后的效果了。
 
-![二哥的 Java 进阶之路首页](https://cdn.paicoding.com/stutymore/README-20230829162301.png)
+![二哥的 Java 进阶之路首页](../../_assets/2b8937329df62d2197c8abb2.webp)
 
 如果想部署服务器，可以进入 scripts 目录，执行 `./deploy-docs.sh` 脚本，需要先 `cp .env.example .env`，把你的服务器地址、用户名、密钥、远程路径等信息填进去。
 
@@ -624,7 +624,7 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../_assets/0e0080f4b0f360a52f80ce60.jpg)
     
     
 ### star趋势图
@@ -633,7 +633,7 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/chart?repos=itwanger/toBeBetterJavaer&type=date&legend=top-left&sealed_token=agDTNu_9IM8oaTieAAgUGVccbrTDqy6BTyiiLD10tQxa3KdJ7MHVR8A-mKLpCUVahwbO1UwpBFGM2Wb6gGrCAMPAd8SuWA-Hbk3xor8yPHq2c0iZVOBihQ)](https://www.star-history.com/)
+[![Star History Chart](../../_assets/05ece6ead136c3e1b37355a1.svg)](https://www.star-history.com/)
 
 
 ### 友情链接
@@ -647,7 +647,7 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 开源不易，如果《二哥的Java进阶之路》对你有些帮助，可以请作者喝杯咖啡，算是对开源做出的一点点鼓励吧！
 
 <div align="left">
-    <img src="https://cdn.paicoding.com/tobebetterjavaer/images/weixin-zhifu.png" width="260px">
+    <img src="../../_assets/dbbf37f4c80b6ee67c09c9cd.webp" width="260px">
 </div>
 
 :gift_heart: 感谢大家对我资金的赞赏，每隔一个月会统计一次。

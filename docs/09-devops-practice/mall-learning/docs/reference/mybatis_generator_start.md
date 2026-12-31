@@ -254,7 +254,7 @@ public class Generator {
 
 - 一切准备就绪，执行main方法，生成代码结构信息如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_generator_start_01.png)
+![](../../../../_assets/6b33d423f0d2d6199d04dae7.png)
 
 ### 实现基本的CRUD操作
 
@@ -290,7 +290,7 @@ public interface UmsAdminMapper {
 
 - 生成代码中有一些Example类，比如UmsAdminExample，我们可以把它理解为一个条件构建器，用于构建SQL语句中的各种条件；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_generator_start_02.png)
+![](../../../../_assets/c96ffde5f3169dc9232a15d1.png)
 
 - 利用好MBG生成的代码即可完成单表的CRUD操作了，比如下面最常见的操作。
 

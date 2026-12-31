@@ -1,24 +1,24 @@
 <p align="center">
   <a href="https://www.hello-algo.com/">
-    <img src="https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/index.assets/hello_algo_header.png" width="450"></a>
+    <img src="../../_assets/6be24bef2cc366b93589bab1.webp" width="450"></a>
 </p>
 
 <p align="center">
-  <img style="height: 60px;" src="https://readme-typing-svg.demolab.com?font=Noto+Sans+SC&weight=400&duration=3500&pause=2000&color=21C8B8&center=true&vCenter=true&random=false&width=200&lines=Hello%2C+%E7%AE%97%E6%B3%95+!" alt="hello-algo-typing-svg" />
+  <img style="height: 60px;" src="../../_assets/79a9c1e9505cf5db679f9120.svg" alt="hello-algo-typing-svg" />
   </br>
   动画图解、一键运行的数据结构与算法教程
 </p>
 
 <p align="center">
   <a href="https://www.hello-algo.com/">
-    <img src="https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/index.assets/btn_read_online_dark.svg" height="45"></a>
+    <img src="../../_assets/bb684e11c9741164a6413414.svg" height="45"></a>
   <a href="https://github.com/krahets/hello-algo/releases">
-    <img src="https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/index.assets/btn_download_pdf_epub_dark.svg" height="45"></a>
+    <img src="../../_assets/a23f6ffc87844db8acacc653.svg" height="45"></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/index.assets/animation.gif" width="395">
-  <img src="https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/index.assets/running_code.gif" width="395">
+  <img src="../../_assets/504a7b2aa6e164372f54e585.gif" width="395">
+  <img src="../../_assets/0c129051185f013c853e5f14.webp" width="395">
 </p>
 
 <p align="center">
@@ -85,7 +85,7 @@
 
 <p align="left">
     <a href="https://github.com/krahets/hello-algo/graphs/contributors">
-        <img width="770" src="https://contrib.rocks/image?repo=krahets/hello-algo&max=300&columns=16" />
+        <img width="770" src="../../_assets/d29acfb248c115b6b31f03f0.svg" />
     </a>
 </p>
 

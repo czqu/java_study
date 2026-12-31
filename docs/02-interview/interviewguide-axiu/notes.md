@@ -24,7 +24,7 @@ vuepress dev docs
 
 ### 程序员阿秀二维码：
 
- ![](http://oss.interviewguide.cn/img/202410171442878.jpg)
+ ![](../../_assets/7a53a83f0013e13b9af4b62a.webp)
 
 
 

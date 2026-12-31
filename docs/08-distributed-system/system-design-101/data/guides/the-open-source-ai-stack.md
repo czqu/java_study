@@ -11,7 +11,7 @@ tags:
   - Open Source
 ---
 
-![](https://assets.bytebytego.com/diagrams/0359-the-open-source-ai-stack.png)
+![](../../../../_assets/d9f829eab7d9e373165613f8.webp)
 
 You don’t need to spend a fortune to build an AI application. The best AI developer tools are open-source, and an excellent ecosystem is evolving that can make AI accessible to everyone.
 

@@ -46,7 +46,7 @@
     >>> imoport this
     ```
 
-    ![Python之禅](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/Python%E4%B9%8B%E7%A6%85.png)
+    ![Python之禅](../../../../_assets/6a7f3546b9efc3591e040e8b.webp)
 
 #### Python基础语法
 

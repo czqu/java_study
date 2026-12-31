@@ -11,7 +11,7 @@ tags:
   - "Visa"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0041-how-does-visa-make-money.png)
+![](../../../../_assets/f262159bfb102b6109b618fa.webp)
 
 Why is the credit card called “the most profitable product in banks”? How does VISA/Mastercard make money?
 

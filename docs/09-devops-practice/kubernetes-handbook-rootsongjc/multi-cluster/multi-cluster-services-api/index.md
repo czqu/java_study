@@ -13,7 +13,7 @@ description: 本文回顾 Kubernetes 多集群架构与 API 从 Federation 到 M
 
 下图展示了 Kubernetes 多集群管理的主要演进阶段：
 
-![Kubernetes 多集群管理的演进时间线（2016–2025）](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/multi-cluster-services-api/multi-cluster-evolution-timeline.svg)
+![Kubernetes 多集群管理的演进时间线（2016–2025）](../../../../_assets/65f2740883feb36595fb4616.svg)
 
 ## Federation 与 KubeFed：早期的联邦控制平面
 
@@ -57,7 +57,7 @@ MCS API 经历了数年低速演进后在 2025 – 2026 年重新活跃：仓库
 - **Rancher Fleet**：以 GitOps 为核心的多集群声明式交付。
 - **Anthos / Azure Arc / Alibaba ACK One**：云厂商的托管式方案。
 
-![控制平面联邦化的代表项目：Karmada、OCM 与 Rancher Fleet](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/multi-cluster-services-api/control-plane-federation-projects.svg)
+![控制平面联邦化的代表项目：Karmada、OCM 与 Rancher Fleet](../../../../_assets/6533c2138fb3e81d1b32c885.svg)
 
 这些项目普遍采用以下核心理念：
 
@@ -111,7 +111,7 @@ Kubernetes 多集群管理已进入“生态整合阶段”，目前主流方向
 
 下图展示了多集群治理的主要技术方向：
 
-![多集群治理的五个主要技术方向](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/multi-cluster-services-api/multi-cluster-governance-directions.svg)
+![多集群治理的五个主要技术方向](../../../../_assets/0794844e7eae2cdbcd5b5310.svg)
 
 这些模式正在融合形成新的趋势：
 

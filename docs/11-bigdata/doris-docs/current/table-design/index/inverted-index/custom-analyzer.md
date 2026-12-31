@@ -26,7 +26,7 @@
 
 自定义分词（Custom Analyzer）通过组合 **字符过滤器（char_filter）**、**分词器（tokenizer）** 和 **词元过滤器（token_filter）**，让用户根据业务需求精细定义文本如何被切分成可搜索的词项。它突破了内置分词的局限，直接影响搜索结果的相关性与数据分析的准确性。
 
-![自定义分词示意图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/analyzer.png)
+![自定义分词示意图](../../../../../../_assets/cd9756af79ec884c2236df46.webp)
 
 ### 适用场景
 

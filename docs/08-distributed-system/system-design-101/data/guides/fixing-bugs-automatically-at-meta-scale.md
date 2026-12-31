@@ -10,7 +10,7 @@ tags:
   - Automation
   - Debugging
 ---
-![](https://assets.bytebytego.com/diagrams/0193-fixing-bugs-automatically-at-meta-scale.png)
+![](../../../../_assets/fe68cd7e535f831a84f9464a.webp)
 
 Wouldn't it be nice if a system could automatically detect and fix bugs for us?
 

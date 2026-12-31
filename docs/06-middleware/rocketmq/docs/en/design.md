@@ -2,7 +2,7 @@
 ##  Design
 ### 1 Message Store
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_1.png)
+![](../../../../_assets/b985e01fe83c87866feb8400.webp)
 
 
 #### 1.1 The Architecture of Message Store
@@ -11,32 +11,32 @@
 
 #### 1.3 Message Flush
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_2.png)
+![](../../../../_assets/a0ebb0999321066cc48431ca.webp)
 
 
 ### 2 Communication Mechanism
 
 #### 2.1 The class diagram of Remoting module
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_3.png)
+![](../../../../_assets/c78d627a94dc488409e089d7.webp)
 
 #### 2.2 The design of protocol and encode/decode
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_4.png)
+![](../../../../_assets/76a9121b267dc224e0ccd231.webp)
 
 
 #### 2.3 The three ways and process of message communication 
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_5.png)
+![](../../../../_assets/30e6e307aa5075dbbe3bbbdb.webp)
 
 #### 2.4 The multi-thread design of Reactor
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_6.png)
+![](../../../../_assets/5aa00fd1758a1760056dce1c.webp)
 
 
 ### 3 Message Filter
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_7.png)
+![](../../../../_assets/d601408ef27333b1bc3bdb86.jpg)
 
 ### 4 LoadBalancing
 
@@ -44,17 +44,17 @@
 
 #### 4.2 The loadBalance of Consumer
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_8.png)
+![](../../../../_assets/d774ceaa8349724d94405325.webp)
 
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_9.png)
+![](../../../../_assets/3fe3194c96c9c60a15f8050c.webp)
 
 
 
 ### 5 Transactional Message
 Apache RocketMQ supports distributed transactional message from version 4.3.0. RocketMQ implements transactional message by using the protocol of 2PC(two-phase commit), in addition adding a compensation logic to handle timeout-case or failure-case of commit-phase, as shown below.
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_10.png)
+![](../../../../_assets/af8dff938bb582ff1b5f049f.webp)
 
 #### 5.1 The Process of RocketMQ Transactional Message
 The picture above shows the overall architecture of transactional message, including the sending of message(commit-request phase), the sending of commit/rollback(commit phase) and the compensation process.
@@ -78,7 +78,7 @@ The compensation phase is used to resolve the timeout or failure case of the mes
   
   In RocketMQ, the storage structure of the message in the broker is as follows. Each message has corresponding index information. The Consumer reads the content of the message through the secondary index of the ConsumeQueue. The flow is as follows:
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_11.png)
+![](../../../../_assets/a5edacc9186ab7b4158650c1.webp)
 
   The specific implementation strategy of RocketMQ is: if the transactional message is written, topic and queueId of the message are replaced, and the original topic and queueId are stored in the properties of the message. Because the replace of the topic, the message will not be forwarded to the Consumer Queue of the original topic, and the consumer cannot perceive the existence of the message and will not consume it. In fact, changing the topic is the conventional method of RocketMQ(just recall the implementation mechanism of the delay message).
 
@@ -90,7 +90,7 @@ The compensation phase is used to resolve the timeout or failure case of the mes
   
   RocketMQ writes the Op message to a specific system topic(RMQ_SYS_TRANS_OP_HALF_TOPIC) which will be created via the method - TransactionalMessageUtil.buildOpTopic(); this topic is an internal Topic (like the topic of RMQ_SYS_TRANS_HALF_TOPIC) and will not be consumed by the user. The content of the Op message is the physical offset of the corresponding Half message. Through the Op message we can index to the Half message for subsequent check-back operation.
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_12.png)
+![](../../../../_assets/77f78994788665aceeace50f.webp)
 
 4. Index construction of Half messages  
   
@@ -107,4 +107,4 @@ The compensation phase is used to resolve the timeout or failure case of the mes
 
 #### 6.2 Query messages by message key
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/rocketmq_design_13.png)
+![](../../../../_assets/f6c6f226c81977fd0be744fe.webp)

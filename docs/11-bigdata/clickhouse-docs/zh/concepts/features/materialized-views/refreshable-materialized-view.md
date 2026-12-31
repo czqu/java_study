@@ -12,7 +12,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![可刷新materialized view示意图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/materialized-view/refreshable-materialized-view-diagram.webp)
+    ![可刷新materialized view示意图](../../../../../../_assets/ee1a970cb7e1f76c6a9786d3.webp)
   </Frame>
 </div>
 

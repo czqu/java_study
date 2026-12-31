@@ -396,7 +396,7 @@ https://blog.csdn.net/android_hl/article/details/53228348
 
 **Java工程师必备学习资源:** 一些Java工程师常用学习资源，关注公众号后，后台回复关键字 **“Java”** 即可免费无套路获取。
 
-![我的公众号](https://img-blog.csdnimg.cn/20190805090108984.jpg)
+![我的公众号](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 ### 个人公众号：黄小斜
 
@@ -404,4 +404,4 @@ https://blog.csdn.net/android_hl/article/details/53228348
 
 **程序员3T技术学习资源：** 一些程序员学习技术的资源大礼包，关注公众号后，后台回复关键字 **“资料”** 即可免费无套路获取。 
 
-![](https://img-blog.csdnimg.cn/20190829222750556.jpg)
+![](../../../../../_assets/7444a6303bcc0fa2065c5a10.webp)

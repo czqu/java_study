@@ -2,7 +2,7 @@
 <p align="center">
 	<br/>
   <a href="https://icyfenix.cn" target="_blank">
-    <img width="180" src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/logo-color.png" alt="logo">
+    <img width="180" src="../../_assets/33ca097578c85e7107b12893.png" alt="logo">
   </a>
 </p>
 
@@ -11,11 +11,11 @@
 <p align="center" class="print-break">
 	<GithubInfos />
     <a href="https://icyfenix.cn" style="display:inline-block"><words type='updated' /></a>
-    <a href="https://travis-ci.com/fenixsoft/awesome-fenix" target="_blank" style="display:inline-block" class="not-print"><img src="https://api.travis-ci.com/fenixsoft/awesome-fenix.svg?branch=master" alt="Travis-CI"></a>
-    <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" style="display:inline-block"><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/License-Apache.svg" alt="License"></a>
-    <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" style="display:inline-block"><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/DocLicense-CC-red.svg" alt="Document License"></a>
+    <a href="https://travis-ci.com/fenixsoft/awesome-fenix" target="_blank" style="display:inline-block" class="not-print"><img src="../../_assets/4fa3938ec4ebe42a037799cc.svg" alt="Travis-CI"></a>
+    <a href="https://www.apache.org/licenses/LICENSE-2.0" target="_blank" style="display:inline-block"><img src="../../_assets/bebef1ce4825210ce0058385.svg" alt="License"></a>
+    <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" style="display:inline-block"><img src="../../_assets/fe8242baab7ae9dd2c9d006c.svg" alt="Document License"></a>
     <a href="/summary/"  style="display:inline-block"><words type='badge' chapter='/'/></a>
-    <a href="https://icyfenix.cn/introduction/about-me.html" target="_blank" style="display:inline-block"><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/Author-IcyFenix-blue.svg" alt="About Author"></a>
+    <a href="https://icyfenix.cn/introduction/about-me.html" target="_blank" style="display:inline-block"><img src="../../_assets/191c6fb1f12204810db79b5e.svg" alt="About Author"></a>
 	<PublishInfos />
 </p>
 </GitHubWrapper>
@@ -42,7 +42,7 @@
 除文档部分外，笔者同时还建立了若干配套的代码工程，这是针对不同架构、技术方案（如单体架构、微服务、服务网格、无服务架构，等等）的演示程序。它们既是文档中所述知识的实践示例，亦可作为实际项目新创建时的可参考引用的基础代码。
 
 <p align="center" style="display:none" tips="view only in GitHub README.md">
-<img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/sshot-index.png" >
+<img src="../../_assets/68d506f2b8ffa80d6c651a1c.webp" >
 </p>
 
 ## 如何使用？

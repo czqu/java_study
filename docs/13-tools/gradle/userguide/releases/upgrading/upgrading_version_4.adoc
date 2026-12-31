@@ -30,7 +30,7 @@ Avoid upgrading Gradle and migrating to Kotlin DSL at the same time in order to 
  . Try running `gradle help --scan` and view the https://docs.develocity.ai/gradle/current/getting-started/#identifying-deprecated-gradle-functionality[deprecations view] of the generated Build Scan.
 If there are no warnings, the Deprecations tab will not appear.
 +
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/deprecations.png[Deprecations View of a Gradle Build Scan]
+image::../../../../../_assets/94d7d6991466d26fef93a37c.webp[Deprecations View of a Gradle Build Scan]
 +
 This is so that you can see any deprecation warnings that apply to your build.
 Gradle 5.x will generate (potentially less obvious) errors if you try to upgrade directly to it.

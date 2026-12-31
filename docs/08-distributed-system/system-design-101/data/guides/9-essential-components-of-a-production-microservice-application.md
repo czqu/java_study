@@ -11,7 +11,7 @@ tags:
   - Architecture
 ---
 
-![](https://assets.bytebytego.com/diagrams/0020-9-essential-components-of-production-microservice-app.png)
+![](../../../../_assets/3fb5b89e47761e9fe1da8600.webp)
 
 ## 1. API Gateway
 

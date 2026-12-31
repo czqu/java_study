@@ -14,13 +14,13 @@
 
 以前面试的时候就遇到过这个问题，大家看个动图了解下面试官和我当时的场景，求当时我的心里阴影面积。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/c3a97f36607c0e7ef6805bfba482a060.gif)
+![图片](../../../../_assets/f96bf78566b58edd641eab66.webp)
 
 话不多说，我们直接开车。
 
 拔掉网线，断网。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/5137bc7bce08dc60cfa2f8152b738dfd.jpeg)
+![图片](../../../../_assets/f77e3a255be11575f3b05367.jpg)
 
 然后在控制台输入`ping 127.0.0.1`。
 
@@ -67,7 +67,7 @@ round-trip min/avg/max/stddev = 0.074/0.081/0.093/0.006 ms
 #define    INADDR_LOOPBACK     0x7f000001  /* 127.0.0.1   */
 ```
 
-![图片](https://img-blog.csdnimg.cn/img_convert/fa904fbcf66cc7abf510a8dc16f867fa.png)
+![图片](../../../../_assets/2acd29d9ef06487e6b3af3c2.webp)
 
 `IPv4` 的地址是 `32` 位的，2 的 32 次方，大概是`40+亿`。地球光人口就 76 亿了，40 亿 IP 这点量，**塞牙缝都不够**，实际上**IP 也确实用完**了。
 
@@ -77,7 +77,7 @@ IPV4 以 8 位一组，每组之间用 **.** 号隔开。
 
 IPV6 就以 16 位为一组，每组之间用 **:** 号隔开。如果全是 0，那么可以省略不写。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/e841adeeecf9451e1aca296d5c7a7f30.png)
+![图片](../../../../_assets/0c1338c4f193afb7a27657fe.webp)
 
 在 IPV4 下的回环地址是 `127.0.0.1`，在`IPV6`下，表达为 `::1` 。中间把**连续的 0**给省略了，之所以不是**7 个 冒号**，而是**2 个冒号：** ，是因为一个 IPV6 地址中**只允许出现⼀次两个连续的冒号**。
 
@@ -93,7 +93,7 @@ IP 和 ICMP 和 Ping 所在分层
 
 虽然 ICMP 协议和 IP 协议**都属于网络层协议**，但其实**ICMP 也是利用了 IP 协议进行消息的传输**。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/8e0aba146432baeb407ab445292c8019.png)
+![图片](../../../../_assets/f3a9b9c10bdffac045b9703a.webp)
 
 所以，大家在这里完全可以简单的理解为 ping 某个 IP 就是往某个 IP 地址发个消息。
 
@@ -103,7 +103,7 @@ IP 和 ICMP 和 Ping 所在分层
 
 *PS：下图中有一处画错了，右边是 tcp 数据，而不是 ping 数据，我偷懒就不重画了*。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/eb0963a11439dff361dbe0e7a8876abd.png)
+![图片](../../../../_assets/0885ba37b2d377025665c44c.webp)
 
 ping 和其他应用层软件都属于**应用层**。
 
@@ -129,7 +129,7 @@ ping 和其他应用层软件都属于**应用层**。
 
 那么断网的情况下，网卡已经不工作了，ping 回环地址却一切正常，我们可以看下这种情况下的工作原理。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/c1019a8be584b27c4fc8b8abda9d3cf1.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 从应用层到传输层再到网络层。这段路径跟 ping 外网的时候是几乎是一样的。到了网络层，系统会根据目的 IP，在路由表中获取对应的**路由信息**，而这其中就包含选择**哪个网卡**把消息发出。
 
@@ -141,7 +141,7 @@ ping 和其他应用层软件都属于**应用层**。
 
 专门处理软中断的工具人 **"** **ksoftirqd** **"**（这是个**内核线程**），它在收到软中断后就会立马去链表里把消息取出，然后顺着数据链路层、网络层等层层往上传递最后给到应用程序。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/a207c14a5416f44e9dbf0fe0a41179e4.png)
+![图片](../../../../_assets/b8f1d0c59bd337550043a451.webp)
 
 ping 回环地址和**通过 TCP 等各种协议发送数据到回环地址**都是走这条路径。整条路径从发到收，都没有经过"真网卡"。**之所以 127.0.0.1 叫本地回环地址，可以理解为，消息发出到这个地址上的话，就不会出网络，在本机打个转就又回来了。** 所以断网，依然能 `ping` 通 `127.0.0.1`。
 
@@ -169,11 +169,11 @@ en0: flags=8863<UP,BROADCAST,SMART,RUNNING,SIMPLEX,MULTICAST> mtu 1500
 
 ping 127.0.0.1:
 
-![图片](https://img-blog.csdnimg.cn/img_convert/bc2765b1d6d3e37a5663f98085198926.png)
+![图片](../../../../_assets/f335edcf8af777d01874c190.webp)
 
 ping 本机地址：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/50cd584f9f82aee8d3d9bfaf7d910cb8.png)
+![图片](../../../../_assets/a6fae9ac8040ab0cdae2750c.webp)
 
 可以看到 ping 本机 IP 跟 ping 回环地址一样，相关的网络数据，都是走的  **lo0**，本地回环接口，也就是前面提到的**"假网卡"**。
 
@@ -187,19 +187,19 @@ ping 本机地址：
 
 访问 127.0.0.1:80
 
-![图片](https://img-blog.csdnimg.cn/img_convert/12e13316a18009ce8b2983846819e270.png)
+![图片](../../../../_assets/047d2f368c72ecedd58bdc09.webp)
 
 访问 localhost:80
 
-![图片](https://img-blog.csdnimg.cn/img_convert/2c35f573e91e94733d009384a4657859.png)
+![图片](../../../../_assets/b9a6bac49435f480b77728da.webp)
 
 访问 0.0.0.0:80
 
-![图片](https://img-blog.csdnimg.cn/img_convert/ba534fdc5f21b3ab26d0b8c890bb02c3.png)
+![图片](../../../../_assets/6fd3c2ecdf511b99df7b00a0.webp)
 
 访问本机的 IP 地址
 
-![图片](https://img-blog.csdnimg.cn/img_convert/9b31572ced19805fab02a23b22819b92.png)
+![图片](../../../../_assets/6beacbb3c2f94514a20ab99e.webp)
 
 但本质上还是有些区别的。
 
@@ -239,4 +239,4 @@ ping: sendto: No route to host
 
 哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，别忘记关注我哦！
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

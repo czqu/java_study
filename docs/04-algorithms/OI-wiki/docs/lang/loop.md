@@ -14,7 +14,7 @@ for (初始化; 判断条件; 更新) {
 
 执行顺序：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/images/for-loop.svg)
+![](../../../../_assets/9f3f5f2466655e8905e06b03.svg)
 
 e.g. 读入 n 个数：
 
@@ -38,7 +38,7 @@ while (判断条件) {
 
 执行顺序：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/images/while-loop.svg)
+![](../../../../_assets/1c74678a8c242fd7e8f49b86.svg)
 
 e.g. 验证 3x+1 猜想：
 
@@ -64,7 +64,7 @@ do {
 
 执行顺序：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/images/do-while-loop.svg)
+![](../../../../_assets/6dad07a11d8352f2e34691de.svg)
 
 与 while 语句的区别在于，do...while 语句先执行循环体再判断．
 

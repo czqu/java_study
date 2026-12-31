@@ -57,7 +57,7 @@
 ???+ note "[HDU 6184 Counting Stars](https://acm.hdu.edu.cn/showproblem.php?pid=6184)"
     给定一张有 $n$ 个点和 $m$ 条边的无向图，求下面图形的出现次数．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/rings-count1.svg)
+    ![](../../../../_assets/0a8c1c820c6c045f450be5e2.svg)
     
     $2\leq n\leq 10^5$，$1\leq m\leq\min\left\{2\times 10^5,\ \dfrac{n(n-1)}2\right\}$．
 

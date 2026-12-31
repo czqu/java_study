@@ -36,7 +36,7 @@ wiki.c2.com says
 
 Flowchart
 
-![Monostate flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/monostate/etc/monostate-flowchart.png)
+![Monostate flowchart](../../../_assets/05200867add34c0760642015.webp)
 
 ## Programmatic Example of Monostate Pattern in Java
 

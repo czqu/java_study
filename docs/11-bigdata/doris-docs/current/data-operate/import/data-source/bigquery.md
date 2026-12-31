@@ -127,7 +127,7 @@ AS (
 
 以上命令会将 `sales_data` 的数据导出到 GCS，每个分区会产生一个或多个文件，文件名递增。具体规则可参考 [exporting-data](https://cloud.google.com/bigquery/docs/exporting-data#exporting_data_into_one_or_more_files)。
 
-![gcs_export](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/data-operate/gcs_export.png)
+![gcs_export](../../../../../../_assets/2bb995157dd60ffade95123e.webp)
 
 ### 步骤 3：使用 S3 Load 将数据导入 Doris
 

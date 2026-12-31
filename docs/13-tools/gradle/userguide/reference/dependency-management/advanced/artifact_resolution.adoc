@@ -230,7 +230,7 @@ Gradle must now follow a specific process to determine the most appropriate *art
 
 Each _node_ (i.e., *variant*) in the graph may expose multiple sets of *artifacts*, but only one of those sets may be selected.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dep-man-adv-4.png[]
+image::../../../../../../_assets/0c570f0b7f4bc74161f193c4.webp[]
 
 For each _node_, or *variant*, in a graph, Gradle performs *attribute* matching over each set of *artifacts* exposed by that _node_ to determine the best *artifact set*.
 

@@ -31,7 +31,7 @@ LLM 每次调用只处理本轮输入。跨会话知识要先写到模型外部�
 
 这个表能解决大部分选型问题。信息放错位置会产生两种后果：高频加载的文件越来越胖，或者应该持久化的状态只留在聊天里。
 
-![Claude Code知识分层图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/rules-memory-layers.png)
+![Claude Code知识分层图](../../../../../_assets/fc0a85c651a895e3358e4e89.webp)
 
 ## `CLAUDE.md`保存团队明确写下的规则
 
@@ -79,7 +79,7 @@ Claude Code 会把启动路径上发现的规则拼接进上下文，范围较�
 
 这些文件属于上下文指令，覆盖关系没有 CSS 级联规则那么确定。内容冲突时，模型仍可能选错。团队要定期检查重复和冲突，不能依赖“后加载一定覆盖前面”。
 
-![ClaudeCode的Context命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84Context%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的Context命令](../../../../../_assets/c6a7157b28f1f00cd7a0cd9f.webp)
 
 ### 文件越长，规则越容易被稀释
 
@@ -145,7 +145,7 @@ Auto Memory 由 Claude 在工作过程中维护。适合记录构建命令、调
 - [金额接口约定](api-conventions.md)：对外金额使用字符串加币种，禁止传浮点数。
 ```
 
-![ClaudeCode的Context命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84Memory%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的Context命令](../../../../../_assets/7ff97afa1a0f544b79e0d5ce.webp)
 
 ## 哪些经验值得写入长期记忆
 
@@ -225,7 +225,7 @@ Memory 提供的是历史线索。文件路径、模块位置、版本参数和�
 
 Subagent Memory 与主会话 Auto Memory 是不同目录。Agent Teams 的 shared task list 和 mailbox 解决本次协作，不等同于共享长期记忆。
 
-![主会话Memory与Subagent Memory边界图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/memory-boundaries.png)
+![主会话Memory与Subagent Memory边界图](../../../../../_assets/0dba506735cd64e05561acfa.webp)
 
 ## 什么时候才需要数据库和向量检索
 

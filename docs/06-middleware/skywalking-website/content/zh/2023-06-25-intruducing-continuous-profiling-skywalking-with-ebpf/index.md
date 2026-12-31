@@ -87,7 +87,7 @@ eBPF 代理会定期报告以下进程度量，以指示进程性能：
 
 图 1 展示了持续剖析功能的数据流：
 
-![图 1: 持续剖析的数据流](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-25-intruducing-continuous-profiling-skywalking-with-ebpf/data-flow.png)
+![图 1: 持续剖析的数据流](../../../../../_assets/c9a319e4334fe25f2947e6af.png)
 
 *图 1: 持续剖析的数据流*
 
@@ -99,7 +99,7 @@ eBPF 代理会定期报告以下进程度量，以指示进程性能：
 
 滑动窗口在 eBPF Agent 的阈值决策过程中发挥着至关重要的作用，如图 2 所示：
 
-![图 2: eBPF Agent 中的滑动窗口](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-25-intruducing-continuous-profiling-skywalking-with-ebpf/sliding-window.png)
+![图 2: eBPF Agent 中的滑动窗口](../../../../../_assets/f8422e3a28f8be0f022619f6.png)
 
 *图 2: eBPF Agent 中的滑动窗口*
 
@@ -147,13 +147,13 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 目前，持续剖析功能在 **Service Mesh** 面板的 **Service** 级别中默认设置。
 
-![图 3: 持续策略选项卡](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-25-intruducing-continuous-profiling-skywalking-with-ebpf/continuous-profiling.png)
+![图 3: 持续策略选项卡](../../../../../_assets/b701f71c2b25636463758ae3.webp)
 
 *图 3: 持续策略选项卡*
 
 通过点击 `Policy List` 旁边的编辑按钮，可以创建或更新当前服务的策略。
 
-![图 4: 编辑持续剖析策略](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-25-intruducing-continuous-profiling-skywalking-with-ebpf/edit-continuous-profiling-polocy.png)
+![图 4: 编辑持续剖析策略](../../../../../_assets/3302317c21ba762ad339fae5.webp)
 
 *图 4: 编辑持续剖析策略*
 
@@ -171,7 +171,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 单击保存按钮后，你可以看到当前已创建的监控规则，如图 5 所示：
 
-![图 5: 持续剖析监控进程](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-25-intruducing-continuous-profiling-skywalking-with-ebpf/continuous-profiling-monitoring.png)
+![图 5: 持续剖析监控进程](../../../../../_assets/f1a58d79b06186e407eea3b6.webp)
 
 *图 5: 持续剖析监控进程*
 
@@ -182,7 +182,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 当你单击特定进程时，将显示一个新的仪表板以列出指标和触发的剖析结果。
 
-![图 6: 持续剖析触发的任务](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-25-intruducing-continuous-profiling-skywalking-with-ebpf/continuous-profiling-tasks.png)
+![图 6: 持续剖析触发的任务](../../../../../_assets/61147ca121cde3c1429ccf1c.webp)
 
 *图 6: 持续剖析触发的任务*
 
@@ -195,7 +195,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 同时，在 **Metrics** 选项卡中，收集与剖析策略相关的指标以检索历史趋势，以便在剖析的触发点提供全面的解释。
 
-![图 7: 持续剖析指标](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-25-intruducing-continuous-profiling-skywalking-with-ebpf/continuous-profiling-metrics.png)
+![图 7: 持续剖析指标](../../../../../_assets/c81bb272bc8ce8ed81975720.webp)
 
 *图 7: 持续剖析指标*
 

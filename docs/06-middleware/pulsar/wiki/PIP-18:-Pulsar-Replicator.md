@@ -94,7 +94,7 @@ Replicator will be running as a process under a pulsar function which will be re
 
 Replicator function will be a lightweight function which loads the configured replicator provider package (eg: kinesis-replicator-provider) at runtime from a configured central-location (eg: bookkeeper or classpath). Keeping replicator-provider package at central location helps to upgrade specific replicator-provider's package without updating any existing replicator’s pulsar-function.
 
-![snip20180415_45](https://user-images.githubusercontent.com/2898254/38784022-2497dcfe-40c0-11e8-9fba-02a5f1d17f8f.png)
+![snip20180415_45](../../../_assets/13d87b4ba51441ccd881cd0b.webp)
 
                                      (Figure 1: Kinesis replicator on Pulsar Function)
 
@@ -138,11 +138,11 @@ There can be different options to deploy replicator service in a cluster which c
 
 **1. Deploy in a cluster**  
 Replicator service cluster will be available in every geo-location. So, pulsar broker can replicate messages to replicator service that is available on same geo-location. This option requires cluster-management to implement topic ownership among all replicator nodes registered in the service-cluster. Cluster management stores topic ownership metadata using which broker can do a topic-lookup to connect to appropriate replicator-node that owns the topic and then broker can replicate messages to that replicator-node.
-![snip20180415_44](https://user-images.githubusercontent.com/2898254/38783993-daa6319a-40bf-11e8-96c6-3e7ae8bf6fe3.png)
+![snip20180415_44](../../../_assets/9f185973aa227ca661e32398.webp)
 
 **2. Deploy on broker’s host**  
 This option doesn’t include cluster-management component. In this option, replicator service will be hosted on the same host where broker service is started. Therefore, broker doesn’t require replicator service discovery but it can directly connect to local replication-service and start replicating messages to local hosted replicator. Therefore, each replication service serves topics which is owned by broker-service running on the same host.
-![snip20180413_43](https://user-images.githubusercontent.com/2898254/38784008-f20a37aa-40bf-11e8-90dd-959de3b32aab.png)
+![snip20180413_43](../../../_assets/b1596ad6dbbeb1effa7bdb9c.webp)
 
 **Pros:**  
 It doesn’t require to maintain cluster-management for replication service

@@ -11,7 +11,7 @@ tags:
   - Web Development
 ---
 
-![](https://assets.bytebytego.com/diagrams/0153-cookies.png)
+![](../../../../_assets/7878570c158346c721ac2e1d.webp)
 
 HTTP, the language of the web, is naturally "stateless." But hey, we all want that seamless, continuous browsing experience, right? Enter the unsung heroes - Cookies!
 

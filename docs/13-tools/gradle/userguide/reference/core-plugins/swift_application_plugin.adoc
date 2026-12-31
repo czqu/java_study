@@ -55,7 +55,7 @@ include::sample[dir="snippets/reference/platforms/native/swiftApplication/groovy
 The following diagram shows the relationships between tasks added by this plugin.
 
 .Swift Application Plugin default task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/swift-application-task-graph.png[]
+image::../../../../../_assets/1b36cb28b6cf3a676179bc5f.png[]
 
 [[sec:swift_application_task_variants]]
 === Variant-dependent Tasks
@@ -65,7 +65,7 @@ Read the <<building_swift_projects.adoc#sec:introducing_build_variants-swift,int
 The following diagram shows the relationship between variant-dependent tasks.
 
 .Swift Application Plugin variant-dependent task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/swift-application-variant-task-graph.png[]
+image::../../../../../_assets/9cfe255d5692071dbdf70b8e.png[]
 
 `compile__Variant__Swift` (e.g. `compileDebugSwift` and `compileReleaseSwift`)  - link:{groovyDslPath}/org.gradle.language.swift.tasks.SwiftCompile.html[SwiftCompile]::
 Depends on: All tasks that contribute source files to the compilation
@@ -122,7 +122,7 @@ Read the <<building_swift_projects.adoc#sec:introducing_build_variants-swift,int
 The following graph describes the configurations added by the Swift Application Plugin:
 
 .Swift Application Plugin configurations
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/swift-application-configurations.png[]
+image::../../../../../_assets/7f5bfa4c3f45f7496f3b36e2.png[]
 
 * The configurations in white are the ones a user should use to declare dependencies
 * The configurations in pink, also known as consumable denoted by \(C), are the ones used when a component runs against the library

@@ -12,28 +12,28 @@ keywords: ["ngrok安装", "内网穿透", "端口映射", "公网地址", "本�
 [👉 点击查看：ngrok | Unified Application Delivery Platform for Developers](https://ngrok.com/)
 
 ## 2 点击 Get ngrok
-![2 点击 Get ngrok示意图 2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/2.png)
+![2 点击 Get ngrok示意图 2](../../../../../_assets/bbaecf6c56f58d6fcf1257cf.webp)
 
 ## 3 选择下载平台，我选择的是windows
-![3 选择下载平台，我选择的是windows示意图 3](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/3.png)
+![3 选择下载平台，我选择的是windows示意图 3](../../../../../_assets/f68ea7074ad368fc65bcf9c0.webp)
 
 ## 4 下载后得到压缩文件，然后进行解压，得到ngrok.exe文件
-![4 下载后得到压缩文件，然后进行解压，得到ngrok.exe文件：4 1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/4-1.png)
+![4 下载后得到压缩文件，然后进行解压，得到ngrok.exe文件：4 1](../../../../../_assets/ee269fffd106678ba6c5776c.webp)
 
-![4 下载后得到压缩文件，然后进行解压，得到ngrok.exe文件：4 2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/4-2.png)
+![4 下载后得到压缩文件，然后进行解压，得到ngrok.exe文件：4 2](../../../../../_assets/3bcecdf62dd56f75e23492cc.webp)
 
 ## 5 启动该文件
-![5 启动该文件示意图 5](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/5.png)
+![5 启动该文件示意图 5](../../../../../_assets/888b0718c92144a8cb1f663e.webp)
 
 ## 6 接下来需要注册一个ngrok的账号来获取属于你的密钥
-![6 接下来需要注册一个ngrok的账号来获取属于你的密钥：6 1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/6-1.png)
+![6 接下来需要注册一个ngrok的账号来获取属于你的密钥：6 1](../../../../../_assets/0d343b7a4e3b3006985e15b2.webp)
 
 可以使用你的github账号登录
 
-![6 接下来需要注册一个ngrok的账号来获取属于你的密钥：6 2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/6-2.png)
+![6 接下来需要注册一个ngrok的账号来获取属于你的密钥：6 2](../../../../../_assets/f0ad752b79ebb5288b2081f2.webp)
 
 ## 7 获取到秘钥
-![7 获取到秘钥示意图 7](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/7.png)
+![7 获取到秘钥示意图 7](../../../../../_assets/7302605657236d8ae803a723.webp)
 
 ## 8 执行命令
 ```shell
@@ -43,7 +43,7 @@ xxxx 替换成你自己的秘钥
 
 ## 9 创建配置文件ngrok.yml
 执行成功后，命令行界面中会出现下面的信息。此时，代表配置成功。ngrok程序已经在你的用户目录下，创建一个.ngrok2文件夹，并在文件夹中创建一个配置文件ngrok.yml
-![9 创建配置文件ngrok.yml示意图 9](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/9.png)
+![9 创建配置文件ngrok.yml示意图 9](../../../../../_assets/fbbaaf25b55957534c040be5.webp)
 
 ## 10 本地端口映射到外网
 在命令行界面中，执行下面命令，即将本地端口映射到外网中，我这里映射的是 6085，如果需要映射其他端口，只需改成相对应的端口即可
@@ -56,4 +56,4 @@ ngrok http 6085
 
 该程序需一直保持运行，程序关闭，映射也将关闭。如果需要关闭映射，可以使用ctrl + c 或关闭该界面，进行程序终止。每次重新执行命令，映射外网的域名都会发生改变。如果希望域名不变，可通过开通ngrok的会员服务，具体可在官网进行查看
 
-![11 启动成功示意图 11](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai/%E5%AE%89%E8%A3%85ngrok/11.png)
+![11 启动成功示意图 11](../../../../../_assets/95ca3c7df92f8b460e0b3d99.webp)

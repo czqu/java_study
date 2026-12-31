@@ -6,4 +6,4 @@
 </p>
 </div><br/>
 
-![donate](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/master/assets/tipping.jpg)
+![donate](../../../../../_assets/3099561f081f9add54519610.webp)

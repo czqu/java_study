@@ -201,7 +201,7 @@ Good to see you commander
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/visitor/etc/visitor_1.png "Visitor")
+![alt text](../../../../../_assets/c6c51c6bd57fdbaf83ee8fd2.webp "Visitor")
 
 ## 적용 가능성
 

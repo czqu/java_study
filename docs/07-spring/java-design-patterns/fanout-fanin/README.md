@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Fan-Out/Fan-In flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/fanout-fanin/etc/fan-out-fan-in-flowchart.png)
+![Fan-Out/Fan-In flowchart](../../../_assets/d27f82d8616f2e23bab706f8.webp)
 
 ## Programmatic Example of Fan-Out/Fan-In Pattern in Java
 

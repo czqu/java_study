@@ -112,8 +112,8 @@ The following are the template content styles for publishing emails and rolling 
 
 ### 3.5 Sample Release Email
 
-![发布邮件模板](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/email-template-release.png)
+![发布邮件模板](../../../../../_assets/14bcc4fd3c79170f0c9beecc.webp)
 
 ### 3.6 Sample Rollback Email
 
-![回滚邮件模板](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/email-template-rollback.png)
+![回滚邮件模板](../../../../../_assets/20a8083c9967079ceb6064f1.webp)

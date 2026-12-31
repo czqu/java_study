@@ -1,7 +1,7 @@
 # [Spring AI Alibaba](https://java2ai.com)
 
 [![License](https://img.shields.io/badge/license-Apache%202-4EB1BA.svg)](https://www.apache.org/licenses/LICENSE-2.0.html)
-[![CI Status](https://github.com/alibaba/spring-ai-alibaba/actions/workflows/build-and-test.yml/badge.svg?branch=main)](https://github.com/alibaba/spring-ai-alibaba/actions/workflows/build-and-test.yml)
+[![CI Status](../../_assets/85a032c0362d56b610b1f298.svg)](https://github.com/alibaba/spring-ai-alibaba/actions/workflows/build-and-test.yml)
 [![Maven Central](https://img.shields.io/maven-central/v/com.alibaba.cloud.ai/spring-ai-alibaba-bom?label=Maven%20Central)](https://central.sonatype.com/artifact/com.alibaba.cloud.ai/spring-ai-alibaba-bom)
 [![gitleaks badge](https://img.shields.io/badge/protected%20by-gitleaks-blue)](https://github.com/gitleaks/gitleaks)
 
@@ -82,11 +82,11 @@ This project consists of several core components:
 
 * Dingtalk Group (钉钉群), search `182255021470` and join.
 
-<img src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/docs/imgs/dingding-group.png" style="width: 260px; height: auto"/>
+<img src="../../_assets/c80417a05e0f5dcdb677e568.webp" style="width: 260px; height: auto"/>
 
 * WeChat Group (微信公众号), scan the QR code below and follow us.
 
-<img src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/docs/imgs/wechat-account.jpg" style="width: 260px; height: auto"/>
+<img src="../../_assets/e9d6bff5dd0f652cf0550f7e.webp" style="width: 260px; height: auto"/>
 
 ## Resources
 * [AI-Native Application Architecture White Paper](https://developer.aliyun.com/ebook/8479): Co-authored by 40 frontline engineers and endorsed by 15 industry experts, this 200,000+ word white paper is the first comprehensive guide dedicated to the full DevOps lifecycle of AI-native applications. It systematically breaks down core concepts and key challenges, offering practical problem-solving approaches and architectural insights.

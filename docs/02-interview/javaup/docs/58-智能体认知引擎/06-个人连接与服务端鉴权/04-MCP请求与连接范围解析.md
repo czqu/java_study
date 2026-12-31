@@ -28,6 +28,6 @@ POST /mcp/v1
            -> 调用 recall/search/capture/feedback/import/export
 ```
 
-![MCP 请求分层调用链](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/agent-up-memory/%E8%AE%B2%E8%A7%A3/06-%E4%B8%AA%E4%BA%BA%E8%BF%9E%E6%8E%A5%E4%B8%8E%E6%9C%8D%E5%8A%A1%E7%AB%AF%E9%89%B4%E6%9D%83/07-MCP%E8%AF%B7%E6%B1%82%E5%88%86%E5%B1%82%E8%B0%83%E7%94%A8%E9%93%BE.drawio.png)
+![MCP 请求分层调用链](../../../../../_assets/bc180ab1845d1cee4a47ba64.webp)
 
 <VipInline />

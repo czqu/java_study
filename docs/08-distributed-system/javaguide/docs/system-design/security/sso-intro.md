@@ -45,7 +45,7 @@ SSO 英文全称 Single Sign On，单点登录。SSO 是在多个应用系统中
 
 ### 核心应用与依赖
 
-![单点登录（SSO）设计](https://oss.javaguide.cn/github/javaguide/system-design/security/sso/sso-system.png-kblb.png)
+![单点登录（SSO）设计](../../../../../_assets/c0fcf2b6723b1e93bba7a90e.png)
 
 | 应用/模块/对象    | 说明                                |
 | ----------------- | ----------------------------------- |
@@ -77,7 +77,7 @@ SSO 英文全称 Single Sign On，单点登录。SSO 是在多个应用系统中
 
 **登录时序图（原转载方案，使用父域 Cookie）**
 
-![旧方案由认证中心设置父域 Cookie，浏览器访问匹配子域时带上同一标识](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/security/images/sso-intro/parent-cookie-login.svg)
+![旧方案由认证中心设置父域 Cookie，浏览器访问匹配子域时带上同一标识](../../../../../_assets/b634b9cdd880190fc25cc6c1.svg)
 
 上图展示的是通过父域 Cookie 在多个子域间共享 AuthToken 的做法。新系统不建议把认证 Cookie 的 `Domain` 设置为 `.test.com`：这样会把同一凭据发送给所有匹配的子域，任一薄弱、废弃或被接管的子域都可能扩大攻击面。
 
@@ -85,7 +85,7 @@ SSO 英文全称 Single Sign On，单点登录。SSO 是在多个应用系统中
 
 **登录信息获取/登录状态校验**
 
-![业务站用 AuthToken 查询中心会话，有效时识别用户，失效时引导重新登录](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/security/images/sso-intro/parent-cookie-check.svg)
+![业务站用 AuthToken 查询中心会话，有效时识别用户，失效时引导重新登录](../../../../../_assets/13eeb86b46d38fe9a8439a46.svg)
 
 ### 用户登出
 
@@ -97,7 +97,7 @@ SSO 登出不只是删除一个 Cookie：
 
 **登出时序图（原转载方案，使用父域 Cookie）**
 
-![旧方案先撤销中心会话，再让浏览器删除作用域一致的父域 Cookie](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/security/images/sso-intro/parent-cookie-logout.svg)
+![旧方案先撤销中心会话，再让浏览器删除作用域一致的父域 Cookie](../../../../../_assets/09e8d7cd8042b5d2bf2f0c94.svg)
 
 ### 跨域登录、登出
 
@@ -111,15 +111,15 @@ SSO 登出不只是删除一个 Cookie：
 
 **跨域登录（认证中心已有会话）**
 
-![认证中心复用已有会话，业务站后端用授权码换取令牌并建立本站会话](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/security/images/sso-intro/oidc-existing-session.svg)
+![认证中心复用已有会话，业务站后端用授权码换取令牌并建立本站会话](../../../../../_assets/1d78369d3e3d2094eacbd795.svg)
 
 **跨域登录（认证中心尚无会话）**
 
-![首次在认证中心登录后，浏览器带授权码回到业务站，由后端换取令牌](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/security/images/sso-intro/oidc-first-login.svg)
+![首次在认证中心登录后，浏览器带授权码回到业务站，由后端换取令牌](../../../../../_assets/68e1c6e741d215cb597496a7.svg)
 
 **跨域登出**
 
-![认证中心终止会话并向业务站发送后通道登出通知，业务站验证后撤销本地会话](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/security/images/sso-intro/oidc-backchannel-logout.svg)
+![认证中心终止会话并向业务站发送后通道登出通知，业务站验证后撤销本地会话](../../../../../_assets/df2f2fb0dcdb3b02e0a55e1b.svg)
 
 跨域登录图采用 [OpenID Connect 授权码流程](https://openid.net/specs/openid-connect-core-1_0.html#CodeFlowAuth)，登出图以[后通道通知](https://openid.net/specs/openid-connect-backchannel-1_0.html)为例。认证中心撤销会话后，各业务站点仍需分别清理自己的本地会话。
 

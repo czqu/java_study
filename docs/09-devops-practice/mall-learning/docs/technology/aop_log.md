@@ -262,7 +262,7 @@ public class WebLogAspect {
 ## 进行接口测试
 运行项目并访问：http://localhost:8080/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_107.png)
+![](../../../../_assets/e7f0aae366d9b1ebb89aba00.webp)
 
 可以看到控制住台中会打印如下日志信息：
 ```json

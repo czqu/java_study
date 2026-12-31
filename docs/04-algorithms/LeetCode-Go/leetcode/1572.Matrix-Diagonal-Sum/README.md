@@ -9,7 +9,7 @@ Only include the sum of all the elements on the primary diagonal and all the ele
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/08/14/sample_1911.png](https://assets.leetcode.com/uploads/2020/08/14/sample_1911.png)
+![https://assets.leetcode.com/uploads/2020/08/14/sample_1911.png](../../../../_assets/e815e8d81f1bee2dd6662731.png)
 
 ```
 Input: mat = [[1,2,3],

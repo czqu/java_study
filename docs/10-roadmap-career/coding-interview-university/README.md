@@ -57,7 +57,7 @@
 
 ## What is it?
 
-![Coding at the whiteboard - from HBO's Silicon Valley](https://d3j2pkmjtin6ou.cloudfront.net/coding-at-the-whiteboard-silicon-valley.png)
+![Coding at the whiteboard - from HBO's Silicon Valley](../../_assets/fc8e61e78197ba35119e4233.webp)
 
 This is my multi-month study plan for becoming a software engineer for a large company.
 
@@ -228,7 +228,7 @@ On this page, click the Code button near the top, then click "Download ZIP". Unz
 
 If you're open in a code editor that understands markdown, you'll see everything formatted nicely.
 
-![How to download the repo as a zip file](https://d3j2pkmjtin6ou.cloudfront.net/how-to-download-as-zip.png)
+![How to download the repo as a zip file](../../_assets/936e99f316a29c4230bd3115.webp)
 
 ### If you're comfortable with git
 
@@ -236,7 +236,7 @@ Create a new branch so you can check items like this, just put an x in the brack
 
 1. ***Fork the GitHub repo:*** `https://github.com/jwasham/coding-interview-university` by clicking on the Fork button.
 
-    ![Fork the GitHub repo](https://d3j2pkmjtin6ou.cloudfront.net/fork-button.png)
+    ![Fork the GitHub repo](../../_assets/1753a7cddcdca5e35a4e5d85.webp)
 
 1. Clone to your local repo:
 
@@ -525,7 +525,7 @@ If you don't have a whiteboard at home, pick up a large drawing pad from an art 
 This is my "sofa whiteboard". I added the pen in the photo just for scale. If you use a pen, you'll wish you could erase.
 Gets messy quickly. **I use a pencil and eraser.**
 
-![my sofa whiteboard](https://d3j2pkmjtin6ou.cloudfront.net/art_board_sm_2.jpg)
+![my sofa whiteboard](../../_assets/9d5bab7e9e3e721e0ddf9a35.webp)
 
 **Coding question practice is not about memorizing answers to programming problems.**
 

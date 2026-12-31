@@ -17,16 +17,16 @@ Apollo提供了一套的Http REST接口，使第三方应用能够自己管理�
 
 Apollo管理员在 `http://{portal_address}/open/add-consumer.html` 创建第三方应用，创建之前最好先查询此AppId是否已经创建。创建成功之后会生成一个token，如下图所示：
 
-![开放平台管理](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-open-manage.png)
+![开放平台管理](../../../../../_assets/b574ced9a5775635336d2999.webp)
 
 #### 2.2 查看第三方应用
 Apollo管理员在 `http://{portal_address}/open/manage.html` 页面可以查看第三方应用列表。并提供了【查看Token并赋权】、【删除】等管理操作，如下图所示：
 
-![第三方应用列表](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-open-manage-list.png)
+![第三方应用列表](../../../../../_assets/9bc6c98dced17245c412ed58.webp)
 
 【查看Token并赋权】的模态框页面如下图所示：
 
-![查看Token并赋权](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-open-manage-token.png)
+![查看Token并赋权](../../../../../_assets/1de66bba5e0f7d974cd9d818.webp)
 
 #### 2.3 给已注册的第三方应用授权
 第三方应用不应该能操作任何Namespace的配置，所以需要给token绑定可以操作的Namespace。Apollo管理员在 `http://{portal_address}/open/add-consumer.html` 页面给token赋权。赋权之后，第三方应用就可以通过Apollo提供的Http REST接口来管理已授权的Namespace的配置了。

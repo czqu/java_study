@@ -11,7 +11,7 @@ tags:
   - Networking
 ---
 
-![](https://assets.bytebytego.com/diagrams/0221-how-nat-made-the-growth-of-the-internet-possible.png)
+![](../../../../_assets/73ddcf95e5de63cb905fc34f.webp)
 
 Network Address Translation (NAT) is the process that has made the growth of the Internet possible.
 

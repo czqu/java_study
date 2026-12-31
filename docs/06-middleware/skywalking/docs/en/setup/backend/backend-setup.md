@@ -46,7 +46,7 @@ The package does not include a UI. Read [UI setup](ui-setup.md) to run Horizon U
 
 Before deploying Skywalking in your distributed environment, you should learn about how agents/probes, the backend, and the UI communicate with each other:
 
-<img src="https://skywalking.apache.org/doc-graph/communication-net.png"/>
+<img src="../../../../../../_assets/004007c408414cd1f3245d6e.webp"/>
 
 - Most native agents and probes, including language-based or mesh probes, use gRPC service (`core/default/gRPC*` in `application.yml`) to report data to the backend. Also, the REST service is supported in JSON format.
 - UI uses GraphQL (HTTP) query to access the backend, also in REST service (`core/default/rest*` in `application.yml`),

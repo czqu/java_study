@@ -27,7 +27,7 @@ solution:
 
 [熵](https://en.wikipedia.org/wiki/Entropy_(information_theory)) (Entropy) 是不确定性的度量，这很有用，可以用来决定密码的强度。
 
-![XKCD 936: Password Strength](https://imgs.xkcd.com/comics/password_strength.png)
+![XKCD 936: Password Strength](../../../_assets/9320d457432613ffa579f677.webp)
 
 正如上面的 [XKCD 漫画](https://xkcd.com/936/) 所描述的，
 "correcthorsebatterystaple" 这个密码比 "Tr0ub4dor&3" 更安全——可是熵是如何量化安全性的呢？

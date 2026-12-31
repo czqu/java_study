@@ -11,7 +11,7 @@ tags:
   - "passwords"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0297-password-manager.png)
+![](../../../../_assets/37835be9721bd4cb9a399416.webp)
 
 How does it keep our passwords safe?
 

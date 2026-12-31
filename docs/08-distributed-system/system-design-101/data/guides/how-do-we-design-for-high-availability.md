@@ -11,7 +11,7 @@ tags:
   - system-design
 ---
 
-![](https://assets.bytebytego.com/diagrams/0211-high-availability.jpg)
+![](../../../../_assets/b14df3e5df7252a7bd685375.webp)
 
 What does Availability mean when you design a system?
 

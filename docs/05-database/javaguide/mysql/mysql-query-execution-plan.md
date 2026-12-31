@@ -255,7 +255,7 @@ mysql> SELECT COUNT(*) FROM users WHERE age = 25;
 - `filtered = 10.00` 表示预计留下 10% 的行。
 - 用 `rows × (filtered / 100)` 计算，预计有 100 行参与下一步连接。
 
-![第一张表预计检查 1000 行，过滤后保留 10%，约 100 行参与下一步连接](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-query-execution-plan/explain-rows-filtered.svg)
+![第一张表预计检查 1000 行，过滤后保留 10%，约 100 行参与下一步连接](../../../_assets/02f04b874c6b67b29dc81f0f.svg)
 
 `filtered` 低，说明预计会过滤掉较多候选行。仅凭这个比例无法判断索引是否合适。若 `rows` 同时很大，可以检查哪些条件没能用于缩小扫描范围，再结合实际扫描行数和耗时判断是否值得调整索引。
 

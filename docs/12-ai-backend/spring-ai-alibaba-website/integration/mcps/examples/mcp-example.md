@@ -393,7 +393,7 @@ public class OpenMeteoService {
 ```
 
 在 mcp-stdio-server-example 下，输出 `mvn clean install` 获得 jar 包
-![mcp-example-studio-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-example-studio-1.png)
+![mcp-example-studio-1](../../../../../_assets/c09cb3c88218bd0abfe68578.webp)
 
 这里取 jar 包的绝对路径：/Users/guotao/IdeaProjects/spring-ai-alibaba-examples/spring-ai-alibaba-mcp-example/spring-ai-alibaba-mcp-starter-example/server/mcp-stdio-server-example/target/mcp-stdio-server-example-1.0.0.jar
 
@@ -451,7 +451,7 @@ mcp-servers-config.json 文件如下，其中-jar 路径后填上上述 server �
 ```
 
 效果演示如下
-![mcp-example-studio-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-example-studio-2.png)
+![mcp-example-studio-2](../../../../../_assets/296292c84aaae7ac12e4a529.webp)
 
 ## SSE
 
@@ -500,7 +500,7 @@ spring:
 
 启动类及工具类和上述保持一致，以 8080 端口对外暴露 sse 服务
 
-![mcp-example-sse-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-example-sse-1.png)
+![mcp-example-sse-1](../../../../../_assets/80c1d2ac0ba93f786bff77bc.webp)
 
 ### client 侧
 
@@ -546,7 +546,7 @@ spring:
 ```
 
 启动类和上文保持一致，效果如下
-![mcp-example-sse-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-example-sse-2.png)
+![mcp-example-sse-2](../../../../../_assets/560f85a6c4f1d9462b34b19f.webp)
 
 ## Streamable-HTTP
 
@@ -642,7 +642,7 @@ public class TimeService {
 ```
 
 以 20000 端口，对外提供时间工具服务
-![mcp-example-streamable-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-example-streamable-1.png)
+![mcp-example-streamable-1](../../../../../_assets/0c749699f3422a8f79f921ff.webp)
 
 ### client 侧
 
@@ -695,4 +695,4 @@ spring:
 
 启动类和上文保持一致，效果如下
 
-![mcp-example-streamable-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-example-streamable-2.png)
+![mcp-example-streamable-2](../../../../../_assets/8a8330da426a6fbb7c2c3fcd.webp)

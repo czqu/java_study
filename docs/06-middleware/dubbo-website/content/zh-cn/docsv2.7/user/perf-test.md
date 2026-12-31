@@ -83,11 +83,11 @@ httpd-2.0.61 | KeepAlive On MaxKeepAliveRequests 100000 KeepAliveTimeout 180 Max
  
 POJO TPS
 
-![pojotps.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/pojotps.png)
+![pojotps.png](../../../../../../_assets/22b0949001414dad53a277bd.webp)
 
 POJO Response
 
-![pojores.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/pojores.png)
+![pojores.png](../../../../../../_assets/8067d4f9a165269be7ac05e6.webp)
  
 ### 场景名称：1k string 场景
  
@@ -104,11 +104,11 @@ dubbo序列化相比hessian2序列化百分比 | 4.82 | -6.25
 
 1k TPS
 
-![1ktps.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/1ktps.png)
+![1ktps.png](../../../../../../_assets/6363fe966f32d25b67360282.webp)
 
 1k Response
 
-![1kres.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/1kres.png)
+![1kres.png](../../../../../../_assets/c658027638ec034269cfb46f.webp)
 
 ### 场景名称：50k string 场景
 
@@ -125,11 +125,11 @@ dubbo序列化相比hessian2序列化百分比 | 4.82 | -6.25
  
 50K TPS
 
-![50ktps.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/50ktps.png)
+![50ktps.png](../../../../../../_assets/2acb76232160f092d2989ca6.webp)
 
 50K Response
 
-![50kres.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/50kres.png)
+![50kres.png](../../../../../../_assets/0c12526f2388907fc93e96d7.webp)
  
  
 ### 场景名称：200k string 场景
@@ -147,11 +147,11 @@ dubbo序列化相比hessian2序列化百分比 | 4.82 | -6.25
  
 200K TPS
  
-![200ktps.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/200ktps.png)
+![200ktps.png](../../../../../../_assets/112ce1cf857c049c56825039.webp)
 
 **200K Response**
 
-![200kres.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/200kres.png)
+![200kres.png](../../../../../../_assets/dcdfbd6d839c462daf13b506.webp)
 
 ## 测试分析
 

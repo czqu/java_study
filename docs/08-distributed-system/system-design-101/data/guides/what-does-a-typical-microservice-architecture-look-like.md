@@ -11,7 +11,7 @@ tags:
   - Architecture
 ---
 
-![](https://assets.bytebytego.com/diagrams/0396-typical-microservice-architecture.png)
+![](../../../../_assets/3d6ca99f3ca6f859b5701901.webp)
 
 The diagram above shows a typical microservice architecture.
 

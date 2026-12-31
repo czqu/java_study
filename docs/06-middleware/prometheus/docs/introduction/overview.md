@@ -59,7 +59,7 @@ them easy to build and deploy as static binaries.
 This diagram illustrates the architecture of Prometheus and some of
 its ecosystem components:
 
-![Prometheus architecture](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/architecture.svg)
+![Prometheus architecture](../../../../_assets/c67cdad4edc76999d415a532.svg)
 
 Prometheus scrapes metrics from instrumented jobs, either directly or via an
 intermediary push gateway for short-lived jobs. It stores all scraped samples

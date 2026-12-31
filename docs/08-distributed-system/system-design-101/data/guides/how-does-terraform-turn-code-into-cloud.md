@@ -11,7 +11,7 @@ tags:
   - "Infrastructure as Code"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0225-how-terraform-creates-infra-at-scale.png)
+![](../../../../_assets/2a1a0f16507f0b03cd0a5bc0.webp)
 
 There are multiple stages in a Terraform workflow:
 

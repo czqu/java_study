@@ -19,7 +19,7 @@
 
 Git 属于分布式版本控制系统，而 SVN 属于集中式。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-centralized-distributed.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/10f7165265cd38d5517923eb.webp" width="760px"/> </div><br>
 
 集中式版本控制的完整历史只保存在中心服务器上，每个人只取出某个版本的工作副本；分布式版本控制的每一份克隆都有完整的历史。
 
@@ -39,45 +39,45 @@ GitHub 就是一个中心服务器。
 
 Git 的版本库有一个称为 Stage 的暂存区以及最后的 History 版本库，History 存储所有分支信息，使用一个 HEAD 指针指向当前分支。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-areas.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/759fe0167b77790a8b02012d.webp" width="760px"/> </div><br>
 
 - git add files 把文件的修改添加到暂存区；
 - git commit 把暂存区的修改提交到当前分支，提交之后暂存区的内容与这次提交一致；
 - git reset -- files 用当前分支最新提交中的文件覆盖暂存区，取消这些文件已暂存的修改，工作区不变；
 - git checkout -- files 使用暂存区的修改覆盖工作目录，用来撤销本地修改。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-workflow.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/baf7b751c59a4b2521d58cf8.webp" width="760px"/> </div><br>
 
 可以跳过暂存区域直接从分支中取出修改，或者直接提交修改到分支中。
 
 - git commit -a 直接把所有已跟踪文件的修改添加到暂存区然后执行提交，未跟踪的新文件仍然需要先 git add；
 - git checkout HEAD -- files 取出最后一次提交中的文件，同时覆盖暂存区和工作区，可以用来进行回滚操作。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-workflow-skip.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/6fd90ee871740bc8f0259acf.webp" width="760px"/> </div><br>
 
 ## 分支实现
 
 使用指针将每个提交连接成一条时间线，HEAD 指针指向当前分支指针。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-branch-pointer.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/a4f36abee41436391b237ff9.webp" width="760px"/> </div><br>
 
 新建并切换分支时，新建一个指针指向时间线的最后一个节点，并让 HEAD 指针指向新分支，表示新分支成为当前分支。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-branch-new.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/9b327d68fa07cde142a45059.webp" width="760px"/> </div><br>
 
 每次提交只会让当前分支指针向前移动，而其它分支指针不会移动。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-branch-commit.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/cc9462e6ed183e754f24759f.webp" width="760px"/> </div><br>
 
 合并分支也只需要改变指针即可：切换回 master 后合并 dev，master 直接移动到 dev 所指的提交。这种情况称为快进合并（Fast-forward），两个分支都有新的提交时，合并会生成一个新的提交。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-branch-merge.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f4e7c2d7787ca750d4a8795d.webp" width="760px"/> </div><br>
 
 ## 冲突
 
 当两个分支都对同一个文件的同一行进行了修改，在分支合并时就会产生冲突。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-conflict.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e54b983bca5d17d5229aa545.webp" width="760px"/> </div><br>
 
 Git 会在冲突的文件中使用 \<\<\<\<\<\<\< ，======= ，\>\>\>\>\>\>\> 标记出两个分支的内容，在工作区中把这一段改成最终想要的内容，删掉这些标记，再执行 git add 和 git commit，就完成了合并。
 
@@ -101,7 +101,7 @@ Creating a new branch is quick AND simple.
 $ git merge --no-ff -m "merge with no-ff" dev
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-no-ff.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f4179c1b41be24c736f0ab9f.webp" width="760px"/> </div><br>
 
 ## 储藏（Stashing）
 
@@ -184,7 +184,7 @@ git restore 和 git switch 是 Git 2.23 加入的命令，分别承担了原来 
 
 master 和 dev 都有新提交时，merge 与 rebase 都能把 master 上的新提交合进 dev。merge 生成一个有两个父提交的合并提交，原有的提交不变；git rebase master 则把 dev 上的提交逐个放到 master 最新的提交之后重新提交一遍，历史成为一条直线，但这些提交的哈希都变了。因此只对还没有推送、或者只有自己在用的分支变基，别人已经拉取的提交不要变基。git rebase -i 还可以把本地的多个提交合并成一个再推送。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/git-merge-rebase.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f6b1aec7ad1364ae8b21d526.webp" width="760px"/> </div><br>
 
 需要注意的是，reset --hard 会丢弃未提交的修改；已经推送到远程的提交，应该用 revert 撤销，而不是 reset 后强制推送。
 

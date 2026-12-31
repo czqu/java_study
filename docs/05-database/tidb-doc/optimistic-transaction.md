@@ -199,7 +199,7 @@ scheduler-concurrency = 2048000
 
 此外，TiKV 支持监控等待 latch 的时间：
 
-![Scheduler latch wait duration](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/optimistic-transaction-metric.png)
+![Scheduler latch wait duration](../../_assets/ba26d9b911d32d98592e291e.webp)
 
 当 `Scheduler latch wait duration` 的值特别高时，说明大量时间消耗在等待锁的请求上。如果不存在底层写入慢的问题，基本上可以判断该段时间内冲突比较多。
 

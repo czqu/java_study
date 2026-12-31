@@ -14,7 +14,7 @@ head:
 ---
 
 
-![](https://cdn.paicoding.com/paicoding/f03e03c886766e6c0f4aaf4602271a0d.jpg)
+![](../../../../../_assets/8997c31d906473e3bfa5785c.webp)
 
 ## 一个示例回顾 Future
 
@@ -240,7 +240,7 @@ public void testCompletableGet() throws InterruptedException, ExecutionException
 
 ## 异步回调方法
 
-![](https://cdn.paicoding.com/paicoding/7f1a85c3fc14ea3915e154d907351256.jpg)
+![](../../../../../_assets/a7eece205874ec3a34e26a93.webp)
 
 ### 1、thenRun/thenRunAsync
 
@@ -445,7 +445,7 @@ exceptionally中异常：java.lang.RuntimeException: 出错了
 
 ## 多任务组合回调
 
-![](https://cdn.paicoding.com/paicoding/2be0942bcbe746228e00b7f87a70c3a4.jpg)
+![](../../../../../_assets/51af9da0e1f24eaf215b6b77.webp)
 
 ### 1、AND 组合关系
 
@@ -673,7 +673,7 @@ public void testCompletableAnyOf() throws ExecutionException, InterruptedExcepti
 
 ## CompletableFuture 使用有哪些注意点
 
-![](https://cdn.paicoding.com/paicoding/083cc2035bba7b7ebb6cea27ff197e1f.jpg)
+![](../../../../../_assets/bb2074f6d24b445e4fe37080.webp)
 
 CompletableFuture 使我们的异步编程更加便利的、代码更加优雅的同时，我们也要关注下它，使用的一些注意点。
 

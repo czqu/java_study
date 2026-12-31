@@ -11,7 +11,7 @@ tags:
   - "Computer Science"
 ---
 
-![25 Papers That Completely Transformed the Computer World](https://assets.bytebytego.com/diagrams/0419-25-papers-that-completely-transformed-the-computer-world.png)
+![25 Papers That Completely Transformed the Computer World](../../../../_assets/b5b681658b3d7403f2670e77.webp)
 
 Here are 25 papers that have significantly impacted the field of computer science:
 

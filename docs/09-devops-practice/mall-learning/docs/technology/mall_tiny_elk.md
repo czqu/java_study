@@ -106,7 +106,7 @@ services:
 docker-compose up -d
 ```
 注意：Elasticsearch启动可能需要好几分钟，要耐心等待。
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_01.png)
+![](../../../../_assets/52b03eddb31d6c70dbdb02eb.png)
 
 #### 在logstash中安装json_lines插件
 ```shell
@@ -127,7 +127,7 @@ systemctl stop firewalld
 ```
 访问地址：http://192.168.3.101:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_02.png)
+![](../../../../_assets/14052f310618780feea400a8.webp)
 
 ## SpringBoot应用集成Logstash
 
@@ -181,37 +181,37 @@ systemctl stop firewalld
 ```
 
 ### 运行Springboot应用
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_03.png)
+![](../../../../_assets/6e5e33d485d9b972e540cdc9.webp)
 
 ## 在kibana中查看日志信息
 
 ### 创建index pattern
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_04.png)
+![](../../../../_assets/392f4d694e1c78e3bc5c88b2.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_05.png)
+![](../../../../_assets/038f1c0af037476d48210814.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_06.png)
+![](../../../../_assets/b5ff77663637fe70a92337d7.webp)
 
 ### 查看收集的日志
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_07.png)
+![](../../../../_assets/49481d404ace7e6c2e6aab41.webp)
 
 ### 调用接口进行测试
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_08.png)
+![](../../../../_assets/0208beae5254f0fedd94a021.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_09.png)
+![](../../../../_assets/688d06458a2652a8076b56d8.webp)
 
 ### 制造一个异常并查看
 
 #### 修改获取所有品牌列表接口
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_10.png)
+![](../../../../_assets/ad07daa0f2ece329cb190881.webp)
 
 #### 调用该接口并查看日志
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_11.png)
+![](../../../../_assets/63b5329a4901c6f8d90daf53.webp)
 
 ### 总结
 搭建了ELK日志收集系统之后，我们如果要查看SpringBoot应用的日志信息，就不需要查看日志文件了，直接在Kibana中查看即可。

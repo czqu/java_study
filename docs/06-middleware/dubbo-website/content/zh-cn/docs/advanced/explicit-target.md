@@ -15,7 +15,7 @@ weight: 5
 
 在开发及测试环境下，经常需要绕过注册中心，只测试指定服务提供者，这时候可能需要点对点直连，点对点直连方式，将以服务接口为单位，忽略注册中心的提供者列表，A 接口配置点对点，不影响 B 接口从注册中心获取列表。
 
-![/user-guide/images/dubbo-directly.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-directly.jpg)
+![/user-guide/images/dubbo-directly.jpg](../../../../../../_assets/8f6d1efd4fc94ad8e3bc7cf2.webp)
 
 ## 通过 XML 配置
 

@@ -17,7 +17,7 @@ Kubernetes Pod 中的其他容器都是Pod所属pause容器的网络，创建过
 4. cni 插件给pause 容器配置网络
 5. pod 中其他的容器都使用 pause 容器的网络
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/Chart_Container-Network-Interface-Drivers%20%283%29.png)
+![](../../../../_assets/ed5e5df09ebd13691bce5f5c.png)
 
 所有CNI插件均支持通过环境变量和标准输入传入参数：
 
@@ -29,7 +29,7 @@ $ echo '{"cniVersion": "0.3.1","type":"IGNORED", "name": "a","ipam": {"type": "h
 
 常见的CNI网络插件有
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/cni-plugins%20%282%29.png)
+![](../../../../_assets/5b81f5fc635b1feac9c2c6f9.webp)
 
 **CNI Plugin Chains**
 
@@ -39,11 +39,11 @@ CNI还支持Plugin Chains，即指定一个插件列表，由Runtime依次执行
 
 Bridge是最简单的CNI网络插件，它首先在Host创建一个网桥，然后再通过veth pair连接该网桥到container netns。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/cni-bridge%20%281%29.png)
+![](../../../../_assets/c78025b9cb792b704f1175f8.webp)
 
 注意：**Bridge模式下，多主机网络通信需要额外配置主机路由，或使用overlay网络**。可以借助[Flannel](https://github.com/feiskyer/kubernetes-handbook/tree/549e0e3c9ba0175e64b2d4719b5a46e9016d532b/network/flannel/index.html)或者Quagga动态路由等来自动配置。比如overlay情况下的网络结构为
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/cni-overlay%20%281%29.png)
+![](../../../../_assets/322c27ca0ddbadda757232da.webp)
 
 配置示例
 

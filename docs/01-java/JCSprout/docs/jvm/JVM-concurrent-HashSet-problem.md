@@ -1,6 +1,6 @@
 
 
-![](https://i.loli.net/2019/07/19/5d3138498107383830.jpg)
+![](../../../../_assets/ad717368895e857308a9c10d.webp)
 
 # 背景
 
@@ -47,7 +47,7 @@ ThreadPoolExecutor executor = new ThreadPoolExecutor(coreSize, maxSize,
 
 
 
-![](https://i.loli.net/2019/07/19/5d3138538800334258.jpg)
+![](../../../../_assets/5a95842c6f3d7f052811fdff.webp)
 
 
 
@@ -75,7 +75,7 @@ ThreadPoolExecutor executor = new ThreadPoolExecutor(coreSize, maxSize,
 
 
 
-![](https://i.loli.net/2019/07/19/5d3138551b39c76261.jpg)
+![](../../../../_assets/ca3fd9ec8ec40ef5ba47f849.webp)
 
 发现正好就是在处理上文提到的 `HashSet`，看这个堆栈是在查询 `key` 是否存在。通过查看 312 行的业务代码确实也是如此。
 
@@ -105,7 +105,7 @@ ThreadPoolExecutor executor = new ThreadPoolExecutor(coreSize, maxSize,
 
 通过之前的监控曲线图也可以看出：
 
-![](https://i.loli.net/2019/07/19/5d313854e9fa082346.jpg)
+![](../../../../_assets/2bd4c9cd17862218811a4624.webp)
 
 操作系统在之前一直处于高负载中，直到我们早上看到报警重启之后才降低。
 
@@ -191,11 +191,11 @@ public class Worker extends Thread{
 
 不巧的是代码中也有查询操作（`contains()`）,观察上文的堆栈情况：
 
-![](https://i.loli.net/2019/07/19/5d3138551b39c76261.jpg)
+![](../../../../_assets/ca3fd9ec8ec40ef5ba47f849.webp)
 
 发现是运行在 `HashMap` 的 465 行，来看看 1.7 中那里具体在做什么：
 
-![](https://i.loli.net/2019/07/19/5d313855acb5545919.jpg)
+![](../../../../_assets/9c5290be4203ca3abe363101.webp)
 
 已经很明显了。这里在遍历链表，同时由于形成了环形链表导致这个 `e.next` 永远不为空，所以这个循环也不会退出了。
 

@@ -11,7 +11,7 @@ tags:
   - Containerization
 ---
 
-![](https://assets.bytebytego.com/diagrams/0016-9-docker-best-practices-you-must-know.png)
+![](../../../../_assets/fd62a54fcf46c885b6e5dfa4.webp)
 
 ## 1. Use official images
 

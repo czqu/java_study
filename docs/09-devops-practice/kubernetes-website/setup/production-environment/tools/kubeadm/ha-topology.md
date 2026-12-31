@@ -102,9 +102,9 @@ on control plane nodes when using `kubeadm init` and `kubeadm join --control-pla
 在控制平面节点上会自动创建本地 etcd 成员。
 
 <!--
-![Stacked etcd topology](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/kubeadm/kubeadm-ha-topology-stacked-etcd.svg)
+![Stacked etcd topology](../../../../../../_assets/06823428b96467302f7089a6.svg)
 -->
-![堆叠的 etcd 拓扑](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/content/zh-cn/docs/images/kubeadm-ha-topology-stacked-etcd.svg)
+![堆叠的 etcd 拓扑](../../../../../../_assets/ba241f05ae989e3f5b7790b2.svg)
 
 <!--
 ## External etcd topology
@@ -148,9 +148,9 @@ required for an HA cluster with this topology.
 具有此拓扑的 HA 集群至少需要三个用于控制平面节点的主机和三个用于 etcd 节点的主机。
 
 <!--
-![External etcd topology](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/kubeadm/kubeadm-ha-topology-external-etcd.svg)
+![External etcd topology](../../../../../../_assets/e62b6e3880e96779a84309be.svg)
 -->
-![外部 etcd 拓扑](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/content/zh-cn/docs/images/kubeadm-ha-topology-external-etcd.svg)
+![外部 etcd 拓扑](../../../../../../_assets/873a545739693f813a730bf7.svg)
 
 ## {{% heading "whatsnext" %}}
 

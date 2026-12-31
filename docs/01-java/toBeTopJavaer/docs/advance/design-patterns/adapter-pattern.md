@@ -11,7 +11,7 @@ GOF中将适配器模式分为类适配器模式和对象适配器模式。区�
 
 当然，特定型号的手机只能使用特定型号的充电器充电。比如Iphone6手机只能使用Lightning接口的充电器进行充电。但是，如果我们身边只有一条安卓的Micro Usb充电器线的话，我们能不能为苹果手机充电呢？答案是肯定的，只要有一个适配器就可以了。
 
-<img src="http://www.hollischuang.com/wp-content/uploads/2016/05/adapter-300x300.jpg" alt="adapter" width="300" height="300" class="aligncenter size-medium wp-image-1501" />
+<img src="../../../../../_assets/81c00f8c0f366dc3be08bdc5.jpg" alt="adapter" width="300" height="300" class="aligncenter size-medium wp-image-1501" />
 
 适配器，在我们日常生活中随处可见。适配器模式也正是解决了类似的问题。
 
@@ -37,7 +37,7 @@ GOF中将适配器模式分为类适配器模式和对象适配器模式。区�
 > 
 > Client：客户类
 
-<img src="http://www.hollischuang.com/wp-content/uploads/2016/05/Adapter-pattern.jpg" alt="Adapter-pattern" width="724" height="313" class="aligncenter size-full wp-image-1520" />
+<img src="../../../../../_assets/dfef53676ca3eb4dd5470266.webp" alt="Adapter-pattern" width="724" height="313" class="aligncenter size-full wp-image-1520" />
 
 这里采用文章开头介绍的手机充电口的例子，我们定义一个适配器，该适配器的功能就是使用安卓充电器给苹果设备充电。
 

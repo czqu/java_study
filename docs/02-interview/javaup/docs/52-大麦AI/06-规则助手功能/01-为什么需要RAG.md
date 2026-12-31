@@ -13,7 +13,7 @@ import VipInline from '@site/src/components/VipInline';
 
 ## 询问 相关的退票规则
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damai-ai/%E8%A7%84%E5%88%99%E5%8A%A9%E6%89%8B/%E8%AF%A2%E9%97%AE%E7%9B%B8%E5%85%B3%E7%9A%84%E9%80%80%E7%A5%A8%E8%A7%84%E5%88%99.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/e61d05b8a43fbf4c7b66e847.webp" alt="表关系" width="100%" />
 
 当问 ai 相关的规则时，ai 回复的内容并不是自己瞎说的，它是根据我们指定的规则来回答的，规则在文档中规定好了
 

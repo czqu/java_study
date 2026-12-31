@@ -34,7 +34,7 @@ In plain words
 
 Sequence diagram
 
-![Notification sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/notification/etc/notification-sequence-diagram.png)
+![Notification sequence diagram](../../../_assets/68cf0d7e8ebcf8e3b717f975.webp)
 
 ## Programmatic Example of Notification Pattern in Java
 

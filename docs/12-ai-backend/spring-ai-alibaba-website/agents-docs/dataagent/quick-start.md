@@ -244,47 +244,47 @@ yarn dev
 
 访问 http://localhost:3000 ，可以看到当前项目的智能体列表（默认有四个占位智能体，并没有对接数据，可以删除掉然后创建新的智能体）
 
-![homepage-agents.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/homepage-agents.png)
+![homepage-agents.png](../../../../_assets/7b1ef1a05efae7636c2cca8b.webp)
 
 点击右上角“创建智能体” ，这里只需要输入智能体名称，其他配置都选默认。
 
-![agent-create.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/agent-create.png)
+![agent-create.png](../../../../_assets/8d953e03268a0fdcf2054f09.webp)
 
 创建成功后，可以看到智能体配置页面。
 
-![agent-config.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/agent-config.png)
+![agent-config.png](../../../../_assets/0c781134df2975e42606425c.webp)
 
 进入数据源配置页面，配置业务数据库（我们在环境初始化时第一步提供的业务数据库）。
 
-![datasource-config.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/datasource-config.png)
+![datasource-config.png](../../../../_assets/d6684a6d37a61e98f1049f86.webp)
 
 添加完成后，可以在列表页面验证数据源连接是否正常。
 
-![datasource-validation.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/datasource-validation.png)
+![datasource-validation.png](../../../../_assets/3d3aff16096205b96b5e45c2.webp)
 
 对于添加的新数据源，需要选择使用哪些数据表进行数据分析。
 
-![datasource-tables.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/datasource-tables.png)
+![datasource-tables.png](../../../../_assets/47cab01dc6e104ab876e5398.webp)
 
 之后点击右上角的“初始化数据源”按钮。
 
-![datasource-init.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/datasource-init.png)
+![datasource-init.png](../../../../_assets/92b240e1a21936e72dfcc981.webp)
 
 预设问题管理，可以为智能体设置预设问题
 
-![preset-questions.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/preset-questions.png)
+![preset-questions.png](../../../../_assets/1edd3af1401a068b64aa3b3e.webp)
 
 语义模型管理，可以为智能体设置语义模型。
 语义模型库定义业务术语到数据库物理结构的精确转换规则，存储的是字段名的映射关系。
 例如`customerSatisfactionScore`对应数据库中的`csat_score`字段。
 
-![semantic-models.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/semantic-models.png)
+![semantic-models.png](../../../../_assets/a1b20b78b20120a73411086f.webp)
 
 业务知识管理，可以为智能体设置业务知识。
 业务知识定义了业务术语和业务规则，比如GMV= 商品交易总额,包含付款和未付款的订单金额。
 业务知识可以设置为召回或者不召回，配置完成后需要点击右上角的“同步到向量库”按钮。
 
-![business-knowledge.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/business-knowledge.png)
+![business-knowledge.png](../../../../_assets/6a70461fea21169729ffc631.webp)
 
 成功后可以点击“前往运行界面”使用智能体进行数据查询。 调试没问题后，可以发布智能体。
 
@@ -294,29 +294,29 @@ yarn dev
 
 运行界面
 
-![run-page.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/run-page.png)
+![run-page.png](../../../../_assets/c5a78fe75194b467c27940a5.webp)
 
 运行界面左侧是历史消息记录，右侧是当前会话记录、输入框以及请求参数配置。
 
 输入框中输入问题，点击“发送”按钮，即可开始查询。
 
-![analyze-question.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/analyze-question.png)
+![analyze-question.png](../../../../_assets/db051d3e53875b2664e90ae3.webp)
 
 分析报告为HTML格式报告，点击“下载报告”按钮，即可下载最终报告。
 
-![analyze-result.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/analyze-result.png)
+![analyze-result.png](../../../../_assets/c41e65c85364d8e142eb08f7.webp)
 
 除了默认的请求模式，智能体运行时还支持“人工反馈”，“仅NL2SQL”，“简洁报告”和“显示SQL运行结果”等模式。
 
 默认情况不开启人工反馈模式，智能体直接自动生成计划并执行，并对SQL执行结果进行解析，生成报告。
 如果开启人工反馈模式，则智能体会在生成计划后，等待用户确认，然后根据用户选择的反馈结果，更改计划或者执行计划。
 
-![feedback-mode.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/feedback-mode.png)
+![feedback-mode.png](../../../../_assets/7329ec083b4a92f2bc15150a.webp)
 
 “仅NL2SQL模式”会让智能体只生成SQL和运行获取结果，不会生成报告。
 
-![nl2sql-mode.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/nl2sql-mode.png)
+![nl2sql-mode.png](../../../../_assets/1fe9a658c8c1482a1e7a02d1.webp)
 
 “显示SQL运行结果”会在生成SQL和运行获取结果后，将SQL运行结果展示给用户。
 
-![show-sql-result.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dataagent/show-sql-result.png)
+![show-sql-result.png](../../../../_assets/835619ef65b6989cb5ea87e9.webp)

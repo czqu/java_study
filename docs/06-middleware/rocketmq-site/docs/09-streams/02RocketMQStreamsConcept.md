@@ -3,7 +3,7 @@
 ## 领域模型
 
 ### StreamBuilder
-![img_2.png](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/33rocketmq-streams/%E9%A2%86%E5%9F%9F%E6%A8%A1%E5%9E%8B-1.png)
+![img_2.png](../../../../_assets/9966c1060469f3454e591876.webp)
   
 * 一个StreamBuilder实例，有1到N个pipeline，pipeline表示一个数据处理路径；
 * 一个pipeline可以含有1到N个处理节点GroupNode；
@@ -11,7 +11,7 @@
 * 一个JobId对应一个StreamBuilder实例。
 
 ### RocketMQStream
-![img_2.png](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/33rocketmq-streams/%E9%A2%86%E5%9F%9F%E6%A8%A1%E5%9E%8B-2.png)
+![img_2.png](../../../../_assets/158ec71f939e60839d311fd0.webp)
 
 * 一个RocketMQStream实例，有一个拓扑构建器TopologyBuilder； 
 * 一个RocketMQStream实例，可实例化1到N个worker线程; 

@@ -54,7 +54,7 @@ Multi-agent设计的核心是**上下文工程**——决定每个Agent看到什
 3. **工具Agent**将结果返回给控制器
 4. **控制器**决定下一步或完成任务
 
-![agent tool](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/multi-agent/agent-tool.png)
+![agent tool](../../../../../../_assets/ac4d8e5b85aa14c6bf1275d3.webp)
 
 > 作为工具使用的Agent通常**不期望**与用户继续对话。它们的角色是执行任务并将结果返回给控制器Agent。如果你需要子Agent能够与用户对话，请改用**交接（HandOff）**模式。
 

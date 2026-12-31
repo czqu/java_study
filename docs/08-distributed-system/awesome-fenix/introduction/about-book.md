@@ -3,7 +3,7 @@
 <br/>
 
 :::center
-![凤凰架构](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/book.png)
+![凤凰架构](../../../_assets/20593569a194c368b2e9fc52.webp)
 《凤凰架构：构建可靠的大型分布式系统》
 
 衷心感谢在本书撰写过程中，各位读者在本站的建议、意见、讨论、勘误指正与鼓励支持。<br/>如果本书对您有帮助，到豆瓣或者GitHub上给予点赞、评价是对作者最好的支持。

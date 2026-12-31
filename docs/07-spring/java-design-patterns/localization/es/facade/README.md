@@ -192,7 +192,7 @@ Salida del programa:
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/facade/etc/facade.urm.png "Facade pattern class diagram")
+![alt text](../../../../../_assets/9b515eab24ad17c5e51378b9.webp "Facade pattern class diagram")
 
 ## Aplicabilidad
 

@@ -15,7 +15,7 @@ sistema acaba cubriendo todas las funciones del sistema antiguo y puede tener su
 estrangulando el sistema antiguo y permitiéndole retirarlo del servicio.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/strangler/etc/strangler.png "Strangler")
+![alt text](../../../../../_assets/48e4ac6866198863e4c20b52.webp "Strangler")
 
 ## Aplicabilidad
 Este patrón estrangulador es una manera segura de eliminar gradualmente una cosa por algo mejor, más barato, o

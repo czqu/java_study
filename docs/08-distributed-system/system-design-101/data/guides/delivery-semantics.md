@@ -11,7 +11,7 @@ tags:
   - "Delivery Semantics"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0165-delivery-semantics.png)
+![](../../../../_assets/adc9285666690c91a3535d7c.webp)
 
 In modern architecture, systems are broken up into small and independent building blocks with well-defined interfaces between them. Message queues provide communication and coordination for those building blocks. Today, let’s discuss different delivery semantics: at-most once, at-least once, and exactly once.
 

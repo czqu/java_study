@@ -11,7 +11,7 @@ tags:
   - Principles
 ---
 
-![](https://assets.bytebytego.com/diagrams/0197-4-fundamental-pillars-of-object-oriented-programming.png)
+![](../../../../_assets/6eff712f219767f72a164135.webp)
 
 Abstraction, Encapsulation, Inheritance, and Polymorphism are the four pillars of object-oriented programming. What do they mean?
 

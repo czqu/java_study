@@ -151,7 +151,7 @@ La salida de la consola después de ejecutar el ejemplo.
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/event-aggregator/etc/classes.png "Event Aggregator")
+![alt text](../../../../../_assets/d95699a96d135c08a501b463.png "Event Aggregator")
 
 ## Aplicabilidad
 

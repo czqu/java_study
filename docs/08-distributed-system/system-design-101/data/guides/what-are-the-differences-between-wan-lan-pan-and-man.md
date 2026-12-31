@@ -11,7 +11,7 @@ tags:
   - network architecture
 ---
 
-![](https://assets.bytebytego.com/diagrams/0405-wan-lan-pan-man-explained.png)
+![](../../../../_assets/a9cb75dd76c9fa7f22fbb040.webp)
 
 In the world of networking, different types of networks are defined based on their size, range, and purpose. The most common types of networks are WAN (Wide Area Network), MAN (Metropolitan Area Network), LAN (Local Area Network), and PAN (Personal Area Network).
 

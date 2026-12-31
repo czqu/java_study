@@ -33,13 +33,13 @@ Minikube 的主要目标包括：
 
 Minikube 采用分层架构，通过抽象不同组件，为多平台和多虚拟化技术提供一致体验。
 
-![Minikube 高级架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/minikube/minikube-high-level-architecture.svg)
+![Minikube 高级架构](../../../../_assets/83112c507589d35475027343.svg)
 
 ### 驱动系统
 
 Minikube 通过驱动接口抽象机器配置，支持多种虚拟化和容器化技术。
 
-![Minikube 驱动系统](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/minikube/minikube-driver-system.svg)
+![Minikube 驱动系统](../../../../_assets/340cb12638482f64982c522f.svg)
 
 KIC（Kubernetes in Container）通过专用基础镜像在容器中运行 Kubernetes。
 
@@ -47,13 +47,13 @@ KIC（Kubernetes in Container）通过专用基础镜像在容器中运行 Kuber
 
 Minikube 支持多种容器运行时，便于模拟生产环境。
 
-![Minikube 容器运行时支持](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/minikube/minikube-container-runtime-support.svg)
+![Minikube 容器运行时支持](../../../../_assets/ae3ed411c07a6d8827c547db.svg)
 
 ### 插件系统
 
 Minikube 通过插件系统扩展功能，便于集群内部署常用组件。
 
-![Minikube 插件系统](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/minikube/minikube-addon-system.svg)
+![Minikube 插件系统](../../../../_assets/95492cfc53c167bb75511511.svg)
 
 插件可包含 RBAC 资源，保障集群安全。
 
@@ -83,7 +83,7 @@ Minikube 通过插件系统扩展功能，便于集群内部署常用组件。
 
 KIC 驱动使用预装依赖的基础镜像，便于快速启动。
 
-![KIC 基础镜像与依赖](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/minikube/kicbase-image-and-dependencies.svg)
+![KIC 基础镜像与依赖](../../../../_assets/a71908bb16e732ebf01fe4a8.svg)
 
 ## 安装与配置
 

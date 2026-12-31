@@ -1,4 +1,6 @@
 # 05 - 数据库（MySQL / Redis / Elasticsearch / NoSQL / 分库分表）
+> **图片说明（2027-01-01 更新）**：本目录文档引用的图片现已全部下载、压缩并集中存放在仓库根目录的 `docs/_assets/`，正文中的图片链接已改写为本地相对路径（离线可看图）。本文件及 `SOURCES.md` 中早先关于“图片外链 / 未落盘 / 需联网看图”的描述属于历史记录，不再适用；详情见根目录 `README.md`。
+
 
 本目录收录开源社区中成体系的**数据库文字资料**：MySQL（索引、事务、锁、日志、优化、面试）、SQL 基础与优化、Redis（数据结构、持久化、缓存问题、集群、官方文档）、Elasticsearch（《Elasticsearch 权威指南》中文译本 + 面试与实战）、NoSQL（MongoDB、HBase、Cassandra、PostgreSQL 等）、分库分表与数据库中间件（ShardingSphere）。**第二批补充**了 TiDB 官方中文文档、PostgreSQL 18 中文手册核心章节、《Redis 设计与实现》第一版原稿、`doocs/advanced-java` 高并发数据库/缓存专题。只收文字资料（Markdown / AsciiDoc / DocBook SGML / reStructuredText），不含图片、视频、PDF 电子书与二进制文件。
 

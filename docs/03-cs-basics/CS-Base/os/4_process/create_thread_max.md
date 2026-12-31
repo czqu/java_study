@@ -4,8 +4,8 @@
 
 昨天有位读者问了我这么个问题：
 
-![](https://img-blog.csdnimg.cn/20210715092002563.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
-![](https://img-blog.csdnimg.cn/20210715092015507.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/a231d8ec0445623ea65bdf09.webp)
+![](../../../../_assets/1d35a6065787f1fb15b09bd6.webp)
 
 
 大致意思就是，他看了一个面经，说虚拟内存是 2G 大小，然后他看了我的图解系统 PDF 里说虚拟内存是 4G，然后他就懵逼了。
@@ -19,7 +19,7 @@ Windows 系统我不了解，我就说说 Linux 系统。
 
 在 Linux 操作系统中，虚拟地址空间的内部又被分为内核空间和用户空间两部分，不同位数的系统，地址 空间的范围也不同。比如最常⻅的 32 位和 64 位系统，如下所示：
 
-![](https://img-blog.csdnimg.cn/20210715092026648.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/66018c3adfb5b75e8729a2d8.webp)
 
 
 
@@ -41,7 +41,7 @@ Windows 系统我不了解，我就说说 Linux 系统。
 
 我们可以执行 ulimit -a 这条命令，查看进程创建线程时默认分配的栈空间大小，比如我这台服务器默认分配给线程的栈空间大小为 8M。
 
-![](https://img-blog.csdnimg.cn/20210715092041211.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/0a6b44e091a22cdcd683a53e.webp)
 
 
 
@@ -52,12 +52,12 @@ Windows 系统我不了解，我就说说 Linux 系统。
 
 如果你想自己做个实验，你可以找台 32 位的 Linux 系统运行下面这个代码：
 
-![](https://img-blog.csdnimg.cn/20210715092052531.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/abf6d64363fcb7fc351cfa9c.webp)
 
 
 由于我手上没有 32 位的系统，我这里贴一个网上别人做的测试结果：
 
-![](https://img-blog.csdnimg.cn/202107150921005.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/97e0759e179af771958cdc98.webp)
 
 
 
@@ -94,7 +94,7 @@ $ ulimit -s 512
 
 我在这台服务器跑了前面的程序，其结果如下：
 
-![](https://img-blog.csdnimg.cn/20210715092109740.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/bc301a64b1397ed091431cff.webp)
 
 
 
@@ -106,7 +106,7 @@ $ ulimit -s 512
 
 我们可以运行那个测试线程数的程序后，看下当前系统的线程数是多少，可以通过 `top -H` 查看。
 
-![](https://img-blog.csdnimg.cn/20210715092125376.png)
+![](../../../../_assets/cc459a2ac11c935499056e2e.webp)
 
 
 左上角的 Threads 的数量显示是 14553，与 `threads-max` 内核参数的值相同，所以我们可以认为是因为这个参数导致无法继续创建线程。
@@ -120,7 +120,7 @@ echo 99999 > /proc/sys/kernel/threads-max
 
 设置完 threads-max 参数后，我们重新跑测试线程数的程序，运行后结果如下图：
 
-![](https://img-blog.csdnimg.cn/20210715092138115.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/1e672ee8a380c333bec7e214.webp)
 
 
 
@@ -147,7 +147,7 @@ echo 99999 > /proc/sys/kernel/max_map_count
 
 继续跑测试线程数的程序，结果如下图：
 
-![](https://img-blog.csdnimg.cn/20210715092151214.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/1020e72a3ac621ff54fe831c.webp)
 
 
 当创建差不多 5 万个线程后，我的服务器就卡住不动了，CPU 都已经被占满了，毕竟这个是单核 CPU，所以现在是 CPU 的瓶颈了。
@@ -162,7 +162,7 @@ ulimit -s 1024000
 
 设置完后，跑测试线程的程序，其结果如下：
 
-![](https://img-blog.csdnimg.cn/20210715092207662.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzM0ODI3Njc0,size_16,color_FFFFFF,t_70)
+![](../../../../_assets/b7b0d72a11b578f5270b0ce5.webp)
 
 
 总共创建了 26390 个线程，然后就无法继续创建了，而且该进程的虚拟内存空间已经高达 25T，要知道这台服务器的物理内存才 2G。

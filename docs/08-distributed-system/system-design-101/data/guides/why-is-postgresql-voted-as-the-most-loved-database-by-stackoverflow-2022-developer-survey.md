@@ -11,7 +11,7 @@ tags:
   - "Database"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0303-postgres.png)
+![](../../../../_assets/6ecbd1d20a10b4f82d33067a.webp)
 
 The diagram shows the many use cases of PostgreSQL - one database that includes almost **all the use cases** developers need.
 

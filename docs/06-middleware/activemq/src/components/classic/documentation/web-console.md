@@ -77,7 +77,7 @@ If you're interested in securing 5.3.1 (and 5.3.2) Web consoles, take a look at 
 
 The web console is depicted in the following image:
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/web_console.png)
+![](../../../../../../_assets/e8e162cc9d738ad88a6f4e40.webp)
 
 To get started, go to the [Send](http://localhost:8080/activemq-web-console/send.jsp) page and send a message to a queue (you can send multiple if you like, see the message count field).
 

@@ -5,7 +5,7 @@ sidebar_position: 18
 # Qianfan
 
 [百度智能云千帆大模型](https://console.bce.baidu.com/qianfan/ais/console/applicationConsole/application)
-![image](https://github.com/langchain4j/langchain4j/assets/95265298/600f8006-4484-4a75-829c-c8c16a3130c2)
+![image](../../../../../../_assets/4e2f33a5fd71de14be8bb786.webp)
 
 ## Maven Dependency
 

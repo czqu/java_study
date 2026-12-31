@@ -63,7 +63,7 @@ try (InputStream fis = new FileInputStream("input.txt")) {
 
 `input.txt` 文件内容：
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220419155214614.png)
+![](../../../../../_assets/a2ebfcc69ac33519b527f28a.png)
 
 输出：
 
@@ -134,7 +134,7 @@ try (FileOutputStream output = new FileOutputStream("output.txt")) {
 
 运行结果：
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220419155514392.png)
+![](../../../../../_assets/e799754e7596b9060777b0cc.png)
 
 类似于 `FileInputStream`，`FileOutputStream` 通常也会配合 `BufferedOutputStream`（字节缓冲输出流，后文会讲到）来使用。
 
@@ -173,7 +173,7 @@ output.writeObject(person);
 
 乱码问题这个很容易就可以复现，我们只需要将上面提到的 `FileInputStream` 代码示例中的 `input.txt` 文件内容改为中文即可，原代码不需要改动。
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220419154632551.png)
+![](../../../../../_assets/3be221392746b144fb21a94d.png)
 
 输出：
 
@@ -234,7 +234,7 @@ try (FileReader fileReader = new FileReader("input.txt");) {
 
 `input.txt` 文件内容：
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220419154632551.png)
+![](../../../../../_assets/3be221392746b144fb21a94d.png)
 
 输出：
 
@@ -282,7 +282,7 @@ try (Writer output = new FileWriter("output.txt")) {
 
 输出结果：
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220419155802288.png)
+![](../../../../../_assets/7f1d02a9c4062284b4f11aca.png)
 
 ## 字节缓冲流
 
@@ -517,7 +517,7 @@ System.out.println("读取之前的偏移量：" + randomAccessFile.getFilePoint
 
 `input.txt` 文件内容：
 
-![](https://oss.javaguide.cn/github/javaguide/java/image-20220421162050158.png)
+![](../../../../../_assets/875324b7c0a7c99c18d6ea01.png)
 
 输出：
 
@@ -542,7 +542,7 @@ randomAccessFile.write(new byte[]{'H', 'I', 'J', 'K'});
 
 `RandomAccessFile` 可以帮助我们合并文件分片，示例代码如下：
 
-![](https://oss.javaguide.cn/github/javaguide/java/io/20210609164749122.png)
+![](../../../../../_assets/d02c56a8b5f8b0cfff134be4.webp)
 
 上传到一半断网了，客户端重新连接后怎么知道还缺哪些分片？服务端可以按上传任务记录已保存的分片编号。客户端先查询这些编号，再补传缺少的分片。
 

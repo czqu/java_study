@@ -56,7 +56,7 @@ Flannel 作为二进制程序部署在每个节点上，主要实现以下功能
 
 下图展示了使用 `host-gw` 后端的 Flannel 网络架构：
 
-![Flannel host-gw 后端的跨节点 Pod 网络](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/flannel/flannel-host-gw-networking.svg)
+![Flannel host-gw 后端的跨节点 Pod 网络](../../../../_assets/e086c94ce94d220e9214a788.svg)
 
 ### 网络配置的存储方式
 

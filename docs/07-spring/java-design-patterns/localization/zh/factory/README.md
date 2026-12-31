@@ -107,7 +107,7 @@ This is Ferrari.
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/factory/etc/factory.urm.png "Factory pattern class diagram")
+![alt text](../../../../../_assets/84cd2df40de242674b4180fc.webp "Factory pattern class diagram")
 
 ## 适用场景
 

@@ -28,8 +28,8 @@ comment: false
 <div align=right>
     <p>花了很久时间整理的，如果觉得本仓库有用，赏赐一块钱，买杯奶茶喝可好？感谢您了~</p>
 <figure class="half">
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%A0%A1%E6%8B%9B%E6%97%A5%E7%A8%8B/picture/202205222339456.png" style="right;zoom: 35%;" />
-                                                                                                                        <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%A0%A1%E6%8B%9B%E6%97%A5%E7%A8%8B/picture/202205222339089.png"  style="right;zoom: 35%;" />
+<img src="../../../../../../../_assets/ae6f8d76502e8237626a549e.webp" style="right;zoom: 35%;" />
+                                                                                                                        <img src="../../../../../../../_assets/aac19c90de79dd3cce4e6cd1.webp"  style="right;zoom: 35%;" />
                                                                                                                          </figure></div>
 
 

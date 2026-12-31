@@ -532,7 +532,7 @@ Defaults depend on the dialect and its capabilities, not just the database produ
 
 The next examples consistently use this joined inheritance model with a composite identifier:
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/userguide/images/domain/bulkid/temp_table_class_diagram.png[Entity class diagram,align="center"]
+image::../../../../../../../../../../_assets/541e0e0455ddfd3b5c77af0b.webp[Entity class diagram,align="center"]
 
 [[batch-bulk-hql-temp-table-base-class-example]]
 .Base entity with a composite identifier

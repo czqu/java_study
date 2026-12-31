@@ -63,5 +63,5 @@ head:
 
 最后，如果秋招面试过程有疑问、offer抉择问题、简历问题等，可以扫码加大彬的微信交流~
 
-![](http://img.topjavaer.cn/img/个人微信索隆.jpg)
+![](../../../../../_assets/943632568f53b3a4db630a9c.webp)
 

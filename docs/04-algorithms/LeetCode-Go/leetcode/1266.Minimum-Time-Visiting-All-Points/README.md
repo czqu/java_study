@@ -12,7 +12,7 @@ You can move according to the next rules:
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2019/11/14/1626_example_1.PNG](https://assets.leetcode.com/uploads/2019/11/14/1626_example_1.PNG)
+![https://assets.leetcode.com/uploads/2019/11/14/1626_example_1.PNG](../../../../_assets/a8cfaf9bdabe46f6a7e1cda5.webp)
 
     Input: points = [[1,1],[3,4],[-1,0]]
     Output: 7

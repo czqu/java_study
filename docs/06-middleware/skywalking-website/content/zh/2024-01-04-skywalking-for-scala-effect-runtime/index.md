@@ -24,11 +24,11 @@ tags:
 
 Fiber Span的信息如下：
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-01-04-skywalking-for-scala-effect-runtime/FiberSpan.jpg)
+![](../../../../../_assets/c1e78c7bb28bfd1205ad9af9.webp)
 
 下面是我们使用本 ZIO 插件，和一些官方插件（hikaricp、jdbc、pulsar）完成的 Trace：
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-01-04-skywalking-for-scala-effect-runtime/skywalking-scala-zio.jpg)
+![](../../../../../_assets/c392ca79c2015f66dd8f04c3.webp)
 
 ## 分析
 在 ZIO 中，Fiber可以有两种方式被调度，它们都是 `zio.Executor` 的子类。当然您也可以使用自己的线程池，这样也需被 ZIO 包装，其实就类似下面的 `blockingExecutor`。

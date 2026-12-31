@@ -243,7 +243,7 @@ wget命令示例：
 
 
 ##### linux文件的用户权限的分析图
-![image](https://morvanzhou.github.io/static/results/linux-basic/03-01-02.png)
+![image](../../../_assets/b4e844d3643c92687cbc9ff5.webp)
 - `Type`: 很多种 (最常见的是 - 为文件, d 为文件夹, 其他的还有l, n … 这种东西, 真正自己遇到了, 网上再搜就好, 一次性说太多记不住的).  
 - `User`: 后面跟着的三个空是使用 User 的身份能对这个做什么处理 (r 能读; w 能写; x 能执行; - 不能完成某个操作).  
 - `Group`: 一个 Group 里可能有一个或多个 user, 这些权限的样式和 User 一样.  

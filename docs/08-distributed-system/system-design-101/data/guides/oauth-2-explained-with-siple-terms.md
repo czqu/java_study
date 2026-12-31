@@ -11,7 +11,7 @@ tags:
   - "Authentication"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0111-what-is-oauth.png)
+![](../../../../_assets/451799fb30ce5da670870ee3.webp)
 
 OAuth 2.0 is a powerful and secure framework that allows different applications to securely interact with each other on behalf of users without sharing sensitive credentials.
 

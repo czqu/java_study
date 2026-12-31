@@ -218,17 +218,17 @@ Golang 自 Go 1.19 版本开始引入 [`GOMEMLIMIT`](https://pkg.go.dev/runtime@
 
 对于 v6.1.3 <= TiDB < v6.5.0 的版本，你可以通过手动设置 Go `GOMEMLIMIT` 环境变量的方式来缓解一类 OOM 问题。该类 OOM 问题具有一个典型特征：观察 Grafana 监控，OOM 前的时刻，TiDB-Runtime > Memory Usage 面板中 **estimate-inuse** 立柱部分在整个立柱中仅仅占一半。如下图所示：
 
-![normal OOM case example](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/configure-memory-usage-oom-example.png)
+![normal OOM case example](../../_assets/e61d59bef4719ab4e9abe59e.webp)
 
 为了验证 `GOMEMLIMIT` 在该类场景下的效果，以下通过一个对比实验进行说明：
 
 - 在 TiDB v6.1.2 下，模拟负载在持续运行几分钟后，TiDB server 会发生 OOM（系统内存约 48 GiB）：
 
-    ![v6.1.2 workload oom](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/configure-memory-usage-612-oom.png)
+    ![v6.1.2 workload oom](../../_assets/1b4644c91f274e85d8255733.webp)
 
 - 在 TiDB v6.1.3 下，设置 `GOMEMLIMIT` 为 40000 MiB，模拟负载长期稳定运行、TiDB server 未发生 OOM 且进程最高内存用量稳定在 40.8 GiB 左右：
 
-    ![v6.1.3 workload no oom with GOMEMLIMIT](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/configure-memory-usage-613-no-oom.png)
+    ![v6.1.3 workload no oom with GOMEMLIMIT](../../_assets/dd3bda0346f5fdcabcafb7f7.webp)
 
 ## 内存仲裁模式
 

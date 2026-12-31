@@ -69,15 +69,15 @@ DOG Stack 基于 OpenTelemetry 和 Grafana 提供丰富的功能。
 
 - 日志检索
 
-![日志检索](https://assets-cdn.selectdb.com/site/images/upload/dogstack/overview_logs.png)
+![日志检索](../../../../../_assets/32486a44738c7d05d66d99b9.webp)
 
 - Trace 分析
 
-![Trace 分析](https://assets-cdn.selectdb.com/site/images/upload/dogstack/overview_traces.png)
+![Trace 分析](../../../../../_assets/43890d763e52bfb6441d8499.webp)
 
 - 指标仪表盘
 
-![指标仪表盘](https://assets-cdn.selectdb.com/site/images/upload/dogstack/overview_dashboard.png)
+![指标仪表盘](../../../../../_assets/0161c86326a806c3fb6ae30c.webp)
 
 
 
@@ -85,7 +85,7 @@ DOG Stack 基于 OpenTelemetry 和 Grafana 提供丰富的功能。
 
 
 
-![DOG Stack Architecture](https://assets-cdn.selectdb.com/site/images/upload/dogstack/dogstack_architecture.png)
+![DOG Stack Architecture](../../../../../_assets/92689aaabfdfcff8b13b8c3a.webp)
 
 
 

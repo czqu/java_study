@@ -152,7 +152,7 @@ curl 127.0.0.1:9999/consumer
 
 此时 UI 中将会显示你所创建的span信息
 
-![Trace List](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-10-18-skywalking-toolkit-trace/trace.png)
+![Trace List](../../../../../_assets/d5c629597d913de60cb171b0.webp)
 
 如果需要追踪仅在本地执行的方法，可以使用 `trace.CreateLocalSpan()`。如果不需要监控来自另一端的信息或状态，可以将 `ExitSpan` 和 `EntrySpan` 更改为 `LocalSpan`。
 
@@ -276,7 +276,7 @@ curl 127.0.0.1:9999/consumer
 
 最后在 `providerHandler()` 的 Span 中找到了 Correlation Context 的信息：
 
-![Correlation Value](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-10-18-skywalking-toolkit-trace/correlation.png)
+![Correlation Value](../../../../../_assets/98d29f0e514f3881faa897c3.webp)
 
 ## 总结
 

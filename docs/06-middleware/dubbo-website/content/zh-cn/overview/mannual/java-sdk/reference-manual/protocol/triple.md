@@ -100,19 +100,19 @@ Stream 分为以下三种。
 ##### SERVER_STREAM(服务端流)
 服务端流式 RPC 类似于 Unary RPC，不同之处在于服务端会响应客户端的请求并返回消息流。在发送完所有消息后（通常是多条消息），服务端会发送状态信息（状态代码和可选状态消息）和可选的尾部元数据给客户端，这写状态信息发送完后服务器端流就结束了。一旦客户端通过 StreamObserver 接收到了以上所有了服务器消息，流就完成了。
 
-<img alt="服务端流" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-server-stream.png"/>
+<img alt="服务端流" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/3c15dc408dd3c9cc2989ec7d.webp"/>
 
 ##### CLIENT_STREAM(客户端流)
 客户端流式 RPC 类似于 Unary RPC，不同之处在于客户端向服务器发送消息流（通常包含多条消息）而不是单个消息。服务器以单个消息（以及其状态详细信息和可选的尾部元数据）进行响应 - 通常但不一定是在接收到所有客户端消息之后。
 
-<img alt="客户端流" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-client-stream.png"/>
+<img alt="客户端流" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/6ba776054f4353416b12f34a.webp"/>
 
 ##### BIDIRECTIONAL_STREAM(双向流)
 在双向流 RPC 中，客户端发起方法调用，服务端则接收客户端调用中的元数据、方法名称和截止日期，这样就启动了一次完整的双向流通道。服务器可以选择返回其初始元数据，或者等待客户端开始流式传输消息。
 
 客户端和服务器端的流处理是特定于应用程序的。由于这两个流是独立的，客户端和服务器可以按任何顺序读取和写入消息。例如，服务器可以等到收到客户端的所有消息后再写消息，或者服务器和客户端可以玩“乒乓球”——服务器收到一个请求，然后发回一个响应，然后客户端根据响应发送另一个请求等等。
 
-<img alt="双向流" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-bi-stream.png"/>
+<img alt="双向流" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/b409c0547679daafbd118519.webp"/>
 
 {{% alert title="流的语义保证" color="primary" %}}
 - 提供消息边界，可以方便地对消息单独处理
@@ -169,7 +169,7 @@ try {
 
 Dubbo 框架会在 provider 侧根据如下流程发送异常类型响应，不是所有业务异常都能原样返回，对于无法处理的异常类型，都会被框架封装成 `RpcException` 类型返回：
 
-![triple-exception](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/2022/12/19/triple/2.jpeg)
+![triple-exception](../../../../../../../../../_assets/9fe4e3de334a5c314210af49.webp)
 
 ## 附录
 ### Protobuf与Java原生数据类型对比
@@ -222,7 +222,7 @@ enum TrafficLightColor {
 
 * 生成的java代码
 
-![image](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs/advanced/protobufinterface/124234531-b96c2c80-db46-11eb-8155-a77dbe059f07.png)
+![image](../../../../../../../../../_assets/373761f51b6949df87c32e4e.webp)
 
 > 枚举是常量，因此采用大写
 ##### 2.2. 数组
@@ -237,7 +237,7 @@ message VipIDToRidReq {
 
 * 生成的java代码
 
-![image](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs/advanced/protobufinterface/124234564-c4bf5800-db46-11eb-94fc-a056af6089cb.png)
+![image](../../../../../../../../../_assets/c7c7078ebaf86ae6fcb094c6.png)
 
 > 底层实际上是1个ArrayList
 ##### 2.3. 集合
@@ -256,7 +256,7 @@ message BatchOnlineRes {
 
 * 生成的java代码
 
-![image](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs/advanced/protobufinterface/124234654-e4568080-db46-11eb-9700-b30022ebee21.png)
+![image](../../../../../../../../../_assets/26f9c8a2fcd563ad257c1414.png)
 
 ##### 2.5. 嵌套
 
@@ -281,7 +281,7 @@ message AnchorInfo {
 
 * 生成的java代码
 
-![image](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs/advanced/protobufinterface/124234723-f89a7d80-db46-11eb-82d0-a8aee5322098.png)
+![image](../../../../../../../../../_assets/54dc9faca1e70c8cd4594376.webp)
 
 #### 3. 字段默认值
 

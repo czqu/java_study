@@ -23,18 +23,18 @@ weight: 4
 
 Detail 应用和 Comment 应用都有双区域部署，其中 Detail v1 与 Comment v1 部署在区域 Beijing，Detail v2 与 Comment v2 部署在区域 Hangzhou 区域。为了保证服务调用的响应速度，我们需要增加同区域优先的调用规则，确保 Beijing 区域内的 Detail v1 始终默认调用 Comment v1，Hangzhou 区域内的 Detail v2 始终调用 Comment v2。
 
-![region1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region1.png)
+![region1](../../../../../../../../../_assets/f11eb12eccd605abe86d18b0.webp)
 
 当同区域内的服务出现故障或不可用时，则允许跨区域调用。
 
-![region2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region2.png)
+![region2](../../../../../../../../../_assets/1834f571a496edc41cde275a.webp)
 
 
 ### 配置 `Detail` 访问同区域部署的 `Comment` 服务
 
 正常登录商城系统后，首页默认展示商品详情信息，多次刷新页面，发现商品详情 (description) 与评论 (comment) 选项会出现多个不同版本的组合，结合上面 Detail 和 Comment 的部署结构，这说明服务调用并没有遵循同区域优先的原则。
 
-![region3](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region3.png)
+![region3](../../../../../../../../../_assets/d3e020e9c0ab8c3e8d1c693e.webp)
 
 因此，接下来我们需要添加同区域优先规则，保证：
 * `hangzhou` 区域的 Detail 服务调用同区域的 Comment 服务，即 description v1 与 comment v1 始终组合展示
@@ -45,11 +45,11 @@ Detail 应用和 Comment 应用都有双区域部署，其中 Detail v1 与 Comm
 2. 在左侧导航栏选择【资源详情】>【服务】，进入 `org.apache.dubbo.samples.CommentService` 的【场景配置】>【同区域优先】；
 3. 一键开启同区域优先并保存（详见 [服务 - 同区域优先](/zh-cn/overview/mannual/admin/tutorial/service/#同区域优先)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 同区域优先设置截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/same-region-first.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 同区域优先设置截图" src="../../../../../../../../../_assets/52c04a8dea42a9d3a9778c39.webp"/>
 
 同区域优先开启后，此时再尝试刷新商品详情页面，可以看到 description 与 comment 始终保持 v1 或 v2 的同步。
 
-![region4](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/region/region4.png)
+![region4](../../../../../../../../../_assets/871a46fa6464ac6c22abab4b.webp)
 
 如果你将 `hangzhou` 区域部署的 Comment v2 版本全部下线，则 Detail v2 会自动的跨区域访问到 `beijing` 区域的 Comment v1。
 

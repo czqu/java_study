@@ -9,14 +9,14 @@ You can use each character in `text` **at most once**. Return the maximum numb
 
 **Example 1:**
 
-![](https://assets.leetcode.com/uploads/2019/09/05/1536_ex1_upd.JPG)
+![](../../../../_assets/f07f0db53bcab6382a0a9c94.jpg)
 
     Input: text = "nlaebolko"
     Output: 1
 
 **Example 2:**
 
-![](https://assets.leetcode.com/uploads/2019/09/05/1536_ex2_upd.JPG)
+![](../../../../_assets/019597057b7bf8b5a0ff708d.webp)
 
     Input: text = "loonbalxballpoon"
     Output: 2

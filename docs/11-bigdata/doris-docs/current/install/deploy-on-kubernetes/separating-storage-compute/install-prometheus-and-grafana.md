@@ -220,15 +220,15 @@ kubectl apply -f doris-monitor.yaml
 
 1. 在 Grafana 中导入 Dashboard：
 
-    ![image-for-grafana-import-dashboard](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/install/image-for-grafana-import-dashboard.png)
+    ![image-for-grafana-import-dashboard](../../../../../../_assets/c5861093899a1d6c78966d37.webp)
 
 2. 选择官方模板编号 `1860`：
 
-    ![image-for-grafana-demo-1860](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/install/image-for-grafana-demo-1860.png)
+    ![image-for-grafana-demo-1860](../../../../../../_assets/59020a1df748424532a36f2a.webp)
 
 3. 导入完成后即可查看节点指标：
 
-    ![image-for-node-metrics](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/install/image-for-node-metrics.png)
+    ![image-for-node-metrics](../../../../../../_assets/973df1fce8579a8d2b9d119b.webp)
 
 ## 常见问题
 

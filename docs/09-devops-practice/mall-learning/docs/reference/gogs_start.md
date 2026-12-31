@@ -40,11 +40,11 @@ docker run -p 10022:22 -p 10080:3000 --name=gogs \
 
 - 数据库设置，这里我们直接使用内置的`SQLite3`数据库即可，使用其他的需要自行搭建数据库；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_01.png)
+![](../../../../_assets/480d9b3bad03ac5d8b41ba40.png)
 
 - 应用基本设置，主要修改域名、SSH端口号和应用URL即可。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_02.png)
+![](../../../../_assets/1f83153f1a4c7312c1676b2b.png)
 
 ## 使用
 
@@ -52,77 +52,77 @@ docker run -p 10022:22 -p 10080:3000 --name=gogs \
 
 - 配置好以后会直接跳转到登录界面，首先注册一个帐户；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_03.png)
+![](../../../../_assets/daab0978d17cf4b93474a61c.png)
 
 - 注册完成后，登录即可进入控制面板页面。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_04.png)
+![](../../../../_assets/27b5b8237435f4196a06a70f.png)
 
 ### 创建仓库
 
 - 直接使用我的仓库右侧的加号即可创建仓库，简单设置下仓库名称和可见性来完成创建；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_05.png)
+![](../../../../_assets/16823376a34a04acd71fe066.png)
 
 - 创建成功后直接使用克隆地址即可克隆该仓库；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_06.png)
+![](../../../../_assets/f12716769ef24904ed553231.png)
 
 - 我们可以直接使用IDEA的Git检出功能；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_07.png)
+![](../../../../_assets/7f43210089e237b89673972d.png)
 
 - 检出完成后，加入我们的代码直接提交、推送，在Gogs里面就可以看到我们提交的代码了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_08.png)
+![](../../../../_assets/292496fc3e7c79113dbd8ade.png)
 
 ### 工单管理
 
 - 这里的工单管理，有点类似Github上面的Issue的功能，我们可以通过`创建工单`按钮来创建；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_09.png)
+![](../../../../_assets/368518fcd89f84f249620583.png)
 
 - 输入我们的标题、内容和标签以后即可创建；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_10.png)
+![](../../../../_assets/5b1d5baaeccfc65585a9ed38.png)
 
 - 创建完成后显示效果如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_11.png)
+![](../../../../_assets/7fe946ffec11e58db06e6757.png)
 
 ### 添加用户
 
 - 有时候管理员需要新建一些帐户来协作开发，此时我们只要点击`头像->管理面板->用户管理`即可打开用户管理界面；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_12.png)
+![](../../../../_assets/7c083bc13a66819bd5198992.png)
 
 - 然后点击`创建新的帐户`，输入相关信息即可完成创建。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_13.png)
+![](../../../../_assets/0601d0b3888800bd89f78998.png)
 
 ### 管理协作者
 
 - 创建完成后，我们可以在仓库页面的`仓库设置`中打开`管理协作者`功能；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_14.png)
+![](../../../../_assets/1ec87015b0af6fe5f44a790e.png)
 
 - 之后通过输入协作者账户，点击`增加新的协作者`并设置好权限即可，这样协作者就可以访问并向该仓库提交代码了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_15.png)
+![](../../../../_assets/00c18aa2ded39893866a5624.png)
 
 ### 迁移外部仓库
 
 - Gogs还提供了从外部仓库迁移代码的功能，通过头像左侧的加号，然后选择`迁移外部仓库`即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_16.png)
+![](../../../../_assets/15302d7edb8929cda9c4f72f.png)
 
 - 这里以迁移Gitee上的`mall`项目为例，项目地址：http://gitee.com/macrozheng/mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_17.png)
+![](../../../../_assets/07640cb3121c9499c168d836.png)
 
 - 迁移成功后就可以在Gogs里面看到`mall`项目了！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gogs_start_18.png)
+![](../../../../_assets/843e2f6b2e2b69b134f56360.png)
 
 ## Gogs VS Gitlab
 

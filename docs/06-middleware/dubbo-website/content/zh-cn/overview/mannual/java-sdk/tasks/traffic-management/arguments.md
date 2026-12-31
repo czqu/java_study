@@ -25,11 +25,11 @@ weight: 6
 
 回到商城登录页面，我们以 VIP 用户 `dubbo` 登录系统，是否看到如下图所示的 VIP 专属商品价格，多刷新几次商品页面那？
 
-![arguments1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/arguments/arguments1.png)
+![arguments1](../../../../../../../../../_assets/da2ff8e8a1ff64ff0c60f739.webp)
 
 哦，是不是价格忽高忽低？！这是因为在当前部署的示例系统中，只有 detail v2 版本才能识别 VIP 用户并提供特价服务，因此，我们要确保 `dubbo` 用户始终访问 detail v2 实例，以便享受稳定的 VIP 服务。
 
-![arguments2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/arguments/arguments2.png)
+![arguments2](../../../../../../../../../_assets/fb9dddb21a415758998b655d.webp)
 
 ### 为 VIP 用户提供稳定的特价商品服务
 
@@ -48,7 +48,7 @@ public interface DetailService {
 2. 在左侧导航栏选择【资源详情】>【服务】，进入目标服务的【场景配置】>【参数路由】；
 3. 点击「添加参数路由」，选择目标方法、填写参数索引与匹配值以及路由目的地标签后提交（详见 [服务 - 参数路由](/zh-cn/overview/mannual/admin/tutorial/service/#参数路由)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 参数路由设置截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/service/service-param-route.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 参数路由设置截图" src="../../../../../../../../../_assets/b5055c201c96039f0eb67207.webp"/>
 
 方法参数的索引从 `0` 开始，我们上面填入 `1` 表示根据第二个参数进行流量转发。
 

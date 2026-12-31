@@ -40,7 +40,7 @@ CloudDM 由 Clougence 研发，是一款面向团队和个人用户的跨平台�
 2. 在导航栏点击 **数据源管理** > **新增数据源**。
 3. 选择 Doris 数据源。
 
-![添加数据源](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/clouddm/clouddm1-cn.png)
+![添加数据源](../../../../../_assets/d91699e8e0847b43e9bba0a8.webp)
 
 ### 2. 配置连接信息
 
@@ -64,13 +64,13 @@ Doris 分为 `internal catalog` 和 `external catalog`，CloudDM 可以同时管
 
 在上方点击 **查询设置** > **查询配置**，为 Doris 实例启用数据管理，并测试连接。
 
-![启用数据源](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/clouddm/clouddm2-cn.png)
+![启用数据源](../../../../../_assets/85157d70340fe323657350c7.webp)
 
 ### 4. 访问 Doris 数据
 
 数据库连接建立后，可以在左侧的数据库连接导航中看到已连接的数据源，并通过 CloudDM 连接和管理数据库。
 
-![建立连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/clouddm/clouddm3-cn.png)
+![建立连接](../../../../../_assets/08ce6f789111c8ff2308e145.webp)
 
 ## 支持的 Doris 管理场景
 

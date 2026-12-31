@@ -44,7 +44,7 @@
 >
 > 😜 给项目点点 Star 吧，这对我们真的很重要！
 
-![架构图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/yudao-cloud-architecture.png)
+![架构图](../../_assets/b5e32314c79748d4f9432e22.webp)
 
 * Java 后端：`master` 分支为 JDK 8 + Spring Boot 2.7，`master-jdk17` 分支为 JDK 17/21 + Spring Boot 3.5，`master-jdk25` 分支为 JDK 25 + Spring Boot 4.x
 * 管理后台的电脑端：Vue3 提供 [element-plus](https://gitee.com/yudaocode/yudao-ui-admin-vue3)、[vben(ant-design-vue)](https://gitee.com/yudaocode/yudao-ui-admin-vben) 两个版本，Vue2 提供 [element-ui](https://gitee.com/zhijiantianya/ruoyi-vue-pro/tree/master/yudao-ui-admin) 版本
@@ -80,7 +80,7 @@
 
 ##  🐳 项目关系
 
-![架构演进](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/yudao-roadmap.png)
+![架构演进](../../_assets/d3d6ab2b4a5f4d92ac4ab9b8.webp)
 
 三个项目的功能对比，可见社区共同整理的 [国产开源项目对比](https://www.yuque.com/xiatian-bsgny/lm0ec1/wqf8mn) 表格。
 
@@ -88,20 +88,20 @@
 
 | 项目                                                              | Star                                                                                                                                                                                                                                                                                             | 简介                          |
 |-----------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
-| [ruoyi-vue-pro](https://gitee.com/zhijiantianya/ruoyi-vue-pro)  | [![Gitee star](https://gitee.com/zhijiantianya/ruoyi-vue-pro/badge/star.svg?theme=white)](https://gitee.com/zhijiantianya/ruoyi-vue-pro) [![GitHub stars](https://img.shields.io/github/stars/YunaiV/ruoyi-vue-pro.svg?style=social&label=Stars)](https://github.com/YunaiV/ruoyi-vue-pro)       | 基于 Spring Boot 多模块架构        |
-| [yudao-cloud](https://gitee.com/zhijiantianya/yudao-cloud)      | [![Gitee star](https://gitee.com/zhijiantianya/yudao-cloud/badge/star.svg?theme=white)](https://gitee.com/zhijiantianya/yudao-cloud) [![GitHub stars](https://img.shields.io/github/stars/YunaiV/yudao-cloud.svg?style=social&label=Stars)](https://github.com/YunaiV/yudao-cloud)               | 基于 Spring Cloud 微服务架构       |
-| [Spring-Boot-Labs](https://gitee.com/yudaocode/SpringBoot-Labs) | [![Gitee star](https://gitee.com/yudaocode/SpringBoot-Labs/badge/star.svg?theme=white)](https://gitee.com/zhijiantianya/yudao-cloud) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/SpringBoot-Labs.svg?style=social&label=Stars)](https://github.com/yudaocode/SpringBoot-Labs) | 系统学习 Spring Boot & Cloud 专栏 |
+| [ruoyi-vue-pro](https://gitee.com/zhijiantianya/ruoyi-vue-pro)  | [![Gitee star](../../_assets/c74dfa43ec73ad4ef0ddcdf9.svg)](https://gitee.com/zhijiantianya/ruoyi-vue-pro) [![GitHub stars](https://img.shields.io/github/stars/YunaiV/ruoyi-vue-pro.svg?style=social&label=Stars)](https://github.com/YunaiV/ruoyi-vue-pro)       | 基于 Spring Boot 多模块架构        |
+| [yudao-cloud](https://gitee.com/zhijiantianya/yudao-cloud)      | [![Gitee star](../../_assets/f5a7ac18a963bac1471c67cd.svg)](https://gitee.com/zhijiantianya/yudao-cloud) [![GitHub stars](https://img.shields.io/github/stars/YunaiV/yudao-cloud.svg?style=social&label=Stars)](https://github.com/YunaiV/yudao-cloud)               | 基于 Spring Cloud 微服务架构       |
+| [Spring-Boot-Labs](https://gitee.com/yudaocode/SpringBoot-Labs) | [![Gitee star](../../_assets/0cfb93e2b4845a7b9d2646ee.svg)](https://gitee.com/zhijiantianya/yudao-cloud) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/SpringBoot-Labs.svg?style=social&label=Stars)](https://github.com/yudaocode/SpringBoot-Labs) | 系统学习 Spring Boot & Cloud 专栏 |
 
 ### 前端项目
 
 | 项目                                                                         | Star                                                                                                                                                                                                                                                                                                                     | 简介                                     |
 |----------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-| [yudao-ui-admin-vue3](https://gitee.com/yudaocode/yudao-ui-admin-vue3)     | [![Gitee star](https://gitee.com/yudaocode/yudao-ui-admin-vue3/badge/star.svg?theme=white)](https://gitee.com/yudaocode/yudao-ui-admin-vue3) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-vue3.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-vue3)         | 基于 Vue3 + element-plus 实现的管理后台         |
-| [yudao-ui-admin-vben](https://gitee.com/yudaocode/yudao-ui-admin-vben)     | [![Gitee star](https://gitee.com/yudaocode/yudao-ui-admin-vben/badge/star.svg?theme=white)](https://gitee.com/yudaocode/yudao-ui-admin-vben) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-vben.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-vben)         | 基于 Vue3 + vben(ant-design-vue) 实现的管理后台 |
-| [yudao-mall-uniapp](https://gitee.com/yudaocode/yudao-mall-uniapp)         | [![Gitee star](https://gitee.com/yudaocode/yudao-mall-uniapp/badge/star.svg?theme=white)](https://gitee.com/yudaocode/yudao-mall-uniapp) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-mall-uniapp.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-mall-uniapp)                 | 基于 uni-app 实现的商城小程序                    |
-| [yudao-ui-admin-vue2](https://gitee.com/yudaocode/yudao-ui-admin-vue2)     | [![Gitee star](https://gitee.com/yudaocode/yudao-ui-admin-vue2/badge/star.svg?theme=white)](https://gitee.com/yudaocode/yudao-ui-admin-vue2) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-vue2.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-vue2)         | 基于 Vue2 + element-ui 实现的管理后台           |
-| [yudao-ui-admin-uniapp](https://gitee.com/yudaocode/yudao-ui-admin-uniapp) | [![Gitee star](https://gitee.com/yudaocode/yudao-ui-admin-uniapp/badge/star.svg?theme=white)](https://gitee.com/yudaocode/yudao-ui-admin-uniapp) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-uniapp.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-uniapp) | 基于 Vue2 + element-ui 实现的管理后台           |
-| [yudao-ui-go-view](https://gitee.com/yudaocode/yudao-ui-go-view)           | [![Gitee star](https://gitee.com/yudaocode/yudao-ui-go-view/badge/star.svg?theme=white)](https://gitee.com/yudaocode/yudao-ui-go-view) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-go-view.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-go-view)                     | 基于 Vue3 + naive-ui 实现的大屏报表             |
+| [yudao-ui-admin-vue3](https://gitee.com/yudaocode/yudao-ui-admin-vue3)     | [![Gitee star](../../_assets/1bcbfe8f19bcf68e4f45396f.svg)](https://gitee.com/yudaocode/yudao-ui-admin-vue3) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-vue3.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-vue3)         | 基于 Vue3 + element-plus 实现的管理后台         |
+| [yudao-ui-admin-vben](https://gitee.com/yudaocode/yudao-ui-admin-vben)     | [![Gitee star](../../_assets/bbd6cfdc23dc09c0b386abe2.svg)](https://gitee.com/yudaocode/yudao-ui-admin-vben) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-vben.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-vben)         | 基于 Vue3 + vben(ant-design-vue) 实现的管理后台 |
+| [yudao-mall-uniapp](https://gitee.com/yudaocode/yudao-mall-uniapp)         | [![Gitee star](../../_assets/943b13000b321524f2d6c2f5.svg)](https://gitee.com/yudaocode/yudao-mall-uniapp) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-mall-uniapp.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-mall-uniapp)                 | 基于 uni-app 实现的商城小程序                    |
+| [yudao-ui-admin-vue2](https://gitee.com/yudaocode/yudao-ui-admin-vue2)     | [![Gitee star](../../_assets/4dfebef9f49ca744946b4ceb.svg)](https://gitee.com/yudaocode/yudao-ui-admin-vue2) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-vue2.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-vue2)         | 基于 Vue2 + element-ui 实现的管理后台           |
+| [yudao-ui-admin-uniapp](https://gitee.com/yudaocode/yudao-ui-admin-uniapp) | [![Gitee star](../../_assets/0b91ae7bd6f065b1d9ae8344.svg)](https://gitee.com/yudaocode/yudao-ui-admin-uniapp) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-admin-uniapp.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-admin-uniapp) | 基于 Vue2 + element-ui 实现的管理后台           |
+| [yudao-ui-go-view](https://gitee.com/yudaocode/yudao-ui-go-view)           | [![Gitee star](../../_assets/46b6bce84c0bcb0aef3efce1.svg)](https://gitee.com/yudaocode/yudao-ui-go-view) [![GitHub stars](https://img.shields.io/github/stars/yudaocode/yudao-ui-go-view.svg?style=social&label=Stars)](https://github.com/yudaocode/yudao-ui-go-view)                     | 基于 Vue3 + naive-ui 实现的大屏报表             |
 
 ## 😎 开源协议
 
@@ -111,7 +111,7 @@
 
 ② 代码全部开源，不会像其他项目一样，只开源部分代码，让你无法了解整个项目的架构设计。[国产开源项目对比](https://www.yuque.com/xiatian-bsgny/lm0ec1/wqf8mn)
 
-![开源项目对比](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/project-vs.png)
+![开源项目对比](../../_assets/960af22cbe0dbd2bc143d31f.webp)
 
 ③ 代码整洁、架构整洁，遵循《阿里巴巴 Java 开发手册》规范，代码注释详细，113770 行 Java 代码，42462 行代码注释。
 
@@ -127,7 +127,7 @@
 
 系统内置多种业务功能，可以帮助你快速搭建业务系统：
 
-![功能分层](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/ruoyi-vue-pro-biz.png)
+![功能分层](../../_assets/b77059a67f4c1a45950a59e2.webp)
 
 * 通用模块（必选）：系统功能、基础设施
 * 通用模块（可选）：工作流程、支付系统、数据报表、会员中心
@@ -164,7 +164,7 @@
 | 🚀  | 应用管理  | 管理 SSO 单点登录的应用，支持多种 OAuth2 授权方式 |
 | 🚀  | 地区管理  | 展示省份、城市、区镇等城市信息，支持 IP 对应城市      |
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/system-feature.png)
+![功能图](../../_assets/44a131c6467eaa73d6c20462.png)
 
 ### 基础设施
 
@@ -189,17 +189,17 @@
 | 🚀  | 日志服务      | 轻量级日志中心，查看远程服务器的日志                           |
 | 🚀  | 单元测试      | 基于 JUnit + Mockito 实现单元测试，保证功能的正确性、代码的质量等    |
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/infra-feature.png)
+![功能图](../../_assets/85b3e73ade8a58537549ec3a.webp)
 
 ### 工作流程
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/bpm-feature.png)
+![功能图](../../_assets/9f4cad1ff9454bc9bc3b118f.webp)
 
 基于 Flowable 构建，可支持信创（国产）数据库，满足中国特色流程操作：
 
 | BPMN 设计器                     | 钉钉/飞书设计器                       |
 |------------------------------|--------------------------------|
-| ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%B7%A5%E4%BD%9C%E6%B5%81%E8%AE%BE%E8%AE%A1%E5%99%A8-bpmn.jpg) | ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%B7%A5%E4%BD%9C%E6%B5%81%E8%AE%BE%E8%AE%A1%E5%99%A8-simple.jpg) |
+| ![](../../_assets/adc276f5c22563b5941485c2.webp) | ![](../../_assets/ac9f06226cb9e16d2027fd03.webp) |
 
 > 历经头部企业生产验证，工作流引擎须标配仿钉钉/飞书 + BPMN 双设计器！！！
 >
@@ -269,9 +269,9 @@
 
 演示地址：<https://cloud.iocoder.cn/mall-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/mall-feature.png)
+![功能图](../../_assets/e4a2aae681b6ca2237589d17.png)
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/mall-preview.png)
+![功能图](../../_assets/77d9882fe30dfafcfc64a28b.webp)
 
 ### 会员中心
 
@@ -287,77 +287,77 @@
 
 演示地址：<https://cloud.iocoder.cn/erp-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/erp-feature.png)
+![功能图](../../_assets/4c14e908627c69ca181b1659.webp)
 
 ### WMS 系统
 
 演示地址：<https://cloud.iocoder.cn/wms-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/wms-feature.png)
+![功能图](../../_assets/acd6a46fd35715cb72edcb89.webp)
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/wms-preview.png)
+![功能图](../../_assets/d29609be5367779477e74c87.webp)
 
 ### CRM 系统
 
 演示地址：<https://cloud.iocoder.cn/crm-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/crm-feature.png)
+![功能图](../../_assets/d9b0491190d947ee6821c53e.webp)
 
 ### MES 系统
 
 演示地址：<https://cloud.iocoder.cn/mes-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/mes-feature.png)
+![功能图](../../_assets/205845e06626554973a690d2.webp)
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/mes-preview.png)
+![功能图](../../_assets/8adb3af827e522d606d33e42.webp)
 
 ### HRM 人力资源管理系统
 
 演示地址：<https://cloud.iocoder.cn/hrm-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/hrm-feature.png)
+![功能图](../../_assets/40a816e29f0f4470e4c86c86.webp)
 
-![预览图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/hrm-preview.png)
+![预览图](../../_assets/54e93636ae8a6096b2b032a4.webp)
 
 ### FMS 财务管理系统
 
 演示地址：<https://cloud.iocoder.cn/fms-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/fms-feature.png)
+![功能图](../../_assets/82970a576e63436fbfa473af.webp)
 
-![预览图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/fms-preview.png)
+![预览图](../../_assets/1b5f24e57307d7081a4872f0.webp)
 
 ### PMS 项目管理系统
 
 演示地址：<https://cloud.iocoder.cn/pms-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/pms-feature.png)
+![功能图](../../_assets/2d9407ade6cee39f4fa81c9e.webp)
 
-![预览图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/pms-preview.png)
+![预览图](../../_assets/1b1fe22c3094c6b5a4fa2c58.webp)
 
 ### OA 协同办公
 
 演示地址：<https://cloud.iocoder.cn/oa-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/oa-feature.png)
+![功能图](../../_assets/7e56b17267c5bf3fd8813b31.webp)
 
-![预览图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/oa-preview.png)
+![预览图](../../_assets/fa09f8f24fd937c219f127cd.webp)
 
 ### AI 大模型
 
 演示地址：<https://cloud.iocoder.cn/ai-preview/>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/ai-feature.png)
+![功能图](../../_assets/efc7f74dcebdf68c3a41727b.webp)
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/ai-preview.gif)
+![功能图](../../_assets/381ee461c51c9f5c5a20755c.webp)
 
 ### IoT 物联网
 
 演示地址：<https://cloud.iocoder.cn/iot/build>
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/iot-feature.png)
+![功能图](../../_assets/51af5376304c9fba27f4047c.webp)
 
-![预览图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/iot-preview.png)
+![预览图](../../_assets/c7f1625e6717557172be1683.webp)
 
 ### IM 即时通讯
 
@@ -366,11 +366,11 @@
 演示地址（Vue3 + Element Plus）：<http://dashboard-vue3.yudao.iocoder.cn>
 
 
-![功能图](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/im-feature.png)
+![功能图](../../_assets/686fa62b05864b64113f27c2.webp)
 
 | 聊天界面 | 聊天管理 |
 | --- | --- |
-| ![聊天界面](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/im-preview-home.png) | ![聊天管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/common/im-preview-manager.png) |
+| ![聊天界面](../../_assets/b6c4460c4b34e7689eb5a779.webp) | ![聊天管理](../../_assets/3df72942e2fb50c05c5a4d36.webp) |
 
 ## 🐨 技术栈
 
@@ -437,57 +437,57 @@
 
 | 模块       | biu                         | biu                       | biu                      |
 |----------|-----------------------------|---------------------------|--------------------------|
-| 登录 & 首页  | ![登录](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%99%BB%E5%BD%95.jpg)       | ![首页](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%A6%96%E9%A1%B5.jpg)     | ![个人中心](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E4%B8%AA%E4%BA%BA%E4%B8%AD%E5%BF%83.jpg) |
-| 用户 & 应用  | ![用户管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%94%A8%E6%88%B7%E7%AE%A1%E7%90%86.jpg)   | ![令牌管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E4%BB%A4%E7%89%8C%E7%AE%A1%E7%90%86.jpg) | ![应用管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%BA%94%E7%94%A8%E7%AE%A1%E7%90%86.jpg) |
-| 租户 & 套餐  | ![租户管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%A7%9F%E6%88%B7%E7%AE%A1%E7%90%86.jpg)   | ![租户套餐](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%A7%9F%E6%88%B7%E5%A5%97%E9%A4%90.png) | -                        |
-| 部门 & 岗位  | ![部门管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%83%A8%E9%97%A8%E7%AE%A1%E7%90%86.jpg)   | ![岗位管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%B2%97%E4%BD%8D%E7%AE%A1%E7%90%86.jpg) | -                        |
-| 菜单 & 角色  | ![菜单管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E8%8F%9C%E5%8D%95%E7%AE%A1%E7%90%86.jpg)   | ![角色管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E8%A7%92%E8%89%B2%E7%AE%A1%E7%90%86.jpg) | -                        |
-| 审计日志     | ![操作日志](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%93%8D%E4%BD%9C%E6%97%A5%E5%BF%97.jpg)   | ![登录日志](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%99%BB%E5%BD%95%E6%97%A5%E5%BF%97.jpg) | -                        |
-| 短信       | ![短信渠道](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%9F%AD%E4%BF%A1%E6%B8%A0%E9%81%93.jpg)   | ![短信模板](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%9F%AD%E4%BF%A1%E6%A8%A1%E6%9D%BF.jpg) | ![短信日志](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%9F%AD%E4%BF%A1%E6%97%A5%E5%BF%97.jpg) |
-| 字典 & 敏感词 | ![字典类型](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%AD%97%E5%85%B8%E7%B1%BB%E5%9E%8B.jpg)   | ![字典数据](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%AD%97%E5%85%B8%E6%95%B0%E6%8D%AE.jpg) | ![敏感词](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%95%8F%E6%84%9F%E8%AF%8D.jpg)  |
-| 错误码 & 通知 | ![错误码管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%94%99%E8%AF%AF%E7%A0%81%E7%AE%A1%E7%90%86.jpg) | ![通知公告](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%80%9A%E7%9F%A5%E5%85%AC%E5%91%8A.jpg) | -                        |
+| 登录 & 首页  | ![登录](../../_assets/3538fd9b825301fce817cfe6.webp)       | ![首页](../../_assets/2d4ef04ef0047ace167faff4.webp)     | ![个人中心](../../_assets/b97c97bae9d24bf2deaaab91.jpg) |
+| 用户 & 应用  | ![用户管理](../../_assets/23f1683c6830b9cc0e37fcfd.webp)   | ![令牌管理](../../_assets/df7a769b27245d7e229d6f08.webp) | ![应用管理](../../_assets/807d36a6f824a1fa508a5bdc.webp) |
+| 租户 & 套餐  | ![租户管理](../../_assets/3a22088196e095545046f5c0.webp)   | ![租户套餐](../../_assets/90d57829aee2935add0eb4b3.webp) | -                        |
+| 部门 & 岗位  | ![部门管理](../../_assets/89ca55f71b74450b49990127.webp)   | ![岗位管理](../../_assets/8a4c02293bb65d49aa9fa9c1.webp) | -                        |
+| 菜单 & 角色  | ![菜单管理](../../_assets/326d7f701c5b9a40b40e0e80.webp)   | ![角色管理](../../_assets/bf285e2470c24872efc4e21a.webp) | -                        |
+| 审计日志     | ![操作日志](../../_assets/d35563ad23e12dc5a9a70258.webp)   | ![登录日志](../../_assets/26b661a3fcbbf159f1ff41f7.jpg) | -                        |
+| 短信       | ![短信渠道](../../_assets/e14fedcd019bc430cf291c84.webp)   | ![短信模板](../../_assets/f73e49272fe8a138cce272e5.webp) | ![短信日志](../../_assets/e787e5a61599d6fb18a9b78d.jpg) |
+| 字典 & 敏感词 | ![字典类型](../../_assets/13547df355f29372b537ed01.webp)   | ![字典数据](../../_assets/d4bf6c83824452a88465605a.webp) | ![敏感词](../../_assets/19decb4f9f933a7fb6e6adde.webp)  |
+| 错误码 & 通知 | ![错误码管理](../../_assets/c59db9bf504be69323dd80d2.webp) | ![通知公告](../../_assets/48b6469aac1044cd42acf34b.webp) | -                        |
 
 ### 工作流程
 
 | 模块      | biu                             | biu                             | biu                             |
 |---------|---------------------------------|---------------------------------|---------------------------------|
-| 流程模型    | ![流程模型-列表](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%B5%81%E7%A8%8B%E6%A8%A1%E5%9E%8B-%E5%88%97%E8%A1%A8.jpg) | ![流程模型-设计](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%B5%81%E7%A8%8B%E6%A8%A1%E5%9E%8B-%E8%AE%BE%E8%AE%A1.jpg) | ![流程模型-定义](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%B5%81%E7%A8%8B%E6%A8%A1%E5%9E%8B-%E5%AE%9A%E4%B9%89.jpg) |
-| 表单 & 分组 | ![流程表单](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%B5%81%E7%A8%8B%E8%A1%A8%E5%8D%95.jpg)       | ![用户分组](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%94%A8%E6%88%B7%E5%88%86%E7%BB%84.jpg)       | -                               |
-| 我的流程    | ![我的流程-列表](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%88%91%E7%9A%84%E6%B5%81%E7%A8%8B-%E5%88%97%E8%A1%A8.jpg) | ![我的流程-发起](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%88%91%E7%9A%84%E6%B5%81%E7%A8%8B-%E5%8F%91%E8%B5%B7.jpg) | ![我的流程-详情](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%88%91%E7%9A%84%E6%B5%81%E7%A8%8B-%E8%AF%A6%E6%83%85.jpg) |
-| 待办 & 已办 | ![任务列表-审批](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8-%E5%AE%A1%E6%89%B9.jpg) | ![任务列表-待办](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8-%E5%BE%85%E5%8A%9E.jpg) | ![任务列表-已办](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E4%BB%BB%E5%8A%A1%E5%88%97%E8%A1%A8-%E5%B7%B2%E5%8A%9E.jpg) |
-| OA 请假   | ![OA请假-列表](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/OA%E8%AF%B7%E5%81%87-%E5%88%97%E8%A1%A8.jpg) | ![OA请假-发起](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/OA%E8%AF%B7%E5%81%87-%E5%8F%91%E8%B5%B7.jpg) | ![OA请假-详情](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/OA%E8%AF%B7%E5%81%87-%E8%AF%A6%E6%83%85.jpg) |
+| 流程模型    | ![流程模型-列表](../../_assets/54182997215ff39932963871.webp) | ![流程模型-设计](../../_assets/67be7349ae1f4d9e1299a8e9.webp) | ![流程模型-定义](../../_assets/02a25c63a1a3a6aa79fdbe23.webp) |
+| 表单 & 分组 | ![流程表单](../../_assets/711e2a21e41847c6381acd01.webp)       | ![用户分组](../../_assets/63d3468700dbf47dd94b927e.webp)       | -                               |
+| 我的流程    | ![我的流程-列表](../../_assets/b58dec633bc464208e305813.webp) | ![我的流程-发起](../../_assets/df148916ac8fed5bd5c5d1fb.webp) | ![我的流程-详情](../../_assets/65d206a7fa3c0aa5f793d593.webp) |
+| 待办 & 已办 | ![任务列表-审批](../../_assets/b4824fe51cc60dbc2a0aa690.webp) | ![任务列表-待办](../../_assets/2d8788b6d0130d089cf5628b.webp) | ![任务列表-已办](../../_assets/0ad6efc56280e9205cfb5cb6.webp) |
+| OA 请假   | ![OA请假-列表](../../_assets/3334de2fe109876f206a77e7.webp) | ![OA请假-发起](../../_assets/112476221d4818ecad5fdccc.webp) | ![OA请假-详情](../../_assets/49871fe07f55fc70f238b121.webp) |
 
 ### 基础设施
 
 | 模块            | biu                           | biu                         | biu                       |
 |---------------|-------------------------------|-----------------------------|---------------------------|
-| 代码生成          | ![代码生成](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E4%BB%A3%E7%A0%81%E7%94%9F%E6%88%90.jpg)     | ![生成效果](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%94%9F%E6%88%90%E6%95%88%E6%9E%9C.jpg)   | -                         |
-| 文档            | ![系统接口](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E7%B3%BB%E7%BB%9F%E6%8E%A5%E5%8F%A3.jpg)     | ![数据库文档](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%87%E6%A1%A3.jpg) | -                         |
-| 文件 & 配置       | ![文件配置](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%96%87%E4%BB%B6%E9%85%8D%E7%BD%AE.jpg)     | ![文件管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%96%87%E4%BB%B6%E7%AE%A1%E7%90%862.jpg)  | ![配置管理](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%85%8D%E7%BD%AE%E7%AE%A1%E7%90%86.jpg) |
-| 定时任务          | ![定时任务](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1.jpg)     | ![任务日志](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E4%BB%BB%E5%8A%A1%E6%97%A5%E5%BF%97.jpg)   | -                         |
-| API 日志        | ![访问日志](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E8%AE%BF%E9%97%AE%E6%97%A5%E5%BF%97.jpg)     | ![错误日志](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%94%99%E8%AF%AF%E6%97%A5%E5%BF%97.jpg)   | -                         |
-| MySQL & Redis | ![MySQL](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/MySQL.jpg)   | ![Redis](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/Redis.jpg) | -                         |
-| 监控平台          | ![Java监控](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/Java%E7%9B%91%E6%8E%A7.jpg) | ![链路追踪](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%93%BE%E8%B7%AF%E8%BF%BD%E8%B8%AA.jpg)   | ![日志中心](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%97%A5%E5%BF%97%E4%B8%AD%E5%BF%83.jpg) |
+| 代码生成          | ![代码生成](../../_assets/8786c63e0a9c2357202294db.webp)     | ![生成效果](../../_assets/3962af4d9b5219e8e2acf5a6.webp)   | -                         |
+| 文档            | ![系统接口](../../_assets/104ac5ae7631de705ee5ade3.webp)     | ![数据库文档](../../_assets/3b2d500d1fe25b5c4e13d979.webp) | -                         |
+| 文件 & 配置       | ![文件配置](../../_assets/863edd3cd46e18c8b5e60e0c.webp)     | ![文件管理](../../_assets/63faf90a6df04c225827c267.webp)  | ![配置管理](../../_assets/61254b77f738db370e1a6f64.webp) |
+| 定时任务          | ![定时任务](../../_assets/6311c508acfeceb79767e01e.webp)     | ![任务日志](../../_assets/636914d0c9e12977b3f1b8f2.webp)   | -                         |
+| API 日志        | ![访问日志](../../_assets/7307250ef93b65c4413507a5.jpg)     | ![错误日志](../../_assets/2445bac4536903cd0f21b504.webp)   | -                         |
+| MySQL & Redis | ![MySQL](../../_assets/332daf5419f6bcc240a5e344.webp)   | ![Redis](../../_assets/7484db38d772bd021db269ce.webp) | -                         |
+| 监控平台          | ![Java监控](../../_assets/538d24eb52d4346421f70e95.webp) | ![链路追踪](../../_assets/0dc3f42083d266fe336a4fbf.webp)   | ![日志中心](../../_assets/b7025a7cb265faa51acfbf5e.webp) |
 
 ### 支付系统
 
 | 模块      | biu                       | biu                             | biu                             |
 |---------|---------------------------|---------------------------------|---------------------------------|
-| 商家 & 应用 | ![商户信息](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%95%86%E6%88%B7%E4%BF%A1%E6%81%AF.jpg) | ![应用信息-列表](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%BA%94%E7%94%A8%E4%BF%A1%E6%81%AF-%E5%88%97%E8%A1%A8.jpg) | ![应用信息-编辑](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%BA%94%E7%94%A8%E4%BF%A1%E6%81%AF-%E7%BC%96%E8%BE%91.jpg) |
-| 支付 & 退款 | ![支付订单](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%94%AF%E4%BB%98%E8%AE%A2%E5%8D%95.jpg) | ![退款订单](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E9%80%80%E6%AC%BE%E8%AE%A2%E5%8D%95.jpg)       | ---                             |
+| 商家 & 应用 | ![商户信息](../../_assets/9b4a376b86b11c2bde3d0093.webp) | ![应用信息-列表](../../_assets/01759d083fa2581b13c3ff3b.webp) | ![应用信息-编辑](../../_assets/8d8d9004a433b7ab6a50652e.webp) |
+| 支付 & 退款 | ![支付订单](../../_assets/52044c77faceb102371694b6.webp) | ![退款订单](../../_assets/cbce7232108b8cea9934ddbe.webp)       | ---                             |
 ### 数据报表
 
 | 模块    | biu                             | biu                             | biu                                   |
 |-------|---------------------------------|---------------------------------|---------------------------------------|
-| 报表设计器 | ![数据报表](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%8A%A5%E8%A1%A8%E8%AE%BE%E8%AE%A1%E5%99%A8-%E6%95%B0%E6%8D%AE%E6%8A%A5%E8%A1%A8.jpg) | ![图形报表](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%8A%A5%E8%A1%A8%E8%AE%BE%E8%AE%A1%E5%99%A8-%E5%9B%BE%E5%BD%A2%E6%8A%A5%E8%A1%A8.jpg) | ![报表设计器-打印设计](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E6%8A%A5%E8%A1%A8%E8%AE%BE%E8%AE%A1%E5%99%A8-%E6%89%93%E5%8D%B0%E8%AE%BE%E8%AE%A1.jpg) |
-| 大屏设计器 | ![大屏列表](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%A4%A7%E5%B1%8F%E8%AE%BE%E8%AE%A1%E5%99%A8-%E5%88%97%E8%A1%A8.jpg)   | ![大屏预览](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%A4%A7%E5%B1%8F%E8%AE%BE%E8%AE%A1%E5%99%A8-%E9%A2%84%E8%A7%88.jpg)   | ![大屏编辑](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/%E5%A4%A7%E5%B1%8F%E8%AE%BE%E8%AE%A1%E5%99%A8-%E7%BC%96%E8%BE%91.jpg)         |
+| 报表设计器 | ![数据报表](../../_assets/f403a644c359b7d27bd7daf0.webp) | ![图形报表](../../_assets/ae4dc0e76e6a553374fbf3d9.webp) | ![报表设计器-打印设计](../../_assets/1c31901c9f58b332d0ab6f6a.webp) |
+| 大屏设计器 | ![大屏列表](../../_assets/d21814a7e1e0ee39e56c910e.webp)   | ![大屏预览](../../_assets/5cd588411ef01c5f8c5f1cf2.webp)   | ![大屏编辑](../../_assets/089fc002f0441dd814b9b760.webp)         |
 
 ### 移动端（管理后台）
 
 | biu                              | biu                              | biu                              |
 |----------------------------------|----------------------------------|----------------------------------|
-| ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/01.png) | ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/02.png) | ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/03.png) |
-| ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/04.png) | ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/05.png) | ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/06.png) |
-| ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/07.png) | ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/08.png) | ![](https://raw.githubusercontent.com/YunaiV/yudao-cloud/7755861b633ab63d47eebd68a2c360289e2b1ce0/.image/admin-uniapp/09.png) |
+| ![](../../_assets/ea801f9edcb6cf084d58a818.webp) | ![](../../_assets/b1285df11243e5d0b5a0cfb5.webp) | ![](../../_assets/5d08efc5361aedd6c2df31da.png) |
+| ![](../../_assets/06634f45915de82474e366ca.png) | ![](../../_assets/73f1a7520d883451fdface6d.webp) | ![](../../_assets/73dce32771391e08b0770d75.png) |
+| ![](../../_assets/e59f28629f6adb11f331c0af.webp) | ![](../../_assets/cd3b61519882ba3de142c443.webp) | ![](../../_assets/807f516c4c10a01cc0c7260a.png) |
 
 目前已经实现登录、我的、工作台、编辑资料、头像修改、密码修改、常见问题、关于我们等基础功能。

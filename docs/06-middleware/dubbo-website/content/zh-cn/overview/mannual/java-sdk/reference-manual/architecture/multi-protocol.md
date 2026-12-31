@@ -11,7 +11,7 @@ weight: 1
 Dubbo协议支持，以及Qos协议支持。这些协议的识别都是由一个统一的端口复用
 服务器进行处理的，可以用于服务的协议迁移，并且可以节约端口以及相关的资源，减少运维的复杂性。
 
-![pu-server-image1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/pu-server/pu-server-flow.png)
+![pu-server-image1](../../../../../../../../../_assets/5ebe70191955e25e0e64b41b.webp)
 
 - 在服务的创建阶段，通过从Config层获取到服务导出的协议配置从而创建不同的Protocol对象进行导出。在导出的过程
 中，如果不是第一次创建端口复用的Server，那么Exchanger会将Protcol层传递的数据保存到Server，用于后续处理该协议类型的消息。
@@ -102,7 +102,7 @@ dubbo.protocol.port=20880
 
     直接调用telnet支持的命令也可以完成识别，在用户不熟悉的情况下可以调用help指令完成识别
 
-    ![pu-server-image2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/pu-server/qos-telnet-directcall.png)
+    ![pu-server-image2](../../../../../../../../../_assets/f03c007e406eed559adffc04.webp)
 
 2. 发送telnet命令识别
 
@@ -112,7 +112,7 @@ dubbo.protocol.port=20880
    2. 调用 "send ayt" 向服务端发送特殊识别字段(为telnet协议的一个特殊字段)
    3. 回车完成消息发送并进入到dubbo的交互界面
 
-   ![pu-server-imgs3](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/pu-server/qos-telnet-sendayt.png)
+   ![pu-server-imgs3](../../../../../../../../../_assets/0862a0ceb83242be2426de1d.webp)
 
 
 ### 服务引用
@@ -128,5 +128,5 @@ reference.setProtocol(this.protocol);
 // reference.setProtocol(CommonConstants.TRIPLE);
 ```
 
-![pu-server-imgs4](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/pu-server/reference-service.png)
+![pu-server-imgs4](../../../../../../../../../_assets/e49ee855f345e910ba99d34c.webp)
 

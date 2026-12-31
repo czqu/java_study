@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Currying sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/currying/etc/currying-sequence-diagram.png)
+![Currying sequence diagram](../../../_assets/62493566cb928d9f4a441886.webp)
 
 ## Programmatic example of Currying Pattern in Java
 

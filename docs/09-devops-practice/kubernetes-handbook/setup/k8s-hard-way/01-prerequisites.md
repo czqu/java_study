@@ -46,7 +46,7 @@ gcloud config set compute/zone us-west1-c
 
 > tmux 是可选的，不是该教程的必要工具。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/tmux-screenshot%20%282%29.png)
+![](../../../../_assets/595df326f3b9cce3752e7c94.webp)
 
 > 开启 tmux 同步的方法：按下 `ctrb+b` 和 `shift`，接着输入 `set synchronize-panes on`。关闭同步可以输入 `set synchronize-panes off`。
 

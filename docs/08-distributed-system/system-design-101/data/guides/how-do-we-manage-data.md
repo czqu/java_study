@@ -11,7 +11,7 @@ tags:
   - "data patterns"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0379-top-6-data-management-patterns.png)
+![](../../../../_assets/19667e3708ba5576460f25e9.webp)
 
 ### Here are top 6 data management patterns
 

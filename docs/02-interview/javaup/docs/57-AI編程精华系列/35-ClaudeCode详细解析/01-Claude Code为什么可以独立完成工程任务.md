@@ -26,7 +26,7 @@ keywords: ["Claude Code", "Coding Agent", "Agent运行时", "AI编程", "工具�
 
 LLM 负责语言理解和推理，Claude Code 外面的执行系统负责把推理变成一轮轮可观察的动作。面试里把这两层分开，后面的工具调用、上下文管理、Hooks、多 Agent 就容易讲明白了。
 
-![Claude Code工程执行系统总览图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/engineering-runtime-overview.png)
+![Claude Code工程执行系统总览图](../../../../../_assets/54b67de4b2b3aefa3b20ecdb.webp)
 
 ## 一次任务是怎样跑起来的
 
@@ -82,7 +82,7 @@ Claude Code 收到需求后，通常会反复执行四个动作：读取当前�
 
 这也解释了为什么验收时应该看 `git diff`、测试结果和运行行为。模型说“已经修复”只是一段文本；文件变更和验证证据才是工程结果。
 
-![ClaudeCode工具调用记录](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8%E8%AE%B0%E5%BD%95.png)
+![ClaudeCode工具调用记录](../../../../../_assets/ea608bda52553638f1afa0e9.webp)
 
 ## Model与Harness分别负责什么
 
@@ -128,7 +128,7 @@ Claude Code 收到需求后，通常会反复执行四个动作：读取当前�
 
 三层承担的职责不同。第一层让模型知道应该怎么做，第二层在本机阻止危险动作，第三层守住团队合并入口。
 
-![从提示到强制约束的风险分层图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/engineering-risk-layers.png)
+![从提示到强制约束的风险分层图](../../../../../_assets/ad0c7c5bfbcfe2dfecdf5520.webp)
 
 ## MCP、Skills、Hooks和Subagent放在执行链的哪里
 

@@ -14,7 +14,7 @@ author: CCXXXI, countercurrent-time, Enter-tainer, FFjet, H-J-Granger, Ir1d, mgt
 
 自动机的工作原理和流程图很类似．假设你想要在外卖平台点购一杯奶茶，你的所有选择就构成了一个序列．以下这个流程图是一个例子：
 
-![order fsm](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/fsm1.svg)
+![order fsm](../../../../_assets/bc123063efb8990032e50bd3.svg)
 
 例如，你的选择序列是「打开点单界面 -> 选择奶茶 -> 有奶茶的钱」，那你按顺序经过的状态可能是「外卖平台 -> 点单界面 -> 支付奶茶的钱 -> 买到奶茶」．这个「奶茶自动机」根据选择序列判定是否买到了奶茶．到达同一个状态的路径可能不止一条．同样没有买到奶茶，你可能是在点单界面直接退出，或者没有奶茶的钱以至于没有买到奶茶．
 
@@ -28,7 +28,7 @@ author: CCXXXI, countercurrent-time, Enter-tainer, FFjet, H-J-Granger, Ir1d, mgt
 
 举个例子，完成「判断一个二进制数是不是偶数」的自动机如下：
 
-![example fsm](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/fsm2.svg)
+![example fsm](../../../../_assets/aac83b13d1b602ad6837fa2a.svg)
 
 从起始结点开始，从高到低接受这个数的二进制序列，然后看最终停在哪里．如果最终停在红圈结点，就是偶数；否则不是．
 
@@ -88,7 +88,7 @@ DFA 可以简单地用以下结构体表示：
 
 上文提到过，一个自动机可以由状态图表示出来．如下是一个接受且仅接受字符串 $\tt a$、$\tt ab$、$\tt aac$ 的 DFA：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/fsm3.svg)
+![](../../../../_assets/35e537f0d36b3b645ff4db3f.svg)
 
 （图中省略了失配状态，所有未画出的转移均指向该失配状态）
 
@@ -98,7 +98,7 @@ DFA 可以简单地用以下结构体表示：
 
 举个例子，还是「奶茶自动机」．下单后，尽管有奶茶的钱，却有可能因为网络不佳从而没有买到奶茶，这是存在多个后继；也有可能因为手速慢了，尽管输入的串（即操作序列）是一样的，却因为奶茶售完从而没有买到奶茶，这就是空字符的存在，空字符可走可不走．对前文的自动机稍加修改即可实现上述功能：
 
-![order nfa](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/fsm4.svg)
+![order nfa](../../../../_assets/f1400f165e0b23204364d3ce.svg)
 
 显然，所有的 DFA 都是一个 NFA，所以 NFA 至少可以识别所有正则语言．但是，作为 DFA 的一个扩展，NFA 是否能够识别更多的语言呢？其实不然，我们之后将探讨 DFA 与 NFA 的等价性．
 

@@ -52,7 +52,7 @@ JdbcTemplate reportJdbc(DataSource dataSource) {
 
 订单模块一直按类型注入 `JdbcTemplate`，一行代码都没改。重新启动后，订单查询的超时时间也变成了 30 秒。
 
-![新增报表模板后，订单查询按类型注入的模板从 jdbcTemplate 变为 reportJdbc，超时从 3 秒变为 30 秒](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/jdbc-template-backoff.webp)
+![新增报表模板后，订单查询按类型注入的模板从 jdbcTemplate 变为 reportJdbc，超时从 3 秒变为 30 秒](../../../../../../_assets/f3dc4c6566f54f488f4751f9.webp)
 
 打开 [JdbcTemplateConfiguration](https://github.com/spring-projects/spring-boot/blob/v3.4.0/spring-boot-project/spring-boot-autoconfigure/src/main/java/org/springframework/boot/autoconfigure/jdbc/JdbcTemplateConfiguration.java)，就能看到决定结果的这行注解。
 
@@ -82,7 +82,7 @@ JdbcTemplate reportJdbc(DataSource dataSource) {
 
 我把更多 Spring Boot 面试题整理在了[《Java 面试指北》](../../../zhuanlan/java-mian-shi-zhi-bei.md)的「技术面试题篇」里。
 
-![Spring Boot 面试题](https://oss.javaguide.cn/javamianshizhibei/springboot-questions.png)
+![Spring Boot 面试题](../../../../../../_assets/2dad1ad28156c866bc55417d.webp)
 
 复习时，可以搭配「技术面试题自测篇」一起看。先遮住提示，给自己一分钟讲讲项目里哪个 Bean 是 Spring Boot 帮你配置的，什么情况下它会失效。再对照回答思路，看看自己是漏了生效条件，还是说不清怎么验证。临近面试时，还可以从「面经篇」挑一篇目标岗位的面经，顺着面试官的追问再练一遍。
 

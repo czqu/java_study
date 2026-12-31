@@ -28,7 +28,7 @@ JDK 25 共有 18 个新特性，这篇文章会挑选其中较为重要的一些
 
 下图是从 JDK 8 到 JDK 25 每个版本的更新带来的新特性数量和更新时间：
 
-![](https://oss.javaguide.cn/github/javaguide/java/new-features/jdk8~jdk24.png)
+![](../../../../../_assets/9787b275b7d69ffe1dc99898.webp)
 
 ## JDK 25
 
@@ -53,7 +53,7 @@ static void example() {
 
 外层把 `V` 绑定到 10。内层把同一个 `V` 临时绑定到 20，退出内层后，外层调用 `V.get()` 看到的仍然是 10。最外层结束后，`V` 回到最初未绑定的状态。
 
-![内层把 V 从 10 临时重绑到 20，退出内层恢复为 10，退出外层后 V 又未绑定](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/new-features/images/java25/scoped-value-rebinding.svg)
+![内层把 V 从 10 临时重绑到 20，退出内层恢复为 10，退出外层后 V 又未绑定](../../../../../_assets/8009f6d5ef7f7a98892a281a.svg)
 
 如果在内层调用 `StructuredTaskScope.open()`，任务作用域会捕获当时的绑定。在相同绑定下调用 `fork()`，子任务也能读到 20。这里的结构化并发 API 在 JDK 25 中仍处于预览阶段。
 

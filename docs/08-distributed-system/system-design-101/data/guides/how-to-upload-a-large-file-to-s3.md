@@ -11,7 +11,7 @@ tags:
   - "Object Storage"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0284-multipart-upload.png)
+![](../../../../_assets/d94d95b4b0e8bab46e58b81b.webp)
 
 How can we optimize performance when we **upload large files** to object storage service such as S3?
 

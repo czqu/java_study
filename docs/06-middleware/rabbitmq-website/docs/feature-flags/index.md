@@ -83,7 +83,7 @@ It is also possible to list and enable feature flags from the
 #### Example 1: Compatible Nodes
 
 <figure className={"without-borders"} style={{maxWidth: '500px',}}>
-![Example 1: 2 compatible nodes, the first node A has feature flags enabled and includes Toaster (set to ON), Coffee Maker (set to OFF), and Juicer Machine (set to OFF and deactivated). The second node, node B has feature flags enabled and includes Toaster (set to ON) and Coffee Maker (set to OFF).](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/feature-flags/compatible-nodes.svg)
+![Example 1: 2 compatible nodes, the first node A has feature flags enabled and includes Toaster (set to ON), Coffee Maker (set to OFF), and Juicer Machine (set to OFF and deactivated). The second node, node B has feature flags enabled and includes Toaster (set to ON) and Coffee Maker (set to OFF).](../../../../_assets/b1001ff4b896279120c234b2.svg)
 <figcaption>Example 1: Compatible Nodes</figcaption>
 </figure>
 
@@ -95,7 +95,7 @@ It is also possible to list and enable feature flags from the
 #### Example 2: Incompatible Nodes
 
 <figure className={"without-borders"} style={{maxWidth: '500px',}}>
-![Example 2: 2 incompatible nodes, the first node A has feature flags enabled and includes Toaster (set to ON), Coffee Maker (set to OFF), and Juicer Machine (set to ON). The second node, node B has feature flags enabled and includes Toaster (set to ON) and Coffee Maker (set to OFF).](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/feature-flags/incompatible-nodes.svg)
+![Example 2: 2 incompatible nodes, the first node A has feature flags enabled and includes Toaster (set to ON), Coffee Maker (set to OFF), and Juicer Machine (set to ON). The second node, node B has feature flags enabled and includes Toaster (set to ON) and Coffee Maker (set to OFF).](../../../../_assets/57a44cf7e8bef5613c24b4a1.svg)
 <figcaption>Example 2: Incompatible Nodes</figcaption>
 </figure>
 
@@ -115,7 +115,7 @@ in the release notes. Indeed, there are some changes which cannot be
 implemented as feature flags.
 
 <figure className={"without-borders"} style={{maxWidth: '809px',}}>
-![Feature flags compatibility with different RabbitMQ versions.](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/feature-flags/feature-flags-and-rabbitmq-versions.svg)
+![Feature flags compatibility with different RabbitMQ versions.](../../../../_assets/a1d3bb971cf48d143e7fe0eb.svg)
 <figcaption>Feature flags compatibility with different RabbitMQ versions.</figcaption>
 </figure>
 
@@ -247,7 +247,7 @@ It is also possible to list and enable feature flags from the
 [Management Plugin UI](./management), in "*Admin > Feature flags*":
 
 <figure>
-![Feature flags page on the Management Plugin User Interface, access this page by selecting Admin (which is a tab) and then Feature Flags (which is a menu option).](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/feature-flags/management-ui-ff-panel.png)
+![Feature flags page on the Management Plugin User Interface, access this page by selecting Admin (which is a tab) and then Feature Flags (which is a menu option).](../../../../_assets/e3a6bf93ddb5739b2cb41b79.webp)
 <figcaption>Feature flags Page on the Management Plugin User Interface.</figcaption>
 </figure>
 

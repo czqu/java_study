@@ -39,11 +39,11 @@ SkyWalking即便使用了推送模式，同时也可进行数据拉取。在最�
 
 运维团队（OPS）和系统稳定性（SRE）团队通过服务拓扑图，用来观察网络情况（当做NOC dashboard使用）、确认系统数据流。SkyWalking依靠trace（跟踪数据），使用[STAM（Streaming Topology Analysis Method）](https://wu-sheng.github.io/STAM/)方法进行分析拓扑结构。在服务网格环境下，使用ALS（Envoy Access Log Service）进行拓扑分析。节点（services）和线路（service relationships）的拓扑结构和度量指标数据，无法通过sdk轻而易举的拿到。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-08-11-observability-at-scale-skywalking-it-is/0081Kckwly1gkl5dayj8mj31uy0u0184.jpg)
+![](../../../../../_assets/8ced80bac32547cbbf63c4e6.webp)
 
 为了解决端点度量指标收集的局限性，SkyWalking还要从跟踪数据中分析端点依赖关系，从而拿到链路上游、下游这些关键具体的信息。这些依赖关系和度量指标信息，有助于开发团队定位引起性能问题的边界，甚至代码块。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-08-11-observability-at-scale-skywalking-it-is/0081Kckwly1gkl5dcuk7rj31v40u0gw4.jpg)
+![](../../../../../_assets/e80dc7399e503f3356d9c360.webp)
 
 ### 预计算还是查询时计算？
 

@@ -72,7 +72,7 @@ WWW-Authenticate: Basic realm="example from icyfenix.cn"
 此时，浏览器必须询问最终用户，即弹出类似图 5-2 所示的 HTTP Basic 认证对话框，要求提供用户名和密码。.
 
 :::center
-![Basic-Authentication](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/system-security/images/Basic-Authentication.png)
+![Basic-Authentication](../../../../../_assets/39f872a4024e09e1277ea731.webp)
 图 5-2 HTTP Basic 认证对话框
 :::
 
@@ -112,7 +112,7 @@ IETF 为 HTTP 认证框架设计了可插拔（Pluggable）的认证方案，原
 由于 WebAuthn 相对复杂，在阅读下面内容之前，如果你的设备和环境允许，建议先在[GitHub 网站的 2FA 认证功能](https://github.blog/2019-08-21-github-supports-webauthn-for-security-keys/)中实际体验一下如何通过 WebAuthn 完成两段式登录，再继续阅读后面的内容。硬件方面，要求用带有 Touch ID 的 MacBook，或者其他支持指纹、FaceID 验证的手机（目前在售的移动设备基本都带有生物识别装置）。软件方面，直至 iOS 13.6，iPhone 和 iPad 仍未支持 WebAuthn，但 Android 和 Mac OS 系统中的 Chrome，以及 Windows 的 Edge 浏览器都已经可以正常使用 WebAuthn 了。图 5-3 展示了使用 WebAuthn 登录不同浏览器的操作界面。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/system-security/images/webauthen.png)
+![](../../../../../_assets/e714f9d80fbbf7fa55c43af6.webp)
 图 5-3 不同浏览器上使用 WebAuthn 登录的对比
 :::
 

@@ -92,7 +92,7 @@ captain.row();
 ```
 
 ## क्लास डायग्राम
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/adapter/etc/adapter.urm.png "एडाप्टर क्लास डायग्राम")
+![alt text](../../../../../_assets/beb4eb0d982971520239025a.webp "एडाप्टर क्लास डायग्राम")
 
 ## प्रयोज्यता
 जब एडॉप्टर पैटर्न का उपयोग करें

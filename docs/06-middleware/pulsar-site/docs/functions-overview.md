@@ -14,7 +14,7 @@ Pulsar Functions are a serverless computing framework that runs on top of Pulsar
 
 The diagram below illustrates the three steps in the functions computing process.
 
-![Workflow of a Pulsar function](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-overview.svg)
+![Workflow of a Pulsar function](../../../_assets/c9a4549c51c092f3d53b8e9c.svg)
 
 Each time a function receives a message, it completes the following consume-apply-publish steps.
 1. Consumes the message from one or more **input topics**.
@@ -50,7 +50,7 @@ Below are two simple examples of use cases for Pulsar Functions.
 
 This figure shows the process of implementing the classic word count use case.
 
-![Word count example using Pulsar Functions](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-functions-word-count.png)
+![Word count example using Pulsar Functions](../../../_assets/5a5dfcab4973ee2c6078b6c0.webp)
 
 In this example, the function calculates a sum of the occurrences of every individual word published to a given topic.
 
@@ -58,7 +58,7 @@ In this example, the function calculates a sum of the occurrences of every indiv
 
 This figure demonstrates the process of implementing a content-based routing use case.
 
-![Count-based routing example using Pulsar Functions](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-functions-routing-example.png)
+![Count-based routing example using Pulsar Functions](../../../_assets/9bfdbec71b90f61abcb9238f.webp)
 
 In this example, a function takes items (strings) as input and publishes them to either a `fruits` or `vegetables` topic, depending on the item. If an item is neither fruit nor vegetable, a warning is logged to a [log topic](functions-develop-log.md).
 

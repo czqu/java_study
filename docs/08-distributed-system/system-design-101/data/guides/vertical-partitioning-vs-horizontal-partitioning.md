@@ -11,7 +11,7 @@ tags:
   - "Sharding"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0402-vertical-partitioning-vs-horizontal-partitioning.png)
+![](../../../../_assets/19549f2062703107bf2bfd67.webp)
 
 In many large-scale applications, data is divided into partitions that can be accessed separately. There are two typical strategies for partitioning data.
 

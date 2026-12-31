@@ -37,7 +37,7 @@
 
 在Java中，保存数据有两种比较简单的数据结构：数组和链表。**数组的特点是：寻址容易，插入和删除困难；而链表的特点是：寻址困难，插入和删除容易。**上面我们提到过，常用的哈希函数的冲突解决办法中有一种方法叫做链地址法，其实就是将数组和链表组合在一起，发挥了两者的优势，我们可以将其理解为链表的数组。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2018/03/640.png" alt="640" width="861" height="396" class="aligncenter size-full wp-image-2093" />][1]
+[<img src="../../../../../_assets/bbd303601df5cf5f4e655ab8.webp" alt="640" width="861" height="396" class="aligncenter size-full wp-image-2093" />][1]
 
 我们可以从上图看到，左边很明显是个数组，数组的每个成员是一个链表。该数据结构所容纳的所有元素均包含一个指针，用于元素间的链接。我们根据元素的自身特征把元素分配到不同的链表中去，反过来我们也正是通过这些特征找到正确的链表，再从链表中找出正确的元素。其中，根据元素特征计算元素数组下标的方法就是哈希算法，即本文的主角hash()函数（当然，还包括indexOf()函数）。
 
@@ -45,7 +45,7 @@
 
 我们拿JDK 1.7的HashMap为例，其中定义了一个final int hash(Object k) 方法，其主要被以下方法引用。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2018/03/hash-use.png" alt="hash-use" width="406" height="226" class="aligncenter size-full wp-image-2095" />][2]
+[<img src="../../../../../_assets/701aa6c6dc6fd82c7665fc66.webp" alt="hash-use" width="406" height="226" class="aligncenter size-full wp-image-2095" />][2]
 
 上面的方法主要都是增加和删除方法，这不难理解，当我们要对一个链表数组中的某个元素进行增删的时候，首先要知道他应该保存在这个链表数组中的哪个位置，即他在这个数组中的下标。而hash()方法的功能就是根据Key来定位其在HashMap中的位置。HashTable、ConcurrentHashMap同理。
 
@@ -99,7 +99,7 @@
 > 
 > 10 & 8 = 2 ，10 & 7 = 2
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2018/03/640-1.png" alt="640 (1)" width="421" height="177" class="aligncenter size-full wp-image-2096" />][3]
+[<img src="../../../../../_assets/fad635165535efd9eec96871.webp" alt="640 (1)" width="421" height="177" class="aligncenter size-full wp-image-2096" />][3]
 
 所以，`return h & (length-1);`只要保证length的长度是`2^n`的话，就可以实现取模运算了。而HashMap中的length也确实是2的倍数，初始值是16，之后每次扩充为原来的2倍。
 
@@ -107,7 +107,7 @@
 
 HashMap的数据是存储在链表数组里面的。在对HashMap进行插入/删除等操作时，都需要根据K-V对的键值定位到他应该保存在数组的哪个下标中。而这个通过键值求取下标的操作就叫做哈希。HashMap的数组是有长度的，Java中规定这个长度只能是2的倍数，初始值为16。简单的做法是先求取出键值的hashcode，然后在将hashcode得到的int值对数组长度进行取模。为了考虑性能，Java总采用按位与操作实现取模操作。
 
-接下来我们会发现，无论是用取模运算还是位运算都无法直接解决冲突较大的问题。比如：`CA11 0000`和`0001 0000`在对`0000 1111`进行按位与运算后的值是相等的。 [<img src="http://www.hollischuang.com/wp-content/uploads/2018/03/640-2.png" alt="640 (2)" width="422" height="148" class="aligncenter size-full wp-image-2097" />][4]
+接下来我们会发现，无论是用取模运算还是位运算都无法直接解决冲突较大的问题。比如：`CA11 0000`和`0001 0000`在对`0000 1111`进行按位与运算后的值是相等的。 [<img src="../../../../../_assets/018668508a328a471d86541a.png" alt="640 (2)" width="422" height="148" class="aligncenter size-full wp-image-2097" />][4]
 
 两个不同的键值，在对数组长度进行按位与运算后得到的结果相同，这不就发生了冲突吗。那么如何解决这种冲突呢，来看下Java是如何做的。
 
@@ -122,13 +122,13 @@ HashMap的数据是存储在链表数组里面的。在对HashMap进行插入/�
 
 举个例子来说，我们现在想向一个HashMap中put一个K-V对，Key的值为“hollischuang”，经过简单的获取hashcode后，得到的值为“1011000110101110011111010011011”，如果当前HashTable的大小为16，即在不进行扰动计算的情况下，他最终得到的index结果值为11。由于15的二进制扩展到32位为“00000000000000000000000000001111”，所以，一个数字在和他进行按位与操作的时候，前28位无论是什么，计算结果都一样（因为0和任何数做与，结果都为0）。如下图所示。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2018/03/640-3.png" alt="640 (3)" width="611" height="281" class="aligncenter size-full wp-image-2098" />][5]
+[<img src="../../../../../_assets/68561e4a590c2a4ad3d1ca57.webp" alt="640 (3)" width="611" height="281" class="aligncenter size-full wp-image-2098" />][5]
 
 可以看到，后面的两个hashcode经过位运算之后得到的值也是11 ，虽然我们不知道哪个key的hashcode是上面例子中的那两个，但是肯定存在这样的key，这就产生了冲突。
 
 那么，接下来，我看看一下经过扰动的算法最终的计算结果会如何。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2018/03/640-4.png" alt="640 (4)" width="836" height="443" class="aligncenter size-full wp-image-2099" />][6]
+[<img src="../../../../../_assets/4cbf2a2c91313a6f69807974.png" alt="640 (4)" width="836" height="443" class="aligncenter size-full wp-image-2099" />][6]
 
 从上面图中可以看到，之前会产生冲突的两个hashcode，经过扰动计算之后，最终得到的index的值不一样了，这就很好的避免了冲突。
 
@@ -243,12 +243,12 @@ Jdk的源代码，每一行都很有意思，都值得花时间去钻研、推�
 
 [知乎问题][10]中 @二大王 和 @Anra的答案
 
- [1]: http://www.hollischuang.com/wp-content/uploads/2018/03/640.png
- [2]: http://www.hollischuang.com/wp-content/uploads/2018/03/hash-use.png
- [3]: http://www.hollischuang.com/wp-content/uploads/2018/03/640-1.png
- [4]: http://www.hollischuang.com/wp-content/uploads/2018/03/640-2.png
- [5]: http://www.hollischuang.com/wp-content/uploads/2018/03/640-3.png
- [6]: http://www.hollischuang.com/wp-content/uploads/2018/03/640-4.png
+ [1]: ../../../../../_assets/bbd303601df5cf5f4e655ab8.webp
+ [2]: ../../../../../_assets/701aa6c6dc6fd82c7665fc66.webp
+ [3]: ../../../../../_assets/fad635165535efd9eec96871.webp
+ [4]: ../../../../../_assets/018668508a328a471d86541a.png
+ [5]: ../../../../../_assets/68561e4a590c2a4ad3d1ca57.webp
+ [6]: ../../../../../_assets/4cbf2a2c91313a6f69807974.png
  [7]: https://www.jianshu.com/p/7e7f52a49ffc
  [8]: http://blog.csdn.net/justloveyou_/article/details/62893086
  [9]: http://zhaox.github.io/2016/07/05/hashmap-vs-hashtable

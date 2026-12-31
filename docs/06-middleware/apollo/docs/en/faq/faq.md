@@ -28,7 +28,7 @@ The project members here are :
 
 The configuration is very simple, after logging in with the super administrator account, go to `Administrator Tools - System Parameters` page to add or modify `configView.memberOnly.envs` configuration items.
 
-![configView.memberOnly.envs](https://user-images.githubusercontent.com/837658/46456519-c155e100-c7e1-11e8-969b-8f332379fa29.png)
+![configView.memberOnly.envs](../../../../../_assets/b63aa6a688317c7f4d2ef2b7.webp)
 
 The configuration encryption can be found in the [spring-boot-encrypt demo project](https://github.com/ctripcorp/apollo-use-cases/tree/master/spring-boot-encrypt)
 

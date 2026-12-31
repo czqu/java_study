@@ -24,7 +24,7 @@ description: API文档管理
 
 实际使用中，可能你有多个网关地址（比如生产环境、测试环境，或者公网环境、内网环境），你可以在`Apache ShenYu`网关管理系统 --> 基础配置 --> 字典管理，配置多个网关地址。
 
-![apidoc-env-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/apiManagement/apidoc-env-cn.png)
+![apidoc-env-cn](../../../../../../../../_assets/3275f21c9a21334c35661481.webp)
 
 > 字典类型：填写值必须是`apidocEnv`；
 >
@@ -50,11 +50,11 @@ description: API文档管理
 
 如果你还没有创建过项目或者你要把新建的API归类到新项目，这时需要你创建一个项目。
 
-![app-create-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/apiManagement/app-create-cn.png)
+![app-create-cn](../../../../../../../../_assets/1edc8fd8ed043ab1cf059870.webp)
 
 ##### 增加API文档
 
-![create-api-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/apiManagement/create-api-cn.png)
+![create-api-cn](../../../../../../../../_assets/66b26f7686fef6c88383ee98.webp)
 
 ### 4.2 远程拉取swagger注册API文档
 
@@ -69,18 +69,18 @@ description: API文档管理
 
 如果该API从未发布到proxy插件或你不打算使用shenyu客户端提供的注解注册URI，shenyu-admin的发布API功能为你提供了另一种可选方式，它将自动注册该API到网关，跟你使用shenyu客户端的注解效果一样。
 
-![publish-api-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/apiManagement/publish-api-cn.png)
+![publish-api-cn](../../../../../../../../_assets/0feb768d8440ab6f4ef182c9.webp)
 
 点击保存后，你会看到，在选择器和规则下面插入了该API的注册数据。如下图所示：
 
-![api-published-divide-list-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/apiManagement/api-published-divide-list-cn.png)
+![api-published-divide-list-cn](../../../../../../../../_assets/efd7253581d1179bdd0aef9e.webp)
 
 ## 6. 下线API(可选)
 
 > 特别注意：点击下线后，该API虽然在API文档列表仍然可见，但会从proxy插件和元数据管理列表中删除，在你重新发布该API前，网关不会代理该API，当你通过网关请求该API时，会报异常。
 
-![offline-api-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/apiManagement/offline-api-cn.png)
+![offline-api-cn](../../../../../../../../_assets/4bb6a6e350820626cd52dc0c.webp)
 
 ## 7. 请求API（接口调试）
 
-![api-debug-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/apiManagement/api-debug-cn.png)
+![api-debug-cn](../../../../../../../../_assets/6ac13aa7673af4026c67388f.webp)

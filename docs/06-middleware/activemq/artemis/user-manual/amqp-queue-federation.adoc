@@ -10,7 +10,7 @@ Queue federation creates consumers that consume messages from the matching queue
 The federation consumer acts as an addition consumer on the target remote queue competing with consumers on that remote queue for messages.
 Federation queue consumers can be configured to always have lower priority than the local queue consumers and also can be configured to only pull messages from the remote queue if there is capacity to handle those messages on the local broker.
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/amqp-federation-queue-concept.png[]
+image::../../../../_assets/b659a027f7e247606659b08f.webp[]
 
 Queue federation can be configured operate in a single direction between peers or can configured to operate in both directions between peers allowing message to flow in both directions delivering messages to consumers on either broker that were sent to the matching queue on the opposing broker instance.
 When configured for dual federation messages can migrate back and forth between brokers depending on capacity and available local consumers, this back and forth message flow can be reduced by ensuring that the federation policy uses a pull when space is available configuration which will only pull a batch of messages from the remote if the local queue does not already have a backlog.
@@ -25,7 +25,7 @@ The sections that follow discuss some common queue federation topologies and som
 The simplest configuration of Queue federation involves a two broker setup where `broker-1` creates a federation consumer to `broker-2` when demand is present on a federated queue.
 The messages sent by a producer on `broker-2` are shared between any local consumer and the federation consumer.
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/amqp-federation-queue-simple-lb.png[]
+image::../../../../_assets/1198d5ed09c490fc66338363.webp[]
 
 This configuration can be setup by adding a federation policy on `broker-1` that configure the queue to federate and a connection URI pointing to the opposing broker.
 Note that this configuration adds properties to configure the federation queue consumer to pull messages as opposed to the default which allows messages to flow regardless of local queue backlogs, this helps to prevent pulling messages from the remote broker unless the local broker has a shortage which helps to prevent starving consumers directly attached to the remote broker.
@@ -52,7 +52,7 @@ While this configuration provides basic sharing of messages between brokers it c
 In a bi-directional queue federation configuration both brokers are configured to federate a given queue between them allowing messages to flow in either direction.
 This configuration allows message that have been federated to one broker to flow back to the other if local demand is removed which can prevent stuck messages.
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/amqp-federation-queue-bi-directional.png[]
+image::../../../../_assets/b2e123c6959ae93f2733d9eb.webp[]
 
 This configuration can be setup by adding a broker connection element to each of the broker instances with the same local queue federation policy or could be defined on only one broker using both a local and remote queue federation policy as shown below.
 
@@ -82,7 +82,7 @@ Each policy will be configured by the shared properties of the federation elemen
 In some use cases a federated queue may need to cross through an intermediary broker before reaching a consumer.
 For example consider a three broker chain where messages produced on `broker-1` must pass through `broker-2` before reaching a consumer on `broker-3`.
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/amqp-federation-queue-with-hop.png[]
+image::../../../../_assets/1de0e0e50873ea2181d172a2.webp[]
 
 To accomplish this the federation queue policy for the intermediary broker must have additional configuration to allow for federation of messages when no local demand is present but a federation consumer is.
 Normally federation queue policies do no consider a federation queue binding on a local queue as demand to avoid creating loops.

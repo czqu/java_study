@@ -106,7 +106,7 @@ Esta es la salida de la consola cuando se ejecuta el ejemplo.
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/factory-kit/etc/factory-kit.png "Factory Kit")
+![alt text](../../../../../_assets/5a7ca2f385289e243351ebb1.webp "Factory Kit")
 
 ## Aplicabilidad
 

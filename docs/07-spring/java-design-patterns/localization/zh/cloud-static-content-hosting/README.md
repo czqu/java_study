@@ -28,7 +28,7 @@ tag:
 
 **示例**
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/cloud-static-content-hosting/etc/static-content-hosting.png "Static Content Hosting")
+![alt text](../../../../../_assets/ea6144389441927d7e50217a.webp "Static Content Hosting")
 
 在这个例子中我们使用AWS S3创建一个静态网站，并利用 AWS Cloudfront 在全球范围内分发内容。
 

@@ -118,7 +118,7 @@ Stack<Integer> stack;
 
 如下面的两个链表**：**
 
-[![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/160_statement.png)](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/14/160_statement.png)
+[![img](../../../_assets/fc8be34b561dc52567230e7c.webp)](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/14/160_statement.png)
 
 在节点 c1 开始相交。
 
@@ -177,7 +177,7 @@ public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
 
 示例 1：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/circularlinkedlist-9062165.png)
+![img](../../../_assets/1869c60c6fe4c1a59fdcfb85.png)
 
 输入：head = [3,2,0,-4], pos = 1
 输出：返回索引为 1 的链表节点
@@ -796,13 +796,13 @@ TreeNode lowestCommonAncestor(TreeNode root, TreeNode node1, TreeNode node2) {
 
 求在该柱状图中，能够勾勒出来的矩形的最大面积。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/histogram.png) 
+![img](../../../_assets/5fef65f805523554cc6fbeea.png) 
 
 
 
 以上是柱状图的示例，其中每个柱子的宽度为 1，给定的高度为 [2,1,5,6,2,3]。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/histogram_area.png) 
+![img](../../../_assets/8a72dc2d25fff2f961256580.png) 
 
 
 
@@ -886,7 +886,7 @@ public int largestRectangleArea(int[] heights) {
 
 示例 1：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/sort_list_1.jpg)
+![img](../../../_assets/2a44783a0482196a9693236a.webp)
 
 
 输入：head = [4,2,1,3]
@@ -1974,7 +1974,7 @@ public int[] countBits(int num) {
 左右子树也必须是二叉搜索树。
 注意：本题和 1038: https://leetcode-cn.com/problems/binary-search-tree-to-greater-sum-tree/ 相同
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/tree.png)
+![img](../../../_assets/bbe8b336a2520270938ec7ff.webp)
 
 示例 1：
 
@@ -2170,7 +2170,7 @@ public List<Integer> findAnagrams(String s, String p) {
 
 示例 1：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/searchgrid2.jpg)
+![img](../../../_assets/4fe09cd4bf1c32016d2d7c7b.webp)
 
 
 输入：matrix = [[1,4,7,11,15],[2,5,8,12,19],[3,6,9,16,22],[10,13,14,17,24],[18,21,23,26,30]], target = 5

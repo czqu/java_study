@@ -214,7 +214,7 @@ https://github.com/spring-projects/spring-ai/blob/main/models/spring-ai-bedrock/
 
 以下类图说明了 CohereEmbeddingBedrockApi 接口和构建块：
 
-![bedrock-cohere-embedding-low-level-api](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/bedrock/bedrock-cohere-embedding-low-level-api.jpg)
+![bedrock-cohere-embedding-low-level-api](../../../../../../_assets/6d26fd917d3eae3e2424e218.webp)
 
 CohereEmbeddingBedrockApi 支持 `cohere.embed-english-v3` 和 `cohere.embed-multilingual-v3` 模型，用于单个和批量 embedding 计算。
 

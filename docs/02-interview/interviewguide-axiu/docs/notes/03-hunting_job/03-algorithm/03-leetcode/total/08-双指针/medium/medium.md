@@ -460,7 +460,7 @@ string findLongestWord(string s, vector<string> & d) {
 
 **示例：**
 
-**![img](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2019/02/02/interval1.png)**
+**![img](../../../../../../../../../../_assets/9ddd45dcf2fb8239ce77e0a5.webp)**
 
 ```
 输入：A = [[0,2],[5,10],[13,23],[24,25]], B = [[1,5],[8,12],[15,24],[25,26]]

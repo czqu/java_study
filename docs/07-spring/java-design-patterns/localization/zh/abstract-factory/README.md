@@ -163,7 +163,7 @@ public static class FactoryMaker {
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/abstract-factory/etc/abstract-factory.urm.png "Abstract Factory class diagram")
+![alt text](../../../../../_assets/fe0340decdce83859ddba5f4.webp "Abstract Factory class diagram")
 
 
 ## 适用性

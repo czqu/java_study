@@ -52,7 +52,7 @@ Windows Server 中支持以下几种网络插件（注意 Windows 节点上的�
 
 ### L3 路由拓扑
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/upstreamrouting.png)
+![](../../../../_assets/73a5d764b1a68f3006d47028.webp)
 
 wincni 网络插件配置示例
 
@@ -107,7 +107,7 @@ wincni 网络插件配置示例
 
 ### OVS 网络拓扑
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/ovn_kubernetes%20%282%29.png)
+![](../../../../_assets/d5ef612f5c949ea894d437c9.webp)
 
 ## 部署
 

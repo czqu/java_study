@@ -11,7 +11,7 @@ tags:
   - rbac
 ---
 
-![](https://assets.bytebytego.com/diagrams/0300-permission-systems.png)
+![](../../../../_assets/33eb2481c303f602a085c9bf.webp)
 
 The diagram below lists 5 common ways.
 

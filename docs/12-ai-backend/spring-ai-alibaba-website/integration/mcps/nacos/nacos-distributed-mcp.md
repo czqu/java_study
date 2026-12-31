@@ -136,16 +136,16 @@ public class DistributedApplication {
 ## 验证
 
 为 webflux-mcp-server 服务注册两个实例（演示是以本地启动，分别暴露 21000、21001 端口号）
-![nacos-distributed-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-distributed-1.png)
+![nacos-distributed-1](../../../../../_assets/43c3e01bb496a3364080fc16.webp)
 
 MCP Client 侧触发两次工具，将负载均衡的去调用 MCP 服务
 
-![nacos-distributed-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-distributed-2.png)
+![nacos-distributed-2](../../../../../_assets/b967f8132ba4a2ff9cf995c5.webp)
 
 第一次是由 21000 端口号的 MCP 服务接收
 
-![nacos-distributed-3](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-distributed-3.png)
+![nacos-distributed-3](../../../../../_assets/c6e220deeb6451ff996607db.webp)
 
 第一次是由 21001 端口号的 MCP 服务接收
 
-![nacos-distributed-4](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-distributed-4.png)
+![nacos-distributed-4](../../../../../_assets/897df89d338d33fd09de673d.webp)

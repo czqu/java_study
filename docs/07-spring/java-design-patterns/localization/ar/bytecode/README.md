@@ -220,7 +220,7 @@ public class VirtualMachine {
 ## مخطط الفئات
 
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/bytecode/etc/bytecode.urm.png "Bytecode class diagram")
+![alt text](../../../../../_assets/3b6d5523f457aa0d54db31aa.webp "Bytecode class diagram")
 
 ## القابلية للتطبيق
 

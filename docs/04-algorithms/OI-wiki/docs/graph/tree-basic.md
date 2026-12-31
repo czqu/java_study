@@ -47,11 +47,11 @@
 -   **后代（descendant）**：子结点和子结点的后代．  
     或者理解成：如果 $u$ 是 $v$ 的祖先，那么 $v$ 是 $u$ 的后代．
 
-![tree-definition.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-definition.svg)
+![tree-definition.svg](../../../../_assets/ef4acd7e3f18fd296241a270.svg)
 
 -   **子树（subtree）**：删掉与父亲相连的边后，该结点所在的子图．
 
-    ![tree-definition-subtree.svg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-definition-subtree.svg)
+    ![tree-definition-subtree.svg](../../../../_assets/fd6c9f0e78a4fab253553461.svg)
 
 ## 特殊的树
 
@@ -64,15 +64,15 @@
 
 -   **完整二叉树（full/proper binary tree）**：每个结点的子结点数量均为 0 或者 2 的二叉树．换言之，每个结点或者是树叶，或者左右子树均非空．
 
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-binary-proper.svg)
+    ![](../../../../_assets/985ad3542193562cc1f967ba.svg)
 
 -   **完全二叉树（complete binary tree）**：只有最下面两层结点的度数可以小于 2，且最下面一层的结点都集中在该层最左边的连续位置上．
 
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-binary-complete.svg)
+    ![](../../../../_assets/facfd9421404b6b98026ba99.svg)
 
 -   **完美二叉树（perfect binary tree）**：所有叶结点的深度均相同，且所有非叶节点的子节点数量均为 2 的二叉树称为完美二叉树．
 
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-binary-perfect.svg)
+    ![](../../../../_assets/37f46277e1cc3689b11c5f3f.svg)
 
 ???+ warning "Warning"
     Proper binary tree 的汉译名称不固定，且完全二叉树和满二叉树的定义在不同教材中定义不同，遇到的时候需根据上下文加以判断．
@@ -148,7 +148,7 @@ OIers 所说的「满二叉树」多指完美二叉树．
 
 #### 先序遍历
 
-![preorder](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-preorder.svg)
+![preorder](../../../../_assets/68b3e55df68ab9607cd0ccea.svg)
 
 按照 **根，左，右** 的顺序遍历二叉树．
 
@@ -159,7 +159,7 @@ OIers 所说的「满二叉树」多指完美二叉树．
 
 #### 中序遍历
 
-![inorder](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-inorder.svg)
+![inorder](../../../../_assets/4d926f48a8203c1be74b3772.svg)
 
 按照 **左，根，右** 的顺序遍历二叉树．
 
@@ -170,7 +170,7 @@ OIers 所说的「满二叉树」多指完美二叉树．
 
 #### 后序遍历
 
-![postorder](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-postorder.svg)
+![postorder](../../../../_assets/128ad4ca6617d8d3636dbaee.svg)
 
 按照 **左，右，根** 的顺序遍历二叉树．
 
@@ -183,7 +183,7 @@ OIers 所说的「满二叉树」多指完美二叉树．
 
 已知中序遍历序列和另外一个序列可以求第三个序列．
 
-![reverse](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-reverse.svg)
+![reverse](../../../../_assets/e56912259076ee8209da9fcb.svg)
 
 1.  前序的第一个是 `root`，后序的最后一个是 `root`．
 2.  先确定根节点，然后根据中序遍历，在根左边的为左子树，根右边的为右子树．
@@ -201,7 +201,7 @@ BFS 过程中也可以顺便求出各个节点的深度和父亲节点．
 
 例如，下图的树的层序遍历的结果是 `[[1], [2, 3, 4], [5, 6]]`（每一层从左向右）．
 
-![tree-basic-levelOrder](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-levelOrder.svg)
+![tree-basic-levelOrder](../../../../_assets/c3109c28e443b014ea8b2830.svg)
 
 ???+ note "实现"
     ```cpp
@@ -226,15 +226,15 @@ Morris 遍历的实质是避免使用栈，利用底层节点空闲的 `right` �
 
 例如，`cur` 从节点 1 开始访问．
 
-![tree-basic-morris-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-morris-1.svg)
+![tree-basic-morris-1](../../../../_assets/899f917180744f585e908a8a.svg)
 
 `cur` 第一次访问节点 2 时，找到左子树上最右的节点 4，将 4 的 `right` 指针指向 `cur`（节点 2)．
 
-![tree-basic-morris-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-morris-2.svg)
+![tree-basic-morris-2](../../../../_assets/629f5d8bcdf9bd56fe1051a7.svg)
 
 `cur` 通过 4 的 `right` 指针返回上层，第二次访问节点 2 时，找到左子树上最右节点 4，将 4 的 `right` 指针修改为 `null`，然后继续访问右子树．之后的过程省略．
 
-![tree-basic-morris-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-basic-morris-1.svg)
+![tree-basic-morris-1](../../../../_assets/899f917180744f585e908a8a.svg)
 
 整棵树的访问顺序是 `1242513637`．可以发现有左子树的节点访问两次，没有左子树的节点只访问一次．
 

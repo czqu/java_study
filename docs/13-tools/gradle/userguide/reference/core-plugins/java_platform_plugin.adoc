@@ -89,7 +89,7 @@ The Java Platform plugin adds the configurations described below.
 The diagram below shows how the Java Platform plugin's configurations relate to each other.
 For an explanation of what it means for a configuration to be declarable, resolvable, or consumable, see <<declaring_configurations.adoc#sec:resolvable-consumable-configs,Declarable, Resolvable, and Consumable configurations>>.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/java-platform-configurations.png[]
+image::../../../../../_assets/b1450681099bbae875d3a475.png[]
 
 The tables below give the full reference for each configuration shown above.
 

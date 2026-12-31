@@ -11,7 +11,7 @@ tags:
   - "Web Requests"
 ---
 
-![Web Request Error Handling](https://assets.bytebytego.com/diagrams/0144-client-handle-error.png)
+![Web Request Error Handling](../../../../_assets/66e6d6da9bd8f7649cd5abf0.webp)
 
 How do we properly deal with HTTP errors on the browser side? And how do we handle them correctly on the server side when the client side is at fault?
 

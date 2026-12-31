@@ -1655,7 +1655,7 @@ deque上常见操作的复杂性（效率）如下：
 ```cpp
 template < class T, class Alloc = allocator<T> > class deque;
 ```
-![](https://images0.cnblogs.com/blog/559453/201401/092150340824.png)
+![](../../../_assets/44d05b268b11cdcb909fd83f.png)
 
 #### deque::deque
 

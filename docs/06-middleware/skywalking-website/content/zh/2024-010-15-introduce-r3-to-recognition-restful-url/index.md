@@ -30,7 +30,7 @@ R3 可以通过 gRPC 协议接收 URI 列表，并将类似的 URI 聚合为特�
 
 ### 数据交互流程
 
-![OAP 与 R3 之间的数据交互流程](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-010-15-introduce-r3-to-recognition-restful-url/data_interaction_flow.png)
+![OAP 与 R3 之间的数据交互流程](../../../../../_assets/46cbbf8352f32e2260c1732c.png)
 
 1. **OAP 接收并缓存未格式化的 URI 列表**：OAP 通过不同协议接收可观测性数据，并识别出所有未格式化的 URI。然后将这些 URI 按照所属服务暂时存储在列表中。
 2. **OAP 将待格式化的 URI 发送给 R3**：OAP 定期将需要格式化的 URI 批量发送到 R3 服务。
@@ -123,7 +123,7 @@ kubectl exec -n sample-services $(kubectl get pod -n sample-services --selector=
 
 **注意**：由于格式化端点是异步生成的，因此一些较早的请求可能尚未被格式化。你可能需要等待一段时间，UI 才会仅显示格式化后的地址。
 
-![格式化端点](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-010-15-introduce-r3-to-recognition-restful-url/formated_images.png)
+![格式化端点](../../../../../_assets/3ce60e616d0887f7eb220c30.webp)
 
 ## 结论
 

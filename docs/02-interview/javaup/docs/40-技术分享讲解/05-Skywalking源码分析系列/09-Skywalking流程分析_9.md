@@ -608,7 +608,7 @@ public class BootstrapInterRuntimeAssist {
 ### 为什么要用prepare()来特意的利用桥接来绕一下呢
 
 因为`InstanceMethodInterTemplate`生成的类是由`BootstrapClassLoader`去加载的，而日志对象和插件自定义的拦截器都是通过`AgentClassLoader`去加载的，`prepare()`方法的作用就是将`BootstrapClassLoader`和`AgentClassLoader`能够相同
-![为什么要用prepare()来特意的利用桥接来绕一下呢：AgentClassLoader继承BootstrapClassLoader](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/skywalkiing/AgentClassLoader%E7%BB%A7%E6%89%BFBootstrapClassLoader.png)
+![为什么要用prepare()来特意的利用桥接来绕一下呢：AgentClassLoader继承BootstrapClassLoader](../../../../../_assets/c26163fbfa2e369d8060fb4e.webp)
 
 举例说明:
 

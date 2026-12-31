@@ -123,7 +123,7 @@ If you mark a parameter required but the model has no way to determine its value
 `ToolContext` lets you pass non-model data (tenant IDs, user IDs, request scope) to tool methods.
 The data is **not** sent to the model — it's purely for the tool's internal use.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/tools/tool-context.jpg[Tool Context, width=700, align="center"]
+image::../../../../../../../../../../_assets/76f3b753dae7222c25c199a1.webp[Tool Context, width=700, align="center"]
 
 The chat request carries the tool definitions plus the tool context, and Spring AI sends only the tool definitions to the model (1).
 The model decides to call a tool and returns the tool call requests to Spring AI (2), which dispatches them to the matching tool (3).
@@ -158,7 +158,7 @@ If `toolContext` is set both as a default and at the call site, the two maps are
 By default, the result of a tool call is sent back to the model so it can continue the conversation.
 With `returnDirect = true`, the result bypasses the model and is returned directly to the caller — useful when the tool's output is the final answer (e.g. a RAG retrieval) and the extra round-trip would add latency without value.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/tools/return-direct.jpg[Returning tool call results directly to the caller, width=700, align="center"]
+image::../../../../../../../../../../_assets/b900547099364509e43f259f.webp[Returning tool call results directly to the caller, width=700, align="center"]
 
 For declarative tools:
 

@@ -1043,7 +1043,7 @@ GCT：垃圾回收消耗总时间
 
 先上一张图，这张图是Java虚拟机的jdk1.7及以前版本的所有垃圾回收器，也可以说是比较成熟的垃圾回收器，除了这些垃圾回收器，面试的时候最多也就再怼怼G1和ZGC了。
 
-<img src="https://imgconvert.csdnimg.cn/aHR0cDovL2ltYWdlLm91eWFuZ3NpaGFpLmNuL0ZoNE1EWTdQLVRPMXRRZ3RVUVFKeXlramliQ1o?x-oss-process=image/format,png" alt="">
+<img src="../../../../../_assets/1a3c7bd719e69049802d260f.webp" alt="">
 
 上面的表示是年轻代的垃圾回收器：Serial、ParNew、Parallel Scavenge，下面表示是老年代的垃圾回收器：CMS、Parallel Old、Serial Old，以及不分老年代和年轻代的G1。之间的相互的连线表示可以相互配合使用。
 
@@ -1059,7 +1059,7 @@ Serial（串行）收集器是**最基本、发展历史最悠久**的收集器�
 
 好了，再放一张图好吧，说明一下Serial的回收过程，完事。
 
-<img src="https://imgconvert.csdnimg.cn/aHR0cDovL2ltYWdlLm91eWFuZ3NpaGFpLmNuL0Z0SXctUHozUEROSmxScDJ2ODlYZkl6eEpja0c?x-oss-process=image/format,png" alt="">
+<img src="../../../../../_assets/1404c5140813ff0584ebaf46.webp" alt="">
 
 说明：这张图的意思就是**单线程，新生代使用复制算法标记、老年代使用标记整理算法标记**，就是这么简单。
 
@@ -1101,7 +1101,7 @@ Serial Old 是Serial收集器的老年代版本，它同样是一个**单线程*
 
 它的工作流程与Serial收集器相同，下图是Serial/Serial Old配合使用的工作流程图：
 
-<img src="https://imgconvert.csdnimg.cn/aHR0cDovL2ltYWdlLm91eWFuZ3NpaGFpLmNuL0Z0SXctUHozUEROSmxScDJ2ODlYZkl6eEpja0c?x-oss-process=image/format,png" alt="">
+<img src="../../../../../_assets/1404c5140813ff0584ebaf46.webp" alt="">
 
 ##### Parallel Old
 
@@ -1111,7 +1111,7 @@ Parallel Old收集器是Parallel Scavenge收集器的老年代版本，使用**�
 
 Parallel Old收集器的工作流程与Parallel Scavenge相同，这里给出Parallel Scavenge/Parallel Old收集器配合使用的流程图：
 
-<img src="https://imgconvert.csdnimg.cn/aHR0cDovL2ltYWdlLm91eWFuZ3NpaGFpLmNuL0Z2OTZmbmtTbmJWODVCUzJFNm1yX1pGQmQ5V2U?x-oss-process=image/format,png" alt="">
+<img src="../../../../../_assets/5c63548e210010275c4af7c3.webp" alt="">
 
 你是不是以为我还要讲CMS和G1，我任性，我就是要接着讲，哈哈哈。
 

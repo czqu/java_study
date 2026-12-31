@@ -15,7 +15,7 @@ Hi，如果你能点进这篇文章，大概率也是在用Spring AI搭建Java A
 
 首先打个广告~ 介绍下为什么会推荐使用Spring AI Alibaba，相信大家已经或多或少了解阿里云通义千问大模型了，那在各大开源模型榜单上都是屠榜者的存在，但是Java开发者如果选型使用Spring AI框架构建应用的话就会发现，目前支持的基本上都是国外的模型供应商，比如OpenAI、微软、亚马逊、谷歌和Huggingface这些，并不支持通义模型。不过现在没关系了，在刚刚过去的云栖大会上，阿里云官方刚刚宣布开源了Spring AI Alibaba项目，它基于Spring AI + 通义大模型开发构建，可以说是整个阿里云通义系列的模型及服务在Java AI应用开发领域的最佳实践，也提供了高层次的AI API抽象和云原生基础设施的集成方案，可以帮助Java开发者快速地构建 AI 应用。
 
-![spring-ai-dynamic-prompt-nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nacos/spring-ai-dynamic-prompt-nacos-1.png)
+![spring-ai-dynamic-prompt-nacos](../../../_assets/16a3b4697e4bb15d1ddac794.webp)
 
 言归正传，回到文章开篇介绍的那几个配置管理问题，如果你恰好正在使用Spring AI Alibaba开发应用的话，可以跟着我一起动手试验下。只需要在你的应用启动 **application.properties** 配置文件里稍加改动下，你就会发现其实只需要几行配置就统统都搞定啦😄
 
@@ -53,7 +53,7 @@ spring.ai.dashscope.api-key=${AI_DASHSCOPE_API_KEY}
 ]
 ```
 
-![spring-ai-dynamic-prompt-nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nacos/spring-ai-dynamic-prompt-nacos-2.png)
+![spring-ai-dynamic-prompt-nacos](../../../_assets/0795f69cd253fabd93e7ba4f.webp)
 
 搞定了以上配置后，我们来基于Spring AI Alibaba写一个测试例子，运行起来后访问"localhost:8080/ai/prompt-template"看下效果
 
@@ -86,20 +86,20 @@ public class PromptTemplateController {
  }
 ```
 
-![spring-ai-dynamic-prompt-nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nacos/spring-ai-dynamic-prompt-nacos-3.png)
+![spring-ai-dynamic-prompt-nacos](../../../_assets/d3f443cc012b4f8b450c4ef5.webp)
 
 还不错的感觉，但是我们嫌这个AI回复的结果太冗长了，那就在控制台上修改下这个模板内容并动态发布配置，不用重启应用，再次重新调用这个请求看下结果呢，你就会发现大模型已经感知到我们动态下发的PromptTemplate，并轻松达到了我们想要的效果啦😄
 
-![spring-ai-dynamic-prompt-nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nacos/spring-ai-dynamic-prompt-nacos-4.png)
+![spring-ai-dynamic-prompt-nacos](../../../_assets/cff03aea2cb24e3ddbd06d03.webp)
 
 ## 算法模型参数热更新
 翻看Spring AI Alibaba源码，你会发现在基于通义模型的DashScope实现里，开放了各种各样的模型调用参数，比如像temperature、topP这些可以通过调整来动态控制模型输出结果随机性和多样性的参数，又亦或是function、tool这类增加模型能力的配置。当我们在开发调试或者是线上运行需要动态调整这些参数的话，传统的做法基本上就是改配置参数文件，重新打镜像重启发布，这样一套流程下来效率特别低，费时费力。
 
-![spring-ai-dynamic-prompt-nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nacos/spring-ai-dynamic-prompt-nacos-6.png)
+![spring-ai-dynamic-prompt-nacos](../../../_assets/50be4d481e90bffee67b195b.webp)
 
 但用了Spring AI Alibaba，内置的Nacos集成方案可不允许你的时间浪费在这种没意义的地方。跟着我来做，到控制台上来创建以下一条配置，配置data ID默认为**spring.ai.alibaba.dashscope.chat.options**，group 默认为 **DEFAULT_GROUP**，配置内容就是你需要自定义的 **DashScopeChatOptions **配置JSON文本。后续如果想要变更算法模型的调用参数，只需要在控制台上更新配置即可动态下发生效新的参数，再也不需要重启应用发布了，使用体验跟刚才的Prompt 模板配置几乎一模一样。
 
-![spring-ai-dynamic-prompt-nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nacos/spring-ai-dynamic-prompt-nacos-7.png)
+![spring-ai-dynamic-prompt-nacos](../../../_assets/9194677f2836909e926acaf0.webp)
 
 todo: 场景列举
 
@@ -108,7 +108,7 @@ todo: 场景列举
 
 接下来我们来实操一下，首先需要在Nacos控制台上新建一个配置项来管理所有需要加密存储的配置内容，这里我们使用推荐的 KMS AES-256位 加密算法，加密强度足够高且配置内容的数据也不会传输到KMS系统，安全性更高。需要注意的是，这样加密存储的配置data ID会默认有个 **cipher-kms-aes-256- **前缀，这个不可以丢掉。另外配置的内容就是我们想要加密存储的配置项，这里推荐用properties的格式来管理。
 
-![spring-ai-dynamic-prompt-nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/nacos/spring-ai-dynamic-prompt-nacos-8.png)
+![spring-ai-dynamic-prompt-nacos](../../../_assets/045d374f1da53c6d96dcb93f.webp)
 
 接下来我们在应用启动配置文件里追加以下几行配置，这里使用了占位符`${AI_DASHSCOPE_API_KEY}`来引用通用模型调用的API_KEY值。这样应用启动时就会尝试从环境变量、系统属性或其他配置源中查找这个键对应的值。但是我们通过spring.config.import的配置标识我们需要从外部Nacos配置源动态导入配置项，并且这个配置data ID还是具有加解密特性的，应用启动后会动态把实际的spring.ai.dashscope.api-key值解密后替换到占位符的位置，这样就可以正常的调用模型服务了。另外 refreshEnabled 参数设置为true，也表示启用了自动刷新功能。这样当Nacos中的这个配置文件发生变化时，应用能够自动感知并重新加载这些配置，实现了配置的热更新，这对于动态调整运行时配置非常有用，提高了应用的灵活性和运维效率。
 

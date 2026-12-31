@@ -30,8 +30,8 @@ comment: false
 等等。目前项目已覆盖大多数计科的专业课程，下面是其中分享的课程资源，我简单截了几个图。
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%A0%A1%E6%8B%9B%E6%97%A5%E7%A8%8B/picture/202211290943149.png" style="zoom:100%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%A0%A1%E6%8B%9B%E6%97%A5%E7%A8%8B/picture/202211290944871.png" style="zoom:100%;" /></div>
+  <img src="../../../../../../../_assets/2122dd205bb444e33daaa456.webp" style="zoom:100%;" />
+  <img src="../../../../../../../_assets/cc186447a7a071f91fc93bf9.webp" style="zoom:100%;" /></div>
 
 ## 获取方式
 
@@ -40,7 +40,7 @@ comment: false
 如果你不方便上github的话，阿秀已经下载了一份，获取的方式如下，没有任何套路。
 
 阿秀个人的公众号“**拓跋阿秀**”后台回复 “**010**” 即可获取。
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%A0%A1%E6%8B%9B%E6%97%A5%E7%A8%8B/picture/202310061834557.jpg"" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp"" style="width: 300px; height: 300px;" /></div>
 
 
 

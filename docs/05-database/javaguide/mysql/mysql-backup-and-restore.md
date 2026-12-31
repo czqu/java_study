@@ -38,7 +38,7 @@ head:
 
 RPO 和 RTO 都是业务设定的目标。图中假设上次备份是最后可恢复点。故障前可能丢失多长时间的数据，要对照 RPO。故障后实际用了多久恢复服务，要对照 RTO。如果可以继续回放 binlog，数据丢失窗口就从最近可恢复的时刻算起。
 
-![RPO 衡量故障前可容忍的数据丢失，RTO 衡量故障后可容忍的恢复时间](https://oss.javaguide.cn/github/javaguide/high-availability/redundancy-optimized-rto-rpo-timeline.png)
+![RPO 衡量故障前可容忍的数据丢失，RTO 衡量故障后可容忍的恢复时间](../../../_assets/69bdbc468a951eebe7e0b24c.png)
 
 如果业务能接受丢 1 天数据，每天一次全量备份也许够用。如果订单、支付、库存这类数据最多只能丢几分钟，只有全量备份不够，还要保留 binlog 做增量恢复。如果数据库有几百 GB，恢复 SQL 文件可能跑很久，RTO 又要求在 30 分钟内恢复，那就要认真考虑物理备份、备库预热、恢复演练和切换流程。
 
@@ -218,7 +218,7 @@ binlog 记录了会修改数据的事件，也是 MySQL 主从复制和按时间
 3. 恢复时先导入 02:00 的全量备份。
 4. 从备份记录的位点开始，用 `mysqlbinlog` 按顺序回放完整事务，在包含误删操作的事务开始前停止。
 
-![导入全量备份，从 binlog.000120 的位置 154 回放，在误删事务开始前停止](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-backup-and-restore/binlog-replay-boundary.svg)
+![导入全量备份，从 binlog.000120 的位置 154 回放，在误删事务开始前停止](../../../_assets/4f476e5e9ca6efa18d7988ab.svg)
 
 先按时间查看 10:21 前后的日志，找到误删操作所属的事务。下面的命令只用于检查日志。
 

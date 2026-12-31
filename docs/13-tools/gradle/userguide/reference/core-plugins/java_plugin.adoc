@@ -143,7 +143,7 @@ This rule is added by the Base Plugin.
 
 The following diagram shows the relationships between these tasks.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/javaPluginTasks.png[]
+image::../../../../../_assets/a93b9c5f4e125ae6004baba9.png[]
 
 [[sec:java_project_layout]]
 == Project layout
@@ -315,11 +315,11 @@ For an explanation of what it means for a configuration to be declarable, resolv
 
 Main source sets:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/java-main-configurations.png[]
+image::../../../../../_assets/e0d1b6a4573e37be5d6d6a5b.png[]
 
 Test source sets:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/java-test-configurations.png[]
+image::../../../../../_assets/e5335e2d5d96a0879e7190c2.png[]
 
 The tables below give the full reference for each configuration shown above.
 

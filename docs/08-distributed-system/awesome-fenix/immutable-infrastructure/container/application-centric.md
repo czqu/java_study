@@ -64,7 +64,7 @@ WordPress
 Repository 仓库用于实现 Chart 的搜索与下载服务，Helm 社区维护了公开的 Stable 和 Incubator 的中央仓库（界面如下图所示），也支持其他人或组织搭建私有仓库和公共仓库，并能够通过 Hub 服务把不同个人或组织搭建的公共仓库聚合起来，形成更大型的分布式应用仓库，有利于 Chart 的查找与共享。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/helm-hub.png)
+![](../../../../_assets/61ce7e8483e7e0ff159d53c4.webp)
 图 11-7 Helm Hub 商店（图片来自[Helm 官网](https://helm.sh/)）
 :::
 
@@ -296,7 +296,7 @@ Operator 将简洁的高级指令转化为 Kubernetes 中具体操作的方法�
 OAM 使用上述介绍的这些自定义资源将原先 All-in-One 的复杂配置做了一定层次的解耦，开发人员负责管理 Component；运维人员将 Component 组合并绑定 Trait 变成 Application Configuration；平台人员或基础设施提供方负责提供 OAM 的解释能力，将这些自定义资源映射到实际的基础设施。不同角色分工协作，整体简化了单个角色关注的内容，使得不同角色可以更聚焦更专业的做好本角色的工作，整个过程如图 11-8 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/oam.png)
+![](../../../../_assets/88581c035c40dc51720e95ca.png)
 图 11-8 OAM 角色关系图（图片来自[OAM 规范 GitHub](https://github.com/oam-dev/spec/)）
 :::
 

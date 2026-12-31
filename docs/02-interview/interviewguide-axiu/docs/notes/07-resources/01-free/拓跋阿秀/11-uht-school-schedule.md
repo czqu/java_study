@@ -36,7 +36,7 @@ comment: false
 
 阿秀个人的公众号“**拓跋阿秀**”后台回复 “**011**” 即可获取。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202310061834557.jpg"" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp"" style="width: 300px; height: 300px;" /></div>
 
 
 
@@ -119,15 +119,15 @@ comment: false
 
 比如**大一上的全部课程**
 
-![image-20221129095308194](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202211290953733.png)
+![image-20221129095308194](../../../../../../../_assets/0474d948cc33eba9e1db0084.webp)
 
 比如**大一下的全部课程**
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202211290953428.png)
+![](../../../../../../../_assets/f459fdbcce1e9bf415490c18.webp)
 
 而这是**全部大学四年**的课程总览
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202211290954414.png)
+![](../../../../../../../_assets/05c9e3a9188f087b64ca5b46.webp)
 
 
 
@@ -139,7 +139,7 @@ comment: false
 如果你不方便上github的话，阿秀已经下载了一份，获取的方式如下，没有任何套路。
 
 阿秀个人的公众号“**拓跋阿秀**”后台回复 “**011**” 即可获取。
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202310061834557.jpg"" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp"" style="width: 300px; height: 300px;" /></div>
 
 github地址：https://github.com/PKUanonym/REKCARC-TSC-UHT
 

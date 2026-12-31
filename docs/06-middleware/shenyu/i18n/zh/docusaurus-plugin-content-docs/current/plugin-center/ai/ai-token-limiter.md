@@ -25,9 +25,9 @@ description: 使用 Redis 记录模型输出 Token 用量并限制后续请求�
 | `keyName` | 与 `aiTokenLimitType` 配合使用的请求字段名。 |
 | `tokenLimit` | 窗口内允许的输出 Token 数量。 |
 
-![AI Token 限流选择器](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-token-limiter/ai-token-limiter-selector-zh.png)
+![AI Token 限流选择器](../../../../../../../../_assets/49d33f34e67b459335e6b87a.webp)
 
-![AI Token 限流规则](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-token-limiter/ai-token-limiter-rule-zh.png)
+![AI Token 限流规则](../../../../../../../../_assets/b84b417a9ef5c93541c5e8a1.webp)
 
 需要注入提示词时，执行顺序为 `aiPrompt`、`aiTokenLimiter`、`aiProxy`。在插件管理中，将 `aiTokenLimiter` 的 `sort` 设得大于 `aiPrompt`、小于 `aiProxy`。
 
@@ -44,8 +44,8 @@ curl --location --request POST 'http://localhost:9195/ai/proxy/v1/chat/completio
 
 先确认正常请求可以通过，并检查 Redis 中的用量累计。若窗口设为 60 秒、`tokenLimit` 设为 10，在提供者报告并记录至少 10 个输出 Token 后，再发送同一维度的请求，应收到 HTTP 429。测试时需确保请求包含规则要求的维度字段。
 
-![限流前响应](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-token-limiter/ai-token-limiter-api-before.png)
+![限流前响应](../../../../../../../../_assets/8fa1ccbce76f0af35d9e27d1.webp)
 
-![限流后响应](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-token-limiter/ai-token-limiter-api-after.png)
+![限流后响应](../../../../../../../../_assets/cd0cfd0f20c54fdb98db17c3.webp)
 
 用量解析和失败处理以 [v2.7.2 插件实现](https://github.com/apache/shenyu/tree/v2.7.2/shenyu-plugin/shenyu-plugin-ai/shenyu-plugin-ai-token-limiter)为准。

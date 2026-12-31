@@ -6,7 +6,7 @@ Go语言相比C++/Java等语言是**优雅且简洁的，**是笔者最喜爱的
 
 一切问题的最权威的回答一定来自**官方**，这里力荐golang官方FAQ，虽然是英文的，但是也希望你花3-4天看完。**从使用者的角度去提问题， 从设计者的角度回答问题**。
 
-![](https://pic3.zhimg.com/80/v2-1b6d660f2d2fc3599a2d82ef1245e3ea_1440w.jpg)官方FAQ问题
+![](../../../../../_assets/5e82fc9b5f96a8c1411d1bab.webp)官方FAQ问题
  [https://golang.org/doc/faq​golang.org/doc/faq](https://link.zhihu.com/?target=https%3A//golang.org/doc/faq)
 
 **面试题都是来源于网上和自己平时遇到的，但是很少有解答的版本，所以我专门回答了一下，放在专栏。**
@@ -551,7 +551,7 @@ if(p == i){
 
 可以类比生产者与消费者问题。
 
-![](https://pic3.zhimg.com/80/v2-b770e5632874d40780ecfe79701324f2_1440w.jpg)
+![](../../../../../_assets/9af63f991ccccbcb5a5e735a.jpg)
 ### 02 为什么有协程泄露(Goroutine Leak)？
 
 协程泄漏是指协程创建之后没有得到释放。主要原因有：
@@ -723,7 +723,7 @@ golang内存管理基本是参考tcmalloc来进行的。go内存管理本质上�
 
 一开始go从操作系统索取一大块内存作为内存池，并放在一个叫mheap的内存池进行管理，mheap将一整块内存切割为不同的区域，并将一部分内存切割为合适的大小。
 
-![](https://pic3.zhimg.com/80/v2-05f622a5c88a9a9456d43ee301622582_1440w.jpg)
+![](../../../../../_assets/c73dc30e03b8f6451382df7a.webp)
 
 mheap.spans ：用来存储 page 和 span 信息，比如一个 span 的起始地址是多少，有几个 page，已使用了多大等等。
 
@@ -767,7 +767,7 @@ mutex有两种模式：**normal** 和 **starvation**
 
 Go里面GMP分别代表：G：goroutine，M：线程（真正在CPU上跑的），P：调度器。
 
-![](https://pic3.zhimg.com/80/v2-63a317972091b6d43863c5144a6badce_1440w.jpg)GMP模型
+![](../../../../../_assets/0b380238087c9f193db721f6.webp)GMP模型
 
 调度器是M和G之间桥梁。
 
@@ -834,7 +834,7 @@ M的状态：
 
 下面一张图很好的展示了Goroutine状态流转：
 
-![](https://pic4.zhimg.com/80/v2-3312a9b7852f67257a1266bd56e2aa1f_1440w.jpg)Goroutine状态流转
+![](../../../../../_assets/52ddf77fb331359c37355ff0.webp)Goroutine状态流转
 ### GMP能不能去掉P层？会怎么样？
 
 去掉p会导致，当G进行**系统调用时候，会一直阻塞**，其它G无法获得M。
@@ -908,7 +908,7 @@ Go GC有**四**个阶段:
 
 基于go的**远程过程调用**。RPC 框架的目标就是让远程服务调用更加简单、透明，RPC 框架负责<u style="text-decoration: none; border-bottom: 1px solid #444444;">屏蔽底层的传输方式（TCP 或者 UDP）、序列化方式（XML/Json/ 二进制）和通信细节</u>。服务调用者可以像调用本地接口一样调用远程的服务提供者，而不需要关心底层通信细节和调用过程。
 
-![](https://pic3.zhimg.com/80/v2-53fcdf2682c027f2d16292c4b4ba20d6_1440w.jpg)gRPC框架图
+![](../../../../../_assets/fd6be63e6963e3760e30351d.webp)gRPC框架图
 ## 面试题4
 
 需要面试者有一定的大型项目经验经验，了解使用**微服务，etcd，gin，gorm，gRPC**等典型框架等模型或框架。
@@ -917,7 +917,7 @@ Go GC有**四**个阶段:
 
 微服务是一种开发软件的架构和组织方法，其中软件由通过明确定义的 API 进行通信的小型独立服务组成。微服务架构使应用程序更易于扩展和更快地开发，从而加速创新并缩短新功能的上市时间。
 
-![](https://pic3.zhimg.com/80/v2-56601175dc48fbec496c79284488ecee_1440w.jpg)微服务示意图
+![](../../../../../_assets/64eda8dcb2fce83e53c85182.webp)微服务示意图
 
 微服务有着自主，专用，灵活性等优点。
 
@@ -929,11 +929,11 @@ Go GC有**四**个阶段:
 
 **客户端发现模式**：当我们使用客户端发现的时候，客户端负责决定可用服务实例的网络地址并且在集群中对请求负载均衡, 客户端访问**服务登记表**，也就是一个可用服务的数据库，然后客户端使用一种**负载均衡算法**选择一个可用的服务实例然后发起请求。该模式如下图所示：
 
-![](https://pic2.zhimg.com/80/v2-915e057bb7b6783393cdf1bfd2d0d745_1440w.jpg)客户端发现模式
+![](../../../../../_assets/9803ec91e0d9e2e8a1ecf9fe.webp)客户端发现模式
 
 **服务端发现模式**：客户端通过**负载均衡器**向某个服务提出请求，负载均衡器查询服务注册表，并将请求转发到可用的服务实例。如同客户端发现，服务实例在服务注册表中注册或注销。
 
-![](https://pic3.zhimg.com/80/v2-fe7926e3a7007f985a87e102743a842e_1440w.jpg)服务端发现模式
+![](../../../../../_assets/e78185272ad97aa46c638078.webp)服务端发现模式
 
 参考资料：[「Chris Richardson 微服务系列」服务发现的可行方案以及实践案例](https://link.zhihu.com/?target=http%3A//blog.daocloud.io/3289.html)
 
@@ -1014,7 +1014,7 @@ Go解析tag采用的是**反射**。
 
 作者：Dylan2333 链接：
 
- [测开转Go开发-面经&总结_笔经面经_牛客网​www.nowcoder.com/discuss/826193?type=post&order=recall&pos=&page=1&ncTraceId=&channel=-1&source_id=search_post_nctrack&gio_id=9C5DC1FFB3FC3BE29281D7CCFC420365-1645173894793![](https://pic1.zhimg.com/v2-ed411b6288d53218e5e9dd056d1df020_ipico.jpg)](https://link.zhihu.com/?target=https%3A//www.nowcoder.com/discuss/826193%3Ftype%3Dpost%26order%3Drecall%26pos%3D%26page%3D1%26ncTraceId%3D%26channel%3D-1%26source_id%3Dsearch_post_nctrack%26gio_id%3D9C5DC1FFB3FC3BE29281D7CCFC420365-1645173894793)
+ [测开转Go开发-面经&总结_笔经面经_牛客网​www.nowcoder.com/discuss/826193?type=post&order=recall&pos=&page=1&ncTraceId=&channel=-1&source_id=search_post_nctrack&gio_id=9C5DC1FFB3FC3BE29281D7CCFC420365-1645173894793![](../../../../../_assets/bb317fec2916e67c4615aa2c.png)](https://link.zhihu.com/?target=https%3A//www.nowcoder.com/discuss/826193%3Ftype%3Dpost%26order%3Drecall%26pos%3D%26page%3D1%26ncTraceId%3D%26channel%3D-1%26source_id%3Dsearch_post_nctrack%26gio_id%3D9C5DC1FFB3FC3BE29281D7CCFC420365-1645173894793)
 
 该试题需要面试者有非常丰富的项目阅历和底层原理经验，熟练使用**微服务，etcd，gin，gorm，gRPC**等典型框架等模型或框架。
 
@@ -1246,11 +1246,11 @@ Go反射有三大法则：
 
 *   反射从**接口**映射到**反射对象；**
 
-![](https://pic2.zhimg.com/80/v2-350518add3d5e2757a8bc98f3c6fc15d_1440w.jpg)法则1
+![](../../../../../_assets/8f66ff8317d700cab770680e.jpg)法则1
 
 *   反射从**反射对象**映射到**接口值**；
 
-![](https://pic3.zhimg.com/80/v2-c2354d13a1514a482efa60e3d8cff816_1440w.jpg)法则2
+![](../../../../../_assets/8f41e553de0f9668a9edddfa.jpg)法则2
 
 *   只有**值可以修改**(settable)，才可以**修改**反射对象。
 

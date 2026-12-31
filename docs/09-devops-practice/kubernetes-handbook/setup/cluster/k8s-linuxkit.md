@@ -2,7 +2,7 @@
 
 LinuxKit 是以 Container 来建立最小、不可变的 Linux 系统框架，可以参考 [LinuxKit](https://github.com/linuxkit/linuxkit) 简单介绍。本着则将利用 LinuxKit 来建立 Kubernetes 的映像档，并部署简单的 Kubernetes 集群。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/moby%2Bkubernetes%20%281%29.png)
+![](../../../../_assets/6c354c046680b90b4aab608f.webp)
 
 本着教学会在 `Mac OS X` 系统上进行，部署的环境资讯如下：
 
@@ -125,7 +125,7 @@ $ docker run -it --rm -p 6080:80 dorowu/ubuntu-desktop-lxde-vnc
 
 > 完成后透过浏览器 `http://localhost:6080` 连接 HTML VNC。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/docker-desktop%20%283%29.png)
+![](../../../../_assets/ba12f3c15ea38798d5ed9783.webp)
 
 最后关闭节点只需要执行以下即可：
 

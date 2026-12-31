@@ -13,7 +13,7 @@
 
 举个例子：比如说现在有个手机商品叫小米8，小米8有不同的属性，比如有它有黑色和蓝色的，有32G和64G版本的。此时`小米8`就是一个SPU，而`小米8黑色64G`就是一个SKU。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_sku_01.png)
+![](../../../../_assets/78d0dd8c27ac738249ae7002.png)
 
 ## 商品的SKU设计
 
@@ -21,19 +21,19 @@
 
 商品的SKU信息是存储在`pms_sku_stock`表中的，使用sp1、sp2、sp3这三个属性来存储商品的销售属性，这样做很不灵活，也难以扩展。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_sku_02.png)
+![](../../../../_assets/fc5f4f9ed5cb06e0c7cf4fff.png)
 
 这种做法也带来了后续的问题，比如我们的购物车和订单都会需要存储销售属性，这样的话都会需要添加sp1、sp2、sp3的属性。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_sku_03.png)
+![](../../../../_assets/94bd1b3c6f546ce7c7ee869c.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_sku_04.png)
+![](../../../../_assets/030a252a192513dce9884ae1.png)
 
 ### 改进后的设计
 
 由于商品的销售属性是动态的，没法确定到底有多少个，此时我们可以改用JSON格式来存储，在`pms_sku_stock`表中添加了`sp_data`字段。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_sku_05.png)
+![](../../../../_assets/4ac3e538b5e97052f0d89fc9.png)
 
 `sp_data`存储的就是一个JSON数组，比如颜色为黑色，容量为32G的手机存储信息如下。
 
@@ -84,7 +84,7 @@ public class PmsProductServiceImpl implements PmsProductService {
 
 首先我们需要和前端约定下，新增的商品SKU信息不传ID，要修改的商品SKU信息传ID，删除的直接不传SKU信息。然后我们可以根据传入的SKU信息来确定需要新增、修改、删除的SKU信息，这样就可以做到在更新商品SKU信息时，不改变原来商品SKU的ID了，具体流程如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_sku_06.png)
+![](../../../../_assets/049ad7f47dc8957e872f0274.png)
 
 具体代码实现如下：
 

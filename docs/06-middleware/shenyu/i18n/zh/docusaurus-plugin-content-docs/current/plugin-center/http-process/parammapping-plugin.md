@@ -32,7 +32,7 @@ description:  ParamMapping插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -66,7 +66,7 @@ description:  ParamMapping插件
 
 ### 2.4.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/param-mapping/param-mapping.png)
+![](../../../../../../../../_assets/d9b47fd8c2cf529d871b998f.webp)
 * 参数解析:
   * `addParameterKeys`: 在请求体中增加一个 `key-value`
   * `replaceParameterKeys`: 替换请求体中的某一个 `key` ，`key` 是要被替换的值，`value` 是替换后的值
@@ -86,7 +86,7 @@ description:  ParamMapping插件
 
 #### 2.5.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/param-mapping/param-mapping.png)
+![](../../../../../../../../_assets/d9b47fd8c2cf529d871b998f.webp)
 
 上面的配置，插件开启前，请求内容为
 

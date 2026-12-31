@@ -46,7 +46,7 @@ The diagram shows the architecture where a user creates their own LB policy
 that implements backend metrics feedback.
 
 
-![gRPC backend metrics diagram](https://raw.githubusercontent.com/grpc/grpc.io/e27153c2c6dc2fcb3e6e5711a5cbec6f26ace805/static/img/backend_metrics.svg)
+![gRPC backend metrics diagram](../../../../../../_assets/6766d3fd139a2eb77257224e.svg)
 
 
 ### Implementation

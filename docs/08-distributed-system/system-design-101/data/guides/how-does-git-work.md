@@ -11,7 +11,7 @@ tags:
   - "version control"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0202-git-commands.png)
+![](../../../../_assets/af6a2f6e2df721dfdf543576.webp)
 
 To begin with, it's essential to identify where our code is stored. The common assumption is that there are only two locations - one on a remote server like Github and the other on our local machine. However, this isn't entirely accurate. Git maintains three local storages on our machine, which means that our code can be found in four places:
 

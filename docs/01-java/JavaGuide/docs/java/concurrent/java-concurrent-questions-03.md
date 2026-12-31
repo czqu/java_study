@@ -94,11 +94,11 @@ ThreadLocalMap(ThreadLocal<?> firstKey, Object firstValue) {
 
 `ThreadLocal` 数据结构如下图所示：
 
-![ThreadLocal 数据结构](https://oss.javaguide.cn/github/javaguide/java/concurrent/threadlocal-data-structure.png)
+![ThreadLocal 数据结构](../../../../../_assets/b8514189bed656f082ecc789.png)
 
 `ThreadLocalMap` 是 `ThreadLocal` 的静态内部类。
 
-![ThreadLocal内部类](https://oss.javaguide.cn/github/javaguide/java/concurrent/thread-local-inner-class.png)
+![ThreadLocal内部类](../../../../../_assets/96d23101228f82aaa9b25f16.png)
 
 ### ⭐️ ThreadLocal 内存泄露问题是怎么导致的？
 
@@ -195,7 +195,7 @@ Thread ──→ ThreadLocalMap ──→ Entry ─── key（WeakReference）
 1. **内存泄漏可能累积**：如果任务不断创建新的临时 `ThreadLocal`，或使用多个 `ThreadLocal` 却没有清理，失去强引用的 key 被回收后，对应 value 仍可能残留在复用线程的 `ThreadLocalMap` 中。对同一个仍可达的 `ThreadLocal` 反复调用 `set()` 通常会替换旧 value，但最新 value 仍会一直保留到被覆盖、移除、清理或线程终止。
 2. **数据污染（脏数据）**：假设同一个工作线程先处理用户 A 的请求，再处理用户 B 的请求。A 的请求把用户编号 `11` 写入 `ThreadLocal` 后没有清理。B 的请求在写入自己的编号前读取同一个 `ThreadLocal`，就会读到 A 的编号。
 
-![同一工作线程执行 A 后再执行 B，A 未清理时 B 读到 11，在 finally 中调用 remove() 后 B 读到默认初始值 null](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-concurrent-questions-03/threadlocal-pool-reuse.svg)
+![同一工作线程执行 A 后再执行 B，A 未清理时 B 读到 11，在 finally 中调用 remove() 后 B 读到默认初始值 null](../../../../../_assets/159a077a58ddf28b0b75fe37.svg)
 
 **美团技术团队的真实事故案例：**
 
@@ -246,7 +246,7 @@ Thread → ThreadLocalMap → Entry(ThreadLocal, value)
 
 例如，同一个 `ThreadLocal` 对象 `userId` 在线程 A 和线程 B 中分别关联了 11 和 27。
 
-![两个线程各自维护 ThreadLocalMap，用同一个 userId 键分别取到 11 和 27](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/thread-local/threadlocal-overview.svg)
+![两个线程各自维护 ThreadLocalMap，用同一个 userId 键分别取到 11 和 27](../../../../../_assets/e2f27fc26ef718de243b7a16.svg)
 
 如果线程 A 把任务交给线程 B，任务在 B 中调用 `userId.get()`，查的是 B 自己的 `ThreadLocalMap`。图中读到的是 27。A 中的 11 不会随着任务提交自动传过去。
 
@@ -308,11 +308,11 @@ TTL 的核心逻辑可以概括为三个阶段（CRR）：
 
 这张图是 TTL 官方提供的 CRR 整个过程的时序图：
 
-![TTL 官方提供的 CRR 整个过程的时序图](https://oss.javaguide.cn/github/javaguide/java/concurrent/ttl-crr-timing-diagram.png)
+![TTL 官方提供的 CRR 整个过程的时序图](../../../../../_assets/36b597df70128e4948a6890f.webp)
 
 不太好理解吧？可以看下我绘制的这张 CRR 时序图，更清晰直观一些：
 
-![TTL 捕获父线程的 A，任务执行前备份工作线程的 B，任务读到 A，结束后恢复 B](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-concurrent-questions-03/ttl-context-transfer.svg)
+![TTL 捕获父线程的 A，任务执行前备份工作线程的 B，任务读到 A，结束后恢复 B](../../../../../_assets/69240169e472ffc7cb767c1b.svg)
 
 也就是说，TTL 的本质是在任务提交时 Capture 上下文，在任务执行前 Replay 上下文，在任务结束后 Restore 线程状态，从而安全地支持线程池中的 `ThreadLocal` 传递。
 
@@ -459,7 +459,7 @@ java -javaagent:path/to/transmittable-thread-local-2.x.y.jar \
 
 **方式一：通过 `ThreadPoolExecutor` 构造函数直接创建（推荐）**
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/threadpoolexecutor-construtors.png)
+![](../../../../../_assets/ef63e0ad1d4afbba10809052.webp)
 
 图中的“默认线程工厂”和“默认拒绝策略”，指的是当前构造函数没有显式传入对应参数时，`ThreadPoolExecutor` 会使用默认实现，并不是方法和说明错位。
 
@@ -469,7 +469,7 @@ java -javaagent:path/to/transmittable-thread-local-2.x.y.jar \
 
 `Executors` 工具类提供的创建线程池的方法如下图所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/executors-new-thread-pool-methods.png)
+![](../../../../../_assets/7e23140755693650422e3dae.webp)
 
 可以看出，通过 `Executors` 工具类可以创建多种类型的线程池，包括：
 
@@ -569,7 +569,7 @@ public ScheduledThreadPoolExecutor(int corePoolSize) {
 
 下面用一个线程池示例说明各参数如何配合（参考《Java 性能调优实战》）。
 
-![线程池正常运行时，工作线程数达到核心值 2 后优先入队。队列已满时可以继续增至 4 个工作线程，队满且达到上限后触发拒绝策略](https://oss.javaguide.cn/github/javaguide/java/concurrent/pool-size-and-queue.svg)
+![线程池正常运行时，工作线程数达到核心值 2 后优先入队。队列已满时可以继续增至 4 个工作线程，队满且达到上限后触发拒绝策略](../../../../../_assets/853387b078581c391bd08c40.svg)
 
 ### 线程池的核心线程会被回收吗？
 
@@ -774,7 +774,7 @@ public class ThreadPoolTest {
 
 为了充分利用 CPU，我们还可以调整线程池的 `maximumPoolSize`（最大线程数）参数，这样可以提高任务处理速度，避免累计在 `BlockingQueue` 的任务过多导致内存用完。
 
-![调整阻塞队列大小和最大线程数](https://oss.javaguide.cn/github/javaguide/java/concurrent/threadpool-reject-2-threadpool-reject-01.png)
+![调整阻塞队列大小和最大线程数](../../../../../_assets/f90004aaf8bce24a9cb204ef.png)
 
 如果服务器资源已达到可利用的极限，这就意味我们要在设计策略上改变线程池的调度了，我们都知道，导致主线程卡死的本质就是因为我们不希望任何一个任务被丢弃。换个思路，有没有办法既能保证任务不被丢弃且在服务器有余力时及时处理呢？
 
@@ -789,7 +789,7 @@ public class ThreadPoolTest {
 1. 实现 `RejectedExecutionHandler` 接口自定义拒绝策略，自定义拒绝策略负责将线程池暂时无法处理（此时阻塞队列已满）的任务入库（保存到 MySQL 中）。注意：线程池暂时无法处理的任务会先被放在阻塞队列中，阻塞队列满了才会触发拒绝策略。
 2. 继承 `BlockingQueue` 实现一个混合式阻塞队列，该队列包含 JDK 自带的 `ArrayBlockingQueue`。另外，该混合式阻塞队列需要修改取任务处理的逻辑，也就是重写 `take()` 方法，取任务时优先从数据库中读取最早的任务，数据库中无任务时再从 `ArrayBlockingQueue` 中去取任务。
 
-![将一部分任务保存到MySQL中](https://oss.javaguide.cn/github/javaguide/java/concurrent/threadpool-reject-2-threadpool-reject-02.png)
+![将一部分任务保存到MySQL中](../../../../../_assets/5ec14c3e238a2642e981b5ad.webp)
 
 整个实现逻辑还是比较简单的，核心在于自定义拒绝策略和阻塞队列。如此一来，一旦我们的线程池中线程达到满载时，我们就可以通过拒绝策略将最新任务持久化到 MySQL 数据库中，等到线程池有了有余力处理所有任务时，让其优先处理数据库中的任务以避免“饥饿”问题。
 
@@ -843,7 +843,7 @@ new RejectedExecutionHandler() {
 
 ### ⭐️ 线程池处理任务的流程了解吗？
 
-![图解线程池实现原理](https://oss.javaguide.cn/github/javaguide/java/concurrent/thread-pool-principle.png)
+![图解线程池实现原理](../../../../../_assets/75c8f68d303e9b5c3806f6a4.png)
 
 1. 如果当前运行的线程数小于核心线程数，那么就会新建一个线程来执行任务。
 2. 如果当前运行的线程数等于或大于核心线程数，但是小于最大线程数，那么就把该任务放入到任务队列里等待执行。
@@ -864,7 +864,7 @@ new RejectedExecutionHandler() {
 - 通过 **`execute()`** 提交时，异常从 `run()` 抛出。工作线程因异常退出前，JVM 会调用该线程的 `UncaughtExceptionHandler`。线程池会根据运行状态和工作线程数决定是否补充线程。
 - 通过 **`submit()`** 提交时，`FutureTask` 会捕获并保存异常。即使调用方没有调用 `get()`，工作线程也能继续执行其他任务。调用 `Future.get()` 时会抛出 `ExecutionException`，通过它的 `getCause()` 可以拿到原始异常。
 
-![普通任务抛出未捕获异常，execute 的工作线程退出，submit 让调用方通过 Future.get 获知异常](https://oss.javaguide.cn/github/javaguide/java/concurrent/thread-pool-task-exceptions.webp)
+![普通任务抛出未捕获异常，execute 的工作线程退出，submit 让调用方通过 Future.get 获知异常](../../../../../_assets/1e3d8fbee8e60456dee157ef.webp)
 
 如果调用方丢弃了 `submit()` 返回的 `Future`，任务内部也没有记录异常，业务日志里就可能看不到这次失败。
 
@@ -973,7 +973,7 @@ CPU 密集型简单理解就是利用 CPU 计算能力的任务比如你在内�
 
 **如何支持参数动态配置？** 且看 `ThreadPoolExecutor` 提供的下面这些方法。
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/threadpoolexecutor-methods.png)
+![](../../../../../_assets/5ff332dcb1d3cbf4c4cab890.png)
 
 格外需要注意的是 `corePoolSize`。运行期间调小该参数后，超过新核心线程数的现有线程会在下一次空闲时终止；调大时，如果队列中已有任务，线程池会按需启动新线程处理。
 
@@ -981,7 +981,7 @@ CPU 密集型简单理解就是利用 CPU 计算能力的任务比如你在内�
 
 最终实现的可动态修改线程池参数效果如下。👏👏👏
 
-![动态配置线程池参数最终效果](https://oss.javaguide.cn/github/javaguide/java/concurrent/meituan-dynamically-configuring-thread-pool-parameters.png)
+![动态配置线程池参数最终效果](../../../../../_assets/b334d1e966900a747129faae.webp)
 
 可以做个缩容实验。先让队列里积压 6 个任务，再把容量从 8 调到 4，观察已入队的任务能否执行完，以及队列什么时候能接受新任务。
 
@@ -998,7 +998,7 @@ CPU 密集型简单理解就是利用 CPU 计算能力的任务比如你在内�
 
 假如我们需要实现一个优先级任务线程池的话，那可以考虑使用 `PriorityBlockingQueue`（优先级阻塞队列）作为任务队列（`ThreadPoolExecutor` 的构造函数有一个 `workQueue` 参数可以传入任务队列）。
 
-![ThreadPoolExecutor构造函数](https://oss.javaguide.cn/github/javaguide/java/concurrent/common-parameters-of-threadpool-workqueue.jpg)
+![ThreadPoolExecutor构造函数](../../../../../_assets/535bca128c7ef417d235b86b.webp)
 
 `PriorityBlockingQueue` 是一个支持优先级的无界阻塞队列，可以看作是线程安全的 `PriorityQueue`，两者底层都是使用小顶堆形式的二叉堆，即值最小的元素优先出队。不过，`PriorityQueue` 不支持阻塞操作。
 
@@ -1073,7 +1073,7 @@ Future<?> submit(Runnable task);
 
 `FutureTask` 不光实现了 `Future` 接口，还实现了 `Runnable` 接口，因此可以作为任务直接被线程执行。
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/completablefuture-class-diagram.jpg)
+![](../../../../../_assets/72cc78a92caf8a2eded3eee9.jpg)
 
 `FutureTask` 有两个构造函数，可传入 `Callable` 或者 `Runnable` 对象。实际上，传入 `Runnable` 对象也会在方法内部转换为 `Callable` 对象。
 
@@ -1110,13 +1110,13 @@ public class CompletableFuture<T> implements Future<T>, CompletionStage<T> {
 
 可以看到，`CompletableFuture` 同时实现了 `Future` 和 `CompletionStage` 接口。
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/completablefuture-class-diagram.jpg)
+![](../../../../../_assets/72cc78a92caf8a2eded3eee9.jpg)
 
 `CompletionStage` 接口描述了一个异步计算的阶段。很多计算可以分成多个阶段或步骤，此时可以通过它将所有步骤组合起来，形成异步计算的流水线。
 
 `CompletionStage` 接口中的方法比较多，`CompletableFuture` 的函数式能力就是这个接口赋予的。从这个接口的方法参数你就可以发现其大量使用了 Java8 引入的函数式编程。
 
-![](https://oss.javaguide.cn/javaguide/image-20210902093026059.png)
+![](../../../../../_assets/754e8418c91128eb33e62204.png)
 
 ### ⭐️ 一个任务需要依赖另外两个任务执行完之后再执行，怎么设计？
 
@@ -1148,7 +1148,7 @@ futureT3.join();
 
 两次 `runAsync()` 分别提交 T1 和 T2。它们能否并行取决于执行器。图中假设 T1 先结束。如果 T1 失败，`allOf()` 返回的阶段仍要等 T2 结束才会异常完成。此时 T3 会被跳过，`futureT3.join()` 会抛出 `CompletionException`。
 
-![T1 先结束时 allOf 仍要等待 T2，只有两者都成功才会通过 thenRunAsync 调度 T3](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-concurrent-questions-03/completablefuture-allof-join.svg)
+![T1 先结束时 allOf 仍要等待 T2，只有两者都成功才会通过 thenRunAsync 调度 T3](../../../../../_assets/27cef3176641a5394925ddf6.svg)
 
 ### ⭐️ 使用 CompletableFuture，有一个任务失败，如何处理异常？
 
@@ -1204,7 +1204,7 @@ AQS 核心思想是，如果被请求的共享资源空闲，则将当前请求�
 
 **CLH 锁** 对自旋锁进行了改进，是基于单链表的自旋锁。在多线程场景下，会将请求获取锁的线程组织成一个单向队列，每个等待的线程会通过自旋访问前一个线程节点的状态，前一个节点释放锁之后，当前节点才可以获取锁。**CLH 锁** 的队列结构如下图所示。
 
-![CLH 锁中，C 入队后成为队尾，C 自旋读取 B 的状态。A 释放锁时，直接观察到这个变化的是 B](https://oss.javaguide.cn/github/javaguide/java/concurrent/clh-predecessor-spin.svg)
+![CLH 锁中，C 入队后成为队尾，C 自旋读取 B 的状态。A 释放锁时，直接观察到这个变化的是 B](../../../../../_assets/b442b59eae6d7df23ba181c3.svg)
 
 AQS 中使用的 **等待队列** 是 CLH 锁队列的变体（接下来简称为 CLH 变体队列）。
 
@@ -1217,11 +1217,11 @@ AQS 将每条请求共享资源的线程封装成一个 CLH 变体队列的一�
 
 AQS 中的 CLH 变体队列结构如下图所示：
 
-![JDK 8 的 AQS 同步队列用 prev 指向前驱，用 next 指向后继。示例中 B 和 C 均已挂起，前驱节点的 SIGNAL 表示释放时需要唤醒后继](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/aqs/aqs-node-links.svg)
+![JDK 8 的 AQS 同步队列用 prev 指向前驱，用 next 指向后继。示例中 B 和 C 均已挂起，前驱节点的 SIGNAL 表示释放时需要唤醒后继](../../../../../_assets/61da0966bbde946fc4e660d7.svg)
 
 AQS(`AbstractQueuedSynchronizer`)的核心原理图：
 
-![以 JDK 8 的 ReentrantLock 为例，A 释放锁后唤醒 B。B 重新尝试获取，成功后才更新头节点，C 继续等待](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-retry-after-wakeup.svg)
+![以 JDK 8 的 ReentrantLock 为例，A 释放锁后唤醒 B。B 重新尝试获取，成功后才更新头节点，C 继续等待](../../../../../_assets/a9488328b479ed61791728ee.svg)
 
 AQS 使用 **int 成员变量 `state` 表示同步状态**，通过内置的 **线程等待队列** 来完成获取资源线程的排队工作。
 

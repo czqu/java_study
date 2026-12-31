@@ -80,7 +80,7 @@ If the connection is not connected to the tunnel server at startup, you can also
 
 For the above example, go to [http://47.75.156.201/arthas/?port=80](http://47.75.156.201/arthas/?port=80) in the browser and input the `agentId` to connect to arthas on remote machine.
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-tunnel-server.png)
+![](../../../../../../_assets/67e3129a49a51b3f7c1aea42.webp)
 
 ## Best practices
 
@@ -135,13 +135,13 @@ Then visit tunnel-server, you can see a list of all connected applications:
 
 [http://localhost:8080/apps.html](http://localhost:8080/apps.html)
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/tunnel-server-apps.png)
+![](../../../../../../_assets/85d7cf7ceee14cf439c18534.webp)
 
 Then open the details, you can see a list of all connected agents:
 
 [http://localhost:8080/agents.html?app=test](http://localhost:8080/agents.html?app=test)
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/tunnel-server-agents.png)
+![](../../../../../../_assets/e061da8cc9b0b6bc9ba0f6ef.webp)
 
 ## Security and Privilege Management
 

@@ -21,9 +21,9 @@ title: Apache APISIX
 #
 -->
 
-<img src="https://svn.apache.org/repos/asf/comdev/project-logos/originals/apisix.svg" alt="APISIX logo" height="150px" align="right" />
+<img src="../../../../../_assets/9721fbfce22f231a454b5e7e.svg" alt="APISIX logo" height="150px" align="right" />
 
-[![Build Status](https://github.com/apache/apisix/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/apache/apisix/actions/workflows/build.yml)
+[![Build Status](../../../../../_assets/ad5834178f7599af9fdda116.svg)](https://github.com/apache/apisix/actions/workflows/build.yml)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/apache/apisix/blob/master/LICENSE)
 
 **Apache APISIX** 是一个动态、实时、高性能的 API 网关，
@@ -34,7 +34,7 @@ title: Apache APISIX
 
 Apache APISIX 的技术架构如下图所示：
 
-![Apache APISIX 的技术架构](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/apisix.png)
+![Apache APISIX 的技术架构](../../../../../_assets/63054581196847eba0b0029e.webp)
 
 ## 社区
 
@@ -54,9 +54,9 @@ Apache APISIX 的技术架构如下图所示：
     - [Apache APISIX® Go Plugin Runner](https://github.com/apache/apisix-go-plugin-runner/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
     - [Apache APISIX® Python Plugin Runner](https://github.com/apache/apisix-python-plugin-runner/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
 - **微信公众号**
-  <br/>![wechat official account](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/OA.jpg)
+  <br/>![wechat official account](../../../../../_assets/52c1451ef317b75c7e479338.webp)
 - **微信视频号**
-  <br/>![wechat video account](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/MA.jpeg)
+  <br/>![wechat video account](../../../../../_assets/7fba7be5e34da161f7f48fc0.webp)
 
 ## 特性
 
@@ -154,7 +154,7 @@ A/B 测试、金丝雀发布（灰度发布）、蓝绿部署、限流限速、�
 
 - **多语言支持**
 - Apache APISIX 是一个通过 `RPC` 和 `Wasm` 支持不同语言来进行插件开发的网关。
-  ![Multi Language Support into Apache APISIX](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/external-plugin.png)
+  ![Multi Language Support into Apache APISIX](../../../../../_assets/e44b7f74d4c3fd4f217e30f9.webp)
     - RPC 是当前采用的开发方式。开发者可以使用他们需要的语言来进行 RPC 服务的开发，该 RPC 通过本地通讯来跟 APISIX 进行数据交换。到目前为止，APISIX 已支持[Java](https://github.com/apache/apisix-java-plugin-runner), [Golang](https://github.com/apache/apisix-go-plugin-runner), [Python](https://github.com/apache/apisix-python-plugin-runner) 和 Node.js。
     - Wasm 或 WebAssembly 是实验性的开发方式。APISIX 能加载运行使用[Proxy Wasm SDK](https://github.com/proxy-wasm/spec#sdks)编译的 Wasm 字节码。开发者仅需要使用该 SDK 编写代码，然后编译成 Wasm 字节码，即可运行在 APISIX 中的 Wasm 虚拟机中。
 
@@ -227,7 +227,7 @@ A/B 测试、金丝雀发布（灰度发布）、蓝绿部署、限流限速、�
 
 有很多公司和组织把 APISIX 用于学习、研究、生产环境和商业产品中，包括：
 
-<img src="https://user-images.githubusercontent.com/40708551/109484046-f7c4e280-7aa5-11eb-9d71-aab90830773a.png" width="725" height="1700" />
+<img src="../../../../../_assets/174732b5ffbc259c62bec4eb.webp" width="725" height="1700" />
 
 欢迎用户把自己加入到 [Powered By](../../../powered-by.md) 页面。
 

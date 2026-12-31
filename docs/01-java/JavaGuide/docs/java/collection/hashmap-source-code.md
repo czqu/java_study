@@ -63,13 +63,13 @@ static int hash(int h) {
 
 所谓 **“拉链法”** 就是：将链表和数组相结合。也就是说创建一个链表数组，数组中每一格就是一个链表。若遇到哈希冲突，则将冲突的值加到链表中即可。
 
-![jdk1.8 之前的内部结构-HashMap](https://oss.javaguide.cn/github/javaguide/java/collection/jdk1.7_hashmap.png)
+![jdk1.8 之前的内部结构-HashMap](../../../../../_assets/6877810a4c6f17290845071b.png)
 
 ### JDK1.8 之后
 
 同一个桶里的节点可以组成链表，也可以组成红黑树。下面的图展示了这两种结构，具体的转换时机见 [put 方法](#put-方法)。
 
-![jdk1.8之后的内部结构-HashMap](https://oss.javaguide.cn/github/javaguide/java/collection/jdk1.8_hashmap.png)
+![jdk1.8之后的内部结构-HashMap](../../../../../_assets/b50572424d4df933269a013c.png)
 
 **类的属性：**
 
@@ -262,7 +262,7 @@ final void putMapEntries(Map<? extends K, ? extends V> m, boolean evict) {
 
 JDK 8 的 `put(key, value)` 会调用 `putVal`。如果数组还没有初始化，就先调用 `resize()` 分配数组，再用 `(n - 1) & hash` 定位桶。读图时，先看这次操作有没有新增键。
 
-![HashMap.put 更新已有键后返回旧值，新增键时先插入，再更新计数并检查扩容条件](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/hashmap-source-code/hashmap-put-flow.svg)
+![HashMap.put 更新已有键后返回旧值，新增键时先插入，再更新计数并检查扩容条件](../../../../../_assets/c6b8edd9f852103f05ab92ae.svg)
 
 - **已有键**。先检查桶的首节点。如果首节点不匹配，再通过 `putTreeVal` 查找树节点或遍历链表。找到相同的键后，`put` 更新值并返回旧值，`size` 和 `modCount` 都不变。
 - **新增键**。空桶直接放入新节点，树桶由 `putTreeVal` 插入新节点，链表则在末尾追加。图中把查找和插入分开画，实际操作时只需遍历一次链表。
@@ -414,7 +414,7 @@ final Node<K,V> getNode(int hash, Object key) {
 
 进行扩容时会遍历 hash 表中的元素，并利用节点已有的 hash 值和旧容量判断节点在新数组中的位置，是非常耗时的。在编写程序中，要尽量避免 resize。resize 方法实际上将 table 初始化和 table 扩容进行了整合，底层的行为都是给 table 赋值一个新的数组。
 
-![HashMap 从 8 个桶扩到 16 个桶，旧桶 4 中的两个节点按 hash 从右数第 4 位分到桶 4 和桶 12](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/hashmap-source-code/hashmap-resize-split.svg)
+![HashMap 从 8 个桶扩到 16 个桶，旧桶 4 中的两个节点按 hash 从右数第 4 位分到桶 4 和桶 12](../../../../../_assets/224e4a6e16a22bbdfda2dae2.svg)
 
 ```java
 final Node<K,V>[] resize() {

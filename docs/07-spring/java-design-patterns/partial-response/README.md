@@ -35,7 +35,7 @@ In plain words
 
 Sequence diagram
 
-![Partial Response sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/partial-response/etc/partial-response-sequence-diagram.png)
+![Partial Response sequence diagram](../../../_assets/b422f5473dc62e3510d80e52.webp)
 
 ## Programmatic Example of Partial Response Pattern in Java
 

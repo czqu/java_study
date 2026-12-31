@@ -124,7 +124,7 @@ Ring of armor
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/iterator/etc/iterator_1.png "Iterator")
+![alt text](../../../../../_assets/efb0e9812f128ff282c443d1.webp "Iterator")
 
 ## 적용 가능성
 

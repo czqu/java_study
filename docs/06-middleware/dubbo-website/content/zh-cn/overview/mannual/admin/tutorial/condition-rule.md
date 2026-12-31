@@ -38,18 +38,18 @@ conditions:
 以下是使用Dubbo Admin前端的操作过程：
 1. 在流量管控这个一级菜单中选择“条件路由”，点击“新增条件路由规则”
 2. 填充规则的metadata，即基本信息
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-metadata" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/condition-rule/condition-rule-metadata.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-metadata" src="../../../../../../../../_assets/2427c8e33103f4297ca3db5b.webp"/>
 3. 在路由列表中/新增一条路由，并按照上述规则体进行表单操作：
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-form" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/condition-rule/condition-rule-form.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-form" src="../../../../../../../../_assets/af12851b8c1e9992b7fa5318.webp"/>
 4. 点击Yaml视图，可以看到表单视图中的操作修改同步到了yaml视图
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-yaml" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/condition-rule/condition-rule-yaml.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-yaml" src="../../../../../../../../_assets/a8954d85bc724db4166e3a53.webp"/>
 5. 确认新增后，可以验证这个规则是否下发成功
 
 
 ## 删除条件路由规则
 在规则列表中，找到条件路由规则，在操作列点击删除即可：
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-form" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/condition-rule/delete.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="condition-rule-form" src="../../../../../../../../_assets/a29d454cd4632bce1d133da6.webp"/>
 
 ## 历史版本与回滚
 Dubbo Admin 支持记录条件路由规则的变更历史（默认每个规则保留最近 20 个版本，可通过 `ruleVersioning.maxVersionsPerRule` 配置）。在规则详情或列表的历史记录抽屉中，可以查看各版本的 YAML 差异（Diff），并在填写回滚原因后回滚到指定历史版本（回滚会生成一条新的版本记录，不会覆盖已有历史）。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/rule-version/rule-history.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="../../../../../../../../_assets/62b846d46728ebb7ecc5098d.webp"/>

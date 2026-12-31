@@ -253,7 +253,7 @@ everybody else:
 
 剩下的九个字符叫做文件模式，代表着文件所有者、文件组所有者和其他人的读、写和执行权限。
 
-![](https://raw.githubusercontent.com/billie66/TLCL/f4d81b3ce24b14b80ca5c689a8be58338d728bda/book/images/101.png) \\
+![](../../../_assets/b4e5f5d7358db5500f03f0c3.png) \\
 图 1: 权限属性
 {: .figure}
 
@@ -669,7 +669,7 @@ Here is an example from KDE 3.5:
 权限对话框。在 Nautilus (GNOME)和 Konqueror
 (KDE)中，右击一个文件或目录图标将会弹出一个属性对话框。下面这个例子来自 KDE 3.5：
 
-![](https://raw.githubusercontent.com/billie66/TLCL/f4d81b3ce24b14b80ca5c689a8be58338d728bda/book/images/102.png) \\
+![](../../../_assets/9604e8af0e84ddaf16790756.webp) \\
 图 2: KDE 3.5 文件属性对话框
 {: .figure}
 
@@ -1192,7 +1192,7 @@ called music and adds users bill and karen to it:
 我们需要做的第一件事，是创建一个以 bill 和 karen 为成员的用户组。使用图形化的用户管理工具，
 bill 创建了一个叫做 music 的用户组，并且把用户 bill 和 karen 添加到用户组 music 中：
 
-![](https://raw.githubusercontent.com/billie66/TLCL/f4d81b3ce24b14b80ca5c689a8be58338d728bda/book/images/103.png) \\
+![](../../../_assets/e7cf7080b305ea7f82b01ca9.webp) \\
 图 3: 用 GNOME 创建一个新的用户组
 {: .figure}
 

@@ -335,9 +335,9 @@ public @interface EnableTransactionManagement
 解析`@EnableTransactionManagement`注解就是在`processImports(configClass, sourceClass, getImports(sourceClass), filter, true)`这一行中执行的。
 
 ### 此时的beanDefinitionMap：
-![beanDefinitionMap](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/beanDefinitionMap.png)
+![beanDefinitionMap](../../../../../_assets/d98c84f06f3756295d0acf68.webp)
 ### 此时的singletonObjects:
-![singletonObjects](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/singletonObjects.png)
+![singletonObjects](../../../../../_assets/f382ead1618195a9ef7ca192.webp)
 
 ## 执行BeanPostProcessors处理器
 
@@ -460,7 +460,7 @@ public static void registerBeanPostProcessors(
 ```
 
 此时的singletonObjects：
-![AbstractApplicationContext#registerBeanPostProcessors：此时的singletonObjects2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/%E6%AD%A4%E6%97%B6%E7%9A%84singletonObjects2.png)
+![AbstractApplicationContext#registerBeanPostProcessors：此时的singletonObjects2](../../../../../_assets/f09c6858b819177a72342502.webp)
 
 ## 初始化剩下的单实例（非懒加载的）
 
@@ -741,4 +741,4 @@ txAttr：RuleBasedTransactionAttribute类型， PROPAGATION_REQUIRED,ISOLATION_D
 
 ### 注解形式 事务的初始化流程图
 
-![注解形式 事务的初始化流程图：注解形式事务的初始化流程图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/%E6%B3%A8%E8%A7%A3%E5%BD%A2%E5%BC%8F%E4%BA%8B%E5%8A%A1%E7%9A%84%E5%88%9D%E5%A7%8B%E5%8C%96%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+![注解形式 事务的初始化流程图：注解形式事务的初始化流程图](../../../../../_assets/e21972c740e8f5861282188b.webp)

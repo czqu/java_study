@@ -39,7 +39,7 @@ Martin Fowler says
 
 Mind map
 
-![Table Inheritance Pattern Mind Map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/table-inheritance/etc/table-inheritance-mind-map.png)
+![Table Inheritance Pattern Mind Map](../../../_assets/a5b19aa2a9aee9ef224520d4.webp)
 
 ## Programmatic Example of Table Inheritance Pattern in Java
 

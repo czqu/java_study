@@ -8,7 +8,7 @@ aliases: ['/docs-cn/dev/best-practices/haproxy-best-practices/','/docs-cn/dev/re
 
 本文介绍 [HAProxy](https://github.com/haproxy/haproxy) 在 TiDB 中的最佳配置和使用方法。HAProxy 提供 TCP 协议下的负载均衡能力，TiDB 客户端通过连接 HAProxy 提供的浮动 IP 即可对数据进行操作，实现 TiDB Server 层的负载均衡。
 
-![HAProxy 在 TiDB 中的最佳实践](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/haproxy.jpg)
+![HAProxy 在 TiDB 中的最佳实践](../../../_assets/ef0418e34b7e63f332d4f43f.webp)
 
 > **注意：**
 >

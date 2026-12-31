@@ -14,7 +14,7 @@ description: redirect插件
 - 如果用户不需要，可以把插件禁用。
 
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/redirect/redirect-plugin-enable-zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/34513622b12fec778196ee58.webp" width="70%" height="60%" />
 
 
 ## 插件使用
@@ -42,7 +42,7 @@ description: redirect插件
 * 我们在 `Rule` 配置自定义路径时，应该为一个可达的服务路径。
 * 当匹配到请求后，根据自定义的路径，`Apache ShenYu`网关会进行 `308` 服务跳转。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/redirect/redirect-plugin-rule-zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/d5e5217ca877258d49323639.webp" width="70%" height="60%" />
 
 
 #### 网关自身接口转发
@@ -50,4 +50,4 @@ description: redirect插件
 * 当满足匹配规则时，服务内部会使用 `DispatcherHandler` 内部接口转发。
 * 要实现网关自身接口转发，我们需要在配置路径使用 `/` 作为前缀开始，具体配置如下图。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/redirect/redirect-plugin-forward-rule-zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/eb63197a90788faa6ed35fd9.webp" width="70%" height="60%" />

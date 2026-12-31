@@ -12,13 +12,13 @@ description: CryptorRequest 插件
 
 1. 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `cryptorRequest` 设置为开启。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/cryptor/enable-cryptor-request-plugin.png" width="80%" height="80%" />
+<img src="../../../../../../../../_assets/5e2c233e6dd4b26f9d845b4e.webp" width="80%" height="80%" />
 
 2. 打开 `selector` 配置需要匹配的流量。
 
 3. 打开 `selector` 对应的 `Rules` 配置。
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/cryptor/cryptor-request-rules-config.png" width="80%" height="80%" />
+  <img src="../../../../../../../../_assets/7464e0a976e935d8e084fa43.webp" width="80%" height="80%" />
 
 * strategyName: 解密算法名称。当前基于 shenyu 的 SPI 机制，可自定义加解密算法，
   需要实现 `org.apache.shenyu.plugin.cryptor.strategy.CryptorStrategy` 接口。

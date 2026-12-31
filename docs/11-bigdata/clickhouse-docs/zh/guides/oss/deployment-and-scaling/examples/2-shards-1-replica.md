@@ -26,7 +26,7 @@ import CloudTip from '/snippets/zh/_cloud_tip.mdx';
 
 <div className="ch-image-md">
   <Frame>
-    ![2 个分片和 1 个副本的架构图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/deployment-guides/replication-sharding-examples/sharding.webp)
+    ![2 个分片和 1 个副本的架构图](../../../../../../../_assets/53a5dc35ebe8618709dd174a.webp)
   </Frame>
 </div>
 

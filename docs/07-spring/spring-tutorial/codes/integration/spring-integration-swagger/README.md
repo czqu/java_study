@@ -17,4 +17,4 @@ $ mvn jetty:run -Dmaven.test.skip=true
 
 怎么样，还不错吧！
 
-![swagger-ui.png](https://raw.githubusercontent.com/dunwu/spring-tutorial/060d1972ff86cc74a6559f60fff8003dd8aee289/codes/integration/spring-integration-swagger/swagger-ui.png)
+![swagger-ui.png](../../../../../_assets/2bcedf02304dcad56603dc10.webp)

@@ -12,12 +12,12 @@ The following is the base model of Apollo.
 2. The configuration center notifies Apollo clients of configuration updates
 3. Apollo client pulls the latest configuration from the configuration center, updates the local configuration and notifies the application
 
-![basic-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/basic-architecture.png)
+![basic-architecture](../../../../../_assets/4aa4bc647f229fea01e07429.webp)
 
 ## 1.2 Architecture Module
 
 The following figure provides an overview of Apollo's architecture modules. For a detailed description, you can refer to [Apollo Configuration Center Architecture Anatomy](https://mp.weixin.qq.com/s/-hUaQPzfsl9Lm3IqQW3VDQ).
-![overall-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/overall-architecture.png)
+![overall-architecture](../../../../../_assets/66f987a66806c6878c942cef.webp)
 
 The above diagram briefly describes the general design of Apollo, which we can see from bottom to top.
 
@@ -163,7 +163,7 @@ Why do we use Eureka as a service registry instead of the traditional zk and etc
 
 ### 1.4.1 Main E-R Diagram	
 
-![apollo-erd](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-erd.png)
+![apollo-erd](../../../../../_assets/38653bb3ea43da6905bff4ee.webp)
 
 * **App**
   * App Information
@@ -184,7 +184,7 @@ Why do we use Eureka as a service registry instead of the traditional zk and etc
 
 ### 1.4.2 Permission Related E-R Diagram
 
-![apollo-erd-role-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-erd-role-permission.png)
+![apollo-erd-role-permission](../../../../../_assets/268de55c4c55c4338db6897a.webp)
 
 * **User**
   * Apollo portal users
@@ -214,7 +214,7 @@ An important feature in the configuration center is the real-time push to the cl
 
 An important feature in the configuration center is the real-time push to the client after the configuration is published. Let's take a brief look at how this piece is designed to be implemented.
 
-![release-message-notification-design](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/release-message-notification-design.png)
+![release-message-notification-design](../../../../../_assets/7456f22e35d9b92b0af52c80.webp)
 
 The above diagram briefly describes the general process of a configuration release.
 
@@ -240,7 +240,7 @@ The implementation is as follows.
 
 The schematic diagram is as follows.
 
-<img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/release-message-design.png" alt="release-message-design" width="400px">
+<img src="../../../../../_assets/c11a65bcdac02378abccb0d6.webp" alt="release-message-design" width="400px">
 
 ### 2.1.2 Config Service Notification Client Implementation
 
@@ -255,7 +255,7 @@ The implementation is as follows.
 
 # III. Client Design
 
-![client-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/client-architecture.png)
+![client-architecture](../../../../../_assets/939cac1c7ade6c1eea6d729f.webp)
 
 The above diagram briefly describes the principle of Apollo client implementation.
 
@@ -283,7 +283,7 @@ Spring has added `ConfigurableEnvironment` and `PropertySource` since version 3.
   * can be interpreted as a number of Key - Value configuration of properties
 
 The structure at runtime looks like this.
-![Overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/environment.png)
+![Overview](../../../../../_assets/6acaab235ee349dc6b43bb76.webp)
 
 Note that there is an order of priority between PropertySource, if there is a Key present in more than one property source, then the property source in front of it takes precedence.
 
@@ -295,7 +295,7 @@ So for the above example.
 
 With the above principles understood, the means of integrating Apollo with Spring/Spring Boot comes into play: during the application startup phase, Apollo fetches the configuration from the remote end, then assembles it into a PropertySource and inserts it into the first one, as shown in the following diagram.
 
-![Overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/environment-remote-source.png)
+![Overview](../../../../../_assets/b29f4e0af924f1c48301591a.webp)
 
 The related code can be found in [PropertySourcesProcessor](https://github.com/apolloconfig/apollo-java/blob/main/apollo-client/src/main/java/com/ctrip/framework/apollo/spring/config/PropertySourcesProcessor.java)
 

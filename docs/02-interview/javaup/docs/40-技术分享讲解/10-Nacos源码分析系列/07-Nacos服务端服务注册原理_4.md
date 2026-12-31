@@ -343,7 +343,7 @@ public ServiceInfo processServiceInfo(ServiceInfo serviceInfo) {
 3. 然后执行`InstancesChangeNotifier.onEvent(InstancesChangeEvent event)`
 
 ### InstancesChangeNotifier.onEvent(InstancesChangeEvent event)
-![InstancesChangeNotifier.onEvent](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/InstancesChangeNotifier.onEvent.png)
+![InstancesChangeNotifier.onEvent](../../../../../_assets/90c7c72d1a1d7914de079684.webp)
 
 可以看到for循环中的`listener`就是`NacosWatch`中的`eventListener`，然后就执行onEvent中的逻辑了。
 

@@ -86,7 +86,7 @@
 
 图 A-1 展示常用命令如何生成和传送镜像、改变容器状态。
 
-![build、pull、load 得到镜像，create 和 run 由镜像创建容器，start、stop、kill、pause、unpause 改变容器状态，rm 删除容器](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/appendix/_images/cmd_logic.svg)
+![build、pull、load 得到镜像，create 和 run 由镜像创建容器，start、stop、kill、pause、unpause 改变容器状态，rm 删除容器](../../../../_assets/28e0c1ec02e28143c928c25f.svg)
 
 图 A-1：Docker 命令与镜像、容器状态和 Registry 的关系
 

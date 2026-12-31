@@ -105,7 +105,7 @@ MAINTAINER macrozheng
 ### 使用maven打包应用
 
 在IDEA中双击package命令进行打包:  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_91.png)  
+![](../../../../_assets/589450b552dda07fb74608ae.webp)  
 打包成功后展示：
 ```shell
 [INFO] --- spring-boot-maven-plugin:2.1.3.RELEASE:repackage (repackage) @ mall-tiny-docker-file ---
@@ -119,8 +119,8 @@ MAINTAINER macrozheng
 [INFO] ------------------------------------------------------------------------
 ```
 将应用jar包及Dockerfile文件上传到linux服务器：
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_92.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_95.png)
+![](../../../../_assets/60bbcf821af3285336f9e203.webp)
+![](../../../../_assets/cae44fb741943f088539e0e9.png)
 ### 在Linux上构建docker镜像
 在Dockerfile所在目录执行以下命令：
 ```shell
@@ -151,7 +151,7 @@ Successfully built c3614dad21b7
 Successfully tagged mall-tiny/mall-tiny-docker-file:0.0.1-SNAPSHOT
 ```
 查看docker镜像：
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_93.png)
+![](../../../../_assets/b079921330afd988c43f929c.png)
 ### 运行mysql服务并设置
 
 #### 1.使用docker命令启动：
@@ -199,7 +199,7 @@ docker run -p 8080:8080 --name mall-tiny-docker-file \
 -d mall-tiny/mall-tiny-docker-file:0.0.1-SNAPSHOT
 ```
 访问接口文档地址http://192.168.3.101:8080/swagger-ui.html：
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_94.png)
+![](../../../../_assets/107702d42097822635670a80.webp)
 
 ## 项目源码地址
 

@@ -845,7 +845,7 @@ You can use the `localPort` part of the property name to correlate with connecti
 The `cacheMode` property (`CHANNEL` or `CONNECTION`) is also included.
 
 .JVisualVM Example
-image::https://raw.githubusercontent.com/spring-projects/spring-amqp/b12804906778f28031cdffab86075e00d8ffe218/src/reference/antora/modules/ROOT/assets/images/cacheStats.png[align="center"]
+image::../../../../../../../../../_assets/c611c4d07640bd6beaae3834.webp[align="center"]
 
 [[auto-recovery]]
 == RabbitMQ Automatic Connection/Topology recovery

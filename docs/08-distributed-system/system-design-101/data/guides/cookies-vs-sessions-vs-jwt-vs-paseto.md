@@ -11,7 +11,7 @@ tags:
   - "Security"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0155-cookies-vs-sessions-vs-jwt-vs-paseto.png)
+![](../../../../_assets/0c55581285961cafe4b92f98.webp)
 
 Authentication ensures that only authorized users gain access to an application’s resources. It answers the question of the user’s identity i.e. “Who are you?”
 

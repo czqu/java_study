@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Lockable Object Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/lockable-object/etc/lockable-object-sequence-diagram.png)
+![Lockable Object Sequence Diagram](../../../_assets/bd21bf442196a51f4146dc18.webp)
 
 ## Programmatic Example of Lockable Object Pattern in Java
 

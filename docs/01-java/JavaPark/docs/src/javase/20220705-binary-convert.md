@@ -31,13 +31,13 @@ $$(1011)_2=1*2^3+0*2^2+1*2^1+1*2^0 = (11)_{10}$$
 
 $$(15)_{10}=(1111)_2$$
 
-![整数部分](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220705-binary-convert/int.png)
+![整数部分](../../../../../_assets/ff75c49669f9034d11015108.png)
 
 小数部分则不同于整数部分，小数部分要使用**乘 2 取整法**，即用十进制的小数部分乘以 2，然后取结果的整数部分，然后再用剩下的小数重复刚才的步骤，直到最后剩余的小数为 0 时停止。最后将每次得到的整数部分按照先后顺序正序排列，从而得到对应的二进制表示。
 
 $$(0.25)_{10}=(0.01)_2$$
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220705-binary-convert/decimal.png)
+![](../../../../../_assets/304160db62fe1d397b543d6a.png)
 
 ## 八进制
 
@@ -47,7 +47,7 @@ $$(0.25)_{10}=(0.01)_2$$
 
 例如，二进制的 $111101011110$ 可以转换为八进制中的 $7536$。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220705-binary-convert/8.png)
+![](../../../../../_assets/71113368f7cbacc04b174f4b.png)
 
 ## 十六进制
 
@@ -57,7 +57,7 @@ $$(0.25)_{10}=(0.01)_2$$
 
 例如，二进制的 $1111100111010111$ 可以转换为十六进制中的 $F9D7$。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220705-binary-convert/16.png)
+![](../../../../../_assets/d2f7168c0c537238457a0426.png)
 
 ## 常用进制转换
 
@@ -82,7 +82,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220705-binary-convert/parse-200.png)
+![](../../../../../_assets/298fa9f3b8526d08188c3392.png)
 
 相反的，如果我们要将一个 `N` 进制的字符串 `str` 转换为十进制数，那么可以使用以下方法。
 
@@ -100,7 +100,7 @@ public class Main {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220705-binary-convert/n210.png)
+![](../../../../../_assets/03ce5c9f15037ef31a5d2837.png)
 
 ## 总结
 

@@ -40,18 +40,18 @@ tags:
 
 1. 在流量管控这个一级菜单中选择“标签路由”，点击“新增标签路由规则”
 2. 填充规则的metadata，即基本信息
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="meta" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/tag-rule/meta.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="meta" src="../../../../../../../../_assets/21754bcf5b92bc2a205e80fd.webp"/>
 3. 在路由列表中填充/新增一条路由，并按照上述规则体进行表单操作：
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="form" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/tag-rule/form.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="form" src="../../../../../../../../_assets/7dc45bd8269645acf4282fee.webp"/>
 4. 点击Yaml视图，可以看到表单视图中的操作修改同步到了yaml视图
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="yaml" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/tag-rule/yaml.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="yaml" src="../../../../../../../../_assets/322259113c5ffd200a3efe38.webp"/>
 5. 确认新增后，可以验证这个规则是否下发成功
 
 
 ## 删除标签路由规则
 返回规则列表，在列表中找到要删除的指定规则，点击规则，删除即可：
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="delte" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/tag-rule/delete.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="delte" src="../../../../../../../../_assets/7a7ee02223af8d792fe4108d.webp"/>
 
 ## 历史版本与回滚
 标签路由规则同样支持版本历史管理：可通过历史记录查看各版本变更 Diff，并填写回滚原因一键回滚到历史版本（回滚以追加新版本的方式生效）。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/rule-version/rule-history.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="rule-history" src="../../../../../../../../_assets/62b846d46728ebb7ecc5098d.webp"/>

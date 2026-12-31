@@ -19,7 +19,7 @@ Kubernetes 通过统一的 API、调度、伸缩、服务发现和安全控制�
 
 下图展示了 Kubernetes 在 AI 场景中的六大层级，帮助理解各组件的协作关系。
 
-![Kubernetes AI 技术栈总体架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/infrastructure/ai-stack-architecture.svg)
+![Kubernetes AI 技术栈总体架构](../../../../_assets/134674a0a4024fb322c39d08.svg)
 
 这一架构分为以下层级：
 

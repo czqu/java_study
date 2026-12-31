@@ -50,7 +50,7 @@ public class ReferenceCountingGC {
 
 通过 **GC Roots** 作为起始点进行搜索，JVM 将能够到达到的对象视为**存活**，不可达的对象视为**死亡**。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-root.png)
+![](../../../../../../_assets/60a51eeed72c56af27023a5a.webp)
 
 **可作为 GC Roots 的对象**包括下面几种：
 
@@ -349,7 +349,7 @@ Java 中的垃圾回收（GC）算法主要分为以下几类，每种算法针�
 
 #### 标记-清除算法（Mark-Sweep）
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-mark-sweep.jpg)
+![](../../../../../../_assets/3dbf31f10dd6ed13999f11af.webp)
 
 - **原理**：
   1. **标记**：从 GC Roots 出发，标记所有可达对象。
@@ -361,7 +361,7 @@ Java 中的垃圾回收（GC）算法主要分为以下几类，每种算法针�
 
 #### 标记-整理算法（Mark-Compact）
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-mark-compact.jpg)
+![](../../../../../../_assets/96dfba7b1a4d26bf597cf575.webp)
 
 - **原理**：
   1. **标记**：与标记-清除相同，标记可达对象。
@@ -372,7 +372,7 @@ Java 中的垃圾回收（GC）算法主要分为以下几类，每种算法针�
 
 #### 复制算法（Copying）
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-copying.jpg)
+![](../../../../../../_assets/358ddb6184e03b61248290d5.webp)
 
 - **原理**：
   - 将内存分为两块（`From` 和 `To` 空间），每次只使用一块。
@@ -396,7 +396,7 @@ Java 中的垃圾回收（GC）算法主要分为以下几类，每种算法针�
 - **老年代**：标记-清除或标记-整理（因对象存活率高）。
 - **永久代**：这部分就是早期 Hotspot JVM 的方法区实现方式了，储存 Java 类元数据、常量池、Intern 字符串缓存。在 JDK 8 之后就不存在永久代这块儿了。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-hotspot-heap-structure.png)
+![](../../../../../../_assets/1c0b68f87e6c24dfea49969d.webp)
 
 #### 分区算法（Region-Based）
 
@@ -427,7 +427,7 @@ Java 中的垃圾回收（GC）算法主要分为以下几类，每种算法针�
 
 ### 【中等】Java 中常见的垃圾收集器有哪些？⭐⭐⭐⭐⭐
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-overview.jpg)
+![](../../../../../../_assets/b081024ff3f08d494389f764.webp)
 
 以下是 Java 主要垃圾收集器的详细对比表格，涵盖算法、特点、适用场景和关键参数：
 
@@ -596,7 +596,7 @@ Java 中的垃圾回收（GC）算法主要分为以下几类，每种算法针�
 
 #### 堆内存分代结构
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-hotspot-heap-structure.png)
+![](../../../../../../_assets/1c0b68f87e6c24dfea49969d.webp)
 
 - **新生代（Young Generation）**：Eden + Survivor 0 + Survivor 1（默认比例 `8:1:1`，通过 `-XX:SurvivorRatio=8` 设置）。
 - **老年代（Old Generation）**：存放长期存活的对象和大对象。
@@ -702,7 +702,7 @@ CMS 收集器运行步骤如下：
 
 在整个过程中耗时最长的并发标记和并发清除过程中，收集器线程都可以与用户线程一起工作，不需要进行停顿。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-cms.jpg)
+![](../../../../../../_assets/4422ff6eac65e1aae9690a4f.webp)
 
 **CMS 的缺陷与应对措施**
 

@@ -19,7 +19,7 @@ For example,
 ### Usecase 1: Single producer with ordered consumer
 Topic has one producer which publishes large message payload in chunks along with regular non-chunked messages. Producer first published message M1 in three chunks M1-C1, M1-C2 and M1-C3. Broker stores all 3 chunked-messages in managed-ledger and dispatches to the ordered (exclusive/fail-over) consumer in the same order. Consumer buffers all  the chunked messages in memory until it receives all the chunks,  combines them to one real message and hand over original large M1 message to the application.
 
-![image](https://user-images.githubusercontent.com/2898254/57895169-230e0d00-77ff-11e9-808d-a04c3ef14679.png)
+![image](../../../_assets/4e55126a5458272f6921f31c.png)
 
                               [Fig 1: One producer with ordered  (Exclusive/Failover) consumer]
 
@@ -33,7 +33,7 @@ If we compare chunked messages  with transaction in pulsar then chunked message 
 The main difference between this approach and PIP-31(Txn) is assembling of messages happen at consumer side instead at broker without much worrying about memory-pressure at consumer.
 
 
-![image](https://user-images.githubusercontent.com/2898254/57895200-4cc73400-77ff-11e9-9edf-a4e1c202cddf.png)
+![image](../../../_assets/238a1f91a4b3e5a1734dac7c.webp)
 
                             [Fig 2: Multiple producer with ordered  (Exclusive/Failover) consumer]
 
@@ -54,7 +54,7 @@ This approach will not work very well in case of redelivery. In case of redelive
 
 
 
-![image](https://user-images.githubusercontent.com/2898254/57895228-741e0100-77ff-11e9-8feb-334ebec83f4a.png)
+![image](../../../_assets/079ee22e6ab925fa3bc494d8.webp)
 
                                    [Fig 3: Multiple producer with shared  consumer]
 
@@ -81,7 +81,7 @@ Eg:
 6. Once the original message is processed successfully by consumer, consumer will ack all the chunked messages along with marker messages.
 
 
-![image](https://user-images.githubusercontent.com/2898254/58521849-c4d41900-8172-11e9-963e-1868d845ef8a.png)
+![image](../../../_assets/0310abf7dc5f5657bd2aa471.webp)
 
 
 

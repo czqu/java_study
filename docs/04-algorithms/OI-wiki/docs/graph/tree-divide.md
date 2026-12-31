@@ -68,7 +68,7 @@
 
 但是这是不行的，考虑一个菊花图：
 
-![菊花图](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-divide1.svg)
+![菊花图](../../../../_assets/e4dc6c3ad09970cb4e0f22e7.svg)
 
 我们发现当一个点下有多个 $\mathit{size}$ 接近的儿子时，应用边分治的时间复杂度是无法接受的．
 
@@ -76,7 +76,7 @@
 
 显然，我们只需像线段树那样建树就可以了．就像这样
 
-![建树](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-divide2.svg)
+![建树](../../../../_assets/2c75621f58b7fb90e50468d0.svg)
 
 新建出来的点根据题目要求给予恰当的信息即可．例如：统计路径长度时，将原边边权赋为 $1$, 将新建的边边权赋为 $0$ 即可．
 

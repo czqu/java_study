@@ -52,7 +52,7 @@ Unix 有五种 I/O 模型：
 ssize_t recvfrom(int sockfd, void *buf, size_t len, int flags, struct sockaddr *src_addr, socklen_t *addrlen);
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-blocking.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/d9b6229d445898ef98d3cba1.webp" width="760px"/> </div><br>
 
 ### 非阻塞式 I/O
 
@@ -60,7 +60,7 @@ ssize_t recvfrom(int sockfd, void *buf, size_t len, int flags, struct sockaddr *
 
 数据没到之前的这些系统调用都是白做的，轮询越频繁，浪费的 CPU 时间越多。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-nonblocking.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/900b1a28feaa61dccf480106.webp" width="760px"/> </div><br>
 
 ### I/O 复用
 
@@ -70,7 +70,7 @@ ssize_t recvfrom(int sockfd, void *buf, size_t len, int flags, struct sockaddr *
 
 如果一个 Web 服务器用阻塞 I/O、又没有 I/O 复用，通常要为每一个 Socket 连接创建一个线程去处理。如果同时有几万个连接，那么就需要创建相同数量的线程。相比于多进程和多线程技术，I/O 复用不需要为每个连接创建进程或线程，也省去了大量线程之间切换的开销，系统开销更小。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-multiplex.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f761ea3b62ff3b59671d7aff.webp" width="760px"/> </div><br>
 
 ### 信号驱动 I/O
 
@@ -80,7 +80,7 @@ ssize_t recvfrom(int sockfd, void *buf, size_t len, int flags, struct sockaddr *
 
 相比于非阻塞式 I/O 的轮询方式，信号驱动 I/O 不需要反复调用，等待期间不浪费 CPU。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-signal.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/7abacc9b5cf4a9881d8661f6.webp" width="760px"/> </div><br>
 
 ### 异步 I/O
 
@@ -90,7 +90,7 @@ ssize_t recvfrom(int sockfd, void *buf, size_t len, int flags, struct sockaddr *
 
 异步 I/O 与信号驱动 I/O 的区别在于，异步 I/O 的信号是通知应用进程 I/O 完成，而信号驱动 I/O 的信号是通知应用进程可以开始 I/O。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-async.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/a66d0dfb74f90755200f1dad.webp" width="760px"/> </div><br>
 
 ### 五大 I/O 模型比较
 
@@ -103,7 +103,7 @@ ssize_t recvfrom(int sockfd, void *buf, size_t len, int flags, struct sockaddr *
 
 Java 中的 BIO 对应阻塞式 I/O；NIO 用 [Selector](Java%20IO.md#选择器) 实现 I/O 复用，Linux 上基于 epoll；AIO（NIO.2 的异步通道）对应异步 I/O 的编程方式，但 Linux 上的 JDK 中，异步套接字通道实际用 epoll 加线程池实现，异步文件通道则由线程池执行阻塞的读写。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/io-compare.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/0539822f08106f6c6a8adbf6.webp" width="760px"/> </div><br>
 
 ## 二、I/O 复用 🔥🔥
 
@@ -127,7 +127,7 @@ fd_set 是位图，第 n 位表示描述符 n 是否在集合中。FD_SETSIZE �
 
 select 返回时会修改传入的集合，只保留就绪的描述符，因此每次调用前都要重新设置集合。例如监听 3、5、7 时只有 5 可读，返回后 3 和 7 的位已经被清零：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/select-fdset.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/4d5c31a0a99f6300d1e91db3.webp" width="760px"/> </div><br>
 
 下面的代码监听 sock1 和 sock2 的可读事件：
 
@@ -192,7 +192,7 @@ select 和 poll 每次调用都要做这些事（Linux 6.12 的 fs/select.c，do
 
 实测结果与此一致（Linux 6.10，超时为 0，测的是复制和逐个检查的开销，见[附录 A1](#a1-每次调用的耗时)）：只有 1 个描述符就绪时，监听 1000 个描述符的 select 和 poll 每次调用都约 34 µs，poll 监听 1 万个约 1.6 ms、10 万个约 22 ms；epoll_wait 无论注册了多少个描述符，每次调用都约 0.21 µs。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/epoll-select-call.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/c06fab30df503ded6c060706.webp" width="720px"/> </div><br>
 
 #### 3. 可移植性
 
@@ -221,7 +221,7 @@ epoll_ctl 在 EPOLL_CTL_ADD 时把描述符插入红黑树，并在它的等待�
 
 需要注意的是，常见的“epoll 用 mmap 与用户空间共享就绪链表”的说法并不成立：epoll_wait 返回前，内核把每个就绪事件逐个写入调用方传入的 events 数组（ep_send_events 中的 epoll_put_uevent）。epoll 省下的是每次复制和检查全部描述符的开销，就绪事件本身仍要复制。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/epoll-rbtree-rdllist.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e256b417d7d8668d38fc6778.webp" width="720px"/> </div><br>
 
 回到前面的例子：10000 个连接只有 1 个可读时，epoll_wait 只返回这 1 个事件，每次调用约 0.21 µs，而 poll 约 1.6 ms。与 select 和 poll 相比，epoll 有三点不同：
 
@@ -322,7 +322,7 @@ Netty 的 NioEventLoop 基于 Java NIO 的 Selector，在 Linux 上由 JDK 的 e
 
 一个 EventLoop 线程要处理很多连接，所以默认在 EventLoop 上执行的 Handler 要避免阻塞操作，否则同一个 EventLoop 上其它连接的事件也要等待；WorkerGroup 的线程数默认只有 CPU 核数的 2 倍（Netty 4.1）。耗时的业务交给单独的线程池执行，或者添加 Handler 时用 addLast(EventExecutorGroup, ...) 指定执行它的线程组。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/socket-reactor.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/88e45e983fffff137e3a493a.webp" width="760px"/> </div><br>
 
 如果多个线程各自创建 epoll 实例，默认未使用 EPOLLEXCLUSIVE 地同时监听同一个监听套接字，一个新连接会唤醒所有等待的线程，这称为惊群（thundering herd）。多个线程直接阻塞在同一个监听套接字的 accept() 上时是独占等待，一个新连接通常只唤醒一个线程；共享同一个 epoll 实例时 epoll_wait 也是独占等待，但 LT 模式下返回事件后会再唤醒一个等待者，仍可能有多余的唤醒。
 

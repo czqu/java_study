@@ -16,7 +16,7 @@ SPIRE 的部署架构由 SPIRE 服务器和一个或多个 SPIRE 代理组成。
 
 下图展示了 SPIRE 的整体架构：
 
-![SPIRE 架构图](https://assets.jimmysong.io/images/book/kubernetes-handbook/auth/spire/spire-arch.svg)
+![SPIRE 架构图](../../../../_assets/d7341850e9166ceab19ab48a.svg)
 {width=860 height=1444}
 
 ## SPIRE 服务器
@@ -28,7 +28,7 @@ SPIRE 服务器负责管理和发布其信任域内的所有身份，核心职�
 - 自动验证代理身份（节点证明）
 - 为已验证代理请求的工作负载创建 SVID
 
-![SPIRE 服务器](https://assets.jimmysong.io/images/book/kubernetes-handbook/auth/spire/spire-server.svg)
+![SPIRE 服务器](../../../../_assets/e8c32ab1ee88e57dd339deb4.svg)
 {width=1298 height=674}
 
 ### 服务器插件体系
@@ -52,7 +52,7 @@ SPIRE 代理需在每个节点上运行，主要功能包括：
 - 证明调用 API 的工作负载身份
 - 为已识别的工作负载分发 SVID
 
-![SPIRE 代理](https://assets.jimmysong.io/images/book/kubernetes-handbook/auth/spire/spire-agent.svg)
+![SPIRE 代理](../../../../_assets/0e8bc111965a6b562c01cede.svg)
 {width=1233 height=933}
 
 ### 代理核心组件
@@ -103,7 +103,7 @@ SPIRE 的证明（attestation）分为两阶段：
 
 下图展示了 AWS 节点证明流程：
 
-![SPIRE 节点证明步骤](https://assets.jimmysong.io/images/book/kubernetes-handbook/auth/spire/spire-node-attestor.svg)
+![SPIRE 节点证明步骤](../../../../_assets/5d406e6c6a8943353c237456.svg)
 {width=1359 height=954}
 
 节点证明流程：
@@ -126,7 +126,7 @@ SPIRE 支持多种节点证明器，详见官方文档。
 - 操作系统调度信息（uid、gid、路径等）
 - 编排系统信息（Kubernetes 服务账户、命名空间等）
 
-![工作负载证明](https://assets.jimmysong.io/images/book/kubernetes-handbook/auth/spire/workload-attestation.svg)
+![工作负载证明](../../../../_assets/ba79e8fdf8a6c17dd8258ded.svg)
 {width=615 height=903}
 
 工作负载证明流程：

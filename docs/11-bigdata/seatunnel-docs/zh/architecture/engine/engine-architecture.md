@@ -80,7 +80,7 @@ flowchart TB
 
 ### 2.2 作业提交、类加载与任务下发流程
 
-![Zeta 作业提交、类加载与任务执行流程](https://raw.githubusercontent.com/apache/seatunnel/e7252a27ff5174d9060369b6855605ccfe477935/docs/images/zeta_job_submission_classloader_task_execution_flow.png)
+![Zeta 作业提交、类加载与任务执行流程](../../../../../_assets/893e1e2a1d3fa590a091fc93.webp)
 
 这张图更适合放在引擎架构章节，因为它把客户端装配、Coordinator 侧调度、Worker 执行与状态回报串成了一条完整链路：
 

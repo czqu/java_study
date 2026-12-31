@@ -40,22 +40,22 @@ create table oms_cart_item
 
 ### 整体流程示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_44.png)
+![](../../../../_assets/eb91549502773c2c1b82bec3.webp)
 
 ### 移动端流程展示
 
 - 会员选择商品规格  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_45.png)
+![](../../../../_assets/2d047385f8140c46cb30b1e9.webp)
 - 选择购物车中商品去结算  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_46.png)
+![](../../../../_assets/fc58c649f5509b9f58f2dfbb.webp)
 - 查看确认单  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_47.png)
+![](../../../../_assets/1e1c65a18cb58c102eadf26e.webp)
 - 支付订单  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_48.png)
+![](../../../../_assets/71548d5457b69cb0bc926fcd.webp)
 - 支付成功  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_49.png)
+![](../../../../_assets/6391b015585e0c6af84f84f4.png)
 - 查看订单  
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_50.png)
+![](../../../../_assets/e3d561e7069d63c5fc90e71e.webp)
 
 ### 实现逻辑
 
@@ -65,7 +65,7 @@ create table oms_cart_item
 
 ##### 购物车优惠计算流程
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_51.jpg)
+![](../../../../_assets/45f85b48bc018f14c674d54d.webp)
 
 ##### 相关注意点
 
@@ -78,7 +78,7 @@ create table oms_cart_item
 
 ##### 生成确认单流程
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_52.jpg)
+![](../../../../_assets/d31f68ab036076f0564a040d.webp)
 
 ##### 相关注意点
 
@@ -93,7 +93,7 @@ create table oms_cart_item
 
 ##### 下单流程
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_53.jpg)
+![](../../../../_assets/8ddf1debd714b94aab74ba98.webp)
 
 ##### 相关注意点
 
@@ -113,7 +113,7 @@ create table oms_cart_item
 
 ##### 订单取消流程
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_54.jpg)
+![](../../../../_assets/710c16610df4a09cc1f600d4.webp)
 
 ##### 相关注意点
 

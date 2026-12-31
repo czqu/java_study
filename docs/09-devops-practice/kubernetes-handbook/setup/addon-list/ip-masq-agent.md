@@ -4,7 +4,7 @@
 
 ip-masq-agent 配置 iptables 规则，以便将流量发送到集群节点之外的目标时处理 IP 伪装。默认情况下，RFC 1918 定一个的三个私有 IP 范围是非伪装网段，即 10.0.0.0/8、172.16.0.0/12 和 192.168.0.0/16。另外，链接本地地址（169.254.0.0/16）也被视为非伪装网段。
 
-![image-20181014212528267](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/image-20181014212528267%20%282%29.png)
+![image-20181014212528267](../../../../_assets/19645eb39bebec58c253378d.webp)
 
 ## 部署方法
 

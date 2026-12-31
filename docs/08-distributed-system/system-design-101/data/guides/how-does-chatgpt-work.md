@@ -10,7 +10,7 @@ tags:
   - ChatGPT
   - Machine Learning
 ---
-![](https://assets.bytebytego.com/diagrams/0135-chat-gpt.jpeg)
+![](../../../../_assets/aaf3c4664b315519f734bf8c.webp)
 
 Since OpenAI hasn't provided all the details, some parts of the diagram may be inaccurate.
 

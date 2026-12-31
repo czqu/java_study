@@ -53,7 +53,7 @@ head:
 
 以创建订单为例。服务端已经建单，但响应丢失了。这时可以用原请求编号 `R1` 查单。换成新编号 `R2` 重新提交，服务端可能会把它当作另一笔订单。
 
-![建单成功但响应丢失时，用原编号 R1 能查到原单，换成 R2 重提可能多建一单](https://oss.javaguide.cn/projects/shared/timeout-retry-application-id.webp)
+![建单成功但响应丢失时，用原编号 R1 能查到原单，换成 R2 重提可能多建一单](../../../../_assets/b1b7051f636d996923a573ad.webp)
 
 方案选择时可以遵循几个优先级：
 
@@ -67,7 +67,7 @@ head:
 
 在 Java 中，可以使用 `ReentrantLock` 类、`synchronized` 关键字这类 JDK 自带的悲观锁来保证同一时刻只有一个线程能够进行修改。不过，JDK 自带的锁属于本地锁，分布式环境下无法使用。
 
-![本地锁](https://oss.javaguide.cn/github/javaguide/distributed-system/distributed-lock/jvm-local-lock.png)
+![本地锁](../../../../_assets/31b27bf9e7b35df83e7aa5d3.png)
 
 除了利用 JDK 提供的悲观锁之外，数据库自身也自带排他锁（X 锁）。排他锁又称写锁/独占锁，事务在修改记录的时候获取排他锁，不允许多个事务同时获取。如果一条记录已经被加了排他锁，其他事务不能再对这条记录加不兼容的锁。
 
@@ -136,7 +136,7 @@ CREATE TABLE deduplication_table (
 
 分布式系统下，不同的服务/客户端通常运行在独立的 JVM 进程上。如果需要跨 JVM 串行化同一业务资源的操作，就可以考虑使用**分布式锁**。
 
-![分布式锁](https://oss.javaguide.cn/github/javaguide/distributed-system/distributed-lock/distributed-lock.png)
+![分布式锁](../../../../_assets/924e72162a619d2906871fb5.webp)
 
 基于 MySQL 虽然也能实现分布式锁（如利用 `SELECT ... FOR UPDATE` 或唯一索引），但性能和可靠性通常不如专门的协调服务，生产中较少采用。
 
@@ -198,7 +198,7 @@ try {
 1. **领取 token**。服务端生成不可预测的随机 token，把它和当前登录用户、操作类型绑定。例如，用 `submit:{userId}:{operation}:{token}` 作键，用字符串 `1` 作值，并设置较短的有效期。
 2. **提交表单**。客户端带上 token。服务端根据已认证的用户、当前操作和收到的 token 构造键，在 Redis 6.2 及以上版本执行 [`GETDEL`](https://redis.io/docs/latest/commands/getdel/)。取到值的请求才进入业务处理，返回空值说明令牌不存在、已过期或已被消费。
 
-![两个请求携带同一个 token，Redis 先执行请求 A 的 GETDEL，请求 B 随后取不到值](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-availability/images/idempotency/token-getdel.svg)
+![两个请求携带同一个 token，Redis 先执行请求 A 的 GETDEL，请求 B 随后取不到值](../../../../_assets/2bb8407356578b838b3d4ba9.svg)
 
 如果先 `GET` 再 `DEL`，两个请求可能都在删除前读到有效值。`GETDEL` 把取值和删除合成一个原子操作。对于较低版本的 Redis，或者需要先比较保存的值再决定是否删除的场景，可以用 Lua 脚本原子完成校验和删除。
 
@@ -216,7 +216,7 @@ Token 机制依赖 Redis 保存 token 生命周期，也要提前设计 Redis �
 4. 更新订单状态、写资金流水、写回调记录放在同一个数据库事务中。
 5. 同一笔交易再次回调时，确认已有成功记录后直接返回成功。
 
-![同一笔支付的订单状态、资金流水和回调记录一并提交，重复回调查到成功记录后不再入账](https://oss.javaguide.cn/github/javaguide/high-availability/payment-callback-idempotency.webp)
+![同一笔支付的订单状态、资金流水和回调记录一并提交，重复回调查到成功记录后不再入账](../../../../_assets/78a4818ed1747f94dfa3ced8.webp)
 
 如果首次处理时资金流水写入失败，整个事务会回滚。下次收到相同的 `transaction_id` 时，仍要重新处理这笔交易。
 

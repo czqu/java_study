@@ -30,7 +30,7 @@ HAMi 通过一系列关键组件与 Kubernetes 深度集成，扩展了原生的
 - Device Plugin（hami-device-plugin）：在节点侧管理设备资源，并向 kubelet 上报可用性
 - 配置管理：通过 ConfigMap 存储设备参数与调度策略
 
-![HAMi 系统架构组件](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/hami/hami-architecture.svg)
+![HAMi 系统架构组件](../../../../_assets/4e38445d503481d145eebb3a.svg)
 
 ## 设备虚拟化与共享机制
 
@@ -136,7 +136,7 @@ HAMi 的核心愿景是成为“Kubernetes 上异构算力的一站式管理中�
 
 **架构概览：** HAMi 采用模块化的架构，包含多个协同工作的组件：一个统一的 Mutating Webhook（变更准入控制器）、一个自定义的调度扩展（Scheduler Extender）、针对不同硬件的 Device Plugin 插件，以及每种异构设备对应的容器内虚拟化核心（HAMi-Core）。此外，HAMi 提供可选的 Web UI 界面用于资源可视化管理（v2.4+ 提供）。下图展示了 HAMi 的高层架构，各组件在 Kubernetes 集群中的配合（MutatingWebhook -> 调度器 -> 设备插件 -> HAMi-Core）：
 
-![HAMi 架构图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/hami/hami-architecture.svg)
+![HAMi 架构图](../../../../_assets/4e38445d503481d145eebb3a.svg)
 
 ### 关键组件
 

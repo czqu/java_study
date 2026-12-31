@@ -36,7 +36,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Model-View-Controller Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/model-view-controller/etc/mvc-architecture-diagram.png)
+![Model-View-Controller Architecture Diagram](../../../_assets/def857b2cc736bc5ade64cdc.webp)
 
 
 ## Programmatic Example of Model-View-Controller Pattern in Java

@@ -11,7 +11,7 @@ tags:
   - "data protection"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0321-salt.png)
+![](../../../../_assets/5efec36509911db292cdd5db.webp)
 
 ## Things NOT to do
 

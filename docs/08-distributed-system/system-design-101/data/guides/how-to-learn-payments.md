@@ -11,7 +11,7 @@ tags:
   - "Fintech"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0254-learn-payment.png)
+![](../../../../_assets/d6433f826dcebfd6175486e9.webp)
 
 The mind map below shows an extensive outline of payment knowledge.
 

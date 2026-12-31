@@ -13,7 +13,7 @@ The Linked List is represented in the input/output as a list of `n` nodes. Eac
 
 **Example 1:**
 
-![](https://assets.leetcode.com/uploads/2019/12/18/e1.png)
+![](../../../../_assets/fbaaa1177b5822dffbc432c3.webp)
 
 ```
 Input: head = [[7,null],[13,0],[11,4],[10,2],[1,0]]
@@ -23,7 +23,7 @@ Output: [[7,null],[13,0],[11,4],[10,2],[1,0]]
 
 **Example 2:**
 
-![](https://assets.leetcode.com/uploads/2019/12/18/e2.png)
+![](../../../../_assets/0976f258daf2b2a54c0a8160.webp)
 
 ```
 Input: head = [[1,1],[2,1]]
@@ -33,7 +33,7 @@ Output: [[1,1],[2,1]]
 
 **Example 3:**
 
-![](https://assets.leetcode.com/uploads/2019/12/18/e3.png)
+![](../../../../_assets/2b825a8b0e4ed32c98b0c9e7.webp)
 
 ```
 Input: head = [[3,null],[3,0],[3,null]]
@@ -70,15 +70,15 @@ Explanation: Given linked list is empty (null pointer), so return null.
 - 这道题严格意义上是数据结构题，根据给定的数据结构，对它进行深拷贝。
 - 先将每个节点都复制一份，放在它的 next 节点中。如此穿插的复制一份链表。
 
-    ![https://img.halfrost.com/Leetcode/leetcode_138_1_0.png](https://img.halfrost.com/Leetcode/leetcode_138_1_0.png)
+    ![https://img.halfrost.com/Leetcode/leetcode_138_1_0.png](../../../../_assets/d80645dbe0ceca1a44fd7efe.webp)
 
     再将穿插版的链表的 random 指针指向正确的位置。
 
-    ![https://img.halfrost.com/Leetcode/leetcode_138_2.png](https://img.halfrost.com/Leetcode/leetcode_138_2.png)
+    ![https://img.halfrost.com/Leetcode/leetcode_138_2.png](../../../../_assets/5225d57cf8100b6bea80e495.webp)
 
     再将穿插版的链表的 next 指针指向正确的位置。最后分开这交织在一起的两个链表的头节点，即可分开 2 个链表。
 
-    ![https://img.halfrost.com/Leetcode/leetcode_138_3.png](https://img.halfrost.com/Leetcode/leetcode_138_3.png)
+    ![https://img.halfrost.com/Leetcode/leetcode_138_3.png](../../../../_assets/020f50a101c969299f9b3b4d.png)
 
 ## 代码
 

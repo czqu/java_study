@@ -10,7 +10,7 @@
 
 考虑直接遍历所有可能的组合。如下图所示，我们开启一个两层循环，在每轮中判断两个整数的和是否为 `target` ，若是，则返回它们的索引。
 
-![线性查找求解两数之和](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/replace_linear_by_hashing.assets/two_sum_brute_force.svg)
+![线性查找求解两数之和](../../../../_assets/ca4e1254d2b97c841be4ecce.svg)
 
 代码如下所示：
 
@@ -28,13 +28,13 @@
 2. 将键值对 `nums[i]` 和索引 `i` 添加进哈希表。
 
 === "<1>"
-    ![辅助哈希表求解两数之和](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/replace_linear_by_hashing.assets/two_sum_hashtable_step1.svg)
+    ![辅助哈希表求解两数之和](../../../../_assets/7441a7bee9949bae4e1d6185.svg)
 
 === "<2>"
-    ![two_sum_hashtable_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/replace_linear_by_hashing.assets/two_sum_hashtable_step2.svg)
+    ![two_sum_hashtable_step2](../../../../_assets/57c2c9bd302b80835c7df9e8.svg)
 
 === "<3>"
-    ![two_sum_hashtable_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/replace_linear_by_hashing.assets/two_sum_hashtable_step3.svg)
+    ![two_sum_hashtable_step3](../../../../_assets/923e3a97d8f69494c2527ef9.svg)
 
 实现代码如下所示，仅需单层循环即可：
 

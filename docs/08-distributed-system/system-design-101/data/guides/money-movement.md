@@ -13,7 +13,7 @@ tags:
 
 One picture is worth more than a thousand words. This is what happens when you buy a product using Paypal/bank card under the hood.
 
-![](https://assets.bytebytego.com/diagrams/0127-buy-something-money-movement.jpg)
+![](../../../../_assets/d6f78f4ec016cfa7a08a83d2.webp)
 
 To understand this, we need to digest two concepts: **clearing & settlement**. Clearing is a process that calculates who should pay whom with how much money; while settlement is a process where real money moves between reserves in the settlement bank.
 

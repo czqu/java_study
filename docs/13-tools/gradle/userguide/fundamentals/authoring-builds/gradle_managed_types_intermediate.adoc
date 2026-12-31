@@ -17,7 +17,7 @@
 
 Gradle Managed Types are the building blocks for writing modern, efficient, and cache-friendly build logic.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-12.png[]
+image::../../../../../_assets/93cf5855ecfb785e555e0671.webp[]
 
 When writing build logic, you’ll often reach for standard Groovy or Kotlin types.
 However, Gradle provides its own managed types that are lazy, making them far better suited for build logic.

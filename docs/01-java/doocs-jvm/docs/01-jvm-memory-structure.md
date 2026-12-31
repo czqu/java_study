@@ -8,7 +8,7 @@ Java 虚拟机的内存空间分为 5 个部分：
 - 堆
 - 方法区
 
-![jvm-memory-structure](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/jvm-memory-structure.jpg)
+![jvm-memory-structure](../../../_assets/d22d6a0409fe3caa7267f54e.webp)
 
 JDK 1.8 同 JDK 1.7 比，最大的差别就是：元数据区取代了永久代。元空间的本质和永久代类似，都是对 JVM 规范中方法区的实现。不过元空间与永久代之间最大的区别在于：元数据空间并不在虚拟机中，而是使用本地内存。
 
@@ -44,7 +44,7 @@ Java 虚拟机栈会为每一个即将运行的 Java 方法创建一块叫做“
 - 方法出口信息
 - ......
 
-![jvm-stack](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/jvm-stack.jpg)
+![jvm-stack](../../../_assets/e35c80cc6e9e56ee1737daee.webp)
 
 ### 压栈出栈过程
 
@@ -142,7 +142,7 @@ Java 中任何一个普通方法都具备虚函数的特征（运行期确认，
 
 堆是用来存放对象的内存空间，`几乎`所有的对象都存储在堆中。
 
-![jvm-memory](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/jvm-memory.png)
+![jvm-memory](../../../_assets/d6a71ce51d89054cee2973a2.webp)
 
 ### 堆的特点
 
@@ -267,7 +267,7 @@ Java 虚拟机规范中定义方法区是堆的一个逻辑部分。方法区存
 
 类或接口创建时，其 `.class` 常量池用于构造该类型自己的运行时常量池。`String.intern()` 则返回 JVM 维护的字符串池中的规范字符串（没有相同内容时会加入该池）；它不会把任意字符串常量添加到某个类的运行时常量池中。
 
-![jvm-runtime-constant-pool](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/jvm-runtime-constant-pool.png)
+![jvm-runtime-constant-pool](../../../_assets/48bb36c9eb8dbeef46f37e93.webp)
 
 ## 直接内存（堆外内存）
 
@@ -288,4 +288,4 @@ Java 虚拟机规范中定义方法区是堆的一个逻辑部分。方法区存
 
 > 服务器管理员在配置虚拟机参数时，会根据实际内存设置`-Xmx`等参数信息，但经常忽略直接内存，使得各个内存区域总和大于物理内存限制，从而导致动态扩展时出现`OutOfMemoryError`异常。
 
-> ![jvm-off-heap-memory](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/jvm-off-heap-memory.png)
+> ![jvm-off-heap-memory](../../../_assets/9fd1f7b60edd602c2e133f16.webp)

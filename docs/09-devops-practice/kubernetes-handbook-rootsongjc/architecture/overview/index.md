@@ -14,7 +14,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 要谈到 Kubernetes 就要不得从 Borg 系统开始谈起。Borg 是 Google 内部运行超过 15 年的大规模集群管理系统，管理着数十万个应用跨越数千个集群。它为 Kubernetes 的设计提供了宝贵的实践经验和理论基础。
 
-![Borg 架构：用户接口、BorgMaster 与 Borglet](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/borg-architecture.svg)
+![Borg 架构：用户接口、BorgMaster 与 Borglet](../../../../_assets/502bb44b578b22b546a7874b.svg)
 
 ### Borg 核心组件
 
@@ -27,7 +27,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Kubernetes 采用分布式架构，控制面与工作节点分离，实现了决策集中与任务分布的高可用设计。
 
-![Kubernetes 架构总览：控制面与工作节点](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/kubernetes-architecture-overview.svg)
+![Kubernetes 架构总览：控制面与工作节点](../../../../_assets/d4e379de6462ea4b704d98cf.svg)
 
 ## 控制面组件
 
@@ -48,7 +48,7 @@ Kubernetes 采用分布式架构，控制面与工作节点分离，实现了决
 
 每个节点运行以下组件，负责 Pod 的实际运行与网络管理。
 
-![节点组件与 Pod 的关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/node-components-and-pods.svg)
+![节点组件与 Pod 的关系](../../../../_assets/e9e482587c113f949b1c0629.svg)
 
 {{< table title="Kubernetes 节点组件说明" >}}
 
@@ -68,7 +68,7 @@ Kubernetes API 定义了一组资源类型（对象），所有操作均通过 A
 
 ### API 概念
 
-![Kubernetes API 请求流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/api-request-flow.svg)
+![Kubernetes API 请求流程](../../../../_assets/3dfa293137d12523d261bb85.svg)
 
 Kubernetes API 遵循 RESTful 设计：
 
@@ -109,7 +109,7 @@ Kubernetes 对象是集群状态的持久实体，描述：
 
 标签（Label）是附加在对象上的键值对，用于组织和筛选对象。
 
-![标签与选择器：选中匹配的 Pod](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/label-selector-example.svg)
+![标签与选择器：选中匹配的 Pod](../../../../_assets/5c6a8a74b4d48616f2c8e869.svg)
 
 标签常用于：
 
@@ -139,7 +139,7 @@ kubectl get pods --field-selector status.phase=Running
 
 命名空间用于在单集群内隔离资源，适合多租户场景。
 
-![命名空间：单集群内的资源隔离](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/namespace-isolation.svg)
+![命名空间：单集群内的资源隔离](../../../../_assets/b49880ec8195ce6e4399c98b.svg)
 
 Kubernetes 默认包含四个命名空间：
 
@@ -152,7 +152,7 @@ Kubernetes 默认包含四个命名空间：
 
 Kubernetes 通过 ownerReference 管理对象生命周期，实现级联删除。
 
-![对象所有权与级联删除](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/owner-reference-cascade.svg)
+![对象所有权与级联删除](../../../../_assets/7f8eaeba17926d8fb38d906d.svg)
 
 删除对象时可选择：
 
@@ -166,7 +166,7 @@ API Server 是控制面的核心，负责所有组件间通信与 API 暴露。
 
 ### API Server 请求处理流程
 
-![API Server 请求处理流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/api-server-request-lifecycle.svg)
+![API Server 请求处理流程](../../../../_assets/b5bacab4a9946a906cf5fd66.svg)
 
 处理流程：
 
@@ -180,7 +180,7 @@ API Server 是控制面的核心，负责所有组件间通信与 API 暴露。
 
 Server-Side Apply 支持多客户端协作管理资源字段，自动冲突检测与合并。
 
-![Server-Side Apply：多客户端按字段协作](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/server-side-apply.svg)
+![Server-Side Apply：多客户端按字段协作](../../../../_assets/34d66d919e888ab141249be1.svg)
 
 主要特性：
 
@@ -192,7 +192,7 @@ Server-Side Apply 支持多客户端协作管理资源字段，自动冲突检�
 
 Kubernetes 支持多种扩展方式，无需修改核心代码即可适配不同场景。
 
-![Kubernetes 扩展点](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/extension-points.svg)
+![Kubernetes 扩展点](../../../../_assets/5347601ec792bcfb2407064a.svg)
 
 {{< table title="Kubernetes 常见扩展机制" >}}
 
@@ -233,7 +233,7 @@ Kubernetes 提供多种日志与监控能力，便于集群与应用的运维。
 
 Kubernetes 组件通过 `/metrics` 端点暴露 Prometheus 格式指标。
 
-![Kubernetes 指标采集流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/metrics-collection-flow.svg)
+![Kubernetes 指标采集流程](../../../../_assets/e9b9d3190b8a5591104d5040.svg)
 
 这些指标有助于集群健康与性能监控。
 
@@ -241,7 +241,7 @@ Kubernetes 组件通过 `/metrics` 端点暴露 Prometheus 格式指标。
 
 Kubernetes 支持分布式追踪，便于跨组件操作的监控与故障排查。
 
-![Kubernetes 分布式追踪流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/overview/distributed-tracing-flow.svg)
+![Kubernetes 分布式追踪流程](../../../../_assets/e39d9ee33c34d55750d67b89.svg)
 
 系统组件通过 OpenTelemetry 协议记录操作延迟与依赖关系。
 

@@ -11,7 +11,7 @@ tags:
   - "Web Browsers"
 ---
 
-![What Happens When You Type google.com Into a Browser?](https://assets.bytebytego.com/diagrams/0410-what-happens-when-you-type-google-in-your-browser.png)
+![What Happens When You Type google.com Into a Browser?](../../../../_assets/f02e99664e70b900835dedf8.webp)
 
 1.  First up, you type the website address in the browser’s address bar.
 

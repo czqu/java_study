@@ -367,11 +367,11 @@ BIO 与 NIO 最重要的区别是数据打包和传输的方式。**BIO 面向�
 
 BIO 模式：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/06/c17427b8dcfc43e5873c6395dee2fd70.png)
+![](../../../../../../_assets/3c04487e75cc2151e8f32ea3.webp)
 
 NIO 模式：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/06/aadd4de1c8aa47559c7ff7485d2fea68.png)
+![](../../../../../../_assets/aebffa14a19897bd616139f3.webp)
 
 ## 典型应用场景
 

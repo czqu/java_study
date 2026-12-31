@@ -17,7 +17,7 @@
 
 Gradle has built-in support for *dependency management*.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-7.png[]
+image::../../../../../_assets/31ec70441136399af8be076c.webp[]
 
 Dependency management is an automated technique for declaring and resolving external resources required by a project (i.e., dependencies).
 

@@ -10,13 +10,13 @@ Xcode 是一个运行在 macOS 上的集成开发工具（IDE），由 Apple Inc
 
 打开苹果电脑自带的 App Store（或者尝试 [快捷链接](https://apps.apple.com/cn/app/xcode/id497799835?mt=12)）下载 Xcode．点击获取，然后输入苹果账号密码开始下载安装．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-1.jpg)
+![](../../../../../_assets/db3c988707a27f52d419e092.webp)
 
 ### 方法二
 
 访问 [苹果开发者下载页面](https://developer.apple.com/download/more/)，用苹果账号登录，然后找到 Xcode 最新的稳定版本安装包（即不含 Beta 的最新版本，此处为 11.6）：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-2.jpg)
+![](../../../../../_assets/18d7601e23842ba668202d1a.webp)
 
 点击弹出框内蓝色的文件名即可下载．得到压缩包之后，用系统自带的工具解压，然后得到文件 Xcode.app．把这个文件移动到【应用程序】文件夹后即可使用．
 
@@ -24,35 +24,35 @@ Xcode 是一个运行在 macOS 上的集成开发工具（IDE），由 Apple Inc
 
 首次打开 Xcode 时，可能会遇到下列弹出窗口：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-3.jpg)
+![](../../../../../_assets/9a5a646dc3ecffea150676c9.webp)
 
 这个窗口是 Xcode 元件的安装引导．点击 `Install` 并输入当前用户密码即可．
 
 安装完毕后，界面左侧显示：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-4.jpg)
+![](../../../../../_assets/4c49c4a0f611ae955b045ee8.webp)
 
 点击 `Create a new Xcode project`（创建一个新的 Xcode 项目），然后选择上方 `macOS` 中的 `Command Line Tool`（命令行工具），并点击右下角的 `Next`．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-5.jpg)
+![](../../../../../_assets/b0aca047de8cc88f1d6a5d52.webp)
 
 接下来，我们可以给项目命名，但最重要的是选择项目的语言．我们可以根据自己的需求，在最下方 `Language` 处选择 C 或者 C++：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-6.jpg)
+![](../../../../../_assets/51e9371b8f7b98dbf223cb46.webp)
 
 项目的目录可以根据需要选择．创建完毕后，Xcode 会自动打开这个项目，并自动创建一个 `main` 文件（C 语言的后缀为 `.c`，C++ 语言的后缀为 `.cpp`）．
 
 点击这个文件，就可以打开编辑区域：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-7.jpg)
+![](../../../../../_assets/69513e3aa9ce45e8dc6185d8.webp)
 
 编写代码后，可以按⌘B 编译（Build），⌘R 运行（Run）．运行后拖动，得到三个部分：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-8.jpg)
+![](../../../../../_assets/11299cb55f122ba6218ca955.webp)
 
 一般来说我们只使用【编辑区】和【运行区】．若程序有输入，在【运行区】中输入后即可得到输出．界面呈现效果：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-9.jpg)
+![](../../../../../_assets/6e64ce324ff1861c5770a603.webp)
 
 仿照这种方式，我们就可以运行任何的单个 C/C++ 程序．
 
@@ -62,7 +62,7 @@ Xcode 是一个运行在 macOS 上的集成开发工具（IDE），由 Apple Inc
 
 我们在源代码第一行引入万能头文件，然而编译过程中却提示：`'bits/stdc++.h' file not found`．即该头文件未找到．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-10.jpg)
+![](../../../../../_assets/fb38d6bb6743812c5bd9c3f4.webp)
 
 这是因为在 macOS 上默认使用 [libc++](https://libcxx.llvm.org/) 作为 C++ 标准库实现，而万能头 `bits/stdc++.h` 是 [GNU libstdc++](https://gcc.gnu.org/onlinedocs/libstdc++/) 所独有的．
 
@@ -99,11 +99,11 @@ vim stdc++.h
 
 界面如下：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-11.jpg)
+![](../../../../../_assets/62f82f74aaf314fb3c14d250.webp)
 
 接着，我们需要通过 vim 编辑文件．敲击 i（insert）键盘即可进入插入/编辑模式（下方出现 `-- INSERT --`）：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-12.jpg)
+![](../../../../../_assets/fce315b4f084f92558bab115.webp)
 
 将下面这段代码块复制并粘贴到终端中：
 
@@ -268,7 +268,7 @@ vim stdc++.h
 
 关闭终端，回到 Xcode．重新按下 ⌘B/⌘R 进行编译，发现编译成功：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/xcode-13.jpg)
+![](../../../../../_assets/74b405c72d38a2c28285e01c.webp)
 
 ## 优缺点
 

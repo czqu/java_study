@@ -114,7 +114,7 @@ Voici la sortie de la console du programme.
 
 ## Diagramme de classe
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/fr/balking/etc/balking.png "Balking")
+![alt text](../../../../../_assets/ffc04f30552626d9596a0da5.webp "Balking")
 
 ## Application
 

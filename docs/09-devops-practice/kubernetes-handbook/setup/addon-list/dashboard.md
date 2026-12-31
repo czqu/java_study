@@ -46,7 +46,7 @@ openssl pkcs12 -export -in client.crt -inkey client.key -out client.p12
 
 从 v1.7.0 版本开始，Dashboard 支持以 kubeconfig 配置文件的方式登录。打开 Dashboard 页面会自动跳转到登录的界面，选择 Kubeconfig 方式，并选择本地的 kubeconfig 配置文件即可。
 
-![](https://user-images.githubusercontent.com/2285385/30416718-8ee657d8-992d-11e7-84c8-9ba5f4c78bb2.png)
+![](../../../../_assets/1ffc1ba02cd6f4592630f666.webp)
 
 ### 使用受限 Token 登录
 
@@ -101,5 +101,5 @@ kubectl get secret $secret -o go-template='{{ .data.token | base64decode }}'
 * [Kubernetic](http://kubernetic.com/)：Kubernetes 桌面客户端
 * [Kubernator](https://github.com/smpio/kubernator)：低级（low-level） Web 界面，用于直接管理 Kubernetes 的资源对象（即 YAML 配置）
 
-![kubernator](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/kubernator%20%284%29.png)
+![kubernator](../../../../_assets/e4a29ccee5314d16313325a9.webp)
 

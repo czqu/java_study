@@ -11,7 +11,7 @@ tag:
 一个用于在持久化对象和数据库之间传输数据的映射器，同时保持它们之间和映射器本身的独立性。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/data-mapper/etc/data-mapper.png "Data Mapper")
+![alt text](../../../../../_assets/f7d4984116340288cbaecdf0.webp "Data Mapper")
 
 ## 适用场景
 数据映射器适用于以下场景：

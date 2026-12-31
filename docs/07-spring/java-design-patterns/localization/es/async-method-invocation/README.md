@@ -151,7 +151,7 @@ Aquí está la salida de la consola del programa.
 
 # Diagrama de clase
 
-![texto alternativo](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/async-method-invocation/etc/async-method-invocation.png "Invocación de método asíncrono")
+![texto alternativo](../../../../../_assets/93a424d0c2a7c29894d2c5f4.png "Invocación de método asíncrono")
 
 ## Aplicabilidad
 

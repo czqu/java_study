@@ -16,7 +16,7 @@ Apache RocketMQ 是一个开源的低延迟、高并发、高可用、高可靠�
 通过`RocketMQ`官方提供的`RocketMQ exporter`来采集`RocketMQ Server`数据,再通过`opentelmetry-collector`来拉取`RocketMQ exporter`并传输到`skywalking oap`服务来处理
 
 DataFlow:
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/dataflow.png)
+![](../../../../../_assets/f80d6ad01679fc6fc8409396.webp)
 
 ## 准备
 
@@ -81,8 +81,8 @@ service:
 # 监控指标
 指标分为 三个维度, cluster,broker,topic
 ## cluster监控
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/cluster-dashboard-1.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/cluster-dashboard-2.png)
+![](../../../../../_assets/3ffd4b12a3e3ef0dfde79672.webp)
+![](../../../../../_assets/3e56ef7dbc2ad267e83827c0.webp)
 
 cluster 主要是站在集群的角度来统计展示,比如 
 
@@ -94,7 +94,7 @@ cluster 主要是站在集群的角度来统计展示,比如
 
 
 ## broker 监控
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/broker-dashboard.png)
+![](../../../../../_assets/baf7b0856fe67e93653abfb9.webp)
 
 broker 主要是站在节点的角度来统计展示,比如 
 
@@ -103,8 +103,8 @@ broker 主要是站在节点的角度来统计展示,比如
 `Producer Message Size(MB)`节点生产消息大小
 
 ## topic 监控
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/topic-dashboard-1.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/topic-dashboard-2.png)
+![](../../../../../_assets/a5ca206c62dfd2294599a7ab.webp)
+![](../../../../../_assets/635257786b6355f1ea1777ae.webp)
 
 topic 主要是站在主题的角度来统计展示,比如 
 
@@ -119,7 +119,7 @@ topic 主要是站在主题的角度来统计展示,比如
 
 各个指标的含义可以在图标的 tip 上找到解释
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/tip.png)
+![](../../../../../_assets/1a5f2eb9efe9eed1034b0fcf.webp)
 
 更多指标可以参考[文档](https://skywalking.apache.org/docs/main/next/en/setup/backend/backend-rocketmq-monitoring/#rocketmq-monitoring)
 
@@ -133,6 +133,6 @@ skywalking 10 新增了重要功能`Service Hierarchy`,接收来自不同层级�
 
 skywalking 采集部署在 k8s 的 RocketMQ 服务端的k8s 数据,并接收来自 otel 的 RocketMQ 服务端监控数据,根据匹配规则这些服务具有相同的服务名称,则可以在 ui 上观察到它们的联系
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/service-hierarchy-1.png)
+![](../../../../../_assets/defae7e0d7286018f4ac4919.webp)
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-02-29-rocketmq-monitoring-by-skywalking/service-hierarchy-2.png)
+![](../../../../../_assets/562bc6a348f307d2a5be78b1.webp)

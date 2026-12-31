@@ -612,27 +612,27 @@ public class UserController{
 
 - 在此之前先启动我们的Nacos和Redis服务，然后依次启动`micro-oauth2-auth`、`micro-oauth2-gateway`及`micro-oauth2-api`服务；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_oauth2_01.png)
+![](../../../../_assets/a8aec351b90edc208a790955.png)
 
 - 使用密码模式获取JWT令牌，访问地址：http://localhost:9201/auth/oauth/token
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_oauth2_02.png)
+![](../../../../_assets/88434b3c9051eae46f982d73.png)
 
 - 使用获取到的JWT令牌访问需要权限的接口，访问地址：http://localhost:9201/api/hello
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_oauth2_03.png)
+![](../../../../_assets/fa4fc952c595c8eab1467e10.png)
 
 - 使用获取到的JWT令牌访问获取当前登录用户信息的接口，访问地址：http://localhost:9201/api/user/currentUser
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_oauth2_04.png)
+![](../../../../_assets/b1100c8a78feb74208a190af.png)
 
 - 当JWT令牌过期时，使用refresh_token获取新的JWT令牌，访问地址：http://localhost:9201/auth/oauth/token
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_oauth2_05.png)
+![](../../../../_assets/0f93ad13a10916b1b0841c51.png)
 
 - 使用没有访问权限的`andy`账号登录，访问接口时会返回如下信息，访问地址：http://localhost:9201/api/hello
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gateway_oauth2_06.png)
+![](../../../../_assets/c5dbf1778d4869d912f1f113.png)
 
 ## 项目源码地址
 

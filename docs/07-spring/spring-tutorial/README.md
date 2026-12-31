@@ -10,7 +10,7 @@
     </a>
     <img alt="Spring Boot Version" src="https://img.shields.io/badge/spring-5.0.2.RELEASE-blue">
     <img src="https://img.shields.io/badge/maven-v3.6.0-blue" alt="maven">
-    <img alt="Build" src="https://api.travis-ci.com/dunwu/spring-tutorial.svg?branch=master">
+    <img alt="Build" src="../../_assets/4fa3938ec4ebe42a037799cc.svg">
 </p>
 
 <h1 align="center">Spring Tutorial</h1>

@@ -194,7 +194,7 @@ check - Runs all checks.
 
 When Gradle executes a task, it labels the task with outcomes via the console.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/author-tasks-1.png[]
+image::../../../../../_assets/d6fda896034d58e6845d8d89.webp[]
 
 These labels are based on whether a task has actions to execute and if Gradle executed them.
 Actions include, but are not limited to, compiling code, zipping files, and publishing archives.

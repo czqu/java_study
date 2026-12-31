@@ -27,7 +27,7 @@ The data of a Pulsar topic distributed in a series of ledgers and the message ac
 
 First, we will use multiple entries to save the message acknowledgment, and let each entry only save the data of one user ledger. Since it is divided into multiple entries, we need a marker to record which entries are the latest records. Considering that there are many cursors, zk is not suitable for storing too much data, so we save the marker as a special entry to the end. Every time all entries are recorded, a maker must be written at the same time. When we perform data recovery, read the entry from back to front.
 
-![image](https://user-images.githubusercontent.com/12592133/108643140-24945b00-74e4-11eb-8cc6-2870e23b0b1a.png)
+![image](../../../_assets/9c2d754053facc1f74c7c3af.webp)
 
 ```
 Description of some abnormal scenarios:
@@ -49,7 +49,7 @@ Finally, we solve the problem of saving the full acknowledgments every time by m
 Assuming that only the acknowledgment in entry1 is updated, only the index information of entry-1 in maker-2 needs to be updated to entry-N1 (marked in blue in the picture), and other records still use the previous entry2 to entryN.
 As shown below:
 
-![image](https://user-images.githubusercontent.com/12592133/108643161-3aa21b80-74e4-11eb-8e28-0e5734fdc3bc.png)
+![image](../../../_assets/fd783a714e65e3cc0087c21e.webp)
 
 # Changes
 

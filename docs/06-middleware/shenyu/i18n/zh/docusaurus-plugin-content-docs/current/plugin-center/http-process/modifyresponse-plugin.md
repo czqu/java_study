@@ -33,7 +33,7 @@ description: modifyResponse插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/procedure-cn.png)
+![](../../../../../../../../_assets/86f915b94a62afec88b99207.png)
 
 ## 2.2 导入 pom
 
@@ -51,16 +51,16 @@ description: modifyResponse插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `modifyResponse` 设置为开启。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/enable-cn.png)
+![](../../../../../../../../_assets/3af271768f3fc93e1a19ee81.webp)
 
 ## 2.4 配置插件
 
 * 选择器和规则设置，请参考：[选择器和规则管理](../../user-guide/admin-usage/selector-and-rule)。
 * `shenyu-admin`插件列表 --> `HttpProcess` --> `modifyResponse`，先添加选择器，然后添加规则：
   * 添加选择器
-    ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/plugin-selector-config-cn.png)
+    ![](../../../../../../../../_assets/dbce5ea19900bf8cdb4be168.webp)
   * 添加规则
-    ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/plugin-rule-config-cn.png)
+    ![](../../../../../../../../_assets/842281ccb31b532061e019d0.webp)
 
 ## 2.5 示例
 
@@ -78,11 +78,11 @@ description: modifyResponse插件
 
 配置插件规则：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/status-code-rule-config-cn.png)
+![](../../../../../../../../_assets/1bc7cf5e4a5359acde360b97.webp)
 
 #### 2.5.1.5 接口调用
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response//status-code-invoke-interface.png)
+![](../../../../../../../../_assets/f58ac8272d0a332f43bffc25.webp)
 
 ### 2.5.2 示例  修改响应头部参数
 
@@ -94,11 +94,11 @@ description: modifyResponse插件
 
 #### 2.5.2.4 参考 2.4 配置插件规则
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/header-rule-config-cn.png)
+![](../../../../../../../../_assets/e3507f0441226c799853fb9d.webp)
 
 #### 2.5.2.5 接口调用
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/header-invoke-interface.png)
+![](../../../../../../../../_assets/a2ba831272b128756ce42b6e.webp)
 
 ### 2.5.3 示例  修改响应体
 
@@ -112,17 +112,17 @@ description: modifyResponse插件
 
 配置插件规则：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/body-rule-config-cn.png)
+![](../../../../../../../../_assets/760f218f928f35bc9a02b31e.webp)
 
 #### 2.5.3.5 接口调用
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/body-invoke-interface.png)
+![](../../../../../../../../_assets/97947d6911dced727b3b8de4.webp)
 
 ## 3. 如何禁用插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `modifyResponse` 设置为禁用。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/disable-cn.png)
+![](../../../../../../../../_assets/99823a38c09c06136917aff7.webp)
 
 ## 4. 插件规则参数列表
 
@@ -145,7 +145,7 @@ description: modifyResponse插件
 
 修改响应体是基于`JSONPath`实现的，`$.`代表根目录。对于下面的配置：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/modify-response/body-rule-config-cn.png)
+![](../../../../../../../../_assets/760f218f928f35bc9a02b31e.webp)
 
 插件开启前，响应内容为：
 

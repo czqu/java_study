@@ -96,7 +96,7 @@ CREATE CATALOG [IF NOT EXISTS] catalog_name PROPERTIES (
 
 当 `use_arrow_flight` 属性为 `true` 时，则为 Arrow Flight 模式。
 
-![arrow-flight-mode](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/doris-catalog/arrow-flight-mode.png)
+![arrow-flight-mode](../../../../../_assets/b360a77f3164f5815af3a62f.webp)
 
 在该模式下进行跨集群查询时，FE 之间通过 HTTP 协议同步 Schema 等元信息，然后本地集群的 BE 节点，通过 Arrow Flight 接口访问 Remote Doris 集群。
 
@@ -112,7 +112,7 @@ CREATE CATALOG [IF NOT EXISTS] catalog_name PROPERTIES (
 
 > 该模式目前仅支持存算一体方式部署的 Doris 集群。
 
-![virtual-cluster-mode](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/doris-catalog/virtual-cluster-mode.png)
+![virtual-cluster-mode](../../../../../_assets/966850d05c38c202ca240393.webp)
 
 在该模式下进行跨集群查询时，会将 Remote Doris 集群中的 Backend 节点当做虚拟节点进行查询规划。
 

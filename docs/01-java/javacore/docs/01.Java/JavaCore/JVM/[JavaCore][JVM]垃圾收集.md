@@ -49,7 +49,7 @@ public class ReferenceCountingGC {
 
 通过 **GC Roots** 作为起始点进行搜索，JVM 将能够到达到的对象视为**存活**，不可达的对象视为**死亡**。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-root.png)
+![](../../../../../../_assets/60a51eeed72c56af27023a5a.webp)
 
 **可作为 GC Roots 的对象**包括下面几种：
 
@@ -188,7 +188,7 @@ obj = null;
 
 ### 标记 - 清除（Mark-Sweep）
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-mark-sweep.jpg)
+![](../../../../../../_assets/3dbf31f10dd6ed13999f11af.webp)
 
 将需要回收的对象进行标记，然后清理掉被标记的对象。
 
@@ -199,7 +199,7 @@ obj = null;
 
 ### 标记 - 整理（Mark-Compact）
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-mark-compact.jpg)
+![](../../../../../../_assets/96dfba7b1a4d26bf597cf575.webp)
 
 让所有存活的对象都向一端移动，然后直接清理掉端边界以外的内存。
 
@@ -207,7 +207,7 @@ obj = null;
 
 ### 标记 - 复制（Copying）
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-copying.jpg)
+![](../../../../../../_assets/358ddb6184e03b61248290d5.webp)
 
 将内存划分为大小相等的两块，每次只使用其中一块，当这一块内存用完了就将还存活的对象复制到另一块上面，然后再把使用过的内存空间进行一次清理。
 
@@ -224,7 +224,7 @@ obj = null;
 - 年轻代使用：**复制** 算法
 - 老年代使用：**标记 - 清理** 或者 **标记 - 整理** 算法
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-hotspot-heap-structure.png)
+![](../../../../../../_assets/1c0b68f87e6c24dfea49969d.webp)
 
 #### 新生代
 
@@ -261,7 +261,7 @@ Java 虚拟机会记录 `Survivor` 区中的对象一共被来回复制了几次
 
 ## 垃圾收集器
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-overview.jpg)
+![](../../../../../../_assets/b081024ff3f08d494389f764.webp)
 
 以上是 HotSpot 虚拟机中的 7 个垃圾收集器，连线表示垃圾收集器可以配合使用。
 
@@ -275,7 +275,7 @@ Java 虚拟机会记录 `Survivor` 区中的对象一共被来回复制了几次
 
 **串行收集器采用单线程 stop-the-world 的方式进行收集**。当内存不足时，串行 GC 设置停顿标识，待所有线程都进入安全点（Safepoint）时，应用线程暂停，串行 GC 开始工作，**采用单线程方式回收空间并整理内存**。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-serial.jpg)
+![](../../../../../../_assets/d12694099dcac7cb8cbb9432.webp)
 
 单线程意味着复杂度更低、占用内存更少，垃圾回收效率高；但同时也意味着不能有效利用多核优势。事实上，串行收集器特别适合堆内存不高、单核甚至双核 CPU 的场合。
 
@@ -317,7 +317,7 @@ Serial Old 是 Serial 收集器的老年代版本，也是给 Client 模式下�
 
 **在注重吞吐量以及 CPU 资源敏感的场合，都可以优先考虑 Parallel Scavenge 收集器 + Parallel Old 收集器。**
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-parallel.jpg)
+![](../../../../../../_assets/715a66837179ba429878cf8e.webp)
 
 #### Parallel Scavenge 收集器
 
@@ -361,13 +361,13 @@ CMS 收集器运行步骤如下：
 
 在整个过程中耗时最长的并发标记和并发清除过程中，收集器线程都可以与用户线程一起工作，不需要进行停顿。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-cms.jpg)
+![](../../../../../../_assets/4422ff6eac65e1aae9690a4f.webp)
 
 ##### CMS 回收年轻代详细步骤
 
 **（1）堆空间被分割为三块空间**
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/f26a824c80e249fa90700ae8dd371b22.png)
+![](../../../../../../_assets/7c10c701eeeefb34d9cd43c6.png)
 
 年轻代分割成一个 Eden 区和两个 Survivor 区。年老代一个连续的空间。就地完成对象收集。除非有 FullGC 否则不会压缩。
 
@@ -375,7 +375,7 @@ CMS 收集器运行步骤如下：
 
 年轻代被标为浅绿色，年老代被标记为蓝色。如果你的应用已经运行了一段时间，CMS 的堆看起来应该是这个样子。对象分散在年老代区域里。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/bfdb6709c1be44a0981408d13cd2fac8.png)
+![](../../../../../../_assets/70c1a1d1d22e8695f876fb7a.webp)
 
 使用 CMS，年老代对象就地释放。它们不会被来回移动。这个空间不会被压缩除非发生 FullGC。
 
@@ -383,12 +383,12 @@ CMS 收集器运行步骤如下：
 
 从 Eden 和 Survivor 区复制活跃对象到另一个 Survivor 区。所有达到他们的年龄阈值的对象会晋升到年老代。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/6594c442382648b0b04c889678732cb4.png)
+![](../../../../../../_assets/d233c1906a13f3216439adef.webp)
 **（4）年轻代回收之后**
 
 一次年轻代垃圾收集之后，Eden 区和其中一个 Survivor 区被清空。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/66bc47278c064416b9d5438406f4a884.png)
+![](../../../../../../_assets/5a49005947bd706b0397901e.webp)
 最近晋升的对象以深蓝色显示在上图中，绿色的对象是年轻代幸免的还没有晋升到老年代对象。
 
 ##### CMS 回收年老代详细步骤
@@ -397,7 +397,7 @@ CMS 收集器运行步骤如下：
 
 发生两次 stop the world 事件：初始标记和重新标记。当年老代达到特定的占用比例时，CMS 开始执行。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/601e7b8b564940f9b2f34f5eda67beae.png)
+![](../../../../../../_assets/9326c2ea918b29b5399b4e03.webp)
 
 - 初始标记是一个短暂暂停的、可达对象被标记的阶段。
 - 并发标记寻找活跃对象在应用连续执行时。
@@ -407,7 +407,7 @@ CMS 收集器运行步骤如下：
 
 在之前阶段没有被标记的对象会被就地释放。不进行压缩操作。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/35e5c15fed2d48f68101a3e18483ae69.png)
+![](../../../../../../_assets/d344334e6775285a8a5c75fe.webp)
 
 **注意：**未被标记的对象等于死亡对象
 
@@ -415,7 +415,7 @@ CMS 收集器运行步骤如下：
 
 清除阶段之后，你可以看到大量内存被释放。你还可以注意到没有进行压缩操作。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/499edc3070404b41a764d977ba6399fa.png)
+![](../../../../../../_assets/2ae9b4aa0e9b670b6514acc7.webp)
 
 最后，CMS 收集器会再次进入重新设置阶段，等待下一次垃圾收集时机的到来。
 
@@ -437,7 +437,7 @@ CMS 收集器具有以下缺点：
 
 ParNew 收集器其实是 Serial 收集器的多线程版本。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-par-new.jpg)
+![](../../../../../../_assets/ada8eddd7e456343f44774fe.webp)
 
 是 Server 模式下的虚拟机首选年轻代收集器，除了性能原因外，主要是因为除了 Serial 收集器，只有它能与 CMS 收集器配合工作。
 
@@ -459,7 +459,7 @@ G1 最大的特点是引入分区的思路，弱化了分代的概念，合理�
 
 G1 取消了永久代，并把年轻代和老年代划分成多个大小相等的独立区域（Region），年轻代和老年代不再物理隔离。G1 可以直接对年轻代和老年代一起回收。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-g1-heap-allocation.png)
+![](../../../../../../_assets/5da169e8321d1126ddf37378.webp)
 
 通过引入 Region 的概念，从而将原来的一整块内存空间划分成多个的小空间，使得每个小空间可以单独进行垃圾回收。这种划分方法带来了很大的灵活性，使得可预测的停顿时间模型成为可能。通过记录每个 Region 垃圾回收时间以及回收所获得的空间（这两个值是通过过去回收的经验获得），并维护一个优先列表，每次根据允许的收集时间，优先回收价值最大的 Region。
 
@@ -467,7 +467,7 @@ G1 取消了永久代，并把年轻代和老年代划分成多个大小相等�
 
 #### G1 回收机制
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/jvm/jvm-gc-g1.jpg)
+![](../../../../../../_assets/17eaf8ee3bdbbb28c42cb7aa.webp)
 
 如果不计算维护 Remembered Set 的操作，G1 收集器的运作大致可划分为以下几个步骤：
 
@@ -487,7 +487,7 @@ G1 取消了永久代，并把年轻代和老年代划分成多个大小相等�
 
 堆空间是一个被分成许多固定大小区域的内存块。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/955d51a0b3f24f498de3236434c39b38.png)
+![](../../../../../../_assets/be1dc2f73b554809e9b87028.png)
 
 Java 虚拟机启动时选定区域大小。Java 虚拟机通常会指定 2000 个左右的大小相等、每个大小范围在 1 到 32M 的区域。
 
@@ -495,7 +495,7 @@ Java 虚拟机启动时选定区域大小。Java 虚拟机通常会指定 2000 �
 
 实际上，这些区域被映射成 Eden、Survivor、年老代空间的逻辑表述形式。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/b1ba85d509184ae3a6d676ff39ea4044.png)
+![](../../../../../../_assets/261a11352792e8f1dfb8a77d.png)
 
 图片中的颜色表明了哪个区域被关联上什么角色。活跃对象从一个区域疏散（复制、移动）到另一个区域。区域被设计为并行的方式收集，可以暂停或者不暂停所有的其它用户线程。
 
@@ -507,7 +507,7 @@ Java 虚拟机启动时选定区域大小。Java 虚拟机通常会指定 2000 �
 
 堆空间被分割成大约 2000 个区域。最小 1M，最大 32M，蓝色区域保持年老代对象，绿色区域保持年轻代对象。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/a01bf811fb7847fabfd35e9a46abbd2a.png)
+![](../../../../../../_assets/c4e70da87a99b80a1633d17b.png)
 
 **注意：**区域没有必要像旧的收集器一样是保持连续的。
 
@@ -515,7 +515,7 @@ Java 虚拟机启动时选定区域大小。Java 虚拟机通常会指定 2000 �
 
 活跃对象会被疏散（复制、移动）到一个或多个 survivor 区域。如果达到晋升总阈值，对象会晋升到年老代区域。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/dc0fcf476e9548d8a994ec89ade12901.png)
+![](../../../../../../_assets/6f7a61e34a4ed0fb64fd19b9.webp)
 
 这是一个 stop the world 暂停。为下一次年轻代垃圾回收计算 Eden 和 Survivor 的大小。保留审计信息有助于计算大小。类似目标暂停时间的事情会被考虑在内。
 
@@ -525,7 +525,7 @@ Java 虚拟机启动时选定区域大小。Java 虚拟机通常会指定 2000 �
 
 活跃对象被疏散到 Survivor 或者年老代区域。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/1493fe7aba584967838271d8f705ad07.png)
+![](../../../../../../_assets/bf9bd21fa822e22a63b6256f.png)
 
 最近晋升的对象显示为深蓝色。Survivor 区域显示为绿色。
 
@@ -543,31 +543,31 @@ Java 虚拟机启动时选定区域大小。Java 虚拟机通常会指定 2000 �
 
 年轻代垃圾收集肩负着活跃对象初始标记的任务。在日志文件中被标为* GC pause (young)(inital-mark)*
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/51dc6d0516234975a1067d07e548f697.png)
+![](../../../../../../_assets/ebadb0283dbac0001cf25dc7.png)
 
 **（2）并发标记阶段**
 
 如果发现空区域 (“X”标示的），在重新标记阶段它们会被马上清除掉。当然，决定活性的审计信息也在此时被计算。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/7a1ed0624c28490d96120b3f8a2084be.png)
+![](../../../../../../_assets/9e65918b108969963c8a9666.png)
 
 **（3）重新标记阶段**
 
 空的区域被清除和回收掉。所有区域的活性在此时计算。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/ea1d21e7ed31449eaff1fa8a5ea2e842.png)
+![](../../../../../../_assets/e11e218c7e281aa9efc7ca88.png)
 
 **（4）复制/清理阶段**
 
 G1 选择活性最低的区域，这些区域能够以最快的速度回收。然后这些区域会在年轻代垃圾回收过程中被回收。在日志中被指示为* [GC pause (mixed)]*。所以年轻代和年老代在同一时间被回收。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/60c138bacee94e70907a7043e4d8a33a.png)
+![](../../../../../../_assets/43674e99699ecbb4a90c4f6b.png)
 
 **（5）复制/清理阶段之后**
 
 被选择的区域已经被回收和压缩到图中显示的深蓝色区和深绿色区中。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/d31a3a3d726248cbad7c90ae56cdaf35.png)
+![](../../../../../../_assets/dc86a76bcb942bed458edac2.png)
 
 ### 总结
 

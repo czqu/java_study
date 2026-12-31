@@ -151,7 +151,7 @@ public class UserView {
 ```
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/page-controller/etc/page-controller.urm.png)
+![alt text](../../../../../_assets/a7f2a0a7b56af00674fdec9a.webp)
 
 ## Aplicabilidad
 Utilice el patrón Page Controller cuando

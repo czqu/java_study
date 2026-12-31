@@ -22,14 +22,14 @@ This chapter describes the concept, benefits, use cases, constraints, usage, wor
 
 Automatic cluster-level failover supports Pulsar clients switching from a primary cluster to one or several backup clusters automatically and seamlessly when it detects a failover event based on the configured detecting policy set by **users**.
 
-![Automatic cluster-level failover in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/cluster-level-failover-1.png)
+![Automatic cluster-level failover in Pulsar](../../../_assets/03128b926550f5cee899fad0.webp)
 
 </TabItem>
 <TabItem value="Controlled cluster-level failover">
 
 Controlled cluster-level failover supports Pulsar clients switching from a primary cluster to one or several backup clusters. The switchover is manually set by **administrators**.
 
-![Controlled cluster-level failover in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/cluster-level-failover-2.png)
+![Controlled cluster-level failover in Pulsar](../../../_assets/bf08f0403b917878f8024ef7.webp)
 
 </TabItem>
 
@@ -160,7 +160,7 @@ In an automatic failover cluster, the primary cluster and backup cluster are awa
 
    3b) If the primary cluster does not come back, the Pulsar client does not perform the switchover.
 
-![Workflow of automatic failover cluster in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/cluster-level-failover-4.png)
+![Workflow of automatic failover cluster in Pulsar](../../../_assets/018695d74a6993ce024991cf.webp)
 
 </TabItem>
 <TabItem value="Controlled cluster-level failover">
@@ -181,7 +181,7 @@ The controlled failover cluster performs the following actions with administrato
 
    3b) If the service URL configuration is not changed, it does not perform the switchover.
 
-![Workflow of controlled failover cluster in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/cluster-level-failover-5.png)
+![Workflow of controlled failover cluster in Pulsar](../../../_assets/6ff5c44dcb6d6ea473f5e581.webp)
 
 </TabItem>
 

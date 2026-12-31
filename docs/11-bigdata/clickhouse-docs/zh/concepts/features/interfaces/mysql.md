@@ -35,7 +35,7 @@ ClickHouse 支持 MySQL wire 协议。这使得某些没有原生 ClickHouse 连
 
 <div className="ch-image-md">
   <Frame>
-    ![凭据界面 - Prompt](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/interfaces/mysql0.webp)
+    ![凭据界面 - Prompt](../../../../../../_assets/76cb5355007c3c05c575cd8e.webp)
   </Frame>
 </div>
 
@@ -45,7 +45,7 @@ ClickHouse 支持 MySQL wire 协议。这使得某些没有原生 ClickHouse 连
 
 <div className="ch-image-md">
   <Frame>
-    ![凭据界面 - 已选择 MySQL](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/interfaces/mysql1.webp)
+    ![凭据界面 - 已选择 MySQL](../../../../../../_assets/b580e0214e668530bc8c803a.webp)
   </Frame>
 </div>
 
@@ -55,7 +55,7 @@ ClickHouse 支持 MySQL wire 协议。这使得某些没有原生 ClickHouse 连
 
 <div className="ch-image-md">
   <Frame>
-    ![凭据界面 - 已启用 MySQL](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/interfaces/mysql2.webp)
+    ![凭据界面 - 已启用 MySQL](../../../../../../_assets/e76ecc8414a5f3723d1a3507.webp)
   </Frame>
 </div>
 
@@ -63,7 +63,7 @@ ClickHouse 支持 MySQL wire 协议。这使得某些没有原生 ClickHouse 连
 
 <div className="ch-image-md">
   <Frame>
-    ![凭据界面 - 连接字符串](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/interfaces/mysql3.webp)
+    ![凭据界面 - 连接字符串](../../../../../../_assets/9bfcb30062f90e70763cdb50.webp)
   </Frame>
 </div>
 

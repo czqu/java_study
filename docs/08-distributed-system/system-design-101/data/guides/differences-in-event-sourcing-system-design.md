@@ -11,7 +11,7 @@ tags:
   - "system design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0188-event-sourcing.jpeg)
+![](../../../../_assets/b5745367294e9ee1ae1ec3ed.webp)
 
 How do we design a system using the event sourcing paradigm? How is it different from normal system design? What are the benefits? We will talk about it in this post.
 

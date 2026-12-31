@@ -74,7 +74,7 @@ PostgreSQL 使用 MVCC (多版本并发控制) 来处理并发事务，这需要
 
 <div className="ch-image-md">
   <Frame>
-    ![Postgres inserts](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/postgres-inserts.webp)
+    ![Postgres inserts](../../../../../../../_assets/ac78cfd66088ead5c0cb9b7f.webp)
   </Frame>
 </div>
 

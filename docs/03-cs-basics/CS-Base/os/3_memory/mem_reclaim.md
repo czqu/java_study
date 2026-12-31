@@ -4,9 +4,9 @@
 
 前几天有位读者留言说，面腾讯时，被问了两个内存管理的问题：
 
-![](https://img-blog.csdnimg.cn/cbe38428e4e644dd81ab5e85545cacf7.png)
+![](../../../../_assets/b30e1e9867f287e02c03cf63.webp)
 
-![](https://img-blog.csdnimg.cn/90a7216d65b4454ba185db2a2d6c2b8a.png)
+![](../../../../_assets/ca08a637667a8913cfda90d1.webp)
 
 先来说说第一个问题：虚拟内存有什么作用？
 
@@ -18,7 +18,7 @@
 
 发车！
 
-![](https://img-blog.csdnimg.cn/e069da38c4b54ee98a585a176e2c342f.png)
+![](../../../../_assets/269da9eef8acd458043cecaa.webp)
 
 ## 内存分配的过程是怎样的？
 
@@ -39,7 +39,7 @@ OOM Killer 机制会根据算法选择一个占用物理内存较高的进程，
 
 申请物理内存的过程如下图：
 
-![](https://img-blog.csdnimg.cn/2f61b0822b3c4a359f99770231981b07.png)
+![](../../../../_assets/d7c7c42846925ae973732465.webp)
 
 ## 哪些内存可以被回收？
 
@@ -108,7 +108,7 @@ swappiness 的范围是 0-100，数值越大，越积极使用 Swap，也就是�
 
 我们可以使用 `sar -B 1` 命令来观察：
 
-![](https://img-blog.csdnimg.cn/8acb6b28d0fc4858bd57be147d087def.png)
+![](../../../../_assets/276b894d0ba3c74dd379fa9c.webp)
 
 图中红色框住的就是后台内存回收和直接内存回收的指标，它们分别表示：
 
@@ -130,7 +130,7 @@ swappiness 的范围是 0-100，数值越大，越积极使用 Swap，也就是�
 
 这三个内存阈值会划分为四种内存使用情况，如下图：
 
-![](https://img-blog.csdnimg.cn/166bc9f5b7c545d89f1e36ab8dd772cf.png)
+![](../../../../_assets/94e647ca5c24a59a1ecb1000.webp)
 
 kswapd 会定期扫描内存的使用情况，根据剩余内存（pages_free）的情况来进行内存回收的工作。
 
@@ -170,7 +170,7 @@ pages_high = pages_min*3/2
 
 随着 CPU 处理器核数的增多，多个 CPU 都通过一个总线访问内存，这样总线的带宽压力会越来越大，同时每个 CPU 可用带宽会减少，这也就是 SMP 架构的问题。
 
-![SMP 与 NUMA 架构](https://img-blog.csdnimg.cn/img_convert/feec409868070d8cd79aecad2895b531.png)
+![SMP 与 NUMA 架构](../../../../_assets/fe272fab2795157d1ffa1d41.webp)
 
 为了解决 SMP 架构的问题，就研制出了 NUMA 结构，即非一致存储访问结构（Non-uniform memory access，NUMA）。
 
@@ -261,4 +261,4 @@ points = process_pages + oom_score_adj*totalpages/1000
 
 新的图解文章都在公众号首发，别忘记关注了哦！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

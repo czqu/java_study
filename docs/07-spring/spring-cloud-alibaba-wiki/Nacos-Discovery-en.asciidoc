@@ -33,7 +33,7 @@ For details about how to download and start Nacos, refer to the https://nacos.io
 After Nacos Server starts, go to http://ip:8848 to view the console (default account name/password is nacos/nacos):
 
 .Nacos Dashboard
-image::https://img.alicdn.com/tfs/TB1XEfwbQH0gK0jSZPiXXavapXa-2790-1060.png[]
+image::../../_assets/e594bcf614816beac9ed5277.webp[]
 
 For more Nacos Server versions, you can download the latest version from https://github.com/alibaba/nacos/releases[release page].
 

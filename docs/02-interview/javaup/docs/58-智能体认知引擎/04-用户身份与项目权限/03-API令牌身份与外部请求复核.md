@@ -31,6 +31,6 @@ MCP /mcp/v1
      -> MCP handler
 ```
 
-![Cookie 与 Bearer Token 请求分流](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/agent-up-memory/%E8%AE%B2%E8%A7%A3/04-%E7%94%A8%E6%88%B7%E8%BA%AB%E4%BB%BD%E4%B8%8E%E9%A1%B9%E7%9B%AE%E6%9D%83%E9%99%90/04-Cookie%E4%B8%8EBearer%E8%AF%B7%E6%B1%82%E5%88%86%E6%B5%81.drawio.png)
+![Cookie 与 Bearer Token 请求分流](../../../../../_assets/4891db5bb2301d2e86a67726.webp)
 
 <VipInline />

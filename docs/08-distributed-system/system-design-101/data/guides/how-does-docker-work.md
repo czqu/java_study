@@ -11,7 +11,7 @@ tags:
   - "Containers"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0414-how-does-docker-work.png)
+![](../../../../_assets/28270e53a884ca5e85178d61.webp)
 
 The diagram below shows the architecture of Docker and how it works when we run “docker build”, “docker pull” and “docker run”.
 

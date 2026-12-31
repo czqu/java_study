@@ -26,7 +26,7 @@ OpenYurt 通过增加一系列云边组件，使得边缘节点即使在网络�
 
 下图展示了 OpenYurt 的高层系统架构，体现了云端控制面与边缘节点池（NodePool，节点池）的协作关系：
 
-![OpenYurt 高层系统架构：云端控制面与边缘节点池](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/openyurt/openyurt-system-architecture.svg)
+![OpenYurt 高层系统架构：云端控制面与边缘节点池](../../../../_assets/6dadaf9109bbcdfd5cb39d2a.svg)
 
 如图所示，OpenYurt 采用典型的云 - 边架构，云端 Kubernetes 控制面统一管理多个物理分布的边缘节点池。每个边缘节点运行 `yurthub` 作为本地 API 代理与缓存，保障网络分区时的自治能力。
 
@@ -34,13 +34,13 @@ OpenYurt 通过增加一系列云边组件，使得边缘节点即使在网络�
 
 下图展示了 OpenYurt 中央控制器（yurt-manager）、自定义资源（CRD, Custom Resource Definition）及节点侧组件的关系。该图有助于理解控制器、CRD 以及节点功能模块之间的协作方式。
 
-![OpenYurt 组件关系：控制器、CRD 与节点组件](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/openyurt/openyurt-component-relations.svg)
+![OpenYurt 组件关系：控制器、CRD 与节点组件](../../../../_assets/610cc3d779d87cc5781f3b87.svg)
 
 ## 组件部署架构
 
 下图说明了各核心组件在 Kubernetes 集群中的部署方式。通过该图可以直观了解控制面与边缘节点池的组件分布及其协作关系。
 
-![OpenYurt 组件部署架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/openyurt/openyurt-deployment-architecture.svg)
+![OpenYurt 组件部署架构](../../../../_assets/3e1a75552f921693f1a3c079.svg)
 
 ## 主要组件功能表
 

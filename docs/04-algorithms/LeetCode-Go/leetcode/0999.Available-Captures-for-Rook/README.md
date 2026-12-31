@@ -11,7 +11,7 @@ Return the number of pawns the rook can capture in one move.
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2019/02/20/1253_example_1_improved.PNG](https://assets.leetcode.com/uploads/2019/02/20/1253_example_1_improved.PNG)
+![https://assets.leetcode.com/uploads/2019/02/20/1253_example_1_improved.PNG](../../../../_assets/8a24e1bd0f9c433bf0d2a6cd.webp)
 
 ```
 Input: [[".",".",".",".",".",".",".","."],[".",".",".","p",".",".",".","."],[".",".",".","R",".",".",".","p"],[".",".",".",".",".",".",".","."],[".",".",".",".",".",".",".","."],[".",".",".","p",".",".",".","."],[".",".",".",".",".",".",".","."],[".",".",".",".",".",".",".","."]]
@@ -22,7 +22,7 @@ In this example the rook is able to capture all the pawns.
 
 **Example 2**:
 
-![https://assets.leetcode.com/uploads/2019/02/19/1253_example_2_improved.PNG](https://assets.leetcode.com/uploads/2019/02/19/1253_example_2_improved.PNG)
+![https://assets.leetcode.com/uploads/2019/02/19/1253_example_2_improved.PNG](../../../../_assets/f0188c9e59cbfca2ef58a7ab.webp)
 
 ```
 Input: [[".",".",".",".",".",".",".","."],[".","p","p","p","p","p",".","."],[".","p","p","B","p","p",".","."],[".","p","B","R","B","p",".","."],[".","p","p","B","p","p",".","."],[".","p","p","p","p","p",".","."],[".",".",".",".",".",".",".","."],[".",".",".",".",".",".",".","."]]
@@ -33,7 +33,7 @@ Bishops are blocking the rook to capture any pawn.
 
 **Example 3**:
 
-![https://assets.leetcode.com/uploads/2019/02/20/1253_example_3_improved.PNG](https://assets.leetcode.com/uploads/2019/02/20/1253_example_3_improved.PNG)
+![https://assets.leetcode.com/uploads/2019/02/20/1253_example_3_improved.PNG](../../../../_assets/6fccc1a4f94a8e13b28b2e6b.webp)
 
 ```
 Input: [[".",".",".",".",".",".",".","."],[".",".",".","p",".",".",".","."],[".",".",".","p",".",".",".","."],["p","p",".","R",".","p","B","."],[".",".",".",".",".",".",".","."],[".",".",".","B",".",".",".","."],[".",".",".","p",".",".",".","."],[".",".",".",".",".",".",".","."]]

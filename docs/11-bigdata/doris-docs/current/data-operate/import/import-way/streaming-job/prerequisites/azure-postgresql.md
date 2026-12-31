@@ -51,7 +51,7 @@ SHOW max_wal_senders;
 3. 根据已有复制负载和计划新增的 Doris 作业，按需调高 `max_replication_slots` 和 `max_wal_senders`。
 4. 保存更改。[Azure PostgreSQL 逻辑复制](https://learn.microsoft.com/zh-cn/azure/postgresql/configure-maintain/concepts-logical)
 
-    ![Azure PostgreSQL 服务器参数页面，显示 wal_level 设置为 LOGICAL 和保存按钮](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/azure-postgresql-wal-level.png)
+    ![Azure PostgreSQL 服务器参数页面，显示 wal_level 设置为 LOGICAL 和保存按钮](../../../../../../../../_assets/3f87c97e3ce284677a3b5b0f.webp)
 
 ## 步骤三：重启实例并验证配置
 

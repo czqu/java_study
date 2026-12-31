@@ -24,15 +24,15 @@ OneLake 是 Microsoft Fabric 提供的统一且开放的 SaaS 数据湖，为企
 
 1. 打开 Fabric 控制台，新建一个 WorkSpace（建议不要使用默认 WorkSpace，因为部分设置项可能受限）。
 
-   ![onelake1](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-1.png)
+   ![onelake1](../../../../../_assets/061fc0cd99872a4f90f84423.webp)
 
 2. 进入创建好的 WorkSpace，选择 New Item -> Lakehouse，创建一个 Lakehouse。
 
-   ![onelake2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-2.png)
+   ![onelake2](../../../../../_assets/415d740f1caca51e1f60cbe4.webp)
 
 3. 进入 WorkSpace Setting，打开页面中的相关开关（以便启用 Lakehouse 的一些功能）。
 
-   ![onelake3](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-3.png)
+   ![onelake3](../../../../../_assets/6ed3b58f81c0bd99fbaf0889.webp)
 
 ### 将本地文件上传到 OneLake
 
@@ -40,13 +40,13 @@ OneLake 是 Microsoft Fabric 提供的统一且开放的 SaaS 数据湖，为企
 
 1. 进入 WorkSpace 的 Files 页面，点击 Upload -> Upload Files，选择要上传的 CSV 文件。
 
-   ![onelake4](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-4.png)
+   ![onelake4](../../../../../_assets/e2b0429d58d766ddaecd0f71.webp)
 
 2. 选择上传后的文件，点击 Load Tables -> New table（如果目标表已存在，也可以选择导入到现有表）。
 
 3. 等待数据导入完成，进入 Tables 查看表及数据信息。
 
-   ![onelake5](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-5.png)
+   ![onelake5](../../../../../_assets/959f746e7e5b07a592ac58e9.webp)
 
 ### 认证信息配置
 
@@ -54,21 +54,21 @@ OneLake 是 Microsoft Fabric 提供的统一且开放的 SaaS 数据湖，为企
 
 1. 打开 Azure 门户，进入 App registrations，点击 New registration，新建应用并记录以下信息以便后续配置：应用 ID、租户 ID 等。
 
-   ![onelake6](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-6.png)
+   ![onelake6](../../../../../_assets/b3e8091f0b9cbc0676eaa9a9.webp)
 
-   ![onelake7](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-7.png)
+   ![onelake7](../../../../../_assets/32f8b2c8879ba3b299ee29fb.webp)
 
 2. 在新建应用的 API Permissions 中，添加对 Azure Storage 的相应权限（根据最小权限原则选择所需权限）。
 
-   ![onelake8](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-8.png)
+   ![onelake8](../../../../../_assets/c7f3812bd712149deaef8914.webp)
 
 3. 在 Certificates & secrets 中创建客户端密钥（Secret），并将生成的值妥善保存——此值离开页面后将无法再次查看。
 
-   ![onelake9](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-9.png)
+   ![onelake9](../../../../../_assets/707ff0fa896933b460b39793.webp)
 
 4. 回到 Fabric 的 WorkSpace 界面，进入 Manage Access，使用应用的 DisplayName 添加该应用为 WorkSpace 的访问主体。
 
-   ![onelake10](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/onelake/onelake-10.png)
+   ![onelake10](../../../../../_assets/b1f5a73c3acb77e54598da0d.webp)
 
 至此，OneLake 侧的数据准备和认证配置完成。
 

@@ -17,4 +17,4 @@ AI 原生实战营活动上海站来袭，为您带来关于 AI 应用开发的�
 
 活动完整日程将于近期发布，请留意网站更新或加入以下群聊了解详情。
 
-![群二维码](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/dingtalk-group.png)
+![群二维码](../../../_assets/cfc9c39ddd6a538150367cef.webp)

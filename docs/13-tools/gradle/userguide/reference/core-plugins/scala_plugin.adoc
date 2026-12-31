@@ -77,7 +77,7 @@ The Scala plugin adds the following dependencies to tasks added by the Java plug
 |===
 
 .Scala plugin - tasks
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/scalaPluginTasks.png[]
+image::../../../../../_assets/eeadcc904ffb844e5ca342f9.png[]
 
 [[sec:scala_project_layout]]
 == Project layout

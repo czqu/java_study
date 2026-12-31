@@ -19,7 +19,7 @@ Return the number of regions.
     Output: 2
     Explanation: The 2x2 grid is as follows:
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/15/1.png)
+![](../../../../_assets/909515e83a2150b61a4bd0ae.png)
 
 **Example 2:**
 
@@ -31,7 +31,7 @@ Return the number of regions.
     Output: 1
     Explanation: The 2x2 grid is as follows:
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/15/2.png)
+![](../../../../_assets/7a0b99fb899abada1517f5a6.png)
 
 **Example 3:**
 
@@ -44,7 +44,7 @@ Return the number of regions.
     Explanation: (Recall that because \ characters are escaped, "\\/" refers to \/, and "/\\" refers to /\.)
     The 2x2 grid is as follows:
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/15/3.png)
+![](../../../../_assets/e3ffc929c88f1a1088d12300.png)
 
 **Example 4:**
 
@@ -57,7 +57,7 @@ Return the number of regions.
     Explanation: (Recall that because \ characters are escaped, "/\\" refers to /\, and "\\/" refers to \/.)
     The 2x2 grid is as follows:
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/15/4.png)
+![](../../../../_assets/78f5927b218867eb8783ea23.png)
 
 **Example 5:**
 
@@ -69,7 +69,7 @@ Return the number of regions.
     Output: 3
     Explanation: The 2x2 grid is as follows:
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/15/5.png)
+![](../../../../_assets/2309d5a75981393fb4ffcaea.png)
 
 **Note:**
 
@@ -93,6 +93,6 @@ Return the number of regions.
 - 给出一个字符串，代表的是 `N x N` 正方形中切分的情况，有 2 种切分的情况 `'\'` 和 `'/'` ，即从左上往右下切和从右上往左下切。问按照给出的切分方法，能把 `N x N` 正方形切成几部分？
 - 这一题解题思路是并查集。先将每个 `1*1` 的正方形切分成下图的样子。分成 4 小块。然后按照题目给的切分图来合并各个小块。
 
-![](https://img.halfrost.com/Leetcode/leetcode_959.png)
+![](../../../../_assets/94f13589e566543edecae493.png)
 
 - 遇到 `'\\'`，就把第 0 块和第 1 块 `union()` 起来，第 2 块和第 3 块 `union()` 起来；遇到 `'/'`，就把第 0 块和第 3 块 `union()` 起来，第 2 块和第 1 块 `union()` 起来；遇到 `' '`，就把第 0 块和第 1 块 `union()` 起来，第 2 块和第 1 块 `union()` 起来，第 2 块和第 3 块 `union()` 起来，即 4 块都 `union()` 起来；最后还需要记得上一行和下一行还需要 `union()`，即本行的第 2 块和下一行的第 0 块 `union()` 起来；左边一列和右边一列也需要 `union()`。即本列的第 1 块和右边一列的第 3 块 `union()` 起来。最后计算出集合总个数就是最终答案了。

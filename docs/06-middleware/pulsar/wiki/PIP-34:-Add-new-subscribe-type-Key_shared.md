@@ -33,7 +33,7 @@ When a new consumer is added, we could choose the busiest consumer and split its
 When a consumer is closed, we could assign its hash range to adjacent consumer, which has less dispatch rate.
 
 Here is a picture show the rough idea:
-![picture-1](https://gist.githubusercontent.com/jiazhai/3172c8eadabc41612dece24fce60fc7f/raw/f35f55a93fddbf047a4dd75c690f489e2a0abe30/1.png)
+![picture-1](../../../_assets/95bd0b017c40eccdf42c6f93.webp)
 
 There are 3 kinds of blocks, each block represents one consumer. vertical axis represents the hash range value, while the horizontal axis represents time.
 1. at time 0, this subscribe is created, and the first consumer - C1 is added, all the hash range(0--1) is served by consumer C1.

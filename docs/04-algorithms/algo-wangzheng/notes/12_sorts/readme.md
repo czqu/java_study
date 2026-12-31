@@ -8,7 +8,7 @@
     * 分：把数组分成前后两部分，分别排序
     * 合：将有序的两部分合并
 
-![归并排序分解图](https://static001.geekbang.org/resource/image/db/2b/db7f892d3355ef74da9cd64aa926dc2b.jpg)
+![归并排序分解图](../../../../_assets/bf1c8ba98d0c6207afb27826.webp)
 
 * 分治与递归
     * 分治：解决问题的处理办法
@@ -64,7 +64,7 @@ OutputIt merge(InputIt1 first1, InputIt1 last1,
 }  // namespace detail
 ```
 
-![`merge` 的过程](https://static001.geekbang.org/resource/image/95/2f/95897ade4f7ad5d10af057b1d144a22f.jpg)
+![`merge` 的过程](../../../../_assets/f5d25bfb5243b2f9080ea53c.webp)
 
 ### 算法分析
 
@@ -87,7 +87,7 @@ OutputIt merge(InputIt1 first1, InputIt1 last1,
 * 对待排序区间进行划分，使得 `[first, cut)` 中的元素满足 `comp(element, pivot)` 而 `[cut, last)` 中的元素不满足 `comp(element, pivot)`
 * 对划分的两个区间，继续划分，直到区间 `[first, last)` 内不足 2 个元素
 
-![快排分区示例](https://static001.geekbang.org/resource/image/4d/81/4d892c3a2e08a17f16097d07ea088a81.jpg)
+![快排分区示例](../../../../_assets/9c86c2dfc5397e12e88bad3c.webp)
 
 显然，这又是一个递归：
 
@@ -124,7 +124,7 @@ void quick_sort(IterT first, IterT last) {
 
 如果不要求空间复杂度，分区函数实现起来很容易。
 
-![非原地分区](https://static001.geekbang.org/resource/image/66/dc/6643bc3cef766f5b3e4526c332c60adc.jpg)
+![非原地分区](../../../../_assets/23b9549aa6e7cc98a5501e1a.webp)
 
 若要求原地分区，则不那么容易了。下面的实现实现了原地分区函数，并且能将所有相等的主元排在一起。
 

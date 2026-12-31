@@ -11,7 +11,7 @@ tags:
   - "Web Development"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0015-8-standards-developers-should-know.png)
+![](../../../../_assets/6024db2a7416533ca57c8625.webp)
 
 ## TCP/IP
 

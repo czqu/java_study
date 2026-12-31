@@ -30,7 +30,7 @@ head:
 - **优化器：** 按照 MySQL 认为最优的方案去执行。
 - **执行器：** 执行语句，然后从存储引擎返回数据。 -
 
-![](https://oss.javaguide.cn/javaguide/13526879-3037b144ed09eb88.png)
+![](../../../_assets/a29e1b4b00b1e16126a98882.png)
 
 简单来说 MySQL 主要分为 Server 层和存储引擎层：
 
@@ -127,7 +127,7 @@ update tb_student A set A.age='19' where A.name=' 张三 ';
 - 如果事务已经处于 commit 状态，就按已提交的事务恢复。
 - 如果事务只处于 prepare 状态，恢复时会根据事务的 XID 检查 binlog 中是否有该事务的完整记录。有就提交该事务，否则回滚。
 
-![崩溃恢复时，若处于 prepare 的事务在 binlog 中有完整记录，InnoDB 会提交该事务](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-logs/recover-commit.svg)
+![崩溃恢复时，若处于 prepare 的事务在 binlog 中有完整记录，InnoDB 会提交该事务](../../../_assets/a8cac878082e5b2dc6cc1756.svg)
 
 这样就解决了数据一致性的问题。
 

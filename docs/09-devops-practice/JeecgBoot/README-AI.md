@@ -10,7 +10,7 @@ JeecgBoot平台的AIGC功能模块，是一套类似`Dify`的`AIGC应用开发�
 
 ### AI视频介绍
 
-[![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/jeecg_aivideo.png)](https://www.bilibili.com/video/BV1zmd7YFE4w)
+[![](../../_assets/56bc071b6d2eb17241dca9c0.webp)](https://www.bilibili.com/video/BV1zmd7YFE4w)
 
 
 ##### 功能大模块
@@ -132,47 +132,47 @@ AIGC模块是一个基于AI的自动化流程编排工具和聊天应用搭建�
 
 AI模型列表
 
-![](https://oscimg.oschina.net/oscnet//a5fb3e0d69ca1706b0de221535c7acaa.png)
+![](../../_assets/69bf565a608858222b9e392d.webp)
 
 选择AI模型，配置你的参数
 
-![](https://oscimg.oschina.net/oscnet//1f941472758a5fc227f54f2683953b8e.png)
+![](../../_assets/c0bc6d7bd4c83ae5f2a8b517.webp)
 
 
 AI知识库支持手工录入文本，导入pdf\\word\\excel等文档，支持问答对训练
 
-![](https://oscimg.oschina.net/oscnet//150bb33f48d6c8e2ae059e2a58f4200b.png)
+![](../../_assets/6c09389d570873588f4a86e1.webp)
 
-![](https://oscimg.oschina.net/oscnet//032d16c915b0f79318935484c81df260.png)
+![](../../_assets/1acbca5365e1afbe8a97a498.webp)
 
 
 
 AI流程，提供强大的AI流程设计器引擎，支持编排 AI 工作过程，满足复杂业务场景，支持画布上构建和实时运行查看 AI流程运行情况。
 
-![](https://oscimg.oschina.net/oscnet//f40f9aa275cd4aea94e1c209513151e2.png)
+![](../../_assets/519b687260aff026f2a9868c.webp)
 
 
 目前支持的节点有：开始、结束、AI知识库节点、AI节点、分类节点、分支节点、JAVA节点、脚本节点、子流程节点、http请求节点、直接回复节点等节点
 
-![](https://oscimg.oschina.net/oscnet//6d86480ab1bbfab5b2e6992b416b2152.png)
+![](../../_assets/b13576693a83f1a2e8f2d9b8.webp)
 
 节点项配置
 
-![](https://oscimg.oschina.net/oscnet//90a5f76b6b4fc406e2e2b87245b35459.png)
+![](../../_assets/8d07f5197e7d103a5c5b8296.webp)
 
 在线运行看结果
 
-![](https://oscimg.oschina.net/oscnet//bc9817a7bbd94936a5a3e885abe3cb38.png)
+![](../../_assets/0332ca33b8feb346ff605f44.webp)
 
 
 AI应用配置，支持AI流程配置和简单的AI配置
 
-![](https://oscimg.oschina.net/oscnet//a853d9be4d3756806799ad025e722df8.png)![](https://oscimg.oschina.net/oscnet//d3bcbf5977c6fb75a8f996e1e40590be.png)
+![](../../_assets/1a9b4851f70b101f14594098.webp)![](../../_assets/01cff5f6d8bb5b982e9ead8e.webp)
 
 可以关联多个知识库，右侧是AI智能回复，你可以搭建自己的智能体，比如搭建一个 “诗词达人” “翻译助手”
 
-![](https://oscimg.oschina.net/oscnet//c26a848136be3e22ec1e0651e78976c2.png)
+![](../../_assets/8c851000ce526fa91e2f9aed.webp)
 
 可以将创建的聊天应用，集成到第三方系统中
 
-![](https://oscimg.oschina.net/oscnet//39c6f589ef46f0454b229915ffa263f4.png)
+![](../../_assets/efa2cd317bf0cfcc846adf34.webp)

@@ -19,7 +19,7 @@
 
 魔改一把！
 
-![](https://static001.geekbang.org/resource/image/ea/6e/eaefd5f4028cc7d4cfbb56b24ce8ae6e.jpg)
+![](../../../../_assets/91a75d4dedb5aeb11535912a.webp)
 
 * `prev` 和 `next`：双向链表——LRU 的链表
 * `hnext`：单向链表——解决散列冲突的链表

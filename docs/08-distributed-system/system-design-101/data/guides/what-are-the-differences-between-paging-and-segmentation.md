@@ -11,7 +11,7 @@ tags:
   - "Operating Systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0269-memory-allocation-paging-vs-segmentation.png)
+![](../../../../_assets/c9d112365301e57b2c4bd5bf.webp)
 
 ## Paging
 

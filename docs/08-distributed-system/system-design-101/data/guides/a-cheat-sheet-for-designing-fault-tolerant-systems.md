@@ -11,7 +11,7 @@ tags:
   - "System Design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0139-cheat-sheet-for-fault-tolerant-systems.png)
+![](../../../../_assets/80204d4824ffcde7e7f22395.webp)
 
 Designing fault-tolerant systems is crucial for ensuring high availability and reliability in various applications. Here are six top principles of designing fault-tolerant systems:
 

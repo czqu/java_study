@@ -11,7 +11,7 @@ tags:
   - "Energy Efficiency"
 ---
 
-![a close up of a text](https://assets.bytebytego.com/diagrams/0186-energy-efficient-language.jpg)
+![a close up of a text](../../../../_assets/75d20286885cb57297980334.webp)
 
 The study below runs 10 benchmark problems in 28 languages. It measures the runtime, memory usage, and energy consumption of each language. This take might be controversial.
 

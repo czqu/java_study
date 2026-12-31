@@ -135,7 +135,7 @@ The hobbits are facing sunny weather now
 
 ## Diagramma delle classi
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/observer/etc/observer.png "Observer")
+![alt text](../../../../../_assets/991851d5f736ced1a36c17ac.png "Observer")
 
 ## Applicabilità
 

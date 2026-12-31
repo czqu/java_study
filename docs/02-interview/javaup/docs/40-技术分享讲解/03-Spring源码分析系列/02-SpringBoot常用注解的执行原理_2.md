@@ -544,7 +544,7 @@ public class AutoConfigurationImportSelector implements DeferredImportSelector, 
 3. 在此方法中会执行`getCandidateConfigurations(annotationMetadata, attributes)`
 4. 在`SpringFactoriesLoader.loadFactoryNames(EnableAutoConfiguration.class)`中会去加载`META-INF/spring.factories`文件，key为`org.springframework.boot.autoconfigure.EnableAutoConfiguration`，value为要加载的配置类。我们进入`spring-cloud-starter-alibaba-nacos-discovery`源码包的结构
 
-![AutoConfigurationImportSelector：spring cloud starter alibaba nacos discovery源码包的结构](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/spring-cloud-starter-alibaba-nacos-discovery%E6%BA%90%E7%A0%81%E5%8C%85%E7%9A%84%E7%BB%93%E6%9E%84.png)
+![AutoConfigurationImportSelector：spring cloud starter alibaba nacos discovery源码包的结构](../../../../../_assets/d1b7c0c2590bd2d15ffb5060.webp)
 能看到nacos的配置类都在此。
 
 回到**ConfigurationClassParser.getImports()**

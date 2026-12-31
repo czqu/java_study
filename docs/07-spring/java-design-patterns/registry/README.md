@@ -40,7 +40,7 @@ wiki.c2.com says
 
 Flowchart
 
-![Registry flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/registry/etc/registry-flowchart.png)
+![Registry flowchart](../../../_assets/ed85793b1c41c0efe94830bf.webp)
 
 ## Programmatic Example of Registry Pattern in Java
 

@@ -11,7 +11,7 @@ The **length** of a path between two nodes is represented by the number of edg
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/03/06/diamtree.jpg](https://assets.leetcode.com/uploads/2021/03/06/diamtree.jpg)
+![https://assets.leetcode.com/uploads/2021/03/06/diamtree.jpg](../../../../_assets/e6df9a0813b1865645988243.jpg)
 
 ```
 Input: root = [1,2,3,4,5]

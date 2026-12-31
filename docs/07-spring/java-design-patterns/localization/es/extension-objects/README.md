@@ -128,7 +128,7 @@ Enemy has advanced towards you!
 En este ejemplo, el patrón de Objetos de Extensión permite a la entidad enemiga realizar acciones iniciales únicas y acciones avanzadas cuando se aplican extensiones específicas. Este patrón proporciona flexibilidad y extensibilidad a la base de código a la vez que minimiza la necesidad de realizar cambios importantes en el código.
 
 ## Diagrama de clases
-![Extension_objects](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/extension-objects/etc/extension_obj.png "Extension objects")
+![Extension_objects](../../../../../_assets/333229044bcb803ac42cfd8a.png "Extension objects")
 
 ## Aplicabilidad
 Utilice el patrón de Objetos de Extensión (Extension objects) cuando:

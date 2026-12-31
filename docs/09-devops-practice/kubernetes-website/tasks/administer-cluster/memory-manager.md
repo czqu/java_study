@@ -125,9 +125,9 @@ below:
 关于 Pod 准入与部署流程的完整流程图如下所示：
 
 <!--
-![Memory Manager in the pod admission and deployment process](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/memory-manager-diagram.svg)
+![Memory Manager in the pod admission and deployment process](../../../../_assets/8e642c2e2ef5d5651abb927d.svg)
 -->
-![Pod 准入与部署流程中的内存管理器](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/memory-manager-diagram.svg)
+![Pod 准入与部署流程中的内存管理器](../../../../_assets/8e642c2e2ef5d5651abb927d.svg)
 
 <!--
 During this process, the Memory Manager updates its internal counters stored in

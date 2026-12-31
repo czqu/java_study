@@ -95,7 +95,7 @@ runoob
 
 ### String中常用的方法，用法如图所示，具体问度娘
 
-![](https://img2018.cnblogs.com/blog/710412/201902/710412-20190213220237169-1966705420.png)
+![](../../../../../_assets/aadbc22662884ad1a25c7415.webp)
 
 ### 三个方法的使用： lenth()   substring()   charAt()
 ````

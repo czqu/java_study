@@ -9,7 +9,7 @@ kube-apiserver 是 Kubernetes 最重要的核心组件之一，主要提供以�
 
 kube-apiserver 支持同时提供 https（默认监听在 6443 端口）和 http API（默认监听在 127.0.0.1 的 8080 端口），其中 http API 是非安全接口，不做任何认证授权机制，不建议生产环境启用。两个接口提供的 REST API 格式相同，参考 [Kubernetes API Reference](https://kubernetes.io/docs/reference/kubernetes-api/) 查看所有 API 的调用格式。
 
-![img](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/API-server-space%20%282%29.png)
+![img](../../../../_assets/ae313c837fa74d7a2aca0aa3.webp)
 
 （图片来自 [OpenShift Blog](https://blog.openshift.com/kubernetes-deep-dive-api-server-part-1/)）
 
@@ -85,7 +85,7 @@ EOF
 
 Kubernetes API 的每个请求都会经过多阶段的访问控制之后才会被接受，这包括认证、授权以及准入控制（Admission Control）等。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/access_control%20%283%29.png)
+![](../../../../_assets/064490c567362c766b9f3ff7.webp)
 
 ### 认证
 
@@ -140,7 +140,7 @@ kube-apiserver --feature-gates=AllAlpha=true --runtime-config=api/all=true \
 
 kube-apiserver 提供了 Kubernetes 的 REST API，实现了认证、授权、准入控制等安全校验功能，同时也负责集群状态的存储操作（通过 etcd）。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/kube-apiserver.png)
+![](../../../../_assets/1d7177e48b9340d0056edb03.webp)
 
 ### 流式列表响应 (Streaming List Responses)
 
@@ -164,11 +164,11 @@ kube-apiserver 提供了 Kubernetes 的 REST API，实现了认证、授权、�
 
 以 `/apis/batch/v2alpha1/jobs` 为例，GET 请求的处理过程如下图所示：
 
-![img](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/API-server-flow.png)
+![img](../../../../_assets/6e360681a57e9e68f66ec7e3.webp)
 
 POST 请求的处理过程为：
 
-![img](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/API-server-storage-flow%20%281%29.png)
+![img](../../../../_assets/bd6f3fc90c7f9cd585f563bd.webp)
 
 （图片来自 [OpenShift Blog](https://blog.openshift.com/kubernetes-deep-dive-api-server-part-1/)）
 

@@ -40,14 +40,14 @@ description: rateLimiter插件
 - 每次⼀个请求过来，需要从令牌桶中获取⼀个令牌，如果有令牌，则提供服务；如果没有令牌，则拒绝服务。
 
 * 流程图：
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/tokenbucket.png)
+  ![](../../../../../../../../_assets/d369f9f6d9f22a22e98736fe.webp)
 
 ### 1.6.2 采用redis漏桶算法进行限流。
 
 - ⽔（请求）先进⼊到漏桶⾥，漏桶以⼀定的速度出⽔，当⽔流⼊速度过⼤会直接溢出（拒绝服务）
 
 * 流程图：
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/leakybucket.png)
+  ![](../../../../../../../../_assets/6042292bf6a36829b1c8b455.webp)
 
 
 ### 1.6.3 基于redis实现的滑动窗口算法
@@ -55,16 +55,16 @@ description: rateLimiter插件
 - 滑动时间窗口通过维护⼀个单位时间内的计数值，每当⼀个请求通过时，就将计数值加1，当计数值超过预先设定的阈值时，就拒绝单位时间内的其他请求。如果单位时间已经结束，则将计数器清零，开启下⼀轮的计数。
 
 * 算法图：
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/huadongwindow.jpg)
+  ![](../../../../../../../../_assets/06d74585aeca3bab9aa20c6a.webp)
 
 * 流程图：
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/sldingwindow.png)
+  ![](../../../../../../../../_assets/2000c89872cfa2a33aa856c6.webp)
 
 # 2. 如何使用插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -88,7 +88,7 @@ description: rateLimiter插件
 
 ### 2.4.1 插件配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/ratelimiter-plugin-zh.png)
+![](../../../../../../../../_assets/ab75d902c13b0ecc2c10ce5f.webp)
 
 * `mode`：redis的工作模式，默认为单点模式：`standalone`，此外还有集群模式：`cluster`，哨兵模式：`sentinel`。
 
@@ -104,7 +104,7 @@ description: rateLimiter插件
 
 ### 2.4.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/ratelimiter-plugin-rule-zh.png)
+![](../../../../../../../../_assets/7a7faf1b14f68889273b1be5.webp)
 
 * 令牌桶算法/并发令牌桶算法
 
@@ -172,7 +172,7 @@ server {
 
 - 配置规则
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/rule-example-zh.png)
+![](../../../../../../../../_assets/71f38cc521cd36966dc966c1.webp)
 
 replenishRate为3, burstCapacity为10
 
@@ -180,15 +180,15 @@ replenishRate为3, burstCapacity为10
 
 * jmeter线程组配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/jmeter-thread-group.png)
+![](../../../../../../../../_assets/3122c3daafddf869d82aa119.webp)
 
 * jmeter http request配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/jmeter-http-request.png)
+![](../../../../../../../../_assets/4dfb36bc62235263275745ab.webp)
 
 #### 2.5.1.4 验证结果
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ratelimiter/jmeter-result.png)
+![](../../../../../../../../_assets/720505c1bfd7ae5b3059fdf4.webp)
 
 # 3. 如何禁用插件
 

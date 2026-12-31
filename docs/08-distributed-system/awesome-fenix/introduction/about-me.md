@@ -2,10 +2,10 @@
 
 <font size=5><b>周志明</b></font>
 <span style="top: 4px; position: relative; float:right">
-<a href="https://github.com/fenixsoft" target="_blank" title="https://github.com/fenixsoft"> <img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/github-brands.svg" style="width:22px; display:inline-block" /></a>
-<a href="https://weibo.com/icyfenix" target="_blank" title="https://weibo.com/icyfenix"> <img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/weibo-brands.svg" style="width:24px; display:inline-block; padding-left: 6px; top: 1px; position: relative; " /></a>
-<a href="https://www.linkedin.com/in/icyfenix" target="_blank" title="https://linkedin.com/in/icyfenix"> <img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/linkedin-brands.svg" style="width:22px; display:inline-block; padding-left: 6px; top: 1px; position: relative; " /></a>
-<a href="mailto:icyfenix@gmail.com" target="_blank" title="icyfenix@gmail.com"> <img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/mail-bulk-solid.svg" style="width:22px; display:inline-block; padding-left: 6px;  top: -1px; position: relative;" /></a>
+<a href="https://github.com/fenixsoft" target="_blank" title="https://github.com/fenixsoft"> <img src="../../../_assets/4ea99f488e64f901a560a4c5.svg" style="width:22px; display:inline-block" /></a>
+<a href="https://weibo.com/icyfenix" target="_blank" title="https://weibo.com/icyfenix"> <img src="../../../_assets/0b72b05c4212a6e855cb5c5e.svg" style="width:24px; display:inline-block; padding-left: 6px; top: 1px; position: relative; " /></a>
+<a href="https://www.linkedin.com/in/icyfenix" target="_blank" title="https://linkedin.com/in/icyfenix"> <img src="../../../_assets/9dac6797890a9ebb8bfb551b.svg" style="width:22px; display:inline-block; padding-left: 6px; top: 1px; position: relative; " /></a>
+<a href="mailto:icyfenix@gmail.com" target="_blank" title="icyfenix@gmail.com"> <img src="../../../_assets/1bb89ff03ec51fc38aaef180.svg" style="width:22px; display:inline-block; padding-left: 6px;  top: -1px; position: relative;" /></a>
 </span>
 <span style="font-size:12px; color:#888; display: block; ">Ph.D、Full Stack Programmer、Computer Book Writer、Technical Evangelist、Cloud Native Architect、Most Valuable Professional、HLLVM/PLDI Enthusiast</span>
 
@@ -43,9 +43,9 @@
 
 :::not-print
 <swiper :autoPlay='false'  :showIndicator='true' >
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix.jpg" /></slide>
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix2.jpg" /></slide>
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix3.jpg" /></slide>
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix4.jpg" /></slide>
+<slide><img src="../../../_assets/d575b3c190124e568cbaf916.webp" /></slide>
+<slide><img src="../../../_assets/1ad37e96a95693b49108adbd.webp" /></slide>
+<slide><img src="../../../_assets/d1a1fe5927ad73558a3fd248.jpg" /></slide>
+<slide><img src="../../../_assets/593a0b34c6beb549e57744e1.webp" /></slide>
 </swiper>
 :::

@@ -17,7 +17,7 @@ As the core building blocks of Pulsar, Pulsar APIs allow you to:
 - build applications with Pulsar using client APIs
 - administer Pulsar clusters using admin APIs
 
-![Definition of Pulsar APIs](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-api-definition.svg)
+![Definition of Pulsar APIs](../../../_assets/b3e8a0872edbe1360eb686d1.svg)
 
 ## Pulsar client APIs
 
@@ -28,7 +28,7 @@ With Pulsar client APIs, you can:
 - produce and consume messages
 - perform authentication and authorization tasks 
 
-![Client APIs - Definition](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/client-api-definition.svg)
+![Client APIs - Definition](../../../_assets/67d88fe6b3ed86cbe7565a4b.svg)
 
 Pulsar exposes client APIs with language bindings. For more details about Pulsar clients, including language-specific client libraries, feature matrix, third-party clients, see [Pulsar client - Overview](/docs/client-libraries/).
 

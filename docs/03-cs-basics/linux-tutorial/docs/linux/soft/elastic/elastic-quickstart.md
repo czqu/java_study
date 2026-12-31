@@ -32,7 +32,7 @@ ELK 是 elastic 公司旗下三款产品 [ElasticSearch](https://www.elastic.co/
 
 ### Elastic 架构
 
-![img](https://www.elastic.co/guide/en/logstash/current/static/images/deploy3.png)
+![img](../../../../../../_assets/62d88d6ed52378e26f41215c.webp)
 
 > **说明**
 >

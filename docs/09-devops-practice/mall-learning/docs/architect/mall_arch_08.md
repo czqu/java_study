@@ -16,13 +16,13 @@
 
 2. 选择安装路径进行安装
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_37.png)
+![](../../../../_assets/91e60eec408f0fb5f97a3eb7.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_38.png)
+![](../../../../_assets/38adc5fb56331497724c5be9.webp)
 
 3. 在安装路径下创建data\\db和data\\log两个文件夹
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_39.png)
+![](../../../../_assets/953a7588f2340832ffea9642.png)
 
 4. 在安装路径下创建mongod.cfg配置文件
 ```
@@ -37,7 +37,7 @@ storage:
 ```
 D:\developer\env\MongoDB\bin\mongod.exe --config "D:\developer\env\MongoDB\mongod.cfg" --install
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_40.png)
+![](../../../../_assets/676ced03b1b45d8ca25c1975.png)
 
 6. 服务相关命令
 ```
@@ -50,7 +50,7 @@ D:\developer\env\MongoDB\bin\mongod.exe --config "D:\developer\env\MongoDB\mongo
 
 7. 解压到指定目录，打开robo3t.exe并连接到localhost:27017
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_41.png)
+![](../../../../_assets/ec3d522395908d95dd8589e3.webp)
 
 ### Spring Data Mongodb
 
@@ -66,7 +66,7 @@ D:\developer\env\MongoDB\bin\mongod.exe --config "D:\developer\env\MongoDB\mongo
 
 ##### 继承MongoRepository接口可以获得常用的数据操作方法
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_42.png)
+![](../../../../_assets/0a75a3c4cab64ec695b93c34.webp)
 
 ##### 可以使用衍生查询
 > 在接口中直接指定查询方法名称便可查询，无需进行实现，以下为根据会员id按时间倒序获取浏览记录的例子。
@@ -87,7 +87,7 @@ public interface MemberReadHistoryRepository extends MongoRepository<MemberReadH
 
 > 在idea中直接会提示对应字段
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_43.png)
+![](../../../../_assets/07ef59a99c3497cd86332429.webp)
 
 ##### 使用@Query注解可以用Mongodb的JSON查询语句进行查询
 ```java
@@ -328,13 +328,13 @@ public class MemberReadHistoryController {
 
 ### 添加商品浏览记录到Mongodb
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_44.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_45.png)
+![](../../../../_assets/22000e265a81a61cd1ae0fd1.webp)
+![](../../../../_assets/6f2feba2640685a48704ca9a.png)
 
 ### 查询Mongodb中的商品浏览记录
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_46.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_47.png)
+![](../../../../_assets/1d0fe2357177dd3a2ae057e2.webp)
+![](../../../../_assets/56016fd3019b5ecc2cb375f9.webp)
 
 ## 项目源码地址
 [https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-07](https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-07)

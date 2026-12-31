@@ -11,7 +11,7 @@ tags:
   - "system design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0235-internationalization.jpeg)
+![](../../../../_assets/7d47f45928b641724dbc4adf.webp)
 
 The diagram below shows how we can internationalize a simple e-commerce website.
 

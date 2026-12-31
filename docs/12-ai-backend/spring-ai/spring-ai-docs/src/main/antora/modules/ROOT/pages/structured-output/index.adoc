@@ -50,7 +50,7 @@ A schema generator turned your `ActorsFilms` record into a JSON schema.
 Format instructions with that schema were appended to the user message of the prompt.
 The model's JSON answer was handed to a type converter that parsed it back into your record.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/structured-output-basic.png[Structured Output Basic Flow, width=800, align="center"]
+image::../../../../../../../../../../_assets/192fbf57e6e433a4b8da66ce.webp[Structured Output Basic Flow, width=800, align="center"]
 
 This works on every model Spring AI supports -- there is nothing provider-specific about it.
 

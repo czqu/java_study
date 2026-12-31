@@ -14,30 +14,30 @@
 下载地址（码云）：https://gitee.com/macrozheng/mall-admin-web
 
 ### 从IDEA中打开mall-admin-web项目
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_12.png)
+![](../../../../_assets/b52a6b69b02b4f877f8817bf.webp)
 ### 打开控制台输入命令安装相关依赖
 ```shell
 npm install
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_13.png)
+![](../../../../_assets/e44020a25fcec31c4ae8747e.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_14.png)
+![](../../../../_assets/ba0501359038e8ce1952d2b4.webp)
 
 ### 已经搭建了mall后台环境的启动
 
 #### 运行本地mall-admin服务
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_15.png)
+![](../../../../_assets/35c1016fbc416aadf6a6c7d6.webp)
 
 #### 使用命令启动mall-admin-web
 - 在IDEA控制台中输入如下命令：
 ```shell
 npm run dev
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_16.png)
+![](../../../../_assets/06b147878ef68d7da5615fd5.png)
 - 访问地址http://localhost:8090 查看效果：
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_17.png)
+![](../../../../_assets/9bdf6fb6d944c495228dffa5.webp)
 - 进行登录操作，发现调用的是本地接口：
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_18.png)
+![](../../../../_assets/1080d3725e9396f814a6b1fc.webp)
 
 ### 未搭建mall后台环境的启动
 
@@ -45,7 +45,7 @@ npm run dev
 
 #### 修改dev.env.js文件中的BASE_API为线上地址
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_19.png)
+![](../../../../_assets/7f691f636ab89ab4761e85d7.webp)
 
 #### 使用命令启动mall-admin-web
 
@@ -53,29 +53,29 @@ npm run dev
 ```shell
 npm run dev
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_16.png)
+![](../../../../_assets/06b147878ef68d7da5615fd5.png)
 - 访问地址http://localhost:8090 查看效果：
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_17.png)
+![](../../../../_assets/9bdf6fb6d944c495228dffa5.webp)
 - 进行登录操作，发现调用的是线上接口：
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_20.png)
+![](../../../../_assets/ea2f33cd45943fb9f79700aa.webp)
 
 ## Linux下的部署
 
 - 修改prod.env.js文件的配置
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_21.png)
+![](../../../../_assets/14b39673e39b00bfde760fe7.webp)
 - 使用命令进行打包
 ```shell
 npm run build
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_22.png)
+![](../../../../_assets/4e706126b8f688d94c598fe4.png)
 - 打包后的代码位置
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_23.png)
+![](../../../../_assets/308b1c38cf59c681a0ae6cd4.webp)
 
 - 将dist目录打包为dist.tar.gz文件
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_24.png)
+![](../../../../_assets/013248c4e8d04cc0d28968ae.webp)
 - Linux上nginx的安装可以参考[mall在Linux环境下的部署（基于Docker容器）](https://mp.weixin.qq.com/s/0fVMK107i5bBq8kGQqg8KA)中的nginx部分
 - 将dist.tar.gz上传到linux服务器（nginx相关目录）
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_27.png)
+![](../../../../_assets/2cb62da60fa7a14cbbf0522e.png)
 - 使用该命令进行解压操作
 ```shell
 tar -zxvf dist.tar.gz
@@ -97,9 +97,9 @@ docker start mall-admin
 docker restart nginx
 ```
 - 访问首页并登录：http://192.168.3.101
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_25.png)
+![](../../../../_assets/b690d4499ad43bf6e3c07c65.webp)
 - 发现调用的是Linux服务器地址
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/tech_screen_26.png)
+![](../../../../_assets/88e34e96a9f1f81baefaf188.webp)
 
 ## 项目源码地址
 

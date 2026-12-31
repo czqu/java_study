@@ -11,7 +11,7 @@ tags:
   - Analytics
 ---
 
-![](https://assets.bytebytego.com/diagrams/0380-top-6-elasticsearch-use-cases.png)
+![](../../../../_assets/b0f1f2bf4d89cf435d58fff1.webp)
 
 Elasticsearch is widely used for its powerful and versatile search capabilities. The diagram above shows the top 6 use cases:
 

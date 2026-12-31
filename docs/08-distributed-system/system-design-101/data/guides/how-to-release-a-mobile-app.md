@@ -11,7 +11,7 @@ tags:
   - "App Release"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0228-how-to-release-a-mobile-app.png)
+![](../../../../_assets/a2c418f758b838ded6eca9a6.webp)
 
 The mobile app release process differs from conventional methods. This illustration simplifies the journey to help you understand.
 

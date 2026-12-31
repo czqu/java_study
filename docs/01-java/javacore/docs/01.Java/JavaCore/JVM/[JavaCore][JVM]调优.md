@@ -207,11 +207,11 @@ Full GC 回收日志:
 
 YOUNG GC
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/01/d042ff29fdfa455f838268115af0234b.jfif)
+![](../../../../../../_assets/22df5a2eca476071593123ed.webp)
 
 FULL GC
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/01/f8e6a6081d494317901717136d6cd67e.jfif)
+![](../../../../../../_assets/c771aab66edd1e7d23cb5335.webp)
 
 #### CPU 过高
 

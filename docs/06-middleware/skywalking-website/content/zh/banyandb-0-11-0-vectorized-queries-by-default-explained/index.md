@@ -10,7 +10,7 @@ tags:
 
 *译自英文原文：[BanyanDB 0.11.0: What's New and How to Upgrade](/blog/banyandb-0-11-0-vectorized-queries-by-default-explained/)。*
 
-![BanyanDB 0.11.0 发布封面：包含 229 次提交、14 位贡献者，以及默认启用向量化的三类查询引擎](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/banyandb-0-11-0-vectorized-queries-by-default-explained/banner.jpg)
+![BanyanDB 0.11.0 发布封面：包含 229 次提交、14 位贡献者，以及默认启用向量化的三类查询引擎](../../../../../_assets/e29e7111700a5bed760dcf64.webp)
 
 [BanyanDB](https://github.com/apache/skywalking-banyandb) 0.11.0 已正式发布。向量化查询从可选功能升级为默认路径；Trace 后采样有了可插拔流水线；集群级 Schema 一致性屏障补上了正确性缺口；编码智能体可以通过两条新路径用自然语言查询 BanyanDB；etcd 支持也已移除，Schema Registry 统一使用 Property 模式。
 

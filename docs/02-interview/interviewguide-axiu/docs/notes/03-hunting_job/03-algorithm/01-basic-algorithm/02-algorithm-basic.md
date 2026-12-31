@@ -48,7 +48,7 @@ comment: false
 
 #### 十大排序一图总览
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/03-algorithm/01-basic-algorithm/picture/202205072325169.png)
+![](../../../../../../../_assets/27628380807cc02acad17582.webp)
 
 
 

@@ -95,10 +95,10 @@ After that, start the `Sidecar` service and the local heterogeneous service resp
 Start in IDE: Find main class  `com.alibaba.cloud.sidecar.DemoApplication`, and execute the main method.
 
 Note: This article takes the `spring-cloud-alibaba-sidecar-nacos-example` project as an example, so it starts the `DemoApplication` startup class under it.
-![idea.png](https://cdn.nlark.com/yuque/0/2022/png/1752280/1662550869316-98d574af-d1ba-4c00-a0af-5e33e13075fd.png)
+![idea.png](../../../../_assets/b0fd01912e6c82f521d9fb01.webp)
 
 ### Step4: View service registration
-![nacos.png](https://cdn.nlark.com/yuque/0/2022/png/1752280/1662605412601-06780784-915c-40f6-b6b2-67176f6c5419.png)
+![nacos.png](../../../../_assets/aa4708a2e2fc2f03c1bd3d4c.webp)
 
 
 
@@ -111,7 +111,7 @@ Browser Access below address:
 http://127.0.0.1:8070/node-service/health.json
 If you see the following message, the access was successful.
 
-![](https://cdn.nlark.com/yuque/0/2022/png/1752280/1662549893322-1b7a761a-ecd7-44ae-88b6-872eca43a866.png)
+![](../../../../_assets/11adf5f56062357229a5ce52.png)
 
 ## More
 

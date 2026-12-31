@@ -5,15 +5,15 @@
 
 平时大家在力扣上刷题，就是 核心代码模式，即给你一个函数，直接写函数实现，例如这样：
 
-![](https://file1.kamacoder.com/i/algo/20231109193631.png)
+![](../../../../_assets/ce207932161b0afd378f97cd.webp)
 
 而ACM模式，是程序头文件，main函数，数据的输入输出都要自己处理，例如这样：
 
-![](https://file1.kamacoder.com/i/algo/20231109193743.png)
+![](../../../../_assets/82127f555d9ded6b02a43b71.webp)
 
 大家可以发现 右边代码框什么都没有，程序从头到尾都需要自己实现，本题如果写完代码是这样的： （细心的录友可以发现和力扣上刷题是不一样的）
 
-![](https://file1.kamacoder.com/i/algo/20231109193931.png)
+![](../../../../_assets/df7ab9d9905e03f4cc016e27.webp)
 
 
 **如果大家从一开始学习算法就一直在力扣上的话，突然切到ACM模式会非常不适应**。
@@ -21,15 +21,15 @@
 知识星球里也有很多录友，因为不熟悉ACM模式在面试的过程中吃了不少亏。
 
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230727163624.png' width=500 alt=''></img></div>
+<div align="center"><img src='../../../../_assets/31cfcff71be2bfd0e54ba7c2.webp' width=500 alt=''></img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230727163938.png' width=500 alt=''></img></div>
+<div align="center"><img src='../../../../_assets/12408dff323e793b912a5479.webp' width=500 alt=''></img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230727164042.png' width=500 alt=''></img></div>
+<div align="center"><img src='../../../../_assets/4eb98d638bc363ee03300af6.webp' width=500 alt=''></img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230727164151.png' width=500 alt=''></img></div>
+<div align="center"><img src='../../../../_assets/8eb0fe87d8c886742697c3a6.webp' width=500 alt=''></img></div>
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230727164459.png' width=500 alt=''></img></div>
+<div align="center"><img src='../../../../_assets/135d4dbea43e57fc416fb945.webp' width=500 alt=''></img></div>
 
 ## 面试究竟怎么考？
 
@@ -53,7 +53,7 @@
 
 你只要能把卡码网首页的25道题目 都刷了 ，就把所有的ACM输入输出方式都练习到位了，不会有任何盲区。
 
-![](https://file1.kamacoder.com/i/algo/20231109195056.png)
+![](../../../../_assets/ecb6f4ea935feb37e56c1893.webp)
 
 而且你不用担心，题目难度太大，直接给自己劝退，**卡码网的前25道题目都是我精心制作的，难度也是循序渐进的**，大家去刷一下就知道了。
 

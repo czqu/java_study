@@ -171,7 +171,7 @@ Achieving high performance in ORM means minimizing the number of round trips to 
 - explicitly specify all the data you're going to need right at the start of a session/transaction, and fetch it immediately in one or two queries,
 - and only then start navigating associations between persistent entities.
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/introduction/images/fetching.png[Fetching process,width=700,align="center"]
+image::../../../../../../../_assets/3b89b010e0ab8e1ef74ab062.webp[Fetching process,width=700,align="center"]
 
 Without question, the most common cause of poorly-performing data access code in Java programs is the problem of _N+1 selects_.
 Here, a list of _N_ rows is retrieved from the database in an initial query, and then associated instances of a related entity are fetched using _N_ subsequent queries.

@@ -56,7 +56,7 @@ public class ParamMappingPlugin extends AbstractShenyuPlugin {
 * 现在我们需要配置这些消息发给谁，通过什么渠道发(邮件，钉钉。。。)
 * 在 ShenYu Admin 页面操作配置。
 
-![alarm-config](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/alert/alarm-config.png)
+![alarm-config](../../../../../../../_assets/040eac1a32b28cf795f66ab0.webp)
 
 Have fun!
 

@@ -26,11 +26,11 @@ Dubbo 提供了基于权重的负载均衡算法，可以实现按比例的流�
 
 示例项目中，我们发布了 Order 服务 v2 版本，并在 v2 版本中优化了下单体验：用户订单创建完成后，显示订单收货地址信息。
 
-![weight2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/weight/weight2.png)
+![weight2.png](../../../../../../../../../_assets/90e2aaf6ba86466b00060957.webp)
 
 现在如果你体验疯狂下单 (不停的点击 "Buy Now")，会发现 v1 与 v2 总体上是 50% 概率出现，说明两者目前具有相同的默认权重。但我们为了保证商城系统整体稳定性，接下来会先控制引导 20% 流量到 v2 版本，80% 流量依然访问 v1 版本。
 
-![weight1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/weight/weight1.png)
+![weight1.png](../../../../../../../../../_assets/df1c401525009788cb664de1.webp)
 
 ### 实现 Order 服务 80% v1 、20% v2 的流量分布
 在调整权重前，首先我们要知道 Dubbo 实例的权重 (weight) 都是绝对值，每个实例的默认权重 (weight) 是 100。举个例子，如果一个服务部署有两个实例：实例 A 权重值为 100，实例 B 权重值为 200，则 A 和 B 收到的流量分布为 1:2。
@@ -42,7 +42,7 @@ Dubbo 提供了基于权重的负载均衡算法，可以实现按比例的流�
 2. 在左侧导航栏选择【资源详情】>【应用】，进入 `shop-order` 的【场景配置】>【流量权重】；
 3. 添加权重配置，将 `orderVersion=v2` 的实例权重调整为 `25` 并保存（详见 [应用 - 流量权重](/zh-cn/overview/mannual/admin/tutorial/application/#流量权重)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 权重比例设置截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-traffic-weight.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 权重比例设置截图" src="../../../../../../../../../_assets/9ec3148d59cce6cc6ddd7402.webp"/>
 
 再次疯狂点击 "Buy Now" 尝试多次创建订单，现在大概只有 20% 的机会看到 v2 版本的订单详情信息
 

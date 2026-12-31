@@ -14,7 +14,7 @@
 
 - 上传流程示意图：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_22.png)
+![](../../../../_assets/90f2d51e7f8a26c0d016408e.png)
 
 - 在pom.xml中添加MinIO的相关依赖：
 
@@ -119,15 +119,15 @@ minio:
 
 - 启动我的SpringBoot应用，使用Postman来访问上传接口进行文件上传，上传接口地址：http://localhost:8080/minio/upload
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_14.png)
+![](../../../../_assets/e830a29edfa68815f0c292e6.png)
 
 - 上传完成后，我们打开MinIO的管理界面可以看到上传后的图片，也可以通过返回的url来访问图片：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_15.png)
+![](../../../../_assets/5b98444194e6aeffae30b8c4.png)
 
 - 我们可以调用删除接口来删除该图片，需要注意的是`objectName`值是存储桶中的图片相对路径，删除文件接口地址：http://localhost:8080/minio/delete
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_16.png)
+![](../../../../_assets/ff2a731aab00ce8044a2ed48.png)
 
 
 ## 结合Vue使用
@@ -169,23 +169,23 @@ public class GlobalCorsConfig {
 
 - 我们需要把原来的OSS上传和现在的MinIO上传做个兼容操作，先在Vue实例的数据对象中添加三个属性：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_17.png)
+![](../../../../_assets/166c1b2c11cde2e87d5040aa.png)
 
 - 然后根据`useOss`属性设置`el-upload`上传组件的提交地址和提交参数：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_18.png)
+![](../../../../_assets/0641a26619e71835a6be86c3.png)
 
 - 在`el-upload`上传文件之前的钩子函数中添加如下代码，对于使用MinIO上传的操作不进行获取OSS上传策略的操作；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_19.png)
+![](../../../../_assets/e77bc4b19f0e53ca5422705a.png)
 
 - 最后在`el-upload`文件上传成功的钩子函数中添加如下代码，对于使用MinIO上传的操作直接从返回结果中获取文件url；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_20.png)
+![](../../../../_assets/72ced8956c77aaebabbb1f9e.png)
 
 - 运行`mall-admin-web`项目，使用商品分类下的添加功能来测试下文件上传，发现已经可以成功上传，图片也已经可以正常回显：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_21.png)
+![](../../../../_assets/393d419bcb7e7858d94cc787.png)
 
 ## 后端项目地址
 

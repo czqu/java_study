@@ -103,7 +103,7 @@ ComputeGroup 的 phase 可能包括 `Ready`、`Reconciling`、`Scaling`、`Decom
 
 建议按下面的顺序推进：
 
-![Recommended troubleshooting path](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-operator/mermaid/14-troubleshooting-path.jpg)
+![Recommended troubleshooting path](../../../../../../_assets/e5bb401b6c6c3ffa597f8e8e.webp)
 
 ## 常见入口
 

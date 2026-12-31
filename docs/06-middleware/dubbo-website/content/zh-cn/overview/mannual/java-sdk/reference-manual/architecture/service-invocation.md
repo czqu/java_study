@@ -11,7 +11,7 @@ weight: 4
 ---
 
 
-![dubbo-architucture](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/invoke-arch.jpg)
+![dubbo-architucture](../../../../../../../../../_assets/ad245be24d2ee5076d60f124.webp)
 
 如上图所示，从服务调用的角度来看，Dubbo 在链路中提供了丰富的扩展点，覆盖了负载均衡方式、选址前后的拦截器、服务端处理拦截器等。
 简单来说 Dubbo 发起远程调用的时候，主要工作流程可以分为消费端和服务端两个部分。
@@ -37,7 +37,7 @@ weight: 4
 拦截器可以实现服务提供方和服务消费方调用过程拦截，Dubbo 本身的大多功能均基于此扩展点实现，每次远程方法执行，该拦截都会被执行，请注意对性能的影响。
 其中在消费端侧，`ClusterFilter` 用于选址前的拦截和 `Filter` 用于选址后的拦截。如无特殊需要使用 `ClusterFilter` 进行扩展拦截，以提高性能。
 
-![filter-architucture](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/filter-arch.jpg)
+![filter-architucture](../../../../../../../../../_assets/09df77788321ffe820f79346.webp)
 
 在 Dubbo 3 中，`Filter` 和 `ClusterFilter` 的接口签名被统一抽象到 `BaseFilter` 中，开发者可以分别实现 `Filter` 或 `ClusterFilter` 的接口来实现自己的拦截器。
 如果需要拦截返回状态，可以直接实现 `BaseFilter.Listener` 的接口，Dubbo 将自动识别，并进行调用。

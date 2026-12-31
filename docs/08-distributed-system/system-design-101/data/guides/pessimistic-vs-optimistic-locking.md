@@ -11,7 +11,7 @@ tags:
   - "Database Transactions"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0301-pessimistic-vs-optimistic-locking.png)
+![](../../../../_assets/ddf0da795bbcf2f300d095c2.webp)
 
 Locks are essential to maintain data consistency and integrity in multi-user environments. They prevent simultaneous modifications that can lead to data inconsistencies.
 

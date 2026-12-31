@@ -13,7 +13,7 @@ tags:
 
 How do services communicate with each other? The diagram below shows 6 cloud messaging patterns.
 
-![](https://assets.bytebytego.com/diagrams/0378-top-6-cloud-messaging-patterns.png)
+![](../../../../_assets/4d60988806017815f4b0c643.webp)
 
 ## Asynchronous Request-Reply
 

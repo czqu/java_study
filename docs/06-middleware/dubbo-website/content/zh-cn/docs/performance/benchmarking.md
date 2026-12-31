@@ -42,7 +42,7 @@ weight: 1
 
 ### 2.2 数据分析
 
-![//imgs/v3/performance/registry-mem.svg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/performance/registry-mem.svg)
+![//imgs/v3/performance/registry-mem.svg](../../../../../../_assets/152d7cd80a890ca6b7707781.svg)
 
 <br />图一 服务发现模型内存占用变化<br /><br />
 
@@ -50,7 +50,7 @@ weight: 1
 - Dubbo3 应用级服务发现模型，常驻内存较 2.x 版本下降约  75%
 
 
-![//imgs/v3/performance/registry-gc.svg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/performance/registry-gc.svg)
+![//imgs/v3/performance/registry-gc.svg](../../../../../../_assets/fe313aa691b15cc980a4765e.svg)
 
 <br />图二 服务发现模型 GC 变化<br /><br />
 
@@ -88,7 +88,7 @@ weight: 1
 
 #### 3.2.1 Dubbo 协议不同版本实现对比
 
-![//imgs/v3/performance/rpc-dubbo.svg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/performance/rpc-dubbo.svg)
+![//imgs/v3/performance/rpc-dubbo.svg](../../../../../../_assets/0775a9343fe058ff66b5e22c.svg)
 
 <br />图三  Dubbo协议在不同版本的实现对比<br />
 
@@ -96,7 +96,7 @@ weight: 1
 
 #### 3.2.2 Dubbo协议 vs Triple协议
 
-![//imgs/v3/performance/rpc-triple.svg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/performance/rpc-triple.svg)
+![//imgs/v3/performance/rpc-triple.svg](../../../../../../_assets/1f7894bee6fd1353c4d1c9ef.svg)
 
 <br />图四 Triple vs Dubbo<br />
 

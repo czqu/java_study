@@ -56,7 +56,7 @@ public ResultMap<IDCardOCRVo> IDCardOCR(IDCardOCRDto dto){
 6. 能够灵活的设置加锁时间，等待锁时间，释放锁失败后锁的存在时间。
 
 ### 流程图
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp-plus/%E6%8A%80%E6%9C%AF%E7%B2%BE%E5%8D%8E/3.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/7106d6621c389f2dac535fd4.webp" alt="表关系" width="100%" />
 
 ## Redisson 原理
 ### 构建过程
@@ -210,7 +210,7 @@ if (ttlRemaining == null) {
 }
 ```
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp-plus/%E6%8A%80%E6%9C%AF%E7%B2%BE%E5%8D%8E/4.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/849e733b5ec738980b3f14d2.webp" alt="表关系" width="100%" />
 
 以上我们分析了redisson加锁的过程，总结来说，流程不复杂，代码也很直观，主要是异步通过lua脚本执行了加锁的逻辑。
 

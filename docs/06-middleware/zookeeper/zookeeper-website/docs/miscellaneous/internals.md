@@ -141,7 +141,7 @@ leader will clean up any mess left over during its activation.
 
 ZooKeeper messaging operates similar to a classic two-phase commit.
 
-![Two phase commit](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/2pc.jpg)
+![Two phase commit](../../../../../_assets/78455074eb13374eaadd39e1.webp)
 
 All communication channels are FIFO, so everything is done in order. Specifically
 the following operating constraints are observed:

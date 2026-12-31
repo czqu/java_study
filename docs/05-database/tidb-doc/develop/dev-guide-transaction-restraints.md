@@ -12,7 +12,7 @@ aliases: ['/zh/tidb/dev/transaction-restraints','/zh/tidb/stable/dev-guide-trans
 
 TiDB 支持的隔离级别是 RC（Read Committed）与 SI（Snapshot Isolation），其中 SI 与 RR（Repeatable Read）隔离级别基本等价。
 
-![隔离级别](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/transaction_isolation_level.png)
+![隔离级别](../../../_assets/f39c8db3dec021bbfec95a6e.webp)
 
 ## SI 可以克服幻读
 
@@ -357,7 +357,7 @@ mysql> SELECT * FROM doctors;
 
 在两个事务中，应用首先检查是否有两个或以上的医生正在值班；如果是的话，它就假定一名医生可以安全地休班。由于数据库使用快照隔离，两次检查都返回 2，所以两个事务都进入下一个阶段。Alice 更新自己的记录休班了，而 Bob 也做了一样的事情。两个事务都成功提交了，现在没有医生值班了。违反了至少有一名医生在值班的要求。下图(引用自《Designing Data-Intensive Application》)说明了实际发生的情况：
 
-![Write Skew](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/write-skew.png)
+![Write Skew](../../../_assets/e559f15a0a4c36eac9f4e006.webp)
 
 现在更改示例程序，使用 `SELECT FOR UPDATE` 来克服写偏斜问题：
 
@@ -729,7 +729,7 @@ mysql> SELECT * FROM T2;
 
 目前，自动提交下的 `SELECT FOR UPDATE` 不会加锁。下图显示了在两个不同会话中的效果：
 
-![TiDB中的情况](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/autocommit_selectforupdate_nowaitlock.png)
+![TiDB中的情况](../../../_assets/0777eee2120843b47247b130.webp)
 
 这是已知的与 MySQL 不兼容的地方。
 

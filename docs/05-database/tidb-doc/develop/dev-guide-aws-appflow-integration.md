@@ -78,17 +78,17 @@ git clone https://github.com/pingcap-inc/tidb-appflow-integration
 
 4. 进入 [AWS Lambda 控制台](https://console.aws.amazon.com/lambda/home)，你可以看到刚刚上传的 Lambda。注意需要在窗口右上角选择正确的 region。
 
-    ![lambda dashboard](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-lambda-dashboard.png)
+    ![lambda dashboard](../../../_assets/be4f119f01394606382b8a21.webp)
 
 ### 使用 Lambda 注册连接器
 
 1. 在 [AWS 管理控制台](https://console.aws.amazon.com) 中，前往 [Amazon AppFlow > Connectors](https://console.aws.amazon.com/appflow/home#/gallery)，然后点击 **Register new connector**。
 
-    ![register connector](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-register-connector.png)
+    ![register connector](../../../_assets/28ab8344758d52051fbed51a.webp)
 
 2. 在 **Register a new connector** 对话框中，选择你上传的 Lambda 函数，并使用连接器名称指定 connector label。
 
-    ![register connector dialog](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-register-connector-dialog.png)
+    ![register connector dialog](../../../_assets/1ca5c5190a28d79ca222f0bd.webp)
 
 3. 点击 **Register**。此时，TiDB 连接器注册成功。
 
@@ -96,13 +96,13 @@ git clone https://github.com/pingcap-inc/tidb-appflow-integration
 
 前往 [Amazon AppFlow > Flows](https://console.aws.amazon.com/appflow/home#/list)，点击 **Create flow**。
 
-![create flow](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-create-flow.png)
+![create flow](../../../_assets/bdd2b73117fc4fe7a02a8d5e.webp)
 
 ### 设置 flow 名称
 
 输入 flow 名称，然后点击 **Next**。
 
-![name flow](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-name-flow.png)
+![name flow](../../../_assets/90292054821f526fb3c2e3a5.webp)
 
 ### 设置源表和目标表
 
@@ -110,21 +110,21 @@ git clone https://github.com/pingcap-inc/tidb-appflow-integration
 
 1. 选择源名称。本文档以 **Salesforce** 作为示例源。
 
-    ![salesforce source](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-salesforce-source.png)
+    ![salesforce source](../../../_assets/a3d9a3893eaed25dab80d326.webp)
 
     注册 Salesforce 后，Salesforce 会在你的平台中添加一些示例数据。接下来的步骤将以 **Account** 对象作为示例源对象。
 
-    ![salesforce data](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-salesforce-data.png)
+    ![salesforce data](../../../_assets/cfe14476d43e4561d4637bec.webp)
 
 2. 点击 **Connect**。
 
     1. 在 **Connect to Salesforce** 对话框中，指定该连接的名称，然后点击 **Continue**。
 
-        ![connect to salesforce](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-connect-to-salesforce.png)
+        ![connect to salesforce](../../../_assets/67dd83a0b7b9e5c10f6eb702.webp)
 
     2. 点击 **Allow**，以确认 AWS 可以读取你的 Salesforce 数据。
 
-        ![allow salesforce](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-allow-salesforce.png)
+        ![allow salesforce](../../../_assets/dfdf98fce7af76158a82a811.webp)
 
     > **注意：**
     >
@@ -132,7 +132,7 @@ git clone https://github.com/pingcap-inc/tidb-appflow-integration
 
 3. 在 **Destination details** 区域，选择 **TiDB-Connector** 作为目标端。此时会显示 **Connect** 按钮。
 
-    ![tidb dest](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-tidb-dest.png)
+    ![tidb dest](../../../_assets/7a0260cb7e91478f182f3acd.webp)
 
 4. 在点击 **Connect** 之前，你需要在 TiDB 中为 Salesforce 的 **Account** 对象创建一个 `sf_account` 表。注意该表结构与 [Tutorial of Amazon AppFlow](https://docs.aws.amazon.com/appflow/latest/userguide/flow-tutorial-set-up-source.html) 中的示例数据不同。
 
@@ -151,19 +151,19 @@ git clone https://github.com/pingcap-inc/tidb-appflow-integration
 5. 创建好 `sf_account` 表后，点击 **Connect**。会弹出连接对话框。
 6. 在 **Connect to TiDB-Connector** 对话框中，输入 {{{ .starter }}} 实例的连接属性。对于 {{{ .starter }}}，需要将 **TLS** 选项设置为 `Yes`，这样 TiDB 连接器会使用 TLS 连接。然后点击 **Connect**。
 
-    ![tidb connection message](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-tidb-connection-message.png)
+    ![tidb connection message](../../../_assets/b8beacd32a664557cf9a4918.webp)
 
 7. 现在你可以获取到在连接中指定的数据库里的所有表。从下拉列表中选择 **sf_account** 表。
 
-    ![database](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-database.png)
+    ![database](../../../_assets/eed3e0c3ec384a61a059a7bc.webp)
 
     下图展示了将 Salesforce **Account** 对象的数据传输到 TiDB 中 `sf_account` 表的配置：
 
-    ![complete flow](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-complete-flow.png)
+    ![complete flow](../../../_assets/00dc3a65a5f50da7a1451101.webp)
 
 8. 在 **Error handling** 区域，选择 **Stop the current flow run**。在 **Flow trigger** 区域，选择 **Run on demand** 触发类型，表示你需要手动运行 flow。然后点击 **Next**。
 
-    ![complete step1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-complete-step1.png)
+    ![complete step1](../../../_assets/257756f7094be53a31a8115d.webp)
 
 ### 设置映射规则
 
@@ -181,7 +181,7 @@ git clone https://github.com/pingcap-inc/tidb-appflow-integration
 
 - 设置映射规则时，你可以在左侧选择源字段名，在右侧选择目标字段名。然后点击 **Map fields**，即可设置一条规则。
 
-    ![add mapping rule](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-add-mapping-rule.png)
+    ![add mapping rule](../../../_assets/bb8c376b199f40e88bcbe787.webp)
 
 - 本文示例需要以下映射规则（源字段名 -> 目标字段名）：
 
@@ -192,31 +192,31 @@ git clone https://github.com/pingcap-inc/tidb-appflow-integration
     - Account Rating -> rating
     - Industry -> industry
 
-    ![mapping a rule](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-mapping-a-rule.png)
+    ![mapping a rule](../../../_assets/19cfa39ff081624ab2b0905c.webp)
 
-    ![show all mapping rules](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-show-all-mapping-rules.png)
+    ![show all mapping rules](../../../_assets/abf54c464de8a088a3adeac6.webp)
 
 ### （可选）设置过滤器
 
 如果你想为数据字段添加一些过滤条件，可以在此处设置。否则，跳过此步骤，并点击 **Next**。
 
-![filters](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-filters.png)
+![filters](../../../_assets/ec02d8e8be88d7c4a93117b0.webp)
 
 ### 确认并创建 flow
 
 确认即将创建的 flow 的信息。如果一切无误，点击 **Create flow**。
 
-![review](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-review.png)
+![review](../../../_assets/2d86d65f406ae79215506e31.webp)
 
 ## 第 3 步：运行 flow
 
 在新建 flow 的页面右上角，点击 **Run flow**。
 
-![run flow](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-run-flow.png)
+![run flow](../../../_assets/cf455be246491010faff8537.webp)
 
 下图展示了 flow 成功运行的示例：
 
-![run success](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/aws-appflow-step-run-success.png)
+![run success](../../../_assets/4ea675d8d952a9be10c90bb8.webp)
 
 查询 `sf_account` 表，你可以看到 Salesforce **Account** 对象中的记录已经写入该表：
 

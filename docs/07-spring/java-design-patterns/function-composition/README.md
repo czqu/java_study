@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Function Composition sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/function-composition/etc/function-composition-sequence-diagram.png)
+![Function Composition sequence diagram](../../../_assets/1139046756820907f0c70f60.webp)
 
 ## Programmatic Example of Function Composition Pattern in Java
 

@@ -16,21 +16,21 @@ author: zarttic, xk2013
 
     编辑器默认的语言为 `C++`．
 
-    ![cp-setting-lang-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-setting-lang-1.png)
+    ![cp-setting-lang-1](../../../../../_assets/a352b3d8b0c02b7abb92b65f.webp)
 
-    ![cp-setting-lang-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-setting-lang-2.png)
+    ![cp-setting-lang-2](../../../../../_assets/e4a776828fede711fb2bfaf1.png)
 
 -   设置 `C++` 命令
 
     需要根据编译器设置必要的编译命令．
 
-    ![cp-setting-lang-3](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-setting-lang-3.png)
+    ![cp-setting-lang-3](../../../../../_assets/60325bd472b71d44b4875df4.webp)
 
 -   设置模板
 
     新建文件时用于自动初始化的模板．注意，CP Editor 需要用 `xxx.cpp` 文件作为模板．
 
-    ![cp-setting-lang-4](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-setting-lang-4.png)
+    ![cp-setting-lang-4](../../../../../_assets/8a73d86d93fca675b70fb0af.webp)
 
 > 完成了以上的基本操作你就可以使用最基本的功能了．
 
@@ -53,15 +53,15 @@ author: zarttic, xk2013
 
     可以把题面的样例复制下来，由 CP Editor 自动评测，而且还可以设置时间限制！
 
-    ![cp-setting-limits](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-setting-limits.png)
+    ![cp-setting-limits](../../../../../_assets/b2c1572d1a9f85e30c3a12a1.webp)
 
-    ![cp-judge-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-judge-1.png)
+    ![cp-judge-1](../../../../../_assets/ba70a5d814dfbda9a3687405.png)
 
-    ![cp-judge-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-judge-2.png)
+    ![cp-judge-2](../../../../../_assets/819492b2f3b6f72428b28459.webp)
 
-    ![cp-judge-3](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-judge-3.png)
+    ![cp-judge-3](../../../../../_assets/d30002ea05b0d5c088983565.webp)
 
-    ![cp-judge-4](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/cp-judge-4.png)
+    ![cp-judge-4](../../../../../_assets/ac3c4656ee60e024f60d0be2.webp)
 
 ## 参考资料
 

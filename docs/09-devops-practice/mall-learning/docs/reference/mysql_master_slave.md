@@ -15,7 +15,7 @@
 - MySql通过三个线程来完成主从库间的数据复制，其中Binlog Dump线程跑在主库上，I/O线程和SQL线程跑着从库上；
 - 当在从库上启动复制时，首先创建I/O线程连接主库，主库随后创建Binlog Dump线程读取数据库事件并发送给I/O线程，I/O线程获取到事件数据后更新到从库的中继日志Relay Log中去，之后从库上的SQL线程读取中继日志Relay Log中更新的数据库事件并应用，如下图所示。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_master_slave_06.png)
+![](../../../../_assets/324e92651da1f12272579361.webp)
 
 ## 主实例搭建
 
@@ -144,7 +144,7 @@ show master status;
 
 - 主数据库状态显示如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_master_slave_01.png)
+![](../../../../_assets/b7042da2f99b7146056c4cf7.png)
 
 - 进入`mysql-slave`容器中：
 
@@ -181,7 +181,7 @@ show slave status \G;
 
 - 从数据库状态显示如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_master_slave_02.png)
+![](../../../../_assets/af0d3f94ef376a541803c1cd.png)
 
 - 开启主从同步：
 
@@ -191,7 +191,7 @@ start slave;
 
 - 查看从数据库状态发现已经同步：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_master_slave_03.png)
+![](../../../../_assets/f7bd494fc107170265a65ed9.png)
 
 ## 主从复制测试
 
@@ -199,11 +199,11 @@ start slave;
 
 - 在主实例中创建一个数据库`mall`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_master_slave_04.png)
+![](../../../../_assets/6405bafb20964258a96fcba4.png)
 
 - 在从实例中查看数据库，发现也有一个`mall`数据库，可以判断主从复制已经搭建成功。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mysql_master_slave_05.png)
+![](../../../../_assets/9894665839e382ad18ad1e08.png)
 
 ## 公众号
 

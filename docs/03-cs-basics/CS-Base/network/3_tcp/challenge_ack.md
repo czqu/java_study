@@ -4,7 +4,7 @@
 
 昨晚有位读者问了我这么个问题：
 
-![](https://img-blog.csdnimg.cn/ea1c6e0165f04232ab02046132e63d0f.jpg)
+![](../../../../_assets/6f42218d5f07d17f44e887f6.webp)
 
 
 大概意思是，一个已经建立的 TCP 连接，客户端中途宕机了，而服务端此时也没有数据要发送，一直处于 Established 状态，客户端恢复后，向服务端建立连接，此时服务端会怎么处理？
@@ -36,7 +36,7 @@
 
 我不卖关子，先直接说答案。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/est_syn.png)
+![](../../../../_assets/45c4fe104b7757d8ce460c09.webp)
 
 **处于 Established 状态的服务端，如果收到了客户端的 SYN 报文（注意此时的 SYN 报文其实是乱序的，因为 SYN 报文的初始化序列号其实是一个随机数），会回复一个携带了正确序列号和确认号的 ACK 报文，这个 ACK 被称之为 Challenge ACK。**
 
@@ -46,7 +46,7 @@
 
 RFC 793 文档里的第 34 页里，有说到这个例子。
 
-![](https://img-blog.csdnimg.cn/873ad18443c040708c415bab6592ae41.png)
+![](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 原文的解释我也贴出来给大家看看。
 
@@ -76,7 +76,7 @@ tcp_v4_rcv
 
 我们只关注 tcp_validate_incoming 函数是怎么处理 SYN 报文的，精简后的代码如下：
 
-![](https://img-blog.csdnimg.cn/780bc02c8fa940c0a320a5916b216c21.png)
+![](../../../../_assets/589df17b07e4143c34fca560.webp)
 
 从上面的代码实现可以看到，处于 Established 状态的服务端，在收到报文后，首先会判断序列号是否在窗口内，如果不在，则看看 RST 标记有没有被设置，如果有就会丢掉。然后如果没有 RST 标志，就会判断是否有 SYN 标记，如果有 SYN 标记就会跳转到 syn_challenge 标签，然后执行 tcp_send_challenge_ack 函数。
 
@@ -102,7 +102,7 @@ tcp_send_challenge_ack 函数里就会调用 tcp_send_ack 函数来回复一个�
 
 举个例子，下面这个场景，客户端发送了一个长度为 100 的 TCP 数据报文，服务端收到后响应了 ACK 报文，表示收到了这个 TCP 数据报文。**服务端响应的这个 ACK 报文中的确认号（ack = x + 100）就是表明服务端下一次期望收到的序列号是 x + 100**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/rst合法.png)
+![](../../../../_assets/65a67497635588bf0f3091a1.webp)
 
 所以，**要伪造一个能关闭 TCP 连接的 RST 报文，必须同时满足「四元组相同」和「序列号是对方期望的」这两个条件。**
 
@@ -126,7 +126,7 @@ killcx 的工具使用方式也很简单，如果在服务端执行 killcx 工�
 ```
 killcx 工具的工作原理，如下图，下图是在客户端执行 killcx 工具。
 
-![](https://img-blog.csdnimg.cn/95592346a9a747819cd27741a660213c.png)
+![](../../../../_assets/38cb13997c04f885f9202e59.webp)
 
 它伪造客户端发送 SYN 报文，服务端收到后就会回复一个携带了正确「序列号和确认号」的 ACK 报文（Challenge ACK），然后就可以利用这个 ACK 报文里面的信息，伪造两个 RST 报文：
 - 用 Challenge ACK 里的确认号伪造 RST 报文发送给服务端，服务端收到 RST 报文后就会释放连接。
@@ -136,7 +136,7 @@ killcx 工具的工作原理，如下图，下图是在客户端执行 killcx �
 
 这里给大家贴一个使用 killcx 工具关闭连接的抓包图，大家多看看序列号和确认号的变化。
 
-![](https://img-blog.csdnimg.cn/71cbefee5ab741018386b6a37f492614.png?)
+![](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 所以，以后抓包中，如果莫名奇妙出现一个 SYN 包，有可能对方接下来想要对你发起的 RST 攻击，直接将你的 TCP 连接断开！
 
@@ -161,15 +161,15 @@ killcx 工具则是属于主动获取，它是主动发送一个 SYN 报文，�
 
 在这里，我用 nc 工具来模拟一个 TCP 服务端，监听 8888 端口。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill1.png)
+![](../../../../_assets/5a95ce9b81751239c45f736d.webp)
 
 接着，在客户端机子上，用 nc 工具模拟一个 TCP 客户端，连接我们刚才启动的服务端，并且指定了客户端的端口为 11111。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill2.png)
+![](../../../../_assets/25f6982436a8a46445d4e7c4.webp)
 
 这时候，服务端就可以看到这条 TCP 连接了。
 
-![图片](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill3.png)
+![图片](../../../../_assets/fcb84aabf71cf7cfff4e3649.webp)
 
 注意，我这台服务端的公网 IP 地址是 121.43.173.240，私网 IP 地址是 172.19.11.21，在服务端通过 netstat 命令查看 TCP 连接的时候，则会将服务端的地址显示成私网 IP 地址。至此，我们前期工作就做好了。
 
@@ -177,11 +177,11 @@ killcx 工具则是属于主动获取，它是主动发送一个 SYN 报文，�
 
 在这里，我指定了要关闭的客户端 IP 为 114.132.166.90 和端口为 11111 的 TCP 连接。
 
-![图片](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill4.png)
+![图片](../../../../_assets/205287c6cd8b39ccc9a2d727.webp)
 
 可以看到，tcpkill 工具阻塞中，没有任何输出，而且此时的 TCP 连接还是存在的，并没有被干掉。
 
-![图片](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill5.png)
+![图片](../../../../_assets/fcb84aabf71cf7cfff4e3649.webp)
 
 为什么 TCP 连接没用被干掉？
 
@@ -191,17 +191,17 @@ killcx 工具则是属于主动获取，它是主动发送一个 SYN 报文，�
 
 接下来，我们尝试在客户端发送一个数据。
 
-![图片](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill8.png)
+![图片](../../../../_assets/25401147be38c94a355b90e0.webp)
 
 可以看到，在发送了「hi」数据后，客户端就断开了，并且错误提示连接被对方关闭了。
 
 此时，服务端已经查看不到刚才那条 TCP 连接了。
 
-![图片](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill7.png)
+![图片](../../../../_assets/f9252b256b709ce35e560978.webp)
 
 然后，我们在服务端看看 tcpkill 工具输出的信息。
 
-![图片](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill8.png)
+![图片](../../../../_assets/25401147be38c94a355b90e0.webp)
 
 可以看到， **tcpkill 工具给服务端和客户端都发送了伪造的 RST 报文，从而达到关闭一条 TCP 连接的效果**。
 
@@ -209,7 +209,7 @@ killcx 工具则是属于主动获取，它是主动发送一个 SYN 报文，�
 
 上面的实验过程，我也抓了数据包，流程如下：
 
-![图片](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/网络/tcpkill/tcpkill9.png)
+![图片](../../../../_assets/77bfeba3086531aaee71890b.webp)
 
 最后一个 RST 报文就是 tcpkill 工具伪造的 RST 报文。
 
@@ -230,4 +230,4 @@ killcx 工具则是属于主动获取，它是主动发送一个 SYN 报文，�
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

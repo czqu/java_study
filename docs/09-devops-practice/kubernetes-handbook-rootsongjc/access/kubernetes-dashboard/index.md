@@ -13,13 +13,13 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Kubernetes Dashboard 由一组微服务组成，每个服务服务于特定目的。从版本 7.0.0 开始，Dashboard 仅支持基于 Helm 的安装，因为其多容器设置和对 Kong Gateway 作为中央 API 代理的依赖。
 
-![Kubernetes Dashboard 仓库模块](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubernetes-dashboard/dashboard-repo-modules.svg)
+![Kubernetes Dashboard 仓库模块](../../../../_assets/0590b161726ca578d34119af.svg)
 
 ## 系统架构
 
 Kubernetes Dashboard 遵循微服务架构，以中央 API 代理（Kong Gateway）路由流量并向用户公开 UI。
 
-![Kubernetes Dashboard 系统架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubernetes-dashboard/dashboard-system-architecture.svg)
+![Kubernetes Dashboard 系统架构](../../../../_assets/781739c303246d711c5595c6.svg)
 
 ## 核心组件
 
@@ -59,7 +59,7 @@ API 模块作为 Dashboard 的后端，提供 REST 和 GraphQL API 以供前端�
 
 认证模块处理 Dashboard 的认证和授权。它根据 Kubernetes API 服务器验证用户令牌。
 
-![Dashboard 认证流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubernetes-dashboard/dashboard-auth-sequence.svg)
+![Dashboard 认证流程](../../../../_assets/8404cdb81607dfa3bd8c4107.svg)
 
 ### Metrics Scraper
 
@@ -75,13 +75,13 @@ Metrics Scraper 从 Kubernetes Metrics Server 收集性能指标，并将其存�
 
 Kubernetes Dashboard 使用 Helm 作为一组容器部署在 Kubernetes 集群中。Helm Chart 在 `kubernetes-dashboard` 命名空间中创建必要的资源。
 
-![Kubernetes Dashboard 部署架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubernetes-dashboard/dashboard-deployment-architecture.svg)
+![Kubernetes Dashboard 部署架构](../../../../_assets/4a15b68f9172f5854f693119.svg)
 
 ## 开发和构建系统
 
 Kubernetes Dashboard 使用模块化构建系统，以 Makefile 作为主要的编排工具。这构建各个模块并生成 Docker 镜像，然后打包到 Helm Chart 中。
 
-![Dashboard 开发与构建流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubernetes-dashboard/dashboard-build-pipeline.svg)
+![Dashboard 开发与构建流程](../../../../_assets/c4879816bd45ffb35900faf2.svg)
 
 ## 主要特性
 

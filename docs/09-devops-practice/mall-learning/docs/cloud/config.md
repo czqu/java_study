@@ -14,7 +14,7 @@ Spring Cloud Config 分为服务端和客户端两个部分。服务端被称为
 
 ### 配置仓库目录结构
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_01.png)
+![](../../../../_assets/d1fbf854395a186037cdb563.webp)
 
 ### master分支下的配置信息
 
@@ -141,19 +141,19 @@ public class ConfigServerApplication {
 
 - 访问[http://localhost:8901/master/config-dev](http://localhost:8901/master/config-dev)来获取master分支上dev环境的配置信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_02.png)
+![](../../../../_assets/3e83b3305c915e2b5ca60b89.png)
 
 - 访问[http://localhost:8901/master/config-dev.yml](http://localhost:8901/master/config-dev.yml)来获取master分支上dev环境的配置文件信息，对比上面信息，可以看出配置信息和配置文件信息并不是同一个概念；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_03.png)
+![](../../../../_assets/abbe3a3a85cf778e74faab35.png)
 
 - 访问[http://localhost:8901/master/config-test.yml](http://localhost:8901/dev/config-dev.yml)来获取master分支上test环境的配置文件信息:
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_04.png)
+![](../../../../_assets/db6bfdef520201d1291cb1db.png)
 
 - 访问[http://localhost:8901/dev/config-dev.yml](http://localhost:8901/dev/config-dev.yml)来获取dev分支上dev环境的配置文件信息:
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_05.png)
+![](../../../../_assets/fef091dc8213a8520dd6853a.png)
 
 ## 创建config-client模块
 
@@ -291,7 +291,7 @@ public class ConfigClientController {
 
 - 重新启动config-client后，调用refresh端点进行配置刷新：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_06.png)
+![](../../../../_assets/f7559beaa1c3f10c82b22f13.webp)
 
 - 访问[http://localhost:9001/configInfo](http://localhost:9001/configInfo)进行测试，可以发现配置信息已经刷新。
 
@@ -396,7 +396,7 @@ eureka:
 
 - 以bootstrap-cluster.yml启动config-client服务，注册中心显示信息如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_07.png)
+![](../../../../_assets/d557aa5a91db4cba27b33365.webp)
 
 - 访问[http://localhost:9003/configInfo](http://localhost:9003/configInfo)，发现config-client可以获取到配置信息。
 

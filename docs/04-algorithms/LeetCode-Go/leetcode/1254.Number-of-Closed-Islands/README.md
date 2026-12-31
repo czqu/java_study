@@ -9,7 +9,7 @@ Return the number of *closed islands*.
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2019/10/31/sample_3_1610.png](https://assets.leetcode.com/uploads/2019/10/31/sample_3_1610.png)
+![https://assets.leetcode.com/uploads/2019/10/31/sample_3_1610.png](../../../../_assets/25a46a1f11aaf042748c0e79.png)
 
     Input: grid = [[1,1,1,1,1,1,1,0],[1,0,0,0,0,1,1,0],[1,0,1,0,1,1,1,0],[1,0,0,0,0,1,0,1],[1,1,1,1,1,1,1,0]]
 	Output: 2
@@ -18,7 +18,7 @@ Return the number of *closed islands*.
 
 **Example 2**:
 
-![https://assets.leetcode.com/uploads/2019/10/31/sample_4_1610.png](https://assets.leetcode.com/uploads/2019/10/31/sample_4_1610.png)
+![https://assets.leetcode.com/uploads/2019/10/31/sample_4_1610.png](../../../../_assets/ea384d5e8661ddc2f63065ab.png)
 
     Input: grid = [[0,0,1,0,0],[0,1,0,1,0],[0,1,1,1,0]]
 	Output: 1

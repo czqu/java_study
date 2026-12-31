@@ -118,7 +118,7 @@ FROM daily_sales;
 
 查询的处理顺序如下图所示：
 
-![基本概念介绍](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/window-function-order.png)
+![基本概念介绍](../../../../_assets/4678d37068e80a2829ae4a6a.webp)
 
 ### 结果集分区
 
@@ -145,7 +145,7 @@ FROM daily_sales;
 
 例如 `ROWS BETWEEN 6 PRECEDING AND 6 FOLLOWING` 定义了一个用于中心移动平均值计算的窗口，该窗口包含当前行、当前行之前的 6 行以及当前行之后的 6 行，共 13 行。
 
-![当前行](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/window-function-rows.jpg)
+![当前行](../../../../_assets/b1ab1718243f689a125273ea.webp)
 
 ## 排序函数
 

@@ -210,7 +210,7 @@ In the beginning, the queue is empty.
 When the process starts, a _root node_ added to the queue.
 The _root node_ is effectively the resolvable configuration:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dep-man-adv-2.png[]
+image::../../../../../../_assets/515660c2fb12a39a372038fe.webp[]
 
 Gradle starts the loop by pulling the _root node_ from the queue.
 Gradle examines the *dependencies* of the _root node_, resolves their conflicts, and downloads their *metadata*.
@@ -478,7 +478,7 @@ Running this task, we get the following output:
 include::{snippetsPath}/reference/dependency-management/advanced/performingResolution-resolutionResult/tests/dot.out[]
 ----
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dep-man-adv-3.png[]
+image::../../../../../../_assets/0c7bebc95d290fe1cdd843bc.webp[]
 
 Compare this to the output of the `dependencies` task:
 

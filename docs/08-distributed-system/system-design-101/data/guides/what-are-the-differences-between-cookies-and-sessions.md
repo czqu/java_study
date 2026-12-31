@@ -11,7 +11,7 @@ tags:
   - "sessions"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0154-cookies-vs-session.png)
+![](../../../../_assets/ee4a376bb902e446969a8b69.webp)
 
 Cookies and sessions are both used to carry user information over HTTP requests, including user login status, user permissions, etc.
 

@@ -274,7 +274,7 @@ FROM s3(
   <Step title="创建新的服务" id="create-new-service">
     <div className="ch-image-md">
       <Frame>
-        ![创建新的服务](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/onboard/migrate/oss_to_cloud_via_backup/create_service.webp)
+        ![创建新的服务](../../../../../../_assets/3cad4a2868302416baa1c164.webp)
       </Frame>
     </div>
   </Step>
@@ -284,7 +284,7 @@ FROM s3(
 
     <div className="ch-image-md">
       <Frame>
-        ![设置服务偏好](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/onboard/migrate/oss_to_cloud_via_backup/service_details.webp)
+        ![设置服务偏好](../../../../../../_assets/f4769e3286c9b5f7cd75601d.webp)
       </Frame>
     </div>
   </Step>
@@ -294,7 +294,7 @@ FROM s3(
 
     <div className="ch-image-md">
       <Frame>
-        ![设置服务偏好](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/onboard/migrate/oss_to_cloud_via_backup/open_console.webp)
+        ![设置服务偏好](../../../../../../_assets/d5ac24931dc8c35e005dd5d6.webp)
       </Frame>
     </div>
 
@@ -399,7 +399,7 @@ Query id: efcaf053-75ed-4924-aeb1-525547ea8d45
 
 <div className="ch-image-md">
   <Frame>
-    ![备份、数据和元数据](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/onboard/migrate/oss_to_cloud_via_backup/backup_in_s3_bucket.webp)
+    ![备份、数据和元数据](../../../../../../_assets/86528d8ca4f4745d60ab2a5d.webp)
   </Frame>
 </div>
 

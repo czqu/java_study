@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Servant sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/servant/etc/servant-sequence-diagram.png)
+![Servant sequence diagram](../../../_assets/1e1b25e3fab986c7e98345f6.webp)
 
 ## Programmatic Example of Servant Pattern in Java
 

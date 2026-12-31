@@ -63,7 +63,7 @@ license: |
 [TripletFields.Dst]: api/java/org/apache/spark/graphx/TripletFields.html#Dst
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/graphx_logo.png"
+  <img src="../../_assets/bfff1c39fa6057b2843d114f.webp"
        title="GraphX Logo"
        alt="GraphX"
        width="60%" />
@@ -158,7 +158,7 @@ project. The vertex property might contain the username and occupation.  We coul
 with a string describing the relationships between collaborators:
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/property_graph.png"
+  <img src="../../_assets/6bbfe79fa45a87f5946cce0e.webp"
        title="The Property Graph"
        alt="The Property Graph"
        width="50%" />
@@ -233,7 +233,7 @@ ON e.srcId = src.Id AND e.dstId = dst.Id
 or graphically as:
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/triplet.png"
+  <img src="../../_assets/36d68cbf6c1eeda9b47a40c4.webp"
        title="Edge Triplet"
        alt="Edge Triplet"
        width="50%" />
@@ -917,7 +917,7 @@ scalable algorithms as well as optimal use of the API.  GraphX adopts a vertex-c
 distributed graph partitioning:
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/edge_cut_vs_vertex_cut.png"
+  <img src="../../_assets/bfacd23065d3312097ae15ec.webp"
        title="Edge Cut vs. Vertex Cut"
        alt="Edge Cut vs. Vertex Cut"
        width="50%" />
@@ -935,7 +935,7 @@ switch to 2D-partitioning or other heuristics included in GraphX.
 
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/vertex_routing_edge_tables.png"
+  <img src="../../_assets/23817f94ac933472d1a34f11.webp"
        title="RDD Graph Representation"
        alt="RDD Graph Representation"
        width="50%" />

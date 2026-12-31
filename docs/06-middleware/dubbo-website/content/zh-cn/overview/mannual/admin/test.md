@@ -26,7 +26,7 @@ working_in_progress: true
 
     完成服务端部署后，可以到 Admin 的 `服务测试` 页面查询对应的服务:
 
-    ![testSearch](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/testSearch.jpg)
+    ![testSearch](../../../../../../../_assets/dfe267796e95a4c959a5c366.webp)
 
     这里的信息和元数据类似，包含方法名，参数类型和返回值信息，点击右边的标签就可以进入服务测试页面
 
@@ -36,11 +36,11 @@ working_in_progress: true
 
 如以下示例所示，在左侧编辑器中填入对应的参数值(本例中数类型是 `String` )，填写完成后点击 `执行` 即可对服务端发起调用，调用结果展示在右边的编辑器中。
 
-![testSuccess](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/testSuccess.jpg)
+![testSuccess](../../../../../../../_assets/6ed7e4646f51e22d84494423.webp)
 
 如果调用失败，会显示详细的失败原因，下面来看一下调用失败的例子：
 
-![testFail](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/testFail.jpg)
+![testFail](../../../../../../../_assets/b8929fdbb6311ccefbddf3f7.webp)
 
 本例中，先关掉 Dubbo 服务提供者的进程，再执行服务测试，可以看到返回的结果是`找不到服务提供者`的异常。和普通调用一样，业务和框架的异常都会返回在结果中，方便业务排查。
 
@@ -100,7 +100,7 @@ public class LocationDO {
 }
 ```
 参数是比较复杂的符合类型参数，服务测试的时候，会逐层展开填写每一个field的值，如下图所示：
-![complex](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/complex.jpg)
+![complex](../../../../../../../_assets/65a23f5f1ac6270e1dad3c2f.webp)
 同样可以调用成功并且返回结果
 
 ## 原理
@@ -109,7 +109,7 @@ public class LocationDO {
 
 服务测试中，最重要的就是完整的方法签名信息，和参数的类型信息，有了这些信息才能够一步步填入每个参数的值，拼装出完整的服务消费者。因此，使用服务测试的前提是在 Dubbo 中开启元数据中心（默认开启，Zookeeper、Nacos、Redis 等默认以注册中心做为元数据中心），Dubbo Admin 的方法签名和参数类型信息就是元数据中心来的：
 
-![medatada](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/metadata.png)
+![medatada](../../../../../../../_assets/cc30ac5f51b9a13a572970e5.webp)
 
 如图所示，服务端在运行的时候会将服务的元数据信息注册到元数据中心，格式如下：
 

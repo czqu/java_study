@@ -36,7 +36,7 @@ Wikipedia says
 
 Flowchart
 
-![Dirty Flag flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/dirty-flag/etc/dirty-flag-flowchart.png)
+![Dirty Flag flowchart](../../../_assets/2e083575617cdb0f3289c624.webp)
 
 ## Programmatic Example of Dirty Flag Pattern in Java
 

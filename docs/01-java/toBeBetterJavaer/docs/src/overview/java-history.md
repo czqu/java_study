@@ -23,7 +23,7 @@ Sun 公司为了抢占市场先机，在 1991 年成立了一个由詹姆斯·�
 
 **Oak** 是“Java”的第二个名字，这次就有点意义了。Oak（橡树）是力量的象征，被美国、法国、德国等许多欧美国家选为国树。橡树长下面这样。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/two-01.png)
+![](../../../../../_assets/c683a4dbd23c8d02b616471d.webp)
 
 1992 年，Oak 的雏形有了，但项目组在向硬件生产商进行商演的时候，并没有获得认可，于是 Oak 就被搁置一旁了。
 
@@ -37,7 +37,7 @@ Sun 公司为了抢占市场先机，在 1991 年成立了一个由詹姆斯·�
 
 “Java”是印度尼西亚爪哇岛的英文名，因生产咖啡而闻名，所以，小伙伴也看到了，Java 这个单词经常和一杯冒着热气的咖啡一起出现。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/two-02.png)
+![](../../../../../_assets/0bc99249cbb6bf6b2d4be772.webp)
 
 同年，Sun 公司在 SunWorld 大会上正式发布了 Java 1.0 版本，第一次提出了“Write Once, Run anywhere”的口号。《时代》杂志将 Java 评为 1995 年十大最佳产品之一。
 
@@ -90,4 +90,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

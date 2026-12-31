@@ -6,7 +6,7 @@
 
 nacos 下载页面：[Nacos Server 下载页面](https://nacos.io/download/nacos-server/?spm=5238cd80.2ef5001f.0.0.3f613b7cz5Lc7o)
 
-![nacos-html.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-html.png)
+![nacos-html.png](../../../../../_assets/f143646daa75858bedcc5634.webp)
 
 本版本线依赖 Nacos Client 3.3.0。使用当前环境所支持的 Nacos 3.x 服务端，按 Nacos 官方部署文档选择二进制发行包。
 
@@ -20,7 +20,7 @@ nacos.core.auth.server.identity.value=yingzi
 nacos.core.auth.plugin.nacos.token.secret.key=VGhpc0lzTXlDdXN0b21TZWNyZXRLZXkwMTIzNDU2Nzg=
 ```
 
-![nacos-start.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-start.png)
+![nacos-start.png](../../../../../_assets/b6805c5e12986e5db1f0e942.webp)
 
 项目启动：cd 到 nacos/bin 目录下，这里以单机模式启动
 
@@ -32,17 +32,17 @@ sh startup.sh -m standalone
 
 - 首次登录，需要为账号 nacos，设置初始密码
 
-![nacos-login.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-login.png)
+![nacos-login.png](../../../../../_assets/67f7f7fc9af3a7041ac4546d.webp)
 
 ## 界面说明
 
 1. 可以为 MCP 单独建立一个命名空间
 2. MCP 管理下的 MCP 列表，记录了注册上来的 MCP 服务信息
 
-![nacos-desc.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-desc.png)
+![nacos-desc.png](../../../../../_assets/08a56004785c11e924930d07.webp)
 
 后续都以 public-mcp 为基准，记住对应的命名空间 ID 为：0908ca08-c382-404c-9d96-37fe1628b183
 
 有关 mcp 相关的配置信息可在配置管理/配置列表中查看
 
-![nacos-mcp-confog.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-mcp-confog.png)
+![nacos-mcp-confog.png](../../../../../_assets/d87124e51915348e4c4b5bf0.webp)

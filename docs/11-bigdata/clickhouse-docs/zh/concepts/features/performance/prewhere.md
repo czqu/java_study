@@ -17,7 +17,7 @@ keywords: ['prewhere', '查询优化', '性能', '过滤', '最佳实践']
 
 <div className="ch-image-md">
   <Frame>
-    ![未使用 PREWHERE 优化的查询处理](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/prewhere_01.webp)
+    ![未使用 PREWHERE 优化的查询处理](../../../../../../_assets/ea9f45fbb111a28782799952.webp)
   </Frame>
 </div>
 
@@ -45,7 +45,7 @@ keywords: ['prewhere', '查询优化', '性能', '过滤', '最佳实践']
 
 <div className="ch-image-md">
   <Frame>
-    ![使用 PREWHERE 优化的查询处理过程](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/prewhere_02.webp)
+    ![使用 PREWHERE 优化的查询处理过程](../../../../../../_assets/7490c36e110d358ab33bb665.webp)
   </Frame>
 </div>
 
@@ -70,7 +70,7 @@ ClickHouse 会先 ① 读取 `town` 列中选定的粒度，并检查其中哪�
 
 <div className="ch-image-md">
   <Frame>
-    ![步骤 1：按 town 过滤](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/prewhere_03.webp)
+    ![步骤 1：按 town 过滤](../../../../../../_assets/be419e49714c8f3c494348df.webp)
   </Frame>
 </div>
 
@@ -85,7 +85,7 @@ ClickHouse 会先 ① 读取 `town` 列中选定的粒度，并检查其中哪�
 
 <div className="ch-image-md">
   <Frame>
-    ![步骤 2：按 date 过滤](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/prewhere_04.webp)
+    ![步骤 2：按 date 过滤](../../../../../../_assets/a87fc1ae2d5306680ab1e3f3.webp)
   </Frame>
 </div>
 
@@ -100,7 +100,7 @@ ClickHouse 会先 ① 读取 `town` 列中选定的粒度，并检查其中哪�
 
 <div className="ch-image-md">
   <Frame>
-    ![步骤 2：按 price 过滤](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/prewhere_05.webp)
+    ![步骤 2：按 price 过滤](../../../../../../_assets/03c9fdd9a265e40a04c22a9c.webp)
   </Frame>
 </div>
 

@@ -11,7 +11,7 @@ tags:
   - "Cryptography"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0349-symmetric-encryption-vs-asymmetric-encryption.png)
+![](../../../../_assets/46338544fb37d297cc16b5ad.webp)
 
 Symmetric encryption and asymmetric encryption are two types of cryptographic techniques used to secure data and communications, but they differ in their methods of encryption and decryption.
 

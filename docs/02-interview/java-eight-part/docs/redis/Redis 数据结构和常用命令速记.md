@@ -19,7 +19,7 @@ Redis是key-value数据库，key的类型只能是String，但是value的数据�
 * Set
 * Sorted Set
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025211352.png" width="300"/> </div><br>
+<div align="center">  <img src="../../../../_assets/3048f53493b2b013cc857960.webp" width="300"/> </div><br>
 
 ## 1.  String字符串
 

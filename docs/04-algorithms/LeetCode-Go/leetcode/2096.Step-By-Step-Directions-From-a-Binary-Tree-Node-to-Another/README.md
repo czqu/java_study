@@ -15,7 +15,7 @@ Return *the step-by-step directions of the **shortest path** from node* `s`�
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/11/15/eg1.png](https://assets.leetcode.com/uploads/2021/11/15/eg1.png)
+![https://assets.leetcode.com/uploads/2021/11/15/eg1.png](../../../../_assets/42e867c202a0a2895951421d.png)
 
 ```
 Input: root = [5,1,2,3,null,6,4], startValue = 3, destValue = 6
@@ -26,7 +26,7 @@ Explanation: The shortest path is: 3 → 1 → 5 → 2 → 6.
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2021/11/15/eg2.png](https://assets.leetcode.com/uploads/2021/11/15/eg2.png)
+![https://assets.leetcode.com/uploads/2021/11/15/eg2.png](../../../../_assets/e624fd9110418cc3469916a0.png)
 
 ```
 Input: root = [2,1], startValue = 2, destValue = 1

@@ -1,5 +1,5 @@
 <p align="center" >
-    <a href="https://dromara.org"><img src="https://yu199195.github.io/images/hmily/hmily-logo.png" width="45%"></a>
+    <a href="https://dromara.org"><img src="../../_assets/b5da831da727719695ad520a.webp" width="45%"></a>
 </p>
 <p align="center">
   <strong>金融级柔性分布式事务解决方案</strong>
@@ -26,13 +26,13 @@
         <img src="https://img.shields.io/badge/JDK-8+-green.svg" />
     </a>
     <a target="_blank" href="https://github.com/dromara/hmily">
-        <img src="https://github.com/dromara/hmily/workflows/build/badge.svg" />
+        <img src="../../_assets/8c1311bb6523e71206a75147.svg" />
     </a>
     <a href="https://codecov.io/gh/dromara/hmily">
         <img src="https://codecov.io/gh/dromara/hmily/branch/master/graph/badge.svg"/>
     </a>
     <a target="_blank" href='https://gitee.com/dromara/hmily/stargazers'>
-        <img src='https://gitee.com/dromara/hmily/badge/star.svg?theme=gvp' alt='gitee stars'/>
+        <img src='../../_assets/79143280cb51310aae21ddcb.svg' alt='gitee stars'/>
     </a>
     <a target="_blank" href='https://github.com/dromara/hmily'>
         <img src="https://img.shields.io/github/forks/dromara/hmily.svg" alt="github forks"/>
@@ -52,7 +52,7 @@
 -------------------------------------------------------------------------------
 
 # 分布式事务解决方案全景图
- ![](https://yu199195.github.io/images/hmily/hmily.png) 
+ ![](../../_assets/6b73133ad8d38f4b87f5931e.webp) 
 
 -------------------------------------------------------------------------------
 
@@ -84,7 +84,7 @@
 
 # TCC模式
 
- ![](https://yu199195.github.io/images/hmily/hmily-tcc.png) 
+ ![](../../_assets/5913a7015ab5d94cd1409f52.webp) 
 
    当使用`TCC`模式的时候,用户根据自身业务需求提供 `try`, `confirm`, `cancel` 等三个方法，
    并且 `confirm`, `cancel` 方法由自身完成实现，框架只是负责来调用，来达到事务的一致性。
@@ -92,7 +92,7 @@
 -------------------------------------------------------------------------------
 
 # TAC模式  
-   ![](https://yu199195.github.io/images/hmily/hmily-tac.png) 
+   ![](../../_assets/a16e7698aba07a09d88b84a0.webp) 
 
    当用户使用`TAC`模式的时候，用户必须使用关系型数据库来进行业务操作，框架会自动生成`回滚SQL`,
    当业务异常的时候，会执行`回滚SQL`来达到事务的一致性。
@@ -130,7 +130,7 @@
 
 # 支持
 
-  ![](https://yu199195.github.io/images/qq.png)    ![](https://yu199195.github.io/images/public.jpg)
+  ![](../../_assets/fb8af30cb8944b49080edf01.png)    ![](../../_assets/e46a3d6841cffa4d16c1151a.webp)
 
 
 

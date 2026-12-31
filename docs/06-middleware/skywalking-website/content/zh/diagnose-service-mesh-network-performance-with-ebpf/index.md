@@ -27,7 +27,7 @@ eBPF 起源于 Extended Berkeley Packet Filter，是一种通用的机制，可�
 
 应用程序和网络之间的互动一般可分为以下步骤，从较高的抽象层次到较低的抽象层次：
 
-![抽象层次](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f0.svg)
+![抽象层次](../../../../../_assets/2b9e925016bfa34674bb9d28.svg)
 
 1. **用户代码**：应用程序代码使用应用程序堆栈中的高级网络库，在网络上交换数据，如发送和接收 HTTP 请求。
 2. **网络库**：当网络库收到网络请求时，它与语言 API 进行交互以发送网络数据。
@@ -80,7 +80,7 @@ eBPF 起源于 Extended Berkeley Packet Filter，是一种通用的机制，可�
 2. **转化**：在连接上发送和接收数据。
 3. **关闭**：当连接被关闭时。
 
-![图 1](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f1.svg)
+![图 1](../../../../../_assets/09abdc1b8aa97fc432eeeb14.svg)
 
 ***图 1***
 
@@ -88,7 +88,7 @@ eBPF 起源于 Extended Berkeley Packet Filter，是一种通用的机制，可�
 
 上一节描述了如何使用发送或接收缓冲区数据来分析连接。例如，遵循 [HTTP/1.1 消息规范](https://www.rfc-editor.org/rfc/rfc2068.html#section-4.1)来分析连接。然而，这对 TLS 请求 / 响应不起作用。
 
-![图 2](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f2.svg)
+![图 2](../../../../../_assets/c214aea6b902cfdec4ccedaa.svg)
 
 ***图 2***
 
@@ -115,7 +115,7 @@ eBPF 起源于 Extended Berkeley Packet Filter，是一种通用的机制，可�
 
 在下面的图 3 中，六边形内的所有节点都是一个 Pod 的内部进程，六边形外的节点是外部关联的服务或 Pod。节点由线连接，表示节点之间的请求或响应方向（客户端或服务器）。线条上标明了协议，它是 HTTP (S)、TCP 或 TCP (TLS)。另外，我们可以在这个图中看到，Envoy 和 Python 应用程序之间的线是双向的，因为 Envoy 拦截了所有的应用程序流量。
 
-![图 3](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f3.jpg)
+![图 3](../../../../../_assets/b6a9c2b1c8b5374835ebb7bb.webp)
 
 ***图 3***
 
@@ -125,7 +125,7 @@ eBPF 起源于 Extended Berkeley Packet Filter，是一种通用的机制，可�
 
 下图（图4）显示了两个进程之间网络监控的指标。每行有四个指标。左边的两个是在客户端，右边的两个是在服务器端。如果远程进程不在同一个 Pod 中，则只显示一边的指标。
 
-![图 4](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f4.jpg)
+![图 4](../../../../../_assets/657128d83d270e2977491d2d.webp)
 
 ***图 4***
 
@@ -226,7 +226,7 @@ kubectl port-forward svc/skywalking-ui 8080:80 --namespace istio-system
 
 在下图中，我们选择了一个实例，在网络剖析标签里有一个任务列表。当我们点击启动按钮时，SkyWalking Rover 开始监测这个实例的网络。
 
-![图 5](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f5.jpg)
+![图 5](../../../../../_assets/489f36ab9140aff384036c9b.webp)
 
 ***图 5***
 
@@ -234,13 +234,13 @@ kubectl port-forward svc/skywalking-ui 8080:80 --namespace istio-system
 
 几秒钟后，你会看到页面的右侧出现进程拓扑结构。
 
-![图 6](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f6.jpg)
+![图 6](../../../../../_assets/7933290a7197d1f6b9f7cac6.webp)
 
 ***图 6***
 
 当你点击进程之间的线时，你可以看到两个进程之间的 TCP 指标。
 
-![图 7](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/diagnose-service-mesh-network-performance-with-ebpf/f7.jpg)
+![图 7](../../../../../_assets/2277b3d036e053c503a3fa8f.webp)
 
 ***图 7***
 

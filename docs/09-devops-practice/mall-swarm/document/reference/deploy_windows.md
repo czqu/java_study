@@ -40,19 +40,19 @@
 - 直接运行com.macro.mall.MallAdminApplication的main函数即可；
 - 通过`mall-gateway`网关服务访问接口文档：http://localhost:8201/mall-admin/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_06.png)
+![](../../../../_assets/f7a85eb22d718dde6ca0e483.png)
 
 - 登录接口地址：http://localhost:8201/mall-admin/admin/login
 - 访问登录接口获取到token后放入认证的头信息即可正常访问其他需要登录的接口：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_09.png)
+![](../../../../_assets/9246d5f21e78a5280d657d8b.png)
 
 ### 启动前台服务`mall-portal`
 
 - 直接运行com.macro.mall.portal.MallPortalApplication的main函数即可；
 - 通过`mall-gateway`网关服务访问接口文档：http://localhost:8201/mall-portal/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_07.png)
+![](../../../../_assets/5ef21a08065f30778cadc26f.png)
 
 - 登录接口地址：http://localhost:8201/mall-portal/sso/login
 - 调用需要登录的接口方式同`mall-admin`。
@@ -62,14 +62,14 @@
 - 直接运行com.macro.mall.search.MallSearchApplication的main函数即可；
 - 通过`mall-gateway`网关服务访问接口文档：http://localhost:8201/mall-search/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_10.png)
+![](../../../../_assets/ab7323b638eb340fc82bef76.png)
 
 ### 启动测试服务`mall-demo`
 
 - 直接运行com.macro.mall.MallAdminApplication的main函数即可；
 - 通过`mall-gateway`网关服务访问接口文档：http://localhost:8201/mall-demo/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_08.png)
+![](../../../../_assets/1230b16fe9a723654cd9e4ba.png)
 
 - 可以通过调用FeignAdminController、FeignPortalController、FeignSearchController来测试使用Feign的远程调用功能。
 
@@ -77,18 +77,18 @@
 
 - 注册中心服务信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_01.png)
+![](../../../../_assets/18cfbd95302b173e17221c96.png)
 
 - 监控中心服务概览信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_02.png)
+![](../../../../_assets/fdc43b87e6d796abe379c484.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_03.png)
+![](../../../../_assets/7aacc706814b49434a6b58ab.png)
 
 - 监控中心单应用详情信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_04.png)
+![](../../../../_assets/b6c6ce217d8dc87cbdcf869e.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_swarm_windows_05.png)
+![](../../../../_assets/2a0b7bb232fee79e1f5b421b.png)
 
 

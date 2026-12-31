@@ -21,7 +21,7 @@
 
 这次，**聊聊 QUIC 是如何实现可靠传输的？又是如何解决上面 TCP 协议四个方面的缺陷**？
 
-![](https://img-blog.csdnimg.cn/605d1026df934f20a5ee12f3c55aa6a7.png)
+![](../../../../_assets/ee63ba589168a30fdb47618a.webp)
 
 ## QUIC 是如何实现可靠传输的？
 
@@ -29,7 +29,7 @@
 
 拿 HTTP/3 举例子，在 UDP 报文头部与 HTTP 消息之间，共有 3 层头部：
 
-![](https://static001.geekbang.org/resource/image/ab/7c/ab3283383013b707d1420b6b4cb8517c.png)
+![](../../../../_assets/38cd3450bd0a9e8fd0d06c1e.webp)
 
 整体看的视角是这样的：
 
@@ -41,7 +41,7 @@
 
 Packet Header 首次建立连接时和日常传输数据时使用的 Header 是不同的。如下图（*注意我没有把 Header 所有字段都画出来，只是画出了重要的字段*）：
 
-![Packet Header](https://img-blog.csdnimg.cn/bcf3ccb6a15c4cdebe1cd0527fdd9a5e.png)
+![Packet Header](../../../../_assets/6c5b775d8a0e05abe004306e.webp)
 
 Packet Header 细分这两种：
 
@@ -52,13 +52,13 @@ QUIC 也是需要三次握手来建立连接的，主要目的是为了协商连
 
 Short Packet Header 中的 `Packet Number` 是每个报文独一无二的编号，它是**严格递增**的，也就是说就算 Packet N 丢失了，重传的 Packet N 的 Packet Number 已经不是 N，而是一个比 N 大的值。
 
-![](https://img-blog.csdnimg.cn/635813465fbb449882da2e2bee39f24e.png)
+![](../../../../_assets/8e2650f08ca4001ad9d25e8b.webp)
 
 > 为什么要这么设计呢？
 
 我们先来看看  TCP 的问题，TCP 在重传报文时的序列号和原始报文的序列号是一样的，也正是由于这个特性，引入了 TCP 重传的歧义问题。
 
-![TCP 重传的歧义问题](https://img-blog.csdnimg.cn/7e4e778413c1452bb6d58ec3d5452316.png)
+![TCP 重传的歧义问题](../../../../_assets/ab722fc197395789cb264580.webp)
 
 比如上图，当 TCP 发生超时重传后，客户端发起重传，然后接收到了服务端确认 ACK。由于客户端原始报文和重传报文序列号都是一样的，那么服务端针对这两个报文回复的都是相同的 ACK。
 
@@ -71,7 +71,7 @@ RTO（超时时间）是基于 RTT 来计算的，那么如果 RTT 计算不精�
 
 QUIC 报文中的 Pakcet Number 是严格递增的，即使是重传报文，它的 Pakcet Number 也是递增的，这样就能更加精确计算出报文的 RTT。
 
-![](https://img-blog.csdnimg.cn/ca91985c9a94487a8a29db1249109717.png)
+![](../../../../_assets/0938745470bbde32e1095c7a.webp)
 
 如果 ACK 的 Packet Number 是 N+M，就根据重传报文计算采样 RTT。如果 ACK 的 Pakcet Number 是 N，就根据原始报文的时间计算采样 RTT，没有歧义性的问题。
 
@@ -88,13 +88,13 @@ QUIC 报文中的 Pakcet Number 是严格递增的，即使是重传报文，它
 
 一个 Packet 报文中可以存放多个 QUIC Frame。
 
-![](https://img-blog.csdnimg.cn/6a94d41ef3d14cb6b7846e73da6c3104.png)
+![](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 每一个 Frame 都有明确的类型，针对类型的不同，功能也不同，自然格式也不同。
 
 我这里只举例  Stream 类型的 Frame 格式，Stream 可以认为就是一条 HTTP 请求，它长这样：
 
-![](https://img-blog.csdnimg.cn/536298d2c54a43b699026bffe0f85010.png)
+![](../../../../_assets/38202e90f1e96f1c6cc2526f.webp)
 
 - Stream ID 作用：多个并发传输的 HTTP 消息，通过不同的 Stream ID 加以区别，类似于 HTTP2 的 Stream ID；
 - Offset 作用：类似于 TCP 协议中的 Seq 序号，**保证数据的顺序性和可靠性**；
@@ -106,7 +106,7 @@ QUIC 报文中的 Pakcet Number 是严格递增的，即使是重传报文，它
 
 举个例子，下图中，数据包 Packet N 丢失了，后面重传该数据包的编号为 Packet N+2，**丢失的数据包和重传的数据包 Stream ID 与 Offset 都一致，说明这两个数据包的内容一致**。这些数据包传输到接收端后，接收端能根据 Stream ID 与 Offset 字段信息将  Stream x 和 Stream x+y 按照顺序组织起来，然后交给应用程序处理。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/Packet丢失.jpeg)
+![](../../../../_assets/703b3153e42371a4ee3349f0.webp)
 
 总的来说，**QUIC 通过单向递增的 Packet Number，配合 Stream ID 与 Offset 字段信息，可以支持乱序确认而不影响数据包的正确组装**，摆脱了 TCP 必须按顺序确认应答 ACK 的限制，解决了 TCP 因某个数据包重传而阻塞后续所有待发送数据包的问题。
 
@@ -122,17 +122,17 @@ TCP 发送出去的数据，都是需要按序确认的，只有在数据都被�
 
 举个例子，比如下图的发送方把发送窗口内的数据全部都发出去了，可用窗口的大小就为 0 了，表明可用窗口耗尽，在没收到 ACK 确认之前是无法继续发送数据了。
 
-![可用窗口耗尽](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/17.jpg?)
+![可用窗口耗尽](../../../../_assets/bc0d07fed9694da925bd18ee.webp)
 
 接着，当发送方收到对第 `32~36` 字节的 ACK 确认应答后，则**滑动窗口往右边移动 5 个字节，因为有 5 个字节的数据被应答确认**，接下来第 `52~56` 字节又变成了可用窗口，那么后续也就可以发送 `52~56` 这 5 个字节的数据了。
 
-![32 ~ 36 字节已确认](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/18.jpg)
+![32 ~ 36 字节已确认](../../../../_assets/a210a8f685b924b44192c0d2.webp)
 
 **但是如果某个数据报文丢失或者其对应的 ACK 报文在网络中丢失，会导致发送方无法移动发送窗口，这时就无法再发送新的数据**，只能超时重传这个数据报文，直到收到这个重传报文的 ACK，发送窗口才会移动，继续后面的发送行为。
 
 举个例子，比如下图，客户端是发送方，服务器是接收方。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/ack丢失.jpeg)
+![](../../../../_assets/1251671310b034b14e5e02ec.webp)
 
 客户端发送了第 5～9 字节的数据，但是第 5 字节的 ACK 确认报文在网络中丢失了，那么即使客户端收到第 6～9 字节的 ACK 确认报文，发送窗口也不会往前移动。
 
@@ -142,7 +142,7 @@ TCP 发送出去的数据，都是需要按序确认的，只有在数据都被�
 
 接收方收到的数据范围必须在接收窗口范围内，如果收到超过接收窗口范围的数据，就会丢弃该数据，比如下图接收窗口的范围是 32 ～ 51 字节，如果收到第 52 字节以上数据都会被丢弃。
 
-![接收窗口](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8F%AF%E9%9D%A0%E7%89%B9%E6%80%A7/20.jpg)
+![接收窗口](../../../../_assets/7bde00a1356ee2708b205d34.webp)
 
 接收窗口什么时候才能滑动？当接收窗口收到有序数据时，接收窗口才能往前滑动，然后那些已经接收并且被确认的「有序」数据就可以被应用层读取。
 
@@ -160,13 +160,13 @@ TCP 发送出去的数据，都是需要按序确认的，只有在数据都被�
 
 HTTP/2 通过抽象出 Stream 的概念，实现了 HTTP 并发传输，一个 Stream 就代表 HTTP/1.1 里的请求和响应。
 
-![HTTP/2](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4@main/%E7%BD%91%E7%BB%9C/http2/stream2.png)
+![HTTP/2](../../../../_assets/5e9d42251220a5b17426db7a.webp)
 
 在 HTTP/2 连接上，不同 Stream 的帧是可以乱序发送的（因此可以并发不同的 Stream），因为每个帧的头部会携带 Stream ID 信息，所以接收端可以通过 Stream ID 有序组装成 HTTP 消息，而同一 Stream 内部的帧必须是严格有序的。
 
 **但是 HTTP/2 多个 Stream 请求都是在一条 TCP 连接上传输，这意味着多个 Stream 共用同一个 TCP 滑动窗口，那么当发生数据丢失，滑动窗口是无法往前移动的，此时就会阻塞住所有的 HTTP 请求，这属于 TCP 层队头阻塞**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/http2阻塞.jpeg)
+![](../../../../_assets/d4d1721f66b9bce7fbea27b4.webp)
 
 ### 没有队头阻塞的 QUIC
 
@@ -176,7 +176,7 @@ QUIC 也借鉴 HTTP/2 里的 Stream 的概念，在一条 QUIC 连接上可以�
 
 假如 Stream2 丢了一个 UDP 包，也只会影响 Stream2 的处理，不会影响其他 Stream，与 HTTP/2 不同，HTTP/2 只要某个流中的数据包丢失了，其他流也会因此受影响。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/quic无阻塞.jpeg)
+![](../../../../_assets/d44f776c99e57fe92e1c3109.webp)
 
 ## QUIC 是如何做流量控制的？
 
@@ -202,11 +202,11 @@ QUIC 实现了两种级别的流量控制，分别为 Stream 和 Connection 两�
 
 最开始，接收方的接收窗口初始状态如下（网上的讲 QUIC 流量控制的资料太少了，下面的例子我是参考 google 文档的：[Flow control in QUIC](https://docs.google.com/document/d/1F2YfdDXKpy20WVKJueEf4abn_LVZHhMUMS5gX6Pgjl4/mobilebasic)）：
 
-![](https://img-blog.csdnimg.cn/f1070a6eccd24559904815297b07f789.png)
+![](../../../../_assets/818cc75cb24cc415e28cefb2.webp)
 
 接着，接收方收到了发送方发送过来的数据，有的数据被上层读取了，有的数据丢包了，此时的接收窗口状况如下：
 
-![](https://img-blog.csdnimg.cn/77e9a7cf70da4a1b981f61e78db2ad56.png)
+![](../../../../_assets/3170ee99006fab8bc60589d6.webp)
 
 可以看到，**接收窗口的左边界取决于接收到的最大偏移字节数**，此时的`接收窗口  = 最大窗口数 - 接收到的最大偏移数`。
 
@@ -219,7 +219,7 @@ QUIC 实现了两种级别的流量控制，分别为 Stream 和 Connection 两�
 
 那接收窗口右边界触发的滑动条件是什么呢？看下图：
 
-![接收窗口触发的滑动](https://img-blog.csdnimg.cn/bbde0c66088f439b919a6d18b389aadb.png)
+![接收窗口触发的滑动](../../../../_assets/dcd7bf05bcd61546969b2f08.webp)
 
 当图中的绿色部分数据超过最大接收窗口的一半后，最大接收窗口向右移动，接收窗口的右边界也向右扩展，同时给对端发送「窗口更新帧」，当发送方收到接收方的窗口更新帧后，发送窗口的右边界也会往右扩展，以此达到窗口滑动的效果。
 
@@ -231,23 +231,23 @@ QUIC 实现了两种级别的流量控制，分别为 Stream 和 Connection 两�
 
 如图所示，当前发送方的缓冲区大小为 8，发送方 QUIC 按序（offset 顺序）发送 29-36 的数据包：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/乱序确认1.png)
+![](../../../../_assets/7b2a118f31f2f4e1f323c681.webp)
 
 31、32、34 数据包先到达，基于 offset 被优先乱序确认，但 30 数据包没有确认，所以当前已提交的字节偏移量不变，发送方的缓存区不变。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/乱序确认2.png)
+![](../../../../_assets/a45964111c5c245f0451e567.webp)
 
 30 到达并确认，发送方的缓存区收缩到阈值，接收方发送 MAX_STREAM_DATA Frame（协商缓存大小的特定帧）给发送方，请求增长最大绝对字节偏移量。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/乱序确认3.png)
+![](../../../../_assets/fbeb37da23e73b1060b2a73a.webp)
 
 协商完毕后最大绝对字节偏移量右移，发送方的缓存区变大，同时发送方发现数据包 33 超时
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/乱序确认4.png)
+![](../../../../_assets/0f6213aeac1d656529f3f041.webp)
 
 发送方将超时数据包重新编号为 42 继续发送
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/quic/乱序确认5.png)
+![](../../../../_assets/77929c3caa02b2b52b698187.webp)
 
 以上就是最基本的数据包发送 - 接收过程，控制数据发送的唯一限制就是最大绝对字节偏移量，该值是接收方基于当前已经提交的偏移量（连续已确认并向上层应用提交的数据包 offset）和发送方协商得出。
 
@@ -255,7 +255,7 @@ QUIC 实现了两种级别的流量控制，分别为 Stream 和 Connection 两�
 
 而对于 Connection 级别的流量窗口，其接收窗口大小就是各个 Stream 接收窗口大小之和。
 
-![Connection 流量控制](https://img-blog.csdnimg.cn/839501cffa7146cbb8d992264594e61d.png)
+![Connection 流量控制](../../../../_assets/d28cb4d6d5dfc9443fd4e8a9.webp)
 
 上图所示的例子，所有 Streams 的最大窗口数为 120，其中：
 
@@ -289,13 +289,13 @@ HTTP/3 在传输数据前虽然需要 QUIC 协议握手，这个握手过程只�
 
 如下图右边部分，HTTP/3 当会话恢复时，有效负载数据与第一个数据包一起发送，可以做到 0-RTT（下图的右下角）：
 
-![](https://img-blog.csdnimg.cn/4cad213f5125432693e0e2a512c2d1a1.png)
+![](../../../../_assets/a1051f2a9e0c7d5a5e7ccca8.webp)
 
 ## QUIC 是如何迁移连接的？
 
 基于 TCP 传输协议的 HTTP 协议，由于是通过四元组（源 IP、源端口、目的 IP、目的端口）确定一条 TCP 连接。
 
-![TCP 四元组](https://imgconvert.csdnimg.cn/aHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L2doL3hpYW9saW5jb2Rlci9JbWFnZUhvc3QyLyVFOCVBRSVBMSVFNyVBRSU5NyVFNiU5QyVCQSVFNyVCRCU5MSVFNyVCQiU5Qy9UQ1AtJUU0JUI4JTg5JUU2JUFDJUExJUU2JThGJUExJUU2JTg5JThCJUU1JTkyJThDJUU1JTlCJTlCJUU2JUFDJUExJUU2JThDJUE1JUU2JTg5JThCLzEwLmpwZw?x-oss-process=image/format,png)
+![TCP 四元组](../../../../_assets/e9c525efdd12d289cd53ca94.webp)
 
 那么**当移动设备的网络从 4G 切换到 WIFI 时，意味着 IP 地址变化了，那么就必须要断开连接，然后重新建立 TCP 连接**。
 
@@ -314,4 +314,4 @@ QUIC 协议没有用四元组的方式来“绑定”连接，而是通过**连�
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

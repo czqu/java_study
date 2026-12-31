@@ -11,7 +11,7 @@ tags:
   - Architecture
 ---
 
-![](https://assets.bytebytego.com/diagrams/0113-orchestration-vs-choreography-microservices.png)
+![](../../../../_assets/36f690f3ebdca6bfa932092c.webp)
 
 How do microservices collaborate and interact with each other?
 

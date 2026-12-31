@@ -30,7 +30,7 @@ Redis 的消息队列很容易丢失数据，性能也不如真正的消息队�
 + **生产者：** 发送消息到消息队列
 + **消费者：** 从消息队列获取消息并处理消息
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/1.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/bbcaf7b440bafd396dbaa6ec.webp" alt="表关系" width="100%" />
 
 使用队列的好处在于 **解耦：** 所谓解耦，举一个生活中的例子就是：快递员(生产者)把快递放到快递柜里边(Message Queue)去，我们(消费者)从快递柜里边去拿东西，这就是一个异步，如果耦合，那么这个快递员相当于直接把快递交给你，这事固然好，但是万一你不在家，那么快递员就会一直等你，这就浪费了快递员的时间，所以这种思想在我们日常开发中，是非常有必要的。
 
@@ -45,7 +45,7 @@ Redis 的消息队列很容易丢失数据，性能也不如真正的消息队�
 队列是入口和出口不在一边，因此我们可以利用：LPUSH 结合 RPOP、或者 RPUSH 结合 LPOP来实现。  
 不过要注意的是，当队列中没有消息时RPOP或LPOP操作会返回null，并不像JVM的阻塞队列那样会阻塞并等待消息。因此这里应该使用BRPOP或者BLPOP来实现阻塞效果。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/2.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/2a805d9842bf6d34ea35058c.webp" alt="表关系" width="100%" />
 
 ### 2.2 基于List的消息队列有哪些优缺点？
 #### 优点：
@@ -78,23 +78,23 @@ Stream 是 Redis 5.0 引入的一种新数据类型，可以实现一个功能�
 
 发送消息的命令
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/3.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/0121d96c3a00ee3f22238b84.webp" alt="表关系" width="100%" />
 
 例如：
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/4.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/d6a693fea13f6eb905b50f60.webp" alt="表关系" width="100%" />
 
 读取消息的方式之一：XREAD
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/5.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/ad3dd1b1a7c41859d5f36da6.webp" alt="表关系" width="100%" />
 
 例如，使用XREAD读取第一个消息：
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/6.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/033398a00c555f26d0201d31.webp" alt="表关系" width="100%" />
 
 XREAD阻塞方式，读取最新的消息：
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/7.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/4cfa9d677f2d78ae2c7b028d.webp" alt="表关系" width="100%" />
 
 在业务开发中，我们可以循环的调用XREAD阻塞方式来查询最新消息，从而实现持续监听队列的效果，伪代码如下
 
@@ -212,7 +212,7 @@ while(true) {
 + 有消息确认机制，保证消息至少被消费一次
 
 #### 最后我们来个小对比：
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp/Redis%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/8.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/9d230e7395dd9149660c50a8.webp" alt="表关系" width="100%" />
 
 ## 六、基于 Redis 的 Stream 结构作为消息队列，实现异步秒杀下单
 ### 需求：

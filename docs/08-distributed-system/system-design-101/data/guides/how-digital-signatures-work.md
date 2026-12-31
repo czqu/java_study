@@ -11,7 +11,7 @@ tags:
   - Security
 ---
 
-![](https://assets.bytebytego.com/diagrams/0219-how-digital-signatures-work.png)
+![](../../../../_assets/40afcca9f20a38e45bbc54d6.webp)
 
 A digital signature is a specific kind of electronic signature to sign and secure electronically transmitted documents.
 

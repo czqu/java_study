@@ -43,7 +43,7 @@ tag:
 
 نمودار توالی
 
-![Active Object sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/fa/active-object/etc/active-object-sequence-diagram.png)
+![Active Object sequence diagram](../../../../../_assets/796ead6581a7ccfcf910ad39.webp)
 
 ## مثال برنامه‌نویسی از Active Object در جاوا
 

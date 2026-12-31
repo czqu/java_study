@@ -50,7 +50,7 @@ custom=xxx.xxx.xxx.CustomMatchStrategy
 
 * 在`Apache ShenYu`网关管理系统 --> 基础配置 --> 字典管理， 找到字典编码为 `MATCH_MODE`，新增一条数据，注意字典名称要为: `${spi name}`，图中的示例是`custom`。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/custom_match_strategy_zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/7b89279f71ef0021f3c003f8.webp" width="70%" height="60%" />
 
 > 字典类型：`matchMode`；
 >
@@ -68,4 +68,4 @@ custom=xxx.xxx.xxx.CustomMatchStrategy
 
 * 在添加选择器或规则时，就可以使用自定义的匹配方式：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/use_custom_match_strategy_zh.png" width="80%" height="70%" />
+<img src="../../../../../../../../_assets/26398a75a8f507ed7d372cc7.webp" width="80%" height="70%" />

@@ -19,7 +19,7 @@ summary: 介绍如何使用 TiDB Dashboard 的资源管控页面查看资源管�
 
 资源管控详情页面如下图所示：
 
-![TiDB Dashboard: Resource Manager](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-resource-manager-info.png)
+![TiDB Dashboard: Resource Manager](../../../_assets/8d199aa7310cd913f531db89.webp)
 
 资源管控详情页包含以下三个部分：
 
@@ -45,13 +45,13 @@ summary: 介绍如何使用 TiDB Dashboard 的资源管控页面查看资源管�
     - `oltp_read_write`：数据读写平衡的负载，根据类似 `sysbench oltp_read_write` 的负载模型预测。
     - `oltp_read_only`：数据读取较重的负载，根据类似 `sysbench oltp_read_only` 的负载模型预测。
 
-  ![基于硬件部署估算容量](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-resource-manager-calibrate-by-hardware.png)
+  ![基于硬件部署估算容量](../../../_assets/b527784842216da011ccf72e.webp)
 
     用户资源分组总请求单元 (Total RU of user resource groups) 表示当前除 `default` 用户外的 RU 总量。当该数值大于容量估算值时，系统会发出提醒。系统预定义的 `default` 资源组默认拥有无限用量。当所有用户都属于 `default` 资源组时，资源分配方式与关闭资源管控时相同。
 
 - [根据实际负载估算容量](/sql-statements/sql-statement-calibrate-resource.md#根据实际负载估算容量) (Calibrate by Workload)
 
-    ![根据实际负载估算容量](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-resource-manager-calibrate-by-workload.png)
+    ![根据实际负载估算容量](../../../_assets/bbbe478dd17237b2cc143964.webp)
 
     可以选择 10 分钟至 24 小时的时间范围进行预估。时区与前端用户所处时区相同。
 

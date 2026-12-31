@@ -28,7 +28,7 @@ When merging ordered queries, ShardingSphere will compare current data values in
 
 Here is an instance to explain ShardingSphere’s order-by merger. The following picture is an illustration of ordering by the score. Data result sets returned by 3 tables are shown in the example and each of them has already been ordered according to the score, but there is no order between the 3 data result sets. Order the data value that the result set cursor currently points to in these 3 result sets. Then put them into the priority queue. The first data value of `t_score_0` is the biggest, followed by that of `t_score_2` and `t_score_1` in sequence. Thus, the priority queue is ordered by the sequence of `t_score_0`, `t_score_2` and `t_score_1`.
 
-![Order by merger example 1](https://shardingsphere.apache.org/document/current/img/sharding/order_by_merge_1.png)
+![Order by merger example 1](../../../../../../../_assets/43161819d7490427214257fc.webp)
 
 The following diagram illustrates how the order-by merger works when using next call. We can see from the diagram that when using the `next` call, `t_score_0` at the first of the queue will be popped out. After returning the data value currently pointed by the cursor (i.e., 100) to the requesting client, the cursor will be moved down and `t_score_0` will be put back into the queue.
 
@@ -36,7 +36,7 @@ While the priority queue will also be ordered according to the `t_score_0` data 
 
 In the second `next` call, `t_score_2` in the first place is popped out. Its value pointed by the cursor of the data result set is returned to the client end, with its cursor moved down to rejoin the queue, and the following will be the same way. If there is no data in the result set, it will not rejoin the queue.
 
-![Order by merger example 2](https://shardingsphere.apache.org/document/current/img/sharding/order_by_merge_2.png)
+![Order by merger example 2](../../../../../../../_assets/33b0dc3442d553e3f8633ac3.webp)
 
 It can be seen that when data in each result set is ordered, but multiple result sets are disordered, ShardingSphere can still order them with no need to upload all the data to the memory. In the stream merger method, each `next` operation only acquires the right piece of data each time, which saves memory consumption to a large extent.
 
@@ -54,11 +54,11 @@ SELECT name, SUM(score) FROM t_score GROUP BY name ORDER BY name;
 
 When order-by item and group-by item are totally consistent, the data obtained is continuous. The data required by group-by is all stored in the data value that the data result set cursor currently points to. Thus, stream group-by merger can be used, as illustrated by the diagram:
 
-![Group by merger example 1](https://shardingsphere.apache.org/document/current/img/sharding/group_by_merge_1_v3.png)
+![Group by merger example 1](../../../../../../../_assets/e120895ea0d608b2feb9eb6c.webp)
 
 The merging logic is similar to that of order-by merger. The following picture shows how the stream group-by merger works in the `next` call.
 
-![Group by merger example 2](https://shardingsphere.apache.org/document/current/img/sharding/group_by_merge_2_v2.png)
+![Group by merger example 2](../../../../../../../_assets/84e5b13485286d3e04591cbe.webp)
 
 We can see from the picture that, in the first `next` call, `t_score_java` in the first place will be popped out of the queue, along with other result set data having the same grouping value of “Jerry”. After acquiring all the students’ scores with the name of “Jerry”, the accumulation operation will proceed. Hence, after the first `next` call is finished, the result set acquired is the sum of Jerry’s scores. At the same time, all the cursors in data result sets will be moved down to a different data value next to “Jerry” and reordered according to the current result set value. Thus, the data that contains the second name “John” will be put at the beginning of the queue.
 
@@ -107,4 +107,4 @@ SELECT * FROM t_order WHERE id > 10000000 LIMIT 10;
 
 The overall structure of the merger engine is shown in the following diagram:
 
-![Merge Architecture](https://shardingsphere.apache.org/document/current/img/sharding/merge_architecture_en.png)
+![Merge Architecture](../../../../../../../_assets/54988b1e06e8d754f8c03eaf.webp)

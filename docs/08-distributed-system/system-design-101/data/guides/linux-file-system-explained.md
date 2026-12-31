@@ -11,7 +11,7 @@ tags:
   - "Filesystem"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0258-linux-file-system-explained.jpg)
+![](../../../../_assets/c5666ed83fd2b1e926d74070.webp)
 
 The Linux file system used to resemble an unorganized town where individuals constructed their houses wherever they pleased. However, in 1994, the Filesystem Hierarchy Standard (FHS) was introduced to bring order to the Linux file system.
 

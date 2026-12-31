@@ -5,7 +5,7 @@ Canal server 性能指标监控基于prometheus的实现。
 关于prometheus，参见[官网](https://prometheus.io/)
 
 ##### 效果示意图
-![image.png | left | 747x413](https://cdn.nlark.com/lark/0/2018/png/5565/1534741669833-f1a30fce-ca72-450a-9857-0ce8f8377d82.png "")
+![image.png | left | 747x413](../../../_assets/5674d751b40f8a745632b313.webp "")
 
 ## Quick start
 
@@ -85,7 +85,7 @@ Canal server 性能指标监控基于prometheus的实现。
 ## 监控指标详述与应用场景
 
 ##### Blocking
-![Image text](https://raw.githubusercontent.com/lcybo/canal/master/images/idle.PNG)
+![Image text](../../../_assets/1b6e508fd9b1d83e1fccf516.png)
 ```
 clamp_max(rate(canal_instance_sink_blocking_time{destination="example"}[2m]), 1000) / 10
 ```
@@ -101,7 +101,7 @@ clamp_max(rate(canal_instance_publish_blocking_time{destination="example"}[2m]),
 ***
 
 ##### Delay(seconds)
-![Image text](https://raw.githubusercontent.com/lcybo/canal/master/images/delay.PNG)
+![Image text](../../../_assets/4f3eadc7f9b38e4c0aef1985.webp)
 ```
 canal_instance_traffic_delay{destination="example"} / 1000
 ```
@@ -123,7 +123,7 @@ canal_instance_ack_delay{destination="example"} / 1000
 ***
 
 ##### 网络带宽(KB/s)
-![Image text](https://github.com/lcybo/canal/blob/master/images/network.PNG?raw=true)
+![Image text](../../../_assets/f1699945d24aa2e07ab00a57.webp)
 ```
 rate(canal_instance_received_binlog_bytes{destination="example"}[2m]) / 1024
 ```
@@ -135,7 +135,7 @@ rate(canal_instance_client_bytes{destination="example"}[2m]) / 1024
 ***
 
 ##### TPS(MySQL transaction)
-![Image text](https://github.com/lcybo/canal/blob/master/images/transactions.PNG?raw=true)
+![Image text](../../../_assets/3ce4005161e55b82218f3ca0.webp)
 ```
 rate(canal_instance_transactions{destination="example"}[2m])
 ```
@@ -143,7 +143,7 @@ rate(canal_instance_transactions{destination="example"}[2m])
 ***
 
 ##### TPS(Table row)
-![Image text](https://github.com/lcybo/canal/blob/master/images/rows.PNG?raw=true)
+![Image text](../../../_assets/f76a9e86be208bf6b5ad488d.webp)
 ```
 rate(canal_instance_put_rows{destination="example"}[2m])
 ```
@@ -159,7 +159,7 @@ rate(canal_instance_ack_rows{destination="example"}[2m])
 ***
 
 ##### Client requests
-![Image test](https://github.com/lcybo/canal/blob/master/images/reqs.PNG?raw=true)
+![Image test](../../../_assets/49888fa02b86fa2758a9c87a.png)
 ```
 canal_instance_client_packets{destination="example"}
 ```
@@ -167,7 +167,7 @@ canal_instance_client_packets{destination="example"}
 ***
 
 ##### Empty packets
-![Image text](https://github.com/lcybo/canal/blob/master/images/empty.PNG?raw=true)
+![Image text](../../../_assets/6bf557d615a5bb3934ba7ad7.webp)
 ```
 rate(canal_instance_client_empty_batches{destination="example"}[2m])
 ```
@@ -179,7 +179,7 @@ rate(canal_instance_client_packets{destination="example", packetType="GET"}[2m])
 ***
 
 ##### Response time
-![Image text](https://github.com/lcybo/canal/blob/master/images/latency.PNG?raw=true)
+![Image text](../../../_assets/52a7e8549d52bc06eee23aea.webp)
 ```
 canal_instance_client_request_latency_bucket{destination="example"}
 ```
@@ -187,7 +187,7 @@ canal_instance_client_request_latency_bucket{destination="example"}
 ***
 
 ##### Event store占用
-![Image text](https://github.com/lcybo/canal/blob/master/images/remain_events.PNG?raw=true)
+![Image text](../../../_assets/eca827be3468e5cc3dfaf539.png)
 ```
 canal_instance_store_produce_seq{destination="example"} - canal_instance_store_consume_seq{destination="example"}
 ```
@@ -195,7 +195,7 @@ canal_instance_store_produce_seq{destination="example"} - canal_instance_store_c
 ***
 
 ##### Event store memory占用(KB, 仅memory mode)
-![Image text](https://github.com/lcybo/canal/blob/master/images/remain_mem.PNG?raw=true)
+![Image text](../../../_assets/cd82c07dc3f99bdc2c16fa8f.png)
 ```
 (canal_instance_store_produce_mem{destination="example"} - canal_instance_store_consume_mem{destination="example"}) / 1024
 ```
@@ -203,7 +203,7 @@ canal_instance_store_produce_seq{destination="example"} - canal_instance_store_c
 ***
 
 ##### Client QPS
-![Image text](https://github.com/lcybo/canal/blob/master/images/QPS.PNG?raw=true)
+![Image text](../../../_assets/a16b6ae79cf00b438c85a690.png)
 ```
 rate(canal_instance_client_packets{destination="example",packetType="GET"}[2m])
 ```
@@ -215,7 +215,7 @@ CLIENTACK类型QPS.
 ***
 
 ##### 状态信息
-![Image text](https://github.com/lcybo/canal/blob/master/images/instance.PNG?raw=true)
+![Image text](../../../_assets/8a6b0286953ab9efe345f948.png)
 ```
 canal_instance{destination="example"}
 canal_instance_parser_mode{destination="example"}

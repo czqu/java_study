@@ -11,7 +11,7 @@ tags:
   - "Architecture"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0019-9-best-practices-for-building-microservices.png)
+![](../../../../_assets/4f307656dcd815ca1f070bfe.webp)
 
 Creating a system using microservices is extremely difficult unless you follow some strong principles.
 

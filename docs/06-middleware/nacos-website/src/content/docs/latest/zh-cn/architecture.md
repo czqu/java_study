@@ -10,7 +10,7 @@ description: Nacos 架构
 
 ## 基本架构及概念
 
-![nacos_arch.jpg](https://cdn.nlark.com/yuque/0/2019/jpeg/338441/1561217892717-1418fb9b-7faa-4324-87b9-f1740329f564.jpeg) 
+![nacos_arch.jpg](../../../../../../../_assets/c1b39f347dbf639bd6b2de89.webp) 
 
 ### 服务 (Service)
 
@@ -53,7 +53,7 @@ description: Nacos 架构
 
 ## 逻辑架构及其组件介绍
 
-![nacos-logic.jpg](https://cdn.nlark.com/yuque/0/2022/png/25601973/1646715315872-7ee3679a-e66e-49e9-ba9f-d24168a86c14.png)
+![nacos-logic.jpg](../../../../../../../_assets/e9f488ac19eb2cd2fb4c0b19.webp)
 
 - 服务管理：实现服务CRUD，域名CRUD，服务健康状态检查，服务权重管理等功能
 - 配置管理：实现配置管CRUD，版本管理，灰度管理，监听管理，推送轨迹，聚合数据等功能
@@ -91,17 +91,17 @@ description: Nacos 架构
 
 Nacos 数据模型 Key 由三元组唯一确定, Namespace默认是空串，公共命名空间（public），分组默认是 DEFAULT_GROUP。 
 
-![nacos_data_model](https://cdn.nlark.com/yuque/0/2019/jpeg/338441/1561217857314-95ab332c-acfb-40b2-957a-aae26c2b5d71.jpeg) 
+![nacos_data_model](../../../../../../../_assets/c23b1414a896ee7321089e99.webp) 
 
 ### 服务领域模型
 
-![nacos_naming_data_model](https://cdn.nlark.com/yuque/0/2019/jpeg/338441/1561217924697-ba504a35-129f-4fc6-b0df-1130b995375a.jpeg) 
+![nacos_naming_data_model](../../../../../../../_assets/015a5a503b110a60fcf90bb4.webp) 
 
 ### 配置领域模型
 
 围绕配置，主要有两个关联的实体，一个是配置变更历史，一个是服务标签（用于打标分类，方便索引），由 ID 关联。
 
-![nacos_config_er](https://cdn.nlark.com/yuque/0/2019/jpeg/338441/1561217958896-4465757f-f588-4797-9c90-a76e604fabb4.jpeg) 
+![nacos_config_er](../../../../../../../_assets/12a94c539e2aac9f1dc3f122.webp) 
 
 
 ## 类视图
@@ -110,12 +110,12 @@ Nacos 数据模型 Key 由三元组唯一确定, Namespace默认是空串，公�
 
 服务部分待续
 
-![nacos_sdk_class_relation](https://cdn.nlark.com/yuque/0/2022/png/25574784/1650771676187-d95a9e45-8656-4d1a-8b5b-ed63a23a816b.png) 
+![nacos_sdk_class_relation](../../../../../../../_assets/74de7e73c27d7e02ff1e9c0f.webp) 
 
 
 ## 构建物、部署及启动模式
 
-![undefined](https://cdn.yuque.com/lark/0/2018/png/15914/1531730742844-e8325932-258b-49b2-9473-8d1199efe20d.png) 
+![undefined](../../../../../../../_assets/04f66b52c5a37fd66d9ee0a8.webp) 
 
 ### 两种交付工件
 	

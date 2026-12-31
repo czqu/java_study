@@ -34,7 +34,7 @@ weight: 1
 
 ### 2.2 数据分析
 
-![//imgs/v3/performance/registry-mem.svg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/performance/registry-mem.svg)
+![//imgs/v3/performance/registry-mem.svg](../../../../../../../../../_assets/152d7cd80a890ca6b7707781.svg)
 
 <br />图一 服务发现模型内存占用变化<br /><br />
 
@@ -42,7 +42,7 @@ weight: 1
 - Dubbo3 应用级服务发现模型，常驻内存较 2.x 版本下降约  75%
 
 
-![//imgs/v3/performance/registry-gc.svg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/performance/registry-gc.svg)
+![//imgs/v3/performance/registry-gc.svg](../../../../../../../../../_assets/fe313aa691b15cc980a4765e.svg)
 
 <br />图二 服务发现模型 GC 变化<br /><br />
 

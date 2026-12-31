@@ -32,10 +32,10 @@
 通过前端开发者的各种 Tricks，的确能够减少消耗 TCP 连接数量，这是有数据统计作为支撑的。图 4-2 和图 4-3 展示了 [HTTP Archive](https://httparchive.org/)对最近五年来数百万个 URL 地址采样得出的结论：页面平均请求没有改变的情况下（桌面端下降 3.8%，移动端上升 1.4%），TCP 连接正在持续且幅度较大地下降（桌面端下降 36.4%，移动端下降 28.6%）。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/diversion-system/images/http-req.png)
+![](../../../../../_assets/3f694f086fbe52bcf0b93ebd.png)
 图 4-2 HTTP 平均请求数量，70 余个，没有明显变化
 
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/diversion-system/images/tcp-conn.png)
+![](../../../../../_assets/427a663c5f9e8cefab55ee1e.png)
 图 4-3 TCP 连接数量，约 15 个，有明显下降趋势
 :::
 
@@ -58,7 +58,7 @@
 队首阻塞问题一直持续到第二代的 HTTP 协议，即 HTTP/2 发布后才算是被比较完美地解决。在 HTTP/1.x 中，HTTP 请求就是传输过程中最小粒度的信息单位了，所以如果将多个请求切碎，再混杂在一块传输，客户端势必难以分辨重组出有效信息。而在 HTTP/2 中，帧（Frame）才是最小粒度的信息单位，它可以用来描述各种数据，譬如请求的 Headers、Body，或者用来做控制标识，譬如打开流、关闭流。这里说的流（Stream）是一个逻辑上的数据通道概念，每个帧都附带一个流 ID 以标识这个帧属于哪个流。这样，在同一个 TCP 连接中传输的多个数据帧就可以根据流 ID 轻易区分出开来，在客户端毫不费力地将不同流中的数据重组出不同 HTTP 请求和响应报文来。这项设计是 HTTP/2 的最重要的技术特征一，被称为 HTTP/2 [多路复用](https://tools.ietf.org/html/rfc7540#page-15)（HTTP/2 Multiplexing）技术，如图 4-4 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/diversion-system/images/http2-con.png)
+![](../../../../../_assets/d6d8524053eee6c513010451.webp)
 图 4-4 HTTP/2 的多路复用（[图片来源](https://hpbn.co/http2)）
 :::
 

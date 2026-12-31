@@ -9,7 +9,7 @@ Given a rectangular cake with height `h` and width `w`, and two arrays of int
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/05/14/leetcode_max_area_2.png](https://assets.leetcode.com/uploads/2020/05/14/leetcode_max_area_2.png)
+![https://assets.leetcode.com/uploads/2020/05/14/leetcode_max_area_2.png](../../../../_assets/f0d8de10735ea1b9aed6babb.png)
 
 ```
 Input: h = 5, w = 4, horizontalCuts = [1,2,4], verticalCuts = [1,3]
@@ -20,7 +20,7 @@ Explanation: The figure above represents the given rectangular cake. Red lines a
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/05/14/leetcode_max_area_3.png](https://assets.leetcode.com/uploads/2020/05/14/leetcode_max_area_3.png)
+![https://assets.leetcode.com/uploads/2020/05/14/leetcode_max_area_3.png](../../../../_assets/c3b526f6fd2be6e7c1ef82c7.png)
 
 ```
 Input: h = 5, w = 4, horizontalCuts = [3,1], verticalCuts = [1]
@@ -55,7 +55,7 @@ Output: 9
 
 - 读完题比较容易想到解题思路。找到水平切口最大的差值和竖直切口最大的差值，这 4 条边构成的矩形即为最大矩形。不过有特殊情况需要判断，切口除了题目给的切口坐标以外，默认还有 4 个切口，即蛋糕原始的 4 条边。如下图二，最大的矩形其实在切口之外。所以找水平切口最大差值和竖直切口最大差值需要考虑到蛋糕原始的 4 条边。
 
-![https://img.halfrost.com/Leetcode/leetcode_1465.png](https://img.halfrost.com/Leetcode/leetcode_1465.png)
+![https://img.halfrost.com/Leetcode/leetcode_1465.png](../../../../_assets/51a9541c240c6e52589cbf46.webp)
 
 ## 代码
 

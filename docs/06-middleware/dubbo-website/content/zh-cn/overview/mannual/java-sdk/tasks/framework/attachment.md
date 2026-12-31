@@ -20,7 +20,7 @@ weight: 5
 * 对于 triple 协议，attachment 会转换为标准的 http header 进行传输。
 * 对于 dubbo 协议，attachment 是编码在协议体的固定位置进行传输，具体请参见 dubbo 协议规范。
 
-![/user-guide/images/context.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/context.png)
+![/user-guide/images/context.png](../../../../../../../../../_assets/c352a71d0146b62c7073bcae.webp)
 
 {{% alert title="注意" color="primary" %}}
 * 在使用 triple 协议时，由于 http header 的限制，仅支持小写的 ascii 字符
@@ -121,7 +121,7 @@ Dubbo 中的 RpcContext 是一个 ThreadLocal 的临时状态记录器，当接�
 - ServerAttachment：在 Server 端使用，从 ServerAttachment 中读取的参数是从 Client 中传递过来的
 - ServerContext：在 Client 端和 Server 端使用，用于从 Server 端回传 Client 端使用，Server 端写入到 ServerContext 的参数在调用结束后可以在 Client 端的 ServerContext 获取到
 
-![/imgs/v3/concepts/rpccontext.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/rpccontext.png)
+![/imgs/v3/concepts/rpccontext.png](../../../../../../../../../_assets/b74bc2f4ed1e5a08fcb6cfef.webp)
 
 如上图所示，消费端发起调用的时候可以直接通过 Method Invoke 向远程的服务发起调用，同时消费端往 RpcClientAttachment 写入的数据会连同 Invoke 的参数信息写入到 Invocation 中。
 消费端的 Invocation 经过序列化后通过网络传输发送给服务端，服务端解析 Invocation 生成 Method Invoke 的参数和 RpcServerAttachment，然后发起真实调用。

@@ -9,7 +9,7 @@ Kubernetes 在设计之初就充分考虑了针对容器的服务发现与负载
 
 ## Service
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/14735737093456%20%284%29.jpg)
+![](../../../../_assets/cd536356b781ba7a6d66d313.webp)
 
 Service 是对一组提供相同功能的 Pods 的抽象，并为它们提供一个统一的入口。借助 Service，应用可以方便的实现服务发现与负载均衡，并实现应用的零宕机升级。Service 通过标签来选取服务后端，一般配合 Replication Controller 或者 Deployment 来保证后端容器的正常运行。这些匹配标签的 Pod IP 和端口列表组成 endpoints，由 kube-proxy 负责将服务 IP 负载均衡到这些 endpoints 上。
 
@@ -289,7 +289,7 @@ spec:
 
 kube-proxy 负责将 service 负载均衡到后端 Pod 中，如下图所示
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/service-flow%20%284%29.png)
+![](../../../../_assets/bdd420b29758c758a959efff.webp)
 
 ## Ingress
 

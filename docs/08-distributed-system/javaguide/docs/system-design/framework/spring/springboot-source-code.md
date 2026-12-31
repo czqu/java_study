@@ -75,7 +75,7 @@ JdbcTemplate reportJdbc(DataSource dataSource) {
 
 把两次启动放在一起看。沿着第二行读到“跳过”时，Spring 手里已经有了 `reportJdbc` 的定义，还不用调用它的工厂方法。
 
-![检查 JdbcOperations 时，已有 reportJdbc 定义就跳过默认模板的注册，工厂方法在之后才执行](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/springboot-source-code/jdbc-template-registration.svg)
+![检查 JdbcOperations 时，已有 reportJdbc 定义就跳过默认模板的注册，工厂方法在之后才执行](../../../../../../_assets/7c9e707be846eab44b101de9.svg)
 
 如果订单查询还得保留原来的 3 秒超时，可以参考 [Spring Boot 常见面试题](./springboot-knowledge-and-questions-summary.md)里给订单和报表分别配置模板的做法。
 
@@ -85,7 +85,7 @@ JdbcTemplate reportJdbc(DataSource dataSource) {
 
 我在[《Java 必读源码系列》](../../../zhuanlan/source-code-reading.md)里整理的 Spring Boot 源码笔记用的是 **2.1**。在[这个版本](https://docs.spring.io/spring-boot/docs/2.1.18.RELEASE/reference/html/boot-features-developing-auto-configuration.html)里，可以对照[这篇自动装配原理详解](./spring-boot-auto-assembly-principles.md)，从 `META-INF/spring.factories` 的 `EnableAutoConfiguration` 键下找到候选配置类。换到本文的 **3.4.0**，就要去看 [AutoConfiguration.imports](https://github.com/spring-projects/spring-boot/blob/v3.4.0/spring-boot-project/spring-boot-autoconfigure/src/main/resources/META-INF/spring/org.springframework.boot.autoconfigure.AutoConfiguration.imports) 了。
 
-![Spring Boot 核心源码解读](https://oss.javaguide.cn/xingqiu/springboot-source-code.png)
+![Spring Boot 核心源码解读](../../../../../../_assets/a37fbc09406b106143ab766d.png)
 
 读专栏时，可以先在两个版本的文件里搜同一个类名 `JdbcTemplateAutoConfiguration`，再对照笔记找加载它的代码。这样即使文件换了位置，也知道该从哪里接着往下读。
 

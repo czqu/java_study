@@ -18,7 +18,7 @@
 As your codebase grows, organizing it into multiple subprojects becomes essential for maintainability, performance, and reuse.
 Gradle supports this with multi-project builds.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-9.png[]
+image::../../../../../_assets/367c9e9a80040574551dab22.webp[]
 
 While some small projects and monolithic applications may contain a single build file and source tree, it is often more common for a project to have been split into smaller, interdependent modules.
 The word "interdependent" is vital, as you typically want to link the many modules together through a single build.
@@ -34,7 +34,7 @@ A multi-project build consists of *one root project and one or more subprojects*
 
 The following represents the structure of a sample multi-project build that contains three subprojects:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/multi-project-structure.png[]
+image::../../../../../_assets/8ded671603623a7648d8c8e0.webp[]
 
 The directory structure should look as follows:
 
@@ -83,7 +83,7 @@ The Gradle community has two standards for multi-project build structures:
 1. **<<sharing_build_logic_between_subprojects.adoc#sec:using_buildsrc,Multi-Project Builds using `buildSrc`>>** - where `buildSrc` is a subproject-like directory at the Gradle project root containing shared build logic.
 2. **<<composite_builds.adoc#composite_builds,Composite Builds including `build-logic`>>** - a build that includes other builds where `build-logic` is a build directory at the Gradle project root containing reusable build logic.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/multi-project-standards.png[]
+image::../../../../../_assets/9a3892f02f4d75926fc2da67.webp[]
 
 In either case, the `build-logic` and `buildSrc` folders are used to organize build logic.
 

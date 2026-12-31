@@ -25,7 +25,7 @@ keywords: [Nexus Agent Pro, AI Harness, Agent Harness, superpowder, AI编程, �
 
 如果你第一次接触 Harness，可以先把它理解成一套放在项目仓库里的长期工作流。它会管理 AI 每次从哪里开始、当前能改什么、怎样证明修改有效、什么时候停下来找用户，以及后续发现旧问题时怎样恢复施工顺序。
 
-![大型 AI 改造任务失控链路与 Harness 工作流对照图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/ai-harness-task-control.png)
+![大型 AI 改造任务失控链路与 Harness 工作流对照图](../../../../../_assets/bbbe27f5d4b09167956af8c1.webp)
 
 ## 这套课程来自一次真实的项目重构
 
@@ -44,7 +44,7 @@ Nexus Agent Pro 的后端同时涉及 Java、Python、文档解析、异步任�
 
 **我把这次改造拆成了 S00～S18，一共十九个阶段。每个阶段都有单独的目标、修改边界、测试要求、人工操作边界和退出条件。课程文章负责讲清楚我是怎样设计这套方法的，阶段计划和执行记录则保留 AI 实际施工时发生过的失败、修正与验收证据。**
 
-<img alt="全链路可观测：出了问题不用猜：轮次详情 执行阶段时间线" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/pro/19%E4%B8%AA%E9%98%B6%E6%AE%B5%E6%88%AA%E5%9B%BE.png" width="40%" />
+<img alt="全链路可观测：出了问题不用猜：轮次详情 执行阶段时间线" src="../../../../../_assets/b839927d9d04292e27a7ffed.webp" width="40%" />
 
 :::tip 学员看到的是完整过程
 
@@ -68,7 +68,7 @@ Nexus Agent Pro 的后端同时涉及 Java、Python、文档解析、异步任�
 
 这些资料各管一件事。新会话不需要重新翻完全部聊天记录，只需要按固定入口读取当前阶段需要的内容。历史记录也不会抢走当前状态的解释权。
 
-![仓库中的 Harness 文件分层与新会话恢复路径](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/ai-harness-repository-context.png)
+![仓库中的 Harness 文件分层与新会话恢复路径](../../../../../_assets/7389ce4b322f68f81c95ad13.webp)
 
 ## Harness 会持续告诉 AI 哪些事情
 
@@ -88,7 +88,7 @@ AI 会写代码，大型任务仍然可能失控，因为它拿到的控制信�
 
 AI 依然可以自己调查源码、比较方案、写测试和实现功能。它的自主工作有了可靠边界，遇到证据不足、需要人工操作或发现旧结论失效时，也能及时把情况反馈给我。
 
-<img alt="全链路可观测：出了问题不用猜：轮次详情 执行阶段时间线" src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/pro/AGENTS.md.png" width="100%" />
+<img alt="全链路可观测：出了问题不用猜：轮次详情 执行阶段时间线" src="../../../../../_assets/9885ddc23f35ddce23001113.webp" width="100%" />
 
 ## 为什么我没有把工作流绑死在 `superpowder` 上
 
@@ -127,7 +127,7 @@ AI 依然可以自己调查源码、比较方案、写测试和实现功能。�
 
 AI 开工后先核对当前源码。有时阶段计划中的类名已经变化，有时旧测试固定的恰好是错误行为。AI 需要先把文档与源码的差异写出来，再决定真实修改范围。这样可以避免为了符合一份旧计划，反过来改坏已经正确的代码。
 
-![单阶段从开工、自动验证到人工接力和失败返工的完整闭环](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/ai-harness-stage-closed-loop.png)
+![单阶段从开工、自动验证到人工接力和失败返工的完整闭环](../../../../../_assets/ff01308b7f94ad0f795eccda.webp)
 
 ## 会话压缩以后，下一次怎么接着做
 
@@ -164,7 +164,7 @@ AI 开工后先核对当前源码。有时阶段计划中的类名已经变化�
 
 进入阶段重开后，原来的执行进度会被冻结。责任阶段修好并重新验收后，工作流再恢复到原来的位置。旧执行记录继续保留，因为它能告诉学员当时为什么判断错误、新证据又是怎样推翻它的。
 
-![阶段状态机、人工接力、外部阻塞与问题重开流程](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/ai-harness-stage-state-machine.png)
+![阶段状态机、人工接力、外部阻塞与问题重开流程](../../../../../_assets/d02ba076b4558b0b4e350227.webp)
 
 ## AI 怎样检查自己改得对不对
 

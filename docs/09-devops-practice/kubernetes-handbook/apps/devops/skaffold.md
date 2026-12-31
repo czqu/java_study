@@ -8,7 +8,7 @@
 * 支持已有工作流
 * 保存文件即部署
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/skaffold1%20%283%29.png)
+![](../../../../_assets/a8b80657aa201020fd97ba9c.webp)
 
 ## 安装
 

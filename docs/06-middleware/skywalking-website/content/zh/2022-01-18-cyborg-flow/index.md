@@ -15,7 +15,7 @@ Apache SkyWalking 联合 Apache APISIX 及 Apache ShardingSphere，三大顶级�
 
 CyborgFlow 是一款面向生产级可用的全链路压测解决方案。总共由三个组件组成，如下图所示。
 
-![components](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-01-18-cyborg-flow/components.png)
+![components](../../../../../_assets/259a23eb0a60d4be80d7ae54.webp)
 
 * Flow Gateway: 压测流量网关。当流量到达该组件时，则会将请求认定为压测流量，并将压测流量标识传递至上游服务。
 * Database Shadow: 数据库中间件。当数据库中间件感知到当前流量为压测流量时，则会将数据库操作路由至影子表中进行操作。
@@ -27,7 +27,7 @@ CyborgFlow 是一款面向生产级可用的全链路压测解决方案。总共
 
 依托于三大社区合作，让这一切变得简单易用。下图为全链路压测系统的运行原理，橙色和蓝色分别代表正常流量和压测流量。
 
-![theory](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-01-18-cyborg-flow/theory.png)
+![theory](../../../../../_assets/7a3e5e19eb6fd5a65c82233b.webp)
 
 ### Flow Gateway
 
@@ -102,7 +102,7 @@ Database Shadow 作为 Proxy 在业务程序与数据库中间完成数据交互
 1. 压测流量最终访问至影子表进行数据操作。
 2. 如下图所示，通过观察 Cyborg Dashboard 便可以得知压测与非压测请求的执行情况。
 
-![traffic](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-01-18-cyborg-flow/traffic.png)
+![traffic](../../../../../_assets/52b8c4300df29a601052e18f.webp)
 
 ## 总结
 

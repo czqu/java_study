@@ -15,7 +15,7 @@ A Pulsar cluster consists of the following components:
 
 The diagram below illustrates a Pulsar cluster:
 
-![Pulsar architecture diagram](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-system-architecture.svg)
+![Pulsar architecture diagram](../../../_assets/a6a4d288edaa7578027bc416.svg)
 
 At the broader instance level, an instance-wide metadata store cluster called the [configuration store](#configuration-store) handles coordination tasks involving multiple clusters, for example, [geo-replication](concepts-replication.md).
 
@@ -112,7 +112,7 @@ persistent://my-tenant/my-namespace/my-topic
 
 You can see an illustration of how brokers and bookies interact in the diagram below:
 
-![Brokers and bookies in a Pulsar cluster](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-bookie.svg)
+![Brokers and bookies in a Pulsar cluster](../../../_assets/5fb66ccdb176900148b95ea4.svg)
 
 
 ### Ledgers
@@ -180,7 +180,7 @@ You can use your own service discovery system if you'd like. If you use your own
 
 The diagram below illustrates Pulsar service discovery:
 
-![Service discovery in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-service-discovery.svg)
+![Service discovery in Pulsar](../../../_assets/82dd7471935fb43e4dfb54af.svg)
 
 In this diagram, the Pulsar cluster is addressable via a single DNS name: `pulsar-cluster.acme.com`. A [Python client](/docs/client-libraries/python), for example, could access this Pulsar cluster like this:
 

@@ -367,7 +367,7 @@ ShardingSphere 中很多功能实现类的加载方式是通过 SPI 注入的方
 回答：
 
 进入 [Settings -> Languages & Frameworks -> ANTLR v4 default project settings](jetbrains://idea/settings?name=Languages+%26+Frameworks--ANTLR+v4+default+project+settings) 配置生成代码的输出目录为 `target/gen`，如图：
-![Configure ANTLR plugin](https://shardingsphere.apache.org/document/current/img/faq/configure-antlr-plugin.png)
+![Configure ANTLR plugin](../../../../../../_assets/8519597793191cb88a60a5e8.webp)
 
 ### 使用 `Proxool` 时分库结果不正确？
 

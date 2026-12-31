@@ -35,7 +35,7 @@ Wikipedia says
 
 Class diagram
 
-![Abstract Document class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/abstract-document/etc/abstract-document.png "Abstract Document class diagram")
+![Abstract Document class diagram](../../../_assets/9f6a2e8d78ce215817ba5f9b.webp "Abstract Document class diagram")
 
 
 ## Programmatic Example of Abstract Document Pattern in Java

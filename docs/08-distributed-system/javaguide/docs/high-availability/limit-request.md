@@ -35,7 +35,7 @@ head:
 - 1 分钟之内每处理一个请求之后就将 `counter+1` ，当 `counter=33` 之后（也就是说在这 1 分钟内接口已经被访问 33 次的话），后续的请求就会被全部拒绝。
 - 等到 1 分钟结束后，将 `counter` 重置 0，重新开始计数。
 
-![固定窗口计数器算法](https://static001.infoq.cn/resource/image/8d/15/8ded7a2b90e1482093f92fff555b3615.png)
+![固定窗口计数器算法](../../../../_assets/dadd6eac57684801e6d3ac59.webp)
 
 优点：实现简单，易于理解。
 
@@ -54,7 +54,7 @@ head:
 
 很显然， **当滑动窗口的格子划分得越多，滑动窗口的滚动就越平滑，限流的统计就会越精确。**
 
-![滑动窗口计数器算法](https://static001.infoq.cn/resource/image/ae/15/ae4d3cd14efb8dc7046d691c90264715.png)
+![滑动窗口计数器算法](../../../../_assets/4fb991fcc0390395f1eee745.webp)
 
 优点：
 
@@ -72,7 +72,7 @@ head:
 
 如果想要实现这个算法的话也很简单，准备一个队列用来保存请求，然后我们定期从队列中拿请求来执行就好了（和消息队列削峰/限流的思想是一样的）。
 
-![漏桶算法](https://static001.infoq.cn/resource/image/75/03/75938d1010138ce66e38c6ed0392f103.png)
+![漏桶算法](../../../../_assets/26e937a94761c7430e1f2ee8.webp)
 
 优点：
 
@@ -90,7 +90,7 @@ head:
 
 令牌桶算法也比较简单。和漏桶算法一样，我们的主角还是桶（这限流算法和桶过不去啊）。不过现在桶里装的是令牌了，请求在被处理之前需要从桶中获取一个令牌（获取即消费）。如果桶中没有令牌，请求就需要等待或被拒绝。我们根据限流大小，按照一定的速率往桶里添加令牌。如果桶装满了，就不能继续往里面继续添加令牌了。
 
-![令牌桶算法](https://static001.infoq.cn/resource/image/ec/93/eca0e5eaa35dac938c673fecf2ec9a93.png)
+![令牌桶算法](../../../../_assets/41f7af7ffc9b42f265473a08.webp)
 
 优点：
 
@@ -104,7 +104,7 @@ head:
 
 如果接口同时限制请求速率和并发数，请求既要拿到令牌，也要有空闲的并发名额。即使桶里还有令牌，两个名额都被占用时，新请求也得等一等或被拒绝。
 
-![同时限制速率和并发数时，即使还有令牌，在途请求占满名额也会阻止新请求进入](https://oss.javaguide.cn/projects/shared/rate-limit-vs-concurrency.webp)
+![同时限制速率和并发数时，即使还有令牌，在途请求占满名额也会阻止新请求进入](../../../../_assets/049e80569a2a128b397d0def.webp)
 
 ## 针对什么来进行限流？
 
@@ -271,13 +271,13 @@ Resilience4j 不仅提供限流，还提供了熔断、负载保护、自动重�
 
 同一个用户在第 9.9 秒连发三次请求，都成功了。第 10.1 秒，他又发来一次。这次该放行吗？按整十秒清零的计数器会放行，可这四次请求前后只差 200 毫秒。要满足**任意连续 10 秒最多放行 3 次**，第四次就得拒绝。等到第 19.9 秒，前三次请求恰好满 10 秒，名额才空出来。
 
-![固定窗口与滚动窗口对第 4 次请求的判断](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-availability/images/limit-request/window-boundary.svg)
+![固定窗口与滚动窗口对第 4 次请求的判断](../../../../_assets/66a755bd8d1fb6dab091ef48.svg)
 
 这道题可以用滑动窗口日志来做。前面的分桶计数器按格子统计，这里给每次放行单独记一个时间。所有实例都往同一个用户的 ZSET 里记，例如用户 42 在点赞接口上用 `limit:like:42`。score 存 Redis 当前的毫秒时间戳，member 存**限流尝试 ID**（例如 UUID），由业务服务在每次执行限流判断前生成。同一笔业务超时后重试，如果要重新判断是否放行，也要生成新的限流尝试 ID。如果把时间戳也当作 member，同一毫秒来的三次请求就只会留下一个成员。[Redis ZADD 文档](https://redis.io/docs/latest/commands/zadd/)
 
 为什么把判断也放进 Redis？假设窗口里已经有两条记录，服务器 A 和 B 同时来争最后一个名额。如果两边各自先查数量、再决定写入，就可能都读到 2，各放行一次。把清理、计数和写入放进同一段 Lua，A 用掉最后一个名额后，B 再查到的就是 3。
 
-![服务器 A 和 B 争最后一个名额的两种执行顺序](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-availability/images/limit-request/last-permit.svg)
+![服务器 A 和 B 争最后一个名额的两种执行顺序](../../../../_assets/d18234069c03f73b7c42f7a1.svg)
 
 ```lua
 -- Redis 7+。KEYS[1] 标识当前接口和用户，ARGV[1] 是本次的限流尝试 ID
@@ -307,7 +307,7 @@ return 1
 
 这道题每个用户最多存三条记录。如果换成滚动一天、每个用户允许一百万次，逐条记录的内存成本就值得重新算了。业务能接受分钟粒度的误差时，可以按分钟分桶。这也是[这份 B 站面经](https://www.nowcoder.com/feed/main/detail/df0d82edbf9548fda4868be5e5d3a6c2)里从滚动限流延伸出来的追问。更多 Lua 实现可以参考 [Apache ShenYu 的限流插件](https://github.com/apache/shenyu)。
 
-![ShenYu 限流脚本](https://oss.javaguide.cn/github/javaguide/high-availability/limit-request/shenyu-ratelimit-lua-scripts.png)
+![ShenYu 限流脚本](../../../../_assets/05b1abbc6ab69d9756aa1d7a.png)
 
 ### 如何用 Redisson 配置分布式限流？
 

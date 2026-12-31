@@ -20,7 +20,7 @@
 
 > 其中`ums_admin`、`ums_role`、`ums_admin_role_relation`为原来的表，其他均为新增表。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_back_01.png)
+![](../../../../_assets/f447d1cb5ef89ab37dbf28c4.png)
 
 ### 数据库表介绍
 

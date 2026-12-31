@@ -86,7 +86,7 @@ Gale–Shapley 算法中，可以由男士求婚，也可以由女士求婚．�
 
 这两个偏序分别表示匹配结果对于所有男士和所有女士都更优．一般地，两个稳定匹配未必是可比的．但是，任意两个稳定匹配都诱导如图所示的分解，使得分解所得的三个部分中，分别成立 $\mu_1\preceq_M\mu_2$，$\mu_1=\mu_2$ 和 $\mu_2\preceq_M\mu_1$．注意，尽管没有直接绘制出，但是 $\mu_1=\mu_2$ 的那一部分其实包含了匹配到自身（即未匹配）的情形．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/stable-match-decompose.svg)
+![](../../../../../_assets/f02d6fd27d7eeca59e350617.svg)
 
 这一分解依赖于如下的引理：
 

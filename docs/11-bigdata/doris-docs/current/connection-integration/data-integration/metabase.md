@@ -138,15 +138,15 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
 
 2. 点击右上角的齿轮图标，选择 **Admin Settings**（管理设置）。
 
-![Metabase 管理设置](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-01.png)
+![Metabase 管理设置](../../../../../_assets/b3ecc85d6e730f6be00d3c8d.webp)
 
 3. 在左侧菜单中选择 **Databases**（数据库），点击右上角的 **Add database** 按钮。
 
-![添加数据库](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-02.png)
+![添加数据库](../../../../../_assets/96ac94642b408dd0f909e247.webp)
 
 4. 在 **Database type** 下拉框中选择 **Apache Doris**。
 
-![选择 Apache Doris](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-03.png)
+![选择 Apache Doris](../../../../../_assets/995d293f1cc5aa9a9aede824.webp)
 
 5. 填写连接信息：
 
@@ -160,13 +160,13 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
     | **Username** | admin |
     | **Password** | ****** |
 
-![填写连接信息](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-04.png)
+![填写连接信息](../../../../../_assets/e2abc1184ae8f0aeff80d76d.webp)
 
 6. 点击 **Save** 保存配置。
 
 7. Metabase 会测试连接并开始同步数据库元数据。如果连接成功，会显示成功提示。
 
-![连接成功](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-05.png)
+![连接成功](../../../../../_assets/64231b84fcc4d6cd7d360297.webp)
 
 完成数据源配置后，即可在 Metabase 中构建可视化。
 
@@ -183,7 +183,7 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
 
 1. 点击主页右上角的 **New +** 按钮，选择 **Question**。
 
-![新建问题](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-06.png)
+![新建问题](../../../../../_assets/3f78cd694ec7865e00bde6e4.webp)
 
 2. 选择数据源：
 
@@ -192,7 +192,7 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
     | **Database** | Doris TPCH |
     | **Table** | lineitem |
 
-![选择数据表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-07.png)
+![选择数据表](../../../../../_assets/32c86a7de4b041a019bd5dce.webp)
 
 ### 使用 SQL 构建自定义指标
 
@@ -200,7 +200,7 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
 
 1. 点击右上角的 **view sql**，然后点击 **convert this question to SQL** 编辑 SQL。
 
-![切换到 SQL 模式](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-08.png)
+![切换到 SQL 模式](../../../../../_assets/bda9f1a9b468fe7e8743eeb1.webp)
 
 2. 输入以下 SQL 查询：
 
@@ -220,13 +220,13 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
 
 3. 点击右下角的 **Visualize** 按钮查看结果。
 
-![查看结果](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-09.png)
+![查看结果](../../../../../_assets/cdbd05442214b90afa4f2453.webp)
 
 ### 配置可视化图表
 
 1. 默认结果显示为表格。点击左下角的 **Visualization** 按钮，选择 **Line** 图表类型。
 
-![选择折线图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-10.png)
+![选择折线图](../../../../../_assets/ca0786d756bc352b94702a51.webp)
 
 2. 可按需配置图表参数。Metabase 会自动生成如下配置：
 
@@ -245,21 +245,21 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
 
 5. 输入问题名称 **my-tpch**，选择要保存到的集合（Collection）。
 
-![命名问题](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-11.png)
+![命名问题](../../../../../_assets/1b95266fad85cdb5b2d9b6f5.webp)
 
 ### 创建 Dashboard
 
 1. 点击 **+ New** > **Dashboard** 创建新仪表盘，输入仪表盘名称 **my-tpch**。
 
-![创建仪表盘](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-12.png)
+![创建仪表盘](../../../../../_assets/1d3751539f103183ebe27b6f.webp)
 
 2. 点击 **Add a chart** 将已保存的 Question 添加到仪表盘。
 
-![添加问题](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-13.png)
+![添加问题](../../../../../_assets/f488bbcb7f095a32b7e15ad1.webp)
 
 3. 调整图表位置和大小，点击右上角的 **Save** 保存仪表盘。
 
-![保存仪表盘](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-14.png)
+![保存仪表盘](../../../../../_assets/7ce6eadba0c2eb49079af930.webp)
 
 至此，已经成功将 Metabase 连接到 Apache Doris，并完成数据分析和可视化仪表盘制作。
 
@@ -292,7 +292,7 @@ b23e82f19a7f9226343e42566e1e192b6df7a0dfc48a73d2101fc74bfec243f3
 | `Catalog` | `hive_catalog` | 选择名为 `hive_catalog` 的 Doris Catalog |
 | `Database (optional)` | `warehouse` | 选择该 Catalog 中的 `warehouse` 数据库 |
 
-![配置 Catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/metabase/metabase-15.png)
+![配置 Catalog](../../../../../_assets/1a0e92d551ee2edebe42e5ce.webp)
 
 在 SQL 查询中显式指定 Catalog：
 

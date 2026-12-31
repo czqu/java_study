@@ -11,7 +11,7 @@ tags:
   - "Scalability"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0212-hotspot-accounts.png)
+![](../../../../_assets/938f785d5e8249a2d19602f4.webp)
 
 Big accounts, such as Nike, Procter & Gamble & Nintendo, often cause hotspot issues for the payment system.
 

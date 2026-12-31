@@ -36,7 +36,7 @@ Test.obj = xxx;
 ## 设计
 
 整个 Dubbo 多实例的设计我们按照了三层模型来配置，分别是 Framework 框架层、Application 应用层、Module 模块层。
-![image.png](https://cdn.nlark.com/yuque/0/2021/png/209479/1633766738924-498b5ac4-d96b-48f4-a55f-8cc946800bee.png#clientId=uc9c7eb9b-dec6-4&from=paste&height=446&id=ub35f4a80&originHeight=892&originWidth=2366&originalType=binary&ratio=1&size=483065&status=done&style=none&taskId=u01b03e88-733f-422b-94ea-cf45220737c&width=1183)
+![image.png](../../../../../../../../../../_assets/916ed20e6140566705e9dd51.webp)
 基于三层机制，我们可以将 Dubbo 按照一定规则进行隔离：
 
 1. Framework 与 Framework 之间完全隔离，相当于是使用了两个完全不同的 Dubbo 实例

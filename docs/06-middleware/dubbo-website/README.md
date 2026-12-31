@@ -1,6 +1,6 @@
 # Dubbo Official Website
  
-![CI Status](https://github.com/apache/dubbo-website/workflows/Website%20Deploy/badge.svg)
+![CI Status](../../_assets/7a32035eec2d4450bbd011ba.svg)
 
 This project keeps all sources used for building up Dubbo official website which's served at https://dubbo.apache.org.
 
@@ -20,7 +20,7 @@ This project contains the markdown source files of the Dubbo documentation.
 
 You can directly start working on this repository even from your browser by just clicking on the following button
 
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/apache/dubbo-website)
+[![Open in Gitpod](../../_assets/157aa4d60254e6718135ed1f.svg)](https://gitpod.io/#https://github.com/apache/dubbo-website)
 
 Or, you can follow the manual steps given below.
 

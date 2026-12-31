@@ -61,9 +61,9 @@ TRACE FORMAT='json' SELECT * FROM mysql.user;
 
 可将 JSON 格式的跟踪文件粘贴到跟踪查看器中。查看器可通过 TiDB 状态端口访问：
 
-![TiDB Trace Viewer-1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/trace-paste.png)
+![TiDB Trace Viewer-1](../../../_assets/b136924b4071ef73bd92ad3d.webp)
 
-![TiDB Trace Viewer-2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/trace-view.png)
+![TiDB Trace Viewer-2](../../../_assets/0a631994570779dd1d67be03.webp)
 
 ### Log
 

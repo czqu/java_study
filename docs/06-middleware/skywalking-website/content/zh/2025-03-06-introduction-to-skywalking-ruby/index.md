@@ -93,11 +93,11 @@ ruby sinatra.rb
 
 几秒钟后，重新访问 `http://localhost:8080` 的 SkyWalking UI。能够在主页上看到部署的 `demo` 服务。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2025-03-06-introduction-to-skywalking-ruby/service.png)
+![](../../../../../_assets/d14a69c78e0f1489a4a95566.webp)
 
 此外，在追踪页面上，可以看到刚刚发送的请求。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2025-03-06-introduction-to-skywalking-ruby/trace.png)
+![](../../../../../_assets/b5ec417af0837faa778d869c.webp)
 
 ## 插件实现机制
 
@@ -113,7 +113,7 @@ end
 
 我们定义了一个 User 类，那么它的祖先链是如下图：
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2025-03-06-introduction-to-skywalking-ruby/p1.png)
+![](../../../../../_assets/8921e2970f9e5c3d67fb8076.webp)
 
 接下来用 `prepend` 方法混入一个模块：
 

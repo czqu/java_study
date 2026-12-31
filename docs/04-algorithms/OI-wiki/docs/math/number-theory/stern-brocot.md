@@ -30,7 +30,7 @@ $$
 
 将每次迭代中新添加的分数连结成树状结构，就得到了 Stern–Brocot 树．如下图所示：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/stern-brocot-tree.svg)
+![](../../../../../_assets/192b04ff8c91d4a8ca119fee.svg)
 
 第 $k$ 阶 Stern–Brocot 序列，不计左右端点，就是深度为 $k-1$ 的 Stern–Brocot 树的中序遍历．
 
@@ -259,7 +259,7 @@ $$
 
 另外一种更为简单的存储正有理分数的结构是 Calkin–Wilf 树．它通常如下所示：
 
-![pic](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/calkin-wilf-tree.svg)
+![pic](../../../../../_assets/7b52b8f35b98e5c65e4338aa.svg)
 
 树的根节点为 $\dfrac{1}{1}$．然后，对于分数 $\dfrac{p}{q}$ 所在的节点，其左右子节点分别为 $\dfrac{p}{p+q}$ 和 $\dfrac{p+q}{q}$．与 Stern–Brocot 树类似，它的每个分数都是最简分数，且包括全体正的最简分数各恰好一次．
 
@@ -299,7 +299,7 @@ $$
 
 正因如此，Stern–Brocot 树上的节点有时会按照对应的 Calkin–Wilf 树上的节点编号，由此得到的编号如下图所示：
 
-![pic](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/stern-brocot-index.svg)
+![pic](../../../../../_assets/1fa4a2eca913dec4c2e29315.svg)
 
 这个编号可以递归地构造：根节点编号为 $1$，每次移动到左子节点时，就将编号首位的 $1$ 替换成 $10$，而移动到右子节点时，就将编号首位的 $1$ 替换成 $11$．对该编号自右向左解读就可以得到自根节点到该节点的路径．
 
@@ -393,7 +393,7 @@ $$
 
 分母不超过 $9$ 的 Farey 邻项关系如下图所示：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/farey-diagram-ford-circle.svg)
+![](../../../../../_assets/abdf374095ce908275968178.svg)
 
 图中的圆称为 [Ford 圆](https://en.wikipedia.org/wiki/Ford_circle)：对于每个 $[0,1]$ 内的最简分数 $\dfrac{p}{q}$，都以 $\left(\dfrac{p}{q},\dfrac{1}{2q^2}\right)$ 为圆心、以 $\dfrac{1}{2q^2}$ 为半径绘制一个圆．图示说明，两个分数对应的 Ford 圆只能相切或相离，且两圆相切，当且仅当两分数是 Farey 邻项．而且，对于图中相切的任何两个圆，总存在唯一的第三个圆和两圆都相切．这第三个圆对应的分数就是两个圆对应的分数的中位分数．
 

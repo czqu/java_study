@@ -220,7 +220,7 @@ goblin.printStatus();
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/command/etc/command.png "Command")
+![alt text](../../../../../_assets/019218540dfcb33ec6fb844e.webp "Command")
 
 ## 适用性
 使用命令模式当你想

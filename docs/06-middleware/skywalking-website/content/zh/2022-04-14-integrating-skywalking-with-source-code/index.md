@@ -59,21 +59,21 @@ LCP 通过键盘快捷键 (`Ctrl+Shift+S`) 打开，允许开发人员轻松了�
 `view` 查看命令会展示一个与当前源码的实时运维数据关联的弹窗。
 这些命令允许开发人员查看根据相关指标过滤的传统 SkyWalking 的运维数据。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-14-integrating-skywalking-with-source-code/view_command.gif)
+![](../../../../../_assets/be03c603beca931d66657bb7.webp)
 
 #### 命令：`watch log` - 实时监听日志
 
 本日志命令允许开发人员实时跟踪正在运行的应用程序的每一条日志。
 通过此命令开发人员无需手动查阅大量日志就可以查找特定日志语句的实例。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-14-integrating-skywalking-with-source-code/watch_log_command.gif)
+![](../../../../../_assets/bce45376d829bcb7cedf1190.webp)
 
 #### 命令：(show/hide) quick stats （显示/隐藏）快速统计
 
 `show quick stats` 显示快速统计命令显示实时端点指标，以便快速了解端点的活动。
 使用此命令，开发人员可以快速评估端点的状态并确定端点是否按预期正常运行。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-04-14-integrating-skywalking-with-source-code/show_quick_stats_command.gif)
+![](../../../../../_assets/9502b17eec553896afcf2e59.webp)
 
 ## 未来的工作
 

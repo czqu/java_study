@@ -67,7 +67,7 @@ For instance in figure 1:
 - However, Pulsar has only 2 failure domains so, each domain will own 2 namespaces each. Also, load-balancer will try to distribute namespaces evenly across all the brokers in the same domain. Each domain has 2 brokers so, every broker owns one namespace from this anti-affinity namespace-group.
 - So, finally in figure 1, we can see that domain-1 and domain-2 owns 2 namespaces each and all 4 brokers owns 1 namespace each.
 
-![image](https://user-images.githubusercontent.com/2898254/31748935-8c62baba-b42b-11e7-856e-e315fbe2b340.png)
+![image](../../../_assets/59b5cf218c24b3151a7aad7e.webp)
            
 [Figure 1: anti-affinity namespace distribution across failure domains]
 

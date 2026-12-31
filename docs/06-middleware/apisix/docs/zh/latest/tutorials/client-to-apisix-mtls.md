@@ -209,7 +209,7 @@ APISIX 允许配置 URI 白名单以便绕过 MTLS。如果请求的 URI 在白�
 
 ### 时序图
 
-![skip mtls](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/skip-mtls.png)
+![skip mtls](../../../../../../_assets/43613fbb9bc0c84d08f44e05.png)
 
 ### 例子
 

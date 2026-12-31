@@ -11,7 +11,7 @@ tags:
   - SemVer
 ---
 
-![](https://assets.bytebytego.com/diagrams/0415-what-do-version-numbers-mean.png)
+![](../../../../_assets/5d69e3bea8f155cadd70ff3b.webp)
 
 Semantic Versioning (SemVer) is a versioning scheme for software that aims to convey meaning about the underlying changes in a release.
 

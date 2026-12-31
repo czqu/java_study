@@ -11,7 +11,7 @@ tags:
   - "Payment Processing"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0403-visa-payment.jpg)
+![](../../../../_assets/24d34563721271fe2966367f.webp)
 
 VISA, Mastercard, and American Express act as card networks for clearing and settling funds. The card acquiring bank and the card issuing bank can be – and often are – different. If banks were to settle transactions one by one without an intermediary, each bank would have to settle the transactions with all the other banks. This is quite inefficient.
 

@@ -65,7 +65,7 @@ HTTP协议定义了浏览器怎么向万维网服务器请求万维网文档，�
 
 **HTTP请求报文结构如下：**
 
-![](https://img2020.cnblogs.com/blog/704066/202004/704066-20200413194724299-117704646.png)
+![](../../../../_assets/6ce3196da92c0a5238876a6f.png)
 
 *   请求行：
 *   请求头：为请求报文添加了一些附加信息，如 Host（接受请求的服务器地址 ip;port 或者 域名 等） / User-Agent / Connection（连接属性，如Keep-Alive） / Accept-Charset / Accpet-Encoding / Accept-Language
@@ -86,7 +86,7 @@ Accept-Language    zh-CN,zh;q=0.8
 
 HTTP响应报文
 
-![](https://img2020.cnblogs.com/blog/704066/202004/704066-20200413201951732-952331574.png)
+![](../../../../_assets/47758db374ce67c6a93d5ece.webp)
 
 *   状态行：协议版本，状态码等
 *   响应头：与请求头类似，为响应报文添加了一些附加信息。

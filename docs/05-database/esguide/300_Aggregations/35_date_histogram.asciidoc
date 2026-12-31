@@ -147,7 +147,7 @@ GET /cars/transactions/_search
 
 [[date-histo-ts1]]
 .汽车销售时间图
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_29in01.png["汽车销售时间图"]
+image::../../../_assets/d77ea213217564e4db21ab5e.webp["汽车销售时间图"]
 
 [[_extended_example]]
 === 扩展例子
@@ -240,7 +240,7 @@ GET /cars/transactions/_search
 
 [[date-histo-ts2]]
 .按品牌分布的每季度销售额
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_29in02.png["按品牌分布的每季度销售额"]
+image::../../../_assets/a620391db9cee601894e7492.webp["按品牌分布的每季度销售额"]
 
 [[_the_sky_8217_s_the_limit]]
 === 潜力无穷
@@ -250,7 +250,7 @@ image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definiti
 
 [[kibana-img]]
 .Kibana--用聚合构建的实时分析面板
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_29in03.png["Kibana--用聚合构建的实时分析面板"]
+image::../../../_assets/c6ff0398dd7291d4a06991bb.webp["Kibana--用聚合构建的实时分析面板"]
 
 因为聚合的实时性，类似这样的面板很容易查询、操作和交互。这使得它们成为需要分析数据又不会构建 Hadoop 作业的非技术人员的理想工具。
 

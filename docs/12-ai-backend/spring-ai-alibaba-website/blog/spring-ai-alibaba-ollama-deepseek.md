@@ -43,11 +43,11 @@ category: article
 #### MacOS & Windows 安装
 进入 [Ollama 官方网站](https://ollama.com/) 后，可以看到 Ollama 已经支持 DeepSeek-R1 模型部署：
 
-![ollama-homepage](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/deepseek/ollama-homepage.png)
+![ollama-homepage](../../../_assets/57d3a1642ac562e77d158bfe.webp)
 
 点击 DeepSeek-R1 的链接可以看到有关 deepseek-r1 的详细介绍：
 
-![ollama-deepseek-r1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/deepseek/ollama-deepseek-r1.png)
+![ollama-deepseek-r1](../../../_assets/e6829eb88c162a5cae3fabdc.webp)
 
 点击 `Download` 按钮下载并安装 Ollama，安装完成后，按照提示使用 `Command + Space` 打开终端，运行如下命令：
 
@@ -68,7 +68,7 @@ ollama run deepseek-r1:1.5b
 
 > 目前 deepseek-r1 模型大小提供了多个选择，包括 1.5b、7b、8b、14b、32b、70b、671b。
 > 请根据你机器的显卡配置进行选择，这里只选择最小的 1.5b 模型来做演示。通常来说，8G 显存可以部署 8B 级别模型；24G 显存可以刚好适配到 32B 的模型。
-> ![ollama-deepseek-r1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/deepseek/ollama-deepseek-r1-distill.png)
+> ![ollama-deepseek-r1](../../../_assets/63c7b4475ccb317c856edc96.webp)
 
 ### Spring AI Alibaba 创建应用，调用本地模型
 

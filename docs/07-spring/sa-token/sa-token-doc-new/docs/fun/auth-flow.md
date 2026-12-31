@@ -16,6 +16,6 @@ description: "Sa-Token 功能结构图与认证流程图：上图梳理登录鉴
 
 <img class="s-w" src="/big-file/doc/fun/sa-token-rz2.png" alt="Sa-Token 登录认证流程示意图" />
 
-<!-- ![sa-token-rz](https://color-test.oss-cn-qingdao.aliyuncs.com/sa-token/sa-token-rz.png 's-w') -->
+<!-- ![sa-token-rz](../../../../../_assets/4fd583ebd140f86d71cea671.webp 's-w') -->
 
 PS：鼠标右键选择 **`[在新窗口打开图片]`** 即可高清模式查看图片。

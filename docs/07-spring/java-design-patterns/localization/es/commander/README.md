@@ -90,7 +90,7 @@ En el método principal de cada clase (AppQueueFailCases, AppShippingFailCases),
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/commander/etc/commander.urm.png "Commander class diagram")
+![alt text](../../../../../_assets/41da7a16ec5c5ec0b2f1136b.webp "Commander class diagram")
 
 ## Aplicabilidad
 

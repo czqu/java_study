@@ -121,7 +121,7 @@ TiDB 优化器内置了强大的范围推导组件。该组件会根据查询条
 
 下图展示了 TiDB 如何通过范围推导和代价评估协同工作，以选择最优的表访问路径：
 
-![表访问路径选择](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/best-practices/multi-column-index-table-access-path-selection.png)
+![表访问路径选择](../../../_assets/157bc1f55fd8b6515d255754.webp)
 
 多列过滤条件往往比上述示例更复杂，可能包含 **AND**、**OR** 或两者组合。TiDB 的范围推导子系统能高效处理这些情况，生成最具选择性或最有效的索引范围。
 

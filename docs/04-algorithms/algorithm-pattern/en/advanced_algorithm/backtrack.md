@@ -28,7 +28,7 @@ The core idea is to make a choice from the choice list, then keep recursing down
 
 Traversal process
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/backtrack.png)
+![image.png](../../../../_assets/42bb81421c838691bcf3d21f.webp)
 
 ```go
 func subsets(nums []int) [][]int {

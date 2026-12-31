@@ -11,7 +11,7 @@ tags:
   - Pagination
 ---
 
-![](https://assets.bytebytego.com/diagrams/0076-api-pagination-101.png)
+![](../../../../_assets/1cd0855162e954b083773a14.webp)
 
 Pagination is crucial in API design to handle large datasets efficiently and improve performance. Here are six popular pagination techniques:
 

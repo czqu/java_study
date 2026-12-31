@@ -1,5 +1,5 @@
 <figure markdown>
-  ![Image title](https://raw.githubusercontent.com/PKUFlyingPig/cs-self-learning/ea99fb127d15cceb553002a81fe3b8a4f38d0b30/docs/images/title.png){ width="600" }
+  ![Image title](../../../_assets/23cf2841caca049496a7b53b.webp){ width="600" }
 </figure>
 
 # **Foreword**

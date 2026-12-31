@@ -173,7 +173,7 @@ Zookeeper 注册中心还支持其他一些控制参数，具体可参见[Regist
 
 ### 3.1 接口级节点结构
 
-![/user-guide/images/zookeeper.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zookeeper.jpg)
+![/user-guide/images/zookeeper.jpg](../../../../../../../../../_assets/64de09f1d9a8daba750f5e2a.webp)
 
 流程：
 * 服务提供者启动时:  向 `/dubbo/com.foo.BarService/providers` 目录下写入自己的 URL 地址。
@@ -185,7 +185,7 @@ Zookeeper 注册中心还支持其他一些控制参数，具体可参见[Regist
 ### 3.2 应用级节点结构
 
 #### 3.2.1 地址列表
-<img style="max-width:500px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/registry/zookeeper-hierarchy.png"/>
+<img style="max-width:500px;height:auto;" src="../../../../../../../../../_assets/60786d6060a93baa847cbb96.webp"/>
 
 应用级服务发现的地址结构比接口级更精简，它以应用名为粒度分发地址列表。服务提供者启动时，向 `/services/app` 目录下写入自己的 URL 地址，相比于接口级别的 URL，应用级别的 URL 更简单，只包含一些实例级别的参数，如 `tri://ip:port?region=hangzhou`。
 
@@ -198,14 +198,14 @@ Zookeeper 注册中心还支持其他一些控制参数，具体可参见[Regist
 #### 3.2.2 接口应用映射
 在应用级服务发现中，zookeeper 注册中心还会存储一份额外的元数据，用于解决 `接口名到应用名` 之间的映射关系，其存储结构如下：
 
-<img style="max-width:400px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/registry/zookeeper-mapping.png"/>
+<img style="max-width:400px;height:auto;" src="../../../../../../../../../_assets/2a5f27bead57f6ad78ce12d8.webp"/>
 
 service1 节点的 value 值是应用列表，可通过 `get /dubbo/mapping/service1` 查看：app1,app2
 
 #### 3.2.3 元数据
 如果您用的是应用级服务发现的集中式元数据模式（默认是点对点的元数据模式，可通过 `dubbo.registry.metadata-type=remote` 开启）。在开启集中式元数据模式后，zookeeper 中还会发现以下节点内容：
 
-<img style="max-width:400px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/registry/zookeeper-metadata.png"/>
+<img style="max-width:400px;height:auto;" src="../../../../../../../../../_assets/62a30274a495742c3d2d7b05.webp"/>
 
 每个 revision 下是该应用的部署元数据信息，包含完整的接口服务列表及其配置信息。
 

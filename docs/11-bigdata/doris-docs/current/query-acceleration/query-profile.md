@@ -32,7 +32,7 @@ Query Profile 是 Apache Doris 用于展示查询执行细节的诊断工具，�
 <!-- 知识类型：架构原理 -->
 <!-- 适用场景：理解 Profile 采集流程、排查上报失败 -->
 
-![Query Profile 整体架构](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/profile-arch.jpg)
+![Query Profile 整体架构](../../../../_assets/8a5103ef56b05c66687e0f4d.webp)
 
 Query Profile 的核心由两部分组成：FE 的 `ProfileManager` 与 BE 的 `AsyncReportThreadPool`。
 
@@ -323,7 +323,7 @@ Doris 支持将 Profile 持久化到 FE 本地磁盘以保存更多记录。可�
     - Profile 仅存在于执行 SQL 的 FE 上，**不会在多个 FE 之间同步**；获取时需连接执行 SQL 的 FE。
     - 所有导入任务最终由 FE Master 执行，因此其 Profile 需从 Master FE 获取。
 
-![FE Web UI 中的 Query Profile 页面](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/profile/profile-image-1.png)
+![FE Web UI 中的 Query Profile 页面](../../../../_assets/9bc83e27273ee70521a4bee0.webp)
 
 ### 通过命令行获取
 
@@ -643,7 +643,7 @@ MergedProfile:
 
 ### Query、Fragment 与 PlanNode
 
-![查询计划的三级结构示例](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/profile-fragment.jpg)
+![查询计划的三级结构示例](../../../../_assets/801f13b4961af3dea289133f.webp)
 
 图中的箭头表示数据流向。整个 Query 的查询计划被分为 4 个 Fragment（图左侧的四个方块）和多个 PlanNode（Fragment 与其包含的 PlanNode 在同一水平线上）。各 PlanNode 角色如下：
 
@@ -660,7 +660,7 @@ MergedProfile:
 
 上述查询计划如何转化为执行引擎的 Pipeline 与 Operator？以包含 AGGREGATION 与 HASH_JOIN 的 Fragment 1 和 Fragment 2 为例。
 
-![PlanNode 转化为 Pipeline 和 Operator](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/profile-fragment-2.jpg)
+![PlanNode 转化为 Pipeline 和 Operator](../../../../_assets/34a5c1165eda1b09be0cf11c.webp)
 
 Doris 的执行引擎在执行时会将一些 PlanNode 拆分成一个或多个 Operator。
 
@@ -701,7 +701,7 @@ Pipeline 内部算子之间的数据流动**不会阻塞**；Pipeline 之间的�
 
 梳理出 Doris 执行时的基本概念后，回到之前的查询，通过 MergedProfile 复原 Join 的执行细节。
 
-![HashJoin 在 Pipeline 中的执行细节](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/profile-join.jpg)
+![HashJoin 在 Pipeline 中的执行细节](../../../../_assets/75c5f076651c6ce72cd410a2.webp)
 
 在执行 SQL 之前设置了查询 Pipeline 并行度为 2，因此虽然图中只显示一组连接的 Pipeline 1 和 Pipeline 2，但在实际执行时它们应该有 4 个 Pipeline Task——每条 Pipeline 都有两个 Pipeline Task。
 
@@ -744,7 +744,7 @@ HASH_JOIN_SINK_OPERATOR(nereids_id=418)(id=3):
 
 查询中涉及的聚合操作是 `Count(o.o_orderkey) AS total_orders, Sum(o.o_totalprice) AS total_spent` 和 `GROUP BY c.c_name`。
 
-![两阶段聚合的执行细节](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/profile-agg.jpg)
+![两阶段聚合的执行细节](../../../../_assets/b4e6c5037e6d83e080e276f9.webp)
 
 对于这个查询，Doris 使用两阶段 Aggregation。
 

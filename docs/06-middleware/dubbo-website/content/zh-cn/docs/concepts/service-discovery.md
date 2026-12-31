@@ -19,7 +19,7 @@ weight: 1
 
 Dubbo 基于消费端的自动服务发现能力，其基本工作原理如下图：
 
-![//imgs/architecture.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/architecture.png)
+![//imgs/architecture.png](../../../../../../_assets/b849c193392e5100116551bd.webp)
 
 服务发现的一个核心组件是注册中心，Provider 注册地址到注册中心，Consumer 从注册中心读取和订阅 Provider 地址列表。
 因此，要启用服务发现，需要为 Dubbo 增加注册中心配置：
@@ -52,11 +52,11 @@ Dubbo3 格式的 Provider 地址不能被 Dubbo2 的 Consumer 识别到，反之
 
 下图是 Dubbo2 的服务发现模型：Provider 注册服务地址，Consumer 经过注册中心协调并发现服务地址，进而对地址发起通信，这是被绝大多数微服务框架的经典服务发现流程。而 Dubbo2 的特殊之处在于，它把 “RPC 接口”的信息也融合在了地址发现过程中，而这部分信息往往是和具体的业务定义密切相关的。
 
-![//imgs/v3/concepts/servicediscovery_old.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/servicediscovery_old.png)
+![//imgs/v3/concepts/servicediscovery_old.png](../../../../../../_assets/9c755489242c207ea0ae5719.webp)
 
 而在接入云原生基础设施后，基础设施融入了微服务概念的抽象，容器化微服务被编排、调度的过程即完成了在基础设施层面的注册。如下图所示，基础设施既承担了注册中心的职责，又完成了服务注册的动作，而 “RPC 接口”这部分信息，由于与具体的业务相关，不可能也不适合被基础设施托管。
 
-![//imgs/v3/concepts/servicediscovery_k8s.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/servicediscovery_k8s.png)
+![//imgs/v3/concepts/servicediscovery_k8s.png](../../../../../../_assets/5e7702090cc2e4fbf08053f7.webp)
 
 在这样的场景下，对 Dubbo3 的服务注册发现机制提出了两个要求：
 Dubbo3 需要在原有服务发现流程中抽象出通用的、与业务逻辑无关的地址映射模型，并确保这部分模型足够合理，以支持将地址的注册行为和存储委托给下层基础设施
@@ -64,7 +64,7 @@ Dubbo3 特有的业务接口同步机制，是 Dubbo3 需要保留的优势，�
 
 这样设计的全新的服务发现模型，在架构兼容性、可伸缩性上都给 Dubbo3 带来了更大的优势。
 
-![//imgs/v3/concepts/servicediscovery_mem.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/servicediscovery_mem.png)
+![//imgs/v3/concepts/servicediscovery_mem.png](../../../../../../_assets/294cf3a8021ab6bda9754e13.webp)
 
 在架构兼容性上，如上文所述，Dubbo3 复用下层基础设施的服务抽象能力成为了可能；另一方面，如 Spring Cloud 等业界其它微服务解决方案也沿用这种模型，
 在打通了地址发现之后，使得用户探索用 Dubbo 连接异构的微服务体系成为了一种可能。

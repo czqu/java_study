@@ -35,7 +35,7 @@ Redis 怎么扣库存？消息队列怎么削峰？这两道题单独拿出来�
 
 面试官接着问，**短链过期了，短码能不能分给别人用？**
 
-![同一张课程海报，保留旧短码时提示活动已结束，复用短码后却跳到了球鞋促销页](https://oss.javaguide.cn/projects/backend-system-design/expired-code-poster.webp)
+![同一张课程海报，保留旧短码时提示活动已结束，复用短码后却跳到了球鞋促销页](../../../../_assets/852a7a1f5f418ae6eebd960f.webp)
 
 课程报名结束了，贴出去的海报可不一定都撕掉了。把短码分给卖球鞋的商家，再扫旧海报就会打开球鞋促销页。所以，这类短链过期后，我会保留短码的占用记录。
 
@@ -68,7 +68,7 @@ FOR UPDATE;
 
 为什么要加 `FOR UPDATE`？在 InnoDB 的 `REPEATABLE READ` 隔离级别下，如果当前事务已经建立了快照，普通 `SELECT` 可能仍然看到旧状态。这里要读到甲提交后的记录，才能给甲返回“接单成功”，给乙返回“订单已被抢走”。
 
-![乙抢单和甲重试都更新了 0 行，主库当前读显示接单人是甲，甲已抢到，乙未抢到](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/images/system-design-questions/order-claim-zero-rows.svg)
+![乙抢单和甲重试都更新了 0 行，主库当前读显示接单人是甲，甲已抢到，乙未抢到](../../../../_assets/8b70746cf214264660a2acfc.svg)
 
 ## 如何准备系统设计面试？
 
@@ -86,7 +86,7 @@ FOR UPDATE;
 
 最初，我把这类问题放在了《Java 面试指北》里。后来，短链、消息推送、微博 Feed 流、商城、秒杀等案例越写越多，我就把这部分内容单独整理成了[《后端面试系统设计》](../zhuanlan/back-end-interview-high-frequency-system-design-and-scenario-questions.md)。
 
-![专栏中的短码复用、公告分发、秒杀、支付回调、布隆过滤器和断点续传六个案例](https://oss.javaguide.cn/projects/backend-system-design/tutorial-overview.webp "点击图片可以放大查看。")
+![专栏中的短码复用、公告分发、秒杀、支付回调、布隆过滤器和断点续传六个案例](../../../../_assets/ddea22577b27ed8f81e2fe4d.webp "点击图片可以放大查看。")
 
 专栏目前有 **8 万多字（含代码）**，配了 **16 个交互演示**。比如短链这道题，可以自己切换“创建短链”“首次访问”和“再次访问”，看看哪一次要查 MySQL，哪一次直接从 Redis 就能拿到结果。文末还附了一版简短的面试回答，方便大家对照练习。
 

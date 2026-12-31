@@ -11,7 +11,7 @@ tags:
   - "Programming"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0294-oo-concepts.png)
+![](../../../../_assets/9e325eabae8af16ea00fb2d5.webp)
 
 Object-Oriented Programming (OOP) has been around since the 1960s, but it really took off in the 1990s with languages like Java and C++.
 

@@ -89,7 +89,7 @@ class TestServiceProxy extends TestService {
 ```
 
 ### 流程图
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp-plus/%E6%8A%80%E6%9C%AF%E7%B2%BE%E5%8D%8E/%E4%BA%8B%E5%8A%A1%E6%89%A7%E8%A1%8C-1.png" alt="表关系" width="60%" />
+<img src="../../../../../_assets/40a2b593aa606c515ff9ff27.webp" alt="表关系" width="60%" />
 
 在上述案例中，当调用到`insert(Test test)`这时调用到此方法的对象已经是真正的普通对象了。  
 所以在执行`insert2(test);`时仍是普通对象，也就直接执行`insert2(test);`。所以不会出现抛出已存在事务的异常。
@@ -154,7 +154,7 @@ public int insert(Test test) {
 大部分人会觉得service的方法已经被try住了，肯定不会被回滚了，然后事实并非如此，在这个案例中依旧能够被回滚
 
 ### 分析流程
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp-plus/%E6%8A%80%E6%9C%AF%E7%B2%BE%E5%8D%8E/%E4%BA%8B%E5%8A%A1%E6%89%A7%E8%A1%8C-2.png" alt="表关系" width="60%" />
+<img src="../../../../../_assets/da393e2e464daa4eeb860375.webp" alt="表关系" width="60%" />
 
 + 从开启事务获得数据库的connect -> 执行添加操作 -> 根据是否出现异常进行提交或回滚这整个逻辑都在代理对象中的invokeWithinTransaction方法内的
 + try包裹的是service的方法，也就是说try包裹的范围是在invokeWithinTransaction方法的外面，异常依旧能被感知到还是能回滚的

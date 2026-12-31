@@ -19,7 +19,7 @@ category: article
 ## 两件有意思的事情
 第一件事，是 Spring AI 官方发布了全新 LOGO：
 
-![Spring AI Logo](https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20250520/spring-ai-logo.png)
+![Spring AI Logo](../../../_assets/958d9af4b2b8c3dc03233cc0.png)
 
 第二件事，Spring AI 官方目前并没有将 1.0.0 的二进制包推送到 Maven 中央仓库，而是选择继续推送到 Spring 自己维护的 Maven 库。因此，1.0.0 版本的开发者目前还是需要在项目中增加以下仓库配置，以便在 Maven Central 中找到依赖包。
 
@@ -58,7 +58,7 @@ Spring AI 的 ChatClient 支持调用**20 个**AI 模型，包括 Anthropic、Op
 
 要构建高效的 AI 应用程序，一系列支持功能至关重要。[模型增强](https://www.anthropic.com/engineering/building-effective-agents) 的概念（如下图所示）正是为此而生，它为基础模型添加了数据检索（RAG）、对话记忆（Memory）和工具调用（Tool）等功能。这些功能允许您将自己的数据和外部 API 直接引入模型的推理过程。
 
-![the augmented LLM](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/springai-ga/augmented-llm-concept.png)
+![the augmented LLM](../../../_assets/f8046f6f90116ccacd2d74ce.webp)
 
 在 Spring AI 中实现此模式的关键是 `Advisor`。
 
@@ -170,7 +170,7 @@ Spring AI 支持几种构建代理行为的工作流模式：在下图中，每�
 
 1. [**评估器优化器**](https://github.com/spring-projects/spring-ai-examples/tree/main/agentic-patterns/evaluator-optimizer)——该模型分析自身的反应，并通过结构化的自我评估过程对其进行改进。
 
-![增强法学硕士](https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20250520/anthropic-augmented-llm-agents.png)
+![增强法学硕士](../../../_assets/c621fa0bbd85f71250d6ede9.webp)
 
 2. [**路由**](https://github.com/spring-projects/spring-ai-examples/tree/main/agentic-patterns/routing-workflow)——此模式能够根据用户请求和上下文的分类将输入智能路由到专门的处理程序。
 

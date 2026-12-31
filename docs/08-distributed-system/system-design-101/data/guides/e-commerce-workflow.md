@@ -15,7 +15,7 @@ What happens behind the scenes when we shop online?
 
 Disclaimer: I have limited knowledge of the eCommerce system. The diagram above is based on my research. Please suggest better names for the components or let me know if you spot an error.
 
-![](https://assets.bytebytego.com/diagrams/0179-e-commerce-works.png)
+![](../../../../_assets/7ee1ada607918bb689e0261e.webp)
 
 The diagram above shows the 4 key business areas in a typical e-commerce company: procurement, inventory, eComm platform, and transportation.
 

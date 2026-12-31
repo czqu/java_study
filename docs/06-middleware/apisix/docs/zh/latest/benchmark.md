@@ -35,19 +35,19 @@ title: 压力测试
 
 下图中 x 轴为 CPU 的使用个数，y 轴为每秒处理的请求数：
 
-![benchmark-1](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/benchmark-1.jpg)
+![benchmark-1](../../../../../_assets/2f3aa980e625fa525cf5adfd.webp)
 
 #### 延时
 
 请注意 y 轴延时的单位是**微秒（μs）**，而不是毫秒：
 
-![latency-1](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/latency-1.jpg)
+![latency-1](../../../../../_assets/4436ffa58c6711793de5260f.webp)
 
 #### 火焰图
 
 火焰图的采样结果：
 
-![flamegraph-1](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/flamegraph-1.jpg)
+![flamegraph-1](../../../../../_assets/9b01df395cb4e61231f8e153.webp)
 
 如果你需要在本地服务器上运行基准测试，你需要同时运行另一个 NGINX 实例来监听 80 端口：
 
@@ -90,18 +90,18 @@ wrk -d 60 --latency http://127.0.0.1:9080/hello
 
 下图中 x 轴为 CPU 的使用个数，y 轴为每秒处理的请求数：
 
-![benchmark-2](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/benchmark-2.jpg)
+![benchmark-2](../../../../../_assets/6002309b1b22bd39eba772dd.webp)
 
 #### Latency
 
 请注意 y 轴延时的单位是**微秒（μs）**，而不是毫秒：
 
-![latency-2](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/latency-2.jpg)
+![latency-2](../../../../../_assets/cd8cb2251892d6a68622a8c4.webp)
 
 #### 火焰图
 
 火焰图的采样结果：
-![火焰图采样结果](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/flamegraph-2.jpg)
+![火焰图采样结果](../../../../../_assets/d0ccdef7b9476956831f4802.webp)
 
 如果你需要在本地服务器上运行基准测试，你需要同时运行另一个 NGINX 实例来监听 80 端口：
 

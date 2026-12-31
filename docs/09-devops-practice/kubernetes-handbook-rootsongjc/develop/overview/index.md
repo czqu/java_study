@@ -13,7 +13,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Kubernetes 作为云原生应用的首选平台，为开发者提供了丰富的开发工具和扩展机制。从简单的应用部署到复杂的分布式系统管理，Kubernetes 开发涵盖了从基础设施到应用的全栈开发能力。
 
-![Kubernetes 开发生态全景：开发层次、开发工具与开发模式](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/dev-ecosystem-landscape.svg)
+![Kubernetes 开发生态全景：开发层次、开发工具与开发模式](../../../../_assets/d37734b99ce805b427e7de76.svg)
 
 ## 核心开发理念
 
@@ -61,13 +61,13 @@ spec:
 
 Kubernetes 的核心是**控制循环（Control Loop）**，控制器持续监控实际状态与期望状态的差异，并自动调整：
 
-![控制器模式：监听、比较、调节、更新的状态流转](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/controller-reconcile-loop.svg)
+![控制器模式：监听、比较、调节、更新的状态流转](../../../../_assets/a4c2bd6b59139156e285ac35.svg)
 
 ### 可扩展架构
 
 Kubernetes 的可扩展性体现在 API、调度、网络和运行时等多个层面，支持多样化的企业需求。
 
-![Kubernetes 可扩展架构：API、调度、网络与运行时扩展点](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/extensibility-architecture.svg)
+![Kubernetes 可扩展架构：API、调度、网络与运行时扩展点](../../../../_assets/aef8fe4e2a27a160fff437d0.svg)
 
 ## 开发工具链
 
@@ -164,7 +164,7 @@ make test
 
 Kubernetes 开发模式经历了从传统单体到云原生、再到平台工程的演变。
 
-![开发模式演进：从传统开发、云原生转型到平台工程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/dev-model-evolution.svg)
+![开发模式演进：从传统开发、云原生转型到平台工程](../../../../_assets/9078d4d925cce00ac80608d4.svg)
 
 ### 2025 年发展趋势
 
@@ -174,13 +174,13 @@ Kubernetes 开发模式经历了从传统单体到云原生、再到平台工程
 
 Kubernetes 支持 AI/ML 工作负载的模型服务、推理优化和分布式训练。
 
-![AI/ML 原生集成：开发模式与 Kubernetes 支持的对应关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/ai-ml-native-integration.svg)
+![AI/ML 原生集成：开发模式与 Kubernetes 支持的对应关系](../../../../_assets/d0cdd4755d3428eb1d168dfe.svg)
 
 #### 多云和混合云开发
 
 现代应用需要在多个云环境和混合基础设施上运行，提升弹性与可用性。
 
-![多云和混合云开发：混合云场景、多云架构与开发工具](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/multi-cloud-hybrid-dev.svg)
+![多云和混合云开发：混合云场景、多云架构与开发工具](../../../../_assets/56096342c349adc9306b3b8c.svg)
 
 ## 开发环境配置
 
@@ -291,7 +291,7 @@ kind load docker-image my-app:latest --name my-cluster
 
 测试分层有助于保障系统稳定性和可维护性。
 
-![测试策略：测试金字塔层次与对应测试类型](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/testing-strategy.svg)
+![测试策略：测试金字塔层次与对应测试类型](../../../../_assets/fabc35d20f5ce61da81397ca.svg)
 
 ### 版本管理和发布
 
@@ -307,7 +307,7 @@ version: 1.2.3          # Chart 版本
 appVersion: "v1.2.3"    # 应用版本
 ```
 
-![发布流程：从开发分支到生产环境及监控反馈闭环](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/release-pipeline.svg)
+![发布流程：从开发分支到生产环境及监控反馈闭环](../../../../_assets/3c19416835304c637ede98dc.svg)
 
 ## 学习路径
 
@@ -342,7 +342,7 @@ Kubernetes 社区活跃，支持多种贡献和学习方式，助力开发者成
 
 贡献路径涵盖文档、代码、测试和设计讨论，社区活动丰富。
 
-![开源贡献路径：贡献路径、贡献类型与社区参与](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/overview/open-source-contribution-path.svg)
+![开源贡献路径：贡献路径、贡献类型与社区参与](../../../../_assets/2cd53b2fa57f1e2c4e6704fc.svg)
 
 ### 学习资源
 

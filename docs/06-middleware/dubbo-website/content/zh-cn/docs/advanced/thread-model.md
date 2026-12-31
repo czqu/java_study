@@ -19,7 +19,7 @@ weight: 4
 
 如果用 IO 线程处理事件，又在事件处理过程中发起新的 IO 请求，比如在连接事件中发起登录请求，会报“可能引发死锁”异常，但不会真死锁。
 
-![dubbo-protocol](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-protocol.jpg)
+![dubbo-protocol](../../../../../../_assets/12c4b3307b2d8e34781626f3.webp)
 
 
 因此，需要通过不同的派发策略和不同的线程池配置的组合来应对不同的场景:

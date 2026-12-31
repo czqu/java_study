@@ -73,7 +73,7 @@ static final int tableSizeFor(int cap) {
 
 `TreeMap` 和 `HashMap` 都继承自 `AbstractMap`，但是需要注意的是 `TreeMap` 它还实现了 `NavigableMap` 接口和 `SortedMap` 接口。
 
-![TreeMap 继承关系图](https://oss.javaguide.cn/github/javaguide/java/collection/treemap_hierarchy.png)
+![TreeMap 继承关系图](../../../../../_assets/1ea1c5434ef526bef98c8659.webp)
 
 实现 `NavigableMap` 接口让 `TreeMap` 有了对集合内元素的搜索的能力。
 
@@ -214,7 +214,7 @@ static int hash(int h) {
 
 所谓 **“拉链法”** 就是：将链表和数组相结合。也就是说创建一个链表数组，数组中每一格就是一个链表。若遇到哈希冲突，则将冲突的值加到链表中即可。
 
-![jdk1.8 之前的内部结构-HashMap](https://oss.javaguide.cn/github/javaguide/java/collection/jdk1.7_hashmap.png)
+![jdk1.8 之前的内部结构-HashMap](../../../../../_assets/6877810a4c6f17290845071b.png)
 
 #### JDK1.8 之后
 
@@ -222,7 +222,7 @@ static int hash(int h) {
 
 这样做的目的是减少搜索时间：链表的查询效率为 O(n)（n 是链表的长度），红黑树是一种自平衡二叉搜索树，其查询效率为 O(log n)。当链表较短时，O(n) 和 O(log n) 的性能差异不明显。但当链表变长时，查询性能会显著下降。
 
-![jdk1.8之后的内部结构-HashMap](https://oss.javaguide.cn/github/javaguide/java/collection/jdk1.8_hashmap.png)
+![jdk1.8之后的内部结构-HashMap](../../../../../_assets/b50572424d4df933269a013c.png)
 
 **为什么优先扩容而非直接转为红黑树？**
 
@@ -239,7 +239,7 @@ static int hash(int h) {
 
 我们来结合源码分析一下 `HashMap` 链表到红黑树的转换。
 
-![HashMap 插入触发 treeifyBin 时，数组长度小于 64 会先扩容](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/hashmap-source-code/hashmap-put-flow.svg)
+![HashMap 插入触发 treeifyBin 时，数组长度小于 64 会先扩容](../../../../../_assets/c6b8edd9f852103f05ab92ae.svg)
 
 **1、 `putVal` 方法中执行链表转红黑树的判断逻辑。**
 
@@ -335,7 +335,7 @@ index       = 00001100  (12)
 2.高位为 1：移动到新位置（原索引位置+原容量）。
 ```
 
-![HashMap 从 8 个桶扩到 16 个桶，旧桶 4 中的两个节点按 hash 从右数第 4 位分到桶 4 和桶 12](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/hashmap-source-code/hashmap-resize-split.svg)
+![HashMap 从 8 个桶扩到 16 个桶，旧桶 4 中的两个节点按 hash 从右数第 4 位分到桶 4 和桶 12](../../../../../_assets/224e4a6e16a22bbdfda2dae2.svg)
 
 ⚠️注意：这里列举的场景看的是第四个二进制位，更准确点来说看的是高位（从右数），例如 `length = 32` 时，`length - 1 = 31`，二进制为 `11111`，这里看的就是第五个二进制位。
 
@@ -458,13 +458,13 @@ Test.parallelStream     avgt    5   186345456.667 ±  3210435.590  ns/op
 
 **Hashtable** :
 
-![Hashtable 的内部结构](https://oss.javaguide.cn/github/javaguide/java/collection/jdk1.7_hashmap.png)
+![Hashtable 的内部结构](../../../../../_assets/6877810a4c6f17290845071b.png)
 
 <p style="text-align:right;font-size:13px;color:gray">https://www.cnblogs.com/chengxiao/p/6842045.html></p>
 
 **JDK1.7 的 ConcurrentHashMap**：
 
-![Java7 ConcurrentHashMap 存储结构](https://oss.javaguide.cn/github/javaguide/java/collection/java7_concurrenthashmap.png)
+![Java7 ConcurrentHashMap 存储结构](../../../../../_assets/4d51d5ecb2d3011b840f023a.png)
 
 `ConcurrentHashMap` 是由 `Segment` 数组结构和 `HashEntry` 数组结构组成。
 
@@ -472,7 +472,7 @@ Test.parallelStream     avgt    5   186345456.667 ±  3210435.590  ns/op
 
 **JDK1.8 的 ConcurrentHashMap**：
 
-![未扩容时，空桶用 CAS 安装首节点，非空桶锁住桶头并复核，再更新链表或由 TreeBin 操作红黑树](https://oss.javaguide.cn/github/javaguide/java/collection/concurrent-map-write-bins.svg)
+![未扩容时，空桶用 CAS 安装首节点，非空桶锁住桶头并复核，再更新链表或由 TreeBin 操作红黑树](../../../../../_assets/0480248a67bb385bdb7131ae.svg)
 
 JDK 8 的 `ConcurrentHashMap` 使用 `Node` 数组。普通链表桶的桶头是链表首节点，树桶的桶头是 `TreeBin`。插入新键时，如果桶内已有至少 8 个链表节点，就会尝试树化。此时若数组长度小于 64，优先尝试扩容。
 
@@ -496,7 +496,7 @@ static final class TreeBin<K,V> extends Node<K,V> {
 
 #### JDK1.8 之前
 
-![Java7 ConcurrentHashMap 存储结构](https://oss.javaguide.cn/github/javaguide/java/collection/java7_concurrenthashmap.png)
+![Java7 ConcurrentHashMap 存储结构](../../../../../_assets/4d51d5ecb2d3011b840f023a.png)
 
 首先将数据分为一段一段（这个“段”就是 `Segment`）的存储，然后给每一段数据配一把锁，当一个线程占用锁访问其中一个段数据时，其他段的数据也能被其他线程访问。
 
@@ -515,7 +515,7 @@ static class Segment<K,V> extends ReentrantLock implements Serializable {
 
 #### JDK1.8 之后
 
-![未扩容时，空桶用 CAS 安装首节点，非空桶锁住桶头并复核，再更新链表或由 TreeBin 操作红黑树](https://oss.javaguide.cn/github/javaguide/java/collection/concurrent-map-write-bins.svg)
+![未扩容时，空桶用 CAS 安装首节点，非空桶锁住桶头并复核，再更新链表或由 TreeBin 操作红黑树](../../../../../_assets/0480248a67bb385bdb7131ae.svg)
 
 Java 8 几乎完全重写了 `ConcurrentHashMap`，代码量从原来 Java 7 中的 1000 多行，变成了现在的 6000 多行。
 
@@ -590,7 +590,7 @@ map.put(key, anotherValue);
 
 让 B 先写入同一个键。如果 A 使用 `putIfAbsent`，结果会有什么不同？
 
-![B 先写入后，A 的普通 put 会覆盖原值，putIfAbsent 会保留 B 的值](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/java-collection-questions-02/concurrent-map-check-then-put.svg)
+![B 先写入后，A 的普通 put 会覆盖原值，putIfAbsent 会保留 B 的值](../../../../../_assets/edfb9645256a8f5250621d32.svg)
 
 **那如何保证 `ConcurrentHashMap` 复合操作的原子性呢？**
 

@@ -23,7 +23,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Abnormal stores：处于异常状态的节点数目，正常情况应当为 0
 - Region health：集群所有 Region 的状态。通常情况下，pending 或 down 的 peer 应该少于 100，miss 的 peer 不能一直大于 0，empty Region 过多需及时打开 Region Merge
 - Current peer count：当前集群 peer 的总量
-![PD Dashboard - Header](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-header-v4.png)
+![PD Dashboard - Header](../../_assets/794dfc594f673a0b010e69aa.webp)
 
 ## Cluster
 
@@ -35,7 +35,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Label distribution：集群中 TiKV 节点的 label 分布情况
 - Store Limit：Store 的调度限流状态
 
-![PD Dashboard - Cluster metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-cluster-v4.png)
+![PD Dashboard - Cluster metrics](../../_assets/c68ceda187d4affd9b4109ff.webp)
 
 ## Operator
 
@@ -48,7 +48,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Operator finish duration：已完成的 operator 所花费的最长时间
 - Operator step duration：已完成的 operator 的步骤所花费的最长时间
 
-![PD Dashboard - Operator metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-operator-v4.png)
+![PD Dashboard - Operator metrics](../../_assets/e4de1b44278806cec9b9be17.webp)
 
 ## Statistics - Balance
 
@@ -64,7 +64,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Store leader count：每个 TiKV 实例上所有 leader 的数量
 - Store Region count：每个 TiKV 实例上所有 Region 的数量
 
-![PD Dashboard - Balance metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-balance-v4.png)
+![PD Dashboard - Balance metrics](../../_assets/add9f88d1109bf96c7317389.webp)
 
 ## Statistics - hot write
 
@@ -79,7 +79,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Direction of hotspot move leader：热点调度中 leader 的调度方向，正数代表调入，负数代表调出
 - Direction of hotspot move peer：热点调度中 peer 的调度方向，正数代表调入，负数代表调出
 
-![PD Dashboard - Hot write metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-hotwrite-v4.png)
+![PD Dashboard - Hot write metrics](../../_assets/65541db2895eaf35277339dd.webp)
 
 ## Statistics - hot read
 
@@ -90,7 +90,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Store read cpu：每个 TiKV 实例的读 CPU 使用量。从 v8.5.7 和 v9.0.0 开始，PD 将该指标用于基于 CPU 使用情况的读热点调度。
 - Hot cache read entry number：每个 TiKV 实例进入热点统计模块的 peer 的数量
 
-![PD Dashboard - Hot read metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-hotread-v4.png)
+![PD Dashboard - Hot read metrics](../../_assets/ff97877a23a0b900de19ebf8.webp)
 
 ## Scheduler
 
@@ -108,14 +108,14 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Filter source：尝试选择 Store 作为调度 source 时没有通过 Filter 的计数
 - Balance Direction：Store 被选作调度 target 或 source 的次数
 
-![PD Dashboard - Scheduler metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-scheduler-v4.png)
+![PD Dashboard - Scheduler metrics](../../_assets/8e9cd7553b9f6964725b75cd.webp)
 
 ## gRPC
 
 - Completed commands rate：gRPC 命令的完成速率
 - 99% Completed commands duration：99% 命令的最长消耗时间
 
-![PD Dashboard - gRPC metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-grpc-v2.png)
+![PD Dashboard - gRPC metrics](../../_assets/59d644c0c9e12ecc39d86d1f.webp)
 
 ## etcd
 
@@ -128,7 +128,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Raft committed index：最后一次 commit 的 Raft index
 - Raft applied index：最后一次 apply 的 Raft index
 
-![PD Dashboard - etcd metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-etcd-v2.png)
+![PD Dashboard - etcd metrics](../../_assets/301ce6a8c8016afafb480ef6.webp)
 
 ## TiDB
 
@@ -136,7 +136,7 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Handle requests count：TiDB 的请求数量
 - Handle requests duration：每个请求所花费的时间，99% 的情况下，应该小于 100ms
 
-![PD Dashboard - TiDB metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-tidb-v4.png)
+![PD Dashboard - TiDB metrics](../../_assets/c9cc0041cd3c487bd793fec3.webp)
 
 ## Heartbeat
 
@@ -147,11 +147,11 @@ summary: PD 重要监控指标详解：使用 TiUP 部署 TiDB 集群时，一�
 - Region schedule push：PD 向 TiKV 发送的调度命令的个数
 - 99% Region heartbeat latency：99% 的情况下，心跳的延迟
 
-![PD Dashboard - Heartbeat metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-heartbeat-v4.png)
+![PD Dashboard - Heartbeat metrics](../../_assets/46a4246297f78bb031ac70b1.webp)
 
 ## Region storage
 
 - Syncer Index：Leader 记录 Region 变更历史的最大 index
 - history last index：Follower 成功同步的 Region 变更历史的 index
 
-![PD Dashboard - Region storage](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/pd-dashboard-region-storage.png)
+![PD Dashboard - Region storage](../../_assets/834a2b038e31c5779a1a41d5.webp)

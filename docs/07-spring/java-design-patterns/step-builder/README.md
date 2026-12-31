@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Step Builder sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/step-builder/etc/step-builder-sequence-diagram.png)
+![Step Builder sequence diagram](../../../_assets/305a548a8d64fb4b93893fd9.webp)
 
 ## Programmatic Example of Step Builder Pattern in Java
 

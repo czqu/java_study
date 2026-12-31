@@ -33,7 +33,7 @@ In plain words
 
 Sequence diagram
 
-![Data Bus Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/data-bus/etc/data-bus-sequence-diagram.png)
+![Data Bus Sequence Diagram](../../../_assets/254c00b9a74654c3f818b0f6.webp)
 
 ## Programmatic Example of Data Bus Pattern in Java
 

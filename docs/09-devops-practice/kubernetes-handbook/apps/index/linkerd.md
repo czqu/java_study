@@ -2,7 +2,7 @@
 
 Linkerd 是一个面向云原生应用的 Service Mesh 组件，也是 CNCF 项目之一。它为服务间通信提供了一个统一的管理和控制平面，并且解耦了应用程序代码和通信机制，从而无需更改应用程序就可以可视化控制服务间的通信。linkerd 实例是无状态的，可以以每个应用一个实例 \(sidecar\) 或者每台 Node 一个实例的方式部署。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/linkerd%20%282%29.png)
+![](../../../../_assets/03e9dc43dffcf6de3753e953.webp)
 
 Linkerd 的主要特性包括
 
@@ -13,7 +13,7 @@ Linkerd 的主要特性包括
 * 熔断机制，自动移除不健康的后端实例，包括 fail fast（只要连接失败就移除实例）和 failure accrual（超过 5 个请求处理失败时才将其标记为失效，并保留一定的恢复时间 ）两种
 * 分布式跟踪和度量
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/linkerd-features%20%281%29.png)
+![](../../../../_assets/f16562ed98f96286d340de85.webp)
 
 ## Linkerd 原理
 
@@ -36,7 +36,7 @@ Linkerd 路由将请求处理分解为多个步骤
 * \(3\) RESOLUTION：namer 负责解析客户端名，并得到真实的服务地址（IP + 端口）
 * \(4\) LOAD BALANCING：根据负载均衡算法选择如何发送请求
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/linkerd-routing%20%283%29.png)
+![](../../../../_assets/1805457573e6238952edbf1d.webp)
 
 ## Linkerd 部署
 

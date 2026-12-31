@@ -32,7 +32,7 @@ following diagram:
 人类用户和 [Kubernetes 服务账号](/zh-cn/docs/tasks/configure-pod-container/configure-service-account/)都可以被鉴权访问 API。
 当请求到达 API 时，它会经历多个阶段，如下图所示：
 
-![Kubernetes API 请求处理步骤示意图](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/content/zh-cn/docs/images/access-control-overview.svg)
+![Kubernetes API 请求处理步骤示意图](../../../../_assets/ee5d2fac48f7ffc612017d73.svg)
 
 <!--
 ## Transport security

@@ -137,13 +137,13 @@ spring.cloud.nacos.discovery.namespace=e77d7925-1c90-4fa9-93cb-83153a099636
 spring.cloud.nacos.discovery.server-addr=127.0.0.1:8848
 ```
 
-![CDS](https://cdn.nlark.com/yuque/0/2022/png/28990648/1666247341241-4e9b2dde-55c7-43ae-af1e-dc081565ab72.png)
+![CDS](../../../../../../../../_assets/2b480b52ad8621265b094e0c.webp)
 
 ## EDS 示例
 
 服务配置如上
 
-![EDS](https://cdn.nlark.com/yuque/0/2022/png/28990648/1666247341176-fe312687-6488-41c2-bdd1-346d7a344bd2.png)
+![EDS](../../../../../../../../_assets/6d25be43b67cc575d5bd39ca.webp)
 
 ## 全量 CDS 示例
 
@@ -163,10 +163,10 @@ spring.cloud.nacos.discovery.server-addr=127.0.0.1:8848
 
 在控制台仅修改 service-consumer 服务配置，推送如下：
 
-![Full CDS](https://cdn.nlark.com/yuque/0/2022/png/28990648/1666247341233-bc35de56-5653-4d5f-a510-819180dfe7f0.png)
+![Full CDS](../../../../../../../../_assets/73515ccacede133068a0089f.webp)
 
 ## 增量 EDS 示例
 
 在控制台仅修改 service-consumer 实例配置，推送如下：
 
-![Incremental EDS](https://cdn.nlark.com/yuque/0/2022/png/28990648/1666247341234-aa195810-c76d-4ff5-977a-55626775e697.png)
+![Incremental EDS](../../../../../../../../_assets/8aff813ba9b7b045f27d5873.webp)

@@ -6,9 +6,9 @@ cf-tool 是 Codeforces 的命令行界面的跨平台（支持 Windows、Linux�
 
 源码托管在 [xalanq/cf-tool](https://github.com/xalanq/cf-tool) 上．
 
-![cf-tool 使用截图 1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/oj-tool-1.jpg)
+![cf-tool 使用截图 1](../../../../_assets/1f931fbe9c9138b674b0e50e.webp)
 
-![cf-tool 使用截图 2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/oj-tool-2.jpg)
+![cf-tool 使用截图 2](../../../../_assets/34763a7f4980a8b1e553c3f5.webp)
 
 ### 特点
 
@@ -119,7 +119,7 @@ cf-tool 是 Codeforces 的命令行界面的跨平台（支持 Windows、Linux�
 
 图片演示：
 
-![Competitive Companion 使用演示](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/oj-tool-3.apng)
+![Competitive Companion 使用演示](../../../../_assets/02fa022d7f972ebbfe54d3e8.png)
 
 使用 [zqxyz73](https://github.com/zqxyz73) 同学的 [bytetools](https://github.com/zqxyz73/bytetools) 完成演示．
 

@@ -28,7 +28,7 @@ lab2 的内容是要实现一个除了节点变更功能外的 raft 算法，还
 
 另外，raft 论文的图 2 也很关键，一定要看懂其中的每一个描述。
 
-![](https://user-images.githubusercontent.com/32640567/116203223-0bbb5680-a76e-11eb-8ccd-4ef3f1006fb3.png)
+![](../../../_assets/7afd1b540c13a119556884dc.webp)
 
 下面会简单介绍我实现的 raft，我个人对于代码结构还是比较满意的。 
 

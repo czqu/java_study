@@ -87,7 +87,7 @@ leader 负责接受所有客户端更新请求，然后复制到 follower 节点
 *   candidate
 
 给出状态转移图能很直观的直到这三个状态的区别  
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245852.png)
+![](../../../../../../_assets/ba25d8094daa01d5391cfd79.webp)
 
 
 
@@ -110,7 +110,7 @@ leader 负责接受所有客户端更新请求，然后复制到 follower 节点
 ### term
 
 从上面可以看出，哪个节点做 leader 是大家投票选举出来的，每个 leader 工作一段时间，然后选出新的 leader 继续负责。这根民主社会的选举很像，每一届新的履职期称之为一届任期，在 raft 协议中，也是这样的，对应的术语叫 _**term**_。  
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245446.png)
+![](../../../../../../_assets/982ea55398321f00d2cc17db.webp)
 
 
 
@@ -150,7 +150,7 @@ leader 负责接受所有客户端更新请求，然后复制到 follower 节点
    第二种情况，比如有三个节点 A B C。A B 同时发起选举，而 A 的选举消息先到达 C，C 给 A 投了一票，当 B 的消息到达 C 时，已经不能满足上面提到的第一个约束，即 C 不会给 B 投票，而 A 和 B 显然都不会给对方投票。A 胜出之后，会给 B,C 发心跳消息，节点 B 发现节点 A 的 term 不低于自己的 term，知道有已经有 Leader 了，于是转换成 follower。
 
    第三种情况，没有任何节点获得 majority 投票，比如下图这种情况：  
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245368.png)
+![](../../../../../../_assets/c3c1fc1874afd008b4c7cb60.webp)
 
 
 
@@ -190,7 +190,7 @@ raft 中的做法是，将这些请求以及执行顺序告知 followers。leade
 因此，可以这么说，在 raft 中，leader 将客户端请求（command）封装到一个个 log entry，将这些 log entries 复制（replicate）到所有 follower 节点，然后大家按相同顺序应用（apply）log entry 中的 command，则状态肯定是一致的。
 
 下图形象展示了这种 log-based replicated state machine  
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245321.png)
+![](../../../../../../_assets/bc5363e68ca8db8126edc426.webp)
 
 
 
@@ -218,7 +218,7 @@ raft 中的做法是，将这些请求以及执行顺序告知 followers。leade
   可以看到日志的提交过程有点类似两阶段提交 (2PC)，不过与 2PC 的区别在于，leader 只需要大多数（majority）节点的回复即可，这样只要超过一半节点处于工作状态则系统就是可用的。
 
   那么日志在每个节点上是什么样子的呢  
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245795.png)
+![](../../../../../../_assets/6fe481cd6842bd7c13bf4319.webp)
 
 
 
@@ -261,7 +261,7 @@ raft 中的做法是，将这些请求以及执行顺序告知 followers。leade
 比如，raft 保证被复制到大多数节点的日志不会被回滚，那么就是 safety 属性。而 raft 最终会让所有节点状态一致，这属于 liveness 属性。
 
 raft 协议会保证以下属性  
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245235.png)
+![](../../../../../../_assets/42d2ba9e528846b46a85f595.webp)
 
 
 
@@ -300,7 +300,7 @@ raft 协议会保证以下属性
 首先，leader 在某一 term 的任一位置只会创建一个 log entry，且 log entry 是 append-only。其次，consistency check。leader 在 AppendEntries 中包含最新 log entry 之前的一个 log 的 term 和 index，如果 follower 在对应的 term index 找不到日志，那么就会告知 leader 不一致。
 
 在没有异常的情况下，log matching 是很容易满足的，但如果出现了 node crash，情况就会变得负责。比如下图 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245788.png)
+![](../../../../../../_assets/eac7fd5a481a846bd1b3c4dc.webp)
 
 
 
@@ -353,7 +353,7 @@ raft 与其他协议（Viewstamped Replication、mongodb）不同，raft 始终�
 stale leader
 
 raft 保证 Election safety，即一个任期内最多只有一个 leader，但在网络分割（network partition）的情况下，**可能会出现两个 leader，但两个 leader 所处的任期是不同的**。如下图所示  
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245777.png)
+![](../../../../../../_assets/ff047a048b1bfc900e0bf381.webp)
 
 
 
@@ -389,7 +389,7 @@ raft 保证 Election safety，即一个任期内最多只有一个 leader，但�
 
 如果节点将某一位置的 log entry 应用到了状态机，那么其他节点在同一位置不能应用不同的日志。简单点来说，所有节点在同一位置（index in log entries）应该应用同样的日志。
 
-但是似乎有某些情况会违背这个原则：  ![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245596.png)
+但是似乎有某些情况会违背这个原则：  ![](../../../../../../_assets/b92035821c010fbef4c0d221.webp)
 
 
 
@@ -420,7 +420,7 @@ raft 保证 Election safety，即一个任期内最多只有一个 leader，但�
 
 ### leader crash
 
-  follower 的 crash 处理方式相对简单，leader 只要不停的给 follower 发消息即可。当 leader crash 的时候，事情就会变得复杂。在[这篇文章](http://www.cnblogs.com/mindwind/p/5231986.html)中，作者就给出了一个更新请求的流程图。  ![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/05-01-03-distribution.assets/202206222245472.png)  	我们可以分析 leader 在任意时刻 crash 的情况，有助于理解 raft 算法的容错性。
+  follower 的 crash 处理方式相对简单，leader 只要不停的给 follower 发消息即可。当 leader crash 的时候，事情就会变得复杂。在[这篇文章](http://www.cnblogs.com/mindwind/p/5231986.html)中，作者就给出了一个更新请求的流程图。  ![](../../../../../../_assets/253b3cb28243dc635ed6b437.webp)  	我们可以分析 leader 在任意时刻 crash 的情况，有助于理解 raft 算法的容错性。
 
 
 

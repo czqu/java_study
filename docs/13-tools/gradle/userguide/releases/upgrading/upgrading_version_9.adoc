@@ -26,7 +26,7 @@ We recommend the following steps for all users:
 
 . Try running `gradle help --scan` and view the https://docs.develocity.ai/gradle/current/getting-started/#identifying-deprecated-gradle-functionality[deprecations view] of the generated Build Scan.
 +
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/deprecations.png[Deprecations View of a Gradle Build Scan]
+image::../../../../../_assets/94d7d6991466d26fef93a37c.webp[Deprecations View of a Gradle Build Scan]
 +
 This lets you see any deprecation warnings that apply to your build.
 +

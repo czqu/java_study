@@ -15,7 +15,7 @@ head:
 
 看阿里巴巴开发手册并发编程这块有一条：**线程池不允许使用 Executors 去创建，而是通过 ThreadPoolExecutor 的方式**，今天我们来通过源码分析一下禁用的原因。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/thread/ali-executors-1.png)
+![](../../../../../_assets/4c9b84afffefaf4d5bbfb48a.webp)
 
 
 
@@ -76,7 +76,7 @@ public ThreadPoolExecutor(int corePoolSize,
 线程池执行任务逻辑和线程池参数的关系。
 
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/thread/ali-executors-2.png)
+![](../../../../../_assets/4b7941fe63ac5af464e34b99.webp)
 
 
 执行逻辑说明：
@@ -187,7 +187,7 @@ public class TaskTest {
 在启动测试类之前先将 JVM 内存调整小一点，不然很容易将电脑跑出问题【别问我为什么知道，是铁憨憨没错了！！！】，在 idea 里：Run -> Edit Configurations。
 
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/thread/ali-executors-3.png)
+![](../../../../../_assets/be16ec1b8139848313ab548f.webp)
 
 
 JVM 参数说明：
@@ -254,4 +254,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

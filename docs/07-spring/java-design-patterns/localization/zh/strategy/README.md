@@ -110,7 +110,7 @@ public class DragonSlayer {
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/strategy/etc/strategy_urm.png "Strategy")
+![alt text](../../../../../_assets/0335ccdd344bf454f62f10b7.webp "Strategy")
 
 ## 应用
 使用策略模式当

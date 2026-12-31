@@ -105,7 +105,7 @@ public class Pen extends MyProduct {
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/single-table-inheritance/etc/single-table-inheritance.urm.png "Singleton pattern class diagram")
+![alt text](../../../../../_assets/12addf2bd659bd2fb5369e21.webp "Singleton pattern class diagram")
 
 ## Aplicabilidad
 

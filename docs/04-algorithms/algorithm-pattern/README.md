@@ -2,7 +2,7 @@
 
 **English** | [中文](./README_zh.md)
 
-![Let's grind LeetCode](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/title.png)
+![Let's grind LeetCode](../../_assets/c1353ea58096cb3a77d1751c.webp)
 
 Algorithm patterns — the most scientific way to practice, the fastest path to an offer. Go from beginner to offer in one month. You deserve it 🐶~
 
@@ -51,9 +51,9 @@ After finishing these practice problems, you'll have developed your own understa
 
 Starting my job search in April, I went from zero to grinding LeetCode, finishing 240 problems in about a month and a half (6 weeks).
 
-![240 problems in a month and a half](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/leetcode_time.png)
+![240 problems in a month and a half](../../_assets/96156bde8859d7356910f469.png)
 
-![Practice record](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/leetcode_record.png)
+![Practice record](../../_assets/338db133cf49d8ada86bb4a9.webp)
 
 When I first started, I really didn't know where to begin. Going in numeric order, I'd hit a hard problem after just a few and get stuck for a long time. Later I read the comments to see how others practiced and Googled the best approach, and discovered that practicing by topic is much more comfortable — you can knock out many problems of the same type in a single day. Gradually, grinding stopped being tedious and became genuinely interesting, and in the end I received some solid offers (I eventually joined one of the giants).
 
@@ -67,15 +67,15 @@ Why this order? The problems in this repo are grouped by type — they're common
 
 1. [algorithm-pattern practice problems](https://greyireland.gitbook.io/algorithm-pattern/)
 
-![Practice problems](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/repo_practice.png)
+![Practice problems](../../_assets/d7f371dc0cae9d0c64382641.png)
 
 2. [LeetCode Explore cards](https://leetcode-cn.com/explore/)
 
-![Explore cards](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/leetcode_explore.png)
+![Explore cards](../../_assets/c01932d0b2a62332a87296d7.webp)
 
 3. [Coding Interviews (剑指 offer)](https://leetcode-cn.com/problemset/lcof/)
 
-![Coding Interviews](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/leetcode_jzoffer.png)
+![Coding Interviews](../../_assets/b18fca02c7efc0c4eb29e447.webp)
 
 Budget your time sensibly. If you're preparing for interviews, I suggest finishing the first two parts in a month and a half (6 weeks), and the final "Coding Interviews" part in another half month. You can send out résumés and interview while you practice. Don't panic when you hit something you can't solve — just map it onto a template. And if an interviewer gives you a hint, take it and run — don't miss the opportunity~
 

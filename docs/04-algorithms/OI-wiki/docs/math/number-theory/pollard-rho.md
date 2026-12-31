@@ -99,7 +99,7 @@ $$
 
 可以发现数据在 $x_4$ 以后都在 $31,17,45$ 之间循环．如果将这些数如下图一样排列起来，会发现这个图像酷似一个 $\rho$，算法也因此得名 rho．
 
-![pollard-rho](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/pollard-rho.svg)
+![pollard-rho](../../../../../_assets/6f9de798be230524a464f7f0.svg)
 
 更重要的是，这样的函数确实提供了 $\mathbf Z_p$ 上一个自映射．也就是说，它满足性质：如果 $x\equiv y\pmod p$，则 $f(x)\equiv f(y)\pmod p$．
 

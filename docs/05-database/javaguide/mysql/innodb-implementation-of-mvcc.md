@@ -110,7 +110,7 @@ private:
 
 **事务可见性示意图**（[图源](https://leviathan.vip/2019/03/20/InnoDB%E7%9A%84%E4%BA%8B%E5%8A%A1%E5%88%86%E6%9E%90-MVCC/#MVCC-1)）：
 
-![trans_visible](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/trans_visible.png)
+![trans_visible](../../../_assets/048192c5e1f4d772f41ef614.jpg)
 
 ### undo-log
 
@@ -125,17 +125,17 @@ private:
 
 **`insert` 时的数据初始状态：**
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/317e91e1-1ee1-42ad-9412-9098d5c6a9ad.png)
+![](../../../_assets/dc43aed3e35f284d6a5a9565.jpg)
 
 2. **`update undo log`**：`update` 或 `delete` 操作中产生的 `undo log`。该 `undo log`可能需要提供 `MVCC` 机制，因此不能在事务提交时就进行删除。提交时放入 `undo log` 链表，等待 `purge线程` 进行最后的删除
 
 **数据第一次被修改时：**
 
-![第一次更新后，事务 101 写入张三，可通过 undo log 还原出菜花](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/undo-first-update.svg)
+![第一次更新后，事务 101 写入张三，可通过 undo log 还原出菜花](../../../_assets/985bced64f73e304c7d22060.svg)
 
 **数据第二次被修改时：**
 
-![第二次更新后，事务 102 写入李四，沿版本链可依次还原出张三和菜花](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/undo-second-update.svg)
+![第二次更新后，事务 102 写入李四，沿版本链可依次还原出张三和菜花](../../../_assets/accb1e9dfab439079d3ba65e.svg)
 
 不同事务或者相同事务的对同一记录行的修改，会使该记录行的 `undo log` 成为一条链表，链首就是最新的记录，链尾就是最早的旧记录。
 
@@ -224,7 +224,7 @@ SELECT * FROM user WHERE id = 1;
 
 **1. 假设时间线来到 T4 ，那么此时数据行 id = 1 的版本链为：**
 
-![RC 下，事务 103 在 T4 跳过事务 101 尚未提交的两个版本，读到菜花](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/rc-t4.svg)
+![RC 下，事务 103 在 T4 跳过事务 101 尚未提交的两个版本，读到菜花](../../../_assets/40749077ed8330778aadbbb0.svg)
 
 由于 RC 级别下每次查询都会生成`Read View` ，并且事务 101、102 并未提交，此时 `103` 事务生成的 `Read View` 中活跃的事务 **`m_ids` 为：[101,102]** ，`m_low_limit_id`为：104，`m_up_limit_id`为：101，`m_creator_trx_id` 为：103
 
@@ -234,7 +234,7 @@ SELECT * FROM user WHERE id = 1;
 
 **2. 时间线来到 T6 ，数据的版本链为：**
 
-![RC 下，事务 103 在 T6 新建 Read View，跳过王五，读到已提交的李四](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/rc-t6.svg)
+![RC 下，事务 103 在 T6 新建 Read View，跳过王五，读到已提交的李四](../../../_assets/b02b12d75d15a79b98c65fca.svg)
 
 因为在 RC 级别下，重新生成 `Read View`，这时事务 101 已经提交，102 并未提交，所以此时 `Read View` 中活跃的事务 **`m_ids`：[102]** ，`m_low_limit_id`为：104，`m_up_limit_id`为：102，`m_creator_trx_id`为：103
 
@@ -244,7 +244,7 @@ SELECT * FROM user WHERE id = 1;
 
 **3. 时间线来到 T9 ，数据的版本链为：**
 
-![RC 下，事务 103 在 T9 新建 Read View，读到最新版本赵六](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/rc-t9.svg)
+![RC 下，事务 103 在 T9 新建 Read View，读到最新版本赵六](../../../_assets/d51101cdbe60002f17bf447f.svg)
 
 重新生成 `Read View`， 这时事务 101 和 102 都已经提交，所以 **m_ids** 为空，则 m_up_limit_id = m_low_limit_id = 104，最新版本事务 ID 为 102，满足 102 < m_low_limit_id，可见，查询结果为 `name = 赵六`
 
@@ -256,7 +256,7 @@ SELECT * FROM user WHERE id = 1;
 
 **1. 在 T4 情况下的版本链为：**
 
-![RR 下，事务 103 在 T4 首次创建 Read View，读到菜花](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/rr-t4.svg)
+![RR 下，事务 103 在 T4 首次创建 Read View，读到菜花](../../../_assets/9d40b403944e718979b4fe27.svg)
 
 在当前执行 `select` 语句时生成一个 `Read View`，此时 **`m_ids`：[101,102]** ，`m_low_limit_id`为：104，`m_up_limit_id`为：101，`m_creator_trx_id` 为：103
 
@@ -268,7 +268,7 @@ SELECT * FROM user WHERE id = 1;
 
 **2. 时间点 T6 情况下：**
 
-![RR 下，事务 103 在 T6 沿用 T4 的 Read View，仍读到菜花](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/rr-t6.svg)
+![RR 下，事务 103 在 T6 沿用 T4 的 Read View，仍读到菜花](../../../_assets/09e136948a88d63fbe31123f.svg)
 
 在 RR 级别下只会生成一次`Read View`，所以此时依然沿用 **`m_ids`：[101,102]** ，`m_low_limit_id`为：104，`m_up_limit_id`为：101，`m_creator_trx_id` 为：103
 
@@ -282,7 +282,7 @@ SELECT * FROM user WHERE id = 1;
 
 **3. 时间点 T9 情况下：**
 
-![RR 下，事务 103 在 T9 沿用 T4 的 Read View，两个写事务都已提交，仍读到菜花](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mvvc/rr-t9.svg)
+![RR 下，事务 103 在 T9 沿用 T4 的 Read View，两个写事务都已提交，仍读到菜花](../../../_assets/8c7beb667f8d706fc7a027ee.svg)
 
 此时情况跟 T6 完全一样，由于已经生成了 `Read View`，此时依然沿用 **`m_ids`：[101,102]** ，所以查询结果依然是 `name = 菜花`
 

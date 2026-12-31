@@ -120,7 +120,7 @@ ORDER BY (PostTypeId, toDate(CreationDate))
 
 <div className="ch-image-lg">
   <Frame>
-    ![主键](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/create_primary_key.webp)
+    ![主键](../../../../../_assets/ea7825b6da1dced02b858655.webp)
   </Frame>
 </div>
 
@@ -172,7 +172,7 @@ WHERE (CreationDate >= '2024-01-01') AND (PostTypeId = 'Question')
 
 <div className="ch-image-lg">
   <Frame>
-    ![主键](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/primary_key.webp)
+    ![主键](../../../../../_assets/9db7018a446dc0917b5a40d4.webp)
   </Frame>
 </div>
 

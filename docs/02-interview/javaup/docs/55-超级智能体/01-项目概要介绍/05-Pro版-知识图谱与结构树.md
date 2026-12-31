@@ -37,7 +37,7 @@ keywords: [Nexus Agent Pro, 知识图谱, GraphRAG, 实体关系抽取, 社区�
 
 ### 构建流程
 
-![知识图谱构建流程](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/%E7%9F%A5%E8%AF%86%E5%9B%BE%E8%B0%B1%E6%9E%84%E5%BB%BA%E6%B5%81%E7%A8%8B.png)
+![知识图谱构建流程](../../../../../_assets/3afac4723aa333a6e86de721.webp)
 
 分两步看：
 
@@ -56,7 +56,7 @@ keywords: [Nexus Agent Pro, 知识图谱, GraphRAG, 实体关系抽取, 社区�
 
 管理端的知识图谱视图可以把这些产物直接浏览出来：画布上方展示实体、关系、关联实体和孤立实体的统计，节点按实体类型区分颜色；选中实体后，底部关系明细会列出来源实体、关系、目标实体及权重。图谱因此不仅用于检索，也保留了可检查、可定位、可回溯的关系证据。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/pro/%E7%9F%A5%E8%AF%86%E6%9E%84%E5%BB%BA%E8%A7%86%E5%9B%BE-%E7%9F%A5%E8%AF%86%E4%BA%A7%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE-%E7%9F%A5%E8%AF%86%E8%B0%B1%E5%9B%BE.png" alt="管理端知识图谱视图：实体节点、关系连线与关系明细" width="100%" />
+<img src="../../../../../_assets/bcaf58a53204a71383e569f3.webp" alt="管理端知识图谱视图：实体节点、关系连线与关系明细" width="100%" />
 
 *图：知识图谱的实体关系浏览视图，节点和关系明细共同构成可追溯的关系证据。*
 
@@ -94,7 +94,7 @@ keywords: [Nexus Agent Pro, 知识图谱, GraphRAG, 实体关系抽取, 社区�
 
 ### 构建流程
 
-![结构树构建与检索流程](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/%E7%BB%93%E6%9E%84%E6%A0%91%E6%9E%84%E5%BB%BA%E4%B8%8E%E6%A3%80%E7%B4%A2%E6%B5%81%E7%A8%8B.png)
+![结构树构建与检索流程](../../../../../_assets/72dd27fd0ee836787e2102c9.webp)
 
 构建同样是 主链路编排 + 工具执行：
 
@@ -103,7 +103,7 @@ keywords: [Nexus Agent Pro, 知识图谱, GraphRAG, 实体关系抽取, 社区�
 
 管理端的分层摘要树视图展示了这套产物如何被组织和浏览：顶部是原始文档、解析块、父级块、检索子块、图谱证据和分层摘要等产物类型；下方按 L1、L2、L3 展开摘要节点，能够从高层概括逐层下钻到更具体的章节。检索时先命中摘要节点，再通过节点来源回到原文块，正是“先建立全局视角、再补齐可引用证据”的两段式路径。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/pro/%E7%9F%A5%E8%AF%86%E6%9E%84%E5%BB%BA%E8%A7%86%E5%9B%BE-%E7%9F%A5%E8%AF%86%E4%BA%A7%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE-%E5%88%86%E5%B1%82%E6%91%98%E8%A6%81%E6%A0%91.png" alt="管理端分层摘要树视图：从原始文档到多层摘要节点的展开关系" width="100%" />
+<img src="../../../../../_assets/c9fb3ff51f2adfa8aad38d77.webp" alt="管理端分层摘要树视图：从原始文档到多层摘要节点的展开关系" width="100%" />
 
 *图：分层摘要树的管理端视图，摘要节点按层级展开，并保留回到原文的来源关系。*
 

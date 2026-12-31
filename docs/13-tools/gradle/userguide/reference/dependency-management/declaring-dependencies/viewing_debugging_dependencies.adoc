@@ -231,7 +231,7 @@ A <<build_scans.adoc#build_scans,Build Scan was created>> for the `commons-codec
 Head over to the `Dependencies` tab and navigate to your desired dependency.
 Select the `Required By` tab to see the selection reason and origin of the dependency:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-dependency-insight-report-build-scan.png[]
+image::../../../../../../_assets/5bbceee02b694b6b66001d0d.webp[]
 
 [[sub:resolving-unsafe-configuration-resolution-errors]]
 == Resolving unsafe configuration resolution errors

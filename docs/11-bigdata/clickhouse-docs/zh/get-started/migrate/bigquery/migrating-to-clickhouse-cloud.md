@@ -14,7 +14,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse 与 BigQuery 对比](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-2.webp)
+    ![ClickHouse 与 BigQuery 对比](../../../../../../_assets/19a27b2403ce5626617927cf.webp)
   </Frame>
 </div>
 
@@ -28,7 +28,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![Schema](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-3.webp)
+    ![Schema](../../../../../../_assets/4546baa97fbc754fc398b09d.webp)
   </Frame>
 </div>
 
@@ -53,7 +53,7 @@ BigQuery 支持将数据导出到 Google 的对象存储 (GCS) 。以我们的�
 
 <div className="ch-image-md">
   <Frame>
-    ![批量加载](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-4.webp)
+    ![批量加载](../../../../../../_assets/81ea93543899d129a8de5b0e.webp)
   </Frame>
 </div>
 
@@ -165,7 +165,7 @@ INSERT INTO stackoverflow.posts SELECT * FROM gcs( 'gs://clickhouse-public-datas
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse 主键](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-5.webp)
+    ![ClickHouse 主键](../../../../../../_assets/07b99014ae2d0777d71178cd.webp)
   </Frame>
 </div>
 
@@ -195,7 +195,7 @@ INSERT INTO stackoverflow.posts SELECT * FROM gcs( 'gs://clickhouse-public-datas
 
 <div className="ch-image-md">
   <Frame>
-    ![分区](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-6.webp)
+    ![分区](../../../../../../_assets/452609ff37a97861bcd34da6.webp)
   </Frame>
 </div>
 
@@ -408,7 +408,7 @@ WHERE UserId = 8592047
 
 <div className="ch-image-md">
   <Frame>
-    ![投影](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-7.webp)
+    ![投影](../../../../../../_assets/c982c2b43a39516182fc977e.webp)
   </Frame>
 </div>
 
@@ -436,7 +436,7 @@ WHERE UserId = 8592047
 
 <div className="ch-image-sm">
   <Frame>
-    ![改写 BigQuery 查询](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-8.webp)
+    ![改写 BigQuery 查询](../../../../../../_assets/c948c9e5514d9cfadaee808a.webp)
   </Frame>
 </div>
 
@@ -475,7 +475,7 @@ Peak memory usage: 323.37 MiB.
 
 <div className="ch-image-sm">
   <Frame>
-    ![BigQuery 1](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-9.webp)
+    ![BigQuery 1](../../../../../../_assets/b7dae9d14c2d7d5f4115b251.webp)
   </Frame>
 </div>
 
@@ -513,13 +513,13 @@ Peak memory usage: 567.41 MiB.
 
 <div className="ch-image-sm">
   <Frame>
-    ![聚合函数 1](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-10.webp)
+    ![聚合函数 1](../../../../../../_assets/6a2e022fb2ee23492df5a472.webp)
   </Frame>
 </div>
 
 <div className="ch-image-sm">
   <Frame>
-    ![聚合函数 2](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-11.webp)
+    ![聚合函数 2](../../../../../../_assets/ae8c75300f1ff1a53a712b36.webp)
   </Frame>
 </div>
 
@@ -577,7 +577,7 @@ Peak memory usage: 377.26 MiB.
 
 <div className="ch-image-sm">
   <Frame>
-    ![条件判断与数组](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-12.webp)
+    ![条件判断与数组](../../../../../../_assets/004916ca5aa89456a748eee1.webp)
   </Frame>
 </div>
 

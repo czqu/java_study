@@ -16,7 +16,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![Stack Overflow Schema](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-modeling/stackoverflow-schema.webp)
+    ![Stack Overflow Schema](../../../../../../_assets/18a737f0495ef4ac6c2543d6.webp)
   </Frame>
 </div>
 
@@ -237,7 +237,7 @@ ClickHouse 中的主键 (排序键)
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse 中的稀疏索引](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-modeling/schema-design-indices.webp)
+    ![ClickHouse 中的稀疏索引](../../../../../../_assets/07b99014ae2d0777d71178cd.webp)
   </Frame>
 </div>
 

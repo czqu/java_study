@@ -51,7 +51,7 @@ Imagine a customer service system:
 
 ### 🧹 Architecture Diagram
 
-![UML Class Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/actor-model/etc/Actor_Model_UML_Class_Diagram.png)
+![UML Class Diagram](../../../_assets/841ceb83e772977499e4a0ae.webp)
 
 ---
 

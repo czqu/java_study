@@ -8,7 +8,7 @@ Borg 是谷歌内部的大规模集群管理系统，负责对谷歌内部很多
 
 Borg 主要由 BorgMaster、Borglet、borgcfg 和 Scheduler 组成，如下图所示
 
-![borg](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/borg%20%284%29.png)
+![borg](../../../_assets/9e193427835d8f0304554870.webp)
 
 * BorgMaster 是整个集群的大脑，负责维护整个集群的状态，并将数据持久化到 Paxos 存储中；
 * Scheduer 负责任务的调度，根据应用的特点将其调度到具体的机器上去；
@@ -19,7 +19,7 @@ Borg 主要由 BorgMaster、Borglet、borgcfg 和 Scheduler 组成，如下图�
 
 Kubernetes 借鉴了 Borg 的设计理念，比如 Pod、Service、Labels 和单 Pod 单 IP 等。Kubernetes 的整体架构跟 Borg 非常像，如下图所示
 
-![architecture](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/architecture%20%285%29.png)
+![architecture](../../../_assets/8a9d0868128bb9b2ca373001.webp)
 
 Kubernetes 主要由以下几个核心组件组成：
 
@@ -31,7 +31,7 @@ Kubernetes 主要由以下几个核心组件组成：
 * Container runtime 负责镜像管理以及 Pod 和容器的真正运行（CRI），默认的容器运行时为 Docker；
 * kube-proxy 负责为 Service 提供 cluster 内部的服务发现和负载均衡；
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/components%20%286%29.png)
+![](../../../_assets/7ebe83e7cfeb0ceef6c47421.webp)
 
 除了核心组件，还有一些推荐的 Add-ons：
 
@@ -46,7 +46,7 @@ Kubernetes 主要由以下几个核心组件组成：
 
 Kubernetes 设计理念和功能其实就是一个类似 Linux 的分层架构，如下图所示
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/14937095836427%20%284%29.jpg)
+![](../../../_assets/060f382a221ed83687d40865.webp)
 
 * 核心层：Kubernetes 最核心的功能，对外提供 API 构建高层的应用，对内提供插件式应用执行环境
 * 应用层：部署（无状态应用、有状态应用、批处理任务、集群应用等）和路由（服务发现、DNS 解析等）
@@ -58,15 +58,15 @@ Kubernetes 设计理念和功能其实就是一个类似 Linux 的分层架构�
 
 ### 核心组件
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/core-packages.png)
+![](../../../_assets/18e63d41fa5abe5e0f684c66.webp)
 
 ### 核心 API
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/core-apis%20%284%29.png)
+![](../../../_assets/ff5ca6b0d09fc4bfa9e1d547.webp)
 
 ### 生态系统
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/core-ecosystem%20%283%29.png)
+![](../../../_assets/bd476b000d7a50a064ae808b.webp)
 
 关于分层架构，可以关注下 Kubernetes 社区正在推进的 [Kubernetes architectural roadmap](https://github.com/kubernetes/community/tree/master/sig-architecture)。
 

@@ -40,7 +40,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Reactor Sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/reactor/etc/reactor-sequence-diagram.png)
+![Reactor Sequence diagram](../../../_assets/99877db2e0ebe0d60d780a48.webp)
 
 ## Programmatic Example of Reactor Pattern in Java
 

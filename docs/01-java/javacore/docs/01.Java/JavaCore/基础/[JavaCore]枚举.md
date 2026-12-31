@@ -687,7 +687,7 @@ public class EnumMapDemo {
 
 ## 小结
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2019/03/306a749407e94eeb965b9729ba9a7b78.png)
+![](../../../../../../_assets/4a3cd4d11909a036a6e9f0a8.webp)
 
 ## 参考资料
 

@@ -16,7 +16,7 @@ Pulsar Functions and connectors execute user-provided code by design. This inten
 
 The following diagram illustrates the deployment of function workers running along with brokers.
 
-![Deployment of function workers in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/function-workers-corun.svg)
+![Deployment of function workers in Pulsar](../../../_assets/b03322321e068179e4a1c119.svg)
 
 :::note
 

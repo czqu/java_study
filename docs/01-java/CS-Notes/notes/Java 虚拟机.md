@@ -68,7 +68,7 @@
 
 ## 一、运行时数据区域 🔥🔥
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-areas.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/33b44d9d37375b80d604d2a0.webp" width="760px"/> </div><br>
 
 程序计数器、Java 虚拟机栈和本地方法栈是线程私有的，随线程创建和销毁；堆和方法区被所有线程共享。除了程序计数器，JVM 规范为其它区域都规定了抛出 OutOfMemoryError 的情况，两种栈还可能抛出 StackOverflowError。
 
@@ -84,7 +84,7 @@
 
 每个 Java 方法在执行的同时会创建一个栈帧，用于存储局部变量表、操作数栈、动态链接和方法返回地址等信息。栈帧中保存着指向当前方法所属类的运行时常量池的引用，用于支持动态链接：在运行时把常量池中方法和字段的符号引用（见 [解析](#4-解析)）解析为实际的方法入口和字段位置。从方法调用直至执行完成的过程，对应着一个栈帧在 Java 虚拟机栈中入栈和出栈的过程。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-stack-frame.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/2aad0f29a16091144ab4c17e.webp" width="760px"/> </div><br>
 
 可以通过 -Xss 这个虚拟机参数来指定每个线程的 Java 虚拟机栈内存大小，默认值与平台有关，x86-64 的 Linux 上为 1 MB，ARM64 的 Linux 上为 2040 KB，macOS（Apple 芯片）上为 2 MB（-XX:+PrintFlagsFinal 中的 ThreadStackSize，见[附录 A1](#a1-默认的线程栈大小) 和[附录 A10](#a10-直接内存与线程数的溢出) 中的 stacksize）：
 
@@ -103,7 +103,7 @@ java -Xss2M HackTheJava
 
 本地方法一般是用其它语言（C、C++ 或汇编语言等）编写的，并且被编译为基于本机硬件和操作系统的程序，对待这些方法需要特别处理。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-native.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/0f29f1418016918cfe70e8c4.webp" width="760px"/> </div><br>
 
 ### 堆
 
@@ -265,7 +265,7 @@ GC Roots 是可达性分析的起点，程序不经过其它对象就能直接�
 - 存活类的运行时常量池中的相关对象引用；
 - 被 synchronized 持有的锁对象、已经启动且没有结束的线程，以及虚拟机内部的引用，例如系统类加载器、常驻的异常对象。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-gc-roots.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/49567812edba867ad865cf0c.webp" width="760px"/> </div><br>
 
 
 #### 3. 方法区的回收
@@ -334,7 +334,7 @@ key 改为弱引用后，ThreadLocal 对象在 GC 处理到它所在的区域时
 
 例如向 ThreadLocal 放入一个 10 MB 的数组，再把 ThreadLocal 变量置为 null：GC 之后 Entry 的 key 变为 null，value 还在；当前线程再通过其它 ThreadLocal 调用 set()，第 2 次调用之后这个 Entry 才被清除（JDK 21 实测，见[附录 A5](#a5-threadlocalmap-的弱引用)）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-threadlocal-weakref.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/1e5d45725e9bd2c7bfec7462.webp" width="760px"/> </div><br>
 
 #### 4. 虚引用
 
@@ -355,7 +355,7 @@ obj = null;
 
 #### 1. 标记 - 清除
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-mark-sweep.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/d72c184dbe9ced4f7142e054.webp" width="760px"/> </div><br>
 
 标记阶段从 GC Roots 出发，给所有存活的对象打上标记；清除阶段遍历整个堆，把没有标记的对象占用的内存加入空闲链表，与相邻的空闲块合并。之后分配对象时，从空闲链表中找一块足够大的，多出来的部分放回链表。
 
@@ -366,7 +366,7 @@ obj = null;
 
 #### 2. 标记 - 整理
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-mark-compact.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/47b2c4e4d22cddf1f846cf51.webp" width="760px"/> </div><br>
 
 标记之后，让所有存活的对象都向一端移动，然后直接清理掉端边界以外的内存。
 
@@ -378,7 +378,7 @@ obj = null;
 
 #### 3. 复制
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-copying.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/192a9afd74cd390e615bda51.webp" width="760px"/> </div><br>
 
 将内存划分为大小相等的两块，每次只使用其中一块，当这一块内存用完了就将还存活的对象复制到另一块上面，然后再把使用过的内存空间进行一次清理。
 
@@ -415,7 +415,7 @@ STW 无法完全消除，但可以缩短：CMS、G1 把耗时最长的标记与�
 
 ### 垃圾收集器
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-collectors.png" width="740px"/> </div><br>
+<div align="center"> <img src="../../../_assets/c95bbe51d002c5408798b8da.webp" width="740px"/> </div><br>
 
 以上是 JDK 8 中 HotSpot 虚拟机的 7 个垃圾收集器，连线表示垃圾收集器可以配合使用。OpenJDK 21 中保留了 Serial、Serial Old、Parallel Scavenge、Parallel Old 和 G1，CMS 和 ParNew 已经移除，另外新增了 ZGC 和 Shenandoah 这两个以并发为主的收集器（Oracle JDK 不包含 Shenandoah）。
 
@@ -426,7 +426,7 @@ STW 无法完全消除，但可以缩短：CMS、G1 把耗时最长的标记与�
 
 #### 1. Serial 收集器
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-serial.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/fb42d5c316bc0869ccb6d211.webp" width="760px"/> </div><br>
 
 它是单线程的收集器，只会使用一个线程进行垃圾收集工作。
 
@@ -436,7 +436,7 @@ STW 无法完全消除，但可以缩短：CMS、G1 把耗时最长的标记与�
 
 #### 2. ParNew 收集器
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-parnew.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/9a5dd28c0698be91118557c6.webp" width="760px"/> </div><br>
 
 它是 Serial 收集器的多线程版本。
 
@@ -456,7 +456,7 @@ JDK 8 及以前，它是 Server 场景下首选的新生代收集器，除了性
 
 #### 4. Serial Old 收集器
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-serial.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/fb42d5c316bc0869ccb6d211.webp" width="760px"/> </div><br>
 
 是 Serial 收集器的老年代版本，与 Serial 一样用于非服务器级的机器。JDK 8 及以前，它在服务器级机器上还有两大用途：
 
@@ -465,7 +465,7 @@ JDK 8 及以前，它是 Server 场景下首选的新生代收集器，除了性
 
 #### 5. Parallel Old 收集器
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-parallel.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/91908cf59d1500861f8e2970.webp" width="760px"/> </div><br>
 
 是 Parallel Scavenge 收集器的老年代版本。
 
@@ -473,7 +473,7 @@ JDK 8 及以前，它是 Server 场景下首选的新生代收集器，除了性
 
 #### 6. CMS 收集器
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-cms.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/dc3f172ecc3051ee6a7bc10a.webp" width="760px"/> </div><br>
 
 CMS（Concurrent Mark Sweep），Mark Sweep 指的是标记 - 清除算法。它是老年代收集器，新生代一般配合 ParNew。JDK 9 起被标为废弃（JEP 291），JDK 14 移除（JEP 363）。
 
@@ -496,11 +496,11 @@ G1（Garbage-First），它是一款面向服务端应用的垃圾收集器，�
 
 堆被分为新生代和老年代，其它收集器进行收集的范围都是整个新生代或者老年代，而 G1 可以直接对新生代和老年代一起回收。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-generations.png" width="740px"/> </div><br>
+<div align="center"> <img src="../../../_assets/9b479c9526fd7743d69d7214.webp" width="740px"/> </div><br>
 
 G1 把堆划分成多个大小相等的独立区域（Region），新生代和老年代不再物理隔离。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-g1-regions.png" width="740px"/> </div><br>
+<div align="center"> <img src="../../../_assets/63a9dbe77beeaf3f46017890.webp" width="740px"/> </div><br>
 
 -XX:G1HeapRegionSize 设置的是每个 Region 的大小，取值为 2 的幂，范围为 1 MB～512 MB（JDK 17 及以前最大为 32 MB）；Region 的数量由堆的大小决定。
 
@@ -512,7 +512,7 @@ Region 不区分固定的用途，一个 Region 回收后可以再作为 Eden、
 
 每个 Region 都有一个 Remembered Set，记录其它 Region 中有哪些位置（以 512 字节的卡为单位）引用了本 Region 的对象。回收这个 Region 时，只需把这些位置当作额外的根扫描，并在对象移动后修正其中的引用，避免了全堆扫描。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-g1-cycle.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f35f5a61d917e9e9a23f2a65.webp" width="760px"/> </div><br>
 
 如果不计算维护 Remembered Set 的操作，G1 收集器的运作大致可划分为以下几个步骤：
 
@@ -587,7 +587,7 @@ CMS 和 G1 的并发标记与用户线程同时运行。标记过程用三种颜
 
 用户线程在标记期间修改引用，可能让存活的对象被当成垃圾，这称为漏标。例如订单对象 order 已经是黑色，用户对象 user 是灰色，user.addr 引用着白色的地址对象 addr。这时用户线程执行 order.addr = user.addr 和 user.addr = null，addr 只被 order 引用，但 order 已经检查过，不会再被访问，addr 一直是白色，标记结束后被回收，order.addr 就指向了一个已经被回收的对象。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gc-tricolor.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/0c13103b7629129e66a7c550.webp" width="760px"/> </div><br>
 
 漏标需要同时满足两个条件：黑色对象新增了指向白色对象的引用；从灰色对象出发到这个白色对象的引用全部被删除。破坏任意一个条件就不会漏标，CMS 和 G1 各选了一个：
 
@@ -633,7 +633,7 @@ Major GC 的含义不统一，有的资料指只回收老年代（例如 CMS 的
 
 为对象定义年龄计数器：对象在 Eden 出生，经过 Minor GC 依然存活，被复制到 Survivor 时年龄为 1，之后每熬过一次 Minor GC 年龄加 1；年龄达到阈值后，下一次 Minor GC 时被复制到老年代。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-minor-gc-tenuring.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/c58038d55968da2e17c68a8f.webp" width="760px"/> </div><br>
 
 -XX:MaxTenuringThreshold 用来定义年龄的阈值，默认为 15。这是因为年龄记录在对象头 Mark Word 的 4 位中，最大只能表示 15。
 
@@ -699,7 +699,7 @@ HotSpot 在运行期间按需加载类，而不是启动时一次性加载所有
 
 ### 类的生命周期
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-class-lifecycle.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/fd14ffc870b18610db11d499.webp" width="760px"/> </div><br>
 
 包括以下 7 个阶段：
 
@@ -876,7 +876,7 @@ String:             null
 
 下图展示了类加载器之间的层次关系，称为双亲委派模型（Parents Delegation Model）。该模型要求除了顶层的启动类加载器外，其它的类加载器都要有自己的父类加载器。这里的父子关系一般通过组合关系（Composition）来实现，而不是继承关系（Inheritance）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-classloaders.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/edd33c6ffd37602b11bc04a0.webp" width="760px"/> </div><br>
 
 #### 1. 工作过程
 
@@ -1054,7 +1054,7 @@ Heap dump file created [19154891 bytes in 0.007 secs]
 
 排查是否泄漏时，要在相近业务负载下观察完整 GC 后的存活对象占用量是否持续增长，并结合堆转储和引用链确认。例如把附录 A11 的程序和一个只保留最近 1 万个 Session 的版本都用 128 MB 的堆运行：前者 GC 后的占用总体持续上升，最后几次 Full GC 后仍有 115～127 MB，28 秒时抛出 OutOfMemoryError；后者每次 GC 后都回到约 8 MB（JDK 21 实测，见[附录 A12](#a12-泄漏时-gc-之后的占用)）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jvm-leak-curve.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/c445141f65d5787fc1583f11.webp" width="760px"/> </div><br>
 
 ### JVM 调优 🔥
 

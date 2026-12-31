@@ -2,7 +2,7 @@
 
 直接上，不多 BB 了。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/缓存一致性提纲.png)
+![](../../../../_assets/21f0598f7085220295787b9d.webp)
 
 ---
 
@@ -12,11 +12,11 @@
 
 CPU Cache 通常分为三级缓存：L1 Cache、L2 Cache、L3 Cache，级别越低的离 CPU 核心越近，访问速度也快，但是存储容量相对就会越小。其中，在多核心的 CPU 里，每个核心都有各自的 L1/L2 Cache，而 L3 Cache 是所有核心共享使用的。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/存储结构/CPU-Cache.png)
+![](../../../../_assets/86a031d31ddea78283bcbce3.webp)
 
 我们先简单了解下 CPU Cache 的结构，CPU Cache 是由很多个 Cache Line 组成的，CPU Line 是 CPU 从内存读取数据的基本单位，而 CPU Line 是由各种标志（Tag）+ 数据块（Data Block）组成，你可以在下图清晰的看到：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/Cache的数据结构.png)
+![](../../../../_assets/f3c31fb2a8e7fed6e7415c30.webp)
 
 
 
@@ -35,7 +35,7 @@ CPU Cache 通常分为三级缓存：L1 Cache、L2 Cache、L3 Cache，级别越�
 
 保持内存与 Cache 一致性最简单的方式是，**把数据同时写入内存和 Cache 中**，这种方法称为**写直达（*Write Through*）**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/写直达.png)
+![](../../../../_assets/af8c8d5d73f5b48f962d9861.webp)
 
 
 在这个方法里，写入前会先判断数据是否已经在 CPU Cache 里面了：
@@ -52,7 +52,7 @@ CPU Cache 通常分为三级缓存：L1 Cache、L2 Cache、L3 Cache，级别越�
 
 在写回机制中，**当发生写操作时，新的数据仅仅被写入 Cache Block 里，只有当修改过的 Cache Block「被替换」时才需要写到内存中**，减少了数据写回内存的频率，这样便可以提高系统的性能。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/写回1.png)
+![](../../../../_assets/c8d8750417b4fde5a733192e.webp)
 
 
 那具体如何做到的呢？下面来详细说一下：
@@ -71,7 +71,7 @@ CPU Cache 通常分为三级缓存：L1 Cache、L2 Cache、L3 Cache，级别越�
 
 CPU 缓存与内存使用「写回」机制的流程图如下，左半部分就是读操作的流程，右半部分就是写操作的流程，也就是我们上面讲的内容。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/redis/%E5%85%AB%E8%82%A1%E6%96%87/writeback.png)
+![](../../../../_assets/d4dd14c5fb77690301f694a5.webp)
 
 ## 缓存一致性问题
 
@@ -81,13 +81,13 @@ CPU 缓存与内存使用「写回」机制的流程图如下，左半部分就�
 
 假设 A 号核心和 B 号核心同时运行两个线程，都操作共同的变量 i（初始值为 0）。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/缓存一致性问题例子.png)
+![](../../../../_assets/c7cba7e8fb4688c4a701f85b.webp)
 
 这时如果 A 号核心执行了 `i++` 语句的时候，为了考虑性能，使用了我们前面所说的写回策略，先把值为 `1` 的执行结果写入到 L1/L2 Cache 中，然后把 L1/L2 Cache 中对应的 Block 标记为脏的，这个时候数据其实没有被同步到内存中的，因为写回策略，只有在 A 号核心中的这个 Cache Block 要被替换的时候，数据才会写入到内存里。
 
 如果这时旁边的 B 号核心尝试从内存读取 i 变量的值，则读到的将会是错误的值，因为刚才 A 号核心更新 i 值还没写入到内存中，内存中的值还依然是 0。**这个就是所谓的缓存一致性问题，A 号核心和 B 号核心的缓存，在这个时候是不一致，从而会导致执行结果的错误。**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/缓存一致性问题例子2.png)
+![](../../../../_assets/437d03ef69c5149cc378221d.webp)
 
 
 那么，要解决这一问题，就需要一种机制，来同步两个不同核心里面的缓存数据。要实现的这个机制的话，要保证做到下面这 2 点：
@@ -99,7 +99,7 @@ CPU 缓存与内存使用「写回」机制的流程图如下，左半部分就�
 
 假设我们有一个含有 4 个核心的 CPU，这 4 个核心都操作共同的变量 i（初始值为 0）。A 号核心先把 i 值变为 100，而此时同一时间，B 号核心先把 i 值变为 200，这里两个修改，都会「传播」到 C 和 D 号核心。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/事件顺序问题.png)
+![](../../../../_assets/0b31d7962bc1bba0046d4d5b.webp)
 
 
 那么问题就来了，C 号核心先收到了 A 号核心更新数据的事件，再收到 B 号核心更新数据的事件，因此 C 号核心看到的变量 i 是先变成 100，后变成 200。
@@ -166,11 +166,11 @@ MESI 协议其实是 4 个状态单词的开头字母缩写，分别是：
 
 事实上，整个 MESI 的状态可以用一个有限状态机来表示它的状态流转。还有一点，对于不同状态触发的事件操作，可能是来自本地 CPU 核心发出的广播事件，也可以是来自其他 CPU 核心通过总线发出的广播事件。下图即是 MESI 协议的状态图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU缓存一致性/MESI协议.png)
+![](../../../../_assets/fa60a5dac62e8bea185ae366.webp)
 
  MESI 协议的四种状态之间的流转过程，我汇总成了下面的表格，你可以更详细的看到每个状态转换的原因：
 
- ![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/CPU%E7%BC%93%E5%AD%98%E4%B8%80%E8%87%B4%E6%80%A7/%20MESI%E7%8A%B6%E6%80%81%E8%BD%AC%E6%8D%A2%E8%A1%A8%E6%A0%BC.png)
+ ![](../../../../_assets/2dbe5f444fa42bf8017f3fad.webp)
 
 
 ---
@@ -200,6 +200,6 @@ MESI 协议，是已修改、独占、共享、已失效这四个状态的英文
 
 ## 关注作者
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***

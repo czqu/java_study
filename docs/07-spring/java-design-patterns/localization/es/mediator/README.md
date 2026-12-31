@@ -167,7 +167,7 @@ Rogue arrives for dinner
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/mediator/etc/mediator_1.png "Mediator")
+![alt text](../../../../../_assets/e9d1fbe5799c1912e52cb62b.webp "Mediator")
 
 ## Aplicabilidad
 

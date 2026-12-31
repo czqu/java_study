@@ -59,7 +59,7 @@ Init, settings, and project plugins.
 
 The most common and popular plugins are project plugins.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-intro-advanced-1.png[]
+image::../../../../../_assets/b7e753321d06347c6f8a08e9.webp[]
 
 === 1. Init Plugins
 
@@ -86,7 +86,7 @@ The *scope* of a *plugin* is determined by the *interface* it implements.
 The scope determines where the plugin can be applied and what parts of the Gradle lifecycle it can modify.
 Each scope gives you access to different configuration APIs.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-intro-advanced-2.png[]
+image::../../../../../_assets/c99000385e0ddf8280b859f2.webp[]
 
 Each *plugin type* is defined by the *interface* it implements and the stage of the build lifecycle where it applies:
 
@@ -137,7 +137,7 @@ Gradle *plugins* come from *three different places*, the Gradle distribution its
 Gradle provides *two* main ways to create your own *custom plugins*.
 This is code you write to extend Gradle’s capabilities and modularize your build logic.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-intro-advanced-3.png[]
+image::../../../../../_assets/83bd5dbab18687d72f3ceeb5.webp[]
 
 === 1. Precompiled Script Plugins
 

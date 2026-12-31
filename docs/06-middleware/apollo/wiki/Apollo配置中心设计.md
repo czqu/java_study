@@ -149,7 +149,7 @@
 
 在配置中心中，一个重要的功能就是配置发布后实时推送到客户端。下面我们简要看一下这块是怎么设计实现的。
 
-![release-message-notification-design](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/release-message-notification-design.png)
+![release-message-notification-design](../../../_assets/7456f22e35d9b92b0af52c80.webp)
 
 上图简要描述了配置发布的大致过程：
 
@@ -175,7 +175,7 @@ Admin Service在配置发布后，需要通知所有的Config Service有配置�
 
 示意图如下：
 
-<img src="https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/release-message-design.png" alt="release-message-design" width="400px">
+<img src="../../../_assets/c11a65bcdac02378abccb0d6.webp" alt="release-message-design" width="400px">
 
 ### 2.1.2 Config Service通知客户端的实现方式
 
@@ -217,7 +217,7 @@ Spring从3.1版本开始增加了`ConfigurableEnvironment`和`PropertySource`：
     * 可以理解为很多个Key - Value的属性配置
 
 在运行时的结构形如：
-![Overview](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/environment.png)
+![Overview](../../../_assets/6acaab235ee349dc6b43bb76.webp)
 
 需要注意的是，PropertySource之间是有优先级顺序的，如果有一个Key在多个property source中都存在，那么在前面的property source优先。
 
@@ -229,7 +229,7 @@ Spring从3.1版本开始增加了`ConfigurableEnvironment`和`PropertySource`：
 
 在理解了上述原理后，Apollo和Spring/Spring Boot集成的手段就呼之欲出了：在应用启动阶段，Apollo从远端获取配置，然后组装成PropertySource并插入到第一个即可，如下图所示：
 
-![Overview](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/environment-remote-source.png)
+![Overview](../../../_assets/b29f4e0af924f1c48301591a.webp)
 
 相关代码可以参考[PropertySourcesProcessor](https://github.com/ctripcorp/apollo/blob/master/apollo-client/src/main/java/com/ctrip/framework/apollo/spring/config/PropertySourcesProcessor.java)
 

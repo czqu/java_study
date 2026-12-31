@@ -73,14 +73,14 @@
 感谢以下人员对本仓库做出的贡献，如果你希望被添加到这个名单中，并且提交过 Issue 或者 PR，请与我联系。
 
 <a href="https://github.com/MrXsc">
-    <img src="https://avatars3.githubusercontent.com/u/34473538?s=400&u=2c064c9bb6fcd94ae20ab1501bbc6adb63689f6d&v=4" width="50px">
+    <img src="../../_assets/4533ce15601cbcbe02170ad0.webp" width="50px">
 </a> 
 <a href="https://github.com/FisherCloud">
-    <img src="https://avatars1.githubusercontent.com/u/34730205?s=400&u=f004760a81027023322b2a380477d5244298e5f1&v=4" width="50px">
+    <img src="../../_assets/de17872c44252efa4d28293b.jpg" width="50px">
 </a> 
 <a href="https://github.com/aleimu">
-    <img src="https://avatars1.githubusercontent.com/u/25169064?s=400&u=80699676bd8aba143ad21c6e1fd1ac5f8678b7e2&v=4" width="50px">
+    <img src="../../_assets/fedeae65dbe99a67d064248c.webp" width="50px">
 </a>
 <a href="https://github.com/myleslie">
-    <img src="https://avatars2.githubusercontent.com/u/12482315?s=400&u=b1e55bc868abe1a9295cb6e07d5bd629aff7dbb7&v=4" width="50px">
+    <img src="../../_assets/20488854ee2eed4df1c2efb6.jpg" width="50px">
 </a> 

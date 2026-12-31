@@ -11,7 +11,7 @@ tags:
   - Architecture
 ---
 
-![Redis Architecture Evolution](https://assets.bytebytego.com/diagrams/0223-how-redis-architecture-evolve.png)
+![Redis Architecture Evolution](../../../../_assets/693c95f6958a7379e3460076.webp)
 
 Redis is a popular in-memory cache. How did it evolve to the architecture it is today?
 

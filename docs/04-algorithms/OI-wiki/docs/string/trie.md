@@ -6,7 +6,7 @@
 
 先放一张图：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/trie1.svg)
+![](../../../../_assets/9ca61da50027d3758e6725cb.svg)
 
 这棵字典树用边代表字母，从根结点到某一结点的路径代表一个字符串．举个例子，$1\to4\to 8\to 12$ 表示的就是字符串 `caa`．
 

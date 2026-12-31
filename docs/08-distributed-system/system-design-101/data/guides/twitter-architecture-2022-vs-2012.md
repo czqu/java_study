@@ -11,6 +11,6 @@ tags:
   - Scalability
 ---
 
-![](https://assets.bytebytego.com/diagrams/0392-twitter-architecture-2022-vs-2012.jpeg)
+![](../../../../_assets/c2e436fc41a7b9fd656c6ed0.webp)
 
 What’s changed over the past 10 years?!

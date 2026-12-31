@@ -227,7 +227,7 @@ httpclient:
 
 #### 测试截图
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/origin/1.png" width="100%" height="100%" />
+<img src="../../../../../../../_assets/20a309b136119730c797c1e2.webp" width="100%" height="100%" />
 
 ### netty 测试结果
 
@@ -244,27 +244,27 @@ httpclient:
 
 ##### 600 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/600-currency/8-thread/1-netty-cache-selector.png" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/600-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/600-currency/8-thread/3-netty-cache-selector.jpg" width="100%" height="100%" />
+<img src="../../../../../../../_assets/cd014e4ccc5c95285558b6f6.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/ca9d3e1364aa536584a86d8f.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/58308f3ea31dfc0a4bd807b1.webp" width="100%" height="100%" />
 
 ##### 800 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/800-currency/8-thread/1-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/800-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/800-currency/8-thread/3-netty-cache-selector.jpg" width="100%" height="100%" />        
+<img src="../../../../../../../_assets/f39915339873739818d1b4a7.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/f38f7420f685d402fdd8aea5.png" width="100%" height="100%" />
+<img src="../../../../../../../_assets/ea452ab7d169dbaadd9f8304.webp" width="100%" height="100%" />        
 
 ##### 1000 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/1000-currency/8-thread/1-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/1000-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/1000-currency/8-thread/3-netty-cache-selector.jpg" width="100%" height="100%" />
+<img src="../../../../../../../_assets/8566ef7a1acff91ac848088d.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/4baa9adbd92fb644ae5b7057.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/0be5f0018cf7dacb92155435.webp" width="100%" height="100%" />
 
 ##### 1200 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/1200-currency/8-thread/1-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/1200-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/netty/1200-currency/8-thread/3-netty-cache-selector.jpg" width="100%" height="100%" />
+<img src="../../../../../../../_assets/5cde4911f6083e1a65a42da6.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/6c91b5f2b918bde308d4b2c3.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/abd5b9822855bc8d52727884.webp" width="100%" height="100%" />
 
 ### webClient 测试结果
 
@@ -281,21 +281,21 @@ httpclient:
 
 ##### 600 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/600-currency/8-thread/1-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/600-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/600-currency/8-thread/3-netty-cache-selector.jpg" width="100%" height="100%" />
+<img src="../../../../../../../_assets/dcf327d9faf990ba9cc04a76.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/aee53778fc8b093776faf8ad.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/f24c99d667ab688f9841d646.webp" width="100%" height="100%" />
 
 ##### 800 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/800-currency/8-thread/1-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/800-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />
+<img src="../../../../../../../_assets/f359ead05081470fbc7dbbd8.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/d5cc23cf912f6926eb18284d.webp" width="100%" height="100%" />
 
 ##### 1000 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/1000-currency/8-thread/1-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/1000-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />
+<img src="../../../../../../../_assets/5064e6a2cfda1b14af246a9c.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/5c0595d8e82639bf76f293fb.webp" width="100%" height="100%" />
 
 ##### 1200 并发
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/1200-currency/8-thread/1-netty-cache-selector.jpg" width="100%" height="100%" />
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/benchmark-test/http/1200-currency/8-thread/2-netty-cache-selector.jpg" width="100%" height="100%" />        
+<img src="../../../../../../../_assets/bab5d13e81f84f36482504b5.webp" width="100%" height="100%" />
+<img src="../../../../../../../_assets/0c6de4616a3851148388e654.webp" width="100%" height="100%" />        

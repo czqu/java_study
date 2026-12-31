@@ -11,7 +11,7 @@ tags:
   - "Queues"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0366-types-of-queues.png)
+![](../../../../_assets/52664285c8831b500732da76.webp)
 
 Queues are popular data structures used widely in the system. The diagram above shows 4 different types of queues we often use.
 

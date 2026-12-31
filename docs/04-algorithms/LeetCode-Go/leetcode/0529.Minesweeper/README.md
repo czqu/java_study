@@ -37,7 +37,7 @@ Output:
 Explanation:
 ```
 
-![https://assets.leetcode.com/uploads/2018/10/12/minesweeper_example_1.png](https://assets.leetcode.com/uploads/2018/10/12/minesweeper_example_1.png)
+![https://assets.leetcode.com/uploads/2018/10/12/minesweeper_example_1.png](../../../../_assets/9493ea72ab7095b0a2286fbe.webp)
 
 **Example 2**:
 
@@ -61,7 +61,7 @@ Output:
 Explanation:
 ```
 
-![https://assets.leetcode.com/uploads/2018/10/12/minesweeper_example_2.png](https://assets.leetcode.com/uploads/2018/10/12/minesweeper_example_2.png)
+![https://assets.leetcode.com/uploads/2018/10/12/minesweeper_example_2.png](../../../../_assets/da332255eba328d7c8c877b7.webp)
 
 **Note**:
 

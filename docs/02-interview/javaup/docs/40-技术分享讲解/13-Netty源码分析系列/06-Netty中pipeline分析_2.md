@@ -288,7 +288,7 @@ private void addLast0(AbstractChannelHandlerContext newCtx) {
 ```
 
 做了一个指针的指向操作, 将新添加的`handlerConext`放在`tail`节点之前, 之前`tail`节点的上一个节点之后, 如果是第一次添加`handler`, 那么添加后的结构入下图所示
-![addLast0(newCtx)：handler添加](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/handler%E6%B7%BB%E5%8A%A0.png)
+![addLast0(newCtx)：handler添加](../../../../../_assets/b8964c96c64a1c897a0bc490.webp)
 
 添加完`handler`之后, 这里会判断当前`channel`是否已经注册, 这部分逻辑之后再进行分析，先接着继续执行。
 

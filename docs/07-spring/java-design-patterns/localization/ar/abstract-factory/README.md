@@ -183,7 +183,7 @@ public static class FactoryMaker {
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/abstract-factory/etc/abstract-factory.urm.png "Diagrama de Clases de Abstract Factory")
+![alt text](../../../../../_assets/fe0340decdce83859ddba5f4.webp "Diagrama de Clases de Abstract Factory")
 
 
 ## التطبيق

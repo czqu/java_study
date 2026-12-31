@@ -13,7 +13,7 @@ One primary database with multiple replica databases can further enhance process
 
 Different from the sharding that separates data to all nodes according to sharding keys, readwrite-splitting routes read and write separately to primary database and replica databases according SQL analysis.
 
-![background](https://shardingsphere.apache.org/document/current/img/readwrite-splitting/background.png)
+![background](../../../../../../../_assets/041f91e33139b41a4841e90b.webp)
 
 Data in readwrite-splitting nodes are consistent, whereas that in shards is not. The combined use of sharding and readwrite-splitting will effectively enhance the system performance.
 
@@ -21,7 +21,7 @@ Data in readwrite-splitting nodes are consistent, whereas that in shards is not.
 
 Though readwrite-splitting can enhance system throughput and availability, it also brings inconsistent data, including that among multiple primary databases and among primary databases and replica databases. What’s more, it also brings the same problem as data sharding, complicating developer and operator’s maintenance and operation. The following diagram has shown the complex topological relations between applications and database groups when sharding used together with readwrite-splitting.
 
-![challenges](https://shardingsphere.apache.org/document/current/img/readwrite-splitting/challenges.png)
+![challenges](../../../../../../../_assets/1ae019705e7183976ff0be9e.webp)
 
 ## Goal
 

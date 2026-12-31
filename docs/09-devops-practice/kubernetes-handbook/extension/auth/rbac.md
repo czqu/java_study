@@ -24,7 +24,7 @@ ABAC（Attribute Based Access Control）本来是不错的概念，但是在 Kub
 
 需要理解 RBAC 一些基础的概念和思路，RBAC 是让用户能够访问 [Kubernetes API 资源](https://kubernetes.io/docs/reference/) 的授权方式。
 
-![RBAC &#x67B6;&#x6784;&#x56FE; 1](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/rbac1%20%281%29.png)
+![RBAC &#x67B6;&#x6784;&#x56FE; 1](../../../../_assets/9f09177ae9a828db60c40f53.webp)
 
 在 RBAC 中定义了两个对象，用于描述在用户和资源之间的连接权限。
 
@@ -82,7 +82,7 @@ roleRef:
   apiGroup: rbac.authorization.k8s.io
 ```
 
-![RBAC &#x67B6;&#x6784;&#x56FE; 2](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/rbac2.png)
+![RBAC &#x67B6;&#x6784;&#x56FE; 2](../../../../_assets/be5afc86630257d68de15264.webp)
 
 ```yaml
 # RoleBinding 示例（引用 ClusterRole）

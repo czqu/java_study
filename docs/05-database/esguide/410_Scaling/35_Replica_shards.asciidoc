@@ -24,7 +24,7 @@ PUT /my_index/_settings
 
 [[img-four-nodes]]
 .一个拥有两个主分片一份副本的索引可以在四个节点中横向扩展
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_4403.png["一个拥有两个主分片一份副本的索引可以在四个节点中横向扩展"]
+image::../../../_assets/2c8320ef5ac4c2b460e450c9.webp["一个拥有两个主分片一份副本的索引可以在四个节点中横向扩展"]
 
 ==== 通过副本进行负载均衡
 
@@ -45,6 +45,6 @@ PUT /my_index/_settings
 
 [[img-three-nodes]]
 .通过调整副本数来均衡节点负载
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_4404.png["通过调整副本数来均衡节点负载"]
+image::../../../_assets/c520e91840e33ab2bec7c068.webp["通过调整副本数来均衡节点负载"]
 
 NOTE: 事实上节点 3 持有两个副本分片，然而没有主分片并不重要。副本分片与主分片做着相同的工作；它们只是扮演着略微不同的角色。没有必要确保主分片均匀地分布在所有节点中。

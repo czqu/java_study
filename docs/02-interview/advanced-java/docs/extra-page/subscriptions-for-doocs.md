@@ -3,7 +3,7 @@
 GitHub 开源社区 Doocs 旗下唯一公众号“**Doocs**”，专注于挖掘 IT 技术知识，助力开发者成长。
 
 <div style="text-align:center; ">
-  <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-doocs.png" style="width: 200px;"><br>
+  <img src="../../../../_assets/fd5ac67c780cb7b81b94bdf9.webp" style="width: 200px;"><br>
 </div>
 
 来成为公众号的首批粉丝吗？一定不会辜负你们的期待。
@@ -20,7 +20,7 @@ GitHub 开源社区 Doocs 旗下唯一公众号“**Doocs**”，专注于挖掘
 -   **定期更新**：尽量在每周输出 1-2 篇文章，保证一定的更新频率。
 
 <div style="text-align:center; ">
-  <img src="https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/extra-page/images/article-demo.png" width="300px; "/>
+  <img src="../../../../_assets/a782943931088dc5b5813f42.webp" width="300px; "/>
 </div>
 
 ## 目前都有哪些文章？
@@ -52,5 +52,5 @@ GitHub 开源社区 Doocs 旗下唯一公众号“**Doocs**”，专注于挖掘
 **注意**，群内禁止一切垃圾广告信息，包括小程序助力信息、小游戏、社群推广、公众号推广、支付宝推广码等；交流 GitHub、开发相关，可以自由分享一些开发相关知识，但不提倡整天水群，建议还是多花点时间提升自己。
 
 <div style="text-align:center; ">
-  <img src="https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/extra-page/images/wechat-group-for-doocs.png" width="300px; "/>
+  <img src="../../../../_assets/813b0b7627227d00ddaafdc0.webp" width="300px; "/>
 </div>

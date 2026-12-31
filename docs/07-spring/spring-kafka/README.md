@@ -1,5 +1,5 @@
 Spring for Apache Kafka
-[![Build Status](https://github.com/spring-projects/spring-kafka/actions/workflows/ci-snapshot.yml/badge.svg)](https://github.com/spring-projects/spring-kafka/actions/workflows/ci-snapshot.yml)
+[![Build Status](../../_assets/5bbc32545fef3c024dd3707f.svg)](https://github.com/spring-projects/spring-kafka/actions/workflows/ci-snapshot.yml)
 [![Revved up by Develocity](https://img.shields.io/badge/Revved%20up%20by-Develocity-06A0CE?logo=Gradle&labelColor=02303A)](https://ge.spring.io/scans?search.rootProjectNames=spring-kafka)
 ==================
 

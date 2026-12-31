@@ -97,7 +97,7 @@ curl http://localhost:50004/product
 
 ## مخطط الفئة
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/aggregator-microservices/aggregator-service/etc/aggregator-service.png "Aggregator Microservice")
+![alt text](../../../../../_assets/4c5a6036c9b58792efb59954.webp "Aggregator Microservice")
 
 ## قابلية التطبيق
 

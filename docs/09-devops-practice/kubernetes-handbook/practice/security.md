@@ -2,7 +2,7 @@
 
 从安全的角度来看，Kubernetes 中包含如下图所示的潜在攻击面：
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/attach-vectors%20%281%29.png)
+![](../../../_assets/1525ee3692d3e0a3be5c4838.webp)
 
 （图片来自《Kubernetes Security - Operating Kubernetes Clusters and Applications Safely》）
 

@@ -11,7 +11,7 @@ description: gRPC快速开始
 
 启动成功后，需要在基础配置`->`插件管理中，把`gRPC` 插件设置为开启。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/grpc/grpc-plugin-enable.png" width="60%" height="50%" />
+<img src="../../../../../../../_assets/929c72208255ad86e51d7944.webp" width="60%" height="50%" />
 
 启动网关，如果是通过源码的方式，直接运行`shenyu-bootstrap`中的`ShenyuBootstrapApplication`。
 
@@ -57,7 +57,7 @@ java -jar shenyu-examples-grpc/target/shenyu-examples-grpc.jar
 打开 `插件列表 -> rpc proxy -> grpc` 可以看到插件规则配置列表。
 
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/grpc/grpc-service.png" width="80%" height="50%" />
+<img src="../../../../../../../_assets/6611146fce75e273a8605087.webp" width="80%" height="50%" />
 
 下面使用 `postman` 模拟 `http` 的方式来请求你的 `gRPC` 服务。
 请求参数如下：
@@ -72,7 +72,7 @@ java -jar shenyu-examples-grpc/target/shenyu-examples-grpc.jar
 }
 ```
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/grpc/grpc-echo.png" width="80%" height="50%" />
+<img src="../../../../../../../_assets/958a5aed712115338c7b399d.webp" width="80%" height="50%" />
 
 当前是以 `json` 的格式传递参数，`key`的名称默认是`data`，你可以在 `GrpcConstants.JSON_DESCRIPTOR_PROTO_FIELD_NAME` 中进行重置；`value`的传入则根据你定义的 `proto` 文件。
 

@@ -154,9 +154,9 @@ git --version
 
 如果提示 brew: command not found，先从 [Homebrew 官方网站](https://brew.sh/) 获取当前安装命令。安装脚本会根据芯片架构给出 PATH 配置提示。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/git%E4%B8%8B%E8%BD%BD%E9%A1%B5%E9%9D%A2.png" alt="git下载页面" width="100%" />
+<img src="../../../../../_assets/49977cf6c857b3a5ce1633e2.webp" alt="git下载页面" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/git%E5%91%BD%E4%BB%A4.png" alt="git命令" width="50%" />
+<img src="../../../../../_assets/a01dfb87b0485e67d3becc8b.webp" alt="git命令" width="50%" />
 
 ### Node.js：按安装路线决定是否需要
 
@@ -184,7 +184,7 @@ npm --version
 npm 全局目录权限有问题时，优先修正 Node.js 安装方式或 npm prefix。整段命令加 sudo 会让一部分文件属于 root，后续升级和卸载容易出现权限冲突。
 :::
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/nodejs%E4%B8%8B%E8%BD%BD%E9%A1%B5%E9%9D%A2.png" alt="nodejs下载页面" width="100%" />
+<img src="../../../../../_assets/b85e1af72718314c84226382.webp" alt="nodejs下载页面" width="100%" />
 
 ## 安装 Claude Code：优先原生安装
 
@@ -218,7 +218,7 @@ PowerShell 和 CMD 的命令不能混用。PowerShell 报 && 无效，或者 CMD
 
 Git for Windows 在原生 Windows 上不是安装硬性前提。装好后 Claude Code 可以使用 Git Bash 相关能力；没有 Git for Windows 时，会使用 PowerShell 工具执行 Shell 命令。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/claudecode%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80.png" alt="claudecode下载地址" width="100%" />
+<img src="../../../../../_assets/dcb738631eca34d58d8143ec.webp" alt="claudecode下载地址" width="100%" />
 
 ### npm 备用安装路线
 
@@ -240,7 +240,7 @@ claude doctor
 
 `claude doctor` 是只读诊断，会报告安装状态、配置文件格式错误和更新检查结果。它不等于登录测试，所以后面仍要启动一次会话。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/claudecode%E5%91%BD%E4%BB%A4.png" alt="claudecode命令" width="100%" />
+<img src="../../../../../_assets/c84c54d7061230fb28897116.webp" alt="claudecode命令" width="100%" />
 
 ## 第一次登录：官方账号路线
 
@@ -266,7 +266,7 @@ claude doctor
 
 第三方路线大致是：Claude Code → CC Switch 或环境变量 → 兼容网关 → 模型供应商 → 返回结果。CC Switch 负责切换配置，模型请求和计费仍由供应商处理。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/claudecode-api-provider-chain.png" alt="Claude Code 通过 CC Switch 或环境变量连接兼容 API 网关与模型供应商的请求链路图" width="100%" />
+<img src="../../../../../_assets/7dc7546edb8793887e076faf.webp" alt="Claude Code 通过 CC Switch 或环境变量连接兼容 API 网关与模型供应商的请求链路图" width="100%" />
 
 ### 获取供应商配置
 
@@ -282,7 +282,7 @@ claude doctor
 
 Windows 按安装向导完成；macOS 可能需要把应用拖进“应用程序”，首次打开若被拦截，到“系统设置 → 隐私与安全性”查看允许按钮。菜单和文件名会随发行版本变化。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/ccswitch%E4%B8%8B%E8%BD%BD%E5%9C%B0%E5%9D%80.png" alt="ccswitch下载地址" width="100%" />
+<img src="../../../../../_assets/25db456ac0db5b136f09306f.webp" alt="ccswitch下载地址" width="100%" />
 
 ### 在 CC Switch 里添加供应商
 
@@ -298,13 +298,13 @@ Windows 按安装向导完成；macOS 可能需要把应用拖进“应用程序
 
 如果软件让你选择 Anthropic 兼容模式，按供应商文档选择。不要把 OpenAI Chat Completions 字段原样填到 Anthropic Messages 配置里。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/ccswitch%E9%85%8D%E7%BD%AE-1.png" alt="ccswitch配置" width="100%" />
+<img src="../../../../../_assets/2a92ce71408e57e2a833757a.webp" alt="ccswitch配置" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/ccswitch%E9%85%8D%E7%BD%AE-2.png" alt="ccswitch配置" width="100%" />
+<img src="../../../../../_assets/7e9a71357a78318760a3e356.webp" alt="ccswitch配置" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/ccswitch%E9%85%8D%E7%BD%AE-3.png" alt="ccswitch配置" width="100%" />
+<img src="../../../../../_assets/d43d2bddd0c244672037a827.webp" alt="ccswitch配置" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/ccswitch%E9%85%8D%E7%BD%AE-4.png" alt="ccswitch配置" width="100%" />
+<img src="../../../../../_assets/e3ad96f20574c7ef9fca933a.webp" alt="ccswitch配置" width="100%" />
 
 ### 验证 CC Switch 是否生效
 
@@ -327,7 +327,7 @@ Windows 按安装向导完成；macOS 可能需要把应用拖进“应用程序
 
 不要同时在 CC Switch、系统环境变量和 Shell 启动文件里设置三套互相冲突的值。排错时先保留一套来源。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/claudecode%E7%95%8C%E9%9D%A2.png" alt="claudecode界面" width="100%" />
+<img src="../../../../../_assets/a33aef99ca8f51cf21b7c866.webp" alt="claudecode界面" width="100%" />
 
 ## 第一次完整实战：社区活动物资预约看板
 
@@ -395,7 +395,7 @@ git diff
 
 没有自动化测试时，让 Claude 写手工验收清单并走一遍：空姓名、负数、超过库存、恰好等于库存、连续预约、刷新页面、清空浏览器存储。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/claudecode-terminal-development-loop.png" alt="从打开项目到提交或回退的 Claude Code 终端开发闭环图" width="100%" />
+<img src="../../../../../_assets/d48d2a20935e78b1c3e32cda.webp" alt="从打开项目到提交或回退的 Claude Code 终端开发闭环图" width="100%" />
 
 ### 第六步提交前做人工决定
 
@@ -493,7 +493,7 @@ claude
 
 ## 常见问题：按三层顺序排查
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/claudecode/claudecode-troubleshooting-tree.png" alt="Claude Code 命令层、认证层与工具层三层故障排查树" width="100%" />
+<img src="../../../../../_assets/43de1fcb10f82b847cb4655d.webp" alt="Claude Code 命令层、认证层与工具层三层故障排查树" width="100%" />
 
 ### `claude` 找不到命令
 

@@ -28,7 +28,7 @@ Second, the _artifact resolution_ phase fetches the actual files (artifacts) for
 - Based on nodes in the resolved dependency graph
 - Matches each node to a variant and an artifact
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dep-man-adv-1.png[]
+image::../../../../../../_assets/f3b651b9c785a1f45b045057.webp[]
 
 [[sec:graph-resolution]]
 == 1. Graph Resolution

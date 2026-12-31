@@ -15,7 +15,7 @@ Dubbo3 目前支持接口级的服务发现
 * 适配底层基础设施服务发现模型，如 Kubernetes、Service Mesh 等。
 
 ### 对比接口级
-![interface-arc](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/arc.png)
+![interface-arc](../../../../../../../../../_assets/233dd886ae26ffa166141c92.webp)
 
 我们从 Dubbo 最经典的工作原理图说起，Dubbo 从设计之初就内置了服务地址发现的能力，Provider 注册地址到注册中心，Consumer 通过订阅实时获取注册中心的地址更新，在收到地址列表后，consumer 基于特定的负载均衡策略发起对 provider 的 RPC 调用。
 
@@ -24,7 +24,7 @@ Dubbo3 目前支持接口级的服务发现
 * 注册中心通过这个 key 对 provider 实例地址进行聚合；
 * Consumer 通过同样的 key 从注册中心订阅，以便及时收到聚合后的地址列表；
 
-![interface-data1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/interface-data1.png)
+![interface-data1](../../../../../../../../../_assets/b419fc3e4692eef530deb6ef.webp)
 
 这里，我们对接口级地址发现的内部数据结构进行详细分析。
 
@@ -32,7 +32,7 @@ Dubbo3 目前支持接口级的服务发现
 
 然后，看一下注册中心的地址数据存储结构，注册中心以 service 服务名为数据划分依据，将一个服务下的所有地址数据都作为子节点进行聚合，子节点的内容就是实际可访问的ip地址，也就是我们 Dubbo 中 URL，格式就是刚才 provider 实例生成的。
 
-![interface-data2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/interface-data2.png)
+![interface-data2](../../../../../../../../../_assets/33ebead1f47d02f7d9fcee3a.webp)
 
 这里把 URL 地址数据划分成了几份：
 * 首先是实例可访问地址，主要信息包含 ip port，是消费端将基于这条数据生成 tcp 网络链接，作为后续 RPC 数据的传输载体
@@ -47,7 +47,7 @@ Dubbo3 目前支持接口级的服务发现
 
 这就是一直以来 Dubbo2 在易用性、服务治理功能性、可扩展性上强于很多服务框架的真正原因。
 
-![interface-defect](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/interface-defect.png)
+![interface-defect](../../../../../../../../../_assets/c5c1a9ff4fb08ceff5d925e7.webp)
 
 一个事物总是有其两面性，Dubbo2 地址模型带来易用性和强大功能的同时，也给整个架构的水平可扩展性带来了一些限制。这个问题在普通规模的微服务集群下是完全感知不到的，而随着集群规模的增长，当整个集群内应用、机器达到一定数量时，整个集群内的各个组件才开始遇到规模瓶颈。在总结包括阿里巴巴、工商银行等多个典型的用户在生产环境特点后，我们总结出以下两点突出问题（如图中红色所示）：
 * 首先，注册中心集群容量达到上限阈值。由于所有的 URL 地址数据都被发送到注册中心，注册中心的存储容量达到上限，推送效率也随之下降。
@@ -60,28 +60,28 @@ Dubbo3 目前支持接口级的服务发现
 
 ### 详细设计
 
-![app-principle](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/app-principle.png)
+![app-principle](../../../../../../../../../_assets/17492f2a4212bfbfbcc4d3ae.webp)
 
 面对这个问题，在 Dubbo3 架构下，我们不得不重新思考两个问题：
 * 如何在保留易用性、功能性的同时，重新组织 URL 地址数据，避免冗余数据的出现，让 Dubbo3 能支撑更大规模集群水平扩容？
 * 如何在地址发现层面与其他的微服务体系如 Kubernetes、Spring Cloud 打通？
 
-![app-data1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/app-data1.png)
+![app-data1](../../../../../../../../../_assets/8c5ee5fb517a1814d0fcc460.webp)
 
 Dubbo3 的应用级服务发现方案设计本质上就是围绕以上两个问题展开。其基本思路是：地址发现链路上的聚合元素也就是我们之前提到的 Key 由服务调整为应用，这也是其名称叫做应用级服务发现的由来；另外，通过注册中心同步的数据内容上做了大幅精简，只保留最核心的 ip、port 地址数据。
 
-![app-data2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/app-data2.png)
+![app-data2](../../../../../../../../../_assets/5af1c4b75e1e230af2c8cb44.webp)
 
 这是升级之后应用级地址发现的内部数据结构进行详细分析。
 对比之前接口级的地址发现模型，我们主要关注橙色部分的变化。首先，在 provider 实例这一侧，相比于之前每个 RPC Service 注册一条地址数据，一个 provider 实例只会注册一条地址到注册中心；而在注册中心这一侧，地址以应用名为粒度做聚合，应用名节点下是精简过后的 provider 实例地址；
 
-![app-metadataservice](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/app-metadataservice.png)
+![app-metadataservice](../../../../../../../../../_assets/b541d7fbaab40c8191b98b0c.webp)
 
 应用级服务发现的上述调整，同时实现了地址单条数据大小和总数量的下降，但同时也带来了新的挑战：我们之前 Dubbo2 强调的易用性和功能性的基础损失了，因为元数据的传输被精简掉了，如何精细的控制单个服务的行为变得无法实现。
 
 针对这个问题，Dubbo3 的解法是引入一个内置的 MetadataService 元数据服务，由中心化推送转为 Consumer 到 Provider 的点对点拉取，在这个模式下，元数据传输的数据量将不在是一个问题，因此可以在元数据中扩展出更多的参数、暴露更多的治理数据。
 
-![app-metadataservice](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/proposals/discovery/app-workflow.png)
+![app-metadataservice](../../../../../../../../../_assets/ca3b116f3361e20e8a6458f0.webp)
 
 这里我们个重点看消费端 Consumer 的地址订阅行为，消费端从分两步读取地址数据，首先是从注册中心收到精简后的地址，随后通过调用 MetadataService 元数据服务，读取对端的元数据信息。在收到这两部分数据之后，消费端会完成地址数据的聚合，最终在运行态还原出类似 Dubbo2 的 URL 地址格式。因此从最终结果而言，应用级地址模型同时兼顾了地址传输层面的性能与运行层面的功能性。
 

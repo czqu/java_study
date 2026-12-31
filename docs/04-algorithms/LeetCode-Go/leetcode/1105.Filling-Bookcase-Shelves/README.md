@@ -15,7 +15,7 @@ Return the minimum possible height that the total bookshelf can be after placing
 
 **Example 1:**
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2019/06/28/shelves.png)
+![](../../../../_assets/33732c95c4d8c458e8ef79e8.png)
 
     Input: books = [[1,1],[2,3],[2,3],[1,1],[1,1],[1,1],[1,2]], shelf_width = 4
     Output: 6

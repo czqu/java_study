@@ -29,7 +29,7 @@ Kubernetes 支持以下几种 Job：
 
 Job Controller 负责根据 Job Spec 创建 Pod，并持续监控 Pod 的状态，直至其成功结束。如果失败，则根据 restartPolicy（只支持 OnFailure 和 Never，不支持 Always）决定是否创建新的 Pod 再次重试任务。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/job.png)
+![](../../../../_assets/a22e6ccc405edbb3d3aa7620.webp)
 
 ## Job Spec 格式
 

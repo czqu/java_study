@@ -16,7 +16,7 @@ tag:
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/event-sourcing/etc/event-sourcing.png "Event Sourcing")
+![alt text](../../../../../_assets/b89115f82457669923dff25b.png "Event Sourcing")
 
 ## 적용 가능성
 아래와 같은 상황에서 이벤트 소싱 패턴을 사용할 수 있습니다.

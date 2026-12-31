@@ -168,7 +168,7 @@ E infine, costruiamo e usiamo la classe `Car` in un esempio completo.
 
 ## Diagramma delle classi
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/abstract-document/etc/abstract-document.png "Abstract Document Traits and Domain")
+![alt text](../../../../../_assets/9f6a2e8d78ce215817ba5f9b.webp "Abstract Document Traits and Domain")
 
 ## Applicabilità
 

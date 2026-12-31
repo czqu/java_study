@@ -461,4 +461,4 @@ public void write(ChannelHandlerContext ctx, Object msg, ChannelPromise promise)
 
 ## inbound事件和outbound事件的传输流程图
 
-![inbound事件和outbound事件的传输流程图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/inbound%E4%BA%8B%E4%BB%B6%E5%92%8Coutbound%E4%BA%8B%E4%BB%B6%E7%9A%84%E4%BC%A0%E8%BE%93%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+![inbound事件和outbound事件的传输流程图](../../../../../_assets/0f1a75b32cb35e4f5cfd557c.webp)

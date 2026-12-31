@@ -11,7 +11,7 @@ TiFlash 支持 MPP 模式的查询执行，即在计算中引入跨节点的数�
 
 MPP 模式的工作原理见下图。
 
-![mpp-mode](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tiflash/tiflash-mpp.png)
+![mpp-mode](../../../_assets/43d609fd7ebc871bf330048f.webp)
 
 ## 控制是否选择 MPP 模式
 

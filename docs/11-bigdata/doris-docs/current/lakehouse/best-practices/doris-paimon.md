@@ -14,7 +14,7 @@
 - 自 1.2 版本起，Apache Doris 正式引入 Multi-Catalog 功能，实现了多种数据源的自动元数据映射和数据访问、并对外部数据读取和查询执行等方面做了诸多性能优化，完全具备了构建极速易用 Lakehouse 架构的能力。
 - 在 2.1 版本中，Apache Doris 湖仓一体架构得到全面加强，不仅增强了主流数据湖格式（Hudi、Iceberg、Paimon 等）的读取和写入能力，还引入了多 SQL 方言兼容、可从原有系统无缝切换至 Apache Doris。在数据科学及大规模数据读取场景上，Doris 集成了 Arrow Flight 高速读取接口，使得数据传输效率实现 100 倍的提升。
 
-![使用 Doris 和 Paimon 构建 Lakehouse](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/lakehouse-architecture-for-doris-and-paimon.png)
+![使用 Doris 和 Paimon 构建 Lakehouse](../../../../../_assets/bc849b9272f067789ebe66e5.webp)
 
 ## Apache Doris & Paimon
 
@@ -207,7 +207,7 @@ mysql> select * from customer where c_nationkey=1 limit 2;
 
 我们在 Paimon（0.8）版本的 TPCDS 1000 数据集上进行了简单的测试，分别使用了 Apache Doris 2.1.5 版本和 Trino 422 版本，均开启 Primary Key Table Read Optimized 功能。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/quick-start/lakehouse-paimon-benchmark.PNG)
+![](../../../../../_assets/20fcce1f8a4fd0f0000a0e92.webp)
 
 从测试结果可以看到，Doris 在标准静态测试集上的平均查询性能是 Trino 的 3~5 倍。后续我们将针对 Deletion Vector 进行优化，进一步提升真实业务场景下的查询效率。 
 

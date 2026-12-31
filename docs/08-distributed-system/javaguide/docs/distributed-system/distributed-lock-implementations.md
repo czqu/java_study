@@ -49,7 +49,7 @@ else
 end
 ```
 
-![Redis 实现简易分布式锁](https://oss.javaguide.cn/github/javaguide/distributed-system/distributed-lock/distributed-lock-setnx.png)
+![Redis 实现简易分布式锁](../../../../_assets/adf87427d8a6cad9718add5a.png)
 
 这是一种最简易的 Redis 分布式锁实现，实现方式比较简单，性能也很高效。不过，这种方式实现分布式锁存在一些问题。就比如应用程序遇到一些问题比如释放锁的逻辑突然挂掉，可能会导致锁无法被释放，进而造成共享资源无法再被其他线程/进程访问。
 
@@ -81,13 +81,13 @@ OK
 
 对于 Java 开发的小伙伴来说，已经有了现成的解决方案：**[Redisson](https://github.com/redisson/redisson)**。其他语言的解决方案，可以在 Redis 官方文档中找到，地址：<https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/>。
 
-![Distributed locks with Redis](https://oss.javaguide.cn/github/javaguide/redis-distributed-lock.png)
+![Distributed locks with Redis](../../../../_assets/13e27a181ca549e7e0457d53.png)
 
 Redisson 是一个开源的 Java 语言 Redis 客户端，提供了很多开箱即用的功能，不仅仅包括多种分布式锁的实现。并且，Redisson 还支持 Redis 单机、Redis Sentinel、Redis Cluster 等多种部署架构。
 
 以 Redisson 3.17.6 的 `lock()` 为例，未显式指定租期时，**Watch Dog（看门狗）** 会定期检查锁的归属。续期成功后，剩余租期重新计时。完全解锁或不再持有锁时，停止续期。
 
-![按 Redisson 3.17.6 默认配置，未指定租期时约每 10 秒校验持有者并把 TTL 重置为 30 秒。完全解锁或失去所有权后停止续期](https://oss.javaguide.cn/github/javaguide/distributed-system/watchdog-lease-clock.svg)
+![按 Redisson 3.17.6 默认配置，未指定租期时约每 10 秒校验持有者并把 TTL 重置为 30 秒。完全解锁或失去所有权后停止续期](../../../../_assets/64d0a03de465bb8b636f0b3f.svg)
 
 看门狗名字的由来于 `getLockWatchdogTimeout()` 方法，这个方法返回的是看门狗给锁续期的过期时间，默认为 30 秒（基于 [redisson-3.17.6](https://github.com/redisson/redisson/releases/tag/redisson-3.17.6)）。Redisson 当前已进入 4.x 版本，具体配置语义建议以项目实际使用版本的 `Config#getLockWatchdogTimeout` 和 `RedissonBaseLock#renewExpiration` 源码为准。
 
@@ -191,7 +191,7 @@ lock.lock(10, TimeUnit.SECONDS);
 
 实际项目中，我们不需要自己手动实现，推荐使用我们上面提到的 **Redisson**，其内置了多种类型的锁比如可重入锁（Reentrant Lock）、自旋锁（Spin Lock）、公平锁（Fair Lock）、多重锁（MultiLock）、红锁（RedLock）、读写锁（ReadWriteLock）。
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/distributed-lock/redisson-readme-locks.png)
+![](../../../../_assets/b089b60c3f7c42c99cfa68c4.webp)
 
 ### Redis 如何解决集群情况下分布式锁的可靠性？
 
@@ -199,11 +199,11 @@ lock.lock(10, TimeUnit.SECONDS);
 
 Redis 集群下，上面介绍到的分布式锁的实现会存在一些问题。Redis 主从复制默认是异步的：主节点写入锁成功后会立即返回客户端，再异步同步给从节点。如果主节点在同步前宕机，Sentinel 或 Redis Cluster 故障转移可能把尚未收到锁数据的从节点提升为新主，导致原锁丢失，其他客户端可以再次加锁，从而破坏互斥性。
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/distributed-lock/redis-master-slave-distributed-lock.png)
+![](../../../../_assets/ccc5be735642cfd5d04c212a.png)
 
 针对这个问题，Redis 之父 antirez 设计了 [Redlock 算法](https://redis.io/docs/latest/develop/clients/patterns/distributed-locks/) 来解决。
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/distributed-lock/distributed-lock-redis.io-realock.png)
+![](../../../../_assets/15450525666389e372e41539.png)
 
 Redlock 算法的思想是让客户端向多个相互独立的 Redis master 依次请求申请加锁，如果客户端能够在严格多数派实例上成功完成加锁操作，那么就可以认为客户端成功获得分布式锁，否则加锁失败。
 
@@ -248,7 +248,7 @@ ZooKeeper 分布式锁是基于 **临时顺序节点** 和 **Watcher（事件监
 2. 成功获取锁的客户端在出现故障之后，对应的子节点由于是临时顺序节点，也会被自动删除，避免了锁无法被释放。
 3. 我们前面说的事件监听器其实监听的就是这个子节点删除事件，子节点删除就意味着锁被释放。
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/distributed-lock/distributed-lock-zookeeper.png)
+![](../../../../_assets/f476fb11e18bb2c98fdca7a7.png)
 
 实际项目中，推荐使用 Curator 来实现 ZooKeeper 分布式锁。Curator 是 Netflix 公司开源的一套 ZooKeeper Java 客户端框架，相比于 ZooKeeper 自带的客户端 zookeeper 来说，Curator 的封装更加完善，各种 API 都可以比较方便地使用。
 
@@ -392,7 +392,7 @@ private static class LockData
 
 Fencing Token（隔离令牌）本身只是一个单调递增的版本号，只有资源端配合校验才能发挥作用。客户端访问数据库、对象存储或外部资源时必须携带 token；资源端需要保存已见过的最大 token，并拒绝任何更小 token 的写入。否则，单独生成 token 没有意义。
 
-![B 持有令牌 42 并写入后，资源端拒绝恢复运行的 A 携带旧令牌 41 发来的写入](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/images/distributed-lock-implementations/fencing-token-writes.svg)
+![B 持有令牌 42 并写入后，资源端拒绝恢复运行的 A 携带旧令牌 41 发来的写入](../../../../_assets/cd695d9ee4a504260723133a.svg)
 
 常见落地方式如下：
 

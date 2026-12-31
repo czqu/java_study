@@ -9,7 +9,7 @@ In a recent research publication, https://www.anthropic.com/research/building-ef
 What makes this research particularly interesting is its emphasis on simplicity and composability over complex frameworks.
 Let's explore how these principles translate into practical implementations using xref:index.adoc[Spring AI].
 
-image::https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/spring-ai-agentic-systems.jpg[Agent Systems, width=350]
+image::../../../../../../../../../../_assets/2f5984a5da73da0f532f8867.webp[Agent Systems, width=350]
 
 While the pattern descriptions and diagrams are sourced from Anthropic's original publication, we'll focus on how to implement these patterns using Spring AI's features for model portability and structured output.
 We recommend reading the original paper first.
@@ -35,7 +35,7 @@ Let's examine how Spring AI implements these concepts through five fundamental p
 
 The Chain Workflow pattern exemplifies the principle of breaking down complex tasks into simpler, more manageable steps.
 
-image::https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F7418719e3dab222dccb379b8879e1dc08ad34c78-2401x1000.png&w=3840&q=75[Prompt Chaining Workflow]
+image::../../../../../../../../../../_assets/e3d8e7f1010e223d583bd3cd.webp[Prompt Chaining Workflow]
 
 *When to Use:*
 - Tasks with clear sequential steps
@@ -71,7 +71,7 @@ This implementation demonstrates several key principles:
 
 LLMs can work simultaneously on tasks and have their outputs aggregated programmatically.
 
-image::https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F406bb032ca007fd1624f261af717d70e6ca86286-2401x1000.png&w=3840&q=75[Parallelization Workflow]
+image::../../../../../../../../../../_assets/d9491dfadaf31ec8d79305fb.png[Parallelization Workflow]
 
 *When to Use:*
 - Processing large volumes of similar but independent items
@@ -97,7 +97,7 @@ List<String> parallelResponse = new ParallelizationWorkflow(chatClient)
 
 The Routing pattern implements intelligent task distribution, enabling specialized handling for different types of input.
 
-image::https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F5c0c0e9fe4def0b584c04d37849941da55e5e71c-2401x1000.png&w=3840&q=75[Routing Workflow]
+image::../../../../../../../../../../_assets/f7fa0bcd4f087993aa1be2a6.png[Routing Workflow]
 
 *When to Use:*
 - Complex tasks with distinct categories of input
@@ -123,7 +123,7 @@ String response = workflow.route(input, routes);
 
 === 4. https://github.com/spring-projects/spring-ai-examples/tree/main/agentic-patterns/orchestrator-workers[Orchestrator-Workers]
 
-image::https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F8985fc683fae4780fb34eab1365ab78c7e51bc8e-2401x1000.png&w=3840&q=75[Orchestration Workflow]
+image::../../../../../../../../../../_assets/af9dba1aa035fc46394bca96.webp[Orchestration Workflow]
 
 *When to Use:*
 - Complex tasks where subtasks can't be predicted upfront
@@ -163,7 +163,7 @@ System.out.println("Worker Outputs: " + response.workerResponses());
 
 === 5. https://github.com/spring-projects/spring-ai-examples/tree/main/agentic-patterns/evaluator-optimizer[Evaluator-Optimizer]
 
-image::https://www.anthropic.com/_next/image?url=https%3A%2F%2Fwww-cdn.anthropic.com%2Fimages%2F4zrzovbb%2Fwebsite%2F14f51e6406ccb29e695da48b17017e899a6119c7-2401x1000.png&w=3840&q=75[Evaluator-Optimizer Workflow]
+image::../../../../../../../../../../_assets/f389f5a1cdc8a562fb71a020.webp[Evaluator-Optimizer Workflow]
 
 *When to Use:*
 - Clear evaluation criteria exist

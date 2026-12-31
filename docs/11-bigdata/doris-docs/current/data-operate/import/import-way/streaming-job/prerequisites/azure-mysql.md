@@ -50,7 +50,7 @@ SHOW SESSION VARIABLES LIKE 'binlog_row_image';
 1. 在 Azure 门户打开 MySQL 灵活服务器，进入 **设置 → 服务器参数（Server parameters）**。
 2. 搜索 `binlog_row_image`，将值设置为 `FULL` 并保存。Azure 已启用 Binlog，并使用行格式记录变更。
 
-    ![Azure MySQL 服务器参数页面，显示 binlog_row_image 设置为 full 和保存按钮](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/azure-mysql-binlog-settings.png)
+    ![Azure MySQL 服务器参数页面，显示 binlog_row_image 设置为 full 和保存按钮](../../../../../../../../_assets/c22c54031ced224f4e03cfb2.webp)
 
 3. 重新连接 MySQL，再次检查全局和新会话的 `binlog_row_image`。
 

@@ -40,7 +40,7 @@ Codex 现在可以出现在好几个地方。底层能力相通，操作方式�
 
 我建议第一次使用先选桌面端或 CLI。桌面端比较直观，CLI 更容易理解 Codex 到底在哪个目录工作、执行了什么命令。本文两条路线都会讲，后面的任务方法可以通用。
 
-![Codex四种使用入口](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex%E5%9B%9B%E7%A7%8D%E4%BD%BF%E7%94%A8%E5%85%A5%E5%8F%A3.png)
+![Codex四种使用入口](../../../../../_assets/3f7d2e6a523790b46bd9529b.webp)
 
 ## 安装前准备：先把这四件事确认好
 
@@ -69,7 +69,7 @@ cd camping-gear-ledger
 git init
 ```
 
-![camping-gear-ledger项目截图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/camping-gear-ledger%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE.png)
+![camping-gear-ledger项目截图](../../../../../_assets/74aa66ffca8b79483096981b.webp)
 
 这个练习项目准备做一个“露营装备借还台账”：记录帐篷、营灯和折叠椅的借出状态，支持按归还日期筛选。场景够小，又能走完页面开发、数据校验和验收流程。
 
@@ -111,7 +111,7 @@ git status --short
 
 打开 [ChatGPT 中的 Codex](https://chatgpt.com/zh-Hans-CN/codex/)，按系统选择安装包。macOS 页面会区分芯片架构时，按你的 Mac 型号选择，不要从网盘或不明下载站拿安装包。
 
-![Codex下载页](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex%E4%B8%8B%E8%BD%BD%E9%A1%B5.png)
+![Codex下载页](../../../../../_assets/acf60130e9617359afccc395.webp)
 
 ### 第二步，安装并登录
 
@@ -119,7 +119,7 @@ macOS 下载后，把应用拖进“应用程序”；Windows 或 Linux 按安�
 
 如果你准备用 API Key，在登录页选择其他登录方式，再填入 Key。API Key 登录产生的费用走 OpenAI Platform 账户，别把它和 ChatGPT 套餐额度混在一起。
 
-![Chatgpt登录界面](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Chatgpt%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2.png)
+![Chatgpt登录界面](../../../../../_assets/6da3c042280691b3a0536db4.webp)
 
 ### 第三步，选择Codex并打开练习目录
 
@@ -127,7 +127,7 @@ macOS 下载后，把应用拖进“应用程序”；Windows 或 Linux 按安�
 
 别急着发送“帮我做个网站”。先看对话框附近显示的目录是否正确，再检查权限模式。目录错一层，Codex 读到的项目规则、依赖和 Git 仓库都可能跟着错。
 
-![Codex项目截图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex%E9%A1%B9%E7%9B%AE%E6%88%AA%E5%9B%BE.png)
+![Codex项目截图](../../../../../_assets/a2e7ae1ecf71f831a5b7f424.webp)
 
 ## 路线二：安装Codex CLI
 
@@ -163,7 +163,7 @@ npm install -g @openai/codex
 codex --version
 ```
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli%E7%89%88%E6%9C%AC%E6%88%AA%E5%9B%BE.png" alt="Codex-Cli版本" width="50%" />
+<img src="../../../../../_assets/e572254d04c9dfda53a6e3e6.webp" alt="Codex-Cli版本" width="50%" />
 
 如果 npm 报全局目录没有权限，别顺手给整段命令加 `sudo`。优先修正 Node 的安装方式或 npm 全局目录权限，避免后面更新时出现一部分文件属于 root、一部分属于当前用户的情况。
 
@@ -194,7 +194,7 @@ codex login
 
 重点确认当前目录、模型、权限策略、可写范围和上下文余量。这里的信息比“界面看起来登录成功了”更有用。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli%E6%AC%A2%E8%BF%8E%E9%A1%B5%E9%9D%A2.png" alt="Codex-Cli欢迎页面" width="100%" />
+<img src="../../../../../_assets/0b6b7cb0c6677aae32329482.webp" alt="Codex-Cli欢迎页面" width="100%" />
 
 ### 更新Codex
 
@@ -210,7 +210,7 @@ curl -fsSL https://chatgpt.com/codex/install.sh | sh
 codex update
 ```
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli%E6%9B%B4%E6%96%B0%E6%88%AA%E5%9B%BE.png" alt="Codex-Cli更新" width="50%" />
+<img src="../../../../../_assets/234bbf7eccbee0e6ef05b404.webp" alt="Codex-Cli更新" width="50%" />
 
 这个命令只在安装方式支持自更新时生效。如果它提示不支持，就沿用当初的安装方式更新。npm 安装则重新执行 `npm install -g @openai/codex`。
 
@@ -239,9 +239,9 @@ CLI 中输入下面的命令可以查看或切换：
 ```text
 /permissions
 ```
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli-permissions-1.png" alt="Codex-Cli-permissions" width="100%" />
+<img src="../../../../../_assets/f64c176b9cdda7522d2ad32c.webp" alt="Codex-Cli-permissions" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli-permissions-2.png" alt="Codex-Cli-permissions" width="100%" />
+<img src="../../../../../_assets/d21062a223c99038bf0eb813.webp" alt="Codex-Cli-permissions" width="100%" />
 
 ## 第一次完整交付：做一个露营装备借还台账
 
@@ -340,9 +340,9 @@ CLI 还可以输入：
 
 让 Codex 对当前工作区再做一次专门审查。审查适合找遗漏，最终是否接受仍由 diff、测试和运行结果决定。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli-diff%E5%91%BD%E4%BB%A4.png" alt="Codex-Cli-diff命令" width="100%" />
+<img src="../../../../../_assets/f1cf31a191a4c77dbc1602f8.webp" alt="Codex-Cli-diff命令" width="100%" />
 
-![从打开目录到可验收交付](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/codex-delivery-workflow.png)
+![从打开目录到可验收交付](../../../../../_assets/fabaebd3b72cb0fbfb144318.webp)
 
 ## 提示词不需要太长，把四件事说清楚就可以
 
@@ -481,9 +481,9 @@ Codex 会从全局到当前工作目录逐层发现规则：
 
 全局文件适合放语言偏好、通用安全边界。项目根目录适合放构建、测试、架构与提交规则。某个服务有特殊约定，再在它的目录里补一层。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli-init%E5%91%BD%E4%BB%A4%E7%BB%93%E6%9E%9C.png" alt="Codex-Cli-init命令结果" width="100%" />
+<img src="../../../../../_assets/8a6bf431982dd86e67e93213.webp" alt="Codex-Cli-init命令结果" width="100%" />
 
-![Codex规则发现链](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/codex-rules-discovery-chain.png)
+![Codex规则发现链](../../../../../_assets/3dce9efcc3be69e22fa4f33d.webp)
 
 ## Skills、Plugins和MCP分别解决什么问题
 
@@ -526,11 +526,11 @@ codex mcp --help
 
 先看当前版本支持的 `list`、`add`、`remove` 和登录参数，再照目标服务的官方接入说明配置。别把网上某个过时的一行命令当成所有环境都通用的安装办法。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli-skills%E5%91%BD%E4%BB%A4.png" alt="Codex-Cli-skills命令" width="100%" />
+<img src="../../../../../_assets/032570b50974d55b81f8e317.webp" alt="Codex-Cli-skills命令" width="100%" />
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-Cli-skills%E5%91%BD%E4%BB%A4%E7%BB%93%E6%9E%9C.png" alt="Codex-Cli-skills命令结果" width="100%" />
+<img src="../../../../../_assets/ec12d05a22150a48b6a30a90.webp" alt="Codex-Cli-skills命令结果" width="100%" />
 
-![Codex能力扩展地图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/codex-capabilities-map.png)
+![Codex能力扩展地图](../../../../../_assets/3f7efaa5276538dd806d2ea8.webp)
 
 ## 桌面端的几个关键入口：额度、上下文和斜杠命令
 
@@ -558,15 +558,15 @@ OpenAI 当前采用 5 小时用量窗口，本地消息和 Cloud 对话会共享
 
 我平时会在开始大任务前看一眼，做到一半再看一次。如果消耗比预期快，先缩小任务范围，或者换成更轻量的模型。为了省几分钟而把一个大任务拆成十几个重复对话，通常会反复读取同一批文件，反而更费。
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B51.png)
+![Codex-桌面-使用情况](../../../../../_assets/5f8efbca0bc64a111c628494.webp)
 
 ### 左下角查看剩余额度
 
 除了进设置查看外，还可以点击左下角的账户名字，然后会弹出一个小窗口，再点击剩余用量，会显示出一周的剩余额度和额度重置的时间。
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B52-1.png)
+![Codex-桌面-使用情况](../../../../../_assets/998606a74d30f701cf9c24d9.webp)
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B52-2.png)
+![Codex-桌面-使用情况](../../../../../_assets/523bf761db1c94b8312640d6.webp)
 
 ### `/status`：不用离开对话也能看状态
 
@@ -578,15 +578,15 @@ OpenAI 当前采用 5 小时用量窗口，本地消息和 Cloud 对话会共享
 
 这里有个细节要注意：命令本身使用英文。中文界面可能会把说明翻译成“状态”，但实际输入建议写 `/status`，不要写 `/状态`。斜杠命令会随着版本、账号和已安装能力变化，记不住也没关系，输入 `/` 再选就行。
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B53-1.png)
+![Codex-桌面-使用情况](../../../../../_assets/bfd34c01c5052b6a01410b8e.webp)
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B53-2.png)
+![Codex-桌面-使用情况](../../../../../_assets/3a5b76f761ac1ed145435326.webp)
 
 ### 输入框旁边的小圆圈，看的就是当前上下文
 
 对话区域或输入框附近通常有一个小圆圈，也就是上下文指示器。鼠标移上去，可以看到当前对话已经使用多少上下文。界面位置以后可能调整，找不到时直接用 `/status` 。
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B54.png)
+![Codex-桌面-使用情况](../../../../../_assets/b55a4cb4dd6aef9488ed6641.webp)
 
 上下文里装的东西比聊天文字多。下面这些内容都会占空间：
 
@@ -610,7 +610,7 @@ OpenAI 当前采用 5 小时用量窗口，本地消息和 Cloud 对话会共享
 
 `/compact` 会压缩当前对话的上下文。桌面端里写的“`/压缩`”表达的是这个功能，当前实际命令仍是 `/compact`。
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B55.png)
+![Codex-桌面-使用情况](../../../../../_assets/ae1f72a70f1f256b9bc64f23.webp)
 
 压缩前，我会先让 Codex 留一份阶段记录：
 
@@ -645,7 +645,7 @@ OpenAI 当前采用 5 小时用量窗口，本地消息和 Cloud 对话会共享
 
 可用命令由环境和权限决定。看到别人教程里有某条命令，自己的列表里没有，先检查客户端版本、登录方式和工作区策略，不要直接修改本机配置硬开。
 
-![Codex-桌面-使用情况](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%83%85%E5%86%B56.png)
+![Codex-桌面-使用情况](../../../../../_assets/636792cee0f125e562ecb1bd.webp)
 
 ## 点击访问地址后，右侧会打开内置浏览器
 
@@ -671,7 +671,7 @@ Codex 启动前端开发服务器后，回复里经常会出现 `http://localhos
 
 这种批注比“移动端不好看，优化一下”清楚得多。Codex 拿到的是具体页面、具体元素和具体目标，定位代码也更准。
 
-![Codex-桌面-浏览器](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E6%B5%8F%E8%A7%88%E5%99%A8.png)
+![Codex-桌面-浏览器](../../../../../_assets/c9efe7470337a39fd5819ff3.webp)
 
 ### 内置浏览器有自己的浏览器资料
 
@@ -700,8 +700,8 @@ Codex 启动前端开发服务器后，回复里经常会出现 `http://localhos
 
 有的插件由工作区管理员统一安装，个人不能卸载；有的连接器在卸载插件后仍保持登录，需要再去对应的连接管理页面断开。安装和授权是两步，别把“插件已安装”当成“外部账号已经断开或已经连好”。
 
-![Codex-桌面-插件](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E6%8F%92%E4%BB%B6.png)
-![Codex-桌面-使用插件](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E4%BD%BF%E7%94%A8%E6%8F%92%E4%BB%B6.png)
+![Codex-桌面-插件](../../../../../_assets/b071973cd41ac4b73b091dc0.webp)
+![Codex-桌面-使用插件](../../../../../_assets/c3ba5320f394f9a1a7527f76.webp)
 
 ### 四个容易混淆的桌面端能力
 
@@ -722,14 +722,14 @@ Codex 可以用内置和自己的浏览器访问页面、但是要让 Codex 完�
 
 进入设置 → 浏览器，确保 Browser Use 功能开启了，还可以在这里设置权限规则和禁止打开的域名。
 
-![Codex-桌面-Browser Use](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-BrowserUse.png)
+![Codex-桌面-Browser Use](../../../../../_assets/f6fcbc4dd3a2eacdec1e180a.webp)
 
 在对话中通过 @浏览器打开页面
 ```text
 @浏览器 帮我打开 http://127.0.0.1:5173/ 这个页面
 ```
 
-![Codex-桌面-Browser Use使用](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-BrowserUse%E4%BD%BF%E7%94%A8.png)
+![Codex-桌面-Browser Use使用](../../../../../_assets/fcadd1707a35d83e30553832.webp)
 
 ### Chrome：使用已经登录的浏览器会话
 
@@ -741,7 +741,7 @@ Browser 的独立 Profile 里没有你日常网站的登录态。确实需要已
 4. 回到 Codex 的**设置 → Computer Use**，确认 Google Chrome 显示已连接；
 5. 新建对话，使用 `@Chrome` 发起任务。
 
-![Codex-桌面-Chrome](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-Chrome-1.png)
+![Codex-桌面-Chrome](../../../../../_assets/d08969791fae7d15c5790df1.webp)
 
 在对话中通过 @Chrome 打开页面：
 
@@ -751,7 +751,7 @@ Browser 的独立 Profile 里没有你日常网站的登录态。确实需要已
 
 能看到 Codex 调用了 Chrome 扩展，打开了日常登录的浏览器标签页。Codex 还可以在这个标签页里读取页面内容。
 
-![Codex-桌面-Chrome](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-Chrome-2.png)
+![Codex-桌面-Chrome](../../../../../_assets/67cf985cc55e18bc1783e46c.webp)
 
 ### Computer Use：让 Codex 操作桌面应用
 
@@ -759,9 +759,9 @@ Computer Use 可以看到并操作你允许的桌面应用，包括读取屏幕�
 
 安装路径通常是**插件 → Computer Use → 安装/启用**，然后到**设置 → Computer Use**检查应用权限。任务里可以写 `@Computer`，也可以直接点名已连接应用。
 
-![Codex-桌面-Computer Use](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-ComputerUse1.png)
+![Codex-桌面-Computer Use](../../../../../_assets/85a38e2ded65ee8c6a0b5f8b.webp)
 
-![Codex-桌面-Computer Use](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-ComputerUse2.png)
+![Codex-桌面-Computer Use](../../../../../_assets/f4c0c86d41478881a81dd53a.webp)
 
 接下来让 Codex 直接操作我的电脑，打开 PPT 程序，并写上一行话。
 
@@ -769,11 +769,11 @@ Computer Use 可以看到并操作你允许的桌面应用，包括读取屏幕�
 @电脑 打开我电脑的ppt程序，并新建个幻灯片，里面写上：这是Codex完成的内容。这样一行话
 ```
 
-![Codex-桌面-Computer Use](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-ComputerUse3.png)
+![Codex-桌面-Computer Use](../../../../../_assets/fab2f1cadf9b79cb6176661d.webp)
 
 能看到 Codex 确实完成了一系列的操作，但是过程实在是很慢，而且比较曲折。并且有些软件对 Agent 的支持的不太好，所以能用终端命令行和浏览器完成的操作，就不要用 Computer Use。
 
-![Codex-桌面-Computer Use](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-ComputerUse4.png)
+![Codex-桌面-Computer Use](../../../../../_assets/b54392603ea7f4ab59fc163f.webp)
 
 ### Image generation：在对话里直接生成图片素材
 
@@ -793,7 +793,7 @@ $imagegen 为“城市夜跑路线指南”生成一张16:9网站头图。
 
 生成后别只看“好不好看”，还要检查尺寸、裁切、人物肢体、品牌元素和标题安全区。OpenAI 当前说明，图片生成也会消耗 Codex 通用额度，平均可能比普通对话快 3～5 倍。先出一张方向稿，确认后再批量做变体，额度更好控制。
 
-![Codex-桌面-Computer Use](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-Image.png)
+![Codex-桌面-Computer Use](../../../../../_assets/30fc79c7fee478c51a3f7622.webp)
 
 ### 表格、文档和演示稿插件怎么选
 
@@ -839,7 +839,7 @@ Codex 桌面端里常见的持久信息可以分成三层：
 
 这个文件影响多个项目，所以别在里面写某一个仓库独有的端口、模块路径或发布命令。全局内容越短越容易长期维护。
 
-![Codex-桌面-设置-个性化](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E8%AE%BE%E7%BD%AE-%E4%B8%AA%E6%80%A7%E5%8C%96.png)
+![Codex-桌面-设置-个性化](../../../../../_assets/b5a57df6e1ee74427e079de5.webp)
 
 ### 第二层：项目级 `AGENTS.md`
 
@@ -868,7 +868,7 @@ Memories 会把符合条件的历史对话整理成本地记忆文件，并在�
 
 `/memories` 调整的是当前对话，不会替你改掉全局开关。比如临时处理一份敏感客户材料时，可以让这轮对话不读取记忆，也不参与未来记忆生成；回到普通项目后，全局设置仍保持原样。
 
-![Codex-桌面-记忆](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E8%AE%B0%E5%BF%86.png)
+![Codex-桌面-记忆](../../../../../_assets/a69ce1fc14a6cb09fd4530f2.webp)
 
 ### 自动记忆什么时候生成
 
@@ -892,7 +892,7 @@ Memories 会把符合条件的历史对话整理成本地记忆文件，并在�
 
 里面会有摘要、稳定条目、近期输入和支撑证据等生成内容。它们属于 Codex 自动维护的状态。排查问题或准备迁移电脑时可以检查，但不建议把“手工改生成文件”当成日常管理办法。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E8%AE%B0%E5%BF%86%E6%96%87%E4%BB%B6%E4%BD%8D%E7%BD%AE.png" alt="Codex-桌面-记忆文件位置" width="70%" />
+<img src="../../../../../_assets/a56ec80ca45466e37103bf24.webp" alt="Codex-桌面-记忆文件位置" width="70%" />
 
 如果你需要用配置文件开启，可以在 `~/.codex/config.toml` 中写：
 
@@ -933,7 +933,7 @@ Codex 在生成记忆字段时会尝试处理 Secret，但我们不能把它当�
 
 记忆负责减少重复介绍，源码、Git、测试和外部系统负责证明当前事实。两者配合起来才稳。
 
-![Codex三层持久信息与当前上下文](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/codex-memory-context-layers.png)
+![Codex三层持久信息与当前上下文](../../../../../_assets/43d95c404b3c00424b09f452.webp)
 
 ## 让桌面端长期用起来更顺手
 
@@ -949,7 +949,7 @@ Codex 在生成记忆字段时会尝试处理 Secret，但我们不能把它当�
 
 Codex 工作时，右侧面板会汇总浏览器、终端、文件预览、插件调用和后台任务。执行卡住时先打开对应条目，看它是在等终端输出、网站授权，还是某个插件登录失败。比一句“怎么还没完成”更容易找到原因。
 
-![Codex-桌面-右侧面板](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-programming/codex/Codex-%E6%A1%8C%E9%9D%A2-%E5%8F%B3%E4%BE%A7%E9%9D%A2%E6%9D%BF.png)
+![Codex-桌面-右侧面板](../../../../../_assets/01ac73d508cc101bd4e76a85.webp)
 
 ### Review面板负责看改了什么
 

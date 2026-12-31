@@ -15,7 +15,7 @@ closes the handle, the handle will move to the CLOSED state.
 The following figure shows the possible state transitions of a
 ZooKeeper client:
 
-![State transitions](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/state_dia.jpg)
+![State transitions](../../../../../../_assets/019745c56ecc3ef3e58087a8.webp)
 
 To create a client session the application code must provide
 a connection string containing a comma separated list of host:port pairs,

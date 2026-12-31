@@ -798,7 +798,7 @@ int main()
 
 Object-oriented programming (OOP) is a model of program programming with object concepts, and it is also an abstract approach to program development.
 
-![Object-oriented features](https://raw.githubusercontent.com/huihut/interview/master/images/面向对象基本特征.png)
+![Object-oriented features](../../_assets/7aa4911d9878635759f3987a.webp)
 
 Three Object-Oriented Features-Encapsulation, Inheritance, and Polymorphism
 
@@ -1397,7 +1397,7 @@ typedef struct {
 } SqStack;
 ```
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/SqStack.png)
+![](../../_assets/622b3858bc5931da63149357.png)
 
 #### queue（Sequence Queue）
 
@@ -1416,7 +1416,7 @@ typedef struct {
 
 Acyclic queue picture
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/SqQueue.png)
+![](../../_assets/d7272df653266f3ef97fd138.png)
 
 `SqQueue.rear++`
 
@@ -1424,7 +1424,7 @@ Acyclic queue picture
 
 Circular queue picture
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/SqLoopStack.png)
+![](../../_assets/d92d160c82f52682f2e67607.webp)
 
 `SqQueue.rear = (SqQueue.rear + 1) % SqQueue.maxSize`
 
@@ -1443,7 +1443,7 @@ typedef struct {
 } SqList;
 ```
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/SqList.png)
+![](../../_assets/63ea9530fec135b37f468620.png)
 
 
 ### Chain structure
@@ -1465,7 +1465,7 @@ typedef struct LNode {
 
 Chain queue picture
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/LinkQueue.png)
+![](../../_assets/dcc0d8838fe1d18b5db0b713.png)
 
 #### Chained representation of a linear list
 
@@ -1473,19 +1473,19 @@ Chain queue picture
 
 Singly-linked list picture
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/LinkList.png)
+![](../../_assets/7d9c29dbca572d834123beff.png)
 
 ##### Doubly linked list（Du-Link-List）
 
 Doubly-linked list picture
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/DuLinkList.png)
+![](../../_assets/70491eafdbeadcc935312fc0.png)
 
 ##### Circular linked list（Cir-Link-List）
 
 Circular-linked list picture
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/CirLinkList.png)
+![](../../_assets/efd68860b6f52f578e802133.png)
 
 ### Hash table
 
@@ -1530,7 +1530,7 @@ typedef struct {
 }HashTable;
 ```
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/HashTable.png)
+![](../../_assets/d056769d477ec442bc5529b4.png)
 
 ### Recursion
 
@@ -1578,7 +1578,7 @@ typedef struct GLNode {
 } *GList, GLNode;
 ```
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/GeneralizedList1.png)
+![](../../_assets/da92b8c158389aa037e619a0.png)
 
 ##### Extended linear linked list storage representation
 
@@ -1601,7 +1601,7 @@ typedef struct GLNode1 {
 } *GList1, GLNode1;
 ```
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/GeneralizedList2.png)
+![](../../_assets/c14b0888d8b0dfe3d355f8d3.png)
 
 ### Binary tree
 
@@ -1634,13 +1634,13 @@ typedef struct BiTNode
 
 Binary tree sequential storage pictures
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/SqBinaryTree.png)
+![](../../_assets/703438b2dbf90cd6ce1d43b3.webp)
 
 ##### Chained storage
 
 Binary tree chain store pictures
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/LinkBinaryTree.png)
+![](../../_assets/488df2d39c9c181ee59c5adf.webp)
 
 #### Traversal
 
@@ -1685,7 +1685,7 @@ A set of disjoint subsets S = {S1, S2, ..., Sn}
 
 Balanced binary tree pictures
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/Self-balancingBinarySearchTree.png)
+![](../../_assets/3dee6fc9f3638625763b20b5.png)
 
 ##### Minimal Imbalance Tree
 
@@ -2030,8 +2030,8 @@ Little Endian | 78 | 56 | 34 | 12
 
 Big-endian little-endian pictures
 
-![Big endian](https://raw.githubusercontent.com/huihut/interview/master/images/CPU-Big-Endian.svg.png)
-![Little endian](https://raw.githubusercontent.com/huihut/interview/master/images/CPU-Little-Endian.svg.png)
+![Big endian](../../_assets/ff3bb931cad6ab09311e470e.png)
+![Little endian](../../_assets/4dc41f715e0ef3d641f67a3b.png)
 
 ##### Judging big-endian little-endian
 
@@ -2097,7 +2097,7 @@ Partially:
 
 Computer network architecture:
 
-![Computer Network Architecture](https://raw.githubusercontent.com/huihut/interview/master/images/计算机网络体系结构.png)
+![Computer Network Architecture](../../_assets/c7112a288814be89fda2b126.webp)
 
 ### Roles and protocols of each layer
 
@@ -2176,13 +2176,13 @@ Class E | The first five digits are fixed at 11110, the latter are reserved for 
 
 IP datagram format:
 
-![IP 数据报格式](https://raw.githubusercontent.com/huihut/interview/master/images/IP数据报格式.png)
+![IP 数据报格式](../../_assets/aecced85dc68adf5e0bce77f.webp)
 
 #### ICMP Internet Control Message Protocol
 
 ICMP message format:
 
-![ICMP message format](https://raw.githubusercontent.com/huihut/interview/master/images/ICMP报文格式.png)
+![ICMP message format](../../_assets/144055817d51965e16d53c54.png)
 
 application:
 * PING (Packet InterNet Groper) to test connectivity between two hosts
@@ -2252,11 +2252,11 @@ How TCP guarantees reliable transmission:
 
 TCP message structure
 
-![TCP Message](https://raw.githubusercontent.com/huihut/interview/master/images/TCP报文.png)
+![TCP Message](../../_assets/d3d2cf5a654b0dbdfe9894df.png)
 
 TCP header
 
-![TCP header](https://raw.githubusercontent.com/huihut/interview/master/images/TCP首部.png)
+![TCP header](../../_assets/35a00507f2d5902f71490d99.webp)
 
 TCP: Status Control Code (Code, Control Flag), which takes 6 bits and has the following meaning:
 * URG: Urgent. When `URG = 1` , it indicates that the urgent pointer field is valid, which means that the packet is an urgent packet. It tells the system that there is urgent data in this segment and it should be transmitted as soon as possible (equivalent to high-priority data), and the Urgent Pointer field in the above figure will also be enabled.
@@ -2280,11 +2280,11 @@ feature:
 
 UDP message structure
 
-![UDP 报文](https://raw.githubusercontent.com/huihut/interview/master/images/UDP报文.png)
+![UDP 报文](../../_assets/18c80f3847dfcd89ec5b1356.png)
 
 UDP 首部
 
-![UDP 首部](https://raw.githubusercontent.com/huihut/interview/master/images/UDP首部.png)
+![UDP 首部](../../_assets/dfea5f41011af51f8abacb2f.webp)
 
 > TCP/UDP Pictures from <https://github.com/JerryC8080/understand-tcp-udp>
 
@@ -2321,7 +2321,7 @@ Flow control is to make the sending rate of the sender not too fast, but to allo
 
 Variable window for flow control
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/利用可变窗口进行流量控制举例.png)
+![](../../_assets/224cdd598f0c4de21312f7bd.webp)
 
 #### TCP congestion control
 
@@ -2340,9 +2340,9 @@ Congestion control is to prevent excessive data from being injected into the net
 
 TCP Congestion control graph
 
-![](https://raw.githubusercontent.com/huihut/interview/master/images/TCP拥塞窗口cwnd在拥塞控制时的变化情况.png)
-![](https://raw.githubusercontent.com/huihut/interview/master/images/快重传示意图.png)
-![](https://raw.githubusercontent.com/huihut/interview/master/images/TCP的拥塞控制流程图.png)
+![](../../_assets/6ec78adb7cae8492d68eac4d.webp)
+![](../../_assets/eb521c499d8b022919772abb.webp)
+![](../../_assets/2f2ff114bcf5c2b2721461bd.webp)
 
 #### TCP Transmission connection management
 
@@ -2350,7 +2350,7 @@ TCP Congestion control graph
 
 ##### TCP 三次握手建立连接
 
-![UDP 报文](https://raw.githubusercontent.com/huihut/interview/master/images/TCP三次握手建立连接.png)
+![UDP 报文](../../_assets/c82f5f3f3cd9a798e08dffcf.webp)
 
 【Explain the whole process of TCP connection establishment】
 
@@ -2375,7 +2375,7 @@ TCP Congestion control graph
 
 ##### TCP Four waves to release the connection
 
-![UDP 报文](https://raw.githubusercontent.com/huihut/interview/master/images/TCP四次挥手释放连接.png)
+![UDP 报文](../../_assets/31d15f6a9f38d95cf671a2a9.webp)
 
 【TCP Four waves to release the connection】
 
@@ -2408,7 +2408,7 @@ TCP Congestion control graph
 
 TCP finite state machine picture
 
-![TCP Finite state machine](https://raw.githubusercontent.com/huihut/interview/master/images/TCP的有限状态机.png)
+![TCP Finite state machine](../../_assets/b692a80328a0c677f18a1e83.webp)
 
 ### Application layer
 
@@ -2506,7 +2506,7 @@ Status Code
 
 > [Linux Socket Programming (unlimited Linux）](https://www.cnblogs.com/skynet/archive/2010/12/12/1903949.html)
 
-![Socket Client server communication](https://raw.githubusercontent.com/huihut/interview/master/images/socket客户端服务器通讯.jpg)
+![Socket Client server communication](../../_assets/8030db94685deb0516bca698.webp)
 
 
 #### Socket middle read()、write() function
@@ -2542,7 +2542,7 @@ We know that TCP establishes a connection by performing a "three-way handshake",
 
 Only the three-way handshake is finished, but what about the three-way handshake in the socket function? Please see the picture below:
 
-![socket Sent in TCP Three handshake](http://images.cnblogs.com/cnblogs_com/skynet/201012/201012122157467258.png)
+![socket Sent in TCP Three handshake](../../_assets/fd0af98dec99b92e6007bc96.png)
 
 It can be seen from the figure:
 1. When the client calls connect, a connection request is triggered and a SYN J packet is sent to the server. At this time, connect enters a blocking state;
@@ -2554,7 +2554,7 @@ It can be seen from the figure:
 
 The above describes the three-way handshake establishment process of TCP in socket and the socket functions involved. Now we introduce the process of releasing the connection by the four-way handshake in the socket, please see the following figure:
 
-![socket TCP four-way handshake sent in](http://images.cnblogs.com/cnblogs_com/skynet/201012/201012122157487616.png)
+![socket TCP four-way handshake sent in](../../_assets/6fd410d4d0f40f4b400a7f32.png)
 
 The illustrated process is as follows:
 
@@ -3116,11 +3116,11 @@ LoadLibrary and FreeLibrary flowchart
 
 ##### LoadLibrary
 
-![WindowsLoadLibrary](https://raw.githubusercontent.com/huihut/interview/master/images/WindowsLoadLibrary.png)
+![WindowsLoadLibrary](../../_assets/c9e13b950ca964be4f5ab7c1.webp)
 
 ##### FreeLibrary
 
-![WindowsFreeLibrary](https://raw.githubusercontent.com/huihut/interview/master/images/WindowsFreeLibrary.png)
+![WindowsFreeLibrary](../../_assets/807187a36a417f950ad77cbb.webp)
 
 #### Writing of DLL library (export a DLL module)
 
@@ -3466,4 +3466,4 @@ contain:
 
 This repository follows the CC BY-NC-SA 4.0 (signed-non-commercial use-shared in the same way) agreement, please indicate the source when reprinting, and should not be used for commercial purposes.
 
-[![CC BY-NC-SA 4.0](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png)](https://github.com/huihut/interview/blob/master/LICENSE)
+[![CC BY-NC-SA 4.0](../../_assets/c15eb6363ffed47e29132295.png)](https://github.com/huihut/interview/blob/master/LICENSE)

@@ -2,14 +2,14 @@
 
 ## Arthas
 
-![arthas](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas.png)
+![arthas](../../_assets/bcfffb2dc55618144300ba31.webp)
 
-[![Build Status](https://github.com/alibaba/arthas/workflows/JavaCI/badge.svg)](https://github.com/alibaba/arthas/actions)
+[![Build Status](../../_assets/bbd57eb58a453421da5af992.svg)](https://github.com/alibaba/arthas/actions)
 [![codecov](https://codecov.io/gh/alibaba/arthas/branch/master/graph/badge.svg)](https://codecov.io/gh/alibaba/arthas)
 [![maven](https://img.shields.io/maven-central/v/com.taobao.arthas/arthas-packaging.svg)](https://search.maven.org/search?q=g:com.taobao.arthas)
 ![license](https://img.shields.io/github/license/alibaba/arthas.svg)
-[![Average time to resolve an issue](http://isitmaintained.com/badge/resolution/alibaba/arthas.svg)](http://isitmaintained.com/project/alibaba/arthas "Average time to resolve an issue")
-[![Percentage of issues still open](http://isitmaintained.com/badge/open/alibaba/arthas.svg)](http://isitmaintained.com/project/alibaba/arthas "Percentage of issues still open")
+[![Average time to resolve an issue](../../_assets/62645ab9e1f48ecc4f08effb.svg)](http://isitmaintained.com/project/alibaba/arthas "Average time to resolve an issue")
+[![Percentage of issues still open](../../_assets/44db9781a9c0645c558e3e11.svg)](http://isitmaintained.com/project/alibaba/arthas "Percentage of issues still open")
 
 
 English version goes [here](README.md).
@@ -86,7 +86,7 @@ curl -L https://arthas.aliyun.com/install.sh | sh
 
 * https://arthas.aliyun.com/doc/dashboard
 
-![dashboard](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/dashboard.png)
+![dashboard](../../_assets/26648c026a019574077b12e2.webp)
 
 #### Thread
 
@@ -282,7 +282,7 @@ ts=2018-09-18 10:11:45;thread_name=http-bio-8080-exec-10;id=d9;is_daemon=true;pr
 
 观察方法执行的时候哪个子调用比较慢:
 
-![trace](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/trace.png)
+![trace](../../_assets/312657194e811f87c7814cb4.webp)
 
 #### Watch
 
@@ -372,7 +372,7 @@ $ classloader
 
 * https://arthas.aliyun.com/doc/web-console
 
-![web console](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/web-console-local.png)
+![web console](../../_assets/4bdcb5c02944879370442757.webp)
 
 #### Profiler/FlameGraph/火焰图
 
@@ -391,7 +391,7 @@ OK
 
 通过浏览器查看profiler结果：
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-output-svg.jpg)
+![](../../_assets/fe4a7411380527140f2a046d.webp)
 
 #### Arthas Spring Boot Starter
 
@@ -403,21 +403,21 @@ Arthas有超过120家登记用户，[查看全部](USERS.md)。
 
 如果您在使用Arthas，请让我们知道，您的使用对我们非常重要：https://github.com/alibaba/arthas/issues/111 （按登记顺序排列）
 
-![Alibaba](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/alibaba.png)
-![Alipay](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/alipay.png)
-![Aliyun](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/aliyun.png)
-![Taobao](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/taobao.png)
-![ICBC](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/icbc.png)
-![雪球财经](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/xueqiu.png)
-![顺丰科技](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/sf.png)
-![贝壳找房](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/ke.png)
-![vipkid](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/vipkid.png)
-![百度凤巢](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/baidufengchao.png)
-![有赞](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/youzan.png)
-![科大讯飞](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/iflytek.png)
-![智联招聘](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/zhaopin.png)
-![高德红外](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/guideir.jpg)
-![达美盛](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/static/dms.png)
+![Alibaba](../../_assets/08a722dd5603eb2fff6379af.png)
+![Alipay](../../_assets/b8e3b91f623e07fdafb28359.png)
+![Aliyun](../../_assets/f3b11abaacf7714694325d42.png)
+![Taobao](../../_assets/c2423903eaa0552207a12706.png)
+![ICBC](../../_assets/57a252816e1711aad52dc058.png)
+![雪球财经](../../_assets/61a3b471b46343921ef5158f.png)
+![顺丰科技](../../_assets/0fb6888ea654135e442b6a1f.png)
+![贝壳找房](../../_assets/52daed507482e2f648e45aa0.png)
+![vipkid](../../_assets/92a282c8c6a4fdd8527d0cdd.png)
+![百度凤巢](../../_assets/ab325b69a25f8d1dfbab1379.png)
+![有赞](../../_assets/7a43e477df429903f28c26d5.png)
+![科大讯飞](../../_assets/fe34d07183fa770974c32884.png)
+![智联招聘](../../_assets/92934f5dc767664ad56467d9.png)
+![高德红外](../../_assets/d5b1629fcaab5da1410cfc39.jpg)
+![达美盛](../../_assets/8faf6f80e0950e433ad899f5.png)
 
 ### 衍生项目
 

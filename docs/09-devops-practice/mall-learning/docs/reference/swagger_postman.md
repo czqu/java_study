@@ -16,59 +16,59 @@ Postman是一款非常好用的接口调试工具，界面漂亮且功能强大�
 
 - 首先我们需要启动使用了Swagger的应用项目，这里以之前的`mall-tiny-swagger`项目为例子，找到`api-docs`路径，访问地址：http://localhost:8088/swagger-ui/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_01.png)
+![](../../../../_assets/3c65475e041835a3915ddebf.png)
 
 - 什么是Swagger的`api-docs`访问路径？该路径会返回JSON格式数据，应用中Swagger渲染API文档页面的所有数据就是来源于此，Postman也是可以通过这些数据来渲染API文档页面，这里的`api-docs`地址为：http://localhost:8088/v2/api-docs
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_02.png)
+![](../../../../_assets/a36ef7cfcdc756a31a1d56fe.png)
 
 - 在postman中点击`import`按钮，选择`Link`，输入Swagger的`api-docs`路径即可将Swagger生成的接口导入到Postman中去了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_03.png)
+![](../../../../_assets/4ef64d688e10949ad3b789f7.webp)
 
 - 直接使用默认选项导入即可，无需修改；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_04.png)
+![](../../../../_assets/79bc78cd7e4ad14ff1544e28.png)
 
 - 导入成功后，Swagger中的接口就会出现在Postman中了，之后就只需要在Postman中改改参数就可以开始调试接口了，是不是很方便！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_05.png)
+![](../../../../_assets/d50e454c7769f4d0aeff4384.png)
 
 ### Postman设置环境变量
 
 - 我们随意找个接口访问下，会发现访问出错了，那是因为`baseUrl`这个环境变量设置有问题，导致了接口无法访问；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_06.png)
+![](../../../../_assets/97919fd92ca8eac4e9af4e7f.png)
 
 - 我们只要在Postman中设置`baseUrl`这个环境变量，就可以正常访问了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_07.png)
+![](../../../../_assets/e2bbd1e7d3abf555eb2e91f4.png)
 
 - 添加好环境变量之后，需要选择好环境才会被应用。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_08.png)
+![](../../../../_assets/46cab57318e814dc9fd667e0.png)
 
 ### 访问需要登录认证的接口
 
 - 这时候再次访问接口会发现我们的接口需要登录认证才能正常访问；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_09.png)
+![](../../../../_assets/9a2d07aa3b580b7d00b4693f.png)
 
 - 我们可以先调用登录接口来获取Token；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_10.png)
+![](../../../../_assets/3f1e40b3b37e8e072285d15f.png)
 
 - 给需要登录认证的接口添加`Bearer Token`类型的Token，我们可以发现需要配置一个叫`token`的环境变量；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_11.png)
+![](../../../../_assets/38034d8ac5649501b4966728.png)
 
 - 在环境变量中添加`token`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_12.png)
+![](../../../../_assets/476aa715f494ab50d71519c0.png)
 
 - 添加完环境变量后即可正常访问需要登录认证的接口了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_13.png)
+![](../../../../_assets/cd88d3dc3802780fe9240cf0.png)
 
 ## 有何缺点
 
@@ -76,11 +76,11 @@ Postman是一款非常好用的接口调试工具，界面漂亮且功能强大�
 
 - 比如说Swagger中的接口对于请求和返回参数都有非常完善的注释信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_14.png)
+![](../../../../_assets/c5cdfec56c2993adbc1c046c.png)
 
 - 而在Postman中，这些文档信息得不到体现，Postman毕竟还只是一个接口调试工具。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swagger_postman_15.png)
+![](../../../../_assets/6bbec494d54d9cce1dd33478.png)
 
 ## 总结
 

@@ -1,6 +1,6 @@
 author: HeRaNO, konnyakuxzy, littlefrog
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/block-list.svg)
+![](../../../../_assets/2c8d8ab6b1b2b9ae9a943471.svg)
 
 块状链表大概就长这样……
 

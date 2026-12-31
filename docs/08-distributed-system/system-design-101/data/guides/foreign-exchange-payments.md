@@ -11,7 +11,7 @@ tags:
   - "Foreign Exchange"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0194-foreign-exchange.png)
+![](../../../../_assets/edc5a3fba02ab42a17b79453.webp)
 
 The buyer pays in USD, and the European seller receives euros. How does this work?
 

@@ -27,7 +27,7 @@ This section explains how to set up and use ATS as a reverse proxy, so Pulsar cl
 ### Set up ATS Proxy for layer-4 SNI routing
 To set up ATS proxy for layer 4 SNI routing, you need to configure the `records.conf` and `ssl_server_name.conf` files.
 
-![Pulsar client SNI](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-sni-client.png)
+![Pulsar client SNI](../../../_assets/194f877fb057bdddb8cea7ec.webp)
 
 The [records.config](https://docs.trafficserver.apache.org/en/latest/admin-guide/files/records.config.en.html) file is located in the `/usr/local/etc/trafficserver/` directory by default. The file lists configurable variables used by the ATS.
 
@@ -139,7 +139,7 @@ client = Client("pulsar+ssl://ats-proxy:443",
 ### Pulsar geo-replication with SNI routing
 You can use the ATS proxy for geo-replication. Pulsar brokers can connect to brokers in geo-replication by using SNI routing. To enable SNI routing for broker connection cross clusters, you need to configure SNI proxy URL to the cluster metadata. If you have configured SNI proxy URL in the cluster metadata, you can connect to broker cross clusters through the proxy over SNI routing.
 
-![Pulsar geo-replication with SNI routing](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-sni-geo.png)
+![Pulsar geo-replication with SNI routing](../../../_assets/4e20956594921ec7ae8f7657.webp)
 
 In this example, a Pulsar cluster is deployed into two separate regions, `us-west` and `us-east`. Both regions are configured with ATS proxy, and brokers in each region run behind the ATS proxy. We configure the cluster metadata for both clusters, so brokers in one cluster can use SNI routing and connect to brokers in other clusters through the ATS proxy.
 

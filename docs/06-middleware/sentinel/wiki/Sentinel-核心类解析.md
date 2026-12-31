@@ -2,7 +2,7 @@
 
 Sentinel 的核心骨架，将不同的 Slot 按照顺序串在一起（责任链模式），从而将不同的功能（限流、降级、系统保护）组合在一起。slot chain 其实可以分为两部分：统计数据构建部分（statistic）和判断部分（rule checking）。核心结构：
 
-![sentinel-slot-chain](https://raw.githubusercontent.com/sentinel-group/sentinel-website/master/docs/zh-cn/img/sentinel-slot-chain-architecture.png)
+![sentinel-slot-chain](../../../_assets/664fe773b649e32ae97fff06.webp)
 
 目前的设计是 one slot chain per resource，因为某些 slot 是 per resource 的（比如 NodeSelectorSlot）。
 
@@ -65,4 +65,4 @@ Sentinel 提供多样化的 SPI 接口用于提供扩展的能力。开发者可
 - 集群流控扩展：可以方便地定制 token client/server 自定义实现，可参考[对应文档](https://github.com/alibaba/Sentinel/wiki/集群流控#扩展接口设计)
 - 日志扩展：用于自定义 record log Logger，可用于对接 slf4j 等标准日志实现。
 
-![image](https://user-images.githubusercontent.com/9434884/164955218-3469f26d-3838-41fc-9e89-c6fa0997b8c8.png)
+![image](../../../_assets/fe7657fa6dd1290d5d25c691.webp)

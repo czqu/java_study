@@ -818,7 +818,7 @@ La salida de la consola
 ```
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/leader-election/etc/leader-election.urm.png "Leader Election pattern class diagram")
+![alt text](../../../../../_assets/49b9bd752002b4657f372fc7.webp "Leader Election pattern class diagram")
 
 ## Aplicabilidad
 Utilice este patrón cuando

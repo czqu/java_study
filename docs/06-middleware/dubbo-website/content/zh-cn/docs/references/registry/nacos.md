@@ -91,13 +91,13 @@ dubbo.registry.address = nacos://10.20.153.10:8848
 
 随后，重启您的 Dubbo 应用，Dubbo 的服务提供和消费信息在 Nacos 控制台中可以显示：
 
-![dubbo-registry-nacos-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-registry-nacos-1.png)
+![dubbo-registry-nacos-1.png](../../../../../../../_assets/1e0287c9d439f979a66cbe4c.webp)
 
 
 
 如图所示，服务名前缀为 `providers:` 的信息为服务提供者的元信息，`consumers:` 则代表服务消费者的元信息。点击“**详情**”可查看服务状态详情：
 
-![image-dubbo-registry-nacos-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-registry-nacos-2.png)
+![image-dubbo-registry-nacos-2.png](../../../../../../../_assets/3bce45bc5cf48827fe727bbc.webp)
 
 如果您正在使用 Spring XML 配置文件装配 Dubbo 注册中心的话，请参考下一节。
 
@@ -125,7 +125,7 @@ dubbo.registry.address = nacos://10.20.153.10:8848
 
 重启 Dubbo 应用后，您同样也能发现服务提供方和消费方的注册元信息呈现在 Nacos 控制台中：
 
-![dubbo-registry-nacos-3.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-registry-nacos-3.png)
+![dubbo-registry-nacos-3.png](../../../../../../../_assets/24dc5fc21b716ee871ef5f52.webp)
 
 
 **附加信息**: 在nacos-server@`1.0.0`版本后，支持客户端通过上报一些包含特定的元数据的实例到服务端来控制实例的一些行为。

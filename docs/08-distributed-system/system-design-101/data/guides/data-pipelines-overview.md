@@ -11,7 +11,7 @@ tags:
   - data-processing
 ---
 
-![](https://assets.bytebytego.com/diagrams/0157-data-pipeline-overview.png)
+![](../../../../_assets/95696d28879b34b489342eb0.webp)
 
 Data pipelines are a fundamental component of managing and processing data efficiently within modern systems. These pipelines typically encompass 5 predominant phases: Collect, Ingest, Store, Compute, and Consume.
 

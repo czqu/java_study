@@ -18,11 +18,11 @@ head:
 
 周末午后，在家里面进行电话面试，我问了面试者几个关于 IO 的问题，其中包括什么是 BIO、NIO 和 AIO？三者有什么区别？具体如何使用等问题，但是面试者回答的并不是很满意。于是我在面试评价中写道："对 Java 的 IO 提醒理解不够深入"。恰好被女朋友看到了。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-1.jpg)
+![](../../../../../_assets/3a5907dd2db6a8cbcf79f80c.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-2.jpg)
+![](../../../../../_assets/e6f093c47edda4f510d1619d.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-4.jpg)
+![](../../../../../_assets/a7723c353109d51068f199f8.webp)
 
 ### Java IO 与 BIO、NIO
 
@@ -50,11 +50,11 @@ Java AIO，全称 Asynchronous IO，是**异步非阻塞**的 IO。是一种非�
 
 在 NIO 的基础上引入了新的异步通道的概念，并提供了异步文件通道和异步套接字通道的实现。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-8.jpg)
+![](../../../../../_assets/0ab0d710517d61a66ac39b4f.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-9.jpg)
+![](../../../../../_assets/4de5d1eb9190718b060d1a46.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-10.jpg)
+![](../../../../../_assets/40fb070a8727b01dfe67d61c.webp)
 
 ### 三种 IO 的区别
 
@@ -267,9 +267,9 @@ public class AioDemo {
 
 滴滴滴，水开了。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-22.jpg)
+![](../../../../../_assets/604bd0dd3cb98bff2d16c10b.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/BIONIOAIO-23.jpg)
+![](../../../../../_assets/5ca184d7a7476e6b0200b555.webp)
 
 ### 小结
 
@@ -288,4 +288,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

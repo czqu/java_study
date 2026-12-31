@@ -94,7 +94,7 @@ Cilium 支持多种网络模型，适应不同基础设施和性能需求。
 
 Cilium 采用分布式组件架构，便于扩展和集成。
 
-![Cilium 组件架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/cilium/cilium-architecture.svg)
+![Cilium 组件架构](../../../../_assets/8e0295af295bff2e1197f336.svg)
 
 ### Cilium Agent
 

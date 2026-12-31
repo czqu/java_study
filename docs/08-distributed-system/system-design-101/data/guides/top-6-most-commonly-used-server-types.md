@@ -11,7 +11,7 @@ tags:
   - "networking"
 ---
 
-![server types](https://assets.bytebytego.com/diagrams/0327-server-types.png)
+![server types](../../../../_assets/a3d9dd6d0f144b7376ce95fd.webp)
 
 ## 1. Web Server
 

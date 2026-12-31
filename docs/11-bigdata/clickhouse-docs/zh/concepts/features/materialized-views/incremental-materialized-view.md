@@ -19,7 +19,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![物化视图 示意图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/materialized-view/materialized-view-diagram.webp)
+    ![物化视图 示意图](../../../../../../_assets/f49956cfd1a4bce624e1869a.webp)
   </Frame>
 </div>
 

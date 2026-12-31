@@ -11,7 +11,7 @@ tags:
   - RPC
 ---
 
-![](https://assets.bytebytego.com/diagrams/0210-grpc.png)
+![](../../../../_assets/f6ef3dec24fcbcf35be22a20.webp)
 
 RPC (Remote Procedure Call) is called **“remote”** because it enables communications between remote services when services are deployed to different servers under microservice architecture. From the user’s point of view, it acts like a local function call.
 

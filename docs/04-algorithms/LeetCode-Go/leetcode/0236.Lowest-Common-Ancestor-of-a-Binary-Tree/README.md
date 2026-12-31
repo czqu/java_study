@@ -9,7 +9,7 @@ According to the [definition of LCA on Wikipedia](https://en.wikipedia.org/wiki
 
 Given the following binary tree: root = [3,5,1,6,2,0,8,null,null,7,4]
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/15/binarytree.png)
+![](../../../../_assets/feae798280dd6256de434029.png)
 
 **Example 1:**
 

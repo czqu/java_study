@@ -97,7 +97,7 @@ Now it's show time! We could visit the URL `envoy-service:10000/json` in K8S pod
 Since we set the max QPS to 1, we could emit concurrent requests to the URL, and we
 could see the first request passes, while the latter requests are blocked (status 429):
 
-![image](https://user-images.githubusercontent.com/9434884/68571798-d0a46500-049e-11ea-8488-5e90f56f23a5.png)
+![image](../../../../../../_assets/3a90fd354ab7e2b743e3b325.webp)
 
 ## Update the rules dynamically
 

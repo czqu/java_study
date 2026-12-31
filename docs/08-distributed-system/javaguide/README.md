@@ -5,11 +5,11 @@
 
 <div align="center">
 
-[![logo](https://oss.javaguide.cn/github/javaguide/csdn/1c00413c65d1995993bf2b0daf7b4f03.png)](https://github.com/Snailclimb/JavaGuide)
+[![logo](../../_assets/43cdfa2ea8ce445386aa63b1.png)](https://github.com/Snailclimb/JavaGuide)
 
 [GitHub](https://github.com/Snailclimb/JavaGuide) | [Gitee](https://gitee.com/SnailClimb/JavaGuide)
 
-<a href="https://trendshift.io/repositories/1319" target="_blank"><img src="https://trendshift.io/api/badge/repositories/1319" alt="Snailclimb%2FJavaGuide | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/1319" target="_blank"><img src="../../_assets/f4647687d813ebdaeb7da501.svg" alt="Snailclimb%2FJavaGuide | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 </div>
 
@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://cguide.cn/">
-    <img src="https://oss.javaguide.cn/github/javaguide/about-the-author/cguide-bookshelf-poster-v1.webp" alt="CGuide｜AI 时代的程序员成长指南，点击或扫码免费试读 AI 全栈开发、Java 实战项目和后端面试专栏" width="800" />
+    <img src="../../_assets/8c0a497dc7a9b404ab181dbc.webp" alt="CGuide｜AI 时代的程序员成长指南，点击或扫码免费试读 AI 全栈开发、Java 实战项目和后端面试专栏" width="800" />
   </a>
 </p>
 
@@ -299,7 +299,7 @@ JVM 这部分内容主要参考 [JVM 虚拟机规范-Java8](https://docs.oracle.
 
 [Elasticsearch 常见面试题总结](./docs/database/elasticsearch/elasticsearch-questions-01.md)
 
-![JavaGuide 官方公众号](https://oss.javaguide.cn/github/javaguide/gongzhonghaoxuanchuan.png)
+![JavaGuide 官方公众号](../../_assets/5e0bb106ad3f8fc2932ca1b9.png)
 
 ## 开发工具
 
@@ -501,12 +501,12 @@ JVM 这部分内容主要参考 [JVM 虚拟机规范-Java8](https://docs.oracle.
 
 ## Star 趋势
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=Snailclimb/JavaGuide&type=date&legend=top-left)](https://star-history.dera.page/#Snailclimb/JavaGuide&type=date&legend=top-left)
+[![Star History Chart](../../_assets/1fca7c99c1a762f30e017820.svg)](https://star-history.dera.page/#Snailclimb/JavaGuide&type=date&legend=top-left)
 
 ## 公众号
 
 如果大家想要实时关注我更新的文章以及分享的干货的话，可以关注我的公众号。
 
-<img src="https://oss.javaguide.cn/github/javaguide/gongzhonghao-javaguide.png" alt="JavaGuide 公众号"  style="zoom: 43%; display: block; margin: 0 auto;" />
+<img src="../../_assets/3fff577faeec7f6fda8d770e.webp" alt="JavaGuide 公众号"  style="zoom: 43%; display: block; margin: 0 auto;" />
 
 <!-- #endregion home -->

@@ -13,7 +13,7 @@ Broker第一次上线的时候，只有配置文件中配置的`ClusterName`和`
 
 ### 上线流程
 
-![register process](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/persistent_unique_broker_id/register_process.png)
+![register process](../../../../../_assets/256e488107993c7c4c6fca4b.webp)
 
 #### 1. GetNextBrokerId Request
 
@@ -63,7 +63,7 @@ Controller侧在更新完`BrokerAddress`之后可携带着当前该Broker所在�
 
 ### 注册状态轮转
 
-![register state transfer](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/persistent_unique_broker_id/register_state_transfer.png)
+![register state transfer](../../../../../_assets/95fb46b2a5f9f2ca2d3fe926.webp)
 
 ### 故障容错
 
@@ -73,11 +73,11 @@ Controller侧在更新完`BrokerAddress`之后可携带着当前该Broker所在�
 
 若是正常重启，那么则已经在双方协商出唯一的`BrokerId`，并且本地也在`broker.meta`中有该`BrokerId`的数据，那么就该注册流程不需要进行，直接继续后面的流程即可。即从`RegisterBrokerToController`处继续上线即可。
 
-![restart normally](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/persistent_unique_broker_id/normal_restart.png)
+![restart normally](../../../../../_assets/222fa16eda2f0e5258ab1d70.webp)
 
 #### CreateTempMetaFile失败
 
-![fail at creating temp metadata file](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/persistent_unique_broker_id/fail_create_temp_metadata_file.png)
+![fail at creating temp metadata file](../../../../../_assets/a220b241f3803c22a0a6d6b5.webp)
 
 如果是上图中的流程失败的话，那么Broker重启后，Controller侧的状态机本身也没有分配任何`BrokerId`。Broker自身也没有任何数据被保存。因此直接重新按照上述流程从头开始走即可。
 
@@ -85,14 +85,14 @@ Controller侧在更新完`BrokerAddress`之后可携带着当前该Broker所在�
 
 若是Controller侧已经认为本次`ApplyBrokerId`请求不对(请求去分配一个已被分配的`BrokerId`并且该 `RegisterCode`不相等)，并且此时返回当前的`NextBrokerId`给Broker，那么此时Broker直接删除`.broker.meta.temp`文件，接下来回到第2步，重新开始该流程以及后续流程。
 
-![fail at applying broker id](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/persistent_unique_broker_id/fail_apply_broker_id.png)
+![fail at applying broker id](../../../../../_assets/d40ae87dbc860f01e8ed7bae.webp)
 
 #### ApplyBrokerId成功，CreateMetaFileFromTemp未成功
 
 上述情况可以出现在`ApplyResult`丢失、CAS删除并创建`broker.meta`失败，这俩流程中。
 那么重启后，Controller侧是已经认为我们`ApplyBrokerId`流程是成功的了，而且也已经在状态机中修改了BrokerId的分配数据，那么我们这时候重新直接开始步骤3，也就是发送`ApplyBrokerId`请求的这一步。
 
-![fail at create metadata file](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/persistent_unique_broker_id/fail_create_metadata_file_and_delete_temp.png)
+![fail at create metadata file](../../../../../_assets/006d093734a0ae9eae69b5e6.png)
 
 因为我们有`.broker.meta.temp`文件，可以从中拿到我们之前成功在Controller侧应用的`BrokerId`和`RegisterCode`，那么直接发送给Controller，如果Controller中存在该`BrokerId`并且`RegisterCode`和请求中的`RegisterCode`相等，那么视为成功。
 

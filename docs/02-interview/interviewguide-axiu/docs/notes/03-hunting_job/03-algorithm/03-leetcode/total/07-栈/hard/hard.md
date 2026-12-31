@@ -12,13 +12,13 @@
 
  
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/03-algorithm/03-leetcode/total/07-%E6%A0%88/hard/hard.assets/histogram.png)
+![](../../../../../../../../../../_assets/5fef65f805523554cc6fbeea.png)
 
 以上是柱状图的示例，其中每个柱子的宽度为 1，给定的高度为 `[2,1,5,6,2,3]`。
 
  
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/03-algorithm/03-leetcode/total/07-%E6%A0%88/hard/hard.assets/histogram_area.png)
+![](../../../../../../../../../../_assets/8a72dc2d25fff2f961256580.png)
 
 图中阴影部分为所能勾勒出的最大矩形面积，其面积为 `10` 个单位。
 

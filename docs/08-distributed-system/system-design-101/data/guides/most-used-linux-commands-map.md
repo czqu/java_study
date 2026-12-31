@@ -11,7 +11,7 @@ tags:
   - "commands"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0283-most-used-linux.png)
+![](../../../../_assets/6bc7eb126b09364a79f999ac.webp)
 
 This map provides a concise overview of the most commonly used Linux commands, categorized by their primary function.
 

@@ -305,9 +305,9 @@ compuesto: `businessNews.jsp`
 Los resultados son los siguientes:
 
 1) El usuario ha puesto su nombre como `Tammy` en los parámetros de la petición y ninguna
-   preferencia: ![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/composite-view/etc/images/noparam.png)
+   preferencia: ![alt text](../../../../../_assets/0db60a453c373e8e038113be.webp)
 2) El usuario ha puesto su nombre como `Johnny` en los parámetros de la petición y tiene preferencia por noticias del
-   mundo, negocios y ciencia: ![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/composite-view/etc/images/threeparams.png)
+   mundo, negocios y ciencia: ![alt text](../../../../../_assets/ba6594952d6d1385d265cde0.webp)
 
 Las distintas subvistas como `worldNews.jsp`, `businessNews.jsp`, etc. se incluyen condicionalmente en función de los
 parámetros de la solicitud.
@@ -329,7 +329,7 @@ de destino, siga las instrucciones de esa página para continuar.
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/composite-view/etc/composite_view.png)
+![alt text](../../../../../_assets/d59d4d30e4d9407194793720.png)
 
 El diagrama de clases aquí muestra el Javabean que es el gestor de vistas. Las vistas son JSP's dentro del directorio
 web.

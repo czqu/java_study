@@ -8,7 +8,7 @@
 - 实例数据（Instance Data）
 - 对齐填充（Padding）
 
-![object-memory-layout.png](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/object-memory-layout.png)
+![object-memory-layout.png](../../../_assets/29b49c6265b649c2e35beeca.webp)
 
 ### 对象头
 
@@ -37,7 +37,7 @@ HotSpot VM 的自动内存管理系统要求对象的大小必须是 8 字节的
 
 ## 对象的创建过程
 
-![new-instruction](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/new-instruction.png)
+![new-instruction](../../../_assets/9cdff0d0d5d715c4581383be.webp)
 
 ### 类加载检查
 
@@ -69,12 +69,12 @@ HotSpot VM 的自动内存管理系统要求对象的大小必须是 8 字节的
 
 引用类型的变量存放的是该对象的句柄地址（reference）。访问对象时，首先需要通过引用类型的变量找到该对象的句柄，然后根据句柄中对象的地址找到对象。
 
-![handle-access](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/handle-access.jpg)
+![handle-access](../../../_assets/311611568215776f45e1b86c.webp)
 
 ### 直接指针访问方式
 
 引用类型的变量直接存放对象的地址，从而不需要句柄池，通过引用能够直接访问对象。但对象所在的内存空间需要额外的策略存储对象所属的类信息的地址。
 
-![direct-pointer](https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/jvm@main/images/direct-pointer.jpg)
+![direct-pointer](../../../_assets/e6ccd9b0ebf99c80ac0bfc0b.webp)
 
 需要说明的是，HotSpot 通常采用第二种方式，即通过对象中的类元数据指针访问对象所属的类。相较句柄方式，这可以省去一次间接寻址，但具体性能差异取决于实现和运行环境，不能概括为固定“快一倍”。

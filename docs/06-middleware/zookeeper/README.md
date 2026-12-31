@@ -43,7 +43,7 @@ is voted on and approved by the Apache ZooKeeper PMC:
 We always welcome new contributors to the project! See [How to Contribute](https://cwiki.apache.org/confluence/display/ZOOKEEPER/HowToContribute) for details on how to submit patches as pull requests and other aspects of our contribution workflow.
 
 
-[ciBadge]: https://github.com/apache/zookeeper/workflows/CI/badge.svg
+[ciBadge]: ../../_assets/ad5834178f7599af9fdda116.svg
 [ciLink]: https://github.com/apache/zookeeper/actions
 [liBadge]: https://img.shields.io/github/license/apache/zookeeper?color=282661
 [liLink]: https://github.com/apache/zookeeper/blob/master/LICENSE.txt

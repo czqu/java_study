@@ -1372,7 +1372,7 @@ can add support for new types.
 As a user, you can create named or unnamed accumulators. As seen in the image below, a named accumulator (in this instance `counter`) will display in the web UI for the stage that modifies that accumulator. Spark displays the value for each accumulator modified by a task in the "Tasks" table.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/spark-webui-accumulators.png" title="Accumulators in the Spark UI" alt="Accumulators in the Spark UI" />
+  <img src="../../_assets/1ebca40e0ece085ae1e20834.webp" title="Accumulators in the Spark UI" alt="Accumulators in the Spark UI" />
 </p>
 
 Tracking accumulators in the UI can be useful for understanding the progress of

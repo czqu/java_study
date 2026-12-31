@@ -575,7 +575,7 @@ list.sort(Comparator.comparing(Person::getAge));
 
 ## 小结
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2019/03/74813c81ded6430f8fc1e31f0d29749f.png)
+![](../../../../../../_assets/d3dd79342c044a9c5943599d.webp)
 
 ## 参考资料
 

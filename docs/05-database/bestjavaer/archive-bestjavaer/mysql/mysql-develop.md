@@ -26,7 +26,7 @@
 
 MySQL 的架构可以按照三层模式来理解
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132644352-762193374.png)
+![](../../../../_assets/087af5388384347833d47fd2.webp)
 
 存储引擎也是 MySQL 的组建，它是一种软件，它所能做的和支持的功能主要有
 
@@ -57,7 +57,7 @@ MySQL 默认支持多种存储引擎，来适用不同数据库应用，用户�
 show variables like 'table_type';
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132653321-1448731651.png)
+![](../../../../_assets/3909c0ae807a9088f55c786d.webp)
 
 奇怪，为什么没有了呢？网上求证一下，在 5.5.3 取消了这个参数
 
@@ -67,7 +67,7 @@ show variables like 'table_type';
 show engines \g
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132701846-916881020.png)
+![](../../../../_assets/d22fbfa669aded8cc82d30f8.webp)
 
 在创建新表的时候，可以通过增加 `ENGINE` 关键字设置新建表的存储引擎。
 
@@ -75,21 +75,21 @@ show engines \g
 create table cxuan002(id int(10),name varchar(20)) engine = MyISAM;
 ```
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132710498-2129087271.png)
+![](../../../../_assets/a2bb15160abdf39b014f35e1.webp)
 
 上图我们指定了 `MyISAM` 的存储引擎。
 
 如果你不知道表的存储引擎怎么办？你可以通过 `show create table` 来查看
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132718513-1446260200.png)
+![](../../../../_assets/a4e6fd4aba54f9a5defbf098.webp)
 
 如果不指定存储引擎的话，从MySQL 5.1 版本之后，MySQL 的默认内置存储引擎已经是 InnoDB了。建一张表看一下
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132728457-1031120122.png)
+![](../../../../_assets/f7fd74432a9df22f862c7615.webp)
 
 如上图所示，我们没有指定默认的存储引擎，下面查看一下表
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132739877-1042995853.png)
+![](../../../../_assets/8da074690a8137c3797b9f6c.webp)
 
 可以看到，默认的存储引擎是 `InnoDB`。
 
@@ -101,11 +101,11 @@ alter table cxuan003 engine = myisam;
 
 来更换，更换完成后回显示 **0 rows affected** ，但其实已经操作成功
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132751752-701092827.png)
+![](../../../../_assets/f23ab49d1e3a4e80fe325f7c.webp)
 
 我们使用 `show create table` 查看一下表的 sql 就知道
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132758050-1708717669.png)
+![](../../../../_assets/5d53984139be3b5d9219994c.webp)
 
 ### 存储引擎特性
 
@@ -224,23 +224,23 @@ TEXT 和 BLOB 在删除数据后会存在一些性能上的问题，为了提高
 
 首先创建一张表，表中记录 blob 字段和 hash 值
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132811453-1444792840.png)
+![](../../../../_assets/41da0e0f3e130af3aad03e37.webp)
 
 向 cxuan005 中插入数据，其中 hash 值作为 info 的散列值。
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132817165-601198698.png)
+![](../../../../_assets/e42d5985c603b252b92394da.webp)
 
 然后再插入两条数据
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132823617-1807595218.png)
+![](../../../../_assets/80d717ef533cf5456f3a401e.webp)
 
 插入一条 info 为 cxuan005 的数据
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132833167-1066282615.png)
+![](../../../../_assets/fd32d7a15b5947de3ec57f0a.webp)
 
 如果想要查询 info 为 cxuan005 的数据，可以通过查询 hash 列来进行查询
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132842239-285583278.png)
+![](../../../../_assets/59b637fffc8a97f27d1e5444.webp)
 
 这是合成索引的例子，如果要对 BLOB 进行模糊查询的话，就要使用前缀索引。
 
@@ -255,29 +255,29 @@ TEXT 和 BLOB 在删除数据后会存在一些性能上的问题，为了提高
 
 首先创建一个表 cxuan006 ，只为了测试浮点数问题，所以这里我们选择的数据类型是 float
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132849801-480771977.png)
+![](../../../../_assets/128d1047ae888ce6047344dd.webp)
 
 然后分别插入两条数据
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132856319-580952636.png)
+![](../../../../_assets/68476d7307aa8a78955f883f.webp)
 
 然后执行查询，可以看到查询出来的两条数据执行的舍入不同
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132906606-150784557.png)
+![](../../../../_assets/6b0273f7c0c3fe3cc1cf7779.webp)
 
 为了清晰的看清楚浮点数与定点数的精度问题，再来看一个例子
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132919095-147664610.png)
+![](../../../../_assets/f9f0f8dd6597aa8c697a3472.webp)
 
 先修改 cxuan006 的两个字段为相同的长度和小数位数
 
 然后插入两条数据
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132925328-173481375.png)
+![](../../../../_assets/43bcd448f9efac8d823f005b.webp)
 
 执行查询操作，可以发现，浮点数相较于定点数来说，会产生误差
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132931982-1014481538.png)
+![](../../../../_assets/44eb5d6eeff45d3589a138dd.webp)
 
 ### 日期类型选择
 
@@ -311,7 +311,7 @@ TEXT 和 BLOB 在删除数据后会存在一些性能上的问题，为了提高
 
 MySQL 支持多种字符集，可以使用 `show character set;` 来查看所有可用的字符集
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706132955205-1513568840.png)
+![](../../../../_assets/9fb7d877c90aeba84029eda3.webp)
 
 或者使用
 
@@ -323,11 +323,11 @@ select character_set_name, default_collate_name, description, maxlen from inform
 
 使用 `information_schema.character_set` 来查看字符集和校对规则。
 
-![](https://img2020.cnblogs.com/blog/1515111/202007/1515111-20200706133003359-1814346116.png)
+![](../../../../_assets/98d458c7c6f127d2ff2639eb.webp)
 
-![image-20210716163352584](https://tva1.sinaimg.cn/large/008i3skNly1gsivkbczxoj31l20t8al5.jpg)
+![image-20210716163352584](../../../../_assets/7b8c66e3a29bc29bca0f3cd5.webp)
 
-![image-20210716163433337](https://tva1.sinaimg.cn/large/008i3skNly1gsivl4khz9j31d60h8mze.jpg)
+![image-20210716163433337](../../../../_assets/2371f14dbf9dbadfc6ffd37b.webp)
 
 
 

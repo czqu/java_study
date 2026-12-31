@@ -41,11 +41,11 @@ selenium.dev says
 
 Mind map
 
-![Page Object mind map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/page-object/etc/page-object-mind-map.png)
+![Page Object mind map](../../../_assets/171c51afdc2c7a000f99e8f3.webp)
 
 Flowchart
 
-![Page Object flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/page-object/etc/page-object-flowchart.png)
+![Page Object flowchart](../../../_assets/a674702b458e909fe727d613.webp)
 
 ## Programmatic Example of Page Object Pattern in Java
 

@@ -21,7 +21,7 @@ lab3 的内容是要在 lab2 的基础上实现一个高可用的 KV 存储服�
 
 相关 RPC 实现如下图：
 
-![](https://user-images.githubusercontent.com/32640567/119603839-900e0180-be20-11eb-9f74-8b39705bc35e.png)
+![](../../../_assets/200a7ea772ef518b0474d844.webp)
 
 ## 实现
 

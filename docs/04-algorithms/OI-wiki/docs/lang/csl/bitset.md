@@ -185,18 +185,18 @@ $$
     
         -   $N=5 \times 10^7 + 1$ 时的 [测试结果](https://quick-bench.com/q/iQL9FhsZ6PVV81HKABsidRw8hB8)：
     
-            ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/csl/images/bitset-5e7sp.png)
+            ![](../../../../../_assets/30f0776ee3eaf6188591a0cd.webp)
         -   $N=10^8 + 1$ 时的 [测试结果](https://quick-bench.com/q/pwEamEFUW-6nXeXEALRsYPd8FWI)：
     
-            ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/csl/images/bitset-1e8sp.png)
+            ![](../../../../../_assets/45fdccfba06266971b10ad78.webp)
     -   当埃氏筛 **不存储** 筛出来的素数时：
     
         -   $N=5 \times 10^7 + 1$ 时的 [测试结果](https://quick-bench.com/q/rg2mCUxT02a44w9fWvHtZoNTJyU)：
     
-            ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/csl/images/bitset-5e7.png)
+            ![](../../../../../_assets/d39131e21e9131a3138628f4.webp)
         -   $N=10^8 + 1$ 时的 [测试结果](https://quick-bench.com/q/lusNWxWsR0VXoRBof7uBtqfvJuY)：
     
-            ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/csl/images/bitset-1e8.png)
+            ![](../../../../../_assets/162476ca60ecdd01374306fa.webp)
     
     从测试结果中可知：
     

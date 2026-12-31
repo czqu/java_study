@@ -84,19 +84,19 @@ admin_key=$(yq '.deployment.admin.admin_key[0].key' conf/config.yaml | sed 's/"/
 
 在 **安全凭证** 标签页中，选择 **创建访问密钥**:
 
-![create access keys](https://static.api7.ai/uploads/2024/04/23/1K9FiWb4_create-access-key.png)
+![create access keys](../../../../../../_assets/82389b4724a87d2f2034d430.webp)
 
 选择 **在 AWS 外部运行的应用程序** 作为使用场景：
 
-![select use case](https://static.api7.ai/uploads/2024/04/23/Fa4jdK5H_iam-user-use-case.png)
+![select use case](../../../../../../_assets/b41ce8eafedc63ffd984d4c7.webp)
 
 继续创建凭证，并记录访问密钥和秘密访问密钥：
 
-![save access keys](https://static.api7.ai/uploads/2024/04/23/zGCyqp20_save-access-key.png)
+![save access keys](../../../../../../_assets/d7dda2c9c7aee90e21d02b57.webp)
 
 要创建 Lambda 函数 URL，请前往 Lambda 函数的 **配置** 标签页，在 **函数 URL** 下创建函数 URL:
 
-![create function URL](https://static.api7.ai/uploads/2024/04/23/3fF90ws2_function-url.png)
+![create function URL](../../../../../../_assets/ea6267f831e6b8f91fbdf766.webp)
 
 最后，在 APISIX 中使用函数 URL 和 IAM 访问密钥创建路由：
 
@@ -279,13 +279,13 @@ curl -i "http://127.0.0.1:9080/aws-lambda"
 
 要将 API Gateway 配置为 Lambda 触发器，请前往 Lambda 函数并选择 **添加触发器**:
 
-![add trigger for lambda function](https://static.api7.ai/uploads/2024/04/25/UjI9bLDQ_add-trigger.png)
+![add trigger for lambda function](../../../../../../_assets/a23e93cd5f5b7bce29d6b3d7.webp)
 
 选择 **API Gateway** 作为触发器，**REST API** 作为 API 类型，完成触发器添加：
 
 <div style={{textAlign: 'center'}}>
 <img
-  src="https://static.api7.ai/uploads/2024/04/25/4Bp9r3UP_rest-api-key.png"
+  src="../../../../../../_assets/7452e8416d2e135a82105cf7.webp"
   alt="select REST to be the API type and secure the API with API key"
   width="70%"
 />
@@ -300,7 +300,7 @@ Amazon API Gateway 支持 HTTP API 和 REST API。只有 REST API 支持 API 密
 
 你将被重定向回 Lambda 界面。要查找 API 密钥和网关 API 端点，请前往 Lambda 函数的 **配置** 标签页，在 **触发器** 下查看 API Gateway 详情：
 
-![API gateway endpoint and API key](https://static.api7.ai/uploads/2024/04/25/6bjpeNIb_api-gateway-info.png)
+![API gateway endpoint and API key](../../../../../../_assets/5ef89b1177dd22161cac8d18.webp)
 
 最后，在 APISIX 中使用网关端点和 API 密钥创建路由：
 
@@ -471,17 +471,17 @@ curl -i "http://127.0.0.1:9080/aws-lambda"
 
 要创建子路径，请前往 Lambda 函数的 **配置** 标签页，在 **触发器** 下点击进入 API Gateway:
 
-![click into the API gateway](https://static.api7.ai/uploads/2024/04/26/5Twffgyr_click-into-adjusted.png)
+![click into the API gateway](../../../../../../_assets/ca16da7fd01fc0311a415b85.webp)
 
 选择 **创建资源** 以创建子路径：
 
-![create resource](https://static.api7.ai/uploads/2024/04/26/hXlnuVwk_create-resource.png)
+![create resource](../../../../../../_assets/11c93dab9529dde13f482d0a.webp)
 
 填写子路径信息并完成创建：
 
 <div style={{textAlign: 'center'}}>
 <img
-  src="https://static.api7.ai/uploads/2024/04/26/7t1yiWjl_create-resource-2.png"
+  src="../../../../../../_assets/43d17ff4cce5f4451bc04285.webp"
   alt="complete resource creation"
   width="70%"
 />
@@ -489,13 +489,13 @@ curl -i "http://127.0.0.1:9080/aws-lambda"
 
 回到网关主控制台后，你将看到新创建的路径。选择 **创建方法** 为路径配置 HTTP 方法和关联的操作：
 
-![click on create method](https://static.api7.ai/uploads/2024/04/26/3rZZJy3e_create-method.png)
+![click on create method](../../../../../../_assets/036d99f78e66054f6e55b516.webp)
 
 在下拉菜单中选择允许的 HTTP 方法。本示例继续使用相同的 Lambda 函数作为请求该路径时的触发操作：
 
 <div style={{textAlign: 'center'}}>
 <img
-  src="https://static.api7.ai/uploads/2024/04/26/vni7yS2q_create%20method%202.png"
+  src="../../../../../../_assets/8dd038e9720391759dc33261.webp"
   alt="create method and lambda function"
   width="70%"
 />
@@ -503,7 +503,7 @@ curl -i "http://127.0.0.1:9080/aws-lambda"
 
 完成方法创建。回到网关主控制台后，点击 **部署 API** 以部署路径和方法变更：
 
-![deploy changes to API gateway](https://static.api7.ai/uploads/2024/04/26/2vrqnVPB_deploy-api.png)
+![deploy changes to API gateway](../../../../../../_assets/0844cb8a5bbf8c6b4467a7eb.webp)
 
 最后，在 APISIX 中使用网关端点和 API 密钥创建路由：
 

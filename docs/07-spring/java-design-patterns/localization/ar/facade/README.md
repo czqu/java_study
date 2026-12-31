@@ -192,7 +192,7 @@ facade.endDay();
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/facade/etc/facade.urm.png "مخطط فئة نمط الواجهة")
+![alt text](../../../../../_assets/9b515eab24ad17c5e51378b9.webp "مخطط فئة نمط الواجهة")
 
 ## قابلية التطبيق
 

@@ -30,7 +30,7 @@ description: 本文介绍了 Apache APISIX Service 对象的概念及其使用�
 
 Service（也称之为服务）是某类 API 的抽象（也可以理解为一组 Route 的抽象）。它通常与上游服务抽象是一一对应的，但与路由之间，通常是 1:N 即一对多的关系。参看下图。
 
-![服务示例](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/service-example.png)
+![服务示例](../../../../../../_assets/c83f79ad3778aad6cfe52210.webp)
 
 不同路由规则同时绑定到一个服务上，这些路由将具有相同的上游和插件配置，减少冗余配置。当路由和服务都开启同一个插件时，路由中的插件优先级高于服务中的插件。关于插件优先级的更多信息，请参考 [Plugin](./plugin.md)。
 

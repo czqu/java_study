@@ -10,7 +10,7 @@ description: "架构图。内容进一步围绕Sentinel基本原理以及核心�
 
 ## 架构图
 
-![sentinel-slot-chain-architecture.png](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/sentinel/%E6%9E%B6%E6%9E%84%E5%9B%BE.png)
+![sentinel-slot-chain-architecture.png](../../../../../_assets/71e29f752b27f3d4d2e1b583.webp)
 
 ## ProcessorSlotChain
 
@@ -124,7 +124,7 @@ CtEntry 为普通的 Entry，在调用 SphU.entry(xxx) 的时候创建。特性�
 
 **Node关系图**
 
-![Node关系图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/sentinel/Node%E5%85%B3%E7%B3%BB%E5%9B%BE.png)
+![Node关系图](../../../../../_assets/dec5c6dd6acb76b305361281.webp)
 
 ## slot
 
@@ -146,7 +146,7 @@ ClusterNode。
 
 Sentinel槽链中各Slot的执行顺序是固定好的。但并不是绝对不能改变的。Sentinel将ProcessorSlot 作
 为 SPI 接口进行扩展，使得 SlotChain 具备了扩展能力。用户可以自定义Slot并编排Slot 间的顺序。
-![spi机制](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/sentinel/spi%E6%9C%BA%E5%88%B6.png)
+![spi机制](../../../../../_assets/c2cf3b80d08e8d307eaadf42.webp)
 
 ### 官网描述
 开发者可以在用同一个 sentinel-core 的基础上自行扩展接口实现，从而可以方便地根据业务需求给 Sentinel 添加自定义的逻辑。目前 Sentinel 提供如下的扩展点：
@@ -157,4 +157,4 @@ Sentinel槽链中各Slot的执行顺序是固定好的。但并不是绝对不�
 - Transport 扩展：提供 CommandHandler、CommandCenter 等接口，用于对心跳发送、监控 API Server 进行扩展。
 - 集群流控扩展：可以方便地定制 token client/server 自定义实现，可参考[对应文档](https://github.com/alibaba/Sentinel/wiki/%E9%9B%86%E7%BE%A4%E6%B5%81%E6%8E%A7#%E6%89%A9%E5%B1%95%E6%8E%A5%E5%8F%A3%E8%AE%BE%E8%AE%A1)
 - 日志扩展：用于自定义 record log Logger，可用于对接 slf4j 等标准日志实现。
-  ![官网描述](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/sentinel/%E5%AE%98%E7%BD%91%E6%8F%8F%E8%BF%B0.png)
+  ![官网描述](../../../../../_assets/312a3e02aef48615d2143760.webp)

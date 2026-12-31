@@ -6,7 +6,7 @@
 
 在本章节中也会对 IntelliJ IDEA 的相关版本控制进行了介绍，会开始涉及到一些 IntelliJ IDEA 人性化设置，也希望你能从这一讲开始认识到 IntelliJ IDEA 的优雅。
 
-![IntelliJ IDEA 下的版本控制介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-a-version-control-system-introduce-1.jpg)
+![IntelliJ IDEA 下的版本控制介绍](../../_assets/8f072ab05b3d8cd26f5b5b1e.webp)
 
 > * 很多人认为 IntelliJ IDEA 自带了 SVN 或是 Git 等版本控制工具，认为只要安装了 IntelliJ IDEA 就可以完全使用版本控制应有的功能。这完全是一种错误的解读，IntelliJ IDEA 是自带对这些版本控制工具的支持插件，但是该装什么版本控制客户端还是要照样装的。
 > * 如上图标注 1 所示，IntelliJ IDEA 对版本控制的支持是以插件化的方式来实现的。旗舰版默认支持目前主流的版本控制软件：CVS、Subversion（SVN）、Git、ClearCase、Mercurial、Perforce、TFS。又因为目前太多人使用 Github 进行协同或是项目版本管理，所以 IntelliJ IDEA 同时自带了 Github 插件，方便 Checkout 和管理你的 Github 项目。
@@ -20,11 +20,11 @@ SVN 主要使用的版本有 1.6、1.7、1.8，最新的是 1.9。推荐大家�
 > * Subversion 官网下载：<https://subversion.apache.org/download/#recommended-release>
 > * TortoiseSVN 官网下载：<http://tortoisesvn.net/downloads.zh.html>
 
-![SVN 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-b-version-control-system-svn-introduce-1.jpg)
+![SVN 的使用](../../_assets/ef01d19b14249db8cf612b05.webp)
 
 > * 如上图箭头所示，在安装 TortoiseSVN 的时候，默认 `command line client tools`，是不安装的，这里建议勾选上。
 
-![SVN 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-b-version-control-system-svn-introduce-2.jpg)
+![SVN 的使用](../../_assets/4f576ce94f1d7c69b2a08409.webp)
 
 > * 如上图标注 1 所示，勾选 `Use command line client`
 > * 如上图标注 2 所示，建议 svn 的路径自己根据安装后的路径进行选择，不然有时候 IntelliJ IDEA 无法识别到会报：`Cannot run program "svn"` 这类错误。
@@ -41,39 +41,39 @@ Git 主要的版本有 1.X、2.X，最新的是 2.X，使用版本随意，但�
 > * Git 官网下载：<http://git-scm.com/>
 > * TortoiseGit 官网下载：<http://download.tortoisegit.org/tgit/>
 
-![Git 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-c-version-control-system-git-introduce-1.jpg)
+![Git 的使用](../../_assets/a1a8827fb010e2394207a0da.webp)
 
 如上图标注 1 所示，确定好该路径下是否有对应的可执行文件。
 
 ## Github 的配置和使用
 
-![Github 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-d-version-control-system-github-introduce-1.jpg)
+![Github 的使用](../../_assets/635bde06bf24efc73a11e5f3.webp)
 
 > * 如上图标注 1 所示，填写你的 Github 登录账号和密码，点击 `Test` 可以进行测试是否可以正确连上。
 
-![Github 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-d-version-control-system-github-introduce-2.jpg)
+![Github 的使用](../../_assets/b1926d398e0fb9d4ebd2166d.webp)
 
 > * 如上图标注 1 所示，支持直接从你当前登录的 Github 账号上 Checkout 项目。
 
-![Github 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-d-version-control-system-github-introduce-3.jpg)
+![Github 的使用](../../_assets/f5a8ff1fa7c76a751cff054b.webp)
 
 > * 如上图标注 1 所示，支持把当前本地项目分享到你的 Github 账号上。
 
-![Github 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-d-version-control-system-github-introduce-4.jpg)
+![Github 的使用](../../_assets/dbccd4bba3afa322d842a7d0.webp)
 
 > * 如上图标注 1 所示，支持创建 `Gist`。Github 的 Gist 官网地址：<https://gist.github.com/>
 
 ## 版本控制主要操作按钮
 
-![版本控制主要操作按钮](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-e-version-control-system-operation-introduce-1.jpg)
+![版本控制主要操作按钮](../../_assets/b8116cb1f8dd29d49bc7b0db.webp)
 
 > * 如上图标注 1 所示，对目录进行右键弹出的菜单选项。
 
-![版本控制主要操作按钮](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-e-version-control-system-operation-introduce-2.jpg)
+![版本控制主要操作按钮](../../_assets/2a87fe85ac4d740c520e5042.webp)
 
 > * 如上图标注 1 所示，对文件进行右键弹出的菜单选项。
 
-![版本控制主要操作按钮](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-e-version-control-system-operation-introduce-3.jpg)
+![版本控制主要操作按钮](../../_assets/c828abdd82808c1d093fd646.webp)
 
 > * 如上图标注红圈所示，为工具栏上版本控制操作按钮，基本上大家也都是使用这里进行操作。
 >
@@ -83,27 +83,27 @@ Git 主要的版本有 1.X、2.X，最新的是 2.X，使用版本随意，但�
 >> * 第四个按钮：`Show history` 显示当前文件的历史记录。
 >> * 第五个按钮：`Revert` 还原当前被修改的文件到未被修改的版本状态下。如果当前编辑的文件没有修改，则是灰色不可点击。
 
-![版本控制主要操作按钮](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-e-version-control-system-operation-introduce-4.jpg)
+![版本控制主要操作按钮](../../_assets/5d89c8cc80a51eb756882476.webp)
 
 > * 如上图标注 1 所示，菜单栏上的版本控制操作区。
 
 ## 版本控制相关的常用设置说明
 
-![版本控制相关的常用设置说明](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-f-version-control-system-settings-introduce-1.jpg)
+![版本控制相关的常用设置说明](../../_assets/23c739eb1feba287ea37eb4a.webp)
 
 > * 如上图标注 1 所示，当前项目使用的版本控制是 `Git`。如果你不愿意这个项目继续使用版本控制可以点击旁边的减号按钮，如果你要切换版本控制，可以点击 `Git`，会出现 IntelliJ IDEA 支持的各种版本控制选择列表，但是我们一般情况下一个项目不会有多个版本控制的。
 > * 如上图标注 2 所示，`Show directories with changed descendants` 表示子目录有文件被修改了，则该文件的所有上层目录都显示版本控制被修改的颜色。默认是不勾选的，我一般建议勾选此功能。
 
-![版本控制相关的常用设置说明](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-f-version-control-system-settings-introduce-2.jpg)
+![版本控制相关的常用设置说明](../../_assets/89ffc352fc453a149e952654.webp)
 
 > * 如上图标注 1 所示，`When files are created` 表示当有新文件放进项目中的时候 IntelliJ IDEA 做如何处理，默认是 `Show options before adding to version control` 表示弹出提示选项，让开发者决定这些新文件是加入到版本控制中还是不加入。如果不想弹出提示，则选择下面两个选项进行默认操作。
 > * 如上图标注 2 所示，`When files are deleted` 表示当有新文件在项目中被删除的时候 IntelliJ IDEA 做如何处理，默认是 `Show options before removing from version control` 表示弹出提示选项，让开发者决定这些被删除的是否从版本控制中删除。如果不想弹出提示，则选择下面两个选项进行默认操作。
 
-![版本控制相关的常用设置说明](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-f-version-control-system-settings-introduce-3.jpg)
+![版本控制相关的常用设置说明](../../_assets/57c835406f45d24c2169da55.webp)
 
 > * 如上图标注 1 所示，对于不想加入到版本控制的文件，可以添加要此忽略的列表中。但是如果已经加入到版本控制的文件使用此功能，则表示该文件 或 目录无法再使用版本控制相关的操作，比如提交、更新等。我个人使用过程中发现在 SVN 上此功能不太好用，Git 上是可以用的。
 
-![版本控制相关的常用设置说明](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-f-version-control-system-settings-introduce-4.jpg)
+![版本控制相关的常用设置说明](../../_assets/c2ddf657d6e2dc95e4f926da.webp)
 
 > * 上图所示的弹出层就是本文上面说的 `Commit Changes` 点击后弹出的变动文件汇总弹出层。
 > * 如上图标注 1 所示，可以在文件上右键进行操作。
@@ -124,7 +124,7 @@ Git 主要的版本有 1.X、2.X，最新的是 2.X，使用版本随意，但�
 > * 如上图标注 5 所示，`Change list` 改变列表，这是一个下拉选项，说明我们可以切换不同的 `Change list`，提交不同的 `Change list` 文件。
 > * 如上图标注箭头所示，我们可以查看我们提交历史中使用的 `Commit Message`，有些时候，我们做得是同一个任务，但是需要提交多次，为了更好管理项目，建议是提交的 `Message` 是保持一致的。
 
-![版本控制相关的常用设置说明](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-f-version-control-system-settings-introduce-5.jpg)
+![版本控制相关的常用设置说明](../../_assets/4f221e5dfc768ee948cc03b6.webp)
 
 > * 如上图标注箭头所示，如果你使用的 Git，点击此位置可以切换分支和创建分支，以及合并、删除分支等操作。
 
@@ -132,11 +132,11 @@ Git 主要的版本有 1.X、2.X，最新的是 2.X，使用版本随意，但�
 
 SVN 的这个窗口有的 IntelliJ IDEA 上叫 `Changes`，有的叫 `Version Control`，具体是什么原因引起这样的差异，我暂时还不清楚。但是不管叫法如何里面的结构是一样的，所以对使用者来讲没多大影响，但是你需要知道他们其实是一样的功能即可。
 
-![SVN 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-g-svn-feature-1.jpg)
+![SVN 的使用](../../_assets/9c68945f1e98626b46492358.webp)
 
 上图 `Local Changes` 这个 Tab 表示当前项目的 SVN 中各个文件的总的情况预览。这里的 `Default` 是 IntelliJ IDEA 的默认 change list 名称，`no commit` 是我自己创建的一个change list，我个人有一个习惯是把一些暂时不需要提交的先放这个 list 里面。change list 很常用而且重要，本文前面也有强调过了，所以一定好认真对待。`unversioned Files` 表示项目中未加到版本控制系统中的文件，你可以点击 `Click to browse`，会弹出一个弹出框列表显示这些未被加入的文件。
 
-![SVN 的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-g-svn-feature-2.jpg)
+![SVN 的使用](../../_assets/9602e9dccb7eb37608e9504c.webp)
 
 上图 `Repository` 这个 Tab 表示项目的 SVN 信息汇总，内容非常的详细，也是我平时用最多的地方。如果你点击这个 Tab 没看到数据，是因为你需要点击上图红圈这个刷新按钮。初次使用下默认的过滤条件不是我上图这样的，我习惯根据 User 进行过滤筛选，所以上图箭头中的 Filter 我是选择 User。选择之后，如上图标注 1 所示，显示了这个项目中参与提交的各个用户名，选择一个用户之后，上图标注 2 所以会显示出该用户提交了哪些记录。选择标注 2 区域中的某个提交记录后，标注 3 显示对应的具体提交细节，我们可以对这些文件进行右键操作，具体操作内容跟本文上面提到的那些提交时的操作按钮差不多，这里不多讲。
 
@@ -150,7 +150,7 @@ SVN 的这个窗口有的 IntelliJ IDEA 上叫 `Changes`，有的叫 `Version Co
 - 输错密码后，弹出验证的登录框没有再出现：
 	- 解决办法如下图：选择 `Do not save, forget passwords after restart` 等你确定你的密码没错后再选择保存密码方案。
 	
-![Git 常见问题](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-g-git-problem-1.jpg)
+![Git 常见问题](../../_assets/3fc7368526b2dff560394732.webp)
 
 
 ## Git Flow 的介绍
@@ -203,7 +203,7 @@ SVN 的这个窗口有的 IntelliJ IDEA 上叫 `Changes`，有的叫 `Version Co
 
 - 如果你已经理解了上面的理论，再看下面这些截图你能理解对应的是什么意思。
 
-![Git Flow Integration 插件的使用](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvi-h-git-flow-feature-1.png)
+![Git Flow Integration 插件的使用](../../_assets/8cf8773ab4521cc90ba17bc2.webp)
 
 
 

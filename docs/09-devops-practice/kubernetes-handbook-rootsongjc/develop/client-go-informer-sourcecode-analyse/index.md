@@ -11,7 +11,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 本文将深入分析 client-go 中 informer 机制的源码实现，帮助读者理解 Kubernetes 控制器模式的核心原理。
 
-![client-go Informer 工作流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/client-go-informer-sourcecode-analyse/client-go-informer-flow.svg)
+![client-go Informer 工作流程](../../../../_assets/6046694d0aca94bab9c596ec.svg)
 
 ## 前言
 

@@ -34,7 +34,7 @@ Gradle runs these phases in order:
 | Schedules and executes the selected tasks
 |===
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-lifecycle-example.png[]
+image::../../../../../_assets/30cbf5df2090cff059e16dda.webp[]
 
 [[initialization]]
 === Phase 1. Initialization
@@ -254,7 +254,7 @@ Across all projects in the build, tasks form a http://en.wikipedia.org/wiki/Dire
 
 This diagram shows two example task graphs, one abstract and the other concrete, with dependencies between tasks represented as arrows:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/task-dag-examples.png[]
+image::../../../../../_assets/1d50d46988d62f894c61a78b.png[]
 
 [[hooks_into_build_lifecycle]]
 == Hooks into the Gradle Build Lifecycle

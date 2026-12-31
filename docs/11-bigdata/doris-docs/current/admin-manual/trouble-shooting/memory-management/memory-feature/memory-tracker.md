@@ -30,7 +30,7 @@ Memory Tracker 依赖 Doris Allocator 跟踪内存的每次申请和释放，有
 
 二者之间的父子关系只用于快照的打印，使用 Lable 名称关联，相当于一层软链接，不依赖父子关系同时消费，生命周期互不影响，减少理解和使用的成本。所有 Memory Tracker 存放在一组 Map 中，并提供打印所有 Memory Tracker Type 的快照、打印 Query/Load/Compaction  等 Task 的快照、获取当前使用内存最多的一组 Query/Load、获取当前过量使用内存最多的一组 Query/Load 等方法。
 
-![Memory Tracker Implement](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/memory-tracker-implement.png)
+![Memory Tracker Implement](../../../../../../../_assets/6187e6d0c0b0f887d864388a.webp)
 
 ## Memory Tracker 统计缺失
 

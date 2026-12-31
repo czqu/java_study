@@ -49,7 +49,7 @@ MySQL 的锁定语句主要有两个 `Lock` 和 `unLock`，Lock Tables 可用于
 lock table cxuan005 read;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOj1bR.png)
+![](../../../../_assets/6cd8ee90c9a437673f7dd3d9.webp)
 
 我们锁定了 cxuan005 的 read 锁，然后这时我们再进行一次查询，看看是否能够执行这条语句
 
@@ -57,7 +57,7 @@ lock table cxuan005 read;
 select * from cxuan005 where id = 111;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOj8V1.png)
+![](../../../../_assets/dac0351e3852227e4c7fa4ba.webp)
 
 可以看到，在进行 read 锁定了，我们仍旧能够执行查询语句。
 
@@ -67,7 +67,7 @@ select * from cxuan005 where id = 111;
 select * from cxuan005;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjGUx.png)
+![](../../../../_assets/dd4e7851208f24218b4bec4b.webp)
 
 这是第二个窗口执行查询的结果，可以看到，在一个线程执行 read 锁定后，其他线程仍然可以进行表的查询操作。
 
@@ -77,7 +77,7 @@ select * from cxuan005;
 update cxuan005 set info='cxuan' where id = 111;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjlr9.png)
+![](../../../../_assets/da8b5e3601d6cc48da0dda38.webp)
 
 发生了什么？怎么没有提示结果呢？其实这个情况下表示 cxuan005 已经被加上了 read 锁，由于当前线程不是持有锁的线程，所以当前线程无法执行更新。
 
@@ -89,11 +89,11 @@ update cxuan005 set info='cxuan' where id = 111;
 unlock tables;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjQKJ.png)
+![](../../../../_assets/866f401866ef40d817ae72c7.webp)
 
 在解锁完成前，进行更新的线程会一直等待，直到解锁完成后，才会进行更新。我们可以看一下更新线程的结果。
 
-![](https://s3.ax1x.com/2021/01/26/sOjJ56.png)
+![](../../../../_assets/96919d4668b3093a9e27f084.webp)
 
 可以看到，线程已经更新完毕，我们看一下更新的结果
 
@@ -101,7 +101,7 @@ unlock tables;
 select * from cxuan005 where id = 111;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjtPK.png)
+![](../../../../_assets/25d2e9045cfeaeccad27f965.webp)
 
 如上图所示，id = 111 的值已经被更新成了 cxuan。
 
@@ -119,7 +119,7 @@ select * from cxuan005 where id = 111;
 show variables like 'autocommit';
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjN8O.png)
+![](../../../../_assets/348ecba91b2e253cbf8abdec.webp)
 
 在自动提交的模式下，每个 SQL 语句都会当作一个事务执行提交操作，例如我们上面使用的更新语句
 
@@ -135,11 +135,11 @@ update cxuan005 set info='cxuan' where id = 111;
 set autocommit = 0;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjU2D.png)
+![](../../../../_assets/82512eca0197ad34fcb72b1d.webp)
 
 然后我们再看一下自动提交是否关闭了，再次执行一下 show variables like 'autocommit' 语句
 
-![](https://s3.ax1x.com/2021/01/26/sOjaxe.png)
+![](../../../../_assets/ed9a2630ccaafd1ffc8cb4a8.webp)
 
 可以看到，自动提交已经关闭了，再次执行
 
@@ -171,7 +171,7 @@ commit;
 
 下面我们就通过示例来演示一下 MySQL 的事务，同样的，我们需要启动两个窗口来演示，为了便于区分，我们使用 mysql01 和 mysql02 来命名。
 
-![](https://s3.ax1x.com/2021/01/26/sOjwKH.png)
+![](../../../../_assets/a18d487b041199db0822dc3c.webp)
 
 我们用 `start transaction` 命令启动一个事务，然后再 cxuan005 表中插入一条数据，此时 mysql02 不做任何操作。涉及的 SQL 语句如下。
 
@@ -179,7 +179,7 @@ commit;
 start transaction;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOj0rd.png)
+![](../../../../_assets/81960f685a7bb8476be765af.webp)
 
 然后执行 
 
@@ -189,7 +189,7 @@ select * from cxuan005;
 
 查询一下 cxuan005 中的数据
 
-![](https://s3.ax1x.com/2021/01/26/sOjrVI.png)
+![](../../../../_assets/d165e4ccac21af94697fc75e.webp)
 
 嗯。。。很多长度太长了，现在我们把所有的 info 数据都更新为 cxuan 。
 
@@ -197,11 +197,11 @@ select * from cxuan005;
 update cxuan005 set info='cxuan';
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjBqA.png)
+![](../../../../_assets/63d8a1f61eea9ae9e8e812a0.webp)
 
 更新完毕后，我们先不提交事务，分别在 mysql01 和 mysql02 中进行查询，发现只有 mysql01 窗口中的查询已经生效，而 mysql02 中还是更新前的数据
 
-![](https://s3.ax1x.com/2021/01/26/sOjsat.png)
+![](../../../../_assets/cc24bbf3d907555edc2654a0.webp)
 
 现在我们在 mysql01 中 commit 当前事务，然后在 mysql02 中查询，发现数据已经被修改了。
 
@@ -226,7 +226,7 @@ commit;
 select * from cxuan005;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjgG8.png)
+![](../../../../_assets/4c39809ba0a5362198393219.webp)
 
 执行后，可以发现，我们仅仅使用了一个 start transaction 命令就执行了两次事务操作。
 
@@ -266,7 +266,7 @@ select * from cxuan005 where id = 666;
 
 查询之后的记录如下
 
-![](https://s3.ax1x.com/2021/01/26/sOjyIP.png)
+![](../../../../_assets/f81d1455fbb5b7f1dc82978b.webp)
 
 然后我们定义一个 SAVEPOINT，如下所示
 
@@ -286,7 +286,7 @@ insert into cxuan005(id,info) values(777,'cxuan777');
 select * from cxuan005 where id = 777;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjcPf.png)
+![](../../../../_assets/5033a46ad0057d478f62ef12.webp)
 
 那么我们可以回滚到刚刚定义的 SAVEPOINT
 
@@ -296,7 +296,7 @@ rollback to savepoint test;
 
 再次查询 cxuan005 这个表，可以看到，只有 id=666 的这条记录插入进来了，说明 id=777 这条记录已经被回滚了。
 
-![](https://s3.ax1x.com/2021/01/26/sOjRxg.png)
+![](../../../../_assets/cbaebc608baa1ed1cb8eb743.webp)
 
 此时我们看到的都是 mysql01 中事务还没有提交前的状态，所以这时候 mysql02 中执行查询操作是看不到 666 这条记录的。
 
@@ -334,7 +334,7 @@ select @@sql_mode;
 
 来查看默认的 SQL Mode，如下是我的数据库所支持的 SQL Mode
 
-![](https://s3.ax1x.com/2021/01/26/sOj2RS.png)
+![](../../../../_assets/6947c0b915df70caf0d2c76f.webp)
 
 涉及到很多 SQL Mode，下面是这些 SQL Mode 的解释
 
@@ -348,7 +348,7 @@ select id,info from cxuan005;
 
 这样是可以运行的
 
-![](https://s3.ax1x.com/2021/01/26/sOjhrj.png)
+![](../../../../_assets/4d7011f24e85aa041bf3451f.webp)
 
 然后我们使用 GROUP BY 字句进行分组，这里只对 info 进行分组，我们看一下会出现什么情况
 
@@ -356,7 +356,7 @@ select id,info from cxuan005;
 select id,info from cxuan005 group by info;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjfMQ.png)
+![](../../../../_assets/a0aa6b08b4de005b26c918cc.webp)
 
 我们可以从错误原因中看到，这条 SQL 语句是不符合 ONLY_FULL_GROUP_BY 的这条 SQL Mode 的。因为我们只对 info 进行分组了，没有对 id 进行分组，我们把 SQL 语句改成如下形式
 
@@ -364,7 +364,7 @@ select id,info from cxuan005 group by info;
 select id,info from cxuan005 group by id,info;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOj4qs.png)
+![](../../../../_assets/c7516a292c990272b6a75e00.webp)
 
 这样 SQL 就能正确执行了。
 
@@ -380,7 +380,7 @@ SET sql_mode=(SELECT REPLACE(@@sql_mode,'ONLY_FULL_GROUP_BY',''));
 select id,info from cxuan005 group by info;
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjIZn.png)
+![](../../../../_assets/40679b18a19894a48b675ff7.webp)
 
 但是这种做法只是暂时的修改，我们可以修改配置文件 my.ini 中的 sql_mode= STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION
 
@@ -398,7 +398,7 @@ set session sql_mode='STRICT_TRANS_TABLES,NO_ZERO_IN_DATE';
 
 然后我们换表了，使用 cxuan003 这张表，表结构如下
 
-![](https://s3.ax1x.com/2021/01/26/sOjTI0.png)
+![](../../../../_assets/d3dd6dc25fa871acb666205f.webp)
 
 我们主要测试日期的使用，在 cxuan003 中插入一条日期为 `0000-00-00` 的数据
 
@@ -412,13 +412,13 @@ insert into cxuan003 values(111,'study','0000-00-00');
 insert into cxuan003 values(111,'study','2021-00-00');
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjoaq.png)
+![](../../../../_assets/483689e0d1f45c65762baadc.webp)
 
 ```mysql
 insert into cxuan003 values(111,'study','2021-01-00');
 ```
 
-![](https://s3.ax1x.com/2021/01/26/sOjHiV.png)
+![](../../../../_assets/527c3d83b58add47182811b3.webp)
 
 这些组合有很多，我这里就不再细致演示了，读者可以自行测试。
 
@@ -463,7 +463,7 @@ sql-mode = "xx_mode"
 
 `正则表达式(Regular Expression)` 是指一个用来描述或者匹配字符串的句法规则。正则表达式通常用来检索和替换某个文本中的文本内容。很多语言都支持正则表达式，MySQL 同样也不例外，MySQL 利用 `REGEXP` 命令提供给用户扩展的正则表达式功能。下面是 MySQL 中正则表达式的一些规则。
 
-![](https://s3.ax1x.com/2021/01/26/sOjLzF.png)
+![](../../../../_assets/fab1e398feaa585bf69863d7.webp)
 
 下面来演示一下正则表达式的用法
 
@@ -473,7 +473,7 @@ sql-mode = "xx_mode"
   select 'aaaabbbccc' regexp '^a';
   ```
 
-  ![](https://s3.ax1x.com/2021/01/26/sOjbGT.png)
+  ![](../../../../_assets/2302da7ac2b53e785aabf7d9.webp)
 
 * 同样的，`$` 会在末尾处进行匹配，如下所示
 
@@ -481,7 +481,7 @@ sql-mode = "xx_mode"
   select 'aaaabbbccc' regexp 'c$';
   ```
 
-  ![](https://s3.ax1x.com/2021/01/26/sOjqRU.png)
+  ![](../../../../_assets/243819977b5af674b1dd3f12.webp)
 
 * `.` 匹配单个任意字符
 
@@ -489,7 +489,7 @@ sql-mode = "xx_mode"
   select 'berska' regexp '.s', 'zara' regexp '.a';
   ```
 
-  <img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20210123210447592" style="zoom:67%;" />
+  <img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20210123210447592" style="zoom:67%;" />
 
 * `[...]` 表示匹配括号内的任意字符，示例如下
 
@@ -497,7 +497,7 @@ sql-mode = "xx_mode"
   select 'whosyourdaddy' regexp '[abc]';
   ```
 
-  ![image-20210123210746829](https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg)
+  ![image-20210123210746829](../../../../_assets/893dc4f1e696fa350d480647.svg)
 
 * `[^...]` 匹配括号内不包含的任意字符，和 `[...]` 是相反的，如果有任何匹配不上，返回 0 ，全部匹配上返回 1。
 
@@ -505,7 +505,7 @@ sql-mode = "xx_mode"
   select 'x' regexp '[^xyz]';
   ```
 
-  ![image-20210123222923573](https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg)
+  ![image-20210123222923573](../../../../_assets/893dc4f1e696fa350d480647.svg)
 
 * `n*` 表示匹配零个或者多个 n 字符串，如下
 
@@ -513,7 +513,7 @@ sql-mode = "xx_mode"
   select 'aabbcc' regexp 'd*';
   ```
 
-  ![image-20210123223316050](https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg)
+  ![image-20210123223316050](../../../../_assets/893dc4f1e696fa350d480647.svg)
 
   没有 d 出现也可以返回 1 ，因为 * 表示 0 或者多个。
 
@@ -523,7 +523,7 @@ sql-mode = "xx_mode"
   select 'aabbcc' regexp 'd+';
   ```
 
-  ![image-20210123224310069](https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg)
+  ![image-20210123224310069](../../../../_assets/893dc4f1e696fa350d480647.svg)
 
 * `n?` 的用法和 n+ 类似，只不过 n? 可以匹配空串
 
@@ -549,7 +549,7 @@ CREATE TABLE `clerk_Info` (
 
 然后插入一些数据，插入完成后的数据如下。
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20210124084948449" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20210124084948449" style="zoom:67%;" />
 
 然后我们可以使用 RAND() 函数进行随机检索数据行
 
@@ -559,7 +559,7 @@ select * from clerk_info order by rand();
 
 检索完成后的数据如下
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20210124085333652" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20210124085333652" style="zoom:67%;" />
 
 多次查询后发现每次检索的数据顺序都是随机的。
 
@@ -575,7 +575,7 @@ select * from clerk_info order by rand();
 select name,sum(salary) from clerk_info group by name with rollup;
 ```
 
-![image-20210124125743028](https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg)
+![image-20210124125743028](../../../../_assets/893dc4f1e696fa350d480647.svg)
 
 可以看到上面的表按照 name 进行分组，然后再对 money 进行统计。
 
@@ -589,7 +589,7 @@ select name,sum(salary) from clerk_info group by name with rollup;
 
 在 MySQL 中，数据库名和表名是由 `lower_case_tables_name` 系统变量决定的。可以在启动 `mysqld` 时设置这个系统变量。下面是 `lower_case_tables_name` 的值。
 
-![image-20210124131941141](https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg)
+![image-20210124131941141](../../../../_assets/893dc4f1e696fa350d480647.svg)
 
 如果只在一个平台上使用 MySQL 的话，通常不需要修改 `lower_case_tables_name` 变量。如果想要在不同系统系统之间迁移表就会涉及到大小写问题，因为 UNIX 中 clerk_info 和 CLERK_INFO 被认为是两个不同的表，而 Windows 中则认为是一个。在 UNIX 中使用 lower_case_tables_name=0， 而在 Windows 中使用lower_case_tables_name=2，这样可以保留数据库名和表名的大小写，但是不能保证所有的 SQL 查询中使用的表名和数据库名的大小写相同。如果 SQL 语句中没有正确引用数据库名和表名的大小写，那么虽然在 Windows 中能正确执行，但是如果将查询转移到 UNIX 中，大小写不正确，将会导致查询失败。
 
@@ -627,51 +627,51 @@ select name,sum(salary) from clerk_info group by name with rollup;
 
 * LOWER(str) 和 UPPER(str) 函数：用于转换大小写
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618164012868" style="zoom: 67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618164012868" style="zoom: 67%;" />
 
 * CONCAT(s1,s2 ... sn) ：把传入的参数拼接成一个字符串
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618164319587" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618164319587" style="zoom:67%;" />
 
 上面把 `c xu an` 拼接成为了一个字符串，另外需要注意一点，任何和 NULL 进行字符串拼接的结果都是 NULL。
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618164428383" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618164428383" style="zoom:67%;" />
 
 * LEFT(str,x) 和 RIGHT(str,x) 函数：分别返回字符串最左边的 x 个字符和最右边的 x 个字符。如果第二个参数是 NULL，那么将不会返回任何字符串
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618172529748" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618172529748" style="zoom:67%;" />
 
 * INSERT(str,x,y,instr) ： 将字符串 str 从指定 x 的位置开始， 取 y 个长度的字串替换为 instr。
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618184422862" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618184422862" style="zoom:67%;" />
 
 * LTRIM(str) 和 RTRIM(str) 分别表示去掉字符串 str 左侧和右侧的空格
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618184615703" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618184615703" style="zoom:67%;" />
 
 * REPEAT(str,x) 函数：返回 str 重复 x 次的结果
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618184850749" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618184850749" style="zoom:67%;" />
 
 * TRIM(str) 函数：用于去掉目标字符串的空格
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618190739027" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618190739027" style="zoom:67%;" />
 
 * SUBSTRING(str,x,y) 函数：返回从字符串 str 中第 x 位置起 y 个字符长度的字符串
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618190933606" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618190933606" style="zoom:67%;" />
 
 * LPAD(str,n,pad) 和 RPAD(str,n,pad) 函数：用字符串 pad 对 str 左边和右边进行填充，直到长度为 n 个字符长度
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618191304880" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618191304880" style="zoom:67%;" />
 
 * STRCMP(s1,s2) 用于比较字符串 s1 和 s2 的 ASCII 值大小。如果 s1 < s2，则返回 -1；如果 s1 = s2 ，返回 0 ；如果 s1 > s2 ，返回 1。
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618191457478" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618191457478" style="zoom:67%;" />
 
 * REPLACE(str,a,b) : 用字符串 b 替换字符串 str 种所有出现的字符串 a
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618185040904" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618185040904" style="zoom:67%;" />
 
 ### 数值函数
 
@@ -691,31 +691,31 @@ MySQL 支持数值函数，这些函数能够处理很多数值运算。下面�
 
 * ABS(x) 函数：返回 x 的绝对值
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618194657865" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618194657865" style="zoom:67%;" />
 
 * CEIL(x) 函数： 返回大于 x 的整数
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618194939934" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618194939934" style="zoom:67%;" />
 
 * MOD(x,y)，对 x 和 y 进行取模操作
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618195052733" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618195052733" style="zoom:67%;" />
 
 * ROUND(x,y) 返回 x 四舍五入后保留 y 位小数的值；如果是整数，那么 y 位就是 0 ；如果不指定 y ，那么 y 默认也是 0 。
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618230452093" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618230452093" style="zoom:67%;" />
 
 * FLOOR(x) : 返回小于 x 的最大整数，用法与 CEIL 相反
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618230600793" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618230600793" style="zoom:67%;" />
 
 * TRUNCATE(x,y): 返回数字 x 截断为 y 位小数的结果， TRUNCATE 知识截断，并不是四舍五入。
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618230848465" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618230848465" style="zoom:67%;" />
 
 * RAND() ：返回 0 到 1 的随机值
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200618231058270" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200618231058270" style="zoom:67%;" />
 
 ### 日期和时间函数
 
@@ -741,35 +741,35 @@ MySQL 支持数值函数，这些函数能够处理很多数值运算。下面�
 
 * NOW(): 返回当前的日期和时间
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619142036108" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619142036108" style="zoom:67%;" />
 
 * WEEK(DATE) 和 YEAR(DATE) ：前者返回的是一年中的第几周，后者返回的是给定日期的哪一年
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619142356885" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619142356885" style="zoom:67%;" />
 
 * HOUR(time) 和 MINUTE(time) : 返回给定时间的小时，后者返回给定时间的分钟
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619142526187" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619142526187" style="zoom:67%;" />
 
 * MONTHNAME(date) 函数：返回 date 的英文月份
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619142957654" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619142957654" style="zoom:67%;" />
 
 * CURDATE() 函数：返回当前日期，只包含年月日
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619143225773" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619143225773" style="zoom:67%;" />
 
 * CURTIME() 函数：返回当前时间，只包含时分秒
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619143304467" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619143304467" style="zoom:67%;" />
 
 * UNIX_TIMESTAMP(date) : 返回 UNIX 的时间戳
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619143408681" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619143408681" style="zoom:67%;" />
 
 * FROM_UNIXTIME(date) : 返回 UNIXTIME 时间戳的日期值，和 UNIX_TIMESTAMP 相反
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619143532109" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619143532109" style="zoom:67%;" />
 
 * DATE_FORMAT(date,fmt) 函数：按照字符串 fmt 对 date 进行格式化，格式化后按照指定日期格式显示
 
@@ -777,7 +777,7 @@ MySQL 支持数值函数，这些函数能够处理很多数值运算。下面�
 
 我们演示一下将当前日期显示为**年月日**的这种形式，使用的日期格式是 **%M %D %Y**。
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619145256956" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619145256956" style="zoom:67%;" />
 
 * DATE_ADD(date, interval, expr type) 函数：返回与所给日期 date 相差 interval 时间段的日期
 
@@ -801,7 +801,7 @@ interval 表示间隔类型的关键字，expr 是表达式，这个表达式对
 
 * DATE_DIFF(date1, date2) 用来计算两个日期之间相差的天数
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619150346397" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619150346397" style="zoom:67%;" />
 
 查看离 2021 - 01 - 01 还有多少天
 
@@ -834,31 +834,31 @@ interval 表示间隔类型的关键字，expr 是表达式，这个表达式对
 
 * VERSION: 返回当前数据库版本
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619170425342" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619170425342" style="zoom:67%;" />
 
 * DATABASE: 返回当前的数据库名
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619170514694" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619170514694" style="zoom:67%;" />
 
 * USER : 返回当前登录用户名
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619170650887" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619170650887" style="zoom:67%;" />
 
 * PASSWORD(str) : 返回字符串的加密版本，例如
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619170838908" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619170838908" style="zoom:67%;" />
 
 * MD5(str) 函数：返回字符串 str 的 MD5 值
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619171240119" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619171240119" style="zoom:67%;" />
 
 * INET_ATON(IP): 返回 IP 的网络字节序列
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619171425647" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619171425647" style="zoom:67%;" />
 
 * INET_NTOA(num)函数：返回网络字节序列代表的 IP 地址，与 INET_ATON 相对
 
-<img src="https://raw.githubusercontent.com/crisxuan/bestJavaer/8c9caa12616c2220edf3dd6d0d61262eb447acd3/assets/archive-image-unavailable.svg" alt="image-20200619171523449" style="zoom:67%;" />
+<img src="../../../../_assets/893dc4f1e696fa350d480647.svg" alt="image-20200619171523449" style="zoom:67%;" />
 
 ## 总结
 
@@ -866,9 +866,9 @@ interval 表示间隔类型的关键字，expr 是表达式，这个表达式对
 
 
 
-![image-20210716163352584](https://tva1.sinaimg.cn/large/008i3skNly1gsivkbczxoj31l20t8al5.jpg)
+![image-20210716163352584](../../../../_assets/7b8c66e3a29bc29bca0f3cd5.webp)
 
-![image-20210716163433337](https://tva1.sinaimg.cn/large/008i3skNly1gsivl4khz9j31d60h8mze.jpg)
+![image-20210716163433337](../../../../_assets/2371f14dbf9dbadfc6ffd37b.webp)
 
 
 

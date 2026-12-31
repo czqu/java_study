@@ -119,7 +119,7 @@ public class HalflingThief {
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/template-method/etc/template_method_urm.png "Template Method")
+![alt text](../../../../../_assets/f36cb31ca6cb17a3bc9b507f.webp "Template Method")
 
 ## 적용 가능성
 

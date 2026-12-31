@@ -26,7 +26,7 @@ keywords: ["Claude Code上下文", "Context Window", "Context Rot", "Lost in the
 - 窗口里的文字会被模型整体处理，不等同于 JVM 中可以按地址精确读取的对象；
 - 窗口容量增加能容纳更多材料，却不能保证长文本中每个细节都被同等关注。
 
-![Claude Code上下文组成图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/context-composition.png)
+![Claude Code上下文组成图](../../../../../_assets/ce876cf5b3673dc5ac20b937.webp)
 
 ## 一次模型请求里有哪些开销
 
@@ -121,7 +121,7 @@ Context Rot 可以理解为上下文质量随着会话推进而下降。常见�
 
 这些信号没有统一百分比阈值。网上常见的“40% 后一定变笨”更像某些任务与模型下的经验线，无法替代当前会话观测。模型、工具结果大小和信息组织方式都会改变退化时机。
 
-![上下文质量随噪声增长的示意图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/context-quality-noise.png)
+![上下文质量随噪声增长的示意图](../../../../../_assets/9e83a413fde323e135ddd5d8.webp)
 
 ## Prompt Cache能不能解决窗口压力
 
@@ -141,7 +141,7 @@ Claude Code 的 `/context` 命令用来查看当前窗口被什么占用。实�
 2. 运行增量里哪类内容增长最快，是文件、日志还是长对话；
 3. 当前阶段结束后，哪些材料已经可以丢弃或写到文件外化。
 
-![ClaudeCode的Context命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84Context%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的Context命令](../../../../../_assets/c6a7157b28f1f00cd7a0cd9f.webp)
 
 ## 怎样减少低价值上下文
 

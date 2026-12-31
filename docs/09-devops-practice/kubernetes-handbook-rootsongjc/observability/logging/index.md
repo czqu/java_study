@@ -16,7 +16,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 下图展示了 Kubernetes 环境中的主要日志类型及其流转路径。
 
-![Kubernetes 日志类型与流转：应用、系统、事件日志汇入集中式存储，经分析用于监控告警与故障排查](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/logging/log-types-and-flow.svg)
+![Kubernetes 日志类型与流转：应用、系统、事件日志汇入集中式存储，经分析用于监控告警与故障排查](../../../../_assets/63c8fc02b63c2643f7ad7abb.svg)
 
 日志类型包括：
 
@@ -42,7 +42,7 @@ Kubernetes 日志收集常见两大技术栈：EFK 和 PLG。下文分别介绍�
 
 EFK（Elasticsearch、Fluentd、Kibana）是经典日志收集与分析方案。
 
-![EFK 日志收集架构：Fluentd 收集、Aggregator 聚合、Elasticsearch 存储、Kibana 可视化](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/logging/efk-stack.svg)
+![EFK 日志收集架构：Fluentd 收集、Aggregator 聚合、Elasticsearch 存储、Kibana 可视化](../../../../_assets/8b63ca44e252969a715866f8.svg)
 
 组件说明：
 
@@ -54,7 +54,7 @@ EFK（Elasticsearch、Fluentd、Kibana）是经典日志收集与分析方案。
 
 PLG（Promtail、Loki、Grafana）适合资源受限场景，部署简单。
 
-![PLG 日志收集架构：Promtail 收集、Loki 存储、Grafana 可视化](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/logging/plg-stack.svg)
+![PLG 日志收集架构：Promtail 收集、Loki 存储、Grafana 可视化](../../../../_assets/8625a2d41cea45ffb4ef05a2.svg)
 
 组件说明：
 
@@ -70,7 +70,7 @@ Fluent Bit 是 Fluentd 的轻量级版本，专为容器环境优化，适合边
 
 下图展示了 Fluent Bit 的插件化架构。
 
-![Fluent Bit 插件架构：输入插件、处理管道、核心引擎与输出插件](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/logging/fluent-bit-plugin-architecture.svg)
+![Fluent Bit 插件架构：输入插件、处理管道、核心引擎与输出插件](../../../../_assets/b188886052885989e7ca8303.svg)
 
 核心特性：
 

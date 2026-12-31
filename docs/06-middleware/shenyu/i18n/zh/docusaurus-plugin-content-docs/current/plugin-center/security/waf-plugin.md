@@ -14,7 +14,7 @@ description: waf插件
 
 * 在 `shenyu-admin` 基础配置 --> 插件管理 --> `waf` ，设置为开启。如果用户不想使用此功能，请在 `admin` 后台停用此插件。
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/waf/waf_open_zh.jpg" width="80%" height="80%" />
+  <img src="../../../../../../../../_assets/f573a386f37ef01a57a69c50.webp" width="80%" height="80%" />
 
 * 插件编辑里面新增配置模式。
 
@@ -44,7 +44,7 @@ description: waf插件
 
 `Waf`插件规则配置页面：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/waf/waf_rule_zh.jpg" width="80%" height="80%"/>
+<img src="../../../../../../../../_assets/4d839cd3d67ea52ce093e5c8.webp" width="80%" height="80%"/>
 
 被 `Waf` 拒绝访问的请求，响应头状态码为：`403`。
 

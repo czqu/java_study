@@ -12,7 +12,7 @@ tags:
   - Software Testing
 ---
 
-![](https://assets.bytebytego.com/diagrams/0017-9-types-of-api-testing.png)
+![](../../../../_assets/74dfc8577c733bb1ae1d84d0.webp)
 
 *   **Smoke Testing**
     This is done after API development is complete. Simply validate if the APIs are working and nothing breaks.

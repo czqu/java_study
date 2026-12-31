@@ -2,7 +2,7 @@
 
 ## 实时代码模板的介绍
 
-![实时代码模板的介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvii-a-live-templates-introduce-1.gif)
+![实时代码模板的介绍](../../_assets/96fa98b39ec7208869e289da.webp)
 
 > * 上图 Gif 演示为最好的介绍 `Live Templates`。
 > * 实时代码模板需要字符串前缀，如 Gif 演示中，在输入 `sys` 后生成一段输出语句，其中 `sys` 前缀是我自己设置的。
@@ -12,7 +12,7 @@
 > * 综上效果：实时代码模板只是为了让我们更加高效的写一些固定模式的代码，以提高编码效率，同时也可以增加个性化。比如 Gif 演示中，我在开发中如果需要写输出的话，我个人习惯输出语句中前缀是自己的标记：横线和域名，以区分其他人输出，方便做全文搜索。
 > * 官网介绍 `Live Templates`：<https://www.jetbrains.com/idea/help/live-templates.html>
 
-![实时代码模板的介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvii-a-live-templates-introduce-2.jpg)
+![实时代码模板的介绍](../../_assets/e9c657f504a163cba19a6c36.webp)
 
 > * 如上图标注所示，实时代码模板本质是用 XML 文件来保存的，所以传播自己的实时代码模板只要传播对应的文件即可。
 > * IntelliJ IDEA 的实时代码模板保存在 `/templates` 目录下，其他系统目录位置如下：（因为目录名在各个系统上是一致的，建议用硬盘搜索工具搜索即可）
@@ -39,7 +39,7 @@
 
 ## 实时代码模板的设置
 
-![实时代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvii-b-live-templates-settings-1.jpg)
+![实时代码模板的设置](../../_assets/e1e4c856632b03a10260e409.webp)
 
 > * 如上图标注 1 所示，除了 IntelliJ IDEA 预设的模板之外，我们还可以创建新组和新实时代码模板，其中组是用来包含实时代码模板的。
 > * 如上图标注 2 所示，`output` 是组名，告诉开发者，这组里面实时代码模板都是用来做输出的。`serr` 表示实时代码模板输出 `System.err` 的简称，所以这个不是一个完整的单词，不需要读懂，只需要记忆。
@@ -50,7 +50,7 @@
 >> * `Reformat according to style` 对生成的代码进行格式化。
 >> * `Shorten FQ names` 表示缩写类的全称限定名。这个一般需要勾选，帮助你把模板里的全称限定名对应的类 import，然后使用的地方改成缩写。
 
-![实时代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvii-b-live-templates-settings-2.jpg)
+![实时代码模板的设置](../../_assets/ea51966ff2d9e244ad5042ca.webp)
 
 > * 如上图标注 1 所示，我们可以对实时代码模板进行组的转移。
 
@@ -61,7 +61,7 @@
 > * `$VAR1$`、`$CLASS_NAME$`、`$METHOD_NAME$` 都为自己定义的变量名。设置变量名只要用两个 `$` 包住即可。
 > * 每个变量在代码输出的时候都是一次光标位置，光标跳动顺序从左到右，每次跳动按 `Enter`。
 
-![变量参数和函数的介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvii-c-live-templates-variables-settings-1.jpg)
+![变量参数和函数的介绍](../../_assets/699db3edaa166896e30d64d5.webp)
 
 > * 如上图标注红圈所示，可以对编辑代码内容的变量。
 > * 如上图标注 1 所示，演示中变量名 `$CLASS_NAME$`、`$METHOD_NAME$` 会自动输出当前类名和方法名是因为使用对应的函数 `className()` 和 `methodName()`。
@@ -73,7 +73,7 @@
 
 ## 环绕功能介绍
 
-![环绕功能介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xvii-d-live-templates-surround-settings-1.gif)
+![环绕功能介绍](../../_assets/98065d51a5c3a304f66b02df.gif)
 
 > * 上图 Gif 演示为最好的介绍 `surround templates`。
 > * 如上图 Gif 演示，环绕模板的前提是：选中要被环绕的内容。

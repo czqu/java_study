@@ -11,7 +11,7 @@ tags:
   - "Design Patterns"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0372-top-10-k8s-design-patterns.png)
+![](../../../../_assets/ff0fd16f200a584a387f0141.webp)
 
 ## Foundational Patterns
 

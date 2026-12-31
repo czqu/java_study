@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Service Stub sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/service-stub/etc/service-stub-sequence-diagram.png)
+![Service Stub sequence diagram](../../../_assets/06a0a8c14ec151015f0b0c06.webp)
 
 ## Programmatic Example of Service Stub Pattern in Java
 

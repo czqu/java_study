@@ -22,7 +22,7 @@ Gradle's dependency management engine is _variant aware_.
 In the <<dependency_resolution.adoc#dependency-resolution-basics,previous section>>, Gradle built a graph of resolved dependencies.
 During graph resolution, Gradle selected the proper *variants* of each dependency based on the requirements of the build.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-resolution-variant-selection-model.png[]
+image::../../../../../../_assets/fdd0c3d316d51a686ce2551e.webp[]
 
 *Variants* represent different ways a *component* can be used, such as for Java compilation, native linking, or documentation.
 Each *variant* may have its own *artifacts* and *dependencies*.
@@ -41,12 +41,12 @@ A *component*:
 ** which contain zero or more *dependencies*
 ** which is described by *metadata*
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/component-model-gradle.png[]
+image::../../../../../../_assets/62ea4f44c247d5f06f84d6f1.webp[]
 
 In the example above, `org.jetbrains.kotlinx:kotlinx-serialization-json:1.5.1` is the *component*.
 It has a *module* `org.jetbrains.kotlinx:kotlinx-serialization-json` and a *version* `1.5.1`:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/component-model-gradle-example.png[]
+image::../../../../../../_assets/16bab178b910626d0ed33280.webp[]
 
 [[sec:abm-configuration-attributes]]
 == Variants and Attributes
@@ -134,7 +134,7 @@ For instance, during compilation, a *component* may provide different headers fo
 
 Gradle performs _variant-aware selection_ by *matching the attributes specified by the _consumer_ with those defined by the _producer_* using an *attribute* matching algorithm.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-resolution-variant-selection.png[]
+image::../../../../../../_assets/1908f1ad5d0550d4973e64fa.webp[]
 
 IMPORTANT: The *variant* name is primarily used for debugging and error messages. It does not play a role in variant matching; only the variant's *attributes* are used in the matching process.
 
@@ -143,7 +143,7 @@ IMPORTANT: The *variant* name is primarily used for debugging and error messages
 
 Gradle's dependency resolution engine follows this *attribute matching* algorithm to determine the best candidate (or fail if no match is found):
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dep-man-adv-5.png[]
+image::../../../../../../_assets/7642f781d512e4f5264e5a1b.webp[]
 
 [[sec:step_1_find_compatible_candidates]]
 === Step 1: Find Compatible Candidates

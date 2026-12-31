@@ -12,11 +12,11 @@
 
 例如，栈中自顶向下的元素为 $\{0,11,45,81\}$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/monotonic-stack-before.svg)
+![](../../../../_assets/8226c36d0d6357280c6d3708.svg)
 
 插入元素 $14$ 时为了保证单调性需要依次弹出元素 $0,11$，操作后栈变为 $\{14,45,81\}$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/monotonic-stack-after.svg)
+![](../../../../_assets/26ab619a9c73d78331b5ba05.svg)
 
 用伪代码描述如下：
 

@@ -2,7 +2,7 @@
 
 Kuryr 是 OpenStack Neutron 的子项目，其主要目标是透过该项目来集成 OpenStack 与 Kubernetes 的网络。该项目在 Kubernetes 中实作了原生 Neutron-based 的网络，因此使用 Kuryr-Kubernetes 可以让 OpenStack VM 与 Kubernetes Pods 能够选择在同一个子网络上运作，并且能够使用 Neutron L3 与 Security Group 来对网络进行路由，以及阻挡特定来源 Port，并且也提供基于 Neutron LBaaS 的 Service 集成。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/2XfP3vb.png)
+![](../../../../_assets/34e251c25112abf68b9e1f13.webp)
 
 Kuryr-Kubernetes 有以两个主要部分组成：
 
@@ -389,9 +389,9 @@ $ sudo systemctl daemon-reload && systemctl restart kubelet.service
 
 ## 测试结果
 
-创建一个 Pod 与 OpenStack VM 来进行通信： ![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/UYXdKud.png)
+创建一个 Pod 与 OpenStack VM 来进行通信： ![](../../../../_assets/9d7915e5f1dd7dac74a8c003.webp)
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/dwoEytW.png)
+![](../../../../_assets/d6f09f0ba2a7b1640d23f9fd.webp)
 
 ## 参考文档
 

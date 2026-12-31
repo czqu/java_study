@@ -17,18 +17,18 @@
 - 修改插件 streamreader 代码。
 - 调试代码
 
-<img src="https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/datax-example/doc/img/img01.png" alt="img" style="zoom:40%;" />
+<img src="../../../../_assets/ada20a3b989217b56649e9ac.webp" alt="img" style="zoom:40%;" />
 
 ### 目录结构
 该目录结构演示了如何使用datax-example-core编写测试用例，和校验代码流程。
-<img src="https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/datax-example/doc/img/img03.png" alt="img" style="zoom:100%;" />
+<img src="../../../../_assets/fbb83fcbf4bd0dbcbdbced3a.webp" alt="img" style="zoom:100%;" />
 
 ### 实现原理
 
 - 不修改原有的ConfigParer,使用新的ExampleConfigParser,仅用于example模块。他不依赖datax.home,而是依赖ide编译后的target目录
 - 将ide的target目录作为每个插件的目录类加载目录。
 
-![img](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/datax-example/doc/img/img02.png)
+![img](../../../../_assets/1bbd84469385f30d953abded.webp)
 
 ### 如何使用 
 1.修改插件的pom文件，做如下改动。以streamreader为例。<br/>

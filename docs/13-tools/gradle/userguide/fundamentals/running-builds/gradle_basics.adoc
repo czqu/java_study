@@ -17,7 +17,7 @@
 
 Gradle *automates building, testing, and deployment of software* from information in *build scripts*.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-1.png[]
+image::../../../../../_assets/14bdf079bbb87158ed0acc34.webp[]
 
 [[sec:core_concepts]]
 == Core concepts
@@ -86,7 +86,7 @@ Gradle is <<gradle_ides.adoc#gradle_ides,built-in to many IDEs>> including Andro
 
 Gradle can be automatically invoked when you build, clean, or run your app in the IDE.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-ide-invocation.gif[]
+image::../../../../../_assets/bcef18f78c5231d50a2edae0.webp[]
 
 Consult the manual for the IDE of your choice to learn more about how Gradle can be used and configured.
 
@@ -120,7 +120,7 @@ The wrapper is a script that invokes a declared version of Gradle and is *the re
 $ ./gradlew build
 ----
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-terminal-invocation.gif[]
+image::../../../../../_assets/f3dcc9c42744b805fa48df2f.webp[]
 
 [.text-right]
 **Next Step:** <<gradle_wrapper_basics.adoc#gradle_wrapper_basics,Learn about the Gradle Wrapper>> >>

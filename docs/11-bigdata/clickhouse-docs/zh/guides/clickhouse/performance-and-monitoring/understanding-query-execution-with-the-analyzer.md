@@ -29,7 +29,7 @@ INSERT INTO session_events SELECT * FROM generateRandom('clientId UUID,
 
 <div className="ch-image-md">
   <Frame>
-    ![Explain 查询步骤](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/developer/analyzer1.webp)
+    ![Explain 查询步骤](../../../../../../_assets/8159535a9741d959086354e5.webp)
   </Frame>
 </div>
 
@@ -360,7 +360,7 @@ digraph
 
 <div className="ch-image-md">
   <Frame>
-    ![图形输出](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/developer/analyzer3.webp)
+    ![图形输出](../../../../../../_assets/a9bf1b66f3f7ab5e67cf17b4.webp)
   </Frame>
 </div>
 
@@ -404,7 +404,7 @@ digraph
 
 <div className="ch-image-md">
   <Frame>
-    ![紧凑图输出](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/developer/analyzer4.webp)
+    ![紧凑图输出](../../../../../../_assets/11f6987d215d14f127ae2e91.webp)
   </Frame>
 </div>
 
@@ -467,7 +467,7 @@ digraph
 
 <div className="ch-image-md">
   <Frame>
-    ![并行图输出](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/developer/analyzer5.webp)
+    ![并行图输出](../../../../../../_assets/c75bec66d98a2a2badb1cd46.webp)
   </Frame>
 </div>
 

@@ -18,7 +18,7 @@ Pulsar uses a dynamically generated symmetric session key to encrypt messages (d
 
 The following figure illustrates how Pulsar encrypts messages on the producer side and decrypts messages on the consumer side.
 
-![End-to-end encryption in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-encryption.svg)
+![End-to-end encryption in Pulsar](../../../_assets/661a938adc993f20ce265c08.svg)
 
 The workflow of end-to-end encryption in Pulsar is as follows.
 

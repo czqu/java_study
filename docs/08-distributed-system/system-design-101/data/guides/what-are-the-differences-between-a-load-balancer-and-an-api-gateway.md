@@ -11,7 +11,7 @@ tags:
   - Load Balancer
 ---
 
-![](https://assets.bytebytego.com/diagrams/0252-lb-api-gateway.png)
+![](../../../../_assets/1c40f22bae86ae4fe75cef80.webp)
 
 First, let's clarify some concepts before discussing the differences.
 

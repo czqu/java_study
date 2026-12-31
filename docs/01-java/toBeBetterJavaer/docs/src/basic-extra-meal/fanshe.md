@@ -190,18 +190,18 @@ public Object invoke(Object obj, Object... args)
 
 `invoke()` 方法实际上是委派给 MethodAccessor 接口来完成的。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/fanshe/fanshe-01.png)
+![](../../../../../_assets/79289fe2253611f0989c6e5d.webp)
 
 MethodAccessor 接口有三个实现类，其中的 MethodAccessorImpl 是一个抽象类，另外两个具体的实现类继承了这个抽象类。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/fanshe/fanshe-02.png)
+![](../../../../../_assets/b2caf87aad7a8129b7c5e718.webp)
 
 - NativeMethodAccessorImpl：通过本地方法来实现反射调用；
 - DelegatingMethodAccessorImpl：通过委派模式来实现反射调用；
 
 通过 debug 的方式进入 `invoke()` 方法后，可以看到第一次反射调用会生成一个委派实现 DelegatingMethodAccessorImpl，它在生成的时候会传递一个本地实现 NativeMethodAccessorImpl。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/fanshe/fanshe-03.png)
+![](../../../../../_assets/e15d139779fd47a19571c283.webp)
 
 也就是说，`invoke()` 方法在执行的时候，会先调用 DelegatingMethodAccessorImpl，然后调用 NativeMethodAccessorImpl，最后再调用实际的方法。
 
@@ -224,7 +224,7 @@ for (int i = 0;i < 20; i++) {
 
 在 `invoke()` 方法处加断点进入 debug 模式，当 i = 15 的时候，也就是第 16 次执行的时候，会进入到 if 条件分支中，改变 DelegatingMethodAccessorImpl 的委派模式 delegate 为 `(MethodAccessorImpl)(new MethodAccessorGenerator()).generateMethod()`，而之前的委派模式 delegate 为 NativeMethodAccessorImpl。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/fanshe/fanshe-04.png)
+![](../../../../../_assets/80149ab4d20dae2c6c2bf3da.webp)
 
 “这下明白了吧？三妹。”我说，“接下来，我们再来熟悉一下反射当中常用的 API。”
 
@@ -443,4 +443,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

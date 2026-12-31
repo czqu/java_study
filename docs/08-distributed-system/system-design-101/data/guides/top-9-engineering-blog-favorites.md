@@ -11,7 +11,7 @@ tags:
   - Software Development
 ---
 
-![](https://assets.bytebytego.com/diagrams/0190-9-of-my-favorite-engg-blogs.png)
+![](../../../../_assets/16d05ca026ea569684d7d2c6.webp)
 
 There are over 1,000 engineering blogs. Here are my top 9 favorites:
 

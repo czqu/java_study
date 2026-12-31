@@ -64,7 +64,7 @@ TiDB 中文文档的日常更新特别活跃，相应地，[TiDB 英文文档](h
 
 ## TiDB 中文技术文档风格 — 极简指南
 
-![One Page Style Guide](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/one-page-style-guide.png)
+![One Page Style Guide](../../_assets/ca828ba0ec134c992afa712b.webp)
 
 参考文档：
 

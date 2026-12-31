@@ -20,7 +20,7 @@ SELECT id, name FROM t_user WHERE status = 'ACTIVE' AND age > 18
 
 解析之后的为抽象语法树见下图。
 
-![SQL抽象语法树](https://shardingsphere.apache.org/document/current/img/sharding/sql_ast.png)
+![SQL抽象语法树](../../../../../../../_assets/d1aad67c8f44588ea90d106e.webp)
 
 为了便于理解，抽象语法树中的关键字的 Token 用绿色表示，变量的 Token 用红色表示，灰色表示需要进一步拆分。
 

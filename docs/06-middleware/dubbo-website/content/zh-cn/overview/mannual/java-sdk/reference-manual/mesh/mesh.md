@@ -122,7 +122,7 @@ cd ../../../../../
 
 成功执行上述命令后的docker desktop containers页面长这样，其中dubbo-samples一共出现数个containers，包含consumer和provider：
 
-![docker-desktop.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/docker-desktop.png)
+![docker-desktop.png](../../../../../../../../../_assets/ba2e44c73fb4fc433566d15b.webp)
 
 
 
@@ -138,16 +138,16 @@ INFO:  [DUBBO] receive notification from xds server, type: type.googleapis.com/e
 dubbo service started
 ```
 
-![xds-provider-log.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/xds-provider-log.png)
+![xds-provider-log.png](../../../../../../../../../_assets/7bbf5541f820816fa00d3483.webp)
 
 查看k8s_server_dubbo-samples-xds-consumer-XXX日志，发现其正等待debug连接：
-![xds-consumer-listener.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/xds-consumer-listener.png)
+![xds-consumer-listener.png](../../../../../../../../../_assets/d1d5e3b935c4826165b31a98.webp)
 打开命令终端，输入命令查看可用并处于Running状态的pods: 
 
 ```java
 kubectl get pods
 ```
-![k8s-pods.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/k8s-pods.png)
+![k8s-pods.png](../../../../../../../../../_assets/686cff9cc142022b973e179a.webp)
 
 输入以下命令将pods的端口映射到本地：
 
@@ -155,12 +155,12 @@ kubectl get pods
 kubectl port-forward dubbo-samples-xds-consumer-64c6c6f444-kk2vr 31000:31000
 ```
 
-![port-forward.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/port-forward.png)
+![port-forward.png](../../../../../../../../../_assets/982a411c737fab0fc27ac23d.png)
 
 切换到idea，edit configuration，debugger mode选择attach to remote JVM，port选择上面docker file expose的端口，module classpath选择dubbo-samples-xds-consumer，并点击debug，即可成功连接
-![remote-debug.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/remote-debug.png)
+![remote-debug.png](../../../../../../../../../_assets/112e1e4774d6cf3af676dc14.webp)
 
 可以看到断点已经成功进来了：
-![xds-debug-success.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/xds-debug-success.png)
+![xds-debug-success.png](../../../../../../../../../_assets/219818ac0bfcb6be10a52b17.webp)
 此时查看k8s_server_dubbo-samples-xds-consumer-XXX的日志可以看到已经成功在运行：
-![xds-consumer-debug-success-log.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/xds-consumer-debug-success-log.png)
+![xds-consumer-debug-success-log.png](../../../../../../../../../_assets/57e15cfed322e1fffe3b1bff.webp)

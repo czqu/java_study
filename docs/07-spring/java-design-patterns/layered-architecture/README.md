@@ -40,7 +40,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Layered Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/layered-architecture/etc/layered-architecture-diagram.png)
+![Layered Architecture Diagram](../../../_assets/2312cbd00fb4a3082485ad89.webp)
 
 ## Programmatic Example of Layered Architecture in Java
 

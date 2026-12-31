@@ -2,7 +2,7 @@
 
 
 
-![](https://labuladong.online/algo/images/souyisou1.png)
+![](../../../_assets/d910a2369d0b43aa8b79cfe4.webp)
 
 **通知：为满足广大读者的需求，网站上架 [速成目录](https://labuladong.online/algo/intro/quick-learning-plan/)，如有需要可以看下，谢谢大家的支持~另外，建议你在我的 [网站](https://labuladong.online/algo/) 学习文章，体验更好。**
 
@@ -143,7 +143,7 @@ class Tweet {
 }
 ```
 
-![](https://labuladong.online/algo/images/design-twitter/tweet.jpg)
+![](../../../_assets/7e3a761b13972ce8fbd20d91.webp)
 
 
 
@@ -151,7 +151,7 @@ class Tweet {
 
 我们根据实际场景想一想，一个用户需要存储的信息有 userId，关注列表，以及该用户发过的推文列表。其中关注列表应该用集合（Hash Set）这种数据结构来存，因为不能重复，而且需要快速查找；推文列表应该由链表这种数据结构储存，以便于进行有序合并的操作。画个图理解一下：
 
-![](https://labuladong.online/algo/images/design-twitter/user.jpg)
+![](../../../_assets/dcda4671ad4ab5d316bb77c7.webp)
 
 除此之外，根据面向对象的设计原则，「关注」「取关」和「发文」应该是 User 的行为，况且关注列表和推文列表也存储在 User 类中，所以我们也应该给 User 添加 follow，unfollow 和 post 这几个方法：
 
@@ -316,7 +316,7 @@ class Twitter {
 
 这个过程是这样的，下面是我制作的一个 GIF 图描述合并链表的过程。假设有三个 Tweet 链表按 time 属性降序排列，我们把他们降序合并添加到 res 中。注意图中链表节点中的数字是 time 属性，不是 id 属性：
 
-![](https://labuladong.online/algo/images/design-twitter/merge.gif)
+![](../../../_assets/892e97c6e9a3043088cfada0.gif)
 
 至此，这道一个极其简化的 Twitter 时间线功能就设计完毕了，更多数据结构设计相关的题目参见 [数据结构设计经典习题](https://labuladong.online/algo/problem-set/ds-design/)。
 
@@ -342,4 +342,4 @@ class Twitter {
 
 
 
-![](https://labuladong.online/algo/images/souyisou2.png)
+![](../../../_assets/3d660ab7c2d8ba036d680927.webp)

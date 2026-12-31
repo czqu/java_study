@@ -15,7 +15,7 @@ tag:
 Evitar la costosa readquisición de recursos. Los recursos conservan su identidad, se guardan en algún almacenamiento de acceso rápido y se reutilizan para evitar tener que adquirirlos de nuevo.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/dirty-flag/etc/dirty-flag.png "Dirty Flag")
+![alt text](../../../../../_assets/746f1b901b1204de6c54e5d8.png "Dirty Flag")
 
 ## Aplicabilidad
 Utilice el patrón Dirty Flag cuando

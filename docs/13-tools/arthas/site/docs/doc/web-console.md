@@ -6,7 +6,7 @@ Arthas 目前支持 Web Console，用户在 attach 成功之后，可以直接�
 
 可以填入 IP，远程连接其它机器上的 arthas。
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/web-console-local.png)
+![](../../../../../_assets/4bdcb5c02944879370442757.webp)
 
 ::: warning
 默认情况下，arthas 只 listen 127.0.0.1，所以如果想从远程连接，则可以使用 `--target-ip`参数指定 listen 的 IP，更多参考`-h`的帮助说明。

@@ -9,7 +9,7 @@ Return *the root of the trimmed binary search tree*. Note that the root may cha
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/09/09/trim1.jpg](https://assets.leetcode.com/uploads/2020/09/09/trim1.jpg)
+![https://assets.leetcode.com/uploads/2020/09/09/trim1.jpg](../../../../_assets/68de718553c6edfdfb4d5d60.webp)
 
 ```
 Input: root = [1,0,2], low = 1, high = 2
@@ -18,7 +18,7 @@ Output: [1,null,2]
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/09/09/trim2.jpg](https://assets.leetcode.com/uploads/2020/09/09/trim2.jpg)
+![https://assets.leetcode.com/uploads/2020/09/09/trim2.jpg](../../../../_assets/d92f5e3ff9110982f9b692cf.webp)
 
 ```
 Input: root = [3,0,4,null,2,null,null,1], low = 1, high = 3

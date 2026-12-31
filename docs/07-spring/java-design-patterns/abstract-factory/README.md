@@ -38,7 +38,7 @@ Wikipedia says
 
 Class diagram
 
-![Abstract Factory class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/abstract-factory/etc/abstract-factory.urm.png "Abstract Factory class diagram")
+![Abstract Factory class diagram](../../../_assets/fe0340decdce83859ddba5f4.webp "Abstract Factory class diagram")
 
 ## Programmatic Example of Abstract Factory in Java
 

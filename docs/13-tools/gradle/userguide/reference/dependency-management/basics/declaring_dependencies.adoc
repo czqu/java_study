@@ -32,7 +32,7 @@ _Consumers_ can be broadly defined as:
 
 The decisions we make in dependency management often depend on the type of project we are building, specifically, what kind of _consumer_ we are.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/declaring-dependencies-1.png[]
+image::../../../../../../_assets/b718402aebfe9c063ad927cd.webp[]
 
 [[sub:add-a-dependency]]
 == Adding a dependency
@@ -95,7 +95,7 @@ Instead, you might host these dependencies on a shared drive or to check them in
 
 These are known as file dependencies because they represent files without any metadata (such as information about transitive dependencies, origin, or author) attached to them.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-file-dependencies.png[]
+image::../../../../../../_assets/3945f456915765009a665df8.webp[]
 
 To add files as dependencies for a configuration, you simply pass a <<working_with_files.adoc#sec:file_collections,file collection>> as a dependency:
 
@@ -111,7 +111,7 @@ WARNING: It is recommended to use project dependencies or external dependencies 
 
 Let's imagine an example for a Java application which uses link:https://github.com/google/guava[Guava], a set of core Java libraries from Google:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/declaring-dependencies-2.png[]
+image::../../../../../../_assets/42d2964d3c3a5c6621211a33.webp[]
 
 The Java app contains the following Java class:
 

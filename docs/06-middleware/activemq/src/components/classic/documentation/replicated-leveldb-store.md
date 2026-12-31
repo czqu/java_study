@@ -23,7 +23,7 @@ The Replicated LevelDB Store uses the same data files as a LevelDB Store, so you
 How it works.
 -------------
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/replicated-leveldb-store.png)
+![](../../../../../../_assets/c7877e6a6faf4679f50c4798.webp)
 
 It uses [Apache ZooKeeper](http://zookeeper.apache.org/) to coordinate which node in the cluster becomes the master. The elected master broker node starts and accepts client connections. The other nodes go into slave mode and connect the the master and synchronize their persistent state /w it. The slave nodes do not accept client connections. All persistent operations are replicated to the connected slaves. If the master dies, the slaves with the latest update gets promoted to become the master. The failed node can then be brought back online and it will go into slave mode.
 

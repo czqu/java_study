@@ -148,7 +148,7 @@ Sortie du programme:
 
 ## Diagramme de classe du Modèle Builder
 
-![Builder](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/fr/builder/etc/builder.urm.png "Diagramme de classe du patron Builder")
+![Builder](../../../../../_assets/b7e10cc3763d9cbedcf4b497.webp "Diagramme de classe du patron Builder")
 
 ## Quand utiliser le patron de conception Builder en Java
 

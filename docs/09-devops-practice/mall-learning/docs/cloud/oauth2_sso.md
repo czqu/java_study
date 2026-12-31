@@ -130,15 +130,15 @@ public class AuthorizationServerConfig extends AuthorizationServerConfigurerAdap
 
 - 访问客户端需要授权的接口[http://localhost:9501/user/getCurrentUser](http://localhost:9501/user/getCurrentUser)会跳转到授权服务的登录界面；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_15.png)
+![](../../../../_assets/a6dae168e0be5c51a89bc241.webp)
 
 - 进行登录操作后跳转到授权页面；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_16.png)
+![](../../../../_assets/02225573a80582c38811d180.webp)
 
 - 授权后会跳转到原来需要权限的接口地址，展示登录用户信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_17.png)
+![](../../../../_assets/9106ffbfd48526a7af76cb5e.png)
 
 - 如果需要跳过授权操作进行自动授权可以添加`autoApprove(true)`配置：
 
@@ -175,19 +175,19 @@ public class AuthorizationServerConfig extends AuthorizationServerConfigurerAdap
 
 - 使用Oauth2认证方式获取访问令牌：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_18.png)
+![](../../../../_assets/0dae50decb426fbca0e62b16.webp)
 
 - 输入获取访问令牌的相关信息，点击请求令牌：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_19.png)
+![](../../../../_assets/742a38b9e6363ee12c366a68.webp)
 
 - 此时会跳转到认证服务器进行登录操作：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_20.png)
+![](../../../../_assets/74be935ffa8fc346f8aab991.png)
 
 - 登录成功后使用获取到的令牌：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_21.png)
+![](../../../../_assets/3ae22008c57bd621631b80cb.webp)
 
 - 最后请求接口可以获取到如下信息：
 
@@ -280,11 +280,11 @@ public class UserController {
 
 - 访问需要admin权限的接口：http://localhost:9501/user/auth/admin
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_22.png)
+![](../../../../_assets/5079007bfb64b916b15899df.webp)
 
 - 使用没有`admin`权限的帐号，比如`andy:123456`获取令牌后访问该接口，会发现没有权限访问。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_23.png)
+![](../../../../_assets/5aec70eb6d1225d80d22d8aa.webp)
 
 ## 使用到的模块
 

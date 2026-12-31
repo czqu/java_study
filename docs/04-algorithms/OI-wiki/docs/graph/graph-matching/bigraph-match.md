@@ -21,7 +21,7 @@ Kuhn 算法是 [Berge 引理](./graph-match.md#berge-引理) 的直接应用．�
 
 为了寻找增广路，可以依据当前的匹配 $M$ 给二分图定向．从左部的未匹配点出发的增广路（或者任何一条交错路）中，只能沿着非匹配边从左部点到达右部点，再沿着匹配边从右部点到达左部点．因此，可以规定所有非匹配边都指向右部点，而所有匹配边都指向左部点．寻找增广路的问题就转换为从某个未匹配的左部点出发，在有向图中寻找一条简单路径通向某个未匹配的右部点．这一问题很容易通过 [DFS](../dfs.md) 或 [BFS](../bfs.md) 在 $O(|E|)$ 时间内解决．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/bigraph-match-1.svg)
+![](../../../../../_assets/013b12f82b89bfe6971e2ead.svg)
 
 （图中，深色点为匹配点，浅色点为未匹配点，红边为匹配边，黑边为非匹配边，箭头表示当前匹配对应的定向．由图可知，路径 $1\rightarrow 8\rightarrow 3\rightarrow 11\rightarrow 6\rightarrow 12$ 是相对于当前匹配的一条增广路．）
 
@@ -105,7 +105,7 @@ Hopcroft–Karp 算法进一步优化了 Kuhn 算法查找增广路的过程，�
 
 二分图最大匹配问题可以归约为最大流问题．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/bigraph-match-2.svg)
+![](../../../../../_assets/b9954ed23b89d7be722e6288.svg)
 
 如图所示，添加两个顶点分别作为源点和汇点．从源点出发，向每个左部点连接一条边；从每个右部点出发，向汇点连接一条边；并为二分图中的每条无向边，都连接一条从左部点指向右部点的边．所有边的容量都是 $1$．这样得到的有向图中的每个整数流，都和二分图中的一组匹配一一对应，且网络流的流量就是相应的匹配的大小．因此，求解二分图最大匹配，就相当于求解相应的有向图中的最大流．
 
@@ -147,7 +147,7 @@ $$
 
 设二分图 $G=(X,Y,E)$ 的一个最大匹配为 $M$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/bigraph-match-4.svg)
+![](../../../../../_assets/275cddc82565bee6c2818ce8.svg)
 
 如图所示，可以为所有顶点 $V=X\cup Y$ 定义如下三个子集：
 
@@ -219,7 +219,7 @@ $$
 ??? note "证明"
     设二分图 $G=(X,Y,E)$ 的一个最大匹配为 $M$．设 $U$ 是未匹配的左部点的集合，图 $G$ 中可以由 $U$ 中顶点出发，沿着某条交错路到达的顶点集合为 $Z$．于是，顶点集合 $C=(X\setminus Z)\cup(Y\cap Z)$ 就是所求的最小点覆盖．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/bigraph-match-3.svg)
+    ![](../../../../../_assets/d71df72216182e03a2850bcf.svg)
     
     首先，集合 $C$ 是点覆盖．假设不然，存在边 $(u,v)\in E$ 使得 $u\in X\cap Z$ 且 $v\in Y\setminus Z$．设 $P_u$ 是到达 $u$ 的一条交错路．如果边 $(u,v)$ 是匹配边，那么，路径 $P_u$ 中的最后一条边就是 $(v,u)$，这与 $v\notin Z$ 矛盾；如果边 $(u,v)$ 不是匹配边，那么，可以沿着边 $(u,v)$ 延长 $P_u$ 得到一条到达 $v$ 的交错路，同样与 $v\notin Z$ 矛盾．这些矛盾说明所有边都至少包含一个 $C$ 中的端点，所以 $C$ 是点覆盖．
     

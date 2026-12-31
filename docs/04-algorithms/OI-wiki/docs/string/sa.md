@@ -22,7 +22,7 @@ $rk[i]$ 表示后缀 $i$ 的排名，是重要的辅助数组，后文也称排�
 
 后缀数组示例：
 
-[![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/sa1.svg)][2]
+[![](../../../../_assets/fab48807bb1249061962c2cb.svg)][2]
 
 ## 后缀数组怎么求？
 
@@ -50,7 +50,7 @@ $rk[i]$ 表示后缀 $i$ 的排名，是重要的辅助数组，后文也称排�
 
 倍增排序示意图：
 
-[![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/sa2.svg)][2]
+[![](../../../../_assets/a4e7041c9d241c5139807cfe.svg)][2]
 
 显然倍增的过程是 $O(\log n)$，每次倍增用 `sort` 排序子串的时间复杂度是 $O(n\log n)$，每次比较子串需比较 $2$ 次字符；
 
@@ -80,7 +80,7 @@ $rk[i]$ 表示后缀 $i$ 的排名，是重要的辅助数组，后文也称排�
 
 如果你把上面那份代码交到 [LOJ #111: 后缀排序](https://loj.ac/problem/111) 上：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/sa3.png)
+![](../../../../_assets/a86347f83a11e9c72f05a9d6.png)
 
 这是因为，上面那份代码的常数的确很大．
 

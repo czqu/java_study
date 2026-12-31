@@ -53,27 +53,27 @@ SAM 最简单、也最重要的性质是，它包含关于字符串 $s$ 的所�
 
 对于字符串 $s=\varepsilon$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/SA.svg)
+![](../../../../_assets/7a13b5262a8fe7eea6fa10e4.svg)
 
 对于字符串 $s=\texttt{a}$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/SAa.svg)
+![](../../../../_assets/847690e84106c95685e0dc90.svg)
 
 对于字符串 $s=\texttt{aa}$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/SAaa.svg)
+![](../../../../_assets/07e88dd132b68c71482a6a5b.svg)
 
 对于字符串 $s=\texttt{ab}$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/SAab.svg)
+![](../../../../_assets/28f564af8a67d185e76746f7.svg)
 
 对于字符串 $s=\texttt{abb}$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/SAabb.svg)
+![](../../../../_assets/77af29349af54dc18a60116c.svg)
 
 对于字符串 $s=\texttt{abbb}$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/SAabbb.svg)
+![](../../../../_assets/0a28827de28d24180fcddee7.svg)
 
 在最后这个例子中可以看到，如果直接建立它的所有后缀的字典树，路径 $\texttt{bbb}$ 和路径 $\texttt{abbb}$ 应当导向不同的结点，但是这两个结点都是终止状态，且无论再添加任何字符，都不会得到更长的匹配串，这说明两个结点在自动机的转移上表现出同样的性质，因而可以合并成同一个结点．这样就得到了如图所示的 SAM．下面的讨论会将合并结点这一想法拓展到所有的情形，并说明，只要合理地合并结点，最后得到的 SAM 只有 $O(n)$ 个结点和转移．
 
@@ -160,7 +160,7 @@ SAM 最简单、也最重要的性质是，它包含关于字符串 $s$ 的所�
 
 以下是对字符串 $\texttt{abcbc}$ 构造 SAM 时产生的后缀链接树的一个 **例子**，结点被标记为对应等价类中最长的子串．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/SA_suffix_links.svg)
+![](../../../../_assets/9aa9db0e677308529bcb6507.svg)
 
 结合图示，如果能够形成一些对于后缀自动机的认识，将对下文理解其构造算法和应用都有所帮助．
 
@@ -215,7 +215,7 @@ SAM 最简单、也最重要的性质是，它包含关于字符串 $s$ 的所�
     
     我们首先考虑在添加新字符 $c$ 之前，原来的字符串 $s$ 的后缀路径可能具有什么形式，而且会怎样经由字符 $c$ 转移．最一般的情形，如下图示：
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/sam-suffix-path-1.svg)
+    ![](../../../../_assets/bf0e16abce30d0d742d7b5f5.svg)
     
     图中，原字符串 $s$ 的后缀路径为 $p_0\rightarrow p_1\rightarrow\cdots\rightarrow p_6\rightarrow t_0$，后缀链接由红色箭头表示．其中部分结点（即 $p_2\sim p_6$）已经存在经由字符 $c$ 的转移；因为将连续的后缀串添加同一个字符会同样得到连续的后缀，所以这些转移的终点组成另一串后缀路径 $q_1\rightarrow q_2\rightarrow q_3\rightarrow t_0$．此时，有两点观察：
     
@@ -228,7 +228,7 @@ SAM 最简单、也最重要的性质是，它包含关于字符串 $s$ 的所�
     
     对于这个图示，如果要在原字符串 $s$ 的末尾添加一个字符 $c$，并构造出相应的后缀路径，会发生什么变化呢？答案是如下图所示：
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/string/images/SAM/sam-suffix-path-2.svg)
+    ![](../../../../_assets/dea031762feead1aac7922d5.svg)
     
     因为结点 $q_0$ 由原字符串 $s$ 对应结点 $p_0$ 经由字符 $c$ 转移而来，它就对应新字符串 $s+c$．所以，它的后缀路径 $q_0\rightarrow q_1''\rightarrow q_2\rightarrow q_3\rightarrow t_0$ 就是新增的后缀路径．如果原来的后缀路径上的结点 $p_i$ 本就有经由 $c$ 的转移，那么新的后缀路径也必然会经过这些转移到达的结点，因此可以直接复用旧有的结点．新的后缀路径上有且只有一个完全新建的节点 $q_0$，用于接受原来的后缀路径上起始的那些没有经由 $c$ 的转移的结点的转移．
     

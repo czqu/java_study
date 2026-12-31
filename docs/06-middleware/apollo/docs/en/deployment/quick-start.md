@@ -195,25 +195,25 @@ It should be noted that Quick Start does not support adding environments, but on
 
 > Quick Start integrates with [Spring Security simple authentication](en/extension/portal-how-to-implement-user-login-function?id=implementation-1-simple-authentication-using-spring-security-provided-by-apollo), for more information you can refer to [Portal implementing user login function](en/extension/portal-how-to-implement-user-login-function)
 
-<img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-login-en.jpg" alt="login" width="640px">
+<img src="../../../../../_assets/c12614bb37f2b55855996e64.webp" alt="login" width="640px">
 
 2. Enter username apollo and password admin and log in
 
-![Home](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-sample-home-en.jpg)
+![Home](../../../../../_assets/b661f9448295b8c7626256c0.webp)
 
 3. Click "Create project", enter the `SampleApp` information, and submit.
 
-![Create project](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-create-sample-app-en.jpg)
+![Create project](../../../../../_assets/72b83fef76bd4d072f494323.webp)
 
 4. Go to the SampleApp configuration interface, click on "Add Configuration", enter the `timeout` information, and submit.
 
-![Add configuration](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/apollo-create-sample-config-en.jpg)
+![Add configuration](../../../../../_assets/a598d5978f547fdf5d088831.webp)
 
 5. Click on the "Release" button, and fill in the release information.
 
-![Configuration page](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/sample-app-config-en.jpg)
+![Configuration page](../../../../../_assets/10fba89bab2c9150b4e974f6.webp)
 
-![Release page](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/sample-app-release-detail-en.jpg)
+![Release page](../../../../../_assets/203a34c1893d51460a63b5df.webp)
 
 ### 4.1.2 Running the client application
 We have prepared a simple [Demo client](https://github.com/apolloconfig/apollo-demo-java/blob/main/api-demo/src/main/java/com/apolloconfig/apollo/demo/api/SimpleApolloConfigDemo.java) to demonstrate getting configuration from Apollo Configuration Center.
@@ -246,7 +246,7 @@ Loading key : timeout with value: 1000
 
 Return to the configuration interface, change the value of `timeout` to 2000, and release the configuration.
 
-![Modify configuration](https://cdn.jsdelivr.net/gh/apolloconfig/apollo-quick-start@master/images/sample-app-modify-config-en.jpg)
+![Modify configuration](../../../../../_assets/71a240ca3ee69c5ef4aac053.webp)
 
 ### 4.1.4 Client view the modified value
 If the client has been running, it will listen for configuration changes after the configuration is published and output the modified configuration information as follows.

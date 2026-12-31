@@ -6,7 +6,7 @@
 
 好了，**发车！**
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/多路复用提纲.png)
+![](../../../../_assets/a72f03d25f013e6a5eb63119.webp)
 
 ---
 
@@ -49,7 +49,7 @@ UDP 的 Socket 编程相对简单些，这里我们只介绍基于 TCP 的 Socke
 
 至此，TCP 协议的 Socket 程序的调用过程就结束了，整个过程如下图：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/tcp_socket.png)
+![](../../../../_assets/fb61b09f46c3b059015a8f3d.webp)
 
 看到这，不知道你有没有觉得读写 Socket 的方式，好像读写文件一样。
 
@@ -72,7 +72,7 @@ sk_buff 可以表示各个层的数据包，在应用层数据包叫 data，在 
 
 你可以从下面这张图看到，当发送报文时，data 指针的移动过程。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/sk_buff.jpg)
+![](../../../../_assets/9532f5e8c355aa8013c3b1f0.webp)
 
 ---
 
@@ -119,7 +119,7 @@ sk_buff 可以表示各个层的数据包，在应用层数据包叫 data，在 
 
 下面这张图描述了从连接请求到连接建立，父进程创建生子进程为客户服务。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/多进程.png)
+![](../../../../_assets/5763857058e8f4133e5196fd.webp)
 
 另外，当「子进程」退出时，实际上内核里还会保留该进程的一些信息，也是会占用内存的，如果不做好“回收”工作，就会变成**僵尸进程**，随着僵尸进程越多，会慢慢耗尽我们的系统资源。
 
@@ -143,7 +143,7 @@ sk_buff 可以表示各个层的数据包，在应用层数据包叫 data，在 
 
 那么，我们可以使用**线程池**的方式来避免线程的频繁创建和销毁，所谓的线程池，就是提前创建若干个线程，这样当由新连接建立时，将这个已连接的 Socket 放入到一个队列里，然后线程池里的线程负责从队列中取出已连接 Socket 进程处理。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/线程池.png)
+![](../../../../_assets/e1fb5f0a46604c79d68c5f30.webp)
 
 需要注意的是，这个队列是全局的，每个线程都会操作，为了避免多线程竞争，线程在操作这个队列前要加锁。
 
@@ -155,7 +155,7 @@ sk_buff 可以表示各个层的数据包，在应用层数据包叫 data，在 
 
 既然为每个请求分配一个进程/线程的方式不合适，那有没有可能只使用一个进程来维护多个 Socket 呢？答案是有的，那就是 **I/O 多路复用**技术。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/多路复用.png)
+![](../../../../_assets/ca2c5eaac5005d495d83502c.webp)
 
 一个进程虽然任意时刻只能处理一个请求，但是处理每个请求的事件时，耗时控制在 1 毫秒以内，这样 1 秒内就可以处理上千个请求，把时间拉长来看，多个请求复用了一个进程，这就是多路复用，这种思想很类似一个 CPU 并发多个进程，所以也叫做时分多路复用。
 
@@ -191,7 +191,7 @@ _第二点_，epoll 使用事件驱动的机制，内核里**维护了一个链�
 
 从下图你可以看到 epoll 相关的接口作用：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/epoll.png)
+![](../../../../_assets/26a2be9cf16586670c39a316.webp)
 
 epoll 的方式即使监听的 Socket 数量越多的时候，效率不会大幅度降低，能够同时监听的 Socket 的数目也非常的多了，上限就为系统定义的进程打开的最大文件描述符个数。因而，**epoll 被称为解决 C10K 问题的利器**。
 
@@ -199,7 +199,7 @@ epoll 的方式即使监听的 Socket 数量越多的时候，效率不会大幅
 
 这是错的！看过 epoll 内核源码的都知道，**压根就没有使用共享内存这个玩意**。你可以从下面这份代码看到， `epoll_wait` 实现的内核代码中调用了 `__put_user` 函数，这个函数就是将数据从内核拷贝到用户空间。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/__put_user.png)
+![](../../../../_assets/f831cd2ef35ced0ab24c9ade.webp)
 
 好了，这个题外话就说到这了，我们继续！
 
@@ -261,4 +261,4 @@ epoll 是解决 C10K 问题的利器，通过两个方面解决了 select/poll �
 
 **_哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF_**
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/1186afdb4071cf51ca0a3417.webp)

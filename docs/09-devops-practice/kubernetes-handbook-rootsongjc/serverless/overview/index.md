@@ -17,7 +17,7 @@ Serverless 架构是云计算发展的重要阶段，通过抽象底层基础设
 
 下图展示了从物理服务器到 Serverless 的演进过程及抽象层次提升。
 
-![从物理服务器到事件驱动的架构演进与抽象层次递增](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/architecture-evolution.svg)
+![从物理服务器到事件驱动的架构演进与抽象层次递增](../../../../_assets/13b3c42b486c1e30211ac1d3.svg)
 
 ### Serverless 的核心特征
 
@@ -36,7 +36,7 @@ Kubernetes 生态下的 Serverless 方案分为多个技术层次，涵盖函数
 
 下图展示了 Serverless 技术栈的分层结构及各组件关系。
 
-![Kubernetes Serverless 技术栈分层](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/serverless-tech-stack.svg)
+![Kubernetes Serverless 技术栈分层](../../../../_assets/f518cabfd07da547d5b782a0.svg)
 
 ### 框架对比
 
@@ -65,7 +65,7 @@ Serverless 架构由函数运行时、事件驱动架构和自动扩缩容系统
 
 函数运行时负责函数的生命周期管理和性能优化。
 
-![函数生命周期与对应的运行时特性](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/function-lifecycle-and-runtime.svg)
+![函数生命周期与对应的运行时特性](../../../../_assets/e3f459cae91726ca52ff5091.svg)
 
 #### 冷启动问题与解决方案
 
@@ -96,7 +96,7 @@ spec:
 
 事件驱动架构通过多种事件源触发函数执行，实现高效解耦。
 
-![事件驱动架构：事件源、事件处理与函数执行](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/event-driven-architecture.svg)
+![事件驱动架构：事件源、事件处理与函数执行](../../../../_assets/54fd4aaf384050ae33052750.svg)
 
 #### CloudEvents 标准
 
@@ -126,7 +126,7 @@ CloudEvents 是 Serverless 事件的标准格式，便于事件互操作。
 
 自动扩缩容系统根据多种指标动态调整资源，提升弹性与效率。
 
-![自动扩缩容流程：触发器、决策与执行](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/autoscaling-flow.svg)
+![自动扩缩容流程：触发器、决策与执行](../../../../_assets/6f8c1f3d60332c2c956ffb30.svg)
 
 #### HPA vs KEDA
 
@@ -152,7 +152,7 @@ Serverless 与微服务架构各有优势，合理集成可提升系统灵活性
 
 下图对比了微服务与 Serverless 架构的主要结构和关键区别。
 
-![微服务架构与 Serverless 架构对比及关键区别](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/microservices-vs-serverless.svg)
+![微服务架构与 Serverless 架构对比及关键区别](../../../../_assets/9ccec0df6310c4533ea634fe.svg)
 
 ### 集成策略
 
@@ -167,7 +167,7 @@ Serverless 性能优化主要聚焦于冷启动和资源配置。
 
 下图展示了冷启动时间的组成及优化策略。
 
-![冷启动时间组成与对应的优化策略](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/cold-start-optimization.svg)
+![冷启动时间组成与对应的优化策略](../../../../_assets/50b2d63c4e9d36fa8073a162.svg)
 
 ### 资源配置优化
 
@@ -213,7 +213,7 @@ Serverless 架构需关注代码、运行时、数据等多维度安全挑战。
 
 下图总结了 Serverless 的主要安全挑战及对应防护措施。
 
-![Serverless 安全挑战与对应防护措施](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/security-challenges-and-measures.svg)
+![Serverless 安全挑战与对应防护措施](../../../../_assets/ff05a721b4e4619c8f8607b6.svg)
 
 ### 零信任模型
 
@@ -257,7 +257,7 @@ Serverless 架构通过弹性计费和自动优化，显著提升资源利用率
 
 下图对比了传统容器与 Serverless 的成本结构及优化策略。
 
-![传统容器与 Serverless 成本模型对比及优化策略](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/cost-model-comparison.svg)
+![传统容器与 Serverless 成本模型对比及优化策略](../../../../_assets/d9b8a7d2535f63ad879b1ef7.svg)
 
 ### 成本优化实践
 
@@ -284,13 +284,13 @@ Serverless 架构已在电商、实时数据处理等领域广泛落地。
 
 下图展示了电商平台订单处理流程及 Serverless 实现方式。
 
-![电商订单处理的 Serverless 函数链与事件](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/ecommerce-order-processing.svg)
+![电商订单处理的 Serverless 函数链与事件](../../../../_assets/5f3d8b1ac83cc538e85f8452.svg)
 
 ### 案例 2：实时数据处理
 
 下图展示了实时数据处理的 Serverless 架构流程。
 
-![实时数据处理的 Serverless 架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/overview/realtime-data-processing.svg)
+![实时数据处理的 Serverless 架构](../../../../_assets/ef067058e3abd47a20f92b5c.svg)
 
 ## 总结
 

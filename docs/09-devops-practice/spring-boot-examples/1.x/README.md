@@ -69,5 +69,5 @@ Spring boot使用的各种示例，以最简单、最实用为标准
 
 关注公众号：纯洁的微笑，回复"666"进群交流
 
-![](http://www.ityouknow.com/assets/images/keeppuresmile.jpg)
+![](../../../_assets/046573411959a36fb4c19fc8.webp)
 

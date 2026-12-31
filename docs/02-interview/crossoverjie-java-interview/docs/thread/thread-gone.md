@@ -2,7 +2,7 @@
 # 一个线程罢工的诡异事件
 
 
-![](https://i.loli.net/2019/07/19/5d313f4a3a31f18582.jpg)
+![](../../../../_assets/7ae8c7de9e178448c625a654.webp)
 
 # 背景 
 
@@ -14,7 +14,7 @@
 
 因为之前没有接触过出问题这块的逻辑，所以简单理了下如图：
 
-![](https://i.loli.net/2019/07/19/5d313f4c9d69456679.jpg)
+![](../../../../_assets/89630fc49f6bd760c3fd3edb.webp)
 
 1. 有一个生产线程一直源源不断的往队列写数据。
 2. 消费线程也一直不停的取出数据后写入后续的业务线程池。
@@ -32,7 +32,7 @@
 
 紧接着便 dump 了线程快照查看业务线程池中的线程都在干啥。
 
-![](https://i.loli.net/2019/07/19/5d313f4f2a5fc61091.jpg)
+![](../../../../_assets/c4a6f0e0968bc3cb0b7fa00d.webp)
 
 结果发现所有业务线程池都处于 `waiting` 状态，队列也是空的。
 
@@ -45,7 +45,7 @@
 
 于是查看了消费代码的业务逻辑，同时也发现消费线程是一个**单线程**。
 
-![](https://i.loli.net/2019/07/19/5d313f5162ec253903.jpg)
+![](../../../../_assets/5da4f904746ba6e21e3d6e68.webp)
 
 结合之前的线程快照，我发现这个消费线程也是处于 waiting 状态，和后面的业务线程池一模一样。
 
@@ -64,8 +64,8 @@
 
 # 本地模拟
 
-![](https://i.loli.net/2019/07/19/5d313f52c634323563.jpg)
-![](https://i.loli.net/2019/07/19/5d313f5420dc952988.jpg)
+![](../../../../_assets/6577a380afc00707a4ce9db0.webp)
+![](../../../../_assets/3d237afbb46cbfe1712b8f16.webp)
 
 本地也是创建了一个单线程的线程池，分别执行了两个任务。
 
@@ -74,8 +74,8 @@
 
 接着我们来运行一下。
 
-![](https://i.loli.net/2019/07/19/5d313f5a2c02c31627.jpg)
-![](https://i.loli.net/2019/07/19/5d313f5d8ffa965140.jpg)
+![](../../../../_assets/3c9c94627d69ed746e6ebd51.webp)
+![](../../../../_assets/e8ecab6934550adb210f6147.webp)
 
 发现当任务中抛出一个没有捕获的异常时，线程池中的线程就会处于 `waiting` 状态，同时所有的堆栈都和生产相符。
 
@@ -83,11 +83,11 @@
 
 ## 解决问题
 
-![](https://i.loli.net/2019/07/19/5d313f5ec672d88094.jpg)
+![](../../../../_assets/0f113f651ca1114b15ae7528.webp)
 
 当加入异常捕获后又如何呢？
 
-![](https://i.loli.net/2019/07/19/5d313f6231de819950.jpg)
+![](../../../../_assets/f699e48565270abcca793000.webp)
 
 程序肯定会正常运行。
 
@@ -101,9 +101,9 @@
 
 ---
 
-![](https://i.loli.net/2019/07/19/5d313f6973b8619302.jpg)
+![](../../../../_assets/f4d9c61ad1d6027b1fbed6b0.webp)
 
-![](https://i.loli.net/2019/07/19/5d313f6f57e9d51378.jpg)
+![](../../../../_assets/5856b915f642c6e27efcace1.webp)
 
 通过刚才的异常堆栈我们进入到 `ThreadPoolExecutor.java:1142` 处。
 
@@ -111,7 +111,7 @@
 - 在 `finally` 块中会执行 `processWorkerExit(w, completedAbruptly)` 方法。
 
 
-![](https://i.loli.net/2019/07/19/5d313f759363b25554.jpg)
+![](../../../../_assets/2378c4f237fd9663f9167bef.webp)
 
 看过之前[《如何优雅的使用和理解线程池》](https://crossoverjie.top/2018/07/29/java-senior/ThreadPool/)的朋友应该还会有印象。
 
@@ -124,12 +124,12 @@
 
 接下来看看 `addWorker()` 做了什么事情：
 
-![](https://i.loli.net/2019/07/19/5d313f77c421b49964.jpg)
+![](../../../../_assets/4b877dc28c20f52b255826c1.webp)
 
 只看这次比较关心的部分；添加成功后会直接执行他的 `start()` 的方法。
 
 
-![](https://i.loli.net/2019/07/19/5d313f7994c8b72107.jpg)
+![](../../../../_assets/9d98ed833f493e4994fbbef5.webp)
 
 由于 `Worker` 实现了 `Runnable` 接口，所以本质上就是调用了 `runWorker()` 方法。
 
@@ -139,8 +139,8 @@
 
 在 `runWorker()` 其实就是上文 `ThreadPoolExecutor` 抛出异常时的那个方法。
 
-![](https://i.loli.net/2019/07/19/5d313f7e6beff17180.jpg)
-![](https://i.loli.net/2019/07/19/5d313f843771a14962.jpg)
+![](../../../../_assets/7d25de863c2547ecdf4d3f8c.webp)
+![](../../../../_assets/7223db648fa45138878f3a1c.webp)
 
 它会从队列里一直不停的获取待执行的任务，也就是 `getTask()`；在 `getTask` 也能看出它会一直从内置的队列取出任务。
 
@@ -150,9 +150,9 @@
 
 ## 线程名字的变化
 
-![](https://i.loli.net/2019/07/19/5d313f8734b2d13880.jpg)
-![](https://i.loli.net/2019/07/19/5d313f8a0386d77948.jpg)
-![](https://i.loli.net/2019/07/19/5d313f8ced57345869.jpg)
+![](../../../../_assets/b2b1fc52046730faa1056d6f.webp)
+![](../../../../_assets/11c767b1079db2240775df9f.webp)
+![](../../../../_assets/5865ac481af426128a6c99f7.webp)
 
 上文还提到了异常后的线程名称发生了改变，其实在 `addWorker()` 方法中可以看到 `new Worker()`时就会重新命名线程的名称，默认就是把后缀的计数+1。
 

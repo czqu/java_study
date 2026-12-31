@@ -1,4 +1,4 @@
-[![logo](https://raw.githubusercontent.com/checkcheckzz/system-design-interview/7c1d5d6debd51b0095d80d521bf23e929cab4117/imgs/systemcycle.png)](https://github.com/checkcheckzz/system-design-interview)
+[![logo](../../_assets/82e813a5ae05a79a9587718f.webp)](https://github.com/checkcheckzz/system-design-interview)
 
 > How to prepare system design questions for an IT company
 

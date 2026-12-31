@@ -332,10 +332,10 @@ public class NotificationContext {
 
 通知数据结构交互图
 
-![Notification datastructures interaction](https://raw.githubusercontent.com/halo-dev/halo/ee52cd97d6c9ed4f012c2e9d6300acb32dcd84c3/docs/notification/image-knhw.png)
+![Notification datastructures interaction](../../../../_assets/14e9d44c653179e935f765bf.webp)
 
 通知功能 UI 设计
-![notification-ui.png](https://raw.githubusercontent.com/halo-dev/halo/ee52cd97d6c9ed4f012c2e9d6300acb32dcd84c3/docs/notification/notification-ui.png)
+![notification-ui.png](../../../../_assets/8ef19ca52e11bc8ff60ba153.webp)
 
 ### 通知模块功能
 

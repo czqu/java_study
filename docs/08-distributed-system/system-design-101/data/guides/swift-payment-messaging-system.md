@@ -11,7 +11,7 @@ tags:
   - "Finance"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0348-swift-payment-messaging-system.png)
+![](../../../../_assets/627ea74b051057b557fff498.webp)
 
 You probably heard about SWIFT. What is SWIFT? What role does it play in cross-border payments? You can find answers to those questions in this post.
 

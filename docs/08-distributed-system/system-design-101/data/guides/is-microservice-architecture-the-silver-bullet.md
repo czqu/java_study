@@ -13,7 +13,7 @@ tags:
 
 The diagram above shows why **real-time gaming** and **low-latency trading** applications should not use microservice architecture.
 
-![](https://assets.bytebytego.com/diagrams/0278-monolithic-arch-use-cases.jpg)
+![](../../../../_assets/2d62c24040f486118e239cc7.webp)
 
 There are some common features of these applications, which make them choose monolithic architecture:
 

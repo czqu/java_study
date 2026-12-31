@@ -74,7 +74,7 @@ KubeSphere 提供了 [All-in-One](https://kubesphere.io/docs/installation/all-in
     这个时候，Kubernetes 已经在您的环境中安装完毕。
     {{< /tip >}}
 
-    ![KubeSphere Console](https://raw.githubusercontent.com/istio/istio.io/a8d2a76822e6f2c1c84ee452a486214972fa72e8/content/zh/docs/setup/platform-setup/kubesphere/images/kubesphere-console.png)
+    ![KubeSphere Console](../../../../../../../../_assets/207ec9fae125cf50b5126142.webp)
 
 ## 在 Kubernetes 中启用 Istio 安装
 

@@ -92,7 +92,7 @@ Span 属性是附加在 span 上的额外信息。这些属性为我们提供了
 
 许多可观测性后端会将链路可视化为瀑布图，如下所示：
 
-![链路示例](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/static/img/waterfall-trace.svg '链路瀑布图')
+![链路示例](../../../../../../_assets/ac894fcf4cd10a146c1b7b6d.svg '链路瀑布图')
 
 瀑布图清晰地展示了根 span 与其子 span 之间的父子关系。当一个 span 包含另一个 span 时，这种关系就表现为嵌套结构。
 

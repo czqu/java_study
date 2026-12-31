@@ -11,7 +11,7 @@ tags:
   - Database Internals
 ---
 
-![](https://assets.bytebytego.com/diagrams/0340-sql-execution-order-in-db.jpeg)
+![](../../../../_assets/fded738b5bea982ae8687c1c.webp)
 
 The diagram above shows the process. Note that the architectures for different databases are different, the diagram demonstrates some common designs.
 

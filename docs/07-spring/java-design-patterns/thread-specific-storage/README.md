@@ -47,7 +47,7 @@ ThreadLocal variables to store data that is specific to each thread.
 
 ### Class diagram
 
-![Thread-Specific Storage diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/thread-specific-storage/etc/ThreadSpecificStorageUML.png)
+![Thread-Specific Storage diagram](../../../_assets/0523e52bf3ae22d3fd6555d3.png)
 
 ## Programmatic Example of Thread-Specific Storage Pattern in Java
 

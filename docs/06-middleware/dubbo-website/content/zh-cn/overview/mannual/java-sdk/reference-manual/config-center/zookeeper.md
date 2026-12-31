@@ -68,7 +68,7 @@ dubbo
 **2. Zookeeper 配置中心增加配置**
 外部化配置的存储结构如下图所示
 
-![zk-configcenter.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zk-configcenter.jpg)
+![zk-configcenter.jpg](../../../../../../../../../_assets/ca382933ac2a0786aff82730.webp)
 
 - namespace，用于不同配置的环境隔离。
 - config，Dubbo约定的固定节点，不可更改，所有配置和流量治理规则都存储在此节点下。
@@ -91,7 +91,7 @@ dubbo
 ## 4 流量治理规则
 所有流量治理规则默认都存储在 `/dubbo/config` 节点下，具体节点结构图如下。流量治理规则的增删改建议通过 dubbo-control-plane（dubbo-admin） 完成，更多内容可查看 Dubbo 支持的具体流量治理能力
 
-![zk-configcenter-governance](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zk-configcenter-governance.jpg)
+![zk-configcenter-governance](../../../../../../../../../_assets/4e83a9a28e3e9ed3bdd5c3fb.webp)
 
 - namespace，用于不同配置的环境隔离。
 - config，Dubbo 约定的固定节点，不可更改，所有配置和流量治理规则都存储在此节点下。

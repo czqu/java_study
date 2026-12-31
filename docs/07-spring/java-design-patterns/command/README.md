@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Command sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/command/etc/command-sequence-diagram.png)
+![Command sequence diagram](../../../_assets/771467eb362c989e5a65350c.webp)
 
 ## Programmatic Example of Command Pattern in Java
 

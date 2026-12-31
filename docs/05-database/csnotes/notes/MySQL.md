@@ -72,7 +72,7 @@ B+ Tree 是一种多路平衡查找树：每个节点可以有很多个子节点
 - 内部节点只保存 key 和指向子节点的指针，数据都保存在叶子节点中；
 - 叶子节点按 key 的顺序用指针连成双向链表，正序、倒序都能顺着扫描。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-bplus-tree.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/4dc3dc14f02f8c7db97ba05a.webp" width="760px"/> </div><br>
 
 #### 2. 操作
 
@@ -125,11 +125,11 @@ InnoDB 的 B+Tree 索引分为两种：
 
 没有定义主键且未开启自动生成不可见主键（sql_generate_invisible_primary_key，8.0.30 起默认关闭）时，InnoDB 用第一个所有列都为 NOT NULL 的唯一索引作为聚簇索引；也没有这样的索引时，自动生成一个 6 字节的隐藏行 ID 作为聚簇索引的 key。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-clustered-index.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e89454c1ffc5a55469c55e8a.webp" width="760px"/> </div><br>
 
 通过二级索引查询其它列时，要先在二级索引中找到主键，再到聚簇索引中查出整行，这称为回表：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-secondary-index.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/5da3c35050c9b6a9265c1359.webp" width="760px"/> </div><br>
 
 一段范围内的二级索引项对应的主键一般是无序的，逐行回表是在聚簇索引上随机读。查询的列都在二级索引中时不需要为获取列值而回表（MVCC 可见性检查等情况除外），见下文的 [覆盖索引](#5-覆盖索引)。
 
@@ -229,7 +229,7 @@ WHERE actor_id = 1 AND film_id = 1;
 
 联合索引只有一棵 B+ 树，索引项按列的顺序排序：先按第一列排序，第一列相同时再按第二列，以此类推。下图是联合索引 (user_id, status, create_time) 的叶子节点（每项还带有主键 id），以及四种查询条件要扫描的范围：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-composite-index.png" width="780px"/> </div><br>
+<div align="center"> <img src="../../../_assets/628e93f0ff86c636f0450f6d.webp" width="780px"/> </div><br>
 
 由此得到最左前缀原则：常规索引查找中，查询条件要从最左边的列开始、连续地使用索引列，才能按索引前缀定位。以 (user_id, status, create_time) 为例：
 
@@ -328,7 +328,7 @@ WHERE user_id = 5 AND status = 1 AND create_time > '2025-01-05'   -- key_len = 1
 WHERE user_id = 5 AND status > 0 AND create_time > '2025-01-05'   -- key_len = 5，只用到前两列
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/index-leftmost.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/6587ebe720b490755b3d8303.webp" width="760px"/> </div><br>
 
 不过第二条语句的 Extra 为 Using index condition，也就是索引下推：create_time 虽然不能缩小扫描范围，但仍然在索引上过滤，不满足条件的行不需要回表，所以范围条件之后的列并不是完全没有作用。
 
@@ -352,7 +352,7 @@ MySQL 分为 Server 层和存储引擎层：Server 层负责连接、解析、�
 - 优化器：估算各种执行方式的代价，选出代价最小的；
 - 执行器：按执行计划调用存储引擎的接口，过滤并返回结果。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/sql-flow.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/6e958fbc24db90d37d786021.webp" width="760px"/> </div><br>
 
 图中的数据来自 200 万行的 orders 表（MySQL 8.0 的 optimizer_trace，见[附录 A4](#a4-优化器的代价估算)）。优化器并不是“有索引就用”：idx_create_time 也能用于这个查询，但估算要扫描约 99 万行、再回表约 99 万次，代价比全表扫描还高；联合索引 idx_user_status_time 的第一列就是 user_id，只需要扫描 20 行。用 EXPLAIN 可以看到最终的选择（key: idx_user_status_time，rows: 20），开启 optimizer_trace 可以看到每种方案的估算代价。
 
@@ -568,7 +568,7 @@ LIMIT 10;
 
 三种写法返回的 10 行相同，读取的数据和耗时如下（MySQL 8.0，缓冲池小于表，取 5 次中最快的一次，见[附录 A5](#a5-深分页的耗时)），作为对比，LIMIT 0, 10 只需 0.05 ms：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/deep-pagination.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/68714f9434209b50a6cbf948.webp" width="720px"/> </div><br>
 
 Elasticsearch 同样限制翻页的深度，默认不允许 from + size 超过 10000，更深的翻页要用 search_after，原理与游标分页相同。
 
@@ -672,7 +672,7 @@ TIMESTAMP 比 DATETIME 少占用 1 字节，但是只能表示到 2038 年，需
 
 分表和分库解决的问题不同：分表把一张大表拆成多张小表，缓解单表的加列、建索引、备份等问题，但所有表仍在同一台机器上；分库把数据分到多台机器上，才能扩展连接数、CPU、磁盘 I/O 和存储容量。所以只是单表太大时可以只分表，单机的写入或存储扛不住时再分库，两者也常常一起做。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/shard-horizontal.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/6cabc11724b4139791a1b4f1.webp" width="760px"/> </div><br>
 
 ### 垂直切分
 
@@ -682,7 +682,7 @@ TIMESTAMP 比 DATETIME 少占用 1 字节，但是只能表示到 2038 年，需
 
 在数据库的层面使用垂直切分将按数据库中表的密集程度部署到不同的库中，例如将原来的电商数据库垂直切分成商品数据库、用户数据库等。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/shard-vertical.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/fd7d015401bfcae73fa00dc0.webp" width="760px"/> </div><br>
 
 ### Sharding 策略
 
@@ -732,7 +732,7 @@ TIMESTAMP 比 DATETIME 少占用 1 字节，但是只能表示到 2038 年，需
 
 常用游标分页代替：要求 id 全局唯一（若仅在分片内唯一，还须把分片标识纳入排序键和游标），记住上一页最后一条的 create_time 和 id，每个分片只取排在它之后的 10 行，见上文的 [深分页](#深分页)。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/shard-paging.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/5c416d46f01e12dc068a1a10.webp" width="760px"/> </div><br>
 
 ShardingSphere 等中间件负责按分片键路由 SQL、改写分页条件和归并结果，应用像访问一张表一样访问分片后的表。
 
@@ -772,7 +772,7 @@ MySQL 8.0.27 起 replica_parallel_workers 默认为 4，从服务器上实际是
 
 在 ROW 格式的 binlog 下，设为 WRITESET 后还按修改记录的唯一键等信息生成写集判断，能让更多互不冲突的事务并行（写集为空或不完整、修改没有主键和唯一键的表或外键中的父表时，仍按提交顺序判断）；8.4 删除了这个参数，固定使用 WRITESET。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-replication.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/1c629735b9a00deb9833d32b.webp" width="760px"/> </div><br>
 
 新加入的从库先用 mysqldump --single-transaction --source-data（8.0.26 之前用 --master-data）或 CLONE 插件拷贝全量数据，记下对应的 binlog 位置或 GTID 集合，再从这里开始增量复制（见[附录 A12](#a12-主从复制的初始化与延迟)）。
 
@@ -789,7 +789,7 @@ MySQL 8.0.27 起 replica_parallel_workers 默认为 4，从服务器上实际是
 
 读写分离可以由代理（例如 ProxySQL）转发，对应用透明但多了一跳网络，也可以在应用中选择数据源（例如 ShardingSphere-JDBC）。同一个事务中的读一般也发到主库，否则读不到本事务刚写入的数据。在应用中用注解切换数据源时，切换要在事务取得连接之前完成，通常让切换数据源的切面排在事务切面之前：Spring 的事务一般在开始时就取得连接并绑定到线程，之后再切换不起作用。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-rw-split.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/51b8da17baacb96ed8fe031e.webp" width="760px"/> </div><br>
 
 MySQL 默认是异步复制，主服务器提交事务后不等从服务器，从服务器的数据会落后一段时间，称为复制延迟。用户刚修改完资料就去从库读取，可能读到修改前的数据。
 
@@ -880,7 +880,7 @@ redo log 与 binlog 的区别：
 
 一个事务既要写 redo log 又要写 binlog，如果没有两阶段提交协调机制，两者在崩溃时提交结果不一致就会导致主从数据分歧。例如 InnoDB 已提交事务而 binlog 没写，主库重启后保留了这次修改，从库却收不到；反过来，binlog 写了而 InnoDB 最终未提交，从库就多了主库没有的修改。因此 MySQL 把提交分为两个阶段：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-2pc.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f3b0119a6c3e68f710c32072.webp" width="720px"/> </div><br>
 
 1. prepare：写入 redo log 并刷盘，事务处于 prepare 状态；
 2. 写入 binlog 并刷盘，binlog 中记录了事务的 ID（Xid）；
@@ -898,7 +898,7 @@ innodb_flush_log_at_trx_commit 和 sync_binlog 的默认值都是 1，也就是�
 
 以 UPDATE orders SET status = 3 WHERE id = 1024 为例，把三种日志串起来：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mysql-update-flow.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/a12d857199c7338a9aa85c53.webp" width="760px"/> </div><br>
 
 1. 执行器调用 InnoDB 按主键查找 id = 1024 的行，所在的页不在缓冲池中就先从磁盘读入，并对这一行加 [X 锁](数据库系统原理.md#1-读写锁)；
 2. InnoDB 把旧值 status = 0 写入 undo log，用于回滚和 MVCC；

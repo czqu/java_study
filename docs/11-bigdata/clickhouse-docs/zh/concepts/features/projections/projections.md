@@ -50,7 +50,7 @@ ClickHouse 会自动对主键进行采样，并选择一个能够
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse 中的投影](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-modeling/projections_1.webp)
+    ![ClickHouse 中的投影](../../../../../../_assets/db18d31508db52e9993f02c2.webp)
   </Frame>
 </div>
 
@@ -312,7 +312,7 @@ SETTINGS mutations_sync = 1
 
 <div className="ch-image-md">
   <Frame>
-    ![主表 uk_price_paid_with_projections 及其两个投影的可视化](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-modeling/projections_2.webp)
+    ![主表 uk_price_paid_with_projections 及其两个投影的可视化](../../../../../../_assets/b1974604ec74f004d78c9482.webp)
   </Frame>
 </div>
 

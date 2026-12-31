@@ -19,7 +19,7 @@ ClickHouse [专为速度而打造](/zh/get-started/about/why-clickhouse-is-so-fa
 
 <div className="ch-image-md">
   <Frame>
-    ![索引分析](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/query-parallelism_01.webp)
+    ![索引分析](../../../../../_assets/238efca1aca1e9c470e878ef.webp)
   </Frame>
 </div>
 
@@ -29,7 +29,7 @@ ClickHouse [专为速度而打造](/zh/get-started/about/why-clickhouse-is-so-fa
 
 <div className="ch-image-md">
   <Frame>
-    ![4 个并行处理通道](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/query-parallelism_02.webp)
+    ![4 个并行处理通道](../../../../../_assets/c0182041b6dde451fa09ce92.webp)
   </Frame>
 </div>
 
@@ -43,7 +43,7 @@ ClickHouse [专为速度而打造](/zh/get-started/about/why-clickhouse-is-so-fa
 
 <div className="ch-image-md">
   <Frame>
-    ![8 个并行处理通道](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/query-parallelism_03.webp)
+    ![8 个并行处理通道](../../../../../_assets/23f88bc41f94bbc5a399ac94.webp)
   </Frame>
 </div>
 
@@ -59,7 +59,7 @@ ClickHouse [专为速度而打造](/zh/get-started/about/why-clickhouse-is-so-fa
 
 <div className="ch-image-md">
   <Frame>
-    ![分布式通道](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/query-parallelism_04.webp)
+    ![分布式通道](../../../../../_assets/1dfbf82ea82263e232170ce7.webp)
   </Frame>
 </div>
 
@@ -135,7 +135,7 @@ ClickHouse 的[嵌入式 web UI](/zh/concepts/features/interfaces/http) (可通�
 
 <div className="ch-image-lg">
   <Frame>
-    ![查询管道](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/query-parallelism_05.webp)
+    ![查询管道](../../../../../_assets/5c025ed2e8ae81b35e64b399.webp)
   </Frame>
 </div>
 

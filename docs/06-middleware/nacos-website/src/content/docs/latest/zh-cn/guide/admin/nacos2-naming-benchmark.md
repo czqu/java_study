@@ -18,7 +18,7 @@ Nacos1.0性能测试参考 [服务发现性能测试报告](https://nacos.io/doc
 
 我们使用自研的PAS性能评估服务平台进行压测，其原理是基于利用JMeter引擎，使用PAS自动生成的JMeter脚本，进行智能压测。
 
-![Pas图](https://img.alicdn.com/tfs/TB1xCfDDpzqK1RjSZFvXXcB7VXa-692-297.png)
+![Pas图](../../../../../../../../../_assets/47c72a6dcf2c4f340c5f5248.png)
 
 ## 测试环境
 

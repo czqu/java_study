@@ -30,9 +30,9 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
 
 | 数据源                                                                                                                                                                                                                                                                             | 详情                                                                                             |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| <span style={{display: 'inline-flex', alignItems: 'flex-start'}}><img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/logos/amazon_s3_logo.svg" alt="亚马逊 S3 徽标" className="integration-table-logo" width="24" height="24" /><span><strong>Amazon S3</strong><br /><em>及兼容 S3 的对象存储</em></span></span> | 通过 [S3 ClickPipes](/zh/integrations/clickpipes/object-storage/amazon-s3/overview) 集成。             |
-| <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/logos/gcs.svg" alt="Google Cloud Storage 徽标" className="integration-table-logo" width="24" height="24" /> **Google Cloud Storage**                                                                                                               | 通过 [GCS ClickPipes](/zh/integrations/clickpipes/object-storage/google-cloud-storage/overview) 集成。 |
-| <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/logos/azureblobstorage.svg" alt="Azure blob 存储徽标" className="integration-table-logo" width="24" height="24" /> **Azure blob 存储**                                                                                                      | 通过 [ABS ClickPipes](/zh/integrations/clickpipes/object-storage/azure-blob-storage/overview) 集成。   |
+| <span style={{display: 'inline-flex', alignItems: 'flex-start'}}><img src="../../../../../../_assets/0d9a02a86b2dc666ce1b77fb.svg" alt="亚马逊 S3 徽标" className="integration-table-logo" width="24" height="24" /><span><strong>Amazon S3</strong><br /><em>及兼容 S3 的对象存储</em></span></span> | 通过 [S3 ClickPipes](/zh/integrations/clickpipes/object-storage/amazon-s3/overview) 集成。             |
+| <img src="../../../../../../_assets/d2715602f69a05c81f5d5424.svg" alt="Google Cloud Storage 徽标" className="integration-table-logo" width="24" height="24" /> **Google Cloud Storage**                                                                                                               | 通过 [GCS ClickPipes](/zh/integrations/clickpipes/object-storage/google-cloud-storage/overview) 集成。 |
+| <img src="../../../../../../_assets/de160054a8223e3f9f9ba08b.svg" alt="Azure blob 存储徽标" className="integration-table-logo" width="24" height="24" /> **Azure blob 存储**                                                                                                      | 通过 [ABS ClickPipes](/zh/integrations/clickpipes/object-storage/azure-blob-storage/overview) 集成。   |
 
 ### 创建 ClickPipe {#create-a-clickpipe}
 
@@ -43,13 +43,13 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
     **1.** 在 ClickHouse Cloud 的主导航菜单中选择 **Data sources**，然后点击 **Create ClickPipe**。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/data-ingestion/clickpipes/cp_step0.webp" alt="创建 ClickPipe" />
+      <img src="../../../../../../_assets/bf70ca6dd090a7bf1f5f8ee5.webp" alt="创建 ClickPipe" />
     </Frame>
 
     **2.** 点击 **Amazon S3** 卡片。对于 ClickPipes UI 中未列出的其他兼容 S3 的服务，也可以通过此卡片进行连接。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/data-ingestion/clickpipes/object-storage/amazon-s3/cp_step1.webp" alt="选择亚马逊 S3 数据源" />
+      <img src="../../../../../../_assets/cbbd41f4131daec3b70d2387.webp" alt="选择亚马逊 S3 数据源" />
     </Frame>
   </Step>
 
@@ -70,7 +70,7 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
     **2.** 选择 **Continuous ingestion**，这样 Langfuse 每次向目标桶写入新文件时，这些文件都会被自动摄取。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Langfuse/cp_continuous_ingestion.webp" alt="Langfuse 导出的连接详细信息，已启用持续摄取。" />
+      <img src="../../../../../../_assets/5ce10b6c69ce588854383efb.webp" alt="Langfuse 导出的连接详细信息，已启用持续摄取。" />
     </Frame>
 
     **3.** 点击 **Incoming data**。ClickPipes 将从您的桶中拉取元数据，并在下一步中推断 target table 的 schema。
@@ -80,7 +80,7 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
     **1.** ClickPipes 会连接到您的桶，列出指定路径下的文件，并自动推断文件格式。本示例使用的是 Langfuse Cloud 的默认导出文件格式 (Parquet) 。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Langfuse/cp_incoming_data.webp" alt="与 Langfuse 导出路径匹配的文件，文件类型设置为 Parquet" />
+      <img src="../../../../../../_assets/0b2ba846c2adc4e2df1e76a2.webp" alt="与 Langfuse 导出路径匹配的文件，文件类型设置为 Parquet" />
     </Frame>
 
     **2.** 点击 **Parse information**。ClickPipes 会使用一个样本文件推断导出数据的 schema，并自动将源字段映射到 ClickHouse target table。
@@ -90,7 +90,7 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
     **1.** 在此步骤中，您可以查看推断出的表结构，并自定义 target table 的配置，包括调整数据类型映射、定义 [sorting key](/zh/best-practices/choosing-a-primary-key)，以及选择[表引擎](/zh/reference/engines/table-engines)。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Langfuse/cp_table_settings.webp" alt="将 scores 导出写入专用的 langfuse 数据库，sorting key 设置为 environment、name、timestamp、trace_id、observation_id 和 id" />
+      <img src="../../../../../../_assets/463dd709c6346fde5142e263.webp" alt="将 scores 导出写入专用的 langfuse 数据库，sorting key 设置为 environment、name、timestamp、trace_id、observation_id 和 id" />
     </Frame>
 
     在 **Upload data to** 下，保持选中 **New table**，并进行如下设置：
@@ -111,7 +111,7 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
     **2.** 接下来，展开 **Advanced settings**，将 **Engine** 设置为 [`ReplacingMergeTree`](/zh/engines/table-engines/mergetree-family/replacingmergetree) 以确保去重，并将 `updated_at` 用作 **Version** 列。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Langfuse/cp_advanced_settings.webp" alt="高级设置，使用 ReplacingMergeTree 引擎，并以 updated_at 作为版本列" />
+      <img src="../../../../../../_assets/45e669a64bd25dcc934e6eee.webp" alt="高级设置，使用 ReplacingMergeTree 引擎，并以 updated_at 作为版本列" />
     </Frame>
 
     Langfuse Cloud Blob Storage 集成的导出时间窗口两端均为闭区间，因此同一条记录可能出现在多个导出文件中。除非您的分析查询模式是幂等的 (例如 `uniq()`、`max()`、`min()`) ，否则您**必须**在下游数据模型中处理去重，即使用 `ReplacingMergeTree` 作为目标引擎。
@@ -130,7 +130,7 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
     * `Only destination table`：仅拥有目标表的 `INSERT` 权限。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/data-ingestion/clickpipes/cp_step5.webp" alt="权限" />
+      <img src="../../../../../../_assets/e6f21cb92e14862c3610a91c.webp" alt="权限" />
     </Frame>
 
     点击 **Complete setup** 即可创建 ClickPipe。
@@ -140,7 +140,7 @@ Langfuse Cloud 中的 blob 存储集成会按以下目录结构，将数据写�
     至此，一切就绪！ClickPipes 会先对指定路径中的所有文件执行历史数据回填，之后每当有新文件写入桶中，便会开始摄取这些文件。
 
     <Frame>
-      <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Langfuse/cp_clickpipes_running.webp" alt="“数据源”下正在运行的 observations 和 scores ClickPipes" />
+      <img src="../../../../../../_assets/f7b42c36a79a96a430c6cef8.webp" alt="“数据源”下正在运行的 observations 和 scores ClickPipes" />
     </Frame>
 
     如需将其他子目录导入 ClickHouse Cloud，请针对每个子目录重复本指南中的步骤。

@@ -167,7 +167,7 @@ _向量空间模型（vector space model）_ 提供一种比较多词查询的�
 
 [[img-vector-query]]
 .表示 “happy hippopotamus” 的二维查询向量
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_17in01.png["查询向量绘点图"]
+image::../../../_assets/10219bf9bbfea79e9dd1ec26.webp["查询向量绘点图"]
 
 现在，设想我们有三个文档：
 
@@ -183,7 +183,7 @@ image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definiti
 
 [[img-vector-docs]]
 .“happy hippopotamus” 查询及文档向量
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_17in02.png["查询及文档向量绘点图"]
+image::../../../_assets/ca441f5f006dbe4cac0caeba.webp["查询及文档向量绘点图"]
 
 向量之间是可以比较的，只要测量查询向量和文档向量之间的角度就可以得到每个文档的相关度，文档 1 与查询之间的角度最大，所以相关度低；文档 2 与查询间的角度较小，所以更相关；文档 3 与查询的角度正好吻合，完全匹配。
 

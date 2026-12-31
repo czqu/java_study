@@ -13,7 +13,7 @@ Return *the merged tree*.
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/02/05/merge.jpg](https://assets.leetcode.com/uploads/2021/02/05/merge.jpg)
+![https://assets.leetcode.com/uploads/2021/02/05/merge.jpg](../../../../_assets/4f6d9e7c9e3cf5d2d7b6b9ae.webp)
 
 ```
 Input: root1 = [1,3,2,5], root2 = [2,1,3,null,4,null,7]

@@ -39,7 +39,7 @@ BITMAP 精准去重是一种利用位图数据结构替代 `COUNT DISTINCT`，�
 
 执行 `select count(distinct name) from t` 时，Doris 会按下图进行计算：先根据 `name` 列 `group by` 完成一阶段去重，shuffle 之后二阶段再次去重，最终计算 `count`。
 
-![Count Distinct](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/count-distinct.jpg)
+![Count Distinct](../../../../../_assets/89dc89a5c4eafd005fba4df4.webp)
 
 由于 `COUNT DISTINCT` 需要保存计算明细数据，并且需要进行 shuffle，当数据量增大时，查询会越来越慢。使用 Bitmap 精准去重，正是为了解决 `COUNT DISTINCT` 在大数据量场景下的性能问题。
 

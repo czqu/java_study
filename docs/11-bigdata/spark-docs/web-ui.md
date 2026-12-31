@@ -104,7 +104,7 @@ If the web UI requires authentication, reading the token and sending the request
 the same credentials.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/AllJobsPage.png" title="All Jobs page" alt="All Jobs page" width="100%"/>
+  <img src="../../_assets/14d4583fdfbbc6078e4bf5c0.webp" title="All Jobs page" alt="All Jobs page" width="100%"/>
 </p>
 
 ### Jobs detail
@@ -119,7 +119,7 @@ This page displays the details of a specific job identified by its job ID.
 * List of stages (grouped by state active, pending, completed, skipped, and failed), with columns including Stage ID, description, submitted timestamp, duration, tasks progress bar, **Input** (bytes read from storage), **Output** (bytes written to storage), **Shuffle read** (total shuffle bytes and records read locally and from remote executors), and **Shuffle write** (bytes and records written to disk for a future shuffle)
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/JobPage.png" title="Job detail page" alt="Job detail page" width="100%"/>
+  <img src="../../_assets/f1121227412309c3c51b95d4.webp" title="Job detail page" alt="Job detail page" width="100%"/>
 </p>
 
 ## Stages Tab
@@ -137,7 +137,7 @@ to cancel that stage. Only failed stages show the failure reason. Click a stage'
 to open its [Stage detail](#stage-detail) page.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/AllStagesPage.png" title="Stages tab" alt="Stages tab" width="100%">
+  <img src="../../_assets/d6f6ace26da0e915cb451de1.webp" title="Stages tab" alt="Stages tab" width="100%">
 </p>
 
 ### Stage detail
@@ -177,7 +177,7 @@ table shows the same information broken down per task, with links to executor lo
 attempt number for failures.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/StagePage.png" title="Stage detail" alt="Stage detail" width="100%">
+  <img src="../../_assets/2527479b637bc110adb919ed.webp" title="Stage detail" alt="Stage detail" width="100%">
 </p>
 
 ## Storage Tab
@@ -209,7 +209,7 @@ res3: Long = 3
 {% endhighlight %}
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-storage-tab.png"
+  <img src="../../_assets/28b49a77f162ea18fe3d2519.webp"
        title="Storage tab"
        alt="Storage tab"
        width="100%" />
@@ -222,7 +222,7 @@ or DataFrames are not shown in the tab before they are materialized. To monitor 
 make sure an action operation has been triggered.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-storage-detail.png"
+  <img src="../../_assets/4b3b767969f4c55372f82d22.webp"
        title="Storage detail"
        alt="Storage detail"
        width="100%" />
@@ -241,7 +241,7 @@ configuration information into a set of sub-tabs along the left side of the
 page; clicking one switches the panel on the right.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-env-tab.png"
+  <img src="../../_assets/22a863163c7cdbc893036802.webp"
        title="Env tab"
        alt="Env tab"
        width="100%" />
@@ -276,7 +276,7 @@ totals, and performance signals such as
 [GC time](tuning.html#garbage-collection-tuning).
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-exe-tab.png"
+  <img src="../../_assets/7c834cfbcab1dfd95d4c82e3.webp"
        title="Executors Tab"
        alt="Executors Tab"
        width="80%" />
@@ -308,7 +308,7 @@ spark.sql("SELECT name, SUM(count) FROM df GROUP BY name").show()
 {% endhighlight %}
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-sql-tab.png"
+  <img src="../../_assets/a22b8c993a6bc76b1a65fa39.webp"
        title="SQL tab"
        alt="SQL tab"
        width="80%" />
@@ -328,7 +328,7 @@ plans, search for a node by name, and click any node to open a side panel
 with its full details.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-sql-dag.png"
+  <img src="../../_assets/6826eb835d47c06f047c65f4.webp"
        title="SQL plan visualization"
        alt="SQL plan visualization"
        width="80%" />
@@ -402,8 +402,8 @@ queries. Also, you can check the latest exception of a failed query. For detaile
 click a "run id" in the tables.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-structured-streaming-detail.png" title="Structured Streaming Query Statistics" alt="Structured Streaming Query Statistics">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/webui-structured-streaming-detail2.png">
+  <img src="../../_assets/a01526f54a95115cd8ddbf26.webp" title="Structured Streaming Query Statistics" alt="Structured Streaming Query Statistics">
+  <img src="../../_assets/8b83940d1989f4a7a41917bb.webp">
 </p>
 
 The statistics page displays some useful metrics for insight into the status of your streaming
@@ -440,7 +440,7 @@ We can see this tab when Spark is running as a [distributed SQL engine](sql-dist
 The first section of the page displays general information about the JDBC/ODBC server: start time and uptime.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/JDBCServer1.png" width="40%" title="JDBC/ODBC Header" alt="JDBC/ODBC Header">
+  <img src="../../_assets/a36b9ceb360ea2cfbc8845ff.png" width="40%" title="JDBC/ODBC Header" alt="JDBC/ODBC Header">
 </p>
 
 The second section contains information about active and finished sessions.
@@ -450,7 +450,7 @@ The second section contains information about active and finished sessions.
 * **Total execute** is the number of operations submitted in this session.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/JDBCServer2.png" title="JDBC/ODBC sessions" alt="JDBC/ODBC sessions">
+  <img src="../../_assets/04076ecf4cbc55721b6c972a.webp" title="JDBC/ODBC sessions" alt="JDBC/ODBC sessions">
 </p>
 
 The third section has the SQL statistics of the submitted operations.
@@ -473,5 +473,5 @@ The third section has the SQL statistics of the submitted operations.
 * **Detail** of the execution plan with parsed logical plan, analyzed logical plan, optimized logical plan and physical plan or errors in the SQL statement.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/JDBCServer3.png" title="JDBC/ODBC SQL Statistics" alt="JDBC/ODBC SQL Statistics">
+  <img src="../../_assets/ffe812385f96828327aead72.webp" title="JDBC/ODBC SQL Statistics" alt="JDBC/ODBC SQL Statistics">
 </p>

@@ -132,9 +132,9 @@ You can read about it in [Kubernetes Containerd integration goes GA](/blog/2018/
 [Kubernetes 正式支持集成 Containerd](/blog/2018/05/24/kubernetes-containerd-integration-goes-ga/)。
 
 <!--
-![Dockershim vs. CRI with Containerd](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/blog/2018-05-24-kubernetes-containerd-integration-goes-ga/cri-containerd.png)
+![Dockershim vs. CRI with Containerd](../../../../../_assets/6370f740038c3b4a73953acd.webp)
 -->
-![Dockershim 和 Containerd CRI 的实现对比图](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/blog/2018-05-24-kubernetes-containerd-integration-goes-ga/cri-containerd.png)
+![Dockershim 和 Containerd CRI 的实现对比图](../../../../../_assets/6370f740038c3b4a73953acd.webp)
 
 <!--
 Switching to Containerd as a container runtime eliminates the middleman. All the

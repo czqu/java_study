@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Lazy Loading Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/lazy-loading/etc/lazy-loading-sequence-diagram.png)
+![Lazy Loading Sequence Diagram](../../../_assets/037ee6f2c655623aa96ec2a2.webp)
 
 ## Programmatic Example of Lazy Loading Pattern in Java
 

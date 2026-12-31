@@ -13,7 +13,7 @@ tags:
 
 A picture is worth a thousand words. ChatGPT seems to come out of nowhere. Little did we know that it was built on top of decades of research.
 
-![](https://assets.bytebytego.com/diagrams/0136-chatgpt-how-we-get-here.png)
+![](../../../../_assets/c75988f3f02c2336ebb50aeb.webp)
 
 The diagram above shows how we get here.
 

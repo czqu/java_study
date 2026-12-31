@@ -11,7 +11,7 @@ tags:
   - "trade-offs"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0376-top-5-trade-offs-in-system-designs.png)
+![](../../../../_assets/f8e39504e6661925fb9566ee.webp)
 
 Everything is a trade-off. Everything is a compromise. There is no right or wrong design.
 

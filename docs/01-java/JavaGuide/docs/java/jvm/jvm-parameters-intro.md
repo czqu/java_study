@@ -21,7 +21,7 @@ head:
 
 > Java 堆（Java Heap）是 JVM 所管理的内存中最大的一块区域，**所有线程共享**，在虚拟机启动时创建。**此内存区域的唯一目的就是存放对象实例，几乎所有的对象实例以及数组都要在堆上分配内存。**
 
-![内存区域常见配置参数](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/pictures/%E5%86%85%E5%AD%98%E5%8C%BA%E5%9F%9F%E5%B8%B8%E8%A7%81%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0.png)
+![内存区域常见配置参数](../../../../../_assets/53ddeca6d4f931f90af17571.webp)
 
 ### 设置堆内存大小（-Xms 和 -Xmx）
 

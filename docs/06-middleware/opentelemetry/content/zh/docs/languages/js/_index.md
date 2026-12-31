@@ -1,7 +1,7 @@
 ---
 title: JavaScript
 description: >-
-  <img width="35" class="img-initial otel-icon" src="https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/iconography/32x32/JS_SDK.svg"
+  <img width="35" class="img-initial otel-icon" src="../../../../../../../_assets/7e6764cd5837b9f2ceec9040.svg"
   alt="JavaScript"> OpenTelemetry 在 JavaScript 中的特定语言实现（适用于 Node.js 和浏览器）。
 aliases: [/js, /js/metrics, /js/tracing]
 default_lang_commit: 3d401ad8e2e5d528c107d83d202b4c6f62c020ef # patched

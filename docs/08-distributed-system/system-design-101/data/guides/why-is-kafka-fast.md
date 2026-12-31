@@ -11,7 +11,7 @@ tags:
   - "Performance"
 ---
 
-![No alternative text description for this image](https://assets.bytebytego.com/diagrams/0424-why-is-kafka-fast.jpg)
+![No alternative text description for this image](../../../../_assets/e05f0a2b29830e73f82dfffe.webp)
 
 There are many design decisions that contributed to Kafka’s performance. In this post, we’ll focus on two. We think these two carried the most weight.
 

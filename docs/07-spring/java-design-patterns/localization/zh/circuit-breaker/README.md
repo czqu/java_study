@@ -288,7 +288,7 @@ public class DefaultCircuitBreaker implements CircuitBreaker {
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/circuit-breaker/etc/circuit-breaker.urm.png "Circuit Breaker class diagram")
+![alt text](../../../../../_assets/153d25ce786e37e8a7ffdf84.webp "Circuit Breaker class diagram")
 
 ## 适用性
 

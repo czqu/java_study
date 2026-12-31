@@ -11,10 +11,10 @@ tags:
   - web-development
 ---
 
-![](https://assets.bytebytego.com/diagrams/0317-rest-api-authentication-methods.png)
+![](../../../../_assets/79df08cb636a9df113480ea8.webp)
 
 What are its principles, methods, constraints, and best practices?
 
 I hope the diagram above gives you a quick overview.
 
-![](https://assets.bytebytego.com/diagrams/0317-rest-api-authentication-methods.png)
+![](../../../../_assets/79df08cb636a9df113480ea8.webp)

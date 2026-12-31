@@ -219,7 +219,7 @@ public class CommentGenerator extends DefaultCommentGenerator {
 
 - 一切准备就绪，执行Generator类的main方法，生成代码结构信息如下，可以发现已经不再生成mapper.xml文件和Example类，取而代之的是生成了DynamicSqlSupport类。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_dynamic_sql_01.png)
+![](../../../../_assets/a1c6f388e17706908ba508bb.png)
 
 ### 实现基本的CRUD操作
 

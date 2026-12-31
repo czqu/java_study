@@ -34,8 +34,8 @@ description: Nacos 规划
 
 * Dubbo 4.0 + Nacos 2.0 开放的服务平台
 
-![Screen Shot 2018-07-11 at 22.32.17.png](https://cdn.yuque.com/lark/0/2018/png/15914/1531319724777-d19b0304-535c-4af9-bee1-f358b6e55d91.png) 
+![Screen Shot 2018-07-11 at 22.32.17.png](../../../../../../../../_assets/79200875cdb06cf3bee1094f.webp) 
 
 * Kubernetes + Spring Cloud 统一服务管理
 
-![Screen Shot 2018-07-11 at 22.35.30.png](https://cdn.yuque.com/lark/0/2018/png/15914/1531319755930-0040e67e-ca05-47b9-9cd0-07ffd7452eae.png) 
+![Screen Shot 2018-07-11 at 22.35.30.png](../../../../../../../../_assets/c8bd78ae4ab877000b893875.webp) 

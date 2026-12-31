@@ -6,7 +6,7 @@ Kubernetes 集群的所有操作基本上都是通过 kube-apiserver 这个组�
 
 下图是 API 访问要经过的三个步骤，前面两个是认证和授权，第三个是 Admission Control。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/authentication%20%282%29.png)
+![](../../../../_assets/9e0d32a56d4e8749f56d9105.webp)
 
 ## 认证
 

@@ -11,7 +11,7 @@ tags:
   - "system design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0138-cheat-sheet-for-designing-secure-systems.png)
+![](../../../../_assets/2b9f4fcdd81dd3863dfa544d.webp)
 
 Designing secure systems is important for a multitude of reasons, spanning from protecting sensitive information to ensuring the stability and reliability of the infrastructure. As developers, we should design and implement these security guidelines by default.
 

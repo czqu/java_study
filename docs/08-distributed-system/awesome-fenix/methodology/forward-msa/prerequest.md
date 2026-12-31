@@ -39,7 +39,7 @@ Any organization that designs a system will produce a design whose structure is 
 微服务自动化的最终目的是构筑一个可持续的生态系统。这句话听起来很抽象，有点像主席台上领导的演讲词。笔者用一个具体的场景加以说明：如果将微服务比作水族馆里养的鱼，为了维持鱼的生存，管理员需要不断向水族馆内添加各种自动化设施：人工照明、氧化剂、水过滤器、加热器，等等。这些设施最终仍然需要人花费精力去照料维护，本身就耗费了大量成本。如果我们换一种思路，通过种植海洋植物以提供氧气、通过藻类过滤水质、通过放养螺类来清理鱼缸等等。这样的水族馆就不再是依靠人工维护才能存在的水族馆了，它变成了一个小型的湖泊或海洋，理想状态下，这里的鱼类可以不需要人的干预就能长期存活。
 
 :::center
-![autonomous](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/methodology/forward-msa/images/autonomous.png)
+![autonomous](../../../../_assets/f8bda579db980d9ac9cebf32.webp)
 图 16-1 从人工控制系统到自动化生态系统（[图片来源](https://blog.container-solutions.com/microservices-artificial-intelligence-os)）
 :::
 
@@ -50,7 +50,7 @@ Any organization that designs a system will produce a design whose structure is 
 在“[单体系统时代](/architecture/architect-history/monolithic.html)”的开篇笔者就阐述了一个观点：“对于小型系统，单体架构就是最好的架构”。系统进行任何改造的根本动力都是“这样做收益大于成本”，一般情况下，引入新技术在解决问题之前会就带来复杂度的提升，反而导致生产力下降。只有在业务已经发展到一定的程度，单体架构与微服务架构的生产力曲线已经到达交叉点，此时开始进行微服务化才是有收益的。关于复杂度的问题，我们将在“[治理：理解系统复杂性](/methodology/forward-msa/governance.html)”一节中更具体地探讨。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/methodology/forward-msa/images/line.png)
+![](../../../../_assets/855b6df332b33a19ea944988.png)
 图 16-2 微服务与单体的生产力随复杂度变化的曲线
 :::
 

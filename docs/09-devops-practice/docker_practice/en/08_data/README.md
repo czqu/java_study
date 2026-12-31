@@ -3,7 +3,7 @@
 A container’s writable layer is deleted with the container. Data that must persist, be shared between containers, or stay off disk belongs in a mount outside that layer. Docker offers three common types of mounts, which differ in where the data is kept (Figure 8-1).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/08_data/_images/types-of-mounts.svg" alt="A bind mount keeps data at any path on the host, a volume in a directory managed by Docker, and tmpfs in host memory. Paths without a mount go to the container’s writable layer">
+  <img src="../../../../_assets/f9a2cf163198961c561b1d2e.svg" alt="A bind mount keeps data at any path on the host, a volume in a directory managed by Docker, and tmpfs in host memory. Paths without a mount go to the container’s writable layer">
 </p>
 
 Figure 8-1. Bind mounts use host paths, volumes use Docker-managed storage, and tmpfs mounts use memory.

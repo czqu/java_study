@@ -22,7 +22,7 @@ weight: 1
 ## 2 基本流程与工作原理
 这个示例演示了如何将 Dubbo 开发的应用部署在 Istio 体系下，以实现 Envoy 对 Dubbo 服务的自动代理，示例总体架构如下图所示。
 
-![thinsdk](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/mesh/thinsdk-envoy.png)
+![thinsdk](../../../../../../../../../../_assets/2173b765c5509f79ad5947fb.png)
 
 完成示例将需要的步骤如下：
 

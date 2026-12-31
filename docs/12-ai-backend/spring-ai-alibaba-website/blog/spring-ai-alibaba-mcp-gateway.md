@@ -29,7 +29,7 @@ Spring AI Alibaba MCP Gateway 模块的动态代理能力可以理解成是 higr
 ## 实现原理
 附一张启动流程图，目前程序代码兼容了 nacos 2.x 版本以及 nacos 3.x 版本的能力。区别在于 nacos 2.x 版本目前需要通过 configService 来获取 mcp registry 相关信息，而 nacos 3.x 版本提供了 mcp 相关的 openapi，可以通过调用 api 接口的方式来获取相关信息。
 
-![Spring AI Alibaba MCP Gateway](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-gateway/spring-ai-alibaba-mcp-gateway.png)
+![Spring AI Alibaba MCP Gateway](../../../_assets/f6f6355c4a436baad1f12fe6.webp)
 
 动态的 mcp server 暴露出来的是标准的 mcp 协议的内容，基于 spring ai + mcp 官方 sdk 的能力，目前 java 版本 sdk 暂不支持 streamable http。
 
@@ -42,11 +42,11 @@ Spring AI Alibaba MCP Gateway 模块的动态代理能力可以理解成是 higr
 
 1. 在 nacos 中进入 mcp 列表管理功能，创建一个 mcp server。
 
-![Image](https://intranetproxy.alipay.com/skylark/lark/0/2025/png/54037/1747986476230-5a84634f-7d75-4745-a425-1b585ff08992.png)
+![Image](../../../_assets/6559fad29bbb0b29a1e7ba5c.webp)
 
 2. 在 mcp server 中添加 tools 相关内容，表明要暴露的 tools 信息
 
-![Image](https://intranetproxy.alipay.com/skylark/lark/0/2025/png/54037/1747986480357-58081f37-3acf-485a-90cc-69cae9345d59.png)
+![Image](../../../_assets/c8d7bc24570dfa2b618d5fdc.webp)
 
 3. 在 tools 信息中，需要配置一个 request template。格式与 higress 目前支持的格式完全兼容
 
@@ -109,7 +109,7 @@ Spring AI Alibaba MCP Gateway 模块的动态代理能力可以理解成是 higr
 
 3. 启动服务之后，会读取 nacos 中持有的 mcp server 相关配置信息，对外暴露出来，供 mcp client 进行调用
 
-![Spring AI Alibaba MCP Gateway](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-gateway/mcp-inspector.png)
+![Spring AI Alibaba MCP Gateway](../../../_assets/6d1e1a1da5548457133f3cd3.webp)
 
 ## 总结
 Spring AI Alibaba MCP 联合 Nacos，解决了企业级 AI Agent 的应用与落地场景中 MCP 分布式部署与动态更新的关键问题，其中包括流量的负载均衡、节点变更动态感知等关键解决方案，可阅读本公众号上一篇文章了解详情。

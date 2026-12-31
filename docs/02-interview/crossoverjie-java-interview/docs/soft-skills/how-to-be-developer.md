@@ -1,4 +1,4 @@
-![](https://i.loli.net/2019/07/19/5d313ea44cb8b81194.jpg)
+![](../../../../_assets/b00cd5799feff07c007d4e2f.webp)
 
 ## 前言
 
@@ -219,7 +219,7 @@ Java 基础则是走向 Java 高级的必经之路。
 
 这些是我最近看的书：
 
-![IMG_2387.JPG](https://i.loli.net/2018/08/12/5b6fd28576e0b.jpg)
+![IMG_2387.JPG](../../../../_assets/068147d77cc0067148456f17.webp)
 
 
 看书又会涉及到电子书和纸质书的区别，我个人比较喜欢纸质书。毕竟我可以方便的记笔记以及可以随时切换章节。最主要的还是从小养成的闻书香的习惯。
@@ -326,7 +326,7 @@ Java 基础则是走向 Java 高级的必经之路。
 
 ## 思维导图
 
-![](https://i.loli.net/2019/07/19/5d313eafdee9c64439.jpg)
+![](../../../../_assets/501e9ffcf1a216d749f0569a.webp)
 
 结合上文产出了一个思维导图更直观些。
 
@@ -340,6 +340,6 @@ Java 基础则是走向 Java 高级的必经之路。
 
 上文大部分的知识点都有维护在 GitHub 上，感兴趣的朋友可以自行查阅：
 
-![](https://i.loli.net/2019/07/19/5d313eb45ba5b49307.jpg)
+![](../../../../_assets/8f39b519c543439ab73983e0.webp)
 
 [https://github.com/crossoverJie/JCSprout](https://github.com/crossoverJie/JCSprout)

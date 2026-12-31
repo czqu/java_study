@@ -83,7 +83,7 @@ public class MainApplication {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220720-fastjson2-quickstart/json.png)
+![](../../../../../_assets/fb6f21c7004ca367dbee669e.png)
 
 ### JSON 解析为 Java 对象
 
@@ -100,7 +100,7 @@ public class MainApplication {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220720-fastjson2-quickstart/json2java.png)
+![](../../../../../_assets/5186e36e14b430062b65d662.png)
 
 ### JSON 解析为 JSONObject
 
@@ -117,7 +117,7 @@ public class MainApplication {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220720-fastjson2-quickstart/json2obj.png)
+![](../../../../../_assets/b8cfca7871c10894fc5a2782.png)
 
 ### JSON 解析为 JSONArray
 
@@ -134,7 +134,7 @@ public class MainApplication {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220720-fastjson2-quickstart/json-array.png)
+![](../../../../../_assets/047418133144c6362e92a781.png)
 
 ## 总结
 

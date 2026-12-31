@@ -1675,7 +1675,7 @@ More will be required in high-throughput systems.
 The memory footprint pattern of quorum queues will typically look like this:
 
 <figure>
-![Quorum Queues memory usage pattern](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/quorum-queues/quorum-queue-memory-usage-pattern.png)
+![Quorum Queues memory usage pattern](../../../../_assets/e37c1a0912eeeb4fb7ce9f5a.webp)
 </figure>
 
 ### Log Compaction

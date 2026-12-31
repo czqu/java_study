@@ -10,7 +10,7 @@ Return the maximum number of water bottles you can drink.
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2020/07/01/sample_1_1875.png](https://assets.leetcode.com/uploads/2020/07/01/sample_1_1875.png)
+![https://assets.leetcode.com/uploads/2020/07/01/sample_1_1875.png](../../../../_assets/563cefe1749ed826b0d653c6.webp)
 
     Input: numBottles = 9, numExchange = 3
     Output: 13
@@ -19,7 +19,7 @@ Return the maximum number of water bottles you can drink.
 
 **Example 2**:
 
-![https://assets.leetcode.com/uploads/2020/07/01/sample_2_1875.png](https://assets.leetcode.com/uploads/2020/07/01/sample_2_1875.png)
+![https://assets.leetcode.com/uploads/2020/07/01/sample_2_1875.png](../../../../_assets/a1f07b83f679482f2f9dfa80.webp)
 
     Input: numBottles = 15, numExchange = 4
     Output: 19

@@ -13,7 +13,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Secret（密文对象）用于保存少量敏感信息（如密码、token、密钥等），相比直接写入 Pod spec 或镜像，更安全灵活。Secret 支持多种用法，提升了敏感数据的隔离与访问控制能力。
 
-![Secret 的使用流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/secret/secret-consumption-paths.svg)
+![Secret 的使用流程](../../../../_assets/516b4c41947b3d9984ca940d.svg)
 
 Secret 可通过以下方式被 Pod 使用：
 
@@ -258,7 +258,7 @@ kubectl create token my-service-account --duration=1h
 
 ## Secret 生命周期与安全
 
-![Secret 生命周期与节点分发](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/secret/secret-node-distribution.svg)
+![Secret 生命周期与节点分发](../../../../_assets/f992748365367140b36d5750.svg)
 
 - Secret 仅在被 Pod 消费时分发到节点
 - Secret 文件存储于 tmpfs，不落盘

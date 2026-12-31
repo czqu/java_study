@@ -28,7 +28,7 @@ This page covers three practices that protect the dependency layer:
 2. *Verify checksums:* confirm that every artifact you download matches an expected fingerprint (integrity).
 3. *Verify signatures:* confirm that every artifact you download was actually published by the party you expect (provenance).
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/securing-builds/securing-dependencies-1.png[]
+image::../../../../_assets/79c4c3950d5e7395e275d2c7.webp[]
 
 Screening tells you whether the dependencies you have chosen contain publicly reported bugs.
 Verification tells you whether the artifacts you actually receive are the ones you meant to receive.

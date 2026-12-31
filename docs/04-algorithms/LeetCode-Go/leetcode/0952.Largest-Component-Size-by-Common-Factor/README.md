@@ -15,21 +15,21 @@ Return the size of the largest connected component in the graph.
     Input: [4,6,15,35]
     Output: 4
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/01/ex1.png)
+![](../../../../_assets/2f3deb922f9ae002a4084478.png)
 
 **Example 2:**
 
     Input: [20,50,9,63]
     Output: 2
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/01/ex2.png)
+![](../../../../_assets/f5884af91e2617c6ab0934aa.png)
 
 **Example 3:**
 
     Input: [2,3,6,7,4,12,21,39]
     Output: 8
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/12/01/ex3.png)
+![](../../../../_assets/0be705ad03a6a8600478409d.webp)
 
 **Note:**
 

@@ -42,7 +42,7 @@ export const ExclusiveGroup = ({ name, children }) => {
   <div>
     <div className="ch-image-lg">
       <Frame>
-        ![ClickHouse 数据仓储架构](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/onboard/discover/use_cases/data-warehousing.webp)
+        ![ClickHouse 数据仓储架构](../../../../../_assets/32e96155668d8a741e71abec.webp)
       </Frame>
     </div>
   </div>

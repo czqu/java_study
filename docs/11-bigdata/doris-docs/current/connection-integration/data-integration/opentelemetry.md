@@ -21,7 +21,7 @@ OpenTelemetry（简称 OTel）是一个中立厂商的开源可观测性框架�
 
 OpenTelemetry 提供框架和可观测性数据采集 SDK，使应用程序和系统可以在不同编程语言、基础设施和运行时环境中完成监测。Doris 可以作为 OpenTelemetry 的存储后端，提供高性能、低成本、统一的可观测性数据存储和分析能力。整体架构如下：
 
-![Doris Opentelemetry Integration](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/opentelemetry/opentelemetry.jpg)
+![Doris Opentelemetry Integration](../../../../../_assets/c85028bcc397f4fef2b1e4ce.webp)
 
 ## 适用场景与接入流程
 

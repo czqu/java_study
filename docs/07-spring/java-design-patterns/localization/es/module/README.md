@@ -153,7 +153,7 @@ Console Output: Hello, Module Pattern!
 ```
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/module/etc/module.png "Module")
+![alt text](../../../../../_assets/384c6cf3f0b5caeeafdec202.png "Module")
 
 ## Aplicabilidad
 El patrón Módulo puede considerarse un patrón de creación y un patrón estructural. Gestiona la creación y organización de otros elementos, y los agrupa como lo hace el patrón estructural.

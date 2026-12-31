@@ -21,11 +21,11 @@ zh_tags:
 Skywalking是一款国内开源的应用性能监控工具，支持对分布式系统的监控、跟踪和诊断。
 
 它提供了如下的主要功能特性：
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl48z91szj30t90hvmyo.jpg)
+![](../../../../../_assets/6a7f8fbe221fd96869d4d635.webp)
 
 ### Skywalking 技术架构
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl497pc5dj30tw0esabr.jpg)
+![](../../../../../_assets/1902e6f877dbb542723387c5.webp)
 
 SW总体可以分为四部分：
 
@@ -43,7 +43,7 @@ SW总体可以分为四部分：
 
 从skywalking支持环境变量配置加载，在启动的时候优先读取环境变量中的相关配置。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl49air42j30tw0k0tbw.jpg)
+![](../../../../../_assets/6374341f024dcbcac42ad0b4.webp)
 
 - agent.namespace: 跨进程链路中的header，不同的namespace会导致跨进程的链路中断
 - agent.service_name:一个服务（项目）的唯一标识，这个字段决定了在sw的UI上的关于service的展示名称
@@ -61,7 +61,7 @@ Collector支持集群部署，zookeeper、kubernetes（如果你的应用是部�
 
 **Collector端口设置**
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl496t7kuj30tu0azabr.jpg)
+![](../../../../../_assets/9ad93379ac04a46dc9f533ff.webp)
 
 - downsampling: 采样汇总统计维度，会分别按照分钟、【小时、天、月】（可选）来统计各项指标数据。
 - 通过设置TTL相关配置项可以对数据进行自动清理。
@@ -76,13 +76,13 @@ UI使用rest http通信，agent在大多数场景下使用grpc方式通信，在
 
 在application.yml中配置的storage模块配置中选择要使用的数据库类型，并填写相关的配置信息。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl48yfewej30u00dm42a.jpg)
+![](../../../../../_assets/5f0a015cb93baf4b041492cd.webp)
 
 **Collector Receiver**
 
 Receiver是Skywalking在6.x提出的新的概念，负责从被监控的系统中接受指标数据。用户完全可以参照OpenTracing规范来上传自定义的监控数据。Skywalking官方提供了service-mesh、istio、zipkin的相关能力。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl4978f3fj30ty0dz76h.jpg)
+![](../../../../../_assets/13906a803277acc3e81b8359.webp)
 
 现在Skywalking支持服务端采样，配置项为sampleRate，比例采样，如果配置为5000则采样率就是50%。
 
@@ -90,7 +90,7 @@ Receiver是Skywalking在6.x提出的新的概念，负责从被监控的系统�
 
 关于服务采样配置的一点建议，如果Collector以集群方式部署，比如：Acollector和Bcollector，建议Acollector.sampleRate = Bcollector.sampleRate。如果采样率设置不相同可能会出现数据丢失问题。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl495ce6zj30lm0jqwfm.jpg)
+![](../../../../../_assets/06b6df5f9bab786079480903.webp)
 
 假设Agent端将所有数据发送到后端Collector处，A采样率设置为30%，B采样率为50%。
 
@@ -106,7 +106,7 @@ Receiver是Skywalking在6.x提出的新的概念，负责从被监控的系统�
 
 我们简单模拟一次服务之间的调用。新建两个服务，service-provider以及service-consumer，服务之间简单的通过Feign Client 来模拟远程调用。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl498m9caj30th0e1wfn.jpg)
+![](../../../../../_assets/62acd2de0f7e46d33f1137df.webp)
 
 从图中可以看到:
 
@@ -126,13 +126,13 @@ Skywalking通过业务调用监控进行依赖分析，提供给我们了服务�
 
 我们在之前看到consumer节点服务中发生了错误，让我们一起来定位下错误是发生在了什么地方又是什么原因呢？
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl499mksxj30tq0drjsq.jpg)
+![](../../../../../_assets/fd3d6aaad16067fa2f5cafc5.webp)
 
 在每一条trace的信息中都可以看到当前请求的时间、GloableId、以及请求被调用的时间。我们分别看一看正确的调用和异常的调用。
 
 ### Trace调用链路监控
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl494ki2uj30tu09ewfb.jpg)
+![](../../../../../_assets/34264a38c8822f9ee025b197.webp)
 
 图示展示的是一次正常的响应，这条响应总耗时19ms，它有4个span：
 
@@ -150,13 +150,13 @@ Skywalking通过业务调用监控进行依赖分析，提供给我们了服务�
 - HttpMethod: GET
 - Url: http://192.168.16.125:10002/demo2/stores
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl494v1kaj30tw0ksdhf.jpg)
+![](../../../../../_assets/0843b445802ae6c2770dfa5c.webp)
 
 这是一次正常的请求调用Trace日志，可能我们并不关心正常的时候，毕竟一切正常不就是我们期待的么！
 
 我们再来看下，异常状态下我们的Trace以及Span又是什么样的呢。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl495t7hrj30tx0asgmh.jpg)
+![](../../../../../_assets/56ce39e79b6f0681b8e56e37.webp)
 
 发生错误的调用链中Span中的is error标识变为true，并且在名为Logs的TAB中可以看到错误发生的具体原因。根据异常情况我们就可以轻松定位到影响业务的具体原因，从而快速定位问题，解决问题。
 
@@ -176,7 +176,7 @@ Skywalking还可以查看具体Service的性能指标，根据相关的性能指
 - CPM: 每分钟调用次数
 - Avg Response Time: 平均响应时间
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl49a0prgj30tz0cet98.jpg)
+![](../../../../../_assets/ba87318114429b81b1eb3146.webp)
 
 从应用整体外部来看我们可以监测到应用在一定时间段内的
 
@@ -188,7 +188,7 @@ Skywalking还可以查看具体Service的性能指标，根据相关的性能指
 
 ### Service JVM信息监控
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl48ytfc0j30ty087t95.jpg)
+![](../../../../../_assets/837adba68d9cedb0d6a29f88.webp)
 
 还可以监控到Service运行时的CPU、堆内存、非堆内存使用率、以及GC情况。这些信息来源于JVM。注意这里的数据可不是机器本身的数据。
 
@@ -202,7 +202,7 @@ Skywalking还可以查看具体Service的性能指标，根据相关的性能指
 
 先来看一下告警的规则配置。在alarm-settings.xml中可以配置告警规则，告警规则支持自定义。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl4997b8rj30tn08dq3p.jpg)
+![](../../../../../_assets/5817cc5c5668a773757c585b.webp)
 
 一份告警配置由以下几部分组成：
 
@@ -218,13 +218,13 @@ Skywalking还可以查看具体Service的性能指标，根据相关的性能指
 
 Skywalking通过HttpClient的方式远程调用在配置项webhooks中定义的告警通知服务地址。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl49871dsj30tx087myl.jpg)
+![](../../../../../_assets/87fd2eda08072974994473f7.webp)
 
 了解了SW所传送的数据格式我们就可以对告警信息进行接收处理，实现我们需要的告警通知服务啦！
 
 我们将一个服务停掉，并将另外一个服务的某个对外暴露的接口让他休眠一定的时间。然后调用一定的次数观察服务的状态信息以及告警情况。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-03-monitor-microservice/0081Kckwly1gkl496dosuj30ty04ogmu.jpg)
+![](../../../../../_assets/0dde0446620bb56bfa8aaccc.webp)
 
 # 总结
 

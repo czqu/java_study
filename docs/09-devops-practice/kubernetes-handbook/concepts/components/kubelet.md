@@ -78,7 +78,7 @@ cAdvisor 通过其所在节点机的 4194 端口暴露一个简单的 UI。
 - 默认策略是 none，等同于内存控制策略未开启；
 - static 策略：为 Pod 分配 NUMA 内存并确保 Guaranteed Pod 预留足够的内存（Kubelet 状态保存在 `/var/lib/kubelet/memory_manager_state` 文件中）。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/concepts/components/kubelet-memory-manager.png)
+![](../../../../_assets/a3a5783b3b41e5297ed805cb.webp)
 
 ## Kubelet Eviction（驱逐）
 
@@ -142,7 +142,7 @@ Kubelet 定期（`housekeeping-interval`）检查系统的资源是否达到了�
 
 Container Runtime Interface（CRI）是 Kubernetes v1.5 引入的容器运行时接口，它将 Kubelet 与容器运行时解耦，将原来完全面向 Pod 级别的内部接口拆分成面向 Sandbox 和 Container 的 gRPC 接口，并将镜像管理和容器管理分离到不同的服务。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/cri%20%284%29.png)
+![](../../../../_assets/30127afc34c8cbeb57e0d677.webp)
 
 CRI 最早从从 1.4 版就开始设计讨论和开发，在 v1.5 中发布第一个测试版。在 v1.6 时已经有了很多外部容器运行时，如 frakti 和 cri-o 等。v1.7 中又新增了 cri-containerd 支持用 Containerd 来管理容器。
 
@@ -204,11 +204,11 @@ Kubelet 作为 CRI 的客户端，而容器运行时则需要实现 CRI 的服�
 * 容器执行引擎，如 dockershim、rkt 等（注：rkt 暂未完成 CRI 的迁移）
 * 网络插件，目前支持 CNI 和 kubenet
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/kubelet%20%283%29.png)
+![](../../../../_assets/80d67160f5d974ac9ac5b255.webp)
 
 ### Pod 启动流程
 
-![Pod Start](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/pod-start%20%281%29.png)
+![Pod Start](../../../../_assets/8eb4817c7f6783552df8a340.webp)
 
 ### 查询 Node 汇总指标
 

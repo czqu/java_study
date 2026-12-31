@@ -7,7 +7,7 @@
 ### Step1: Start NameServer
 1. The startup class for NameServer is located in `org.apache.rocketmq.namesrv.NamesrvStartup`.
 2. Add environment variable `ROCKETMQ_HOME=<rocketmq repository directory>` in `Idea-Edit Configurations`.
-![Idea_config_nameserver.png](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/Idea_config_nameserver.png)
+![Idea_config_nameserver.png](../../../../_assets/6decbcc19a99941e2a12aaf8.webp)
 3. Run NameServer and if the following log output is observed, it indicates successful startup.
 ```shell
 The Name Server boot success. serializeType=JSON, address 0.0.0.0:9876
@@ -29,7 +29,7 @@ flushDiskType = ASYNC_FLUSH
 namesrvAddr = 127.0.0.1:9876
 ```
 3. Add the runtime parameter `-c /Users/xxx/rocketmq/conf/broker.conf` and the environment variable `ROCKETMQ_HOME=<rocketmq repository directory>` in `Idea-Edit Configurations`.
-![Idea_config_broker.png](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/Idea_config_broker.png)
+![Idea_config_broker.png](../../../../_assets/be718ca85e90604e7d212e23.webp)
 4. Run the Broker and if the following log is observed, it indicates successful startup.
 ```shell
 The broker[broker-a,192.168.1.2:10911] boot success...

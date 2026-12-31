@@ -38,7 +38,7 @@
 
 ### Collection
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-collection.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/0eee264c9ad70bb7d458d8b5.webp" width="760px"/> </div><br>
 
 #### 1. Set
 
@@ -60,7 +60,7 @@
 
 ### Map
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-map.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/6cc5414a6f883ec6f8a2e856.webp" width="760px"/> </div><br>
 
 - TreeMap：基于红黑树实现；
 - HashMap：基于哈希表实现；
@@ -80,7 +80,7 @@
 
 ### 迭代器模式
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-iterator.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/96aa7778ee457e846b8c5da9.webp" width="760px"/> </div><br>
 
 Collection 继承了 Iterable 接口，其中的 iterator() 方法能够产生一个 Iterator 对象，通过这个对象就可以迭代遍历 Collection 中的元素。
 
@@ -147,7 +147,7 @@ public class ArrayList<E> extends AbstractList<E>
 private static final int DEFAULT_CAPACITY = 10;
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-arraylist.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/51d3b1a7778c5ca6b00fd6a1.webp" width="760px"/> </div><br>
 
 #### 2. 扩容
 
@@ -269,7 +269,7 @@ transient Node<E> first;
 transient Node<E> last;
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-linkedlist.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/81f27f9ae4d4dc4b5a55213e.webp" width="760px"/> </div><br>
 
 #### 2. 与 ArrayList 的比较
 
@@ -424,7 +424,7 @@ CopyOnWriteArrayList 的读操作不加锁，也不会被写操作阻塞，适�
 
 内部包含了一个 Node 类型的数组 table，数组中的每个位置被当成一个桶。Node 存储着键值对，从 next 字段可以看出 Node 是一个链表节点，一个桶存放一个链表。HashMap 使用拉链法来解决冲突，同一个链表中存放桶下标相同的 Node。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-hashmap.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/34d9baea5de429f83628e53f.webp" width="760px"/> </div><br>
 
 ```java
 transient Node<K,V>[] table;
@@ -458,7 +458,7 @@ map.put("K3", "V3");
 - 计算键值对所在的桶；
 - 在链表上顺序查找，时间复杂度显然和链表的长度成正比。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-chaining.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/05df1c4e5d88c79a3a590cf9.webp" width="760px"/> </div><br>
 
 拉链法之外，解决哈希冲突的常见方法还有：
 
@@ -471,7 +471,7 @@ map.put("K3", "V3");
 
 put() 调用 putVal()，过程如下，右侧用前面的 K1、K2、K3 各走一个分支：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/hashmap-put.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/521279cb71e3c36a07bb4f3e.webp" width="760px"/> </div><br>
 
 1. 用 hash() 计算哈希值，键为 null 时哈希值为 0，所以 null 键总是放在 0 号桶；table 为空时先调用 resize() 创建数组，数组到第一次 put 时才分配；
 2. 用 (n - 1) & hash 计算桶下标（相当于对数组长度取模，见[确定桶下标](#4-确定桶下标)），桶为空时直接放入新节点；
@@ -568,7 +568,7 @@ HashMap 的空间开销也要考虑。例如一个 HashMap\<String, Long\> 放�
 
 resize() 就利用了这个性质：遍历旧桶中的链表，按 (hash & oldCap) 是否为 0 把节点分到 lo、hi 两条链表，分别放到新数组的 j 和 j + oldCap 位置，链表中节点的相对顺序保持不变。例如 Integer 键 5、21、37、53 的哈希值就是它们自身，容量 16 时都在 5 号桶，扩容后 5、37 留在 5 号桶，21、53 移到 21 号桶（JDK 21 实测，见[附录 A5](#a5-hashmap-的扩容时机与-hashtable)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/hashmap-resize.png" width="620px"/> </div><br>
+<div align="center"> <img src="../../../_assets/0ac11a19216cef4ed885263c.webp" width="620px"/> </div><br>
 
 #### 7. 计算数组容量
 
@@ -605,7 +605,7 @@ HashMap 不是线程安全的。数据放好并安全发布（例如赋给 final
 
 JDK 1.7 的问题更严重：扩容时把节点逐个插入新链表的头部，顺序会反转，两个线程同时扩容时链表可能形成环，之后在这个桶上的 get 会陷入死循环。例如桶中为 B → A，线程 1 读到 e = B、next = A 后暂停；线程 2 完成扩容，新链表反转为 A → B，A.next 指向了 B；线程 1 继续时依次放入 B、A，又沿 A.next 取回 B 再放入一次，把 B.next 设为 A，B 和 A 互相指向（按 JDK 7 的 transfer() 模拟，见[附录 A6](#a6-jdk-17-hashmap-扩容成环的模拟)）。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/hashmap-jdk7-loop.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/7e076d41ea6312d62f1546bd.webp" width="760px"/> </div><br>
 
 JDK 1.8 改为尾插法，扩容时保持链表原来的顺序，不会再因为头插法成环，但并发写入仍然会丢失数据；链表转为红黑树时还可能破坏树的结构，实测中出现过线程抛出 ClassCastException，以及线程在 TreeNode.treeify() 中一直循环不返回的情况（见[附录 A2](#a2-hashmap-的并发写入)）。多线程环境应该使用 ConcurrentHashMap。
 
@@ -636,7 +636,7 @@ static class Node<K,V> implements Map.Entry<K,V> {
 
 JDK 1.7 使用分段锁（Segment）来实现并发更新：每个 Segment 继承自 ReentrantLock，维护着自己的 HashEntry 数组，多个线程可以同时访问不同 Segment 中的桶，并发度与 Segment 数量相等，默认为 16。源码见[进阶：JDK 1.7 的存储结构](Java%20容器%20-%20进阶.md#jdk-17-的存储结构)。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jcol-chm7.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/693150e7416f8f67900b5d94.webp" width="760px"/> </div><br>
 
 JDK 1.8 去掉了 Segment，锁的粒度缩小到每个桶。put 的过程如下：
 
@@ -648,7 +648,7 @@ JDK 1.8 去掉了 Segment，锁的粒度缩小到每个桶。put 的过程如下
 
 例如扩容已经迁移完 10～15 号桶时，三个线程同时 put，键分别落在空桶、已迁移的桶和还没迁移的非空桶，分别走第 2、3、4 步，不需要争同一把锁：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/chm8-put.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/eb09abb68e111380800c9768.webp" width="760px"/> </div><br>
 
 需要注意的是，迁移线程也要锁住旧桶的头节点，扩容期间 put 可能要等这个桶迁移完，或者先帮忙迁移一段，耗时会变长。
 
@@ -811,7 +811,7 @@ public static void main(String[] args) {
 
 每一步之后链表的状态如下，get(1) 把 1 移到尾部，所以放入 4 时被删除的是 2 而不是 1：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/lhm-lru-steps.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/4ea98238ad3773eca7fe84f3.webp" width="760px"/> </div><br>
 
 面试中常要求不用 LinkedHashMap，自己用 HashMap 加双向链表实现，见[缓存 · LRU](缓存.md#七lru)。
 

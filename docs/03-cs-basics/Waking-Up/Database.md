@@ -185,7 +185,7 @@ delete;
 
 ### 列举几种表连接方式？
 
-![SQL连接](https://raw.githubusercontent.com/wolverinn/Waking-Up/cf692b53e1b3d1b740a97dab0e4e71db801daf33/_v_images/20191207081711185_20242.png)
+![SQL连接](../../_assets/c2a6b0781b6c94eee445d1bf.webp)
 
 - 内连接（Inner Join）：仅将两个表中满足连接条件的行组合起来作为结果集
   - 自然连接：只考虑属性相同的元组对；

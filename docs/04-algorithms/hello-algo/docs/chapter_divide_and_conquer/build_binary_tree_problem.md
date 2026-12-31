@@ -4,7 +4,7 @@
 
     给定一棵二叉树的前序遍历 `preorder` 和中序遍历 `inorder` ，请从中构建二叉树，返回二叉树的根节点。假设二叉树中没有值重复的节点（如下图所示）。
 
-![构建二叉树的示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/build_tree_example.svg)
+![构建二叉树的示例数据](../../../../_assets/571a9e43362e41dfdba4484a.svg)
 
 ### 判断是否为分治问题
 
@@ -29,7 +29,7 @@
 2. 查找根节点 3 在 `inorder` 中的索引，利用该索引可将 `inorder` 划分为 `[ 9 | 3 | 1 2 7 ]` 。
 3. 根据 `inorder` 的划分结果，易得左子树和右子树的节点数量分别为 1 和 3 ，从而可将 `preorder` 划分为 `[ 3 | 9 | 2 1 7 ]` 。
 
-![在前序遍历和中序遍历中划分子树](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/build_tree_preorder_inorder_division.svg)
+![在前序遍历和中序遍历中划分子树](../../../../_assets/5eb38a6cd67c9e186ef82629.svg)
 
 ### 基于变量描述子树区间
 
@@ -51,7 +51,7 @@
 
 请注意，右子树根节点索引中的 $(m-l)$ 的含义是“左子树的节点数量”，建议结合下图理解。
 
-![根节点和左右子树的索引区间表示](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/build_tree_division_pointers.svg)
+![根节点和左右子树的索引区间表示](../../../../_assets/7814022ca5751a37ce1548cb.svg)
 
 ### 代码实现
 
@@ -64,35 +64,35 @@
 下图展示了构建二叉树的递归过程，各个节点是在向下“递”的过程中建立的，而各条边（引用）是在向上“归”的过程中建立的。
 
 === "<1>"
-    ![构建二叉树的递归过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step1.svg)
+    ![构建二叉树的递归过程](../../../../_assets/93eb976dd6fe57566b5eff60.svg)
 
 === "<2>"
-    ![built_tree_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step2.svg)
+    ![built_tree_step2](../../../../_assets/b48e4887c3c459e62a3b6392.svg)
 
 === "<3>"
-    ![built_tree_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step3.svg)
+    ![built_tree_step3](../../../../_assets/a5ca788bd0aeca0fd544211e.svg)
 
 === "<4>"
-    ![built_tree_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step4.svg)
+    ![built_tree_step4](../../../../_assets/1c18a6ccec4e3df9b6ce4879.svg)
 
 === "<5>"
-    ![built_tree_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step5.svg)
+    ![built_tree_step5](../../../../_assets/7eb735624c52d1708ccde4b4.svg)
 
 === "<6>"
-    ![built_tree_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step6.svg)
+    ![built_tree_step6](../../../../_assets/9f92a2a9254b8c569464c258.svg)
 
 === "<7>"
-    ![built_tree_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step7.svg)
+    ![built_tree_step7](../../../../_assets/ef085d165f83595ddd8da23a.svg)
 
 === "<8>"
-    ![built_tree_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step8.svg)
+    ![built_tree_step8](../../../../_assets/e32a734c6c3e073ab8a20992.svg)
 
 === "<9>"
-    ![built_tree_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_step9.svg)
+    ![built_tree_step9](../../../../_assets/98b97ea0ce6b84d8e0f7f968.svg)
 
 每个递归函数内的前序遍历 `preorder` 和中序遍历 `inorder` 的划分结果如下图所示。
 
-![每个递归函数中的划分结果](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_divide_and_conquer/build_binary_tree_problem.assets/built_tree_overall.svg)
+![每个递归函数中的划分结果](../../../../_assets/006e8caeae8693f483f69edd.svg)
 
 设树的节点数量为 $n$ ，初始化每一个节点（执行一个递归函数 `dfs()` ）使用 $O(1)$ 时间。**因此总体时间复杂度为 $O(n)$** 。
 

@@ -26,7 +26,7 @@ author: HeRaNO, Xeonacid, AzurIce
 
 向上调整的时间复杂度是 $O(\log n)$ 的．
 
-![二叉堆的插入操作](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/binary_heap_insert.svg)
+![二叉堆的插入操作](../../../../_assets/adbea15d6265d5f23879aa84.svg)
 
 ### 删除操作
 
@@ -56,7 +56,7 @@ author: HeRaNO, Xeonacid, AzurIce
 
 考虑使用一个序列 $h$ 来表示堆．$h_i$ 的两个儿子分别是 $h_{2i}$ 和 $h_{2i+1}$，$1$ 是根结点：
 
-![h 的堆结构](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/binary-heap-array.svg)
+![h 的堆结构](../../../../_assets/69d7b58eb841f1f2041dcce6.svg)
 
 参考代码：
 

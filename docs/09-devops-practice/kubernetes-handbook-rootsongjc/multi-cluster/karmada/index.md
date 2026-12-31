@@ -20,7 +20,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Karmada 系统由一个控制平面（Control Plane）和多个成员集群（Member Cluster）组成。控制平面各组件协同工作，将资源分发到成员集群，并收集其状态。
 
-![Karmada 架构：控制平面组件与成员集群](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/karmada/karmada-architecture.svg)
+![Karmada 架构：控制平面组件与成员集群](../../../../_assets/f39943dd79f198f540479e52.svg)
 
 ## 主要特性
 
@@ -47,7 +47,7 @@ Karmada 具备以下核心特性，适用于多云和大规模多集群场景：
 
 Karmada 的核心能力是根据策略将资源从控制平面传播到成员集群。流程如下：
 
-![Karmada 资源传播流程：从模板与策略到成员集群](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/karmada/karmada-resource-propagation-flow.svg)
+![Karmada 资源传播流程：从模板与策略到成员集群](../../../../_assets/4df8b3329536b4278d989fce.svg)
 
 简要步骤说明：
 
@@ -63,7 +63,7 @@ Karmada 的核心能力是根据策略将资源从控制平面传播到成员集
 
 下图展示了 Karmada 各类自定义资源（CRD）之间的关系：
 
-![Karmada 核心 CRD 之间的关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/karmada/karmada-crd-relationships.svg)
+![Karmada 核心 CRD 之间的关系](../../../../_assets/ed0a84880be93f6dae61b642.svg)
 
 ## 同步模式
 
@@ -118,7 +118,7 @@ Karmada 以标准 Kubernetes 资源定义为模板（如 Deployment、Service、
 
 ### Work 在整体流程中的位置
 
-![Work 对象在调度流程中的位置](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/karmada/work-object-in-scheduling-flow.svg)
+![Work 对象在调度流程中的位置](../../../../_assets/100d08605b1b1ce723fbb056.svg)
 `
 
 > 由此可见，**Work 并非业务资源本身，而是分发“任务描述”**。
@@ -220,7 +220,7 @@ kubectl get deployment nginx -n default --context member1
 
 Karmada 调度器基于插件框架，参考 Kubernetes 调度器，主要流程如下：
 
-![Karmada 调度系统：插件框架与调度流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/karmada/karmada-scheduler-framework.svg)
+![Karmada 调度系统：插件框架与调度流程](../../../../_assets/5d67107fb292a664f59cb710.svg)
 
 调度流程：
 
@@ -251,7 +251,7 @@ Karmada 调度器基于插件框架，参考 Kubernetes 调度器，主要流程
 
 下图展示了 Karmada 多集群部署的主要流程：
 
-![多集群部署流程时序图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/karmada/multi-cluster-deployment-sequence.svg)
+![多集群部署流程时序图](../../../../_assets/1839ff821c33faa5688eb3b3.svg)
 
 > 该流程清晰地展示了「模板 → 策略 → 调度 → 传播 → 状态汇聚」的完整生命周期。
 
@@ -351,7 +351,7 @@ status:
 
 下图总结了 Karmada 多集群调度与资源传播的核心机制：
 
-![Karmada 多集群调度与传播 Pipeline](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/karmada/karmada-propagation-pipeline.svg)
+![Karmada 多集群调度与传播 Pipeline](../../../../_assets/6367676dfec95bfd3185112f.svg)
 
 > ✅ 这就是 Karmada 的核心能力：**声明式多集群资源传播与调度闭环。**
 

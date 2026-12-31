@@ -36,7 +36,7 @@ Wikipedia says
 
 Flowchart
 
-![Transaction Script Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/transaction-script/etc/transaction-script-flowchart.png)
+![Transaction Script Pattern Flowchart](../../../_assets/b255c7361657426e964f5177.webp)
 
 ## Programmatic Example of Transaction Script Pattern in Java
 

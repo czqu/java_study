@@ -11,7 +11,7 @@ tags:
   - "Design Patterns"
 ---
 
-![Software Architecture Styles](https://assets.bytebytego.com/diagrams/0339-software-architecture-styles.png)
+![Software Architecture Styles](../../../../_assets/ef556cfea2784290dc454cfb.webp)
 
 In software development, architecture plays a crucial role in shaping the structure and behavior of software systems. It provides a blueprint for system design, detailing how components interact with each other to deliver specific functionality. They also offer solutions to common problems, saving time and effort and leading to more robust and maintainable systems.
 

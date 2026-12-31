@@ -37,7 +37,7 @@ Wikipedia says
 
 Flowchart
 
-![Version Number Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/version-number/etc/version-number-flowchart.png)
+![Version Number Pattern Flowchart](../../../_assets/24bb98c16ca1cf0709855a30.webp)
 
 ## Programmatic Example of Version Number Pattern in Java
 

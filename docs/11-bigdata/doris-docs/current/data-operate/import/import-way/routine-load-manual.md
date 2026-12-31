@@ -96,7 +96,7 @@ Routine Load 会持续消费 Kafka Topic 中的数据，写入 Doris 中。在 D
 
 Routine Load 的导入具体流程如下图所示：
 
-![Routine Load](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/routine-load.png)
+![Routine Load](../../../../../../_assets/0896d006c8dfe79451bf13d1.webp)
 
 整体流程如下：
 

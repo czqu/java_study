@@ -691,7 +691,7 @@ public class LRU<K,V> extends LinkedHashMap<K, V> implements Map<K, V>{
 }
 ````
 　　下图是程序的运行结果： 
-![](http://static.zybuluo.com/Rico123/gjz8mjvhkkhwjlzr5o8b27yv/LRU.png)
+![](../../../../../_assets/dd6895ec42e8ec31db9b1ba5.png)
 ## LinkedHashMap 有序性原理分析
 
 如前文所述，LinkedHashMap 增加了双向链表头结点header 和 标志位accessOrder两个属性用于保证迭代顺序。但是要想真正实现其有序性，还差临门一脚，那就是重写HashMap 的迭代器，其源码实现如下：

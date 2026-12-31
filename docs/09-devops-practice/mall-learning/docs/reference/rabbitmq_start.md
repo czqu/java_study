@@ -12,7 +12,7 @@ RabbitMQ是最受欢迎的开源消息中间件之一，在全球范围内被广
 
 我们先来了解下RabbitMQ中的相关概念，这里以5种消息模式中的`路由模式`为例。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_01.png)
+![](../../../../_assets/a2c603c30b9dcc678f6ee9ef.png)
 
 标志 | 中文名 | 英文名| 描述
 ----|----|----|----
@@ -33,15 +33,15 @@ topic | 通配符模式 |topic | 根据路由键的匹配规则发送消息
 
 - 安装Erlang，下载地址：http://erlang.org/download/otp_win64_21.3.exe
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_02.png)
+![](../../../../_assets/ca8546a1bfc4009176e21b44.png)
 
 - 安装RabbitMQ，下载地址：https://dl.bintray.com/rabbitmq/all/rabbitmq-server/3.7.14/rabbitmq-server-3.7.14.exe
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_03.png)
+![](../../../../_assets/85303a24fbda0f86256cbb54.png)
 
 - 安装完成后，进入RabbitMQ安装目录下的sbin目录；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_04.png)
+![](../../../../_assets/032eb75c4a4caad19bc0bf92.png)
 
 - 在地址栏输入cmd并回车启动命令行，然后输入以下命令启动管理功能。
 
@@ -49,7 +49,7 @@ topic | 通配符模式 |topic | 根据路由键的匹配规则发送消息
 rabbitmq-plugins enable rabbitmq_management
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_05.png)
+![](../../../../_assets/5f85cade81db999461ed985b.png)
 
 ### Linux下的安装
 
@@ -73,7 +73,7 @@ docker exec -it rabbitmq /bin/bash
 rabbitmq-plugins enable rabbitmq_management
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_11.png)
+![](../../../../_assets/f3f2be246c2ec79ea1b3ac5c.png)
 
 - 开启防火墙便于外网访问。
 
@@ -87,25 +87,25 @@ firewall-cmd --reload
 
 - 访问RabbitMQ管理页面地址，查看是否安装成功（Linux下使用服务器IP访问即可）：http://localhost:15672/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_06.png)
+![](../../../../_assets/56a54ec6bfb61bc74c7ab591.png)
 
 - 输入账号密码并登录，这里使用默认账号密码登录：guest guest
 
 - 创建帐号并设置其角色为管理员：mall mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_07.png)
+![](../../../../_assets/88ce83da612a74da4c6a452b.png)
 
 - 创建一个新的虚拟host为：/mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_08.png)
+![](../../../../_assets/8220cac4d7415beb7f39cb57.png)
 
 - 点击mall用户进入用户配置页面；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_09.png)
+![](../../../../_assets/5248b5a72b9d7517559c02b3.png)
 
 - 给mall用户配置该虚拟host的权限；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_10.png)
+![](../../../../_assets/df67b8d920622fac08291285.png)
 
 - 至此，RabbitMQ的配置完成。
 
@@ -119,7 +119,7 @@ firewall-cmd --reload
 
 #### 模式示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_12.png)
+![](../../../../_assets/7838ccd5654acb0fb4755616.png)
 
 #### Spring AMQP实现
 
@@ -246,9 +246,9 @@ public class RabbitController {
 
 - 运行后结果如下，可以发现生产者往队列中发送消息，消费者从队列中获取消息并消费。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_13.png)
+![](../../../../_assets/2f4f992af9d2a05ee3f141e2.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_14.png)
+![](../../../../_assets/c1ecbbd1ef10dfd5c46985d6.png)
 
 ### 工作模式
 
@@ -256,7 +256,7 @@ public class RabbitController {
 
 #### 模式示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_15.png)
+![](../../../../_assets/0c07a4065a765d17433a118b.png)
 
 #### Spring AMQP实现
 
@@ -389,11 +389,11 @@ public class RabbitController {
 
 - 运行后结果如下，可以发现生产者往队列中发送包含不同数量`.`号的消息，`instance 1`和`instance 2`消费者互相竞争，分别消费了一部分消息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_16.png)
+![](../../../../_assets/622a4da63f0d9734d807b5bd.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_17.png)
+![](../../../../_assets/6aafc84b0d1ebb5d00593dcc.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_18.png)
+![](../../../../_assets/801e791cf8805e150a7b635e.png)
 
 
 ### 发布/订阅模式
@@ -402,7 +402,7 @@ public class RabbitController {
 
 #### 模式示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_19.png)
+![](../../../../_assets/0430b52e14a4e561e4ec8385.png)
 
 #### Spring AMQP实现
 
@@ -550,11 +550,11 @@ public class RabbitController {
 
 - 运行后结果如下，可以发现生产者往队列中发送包含不同数量`.`号的消息，`instance 1`和`instance 2`同时获取并消费了消息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_20.png)
+![](../../../../_assets/1f361f7e2b136db11ea0a9d2.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_21.png)
+![](../../../../_assets/eb9e78f0000a4a2a212b6087.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_22.png)
+![](../../../../_assets/06ab58ce597ebeb3dc4c9cc3.png)
 
 ### 路由模式
 
@@ -562,7 +562,7 @@ public class RabbitController {
 
 #### 模式示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_23.png)
+![](../../../../_assets/77811fd17b5fee4f62272f61.png)
 
 #### Spring AMQP实现
 
@@ -723,11 +723,11 @@ public class RabbitController {
 
 - 运行后结果如下，可以发现生产者往队列中发送包含不同`路由键`的消息，`instance 1`获取到了`orange`和`black`消息，`instance 2`获取到了`green`和`black`消息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_24.png)
+![](../../../../_assets/e47d1ea5695e10ae418eb648.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_25.png)
+![](../../../../_assets/2147e0a1cd61e1921b1b4fd1.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_26.png)
+![](../../../../_assets/d7a806a877ef23ce3a2ba961.png)
 
 ### 通配符模式
 
@@ -740,7 +740,7 @@ public class RabbitController {
 
 #### 模式示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_27.png)
+![](../../../../_assets/56ab2094035405a3d73b7d78.png)
 
 #### Spring AMQP实现
 
@@ -899,11 +899,11 @@ public class RabbitController {
 
 - 运行后结果如下，可以发现生产者往队列中发送包含不同`路由键`的消息，`instance 1`和`instance 2`分别获取到了匹配的消息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_28.png)
+![](../../../../_assets/6bead14393ffc152165f30fb.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_29.png)
+![](../../../../_assets/1d78e643a16112f82af965bf.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_start_30.png)
+![](../../../../_assets/7bcbc1bd452bc9f7cc95e103.png)
 
 ## 参考资料
 

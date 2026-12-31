@@ -4,7 +4,7 @@
 
 平时接触过多线程开发的童鞋应该都或多或少了解过线程池，之前发布的《阿里巴巴 Java 手册》里也有一条：
 
-![](https://s2.loli.net/2024/05/21/H7oVe3Xqz8c2pWJ.png)
+![](../../../../_assets/0234b8eccd12287b7c49d881.webp)
 
 可见线程池的重要性。
 
@@ -67,7 +67,7 @@ threadPool.execute(new Job());
 
 在具体分析之前先了解下线程池中所定义的状态，这些状态都和线程的执行密切相关：
 
-![](https://s2.loli.net/2024/05/21/Kf7kDlFUQy816eV.png)
+![](../../../../_assets/1855d2bb65fad5d6f42fd748.webp)
 
 
 - `RUNNING` 自然是运行状态，指可以接受任务执行队列里的任务
@@ -78,12 +78,12 @@ threadPool.execute(new Job());
 
 用图表示为：
 
-![](https://s2.loli.net/2024/05/21/U2tQ3RWN5CnaquJ.png)
+![](../../../../_assets/4ff2dc1ea888341b7380c160.webp)
 
 
 然后看看 `execute()` 方法是如何处理的：
 
-![](https://s2.loli.net/2024/05/21/Fa6ogDun8wkbAes.png)
+![](../../../../_assets/45164a6442f6821d7c7e0808.webp)
 
 
 1. 获取当前线程池的状态。
@@ -95,7 +95,7 @@ threadPool.execute(new Job());
 
 这里借助《聊聊并发》的一张图来描述这个流程：
 
-![](https://s2.loli.net/2024/05/21/hNXE42uOroLlDRY.png)
+![](../../../../_assets/bf689202ec8ea0fa51856d02.webp)
 
 
 
@@ -210,7 +210,7 @@ public class TreadPoolConfig {
 
 其实 ThreadPool 本身已经提供了不少 api 可以获取线程状态：
 
-![](https://s2.loli.net/2024/05/21/8YJ9ULEWFfBqR2k.png)
+![](../../../../_assets/5755f383e2fd247d6dcdf592.webp)
 
 
 很多方法看名字就知道其含义，只需要将这些信息暴露到 SpringBoot 的监控端点中，我们就可以在可视化页面查看当前的线程池状态了。
@@ -218,9 +218,9 @@ public class TreadPoolConfig {
 
 甚至我们可以继承线程池扩展其中的几个函数来自定义监控逻辑：
 
-![](https://s2.loli.net/2024/05/21/l1YjPUmvFqeHW3n.png)
+![](../../../../_assets/1baca8e5b52f21a9a940baf4.webp)
 
-![](https://s2.loli.net/2024/05/21/jKGwm679LinTW3y.png)
+![](../../../../_assets/ff89c2ba5462b2ddcd9709dd.webp)
 
 
 看这些名称和定义都知道，这是让子类来实现的。
@@ -389,7 +389,7 @@ public class CommandUser extends HystrixCommand<String> {
 
 运行结果：
 
-![](https://s2.loli.net/2024/05/21/kJL2ZYFv4o6nP7y.png)
+![](../../../../_assets/bd19b9a43a24013f67abdc81.webp)
 
 
 可以看到两个任务分成了两个线程池运行，他们之间互不干扰。
@@ -404,7 +404,7 @@ public class CommandUser extends HystrixCommand<String> {
 
 通过刚才的构造函数也能证明：
 
-![](https://s2.loli.net/2024/05/21/uW1eDmV3CGipI2F.png)
+![](../../../../_assets/75f0ffb55cf29f3bb44e7d55.webp)
 
 
 还要注意的一点是：

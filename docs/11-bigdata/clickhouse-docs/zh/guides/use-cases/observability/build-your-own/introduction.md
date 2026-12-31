@@ -15,7 +15,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![简单 OTel](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-1.webp)
+    ![简单 OTel](../../../../../../../_assets/0f1ccecd27516609cbdd6306.webp)
   </Frame>
 </div>
 
@@ -103,7 +103,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![示例 trace](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-2.webp)
+    ![示例 trace](../../../../../../../_assets/1c74b3909c06134d40219f9a.webp)
   </Frame>
 </div>
 

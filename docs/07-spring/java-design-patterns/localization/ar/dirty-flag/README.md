@@ -15,7 +15,7 @@ tag:
 Avoid the costly re-acquisition of resources. Resources retain their identity, are stored in some fast-access storage, and are reused to avoid having to acquire them again.
 
 ## Class Diagram
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/dirty-flag/etc/dirty-flag.png "Dirty Flag")
+![alt text](../../../../../_assets/746f1b901b1204de6c54e5d8.png "Dirty Flag")
 
 ## Applicability
 Use the Dirty Flag pattern when

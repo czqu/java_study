@@ -150,7 +150,7 @@ TiDB Lightning 不兼容 [Placement Rules in SQL](/placement-rules-in-sql.md)。
 
 假设源集群有如下拓扑结构：
 
-![TiDB Lightning FAQ - 源集群拓扑结构](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-faq-source-cluster-topology.jpg)
+![TiDB Lightning FAQ - 源集群拓扑结构](../../../_assets/8054bb6684d4cb0c2c808f7a.webp)
 
 源集群中设置了这样的放置策略：
 
@@ -160,11 +160,11 @@ CREATE PLACEMENT POLICY p1 PRIMARY_REGION="us-east" REGIONS="us-east,us-west";
 
 **场景 1：**目标集群中有 3 个副本，且拓扑结构与源集群不同。在这种情况下，当 TiDB Lightning 在目标集群中创建放置策略时，TiDB Lightning 不会报错，但目标集群中的语义是错误的。
 
-![TiDB Lightning FAQ - 场景 1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-faq-situation-1.jpg)
+![TiDB Lightning FAQ - 场景 1](../../../_assets/aebf17ef1add2ba1ecdafe33.webp)
 
 **场景 2：**目标集群将 Follower 副本放置在区域 "us-mid" 的另一个 TiKV 节点上，且在拓扑结构中没有节点位于区域 "us-west" 中。在这种情况下，当 TiDB Lightning 在目标集群中创建放置策略时，TiDB Lightning 将报错。
 
-![TiDB Lightning FAQ - 场景 2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/lightning-faq-situation-2.jpg)
+![TiDB Lightning FAQ - 场景 2](../../../_assets/f8acc996b97c992d51a1df33.webp)
 
 **解决方法：**
 

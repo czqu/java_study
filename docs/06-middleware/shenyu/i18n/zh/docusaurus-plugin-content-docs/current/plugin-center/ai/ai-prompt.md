@@ -14,7 +14,7 @@ description: 在网关转发请求之前，使用 aiPrompt 插件为大模型请
 
 在 ShenYu Admin 中，先创建[选择器和规则](../../user-guide/admin-usage/selector-and-rule)。选择器决定哪些请求需要添加提示词。可以按路径或请求头匹配。若只对翻译服务生效，请指定对应路径。路径模式 `/**` 会匹配所有路径。
 
-![在选择器中设置匹配条件](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-prompt/ai-prompt-selector-zh.png)
+![在选择器中设置匹配条件](../../../../../../../../_assets/79aebd6d93e501734073c5ac.webp)
 
 在规则中配置提示词及其角色。
 
@@ -25,7 +25,7 @@ description: 在网关转发请求之前，使用 aiPrompt 插件为大模型请
 | `append` | 追加到原有消息之后的提示词。 |
 | `postRole` | 后置消息的 `role`。 |
 
-![配置前置和后置提示词](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-prompt/ai-prompt-rule-zh.png)
+![配置前置和后置提示词](../../../../../../../../_assets/c37e687f1663d1db91ee22b8.webp)
 
 `aiPrompt` 依赖 [aiProxy](./ai-proxy)。如果还启用了 [aiTokenLimiter](./ai-token-limiter)，请在“插件管理”中按以下顺序设置从小到大的 `sort` 值。
 
@@ -53,4 +53,4 @@ curl --location --request POST 'http://localhost:9195/ai/proxy/v1/chat/completio
 
 使用上面的翻译助手配置时，大模型会先收到系统指令，再收到请求中的英文句子。
 
-![通过网关调用大模型的响应示例](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/ai-prompt/ai-prompt-api.png)
+![通过网关调用大模型的响应示例](../../../../../../../../_assets/cabf4ce835477287090f95ea.webp)

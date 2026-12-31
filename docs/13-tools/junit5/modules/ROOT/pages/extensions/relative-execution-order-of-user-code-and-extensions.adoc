@@ -15,7 +15,7 @@ test method and will be repeated for every test method in the test class.
 
 [[diagram]]
 .User code and extension code
-image::https://raw.githubusercontent.com/junit-team/junit5/2768a843eb39d73ef3c6ec46542a1caad3d9d83b/documentation/modules/ROOT/images/extensions_lifecycle.png[]
+image::../../../../../../_assets/4280096c03f43cde716d782e.webp[]
 
 The following table further explains the sixteen steps in the
 <<diagram>> diagram.
@@ -238,7 +238,7 @@ PNG generated using ZenUML: https://app.zenuml.com
 
 See corresponding *.txt file in images folder for the source.
 ////
-image::https://raw.githubusercontent.com/junit-team/junit5/2768a843eb39d73ef3c6ec46542a1caad3d9d83b/documentation/modules/ROOT/images/extensions_DatabaseTestsDemo.png[caption='',title='DatabaseTestsDemo']
+image::../../../../../../_assets/dbef493bdfb0b616f245cac7.webp[caption='',title='DatabaseTestsDemo']
 
 JUnit Jupiter does **not** guarantee the execution order of multiple lifecycle methods
 that are declared within a _single_ test class or test interface. It may at times appear
@@ -310,7 +310,7 @@ PNG generated using ZenUML: https://app.zenuml.com
 
 See corresponding *.txt file in images folder for the source.
 ////
-image::https://raw.githubusercontent.com/junit-team/junit5/2768a843eb39d73ef3c6ec46542a1caad3d9d83b/documentation/modules/ROOT/images/extensions_BrokenLifecycleMethodConfigDemo.png[caption='',title='BrokenLifecycleMethodConfigDemo']
+image::../../../../../../_assets/937b896bdef8ee99d45fee9d.webp[caption='',title='BrokenLifecycleMethodConfigDemo']
 
 [TIP]
 ====

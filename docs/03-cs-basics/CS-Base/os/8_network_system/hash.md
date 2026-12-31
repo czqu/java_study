@@ -4,7 +4,7 @@
 
 在逛牛客网的面经的时候，发现有位同学在面微信的时候，被问到这个问题：
 
-![](https://img-blog.csdnimg.cn/img_convert/2ad888cd9ca79d8d68fbd7ff29a6e088.png)
+![](../../../../_assets/d8fc4a5063387976ccba6c67.png)
 
 第一个问题就是：**一致性哈希是什么，使用场景，解决了什么问题？**
 
@@ -12,7 +12,7 @@
 
 发车！
 
-![](https://img-blog.csdnimg.cn/img_convert/7de125e1b754aa50132e1fa385ad5c0a.png)
+![](../../../../_assets/b458dba5b775c47550367b52.webp)
 
 ## 如何分配请求？
 
@@ -20,13 +20,13 @@
 
 但是问题来了，现在有那么多个节点（后面统称服务器为节点，因为少一个字），要如何分配客户端的请求呢？
 
-![](https://img-blog.csdnimg.cn/img_convert/b752a4f8dcaab8ed4d941ebcc6f606c5.png)
+![](../../../../_assets/4d359dc7b940f61c0cfb3a16.webp)
 
 其实这个问题就是「负载均衡问题」。解决负载均衡问题的算法很多，不同的负载均衡算法，对应的就是不同的分配策略，适应的业务场景也不同。
 
 最简单的方式，引入一个中间的负载均衡层，让它将外界的请求「轮流」的转发给内部的集群。比如集群有 3 个节点，外界请求有 3 个，那么每个节点都会处理 1 个请求，达到了分配请求的目的。
 
-![](https://img-blog.csdnimg.cn/img_convert/d3279ad754257977f98e702cb156e9cf.png)
+![](../../../../_assets/0e33fd44d41e6f57d5d2ae14.webp)
 
 考虑到每个节点的硬件配置有所区别，我们可以引入权重值，将硬件配置更好的节点的权重值设高，然后根据各个节点的权重值，按照一定比重分配在不同的节点上，让硬件配置更好的节点承担更多的请求，这种算法叫做加权轮询。
 
@@ -56,17 +56,17 @@ hash(key) % 3
 
 举个例子，假设我们有一个由 A、B、C 三个节点组成分布式 KV 缓存系统，基于计算公式 `hash(key) % 3` 将数据进行了映射，每个节点存储了不同的数据：
 
-![](https://img-blog.csdnimg.cn/img_convert/025ddcaabece1f4b5823dfb1fb7340ef.png)
+![](../../../../_assets/cf1b7c811562de7ab4ca4cab.webp)
 
 现在有 3 个查询 key 的请求，分别查询 key-01，key-02，key-03 的数据，这三个 key 分别经过 hash() 函数计算后的值为 hash( key-01) = 6、hash( key-02) = 7、hash(key-03) = 8，然后再对这些值进行取模运算。
 
 通过这样的哈希算法，每个 key 都可以定位到对应的节点。
 
-![](https://img-blog.csdnimg.cn/img_convert/ed14c96417e08b4f916e0cd23d12b7bd.png)
+![](../../../../_assets/951384ebd4bd317cec7a6ef2.webp)
 
 当 3 个节点不能满足业务需求了，这时我们增加了一个节点，节点的数量从 3 变化为 4，意味取模哈希函数中基数的变化，这样会导致**大部分映射关系改变**，如下图：
 
-![](https://img-blog.csdnimg.cn/img_convert/392c54cfb9ec47f5191008aa1d27d6b5.png)
+![](../../../../_assets/d5ec125148c2bb40ba72342f.webp)
 
 比如，之前的 hash(key-01) % `3` = 0，就变成了 hash(key-01) % `4` = 2，查询 key-01 数据时，寻址到了节点 C，而 key-01 的数据是存储在节点 A 上的，不是在节点 C，所以会查询不到数据。
 
@@ -86,7 +86,7 @@ hash(key) % 3
 
 我们可以把一致哈希算法是对 2^32 进行取模运算的结果值组织成一个圆环，就像钟表一样，钟表的圆可以理解成由 60 个点组成的圆，而此处我们把这个圆想象成由 2^32 个点组成的圆，这个圆环被称为**哈希环**，如下图：
 
-![](https://img-blog.csdnimg.cn/img_convert/0ea3960fef48d4cbaeb4bec4345301e7.png)
+![](../../../../_assets/a89c1e122b91be27592c4b7f.webp)
 
 一致性哈希要进行两步哈希：
 
@@ -101,13 +101,13 @@ hash(key) % 3
 
 举个例子，有 3 个节点经过哈希计算，映射到了如下图的位置：
 
-![](https://img-blog.csdnimg.cn/img_convert/83d7f363643353c92d252e34f1d4f687.png)
+![](../../../../_assets/49e79c3fc96d0a1ca1816191.webp)
 
 接着，对要查询的 key-01 进行哈希计算，确定此 key-01 映射在哈希环的位置，然后从这个位置往顺时针的方向找到第一个节点，就是存储该 key-01 数据的节点。
 
 比如，下图中的 key-01 映射的位置，往顺时针的方向找到第一个节点就是节点 A。
 
-![](https://img-blog.csdnimg.cn/img_convert/30c2c70721c12f9c140358fbdc5f2282.png)
+![](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 所以，当需要对指定 key 的值进行读写的时候，要通过下面 2 步进行寻址：
 
@@ -118,13 +118,13 @@ hash(key) % 3
 
 假设节点数量从 3 增加到了 4，新的节点 D 经过哈希计算后映射到了下图中的位置：
 
-![](https://img-blog.csdnimg.cn/img_convert/f8909edef2f3949f8945bb99380baab3.png)
+![](../../../../_assets/936951fb247f6f42dfdc0a58.webp)
 
 你可以看到，key-01、key-03 都不受影响，只有 key-02 需要被迁移节点 D。
 
 假设节点数量从 3 减少到了 2，比如将节点 A 移除：
 
-![](https://img-blog.csdnimg.cn/img_convert/31485046f1303b57d8aaeaab103ea7ab.png)
+![](../../../../_assets/c1f2bbce5eb6213872c57457.webp)
 
 你可以看到，key-02 和 key-03 不会受到影响，只有 key-01 需要被迁移节点 B。
 
@@ -136,7 +136,7 @@ hash(key) % 3
 
 比如，下图中 3 个节点的映射位置都在哈希环的右半边：
 
-![](https://img-blog.csdnimg.cn/img_convert/d528bae6fcec2357ba2eb8f324ad9fd5.png)
+![](../../../../_assets/d53388b654a81a9f54f55422.webp)
 
 这时候有一半以上的数据的寻址都会找节点 A，也就是访问请求主要集中的节点 A 上，这肯定不行的呀，说好的负载均衡呢，这种情况一点都不均衡。
 
@@ -162,7 +162,7 @@ hash(key) % 3
 
 引入虚拟节点后，原本哈希环上只有 3 个节点的情况，就会变成有 9 个虚拟节点映射到哈希环上，哈希环上的节点数量多了 3 倍。
 
-![](https://img-blog.csdnimg.cn/img_convert/dbb57b8d6071d011d05eeadd93269e13.png)
+![](../../../../_assets/03cd917709c77a97f6d7593b.webp)
 
 你可以看到，**节点数量多了后，节点在哈希环上的分布就相对均匀了**。这时候，如果有访问请求寻址到「A-01」这个虚拟节点，接着再通过「A-01」虚拟节点找到真实节点 A，这样请求就能访问到真实节点 A 了。
 
@@ -200,4 +200,4 @@ hash(key) % 3
 
 **_哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF_**
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/1186afdb4071cf51ca0a3417.webp)

@@ -1,5 +1,5 @@
 <a href="https://github.com/mockito/mockito">
-<img src="https://raw.githubusercontent.com/mockito/mockito/release/2.x/src/javadoc/org/mockito/logo.png"
+<img src="../../_assets/6095c04ab7945b896a8a988d.webp"
      srcset="https://raw.githubusercontent.com/mockito/mockito/release/2.x/src/javadoc/org/mockito/logo@2x.png 2x"
      alt="Mockito" />
 </a>

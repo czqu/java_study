@@ -83,7 +83,7 @@ config-center 的 `group` 决定了 Apollo 读取外部化配置 `dubbo.properti
   2.2 group 值为任意值，则从对应的 namespace 读取配置，用户须将外部化配置写在该 namespace 下。
 
 如以下示例是用的默认 group='dubbo' 的全局外部化配置，即该配置可被所有应用读取到。
-![apollo-configcenter-dubbo.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-dubbo.png)
+![apollo-configcenter-dubbo.png](../../../../../../../../../_assets/e844d3a447359bba03d1a2d0.webp)
 
 如果配置 group='应用名' 则是应用特有配置，只有该应用可以读取到。
 
@@ -101,7 +101,7 @@ config-center 的 `namespace` 决定了 Apollo 存取 `流量治理规则` 的�
 2. 如果 namespace 不为空，则从对应的 namespace 值读取规则，须治理规则写在该 namespace 下。
 
 如以下示例是通过 `namespace='governance'` 将流量治理规则放在了 `governance` namespace 下。
-![apollo-configcenter-governance-dubbo.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-governance-dubbo.png)
+![apollo-configcenter-governance-dubbo.png](../../../../../../../../../_assets/46227574ca028d5f389f242e.webp)
 
 ### 3.3 更多 Apollo 特有配置
 当前 Dubbo 适配了 env、apollo.meta、apollo.cluster、apollo.id 等特有配置项，可通过 config-center 的扩展参数进行配置。

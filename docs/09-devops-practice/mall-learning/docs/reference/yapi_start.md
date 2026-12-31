@@ -30,7 +30,7 @@ npm install -g yapi-cli --registry https://registry.npm.taobao.org
 
 - 安装成功后控制台输出如下内容；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_01.png)
+![](../../../../_assets/e2513bb0a86140d43996d7c1.png)
 
 - 安装成功后使用`yapi server`命令来启动YApi的可视化部署界面。
 
@@ -42,11 +42,11 @@ yapi server
 
 - 通过可视化部署界面安装YApi服务，访问地址：http://localhost:9090
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_02.png)
+![](../../../../_assets/d8dbc532be8f1057e22d067a.png)
 
 - 安装完成后会输出如下信息，提示YApi的默认管理员账号密码及访问地址；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_03.png)
+![](../../../../_assets/65235565d2745ed580494d45.png)
 
 - 进入YApi的安装目录，使用node命令启动YApi服务：
 
@@ -56,11 +56,11 @@ node vendors/server/app.js
 
 - 启动成功后控制台输出信息如下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_04.png)
+![](../../../../_assets/65b14db38acfa9f5f2b1e06f.png)
 
 - 通过页面访问Yapi，默认账号密码为`admin@admin.com:ymfe.org`，访问地址：http://localhost:3000
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_05.png)
+![](../../../../_assets/62bca8bd586c2049032d7e51.webp)
 
 ## 使用
 
@@ -68,73 +68,73 @@ node vendors/server/app.js
 
 - 使用管理员账号登录成功后，先创建一个`mall-tiny-group`分组；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_06.png)
+![](../../../../_assets/a9aef3ecd6b404a585797de7.png)
 
 - 创建分组成功后，在该分组下点击`创建项目`，添加`mall-tiny-swagger`项目；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_07.png)
+![](../../../../_assets/1d72fb2131cd97cb1b746944.png)
 
 - 之后启动我们之前的`mall-tiny-swagger`项目，启动成功后Swagger接口文档访问地址：http://localhost:8088/swagger-ui/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_08.png)
+![](../../../../_assets/e7c35368c9bfbb5b9be79b00.png)
 
 - 选择好YApi的`数据管理`功能，配置好Swagger的api-docs路径，然后进行数据导入；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_09.png)
+![](../../../../_assets/fe20634494b89a359f108764.png)
 
 - 至此Swagger中的API接口已成功导入到YApi，点击`接口`标签查看所有导入接口。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_10.png)
+![](../../../../_assets/e8b70c4d9794d90d5212a898.png)
 
 ### 接口管理
 
 - 打开`添加商品`的接口看看，可以看到非常完善的接口文档信息，注释都有了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_11.png)
+![](../../../../_assets/a816efa47bec74441630e4d1.png)
 
 - 来试试接口运行功能，我们会发现默认的接口请求地址并不符合我们的要求，需要在`环境配置`中设置；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_12.png)
+![](../../../../_assets/93ffa043aa5bb0d65d2c3373.png)
 
 - 由于是跨域请求，Chrome浏览器需要安装跨域请求插件，下载地址：https://github.com/YMFE/cross-request/archive/master.zip
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_13.png)
+![](../../../../_assets/286b780eafa38a591f969cd3.png)
 
 - 由于我们的部分接口在请求头中添加token才能访问，所以我们先调用登录接口获取token；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_14.png)
+![](../../../../_assets/c0202f03bc35c55b1165ad2b.png)
 
 - 之后在`设置->环境配置`中添加Authorization头；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_15.png)
+![](../../../../_assets/ab82850db21887cd63dcb4ea.png)
 
 - 再次调用需要登录的接口，可以正常获取到数据，返回数据虽然格式化了，但是没有折叠功能，数据太长的话就不太好看了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_16.png)
+![](../../../../_assets/ff7860a3ac54c7381db7e944.webp)
 
 ### Mock功能
 
 - 在我们调用POST接口提交JSON数据时，默认Mock的JSON数据有点不太符合我们的要求；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_17.png)
+![](../../../../_assets/739c8595fe56eddcfd752735.png)
 
 - 可以通过接口信息中的`编辑->高级设置`进行修改；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_18.png)
+![](../../../../_assets/00c2f8a18a77b6ab15731f33.webp)
 
 - 我们可以发现每一个接口信息中都有个Mock地址，当我们后台接口已经定义好格式，但是没有实现时，前端可以使用该地址来Mock数据进行调试；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_19.png)
+![](../../../../_assets/4c310a9908e2f73418580230.png)
 
 - 调用Mock地址可以获取到一些测试数据，数据取值返回可以通过上面的Mock设置自行修改；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_20.png)
+![](../../../../_assets/ba8504a3f2dccf40371879be.png)
 
 ### 从Swagger自动同步
 
 - 当我们的接口修改了，API文档如何同步呢，我们可以通过`设置->Swagger自动同步`来开启自动同步功能，有三种数据同步模式可以选择；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_21.png)
+![](../../../../_assets/a1acdcca496635743dcf0c6a.png)
 
 ### 权限管理
 
@@ -142,15 +142,15 @@ node vendors/server/app.js
 
 - 首先可以通过注册界面注册一个成员账号，此处账号为`test@qq.com:123456`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_22.png)
+![](../../../../_assets/46fc2c1b1bd7bee9585e16b4.webp)
 
 - 之后使用管理员账号登录，然后通过`成员列表->添加成员`，将用户添加到相应分组；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_23.png)
+![](../../../../_assets/a7185e08474ccf864d1465bd.png)
 
 - 最后使用成员账号登录即可访问相应API文档了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/yapi_start_24.png)
+![](../../../../_assets/9d21fc97cb25f36edc052692.png)
 
 ## 总结
 

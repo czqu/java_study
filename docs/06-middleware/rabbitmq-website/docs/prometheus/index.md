@@ -74,7 +74,7 @@ good practices and are thus recommended.
 When RabbitMQ is integrated with Prometheus and Grafana, this is what the
 RabbitMQ Overview dashboard looks like:
 
-![RabbitMQ Overview Dashboard](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/rabbitmq-overview-dashboard.png)
+![RabbitMQ Overview Dashboard](../../../../_assets/5883c60b2b79ff7aee4b4550.webp)
 
 ## Quick Start {#quick-start}
 
@@ -153,7 +153,7 @@ Grafana will suggest changing your password. For the sake of this example, we su
 
 Navigate to the **RabbitMQ-Overview** dashboard that will look like this:
 
-![RabbitMQ Overview Dashboard Localhost](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/rabbitmq-overview-dashboard-localhost.png)
+![RabbitMQ Overview Dashboard Localhost](../../../../_assets/8d9f65e8f13e64db217f0182.webp)
 
 Congratulations! You now have a 3-nodes RabbitMQ cluster integrated with
 Prometheus & Grafana running locally. This is a perfect time to learn more
@@ -180,7 +180,7 @@ metric states:
 * **Blue** means under-utilisation or some form of degradation
 * **Red** means the value of the metric is below or above the range that is considered healthy
 
-![RabbitMQ Overview Dashboard Single-stat](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/rabbitmq-overview-dashboard-single-stat.png)
+![RabbitMQ Overview Dashboard Single-stat](../../../../_assets/54a62b168d06c0e7f3d78b49.webp)
 
 Default ranges for the [single stat metrics](https://grafana.com/docs/features/panels/singlestat/) **will not be optimal for all**
 RabbitMQ deployments. For example, in environments with many consumers and/or
@@ -208,7 +208,7 @@ a minority of nodes perform the majority of work.
 
 In the example below, connections are spread out evenly across all nodes most of the time:
 
-![RabbitMQ Overview Dashboard CONNECTIONS](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/rabbitmq-overview-dashboard-connections.png)
+![RabbitMQ Overview Dashboard CONNECTIONS](../../../../_assets/28d3a2849872a6813e791bbe.webp)
 
 ### Colour Labelling in Graphs {#graph-colour-labelling}
 
@@ -230,7 +230,7 @@ Most metrics have pre-configured thresholds. They define expected operating boun
 On the graphs they appear as semi-transparent
 orange or red areas, as seen in the example below.
 
-![RabbitMQ Overview Dashboard Single-stat](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/rabbitmq-overview-dashboard-memory-threshold.png)
+![RabbitMQ Overview Dashboard Single-stat](../../../../_assets/a762fab8039205733b6f4c45.webp)
 
 Metric values in the **orange** area signal that some pre-defined threshold has been
 exceeded. This may be acceptable, especially if the metric recovers. A metric that
@@ -268,7 +268,7 @@ requirements.
 
 Most metrics have a help icon in the top-left corner of the panel.
 
-![RabbitMQ Overview Dashboard Single-stat](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/rabbitmq-overview-dashboard-disk-documentation.png)
+![RabbitMQ Overview Dashboard Single-stat](../../../../_assets/6d52904eb12f5064b8a4c176.webp)
 
 Some, like the available disk space metric, link to dedicated pages in [RabbitMQ documentation](./index.md).
 These pages contain information relevant to the metric. Getting familiar with the linked guides
@@ -286,7 +286,7 @@ and should be avoided where possible.
 
 It is a lot more and efficient to have RabbitMQ [push messages to the consumer](./consumers).
 
-![RabbitMQ Overview Dashboard Antipatterns](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/rabbitmq-overview-dashboard-antipattern.png)
+![RabbitMQ Overview Dashboard Antipatterns](../../../../_assets/4d974b6e6675cd3bda23a2bc.webp)
 
 ### Example Workloads {#example-workloads}
 
@@ -451,7 +451,7 @@ To confirm that Prometheus is scraping RabbitMQ metrics from all nodes, ensure
 that all RabbitMQ endpoints are **Up** on the Prometheus Targets page, as shown
 below:
 
-![Prometheus RabbitMQ Targets](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/prometheus-targets.png)
+![Prometheus RabbitMQ Targets](../../../../_assets/6d2d8a67daecbd48c36c91af.webp)
 
 ### Network Interface and Port {#port}
 
@@ -1018,7 +1018,7 @@ dashboards.
 1. Copy paste the file contents in Grafana, then click **Load**, as seen below:
     - Alternatively, paste the dashboard ID in the field **Grafana.com Dashboard**.
 
-![Grafana Import Dashboard](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/prometheus/grafana-import-dashboard.png)
+![Grafana Import Dashboard](../../../../_assets/c907b8fe93e4443f2802047a.webp)
 
 Repeat the process for all other Grafana dashboards that you would like to use with
 this RabbitMQ deployment.

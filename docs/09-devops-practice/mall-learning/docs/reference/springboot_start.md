@@ -30,23 +30,23 @@ SpringBoot从本质上来说就是Spring，它通过了一些自己的特性帮�
 
 - 首先通过`File->New Project`来创建一个项目；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_start_01.png)
+![](../../../../_assets/2f821229db09d9311f035904.png)
 
 - 然后选择通过`Spring Initializr`来创建一个SpringBoot应用；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_start_02.png)
+![](../../../../_assets/b9461fb312d12eeb2462199e.png)
 
 - 填写好Maven项目的`groupId`和`artifactId`及选择好Java版本；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_start_03.png)
+![](../../../../_assets/5b32dcc3338f1ae83f770d0e.png)
 
 - 选择好起步依赖，这里选择的是开启Web功能的起步依赖；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_start_04.png)
+![](../../../../_assets/9c9caab237717d5422c7fc9c.png)
 
 - 选择好项目的存放位置即可顺利创建一个SpringBoot应用。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_start_05.png)
+![](../../../../_assets/9bfafe5dcf0674fbcddc9938.png)
 
 ### 查看应用
 
@@ -198,7 +198,7 @@ SpringBoot项目可以使用Maven进行构建，首先我们需要继承`spring-
 
 如果是Spring项目的话，我们需要添加很多依赖，还需要考虑各个依赖版本的兼容性问题，是个相当麻烦的事情。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_start_06.png)
+![](../../../../_assets/0d0a0fc4bdebec9fa04b3f3b.png)
 
 #### 指定基于功能的依赖
 

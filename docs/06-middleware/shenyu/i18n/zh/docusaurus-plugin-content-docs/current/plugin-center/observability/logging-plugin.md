@@ -32,7 +32,7 @@ description: logging插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-console/loggingConsole-use-en.png)
+![](../../../../../../../../_assets/8e4f6e0a4b1f1533a338a095.webp)
 
 ## 2.2 导入pom
 
@@ -62,15 +62,15 @@ description: logging插件
 
 ### 2.5.1.1 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-console/log-selector-zh.jpg)
+![](../../../../../../../../_assets/1dd621bd4e54f51a59f2dea0.webp)
 
 ### 2.5.1.2 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-console/log-rule-zh.jpg)
+![](../../../../../../../../_assets/a626aef1ccb5fcc5b96e2ad3.webp)
 
 ### 2.5.1.3 调用服务
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-console/call-service.png)
+![](../../../../../../../../_assets/32995938fecb2c4153be4ebf.webp)
 
 ### 2.5.1.4 验证结果
 
@@ -114,4 +114,4 @@ Content-Type: application/json
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理-> logging ，设置为关闭。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-console/unenable-log-plugin-zh.jpg)
+![](../../../../../../../../_assets/219f38ba9a5826eb59d5aba0.webp)

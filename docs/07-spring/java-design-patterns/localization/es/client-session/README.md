@@ -73,7 +73,7 @@ public class Request {
 
 ## Diagrama de arquitectura
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/client-session/etc/session_state_pattern.png "Session State Pattern")
+![alt text](../../../../../_assets/2c53fb340443bb0e3678ab13.webp "Session State Pattern")
 
 ## Aplicabilidad
 

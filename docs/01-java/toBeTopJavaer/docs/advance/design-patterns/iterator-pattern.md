@@ -39,7 +39,7 @@
 > 
 > Concrete Aggregate 具体容器
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2017/02/iterator.jpg" alt="iterator" width="542" height="287" class="aligncenter size-full wp-image-1767" />][3]
+[<img src="../../../../../_assets/a83a08733d348bb64eba4445.webp" alt="iterator" width="542" height="287" class="aligncenter size-full wp-image-1767" />][3]
 
 这里我们举一个菜单的例子，我们有一个菜单，我们想要展示出菜单中所有菜品的名字和报价信息等。
 
@@ -164,5 +164,5 @@
 
  [1]: http://www.hollischuang.com/archives/1691
  [2]: http://www.hollischuang.com/archives/1776
- [3]: http://www.hollischuang.com/wp-content/uploads/2017/02/iterator.jpg
+ [3]: ../../../../../_assets/a83a08733d348bb64eba4445.webp
  [4]: https://github.com/hollischuang/DesignPattern

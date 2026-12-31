@@ -54,7 +54,7 @@ logstash-plugin install logstash-codec-json_lines
 
 镜像打包上传完成后，完整docker仓库镜像示意图：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_09.png)
+![](../../../../_assets/312273723e63681069adaf41.png)
 
 ## 应用部署
 
@@ -62,11 +62,11 @@ logstash-plugin install logstash-codec-json_lines
 
 - 由于我们使用Nacos作为配置中心，统一管理配置，所以我们需要将项目`config`目录下的所有配置都添加到Nacos中，Nacos访问地址：http://192.168.3.101:8848/nacos/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_10.png)
+![](../../../../_assets/90ec732be1e6dc5d92c2d779.png)
 
 - 注意，配置文件的文件名称需要和Nacos中的`Data Id`一一对应；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_11.png)
+![](../../../../_assets/e5c200bcb6f0b9847aeab473.png)
 
 ### 使用Docker Compose批量部署所有应用
 
@@ -78,25 +78,25 @@ docker-compose -f docker-compose-app.yml up -d
 
 - 启动成功后，可以查看API文档信息，访问地址：http://192.168.3.101:8201/doc.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_05.png)
+![](../../../../_assets/d51bc5da9b887e80f1f7f79d.png)
 
 ## 运行完成效果展示
 
 - 查看注册中心注册服务信息，访问地址：http://192.168.3.101:8848/nacos/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_01.png)
+![](../../../../_assets/d98881326dcba0ec7c98eb2c.png)
 
 - 监控中心应用信息，访问地址：http://192.168.3.101:8101
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_02.png)
+![](../../../../_assets/2e4a8d9e7d809827cc2ced61.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_03.png)
+![](../../../../_assets/cf33d63ab6ea2902fd3f9452.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_04.png)
+![](../../../../_assets/749fd2e998255dd73c8f6846.png)
 
 - 日志收集系统信息，访问地址：http://192.168.3.101:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_run_06.png)
+![](../../../../_assets/55913fed872d9ab8aecd8e11.png)
 
 ## 可视化管理工具
 
@@ -122,27 +122,27 @@ docker run -p 9000:9000 -p 8000:8000 --name portainer \
 
 - 查看Portainer的DashBoard信息，访问地址：http://192.168.3.101:9000
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_linux_01.png)
+![](../../../../_assets/3efce2c9cd25a4eca65dc673.webp)
 
 - 查看所有运行中的容器信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_linux_02.png)
+![](../../../../_assets/30f3fa014ca1d729d815841c.png)
 
 - 查看所有已经下载的Docker镜像：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_linux_03.png)
+![](../../../../_assets/e98017e77c488e2800bc8b5f.png)
 
 - 查看`mall-portal`应用的统计信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_linux_04.png)
+![](../../../../_assets/e7848e743234287a4d6a1db0.png)
 
 - 查看`mall-portal`应用的运行过程中打印的日志信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_linux_05.png)
+![](../../../../_assets/e0e69ac5bb6faae63b5240f4.png)
 
 - 进入`mall-portal`应用的容器内部来操作容器内部系统：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_swarm_linux_06.png)
+![](../../../../_assets/e5a34515892bafcfbc2b1ff4.png)
 
 ## 公众号
 

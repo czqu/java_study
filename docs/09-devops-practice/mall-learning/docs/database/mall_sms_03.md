@@ -97,47 +97,47 @@ create table sms_home_advertise
 ## 管理端展现
 
 ### 品牌推荐列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_93.png)
+![](../../../../_assets/afaf5efbb8d353ae955d7c67.webp)
 
 ### 选择品牌
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_94.png)
+![](../../../../_assets/5c2157907412337690221c38.webp)
 
 ### 新品推荐列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_95.png)
+![](../../../../_assets/123bb6426593a17c835c6c1b.webp)
 
 ### 选择商品
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_96.png)
+![](../../../../_assets/bc7ae46f97c9f5e312cd549e.webp)
 
 ### 人气推荐列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_97.png)
+![](../../../../_assets/529c59d6016660d85fe8d11d.webp)
 
 ### 选择商品
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_98.png)
+![](../../../../_assets/34673d0d370f57f22f346bce.webp)
 
 ### 专题推荐列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_99.png)
+![](../../../../_assets/a4832cf21322fa71b845fdfa.webp)
 
 ### 选择专题
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_100.png)
+![](../../../../_assets/f0644f3576bb422ccc82eb06.webp)
 
 ### 广告列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_101.png)
+![](../../../../_assets/5d23f5057b8b6c790736c9df.webp)
 
 ### 编辑广告
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_102.png)
+![](../../../../_assets/1f6176c025a7cc00ca7a1d8a.webp)
 
 ## 移动端展现
 
 ### 首页轮播广告
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_103.png)
+![](../../../../_assets/8f7bed13e30c697912045983.webp)
 ### 品牌制造商直供
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_104.png)
+![](../../../../_assets/15e3c6033d1cb0521fada22b.webp)
 ### 新鲜好物
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_105.png)
+![](../../../../_assets/d532009aded9a86ff1da8de7.webp)
 ### 人气推荐
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_106.png)
+![](../../../../_assets/e995c82c1e8abdc6e3723f91.webp)
 ### 专题精选
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_107.png)
+![](../../../../_assets/e5385bcaa57cd6df070096b1.webp)
 
 ## 公众号
 

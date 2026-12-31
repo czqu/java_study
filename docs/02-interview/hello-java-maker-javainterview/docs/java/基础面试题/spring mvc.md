@@ -54,7 +54,7 @@
 
 ### 请描述Spring MVC的工作流程？描述一下 DispatcherServlet 的工作流程？
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744675337b0ec~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/18f21e25fc73ec78d64983a6.webp)
 
 *   （1）用户发送请求至前端控制器DispatcherServlet；
 *   （2） DispatcherServlet收到请求后，调用HandlerMapping处理器映射器，请求获取Handle；

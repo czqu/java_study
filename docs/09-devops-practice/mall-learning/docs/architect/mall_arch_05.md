@@ -334,41 +334,41 @@ public CommonResult<List<PmsBrand>> getBrandList() {
 ### 运行项目，访问API
 Swagger api地址：http://localhost:8080/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_14.png)
+![](../../../../_assets/d0e56003d28173a2643ed671.webp)
 
 ### 未登录前访问接口
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_15.png)
+![](../../../../_assets/df1c06fc9d589b9c1b20cb49.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_16.png)
+![](../../../../_assets/5a767892ef0fa5bdfa03d070.png)
 
 ### 登录后访问接口
 
 - 进行登录操作：登录帐号test 123456
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_17.png)
+![](../../../../_assets/31a5112f14afa273ddb4455d.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_18.png)
+![](../../../../_assets/fde07ce757e578c6c4c2ffe0.webp)
 
 - 点击Authorize按钮，在弹框中输入登录接口中获取到的token信息
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_19.png)
+![](../../../../_assets/510cc7c425c6fceb7a24aa87.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_20.png)
+![](../../../../_assets/6d041b762ca397a23d58d308.webp)
 
 - 登录后访问获取权限列表接口，发现已经可以正常访问
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_15.png)
+![](../../../../_assets/df1c06fc9d589b9c1b20cb49.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_21.png)
+![](../../../../_assets/42d126b558125ebe828cc4fb.webp)
 
 ### 访问需要权限的接口
 
 > 由于test帐号并没有设置任何权限，所以他无法访问具有`pms:brand:read`权限的获取品牌列表接口。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_22.png)
+![](../../../../_assets/b275addc1ea6933739eaf310.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_23.png)
+![](../../../../_assets/4203dba6032a03143e14f768.png)
 
 ### 改用其他有权限的帐号登录
 
@@ -376,9 +376,9 @@ Swagger api地址：http://localhost:8080/swagger-ui.html
 
 `注意`：如果admin帐号密码不对的话，公众号后台回复`体验`来获取。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_22.png)
+![](../../../../_assets/b275addc1ea6933739eaf310.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_24.png)
+![](../../../../_assets/be4a59e396d3f21d7ccd3068.webp)
 
 ## 项目源码地址
 [https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-04](https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-04)

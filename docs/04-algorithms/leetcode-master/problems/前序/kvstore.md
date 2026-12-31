@@ -30,7 +30,7 @@
 
 给大家先随意看一段代码，我在注释中其实就已经在讲解跳表的运行原理了。代码使用了C++模板编程，这样接口支持任意类型的数据（包括自己自定义的类）
 
-![](https://file1.kamacoder.com/i/algo/20221104121454.png)
+![](../../../../_assets/fe9f576bb33ed790a835994f.webp)
 
 项目地址：**https://github.com/youngyangyang04/Skiplist-CPP**
 
@@ -46,7 +46,7 @@
 
 ## 项目展示
 
-![](https://file1.kamacoder.com/i/algo/20221104121509.png)
+![](../../../../_assets/23ea0a5ead44cfab56360481.webp)
 
 文件功能：
 
@@ -108,7 +108,7 @@ make            // complie demo main.cpp
 
 运行截图：（其中展示了插入数据，删除数据，展示数据等等功能）
 
-![](https://file1.kamacoder.com/i/algo/20221104121525.png)
+![](../../../../_assets/22fd3be2abe8664fe1320732.webp)
 
 如果想自己写程序使用这个kv存储引擎，只需要在你的CPP文件中include skiplist.h 就可以了。
 

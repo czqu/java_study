@@ -20,7 +20,7 @@ date: 2025-08-26T10:12:58.252Z
 
 下图是 OAM 定义的云原生应用模型示意图，为了便于理解，图中相同样式的部分为同一类别的对象定义。
 
-![基于 OAM 的云原生应用模型](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cloud-native/apps/cloud-native-app-model.svg)
+![基于 OAM 的云原生应用模型](../../../../_assets/4d454167647cafba596dd8d4.svg)
 
 OAM 的规范中定义了以下对象，它们既是 OAM 规范中的基本术语也是云原生应用的基本组成。
 
@@ -36,7 +36,7 @@ OAM 规范中提供了一个使用以上对象定义云原生应用的工作流�
 
 下图是不同角色对于该模型的关注点示意图。
 
-![云原生应用模型中的目标角色](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cloud-native/apps/oam-target-roles.svg)
+![云原生应用模型中的目标角色](../../../../_assets/6a92924d6afc80bc74725895.svg)
 
 我们可以看到对于一个云原生应用来说，不同的对象是由不同的角色来负责的：
 

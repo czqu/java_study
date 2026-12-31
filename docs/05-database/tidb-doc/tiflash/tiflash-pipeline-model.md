@@ -32,7 +32,7 @@ TiFlash 原有执行模型 Stream Model 是线程调度执行模型，每一个�
 
 TiFlash Pipeline Model 的架构如下：
 
-![TiFlash Pipeline Model Design](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tiflash/tiflash-pipeline-model.png)
+![TiFlash Pipeline Model Design](../../../_assets/27cee09840c3b48581380ed0.webp)
 
 如上图所示，Pipeline Model 中有两个主要组成部分：Pipeline Query Executor 和 Task Scheduler。
 

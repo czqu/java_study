@@ -110,7 +110,7 @@ watch org.elasticsearch.action.index.IndexRequest validate "target"
 
 执行后，就看到了我们希望了解到的内容，如：
 
-![Arthas](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-01-skywalking-troubleshoot/0081Kckwly1gkl4mgci6pj316e0iv77t.jpg)
+![Arthas](../../../../../_assets/8cccc4dbcca4d794c0b67ddf.webp)
 
 索引id的具体内容看到后，就好办了。我们暂时把定位到的这个应用启动脚本中的的skywalking agent移除后（计划后面重新设计下接口）重启了下系统验证下。果然疯狂输出的日志停住了，但是问题并没完全解决，skywalking页面上的数据还是没有恢复。
 
@@ -150,7 +150,7 @@ Desired survivor size 8716288 bytes, new threshold 6 (max 6)
 
 根据`Xmx`不超过物理RAM的50％上面的jvm优化建议。后面将Xms和Xmx都设置成了3G。然后先停掉skywalking（由于skywalking中会缓存部分数据，如果直接先停ES，会报索引找不到的类似异常，这个大部分skywalking用户应该有遇到过），清空skywalking缓存目录下的内容，如：
 
-![skywalking-trace-buffer](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-01-skywalking-troubleshoot/0081Kckwly1gkl4mfxyoij30nr09kmya.jpg)
+![skywalking-trace-buffer](../../../../../_assets/b4dd079aac17466bd4e90047.webp)
 
 在重启elasticsearch，接着启动skywalking后页面终于恢复了
 

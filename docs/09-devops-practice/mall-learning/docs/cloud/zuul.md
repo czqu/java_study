@@ -62,7 +62,7 @@ public class ZuulProxyApplication {
 
 这里我们通过启动eureka-server，两个user-service，feign-service和zuul-proxy来演示Zuul的常用功能，启动后注册中心显示如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_zuul_01.png)
+![](../../../../_assets/602e9ab6feb77df0e6ecaa3b.webp)
 
 ### 配置路由规则
 
@@ -163,11 +163,11 @@ management:
 
 - 通过访问[http://localhost:8801/actuator/routes](http://localhost:8801/actuator/routes)查看简单路由信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_zuul_02.png)
+![](../../../../_assets/b23f290b1e6c1af332342c03.png)
 
 - 通过访问[http://localhost:8801/actuator/routes/details](http://localhost:8801/actuator/routes)查看详细路由信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_zuul_03.png)
+![](../../../../_assets/4073150e394f8cae07a4b8ae.png)
 
 ## 过滤器
 

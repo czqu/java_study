@@ -208,7 +208,7 @@ ChatResponse response = chatModel.call(new Prompt(this.userMessage,
 
 该示例显示模型将 `multimodal.test.png` 图像作为输入：
 
-![multimodal.test.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/multimodal.test.png)
+![multimodal.test.png](../../../../../_assets/bee78df4bc980281868e7ce0.webp)
 
 以及文本消息 "Explain what do you see on this picture?"，并生成如下响应：
 

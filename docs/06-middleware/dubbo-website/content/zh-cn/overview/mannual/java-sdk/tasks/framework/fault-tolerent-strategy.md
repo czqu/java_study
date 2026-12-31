@@ -12,7 +12,7 @@ weight: 8
 ## 背景
 在集群调用失败时，Dubbo 提供了多种容错方案，缺省为 failover 重试。
 
-![cluster](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/cluster.jpg)
+![cluster](../../../../../../../../../_assets/db2746585f1b7d2e99b10956.webp)
 
 各节点关系：
 

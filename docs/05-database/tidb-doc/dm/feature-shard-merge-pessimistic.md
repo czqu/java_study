@@ -57,7 +57,7 @@ DM 在悲观模式下进行分表 DDL 的迁移有以下几点使用限制：
 
 以下是一个简化后的例子：
 
-![shard-ddl-example-1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/shard-ddl-example-1.png)
+![shard-ddl-example-1](../../../_assets/d9696f3d45138d0032d121df.webp)
 
 在上图的例子中，分表的合库合表过程简化成了上游只有两个 MySQL 实例，每个实例内只有一个表。假设在数据迁移开始时，将两个分表的表结构版本记为 schema V1，将 DDL 语句执行完后的表结构版本记为 schema V2。
 
@@ -143,7 +143,7 @@ sequenceDiagram
 
 假设同一个 MySQL 实例中有 table_1 和 table_2 两个分表需要进行合并：
 
-![shard-ddl-example-2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/shard-ddl-example-2.png)
+![shard-ddl-example-2](../../../_assets/85043c67730c319fbd669d87.webp)
 
 在这个例子中，由于数据来自同一个 MySQL 实例，因此所有数据都是从同一个 binlog 流中获得，时序如下：
 

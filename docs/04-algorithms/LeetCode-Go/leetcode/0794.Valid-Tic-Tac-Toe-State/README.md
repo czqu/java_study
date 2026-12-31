@@ -17,7 +17,7 @@ Here are the rules of Tic-Tac-Toe:
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2021/05/15/tictactoe1-grid.jpg](https://assets.leetcode.com/uploads/2021/05/15/tictactoe1-grid.jpg)
+![https://assets.leetcode.com/uploads/2021/05/15/tictactoe1-grid.jpg](../../../../_assets/2c0939319bcc72c37cc2a197.jpg)
 
     Input: board = ["O  ","   ","   "]
     Output: false
@@ -25,7 +25,7 @@ Here are the rules of Tic-Tac-Toe:
 
 **Example 2**:
 
-![https://assets.leetcode.com/uploads/2021/05/15/tictactoe2-grid.jpg](https://assets.leetcode.com/uploads/2021/05/15/tictactoe2-grid.jpg)
+![https://assets.leetcode.com/uploads/2021/05/15/tictactoe2-grid.jpg](../../../../_assets/b1996c40303c608a0fb3a5e8.jpg)
 
     Input: board = ["XOX"," X ","   "]
     Output: false
@@ -33,14 +33,14 @@ Here are the rules of Tic-Tac-Toe:
 
 **Example 3**:
 
-![https://assets.leetcode.com/uploads/2021/05/15/tictactoe3-grid.jpg](https://assets.leetcode.com/uploads/2021/05/15/tictactoe3-grid.jpg)
+![https://assets.leetcode.com/uploads/2021/05/15/tictactoe3-grid.jpg](../../../../_assets/792f2a47d5f9cfd3ee394a08.jpg)
 
     Input: board = ["XXX","   ","OOO"]
     Output: false
 
 **Example 4**:
 
-![https://assets.leetcode.com/uploads/2021/05/15/tictactoe4-grid.jpg](https://assets.leetcode.com/uploads/2021/05/15/tictactoe4-grid.jpg)
+![https://assets.leetcode.com/uploads/2021/05/15/tictactoe4-grid.jpg](../../../../_assets/d141f915f331ba70a97f4451.jpg)
 
     Input: board = ["XOX","O O","XOX"]
     Output: true

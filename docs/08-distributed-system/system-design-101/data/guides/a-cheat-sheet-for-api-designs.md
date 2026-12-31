@@ -11,7 +11,7 @@ tags:
   - Security
 ---
 
-![](https://assets.bytebytego.com/diagrams/0137-cheat-sheet-for-api-design.png)
+![](../../../../_assets/43c5215844c4ce07c9aeda7a.webp)
 
 APIs expose business logic and data to external systems, so designing them securely and efficiently is important.
 

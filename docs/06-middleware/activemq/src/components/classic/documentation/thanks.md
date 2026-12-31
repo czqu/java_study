@@ -12,5 +12,5 @@ ActiveMQ is a successful project because of the large and diverse community that
 
 There are a handful of tools that developers in the community use; some are open-source and some are commercial. We'd like to extend a special thanks to these communities/companies:
 
-![](http://www.apache.org/images/feather-small.gif)|All of the [Platinum/Gold/Silver/Bronze sponsors of the ASF](http://www.apache.org/foundationIndexIndex/Index/thanks.md)
-[![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/yklogo.png)](http://www.yourkit.com/java/profiler/index.jsp)|YourKit supports ActiveMQ project with its full-featured Java Profiler. YourKit, LLC is the creator of innovative and intelligent tools for profiling Java and .NET applications. [Take a look at YourKit's leading software products](http://www.yourkit.com/java/profiler/index.jsp)
+![](../../../../../../_assets/db82dc36bcfb966ed51efd70.gif)|All of the [Platinum/Gold/Silver/Bronze sponsors of the ASF](http://www.apache.org/foundationIndexIndex/Index/thanks.md)
+[![](../../../../../../_assets/557b66ed9411f57ff2ebf254.png)](http://www.yourkit.com/java/profiler/index.jsp)|YourKit supports ActiveMQ project with its full-featured Java Profiler. YourKit, LLC is the creator of innovative and intelligent tools for profiling Java and .NET applications. [Take a look at YourKit's leading software products](http://www.yourkit.com/java/profiler/index.jsp)

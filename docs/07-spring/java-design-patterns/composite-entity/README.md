@@ -38,7 +38,7 @@ Wikipedia says
 
 Flowchart
 
-![Composite Entity flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/composite-entity/etc/composite-entity-flowchart.png)
+![Composite Entity flowchart](../../../_assets/ea6e0eded494c91427efb706.webp)
 
 ## Programmatic Example of Composite Entity in Java
 

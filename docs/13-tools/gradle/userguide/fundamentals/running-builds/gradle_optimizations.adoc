@@ -17,7 +17,7 @@
 
 Gradle uses two main features to reduce build time: *incremental builds* and *build caching*.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-8.png[]
+image::../../../../../_assets/f9eae5c8eb1928ba38a6a52f.webp[]
 
 [[sec:task_outcome_labels]]
 == Task Outcome Labels

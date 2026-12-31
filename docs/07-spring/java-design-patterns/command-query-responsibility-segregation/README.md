@@ -34,7 +34,7 @@ Microsoft's documentation says
 
 Architecture diagram
 
-![CQRS Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/command-query-responsibility-segregation/etc/cqrs-architecture-diagram.png)
+![CQRS Architecture Diagram](../../../_assets/b80b0f20d19d0b6dc11a2e48.webp)
 
 ## Programmatic Example of CQRS Pattern in Java
 

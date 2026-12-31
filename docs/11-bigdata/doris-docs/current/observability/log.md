@@ -43,7 +43,7 @@
 
 基于 Apache Doris 构建的日志存储与分析平台架构如下图所示：
 
-![Overall architecture](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-overall-architecture.png)
+![Overall architecture](../../../../_assets/f3f3be21180e33fa6a2a2db3.webp)
 
 整个架构由 3 大部分组成：
 
@@ -607,7 +607,7 @@ mysql -h fe_host -P fe_mysql_port -u your_username -Dyour_db_name
 
 一些第三方厂商提供了基于 Apache Doris 的可视化日志分析平台，包含类 Kibana Discover 的日志检索分析界面，提供直观、易用的探索式日志分析交互：
 
-![WebUI](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/WebUI-EN.jpeg)
+![WebUI](../../../../_assets/34f0fc998ea0c0084287eaf4.webp)
 
 - 支持全文检索和 SQL 两种模式
 - 支持时间框和直方图上选择查询日志的时间段

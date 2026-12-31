@@ -41,7 +41,7 @@ In plain words
 
 Flowchart
 
-![Execute Around flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/execute-around/etc/execute-around-flowchart.png)
+![Execute Around flowchart](../../../_assets/ac645965281580fa6a8ea955.webp)
 
 ## Programmatic Example of Execute Around Pattern in Java
 

@@ -25,7 +25,7 @@ This section will walk you through converting your Groovy-based Gradle build scr
 
 Gradle's newer Kotlin DSL provides a pleasant editing experience in supported IDEs: content-assist, refactoring, documentation, and more.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/intellij-idea-android-studio.png[IntelliJ IDEA and Android Studio]
+image::../../../../../_assets/271f4e0361d70f7c1b920551.webp[IntelliJ IDEA and Android Studio]
 
 [TIP]
 ====

@@ -51,7 +51,7 @@
 
 [[depth-first-1]]
 .Build full depth tree
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/300_120_depth_first_1.svg["Build full depth tree"]
+image::../../../_assets/0411d490494aa3ffdbccadb6.svg["Build full depth tree"]
 
 用真实点的数据，设想平均每部影片有 10 名演员，每部影片就会生成 10^2^ == 100 个桶。如果总共有 20，000 部影片，粗率计算就会生成 2，000，000 个桶。
 
@@ -60,11 +60,11 @@ image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definiti
 
 [[depth-first-2]]
 .Sort tree
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/300_120_depth_first_2.svg["Sort tree"]
+image::../../../_assets/31f56e6aaf5b60a27b28b91f.svg["Sort tree"]
 
 [[depth-first-3]]
 .Prune tree
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/300_120_depth_first_3.svg["Prune tree"]
+image::../../../_assets/902965c5df7d090e2a710023.svg["Prune tree"]
 
 这时我们一定非常抓狂，在 2 万条数据下执行任何聚合查询都是毫无压力的。如果我们有 2 亿文档，想要得到前 100 位演员以及与他们合作最多的 20 位演员，作为查询的最终结果会出现什么情况呢？
 
@@ -82,22 +82,22 @@ Elasticsearch 允许我们改变聚合的 _集合模式_ ，就是为了应对�
 
 [[breadth-first-1]]
 .Build first level
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/300_120_breadth_first_1.svg["Build first level"]
+image::../../../_assets/984bafb0402b4b0a2f1548ab.svg["Build first level"]
 
 [[breadth-first-2]]
 .Sort first level
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/300_120_breadth_first_2.svg["Sort first level"]
+image::../../../_assets/2955308a6a189eac6a5440b1.svg["Sort first level"]
 
 [[breadth-first-3]]
 .Prune first level
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/300_120_breadth_first_3.svg["Prune first level"]
+image::../../../_assets/4d5b512bdbcdece043abc271.svg["Prune first level"]
 
 因为我们已经知道了前十名演员，我们可以安全的修剪其他节点。修剪后，下一层是基于 _它的_ 执行模式读入的，重复执行这个过程直到聚合完成，如图 <<breadth-first-4>> 所示。
 这种场景下，广度优先可以大幅度节省内存。
 
 [[breadth-first-4]]
 .Populate full depth for remaining nodes
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/300_120_breadth_first_4.svg["Step 4: populate full depth for remaining nodes"]
+image::../../../_assets/f6dbf76c59783b9757f4a5a1.svg["Step 4: populate full depth for remaining nodes"]
 
 要使用广度优先，只需简单 ((("collect parameter, enabling breadth-first"))) 的通过参数 `collect` 开启：
 

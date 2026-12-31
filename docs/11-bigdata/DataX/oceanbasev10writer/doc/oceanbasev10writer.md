@@ -318,7 +318,7 @@ Caused by: java.io.EOFException: Can not read response from server. Expected to 
 ```
 关键字：could not retrieve transation status from read-only status server, communication link failure
 检查运行Data X任务的机器，发现obproxy在任务运行时发生若干次重启：
-![](https://cdn.nlark.com/lark/0/2018/png/97504/1544760936504-948a2699-e21b-4970-ad76-25b6ac1cd89d.png#height=156&id=wutJw&originHeight=156&originWidth=507&originalType=binary&ratio=1&rotation=0&showTitle=false&status=done&style=none&title=&width=507)
+![](../../../../_assets/10b6ed425705651fb7be9918.webp)
 在第一次obproxy退出的日志里，找到退出原因：
 ```
 [2018-12-14 05:40:47.611683] ERROR [PROXY] do_monitor_mem (ob_proxy_main.cpp:889) [7262][Y0-7F4480213880] [AL=47391-47390-29] obproxy's memroy is out of limit, will be going to commit suicide(mem_limited=838860800, OTHER_MEMORY_SIZE=73400320, is_out_of_mem_limit=true, cur_pos=9) BACKTRACE:0x49db91 0x47fdc9 0x43b115 0x43ee5d 0xa6e623 0xe401b2 0xe3f497 0x4f674c 0x7f4487ace77d 0x7f44865ed9ad

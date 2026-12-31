@@ -12,7 +12,7 @@ Github项目主页：https://github.com/NotFound9/interviewGuide
 之前在业余时间阅读技术书籍时，发现只阅读而不产出，这样收效甚微。所以就在网上找了很多常见的技术问题，根据自己的技术积累，查阅书籍，阅读文档和博客等资料，尝试着用自己的话去写了很多原创解答，最终整理开源到Github。一方面是便于自己复习巩固，一方面是将这些自己写的解答开源出来分享给大家，希望可以帮助到大家，也欢迎大家一起来完善这个项目，为开源做贡献。
 
 <figure class="half">
-<img src="http://notfound9.github.io/interviewGuide/static/image1.jpg" width="30%"/>
+<img src="../../_assets/62b9c2d8aa03bdf077d9b31d.webp" width="30%"/>
 
 
 ## 目录
@@ -183,7 +183,7 @@ Github项目主页：https://github.com/NotFound9/interviewGuide
 
 我平时比较喜欢看书，写技术文章，也比较喜欢讨论技术。这是我的[掘金主页](https://juejin.im/user/5b370a42e51d4558ce5eb969)，希望大家可以关注一下，谢谢了！大家如果有事需要联系我，或者想进技术群，一起讨论技术，也可以扫描[主页中我的微信二维码](http://notfound9.github.io/interviewGuide/#/)加我，谢谢了！
 
-<img src="http://notfound9.github.io/interviewGuide/static/image1.jpg" width="30%"/>
+<img src="../../_assets/62b9c2d8aa03bdf077d9b31d.webp" width="30%"/>
 
 ## 关于转载
 

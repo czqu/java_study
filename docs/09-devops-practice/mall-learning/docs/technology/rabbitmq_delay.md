@@ -16,11 +16,11 @@
 
 - 直接搜索`rabbitmq_delayed_message_exchange`即可找到我们需要下载的插件，下载和RabbitMQ配套的版本，不要弄错；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_delay_01.png)
+![](../../../../_assets/dc79c3b63667b9bff5ccf2b7.png)
 
 - 将插件文件复制到RabbitMQ安装目录的`plugins`目录下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_delay_02.png)
+![](../../../../_assets/bfcf2a84966b0aa7b932dc2e.png)
 
 - 进入RabbitMQ安装目录的`sbin`目录下，使用如下命令启用延迟插件；
 
@@ -30,7 +30,7 @@ rabbitmq-plugins enable rabbitmq_delayed_message_exchange
 
 - 启用插件成功后就可以看到如下信息，之后重新启动RabbitMQ服务即可。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_delay_03.png)
+![](../../../../_assets/b5e6804c9c48660bec72daeb.png)
 
 
 ## 实现延迟消息
@@ -193,7 +193,7 @@ public class OmsPortalOrderServiceImpl implements OmsPortalOrderService {
 
 - 启动项目后，在Swagger中调用下单接口；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_delay_04.png)
+![](../../../../_assets/98f8ae7d6c438bd571eeb303.png)
 
 - 调用完成后查看控制台日志可以发现，从消息发送和消息接收处理正好相差了`30s`，我们设置的延迟时间。
 

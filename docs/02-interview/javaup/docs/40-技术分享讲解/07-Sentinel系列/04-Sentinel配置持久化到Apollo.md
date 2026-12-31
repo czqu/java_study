@@ -215,7 +215,7 @@ public class ApolloConfig {
 ```
 
 ### 新建ApolloConfigUtil 用于生成各种规则存储在apollo中的key名称
-![存储在apollo中的key名称](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/sentinel/%E5%AD%98%E5%82%A8%E5%9C%A8apollo%E4%B8%AD%E7%9A%84key%E5%90%8D%E7%A7%B0.png)
+![存储在apollo中的key名称](../../../../../_assets/8ad8e2657497cca880e4e30b.webp)
 
 ```java
 public final class ApolloConfigUtil
@@ -784,7 +784,7 @@ apollo.operator= #操作人，默认apollo
 
 ### 结构
 
-![结构](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/sentinel/%E7%BB%93%E6%9E%84.png)
+![结构](../../../../../_assets/8ee2acdbd8d7f52586799362.webp)
 
 ## 服务项目
 

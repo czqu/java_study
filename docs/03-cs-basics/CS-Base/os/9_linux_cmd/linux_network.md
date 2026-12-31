@@ -2,7 +2,7 @@
 
 Linux 网络协议栈是根据 TCP/IP 模型来实现的，TCP/IP 模型由应用层、传输层、网络层和网络接口层，共四层组成，每一层都有各自的职责。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/操作系统/浮点/封装.png)
+![](../../../../_assets/6888d0a9f95df3f236f95ba3.webp)
 
 应用程序要发送数据包时，通常是通过 socket 接口，于是就会发生系统调用，把应用层的数据拷贝到内核里的 socket 层，接着由网络协议栈从上到下逐层处理后，最后才会送到网卡发送出去。
 
@@ -12,7 +12,7 @@ Linux 网络协议栈是根据 TCP/IP 模型来实现的，TCP/IP 模型由应�
 
 这次，我们就来说这些。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/操作系统/网络/网络提纲.png)
+![](../../../../_assets/457cda4e07d20c45347737f4.webp)
 
 ---
 
@@ -46,7 +46,7 @@ Linux 网络协议栈是根据 TCP/IP 模型来实现的，TCP/IP 模型由应�
 
 学以致用，那就来使用这两个命令，来查看网口 `eth0` 的配置等信息：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/操作系统/网络/showeth0.png)
+![](../../../../_assets/920b837d2eef0d36b1599242.webp)
 
 
 虽然这两个命令输出的格式不尽相同，但是输出的内容基本相同，比如都包含了 IP 地址、子网掩码、MAC 地址、网关地址、MTU 大小、网口的状态以及网路包收发的统计信息，下面就来说说这些信息，它们都与网络性能有一定的关系。
@@ -77,7 +77,7 @@ Linux 网络协议栈是根据 TCP/IP 模型来实现的，TCP/IP 模型由应�
 
 从下面这张图，你可以看到这两个命令的输出内容：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/操作系统/网络/showsocket.png)
+![](../../../../_assets/607ec714499e73da61a8eebf.webp)
 
 
 
@@ -98,7 +98,7 @@ Linux 网络协议栈是根据 TCP/IP 模型来实现的，TCP/IP 模型由应�
 
 在 TCP 三次握手过程中，当服务器收到客户端的 SYN 包后，内核会把该连接存储到半连接队列，然后再向客户端发送 SYN+ACK 包，接着客户端会返回 ACK，服务端收到第三次握手的 ACK 后，内核会把连接从半连接队列移除，然后创建新的完全的连接，并将其增加到全连接队列，等待进程调用 `accept()` 函数时把连接取出来。
 
-![半连接队列与全连接队列](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/TCP-%E5%8D%8A%E8%BF%9E%E6%8E%A5%E5%92%8C%E5%85%A8%E8%BF%9E%E6%8E%A5/3.jpg)
+![半连接队列与全连接队列](../../../../_assets/5ebca934d515b332e6535070.webp)
 
 
 也就说，全连接队列指的是服务器与客户端完了 TCP 三次握手后，还没有被 `accept()` 系统调用取走连接的队列。
@@ -106,7 +106,7 @@ Linux 网络协议栈是根据 TCP/IP 模型来实现的，TCP/IP 模型由应�
 
 那对于协议栈的统计信息，依然还是使用 `netstat` 或 `ss`，它们查看统计信息的命令如下：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/操作系统/网络/showinfo.png)
+![](../../../../_assets/99c5a725b8b319dd5f900ae9.webp)
 
 
 `ss` 命令输出的统计信息相比 `netsat` 比较少，`ss` 只显示已经连接（*estab*）、关闭（*closed*）、孤儿（*orphaned*）socket 等简要统计。
@@ -125,7 +125,7 @@ Linux 网络协议栈是根据 TCP/IP 模型来实现的，TCP/IP 模型由应�
 
 比如，我通过 `sar` 命令获取了网口的统计信息：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/操作系统/网络/sar.png)
+![](../../../../_assets/df594b276ac269772b03e14e.webp)
 
 
 它们的含义：
@@ -149,7 +149,7 @@ $ ethtool eth0 | grep Speed
 
 比如，如果要测试本机到 `192.168.12.20` IP 地址的连通性和延时：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/操作系统/网络/ping.png)
+![](../../../../_assets/f80c664e0a100543821eef99.webp)
 
 显示的内容主要包含  `icmp_seq`（ICMP 序列号）、`TTL`（生存时间，或者跳数）以及 `time` （往返延时），而且最后会汇总本次测试的情况，如果网络没有丢包，`packet loss` 的百分比就是 0。
 
@@ -162,6 +162,6 @@ $ ethtool eth0 | grep Speed
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/1186afdb4071cf51ca0a3417.webp)
 
 

@@ -15,7 +15,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 ConfigMap 和 Secret 都是 Kubernetes 用于存储配置信息的资源，但用途有所区别。
 
-![ConfigMap 与 Secret 的消费方式](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/configuration-management/config-secret-consumption-overview.svg)
+![ConfigMap 与 Secret 的消费方式](../../../../_assets/09b5e9fe90e439860885237b.svg)
 
 {{< table title="ConfigMap 与 Secret 功能对比" >}}
 
@@ -43,7 +43,7 @@ ConfigMap 可包含：
 
 ConfigMap 可通过多种方式被 Pod 使用。
 
-![ConfigMap 的三种消费方式](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/configuration-management/configmap-consumption-detail.svg)
+![ConfigMap 的三种消费方式](../../../../_assets/d2394623680e340b36155a5a.svg)
 
 - 作为环境变量注入
 - 作为所有环境变量批量注入
@@ -57,7 +57,7 @@ Secret 用于存储敏感信息，如密码、OAuth 令牌、SSH 密钥等。与
 
 Kubernetes 提供多种内置 Secret 类型，适配不同场景。
 
-![Secret 类型与典型用途](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/configuration-management/secret-types-use-cases.svg)
+![Secret 类型与典型用途](../../../../_assets/9d49b1221a9a796cb8ac1504.svg)
 
 {{< table title="Secret 类型与用途说明" >}}
 
@@ -95,7 +95,7 @@ Secret 可通过以下方式被 Pod 消费：
 
 默认情况下，Kubernetes Secret 有如下安全风险：
 
-![Secret 默认安全风险与缓解措施](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/configuration-management/secret-risks-mitigations.svg)
+![Secret 默认安全风险与缓解措施](../../../../_assets/36a8720e72115c38db2ee3bf.svg)
 
 ### 主要安全问题
 
@@ -121,7 +121,7 @@ Secret 可通过以下方式被 Pod 消费：
 
 ConfigMap 和 Secret 的生命周期如下：
 
-![ConfigMap / Secret 生命周期](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/configuration-management/configmap-secret-lifecycle.svg)
+![ConfigMap / Secret 生命周期](../../../../_assets/0bcc236de7bac3cca0e502c6.svg)
 
 - 卷挂载方式：变更会最终同步到 Pod（不适用于 subPath 挂载），同步延迟取决于 kubelet 周期与缓存。
 - 环境变量方式：变更不会自动同步，需重启 Pod。
@@ -142,7 +142,7 @@ ConfigMap 和 Secret 的生命周期如下：
 
 选择 ConfigMap 还是 Secret 时，需综合考虑数据敏感性、访问方式、大小限制、变更频率与安全需求。
 
-![ConfigMap 与 Secret 选择流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/storage/configuration-management/configmap-vs-secret-decision.svg)
+![ConfigMap 与 Secret 选择流程](../../../../_assets/6b1b87fb9c63970bcb2ff4f5.svg)
 
 ## 常见场景与示例
 

@@ -34,11 +34,11 @@ tiup cluster display tidb-test
     >
     > 如果你修改过密码，请使用修改后的密码。不带 `--init` 重启集群不会重置已有密码。
 
-    ![TiDB-Dashboard](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tiup/tidb-dashboard.png)
+    ![TiDB-Dashboard](../../_assets/dd1ea62cc6239925d3f62a2f.webp)
 
 2. 主页面显示 TiDB 集群中节点信息
 
-    ![TiDB-Dashboard-status](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tiup/tidb-dashboard-status.png)
+    ![TiDB-Dashboard-status](../../_assets/86bcd8571e83a492c4f242f6.webp)
 
 ### 查看 Grafana 监控 Overview 页面检查 TiDB 集群状态
 
@@ -46,7 +46,7 @@ tiup cluster display tidb-test
 
 - 点击 **Overview** 监控页面检查 TiDB 端口和负载监控信息。
 
-    ![Grafana-overview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tiup/grafana-overview.png)
+    ![Grafana-overview](../../_assets/50173d9168decefa72e1d8a4.webp)
 
 ## 登录数据库执行简单 DML/DDL 操作和查询 SQL 语句
 

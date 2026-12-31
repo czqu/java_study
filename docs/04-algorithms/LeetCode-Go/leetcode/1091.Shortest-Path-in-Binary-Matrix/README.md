@@ -21,9 +21,9 @@ Input: [[0,1],[1,0]]
 Output: 2
 ```
 
-![https://assets.leetcode.com/uploads/2019/08/04/example1_1.png](https://assets.leetcode.com/uploads/2019/08/04/example1_1.png)
+![https://assets.leetcode.com/uploads/2019/08/04/example1_1.png](../../../../_assets/3e1aa0cf3fc0d4d6df00195d.webp)
 
-![https://assets.leetcode.com/uploads/2019/08/04/example1_2.png](https://assets.leetcode.com/uploads/2019/08/04/example1_2.png)
+![https://assets.leetcode.com/uploads/2019/08/04/example1_2.png](../../../../_assets/6a8d0e1bfa176569d94a5591.webp)
 
 **Example 2:**
 
@@ -32,9 +32,9 @@ Input: [[0,0,0],[1,1,0],[1,1,0]]
 Output: 4
 ```
 
-![https://assets.leetcode.com/uploads/2019/08/04/example2_1.png](https://assets.leetcode.com/uploads/2019/08/04/example2_1.png)
+![https://assets.leetcode.com/uploads/2019/08/04/example2_1.png](../../../../_assets/802f1bfd213ef941e95db69b.webp)
 
-![https://assets.leetcode.com/uploads/2019/08/04/example2_2.png](https://assets.leetcode.com/uploads/2019/08/04/example2_2.png)
+![https://assets.leetcode.com/uploads/2019/08/04/example2_2.png](../../../../_assets/b261ef03ffbd471d73b37816.webp)
 
 **Note:**
 

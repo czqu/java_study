@@ -202,10 +202,10 @@ https://docs.oracle.com/javase/6/docs/api/java/util/HashMap.html
 
 https://preshing.com/20110504/hash-collision-probabilities/
 
- [1]: http://www.hollischuang.com/wp-content/uploads/2020/02/15823434481444.jpg
- [2]: http://www.hollischuang.com/wp-content/uploads/2020/02/15823434784570.jpg
+ [1]: ../../../../../_assets/789e054f178e3da002edb74a.webp
+ [2]: ../../../../../_assets/6b9fb77efbe554e7d91ef3aa.webp
  [3]: http://www.hollischuang.com/archives/4320
  [4]: http://www.hollischuang.com/archives/2416
  [5]: http://www.hollischuang.com/archives/2091
- [6]: http://www.hollischuang.com/wp-content/uploads/2020/02/15823447916666.jpg
- [7]: http://www.hollischuang.com/wp-content/uploads/2020/02/15823459128857.jpg
+ [6]: ../../../../../_assets/3222f01bb86c73a7a045b6f3.webp
+ [7]: ../../../../../_assets/b5157fbc15251851d82304ed.webp

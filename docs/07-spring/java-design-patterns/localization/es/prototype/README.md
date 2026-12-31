@@ -157,7 +157,7 @@ Orcish wolf attacks with laser
 
 ## Diagrama de Clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/prototype/etc/prototype.urm.png "Prototype pattern class diagram")
+![alt text](../../../../../_assets/08d32df67031b72fb43f43e9.webp "Prototype pattern class diagram")
 
 ## Aplicabilidad
 

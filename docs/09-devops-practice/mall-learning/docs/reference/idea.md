@@ -8,32 +8,32 @@
 
 ### 设置界面风格及修改外部UI尺寸大小
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_1.png)
+![](../../../../_assets/b03d16f8df582bd80c61de22.webp)
 
 ### 打开IDEA时设置不重新打开最近的项目
 > IDEA默认会打开最近的项目，有时候我们需要自己选择要打开的项目，不勾选该选项可以实现。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_2.png)
+![](../../../../_assets/65853522bd46241127fd154d.webp)
 
 ### 设置IDEA的快捷键
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_3.png)
+![](../../../../_assets/305a22960ecbd5f12d183eef.webp)
 
 ### 设置代码字体大小
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_4.png)
+![](../../../../_assets/520f7eb1dd49aeb41d51bfbc.webp)
 
 ### 设置项目文件编码格式
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_5.png)
+![](../../../../_assets/e0bd877268946092e9aaac59.webp)
 
 ### 设置代码提示的匹配模式
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_6.png)
+![](../../../../_assets/238fd815897d12cbe7a0b4cb.webp)
 
 ### 设置新建类文件的类注释模版
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_7.png)
+![](../../../../_assets/d885319f85025ef1c35b79f9.webp)
 
 ## IDEA和Eclipse常用快捷键对比
 
@@ -70,12 +70,12 @@
 
 #### 可以从mapper接口和mapper.xml文件中相互跳转
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_8.png)
+![](../../../../_assets/e7c4e497a2c5a0a5bf98c400.webp)
 
 #### mapper.xml中的各种提示
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_9.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_10.png)
+![](../../../../_assets/f0611d36fdd8e6115bfb42ed.webp)
+![](../../../../_assets/47f32965ed079c9890c8df88.webp)
 
 ### Lombok plugin
 
@@ -83,7 +83,7 @@
 
 一个没有getter,setter方法的类通过添加@Getter和@Setter注解拥有了getter,setter方法。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/idea_screen_11.png)
+![](../../../../_assets/341bc95266ac866df2355582.webp)
 
 ## 公众号
 

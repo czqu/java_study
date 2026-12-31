@@ -11,7 +11,7 @@ RocketMQ EventBridge 致力于帮助用户构建高可靠、低耦合、高性�
 ```
 事件与消息的关系如下：
 
-![image](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/07eventbridge/MessageWithEvent.png)
+![image](../../../../_assets/9edf9ea4af6eed29f073a2d0.webp)
 
 消息包含Command消息和Event消息。Command消息是外部系统发送给本系统的一条操作命令（如上图左半部分）；Event消息则是本系统收到Command操作请求，系统内部发生改变之后而产生了事件（如上图右半部分）；
 
@@ -77,12 +77,12 @@ B：完全解耦方式
 这种方式下，消费者不需要引入SDK订阅Broker，只需要按照自己的业务领域模型设计API，消息服务会将上游的事件，过滤并转换成API需要的事件格式。既没有调用链路上的依赖，也没有业务上的依赖。当上游生产者的事件数据格式发生变化时，消息服务会做兼容性校验，可以拒绝生产者发送事件或者进行告警。
 
 
-![image](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/07eventbridge/ThreeStages.png)
+![image](../../../../_assets/65812f166c6ff106c18c9ccb.webp)
 
 ### 场景2：系统间集成
 场景1主要面向一个产品内部，各个微服务之间的事件通信。场景2则是主要面向多个产品之间的事件通信。在一个企业中，我们常常会用到多款产品，而且很多产品可能并不是我们自己开发的，而是购买的外部SaaS服务。这个时候，如果我们希望事件在不同外部SaaS产品之间流转是比较困难的，因为这些外部SaaS产品不是我们自己开发的，无法轻易的修改其中的代码。EventBridge提供的事件中心能力，能够帮助收集各个产品产生的事件，并很好的组织管理起来，就像大卖场橱窗里的商品，精心摆放准备好，配备介绍说明书，供消费者挑选，同时提供送货上门服务。
 
-![image](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/07eventbridge/EventCenter.png)
+![image](../../../../_assets/3348c96000a564b235302157.webp)
 
 ## RocketMQ EventBridge 是如何工作的？
 为了解决上述两个应用场景中提到的问题，EventBridge从以下5个方面入手：
@@ -102,4 +102,4 @@ B：完全解耦方式
 **第5. 事件总线：**
 最后我们还得有一个存储事件的地方，就是下图中最中间的事件总线。
 
-![image](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/07eventbridge/HowEventBridgeWork.png)
+![image](../../../../_assets/f712b7f3bc582d73c642be90.webp)

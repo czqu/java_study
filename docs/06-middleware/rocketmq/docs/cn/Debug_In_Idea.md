@@ -7,7 +7,7 @@
 ### Step1: 启动NameServer
 1. NamerServer的启动类在`org.apache.rocketmq.namesrv.NamesrvStartup`
 2. `Idea-Edit Configurations`中添加环境变量 `ROCKETMQ_HOME=<rocketmq仓库目录>`
-![Idea_config_nameserver.png](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/Idea_config_nameserver.png)
+![Idea_config_nameserver.png](../../../../_assets/6decbcc19a99941e2a12aaf8.webp)
 3. 运行NameServer，观察到如下日志输出则启动成功
 ```shell
 The Name Server boot success. serializeType=JSON, address 0.0.0.0:9876
@@ -29,7 +29,7 @@ flushDiskType = ASYNC_FLUSH
 namesrvAddr = 127.0.0.1:9876
 ```
 3. `Idea-Edit Configurations`中添加运行参数 `-c /Users/xxx/rocketmq/conf/broker.conf` 以及环境变量 `ROCKETMQ_HOME=<rocketmq仓库目录>`
-![Idea_config_broker.png](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/Idea_config_broker.png)
+![Idea_config_broker.png](../../../../_assets/be718ca85e90604e7d212e23.webp)
 4. 运行Broker，观察到如下日志则启动成功
 ```shell
 The broker[broker-a,192.168.1.2:10911] boot success...

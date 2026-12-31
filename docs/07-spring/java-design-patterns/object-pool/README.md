@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Object Pool sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/object-pool/etc/object-pool-sequence-diagram.png)
+![Object Pool sequence diagram](../../../_assets/e932d2d8ae62ce063333d52f.webp)
 
 ## Programmatic Example of Object Pool Pattern in Java
 

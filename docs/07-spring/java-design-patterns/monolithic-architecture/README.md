@@ -37,11 +37,11 @@ Wikipedia says
 
 Mind map
 
-![Monolithic Architecture Mind Map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/monolithic-architecture/etc/monolithic-architecture-mind-map.png)
+![Monolithic Architecture Mind Map](../../../_assets/dd4576ef9a4788fa4b6bf79c.webp)
 
 Flowchart
 
-![Monolithic Architecture Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/monolithic-architecture/etc/monolithic-architecture-flowchart.png)
+![Monolithic Architecture Flowchart](../../../_assets/2593fb97c4073c34e0fee5c8.webp)
 
 ## Programmatic Example of Monolithic Architecture in Java
 

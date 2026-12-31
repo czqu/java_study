@@ -5,7 +5,7 @@ description: 客户端接入配置
 
 业务应用通过 HTTP 把元数据注册到 Admin，再由 Admin 把配置同步给网关。应用本身可以提供 HTTP 或 Dubbo 等服务。接入 Java 应用前，先核对 [starter 版本和 Admin 联调记录](../../developer/java-client-compatibility.md)。接入流程见[客户端接入原理](../../design/register-center-design.md)。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/register/register-center-config-dir-zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/b937d1735240f5a41049262e.webp" width="70%" height="60%" />
 
 ### Http方式注册配置
 

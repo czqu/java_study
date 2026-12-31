@@ -130,7 +130,7 @@ public class UserFeignController {
 
 - 启动eureka-service，两个user-service，feign-service服务，启动后注册中心显示如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_feign_01.png)
+![](../../../../_assets/206b49e4843e325dbceaf612.webp)
 
 - 多次调用[http://localhost:8701/user/1](http://localhost:8701/user/1)进行测试，可以发现运行在8201和8202的user-service服务交替打印如下信息：
 
@@ -208,7 +208,7 @@ feign:
 
 - 调用[http://localhost:8701/user/1](http://localhost:8701/user/1)进行测试，可以发现返回了服务降级信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_feign_02.png)
+![](../../../../_assets/f1d1b04a50315bcbdfafb068.png)
 
 ## 日志打印功能
 

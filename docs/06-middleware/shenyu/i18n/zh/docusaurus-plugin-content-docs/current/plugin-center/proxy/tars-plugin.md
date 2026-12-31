@@ -38,7 +38,7 @@ description:  Tars插件
 
 ## 2.1 插件使用流程图
 
-![produce_chart_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/produce_chart_zh.png)
+![produce_chart_zh](../../../../../../../../_assets/94a5084e881c385afafbc89d.webp)
 
 ## 2.2 导入pom
 
@@ -92,13 +92,13 @@ public class HelloServantImpl implements HelloServant {
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理-> `tars` ，设置为开启。
 
-![enable_tars_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/enable_tars_zh.png)
+![enable_tars_zh](../../../../../../../../_assets/e732894c65d2b1ab475fcaab.webp)
 
 ## 2.5 配置插件
 
 ### 2.5.1 配置插件
 
-![plugin_config_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/plugin_config_zh.png)
+![plugin_config_zh](../../../../../../../../_assets/dd2917701e6482f830044c5e.webp)
 
 - `multiSelectorHandle`：设置为可以多个选择器处理，在选择器列表可配置多个选择器处理服务。
 - `multiRuleHandle`：设置为可以多个规则处理，在规则列表配置多个处理规则，建议配置为 single rule。
@@ -111,7 +111,7 @@ public class HelloServantImpl implements HelloServant {
 
 > 流量需要经过选择器匹配。
 
-![selector_config_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/selector_config_zh.png)
+![selector_config_zh](../../../../../../../../_assets/2cd1f4a5393589a0c19dcf69.webp)
 
 - 通过`@ShenyuTarsClient`注解自动配置选择器。
 
@@ -119,7 +119,7 @@ public class HelloServantImpl implements HelloServant {
 
 > 流量经过选择器匹配成功之后，会进入规则来进行最终的流量匹配。
 
-![rule_config_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/rule_config_zh.png)
+![rule_config_zh](../../../../../../../../_assets/c8307180f8d60b489d560fe4.webp)
 
 - 通过`@ShenyuTarsClient`注解自动配置规则。
 
@@ -127,7 +127,7 @@ public class HelloServantImpl implements HelloServant {
 
 > 当`Tars` 应用客户端接入到`Apache ShenYu`网关时，会自动注册，可以在 `shenyu-admin`后台管理系统的基础配置 `-->` 元数据管理中查看，每一个`Tars`接口方法，都会对应一条元数据。
 
-![metadata_config_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/metadata_config_zh.png)
+![metadata_config_zh](../../../../../../../../_assets/6d74c378de10efd7ad99f4d7.webp)
 
 - 应用名称：该条元数据所属的应用名称。
 
@@ -166,10 +166,10 @@ public class HelloServantImpl implements HelloServant {
 
 #### 2.6.2.6 请求服务并且验证结果
 
-![check_request_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/check_request_zh.png)
+![check_request_zh](../../../../../../../../_assets/e836f1655b763623f2cf4a7a.webp)
 
 # 3. 如何禁用插件
 
 - 在 shenyu-admin --> 基础配置 --> 插件管理 --> 关闭 Tars 插件状态
 
-![close_tars_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tars/close_tars_zh.png)
+![close_tars_zh](../../../../../../../../_assets/88df160ca1a9f75ce4c2c238.webp)

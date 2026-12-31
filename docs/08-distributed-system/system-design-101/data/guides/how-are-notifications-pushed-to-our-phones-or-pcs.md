@@ -11,7 +11,7 @@ tags:
   - "mobile"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0309-push-notifiction.jpg)
+![](../../../../_assets/1e67b4a361c95291e85a4e06.webp)
 
 A messaging solution (Firebase) can be used to support the notification push.
 

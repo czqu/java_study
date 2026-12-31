@@ -11,7 +11,7 @@ tags:
   - Networking
 ---
 
-![](https://assets.bytebytego.com/diagrams/0005-4-k8s-service-types.png)
+![](../../../../_assets/fe9b9f07a89e5640074e47e0.webp)
 
 The diagram below shows 4 ways to expose a Service.
 

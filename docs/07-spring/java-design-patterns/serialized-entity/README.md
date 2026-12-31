@@ -34,7 +34,7 @@ Wikipedia says
 
 Flowchart
 
-![Serialized Entity flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/serialized-entity/etc/serialized-entity-flowchart.png)
+![Serialized Entity flowchart](../../../_assets/b58829847446642672047df8.webp)
 
 ## Programmatic Example of Serialized Entity Pattern in Java
 

@@ -11,7 +11,7 @@ tags:
   - Recommendation Systems
 ---
 
-![](https://assets.bytebytego.com/diagrams/0121-twitter-serving-pipeline.jpeg)
+![](../../../../_assets/24ab4f92038a18d903565dec.webp)
 
 We spent a few days analyzing it.
 

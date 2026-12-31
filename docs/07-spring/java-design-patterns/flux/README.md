@@ -32,7 +32,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Flux Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/flux/etc/flux-architecture-diagram.png)
+![Flux Architecture Diagram](../../../_assets/cdbcbaf2ca485e7e2072f5d7.webp)
 
 ## Programmatic Example of Flux Pattern in Java
 

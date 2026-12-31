@@ -6,7 +6,7 @@
 ++++
 
 [[agentic-loop]]
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agent-loop.svg["The agentic loop: the LLM reasons and plans, the tools act on the environment, memory keeps the context, and the loop ends when the goal is achieved",300,float=right,role=agent-loop,opts=inline]
+image::../../../../../../../../../../_assets/74ac05ec88eb7b717337d521.svg["The agentic loop: the LLM reasons and plans, the tools act on the environment, memory keeps the context, and the loop ends when the goal is achieved",300,float=right,role=agent-loop,opts=inline]
 
 An agent is an application in which the model decides what to do next: it calls tools, reads the results, and continues until the task is done.
 In https://simonwillison.net/2025/Sep/18/agents/[Simon Willison's definition], an LLM agent runs tools in a loop to achieve a goal.

@@ -31,7 +31,7 @@ ClickHouse Server 代表传统的客户端/服务器架构，非常适合生产�
 
 <div className="ch-image-sm">
   <Frame>
-    ![ClickHouse Server](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/deployment-modes/ch-server.webp)
+    ![ClickHouse Server](../../../../../_assets/01dcd4134bee66a053f8e70c.webp)
   </Frame>
 </div>
 
@@ -47,7 +47,7 @@ ClickHouse Server 代表传统的客户端/服务器架构，非常适合生产�
 
 <div className="ch-image-sm">
   <Frame>
-    ![ClickHouse Cloud](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/deployment-modes/ch-cloud.webp)
+    ![ClickHouse Cloud](../../../../../_assets/47432dbc232bd23a9c3985ba.webp)
   </Frame>
 </div>
 
@@ -84,7 +84,7 @@ clickhousectl local client
 
 <div className="ch-image-sm">
   <Frame>
-    ![clickhouse-local](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/deployment-modes/ch-local.webp)
+    ![clickhouse-local](../../../../../_assets/ffa673793750256c9c5b0f2b.webp)
   </Frame>
 </div>
 
@@ -100,7 +100,7 @@ clickhousectl local client
 
 <div className="ch-image-sm">
   <Frame>
-    ![chDB - 嵌入式 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/deployment-modes/chdb.webp)
+    ![chDB - 嵌入式 ClickHouse](../../../../../_assets/46670b21d77ee78486d97196.webp)
   </Frame>
 </div>
 

@@ -12,7 +12,7 @@ Lombok是一款Java代码功能增强库，在Github上已有9.8k+Star。它会�
 
 首先我们需要在IDEA中安装好Lombok插件，如果你使用的是最新版IDEA 2020.3，则Lombok插件已经内置，无需安装。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/lombok_start_01.png)
+![](../../../../_assets/7be71d0a3161b8d9ff5d1032.png)
 
 之后在项目的pom.xml文件中添加Lombok依赖，SpringBoot 2.1.x版本后无需指定Lombok版本，SpringBoot在`spring-boot-dependencies`中已经内置。
 
@@ -1022,11 +1022,11 @@ public class LogSlf4jExample {
 
 使用了@Data注解以后，查看类结构可以发现getter、setter、toString等方法。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/lombok_start_02.png)
+![](../../../../_assets/40bc47fb7609476a91e5c2a7.png)
 
 打开target目录下的`.class`文件，我们可以看到Lombok为我们生成的代码，可见Lombok是通过解析注解，然后在编译时生成代码来实现Java代码的功能增强的。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/lombok_start_03.png)
+![](../../../../_assets/af866c021ebac255bfec622b.png)
 
 ## 参考资料
 

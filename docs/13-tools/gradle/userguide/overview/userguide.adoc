@@ -18,7 +18,7 @@
 [[gradle_overview]]
 == Gradle Build Tool
 
-image:https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle.png[float=left] Gradle Build Tool is a fast, dependable, and adaptable open-source https://en.wikipedia.org/wiki/Build_automation[build automation] tool with an elegant and extensible declarative build language.
+image:../../../../_assets/6eb9ec6ee08785fce62e1e3b.png[float=left] Gradle Build Tool is a fast, dependable, and adaptable open-source https://en.wikipedia.org/wiki/Build_automation[build automation] tool with an elegant and extensible declarative build language.
 
 In this User Manual, Gradle Build Tool is abbreviated **Gradle**.
 
@@ -27,14 +27,14 @@ In this User Manual, Gradle Build Tool is abbreviated **Gradle**.
 
 Gradle supports Android, Java, Kotlin Multiplatform, Groovy, Scala, Javascript, and C/C++.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/userguide-languages.png[]
+image::../../../../_assets/d61d17ad54ab44e0bbbe3866.webp[]
 
 [[compatible_ides]]
 == Compatible IDEs
 
 All major IDEs support Gradle, including Android Studio, IntelliJ IDEA, Visual Studio Code, Eclipse, and NetBeans.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/userguide-ides.png[]
+image::../../../../_assets/d2329309608b8343659a64b5.webp[]
 
 You can also invoke Gradle via its <<command_line_interface.adoc#command_line_interface,command-line interface>> (CLI) in your terminal or through your continuous integration (CI) server.
 

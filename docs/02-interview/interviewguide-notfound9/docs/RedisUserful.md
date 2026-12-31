@@ -102,7 +102,7 @@ Redis中的哨兵服务器是一个运行在哨兵模式下的Redis服务器，�
 
 如果这个槽位之前是在这个主节点上，但是目前正在迁移(槽位状态为IMPORTING)，那么如果现在主节点上存在这个可以，就成功处理请求。否则就返回ASKING指令+槽位所在的新节点，ASKING指令相当于是一个临时重定向指令，客户端收到之后不会更新本地的槽位关系表，只是将本次请求发送到新节点。
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20210124192752928)
+![图片](../../../_assets/f2139f6a507e4788a21f17f8.webp)
 
 #### Redis Cluster的节点扩容和下线
 
@@ -131,7 +131,7 @@ https://www.cnblogs.com/youngchaolin/archive/2004/01/13/12034660.html
 
 
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20210124203435521)
+![图片](../../../_assets/dbc3ed47057fe0efe807c25b.webp)
 
 ##### 下线
 

@@ -24,7 +24,7 @@ Interactions between the application and the network can generally be
 divided into the following steps from higher to lower levels of
 abstraction:
 
-![](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f0.svg)
+![](../../../../../_assets/2b9e925016bfa34674bb9d28.svg)
 
 1.  **User Code:** Application code uses high-level network libraries in the application stack to exchange data across the network, like sending and receiving HTTP requests.
 2.  **Network Library:** When the network library receives a network request, it interacts with the language API to send the network data.
@@ -82,7 +82,7 @@ whole lifecycle of the connection:
 2.  **Transform:** Sending and receiving data on the connection.
 3.  **Close:** When the connection is closed.
 
-![Figure 1](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f1.svg)
+![Figure 1](../../../../../_assets/09abdc1b8aa97fc432eeeb14.svg)
 
 ***Figure 1***
 
@@ -90,7 +90,7 @@ whole lifecycle of the connection:
 
 The previous section described how to analyze connections using send or receive buffer data. For example, following the [HTTP/1.1 message specification](https://www.rfc-editor.org/rfc/rfc2068.html#section-4.1) to analyze the connection. However, this does not work for TLS requests/responses.
 
-![Figure 2](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f2.svg)
+![Figure 2](../../../../../_assets/c214aea6b902cfdec4ccedaa.svg)
 
 ***Figure 2***
 
@@ -117,7 +117,7 @@ The topology diagram can help us understand the network access between processes
 
 In Figure 3 below, all nodes within the hexagon are the internal process of a Pod, and nodes outside the hexagon are externally associated services or Pods. Nodes are connected by lines, which indicate the direction of requests or responses between nodes (client or server). The protocol is indicated on the line, and it's either HTTP(S), TCP, or TCP(TLS). Also, we can see in this figure that the line between Envoy and Python applications is bidirectional because Envoy intercepts all application traffic.
 
-![Figure 3](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f3.jpg)
+![Figure 3](../../../../../_assets/b6a9c2b1c8b5374835ebb7bb.webp)
 
 ***Figure 3***
 
@@ -127,7 +127,7 @@ Once we recognize the network call relationship between processes through the to
 
 The diagram below (Figure 4) shows the metrics of network monitoring between two processes. There are four metrics in each line. Two on the left side are on the client side, and two on the right side are on the server side. If the remote process is not in the same Pod, only one side of the metrics is displayed.
 
-![Figure 4](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f4.jpg)
+![Figure 4](../../../../../_assets/657128d83d270e2977491d2d.webp)
 
 ***Figure 4***
 
@@ -231,7 +231,7 @@ Currently, we can select the specific instances that we wish to monitor by click
 
 In the figure below, we have selected an instance with a list of tasks in the network profiling tab. When we click the start button, the SkyWalking Rover starts monitoring this instance's network.
 
-![Figure 5](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f5.jpg)
+![Figure 5](../../../../../_assets/489f36ab9140aff384036c9b.webp)
 
 ***Figure 5***
 
@@ -239,13 +239,13 @@ In the figure below, we have selected an instance with a list of tasks in the ne
 
 After a few seconds, you will see the process topology appear on the right side of the page.
 
-![Figure 6](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f6.jpg)
+![Figure 6](../../../../../_assets/7933290a7197d1f6b9f7cac6.webp)
 
 ***Figure 6***
 
 When you click on the line between processes, you can see the TCP metrics between the two processes.
 
-![Figure 7](https://skywalking.apache.org/blog/diagnose-service-mesh-network-performance-with-ebpf/f7.jpg)
+![Figure 7](../../../../../_assets/2277b3d036e053c503a3fa8f.webp)
 
 ***Figure 7***
 

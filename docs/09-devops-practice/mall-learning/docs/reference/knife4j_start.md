@@ -39,7 +39,7 @@ public class Swagger2Config {
 
 - 运行我们的SpringBoot应用，访问API文档地址即可查看：http://localhost:8088/doc.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_01.png)
+![](../../../../_assets/e83e44b2c2b1815a7a87d47d.webp)
 
 ## 功能特点
 
@@ -51,11 +51,11 @@ public class Swagger2Config {
 
 - 返回结果集支持折叠，方便查看；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_02.png)
+![](../../../../_assets/c711daf5daf722a16a1429c8.webp)
 
 - 请求参数有JSON校验功能。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_03.png)
+![](../../../../_assets/4f3798c13805db22254549b5.webp)
 
 ### 登录认证
 
@@ -63,11 +63,11 @@ public class Swagger2Config {
 
 - 首先在`Authorize`功能中添加登录返回的Token；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_04.png)
+![](../../../../_assets/22be70e22fe07f124f562b77.webp)
 
 - 之后在每个接口中就可以看到已经在请求头中携带了Token信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_05.png)
+![](../../../../_assets/661805a192dc4aae13348e9f.webp)
 
 ### 离线文档
 
@@ -75,11 +75,11 @@ public class Swagger2Config {
 
 - 直接选择`文档管理->离线文档`功能，然后选择`下载Markdown`即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_06.png)
+![](../../../../_assets/046ceaad8f0f9e344743e7ec.webp)
 
 - 我们来查看下导出的Markdown离线文档，还是很详细的。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_07.png)
+![](../../../../_assets/cba8e8a9beedd5c35818c252.webp)
 
 ### 全局参数
 
@@ -87,11 +87,11 @@ public class Swagger2Config {
 
 - 比如我们想要在所有请求头中加入一个参数appType来区分是android还是ios调用，可以在全局参数中添加；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_08.png)
+![](../../../../_assets/7a625358fde86bd4c5d420a3.webp)
 
 - 此时再调用接口时，就会包含`appType`这个请求头了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_09.png)
+![](../../../../_assets/0590036416d6991c4fc1a7ba.webp)
 
 ### 忽略参数属性
 
@@ -134,7 +134,7 @@ public class PmsBrandController {
 
 - 此时查看接口文档时，发现这三个属性已经消失，这样前端开发查看接口文档时就不会觉得你定义无用参数了，是不很很好的功能！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_start_10.png)
+![](../../../../_assets/0611e61ee1b5e0119cadac0e.webp)
 
 ## 参考资料
 

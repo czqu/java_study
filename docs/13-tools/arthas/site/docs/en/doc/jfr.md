@@ -107,7 +107,7 @@ You can also specify the record output path.
 
 By default, arthas uses http port 8563 , which can be opened:[http://localhost:8563/arthas-output/](http://localhost:8563/arthas-output/) View the `arthas-output` directory below JFR recording results:
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-output-recording.png)
+![](../../../../../../_assets/bd40dfb0254a368de6e2c76a.webp)
 
 The resulting results can be viewed with tools that support the JFR format. Such as:
 

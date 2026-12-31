@@ -17,7 +17,7 @@ head:
 - 类加载过程：**加载->连接->初始化**。
 - 连接过程又可分为三步：**验证->准备->解析**。
 
-![类加载过程](https://oss.javaguide.cn/github/javaguide/java/jvm/class-loading-procedure.png)
+![类加载过程](../../../../../_assets/05b06390b89cd5403f538de9.png)
 
 加载是类加载过程的第一步，主要完成下面 3 件事情：
 
@@ -103,7 +103,7 @@ JDK 8 中常见的三个重要类加载器如下：
 
 除了这三种类加载器之外，用户还可以加入自定义的类加载器来进行拓展，以满足自己的特殊需求。就比如说，我们可以对 Java 类的字节码（`.class` 文件）进行加密，加载时再利用自定义的类加载器对其解密。
 
-![类加载器层次关系图](https://oss.javaguide.cn/github/javaguide/java/jvm/class-loader-parents-delegation-model.png)
+![类加载器层次关系图](../../../../../_assets/ed66114869611000edff0a7e.png)
 
 启动类加载器是虚拟机内置的，通常在 Java API 中表示为 `null`。平台类加载器、应用类加载器以及通常的自定义类加载器都是 `ClassLoader` 的实例。这样用户可以自定义类加载器，以便让应用程序决定如何获取所需的类。
 
@@ -203,7 +203,7 @@ public class PrintClassLoaderTree {
 
 下图展示的各种类加载器之间的层次关系被称为类加载器的“**双亲委派模型(Parents Delegation Model)**”。
 
-![类加载器层次关系图](https://oss.javaguide.cn/github/javaguide/java/jvm/class-loader-parents-delegation-model.png)
+![类加载器层次关系图](../../../../../_assets/ed66114869611000edff0a7e.png)
 
 注意 ⚠️：双亲委派模型并不是一种强制性的约束，只是 JDK 官方推荐的一种方式。如果我们因为某些特殊需求想要打破双亲委派模型，也是可以的，后文会介绍具体的方法。
 
@@ -293,7 +293,7 @@ JVM 区分运行时类型的依据包括类或接口的二进制名称以及定�
 
 假设加载器 A 和 B 都收到了加载 `demo.User` 的请求。要判断两边拿到的是不是同一个 `Class` 对象，关键在于最终由谁定义这个类。
 
-![同名类由同一父加载器定义时是同一类型，由两个加载器分别定义时是不同类型](https://oss.javaguide.cn/github/javaguide/java/jvm/class-identity-defining-loader.webp)
+![同名类由同一父加载器定义时是同一类型，由两个加载器分别定义时是不同类型](../../../../../_assets/392aa25610d6242ae77ff960.webp)
 
 例如，JVM 会优先将 `java.lang.Object` 这类核心类的加载请求交给 `BootstrapClassLoader` 处理；但实际上，`ClassLoader#preDefineClass` 还会在定义阶段校验类名，任何以 `java.` 开头的类名都会被拒绝，因此不能通过自定义加载器去伪造核心类。
 
@@ -352,7 +352,7 @@ JDK 9 引入了平台类加载器，可以通过 `ClassLoader.getPlatformClassLo
 
 Tomcat 的类加载器的层次结构如下：
 
-![Tomcat 的类加载器的层次结构](https://oss.javaguide.cn/github/javaguide/java/jvm/tomcat-class-loader-parents-delegation-model.png)
+![Tomcat 的类加载器的层次结构](../../../../../_assets/a2f8aca4056f97ec87baf8d3.webp)
 
 现代 Tomcat 默认使用 `Bootstrap -> System -> Common -> WebappX` 层次。各加载器的搜索位置如下：
 

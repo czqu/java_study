@@ -14,7 +14,7 @@ Harbor是一款开源的Docker镜像仓库服务，在Github上目前有13.4k+St
 
 - 下载Harbor安装包，这里下载的是`v1.10.6`离线版本，下载地址：https://github.com/goharbor/harbor/releases
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/harbor_start_06.png)
+![](../../../../_assets/a070eaf72b1c31a84f3c091c.png)
 
 - 下载完成后上传到Linux服务器，使用如下命令解压；
 
@@ -242,7 +242,7 @@ goharbor/prepare                     v1.10.6             35f073e33ec5        2 w
 
 - 访问Harbor的管理界面，输入账号密码`admin:Harbor12345`登录即可，访问地址：http://192.168.3.101/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/harbor_start_01.png)
+![](../../../../_assets/92dc5b03cef5f4e1a60f6695.png)
 
 ## 使用
 
@@ -250,11 +250,11 @@ goharbor/prepare                     v1.10.6             35f073e33ec5        2 w
 
 - 首先点击`新建项目`按钮，新建一个项目：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/harbor_start_02.png)
+![](../../../../_assets/32fd5c1badc1e3e573cdeea8.png)
 
 - 这里新建一个叫做`test`的私有项目；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/harbor_start_03.png)
+![](../../../../_assets/1e4ac95c65794769dfa65cda.webp)
 
 - 由于`docker login`命令默认不支持http访问，所以我们需要手动开启，使用Vim编辑器修改docker的配置文件`daemon.json`；
 
@@ -316,7 +316,7 @@ docker push 192.168.3.101:80/test/busybox
 
 - 推送成功后在Harbor的管理界面中就可以查看到busybox镜像了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/harbor_start_04.png)
+![](../../../../_assets/2b1846ff412279827df7bc8f.png)
 
 - 由于Harbor是用Docker Compose部署的，可以直接使用Docker Compose的命令来停止和启动。
 
@@ -413,7 +413,7 @@ docker-compose start
 
 - 推送镜像之前需要在Harbor中创建好`mall-tiny`项目，否则会无法推送镜像；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/harbor_start_07.png)
+![](../../../../_assets/5b7461f161893199dce35833.png)
 
 - 之后使用Maven插件打包镜像并推送到Harbor仓库，具体可以参考[《还在手动部署SpringBoot应用？试试这个自动化插件！》](https://mp.weixin.qq.com/s/3X6vVdWmjmWCyiLm35jpVw)，推送过程中输出信息如下；
 
@@ -445,7 +445,7 @@ Process finished with exit code 0
 
 - 打开Harbor管理页面，发现`mall-tiny-fabric`镜像已经存在了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/harbor_start_05.png)
+![](../../../../_assets/e7367eeba3711e83b2d41171.png)
 
 ## 总结
 

@@ -6,7 +6,7 @@
 
 > * 官网插件库：<https://plugins.jetbrains.com/>
 
-![插件的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xx-a-plugins-settings-1.jpg)
+![插件的设置](../../_assets/56352691d7bc175eca37aef9.webp)
 
 > * 如上图标注 1 所示，IntelliJ IDEA 对插件进行了很好的分类：
 >
@@ -21,19 +21,19 @@
 > * 如上图标注 5 所示，浏览本地的插件文件进行安装，而不是从服务器上下载并安装。
 > * 需要严重注意的是：在国内的网络下，很经常出现显示不了插件列表，或是显示了插件列表，无法下载完成安装。这时候请自行开VPN，一般都可以得到解决。
 
-![插件的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xx-a-plugins-settings-2.jpg)
+![插件的设置](../../_assets/96ce36216b7cd36f54a637d3.webp)
 
-![插件的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xx-a-plugins-settings-3.jpg)
+![插件的设置](../../_assets/9f69aad0056fbbc9041a1cb4.webp)
 
 > * 如上图红圈所示，如果 IntelliJ IDEA 打开一个它可以识别并且支持的文件类型，它会提示你它有对应的插件进行支持，你可以安装对应的插件来加以兼容此类文件。
 
 ## 插件的安装
 
-![插件的安装](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xx-b-plugins-install-1.gif)
+![插件的安装](../../_assets/005710b5fbb9294c9c94a114.webp)
 
 > * 如上图 Gif 演示，在线安装 IntelliJ IDEA 插件库中的插件。
 
-![插件的安装](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xx-b-plugins-install-2.gif)
+![插件的安装](../../_assets/50532f8d1cd8b26d5fa5c73b.webp)
 
 > * 如上图 Gif 演示，离线安装本地插件文件。
 

@@ -13,7 +13,7 @@ tags:
 
 How do fintech startups find new opportunities among so many payment companies? What do PayPal, Stripe, and Square do exactly?!
 
-![The Payments Ecosystem](https://assets.bytebytego.com/diagrams/0360-the-payments-ecosystem.png)
+![The Payments Ecosystem](../../../../_assets/6edace788c2b754e70b48b8e.webp)
 
 ## Steps 0-1
 

@@ -71,7 +71,7 @@ Libraries make a distinction between private (implementation details) and public
 You can also configure sources for each binary build for those cases where sources are compiled only on certain target machines.
 
 .Sources and {cpp} compilation
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-sourcesets-compilation.png[]
+image::../../../../../../_assets/cf544cbf5e696ade3a1e53ca.png[]
 
 Test sources are configured on each test suite script block. See <<cpp_testing.adoc#cpp_testing,Testing {cpp} projects>> chapter.
 

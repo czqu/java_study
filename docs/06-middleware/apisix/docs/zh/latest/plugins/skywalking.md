@@ -130,7 +130,7 @@ curl -i "http://127.0.0.1:9080/anything"
 
 在 [Skywalking UI](http://localhost:8080) 中，导航到 __General Service__ > __Services__。您应该看到一个名为 `APISIX` 的服务，其中包含与您的请求相对应的跟踪：
 
-![SkyWalking APISIX 跟踪](https://static.apiseven.com/uploads/2025/01/15/UdwiO8NJ_skywalking-traces.png)
+![SkyWalking APISIX 跟踪](../../../../../../_assets/6693ce608af7e5023339f763.webp)
 
 ### 将跟踪与日志关联
 
@@ -171,6 +171,6 @@ curl -i "http://127.0.0.1:9080/anything"
 
 在 [Skywalking UI](http://localhost:8080) 中，导航到 __General Service__ > __Services__。您应该会看到一个名为 `APISIX` 的服务，其中包含与您的请求相对应的跟踪，您可以在其中查看相关日志：
 
-![trace context](https://static.apiseven.com/uploads/2025/01/16/soUpXm6b_trace-view-logs.png)
+![trace context](../../../../../../_assets/9bee19ae4b034f04c7a45274.webp)
 
-![associated log](https://static.apiseven.com/uploads/2025/01/16/XD934LvU_associated-logs.png)
+![associated log](../../../../../../_assets/f098ba5b5353fe543355ba7e.webp)

@@ -112,7 +112,7 @@ var mage = new Hero.Builder(Profession.MAGE, "Riobard").withHairColor(HairColor.
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/builder/etc/builder.urm.png "Builder class diagram")
+![alt text](../../../../../_assets/b7e10cc3763d9cbedcf4b497.webp "Builder class diagram")
 
 ## 适用性
 

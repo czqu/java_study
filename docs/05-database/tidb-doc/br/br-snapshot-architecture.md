@@ -11,7 +11,7 @@ summary: 了解 TiDB 快照备份与恢复功能的架构设计。
 
 快照数据备份和恢复的架构如下：
 
-![BR snapshot backup and restore architecture](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/br/br-snapshot-arch.png)
+![BR snapshot backup and restore architecture](../../../_assets/48706e354550f1943fc616b3.webp)
 
 ## 备份流程
 

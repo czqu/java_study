@@ -10,7 +10,7 @@ $$
 WPL=\sum_{i=1}^nw_il_i
 $$
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/huffman-tree-1.svg)
+![](../../../../_assets/9f701bb9d690cad3ce7ffaf3.svg)
 
 如上图所示，其 WPL 计算过程与结果如下：
 
@@ -33,7 +33,7 @@ $$
 3.  **删除与加入**：从 $F$ 中删除作为左、右子树的两棵二叉树，并将新建立的二叉树加入到 $F$ 中．
 4.  重复 2、3 步，当集合中只剩下一棵二叉树时，这棵二叉树就是霍夫曼树．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/huffman-tree-2.svg)
+![](../../../../_assets/2deb941fe97518d44319db04.svg)
 
 ### 正确性证明
 
@@ -80,7 +80,7 @@ $$
 
 当字符集只有一个字符时，唯一的叶结点就是根结点．从根到它不经过任何边，因此按上述方法得到的编码为空串，带权路径长度为 $0$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/huffman-tree-3.svg)
+![](../../../../_assets/e419dd224a554c0160fc5bd8.svg)
 
 ## 示例代码
 

@@ -10,7 +10,7 @@
 
 这次，将用一个大概几万条记录的 nginx 日志文件作为案例，一起来看看如何分析出「用户信息」。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/提纲日志.png)
+![](../../../../_assets/8b58c7573d5b495375cc03b2.webp)
 
 
 
@@ -23,13 +23,13 @@
 
 比如我下面这个日志就 6.5M，不算大，在线上环境分析问题不大。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/ls.png)
+![](../../../../_assets/99d23e3f579c652840f5a7ed.webp)
 
 如果日志文件数据量太大，你直接一个 `cat` 命令一执行，是会影响线上环境，加重服务器的负载，严重的话，可能导致服务器无响应。
 
 当发现日志很大的时候，我们可以使用 `scp` 命令将文件传输到闲置的服务器再分析，scp 命令使用方式如下图：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/scp.png)
+![](../../../../_assets/a32e0025a4fda69dd5294f45.webp)
 
 
 ---
@@ -42,7 +42,7 @@
 
 
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/less.png)
+![](../../../../_assets/88d8bf96e75dfcba05b9330b.webp)
 
 
 
@@ -57,7 +57,7 @@
 不过，有时候我们想看日志最新部分的内容，可以使用 `tail` 命令，比如当你想查看倒数 5 行的内容，你可以使用这样的命令：
 
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/tail-n.png)
+![](../../../../_assets/6768cfed42ff97ea17890cba.webp)
 
 
 
@@ -75,7 +75,7 @@ PV 的全称叫 *Page View*，用户访问一个页面就是一次 PV，比如�
 
 我们直接使用 `wc -l` 命令，就可以查看整体的 PV 了，如下图一共有 49903 条 PV。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/wc.png)
+![](../../../../_assets/02e383bb72152e391f1aaac4.webp)
 
 
 
@@ -90,7 +90,7 @@ nginx 的 `acess.log` 日志文件有访问时间的信息，因此我们可以�
 
 awk 命令默认是以「空格」为分隔符，由于访问时间在日志里的第 4 列，因此可以使用 `awk '{print $4}' access.log` 命令把访问时间的信息过滤出来，结果如下：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/awk日期.png)
+![](../../../../_assets/06b71ab24d2c251a366bd01c.webp)
 
 
 
@@ -98,7 +98,7 @@ awk 命令默认是以「空格」为分隔符，由于访问时间在日志里�
 
 上面的信息还包含了时分秒，如果只想显示年月日的信息，可以使用 `awk` 的 `substr` 函数，从第 2 个字符开始，截取 11 个字符。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/awk日期2.png)
+![](../../../../_assets/61c606e4828b50acec49484a.webp)
 
 
 
@@ -108,7 +108,7 @@ awk 命令默认是以「空格」为分隔符，由于访问时间在日志里�
 可以看到，每天的 PV 量大概在 2000-2800：
 
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/awkpv.png)
+![](../../../../_assets/22e90aeb0c67602d0350a985.webp)
 
 
 注意，**使用 `uniq -c` 命令前，先要进行 `sort` 排序**，因为 uniq 去重的原理是比较相邻的行，然后除去第二行和该行的后续副本，因此在使用 uniq 命令之前，请使用 sort 命令使所有重复行相邻。
@@ -122,7 +122,7 @@ UV 的全称是 *Uniq Visitor*，它代表访问人数，比如公众号的阅�
 access.log 日志里虽然没有用户的身份信息，但是我们可以用「客户端 IP 地址」来**近似统计** UV。
 
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/uv.png)
+![](../../../../_assets/6b68172743477d38f16b7f2a.webp)
 
 该命令的输出结果是 2589，也就说明 UV 的量为 2589。上图中，从左到右的命令意思如下：
 
@@ -140,7 +140,7 @@ access.log 日志里虽然没有用户的身份信息，但是我们可以用「
 既然要按天统计 UV，那就得把「日期 + IP 地址」过滤出来，并去重，命令如下：
 
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/uv分组.png)
+![](../../../../_assets/f8d04f7b1870efcdc8089926.webp)
 
 
 具体分析如下：
@@ -153,7 +153,7 @@ access.log 日志里虽然没有用户的身份信息，但是我们可以用「
 
 如果需要对当天的 UV 统计，在上面的命令再拼接 `awk '{uv[$1]++;next}END{for (ip in uv) print ip, uv[ip]}'` 命令就可以了，结果如下图：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/awknext.png)
+![](../../../../_assets/0add99501e69c00007837fad.webp)
 
 awk 本身是「逐行」进行处理的，当执行完一行后，我们可以用 `next` 关键字来告诉 awk 跳转到下一行，把下一行作为输入。
 
@@ -172,7 +172,7 @@ nginx 的 access.log 日志最末尾关于 User Agent 的信息，主要是客�
 User Agent 的信息在日志里的第 12 列，因此我们先使用 `awk` 过滤出第 12 列的内容后，进行 `sort` 排序，再用 `uniq -c` 去重并统计，最后再使用 `sort -rn`（*r 表示逆向排序，n 表示按数值排序*）对统计的结果排序，结果如下图：
 
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/terminal.png)
+![](../../../../_assets/6a929e958b6ae75f7c473991.webp)
 
 ---
 
@@ -181,7 +181,7 @@ User Agent 的信息在日志里的第 12 列，因此我们先使用 `awk` 过�
 access.log 日志中，第 7 列是客户端请求的路径，先使用 `awk` 过滤出第 7 列的内容后，进行 `sort` 排序，再用 `uniq -c` 去重并统计，然后再使用 `sort -rn` 对统计的结果排序，最后使用 `head -n 3` 分析 TOP3 的请求，结果如下图：
 
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网络/log/TOP3.png)
+![](../../../../_assets/6d5e4ee97aa731d6840e7417.webp)
 
 ---
 
@@ -189,4 +189,4 @@ access.log 日志中，第 7 列是客户端请求的路径，先使用 `awk` �
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/1186afdb4071cf51ca0a3417.webp)

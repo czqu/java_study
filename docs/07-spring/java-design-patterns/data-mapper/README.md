@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Data Mapper sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/data-mapper/etc/data-mapper-sequence-diagram.png)
+![Data Mapper sequence diagram](../../../_assets/6f1f3430e89bdc399d680112.webp)
 
 ## Programmatic Example of Data Mapper Pattern in Java
 

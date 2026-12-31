@@ -13,7 +13,7 @@ tags:
 
 C, C++, Java, Javascript, Typescript, Golang, Rust, how do programming languages evolve for the past 70 years?
 
-<img src="https://assets.bytebytego.com/diagrams/0305-programming-languages.png" alt="Programming Languages History">
+<img src="../../../../_assets/8cbe05e3e43035894eb80ed4.webp" alt="Programming Languages History">
 
 *   Perforated cards were the first generation of programming languages. Assembly languages, which are machine-oriented, are the second generation of programming language. Third-generation languages, which are human-oriented, have been around since 1957.
 

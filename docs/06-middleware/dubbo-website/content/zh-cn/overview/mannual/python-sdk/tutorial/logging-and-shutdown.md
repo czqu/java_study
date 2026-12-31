@@ -135,7 +135,7 @@ app.export(greeter)
 
 每次发布时，都要在消费者仍在调用的情况下停止提供者。如果提供者直接退出，正在处理的调用会失败；还不知情的消费者发来的新调用也会失败。因此 Dubbo 会分步停止：
 
-![停止过程：从注册中心注销，继续服务 3 秒，完成正在处理的调用，再关闭连接。默认总共不超过 10 秒。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/shutdown.svg)
+![停止过程：从注册中心注销，继续服务 3 秒，完成正在处理的调用，再关闭连接。默认总共不超过 10 秒。](../../../../../../../../_assets/6fbbf0ab2b06b18f058eac5e.svg)
 
 进程收到 SIGINT（由 Ctrl+C 发出）或 SIGTERM（由 Kubernetes 等平台发出）时，开始停止：
 

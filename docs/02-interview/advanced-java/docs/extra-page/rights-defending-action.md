@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/doocs/advanced-java"><img src="https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/extra-page/images/advanced-java-doocs-shishan.png" alt="维权行动"></a>
+  <a href="https://github.com/doocs/advanced-java"><img src="../../../../_assets/e5d2d1582143796c9ed51f05.webp" alt="维权行动"></a>
 </p>
 
 ## 声明

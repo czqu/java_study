@@ -30,13 +30,13 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![PostgreSQL B-Tree 索引](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/postgres-b-tree.webp)
+    ![PostgreSQL B-Tree 索引](../../../../../../../_assets/49b705aebbe03f62861ccbd1.webp)
   </Frame>
 </div>
 
 <div className="ch-image-lg">
   <Frame>
-    ![PostgreSQL 稀疏索引](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/postgres-sparse-index.webp)
+    ![PostgreSQL 稀疏索引](../../../../../../../_assets/07b99014ae2d0777d71178cd.webp)
   </Frame>
 </div>
 
@@ -60,7 +60,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![PostgreSQL 分区到 ClickHouse 分区](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/postgres-partitions.webp)
+    ![PostgreSQL 分区到 ClickHouse 分区](../../../../../../../_assets/452609ff37a97861bcd34da6.webp)
   </Frame>
 </div>
 
@@ -278,7 +278,7 @@ WHERE UserId = 8592047
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse 中的 PostgreSQL 投影](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/postgres-projections.webp)
+    ![ClickHouse 中的 PostgreSQL 投影](../../../../../../../_assets/c982c2b43a39516182fc977e.webp)
   </Frame>
 </div>
 

@@ -58,7 +58,7 @@ public interface NamingService {
 
 ## Instance结构
 
-![Instance结构](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/Instance%E7%BB%93%E6%9E%84.png)
+![Instance结构](../../../../../_assets/2266ae2a0cd41738b0ccf792.webp)
 
 可以看到Instance就是服务实例，包括了ip地址、port端口号、weight权重、healthy健康、ephemeral是否临时节点、clusterName集群名字等。
 

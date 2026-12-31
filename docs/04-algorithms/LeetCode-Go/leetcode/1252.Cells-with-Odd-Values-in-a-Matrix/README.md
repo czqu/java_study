@@ -9,7 +9,7 @@ Return *the number of cells with odd values* in the matrix after applying the 
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2019/10/30/e1.png](https://assets.leetcode.com/uploads/2019/10/30/e1.png)
+![https://assets.leetcode.com/uploads/2019/10/30/e1.png](../../../../_assets/cdbd025926ce12ab40c20033.webp)
 
     Input: n = 2, m = 3, indices = [[0,1],[1,1]]
     Output: 6
@@ -19,7 +19,7 @@ Return *the number of cells with odd values* in the matrix after applying the 
 
 **Example 2**:
 
-![https://assets.leetcode.com/uploads/2019/10/30/e2.png](https://assets.leetcode.com/uploads/2019/10/30/e2.png)
+![https://assets.leetcode.com/uploads/2019/10/30/e2.png](../../../../_assets/a3a7fdd378e546f03d541df6.webp)
 
     Input: n = 2, m = 2, indices = [[1,1],[0,0]]
     Output: 0

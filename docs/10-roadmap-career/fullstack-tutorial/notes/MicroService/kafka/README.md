@@ -1,4 +1,4 @@
-<div align="left"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/MicroService/kafka/assets/logo.png" width="250px"/></div>
+<div align="left"><img src="../../../../../_assets/8ffcc3c4420b8da37ddb5e3a.webp" width="250px"/></div>
 
 # Kafka Tutorial
 

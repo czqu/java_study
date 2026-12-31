@@ -35,7 +35,7 @@ Microsoft documentation states
 
 Sequence diagram
 
-![Ambassador sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/ambassador/etc/ambassador-sequence-diagram.png "Ambassador sequence diagram")
+![Ambassador sequence diagram](../../../_assets/08191d71b074baf57a004f12.webp "Ambassador sequence diagram")
 
 ## Programmatic Example of Ambassador Pattern in Java
 

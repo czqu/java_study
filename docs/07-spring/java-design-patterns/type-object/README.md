@@ -40,7 +40,7 @@ gameprogrammingpatterns.com says
 
 Flowchart
 
-![Type Object Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/type-object/etc/type-object-flowchart.png)
+![Type Object Pattern Flowchart](../../../_assets/2fa92191d5a54f4289d50a73.webp)
 
 ## Programmatic Example of Type Object Pattern in Java
 

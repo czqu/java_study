@@ -11,7 +11,7 @@ tags:
   - "Trading Systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0344-stock-exchange.png)
+![](../../../../_assets/d2ef300c5b094c7a49cb1c44.webp)
 
 Let’s trace the life of an order through various components in the diagram to see how the pieces fit together.
 

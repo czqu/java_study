@@ -11,7 +11,7 @@ tags:
   - "Security"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0224-how-does-ssh-work.png)
+![](../../../../_assets/b5d9fa3a237b155d24fca1d4.webp)
 
 SSH (Secure Shell) is a network protocol used to securely connect to remote machines over an unsecured network. It encrypts the connection and provides various mechanisms for authentication and data transfer.
 

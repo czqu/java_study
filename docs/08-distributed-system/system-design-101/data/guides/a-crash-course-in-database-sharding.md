@@ -11,7 +11,7 @@ tags:
   - "sharding"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0065-a-crash-course-on-database-sharding.png)
+![](../../../../_assets/0d322006a6931952121e8e42.webp)
 
 ## What is Database Sharding?
 

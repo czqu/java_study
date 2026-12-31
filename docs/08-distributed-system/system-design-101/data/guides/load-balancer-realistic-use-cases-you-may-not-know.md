@@ -13,7 +13,7 @@ tags:
 
 Load balancers are inherently dynamic and adaptable, designed to efficiently address multiple purposes and use cases in network traffic and server workload management.
 
-![](https://assets.bytebytego.com/diagrams/0262-load-balancer-realistic-use-cases-you-may-not-know.png)
+![](../../../../_assets/b696b37321eb92bb8bf437eb.webp)
 
 Let's explore some of the use cases:
 

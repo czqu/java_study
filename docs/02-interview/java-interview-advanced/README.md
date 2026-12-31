@@ -22,7 +22,7 @@
 
 更多技术干货，请扫描下方二维码，关注公众号狸猫技术窝
 
-![我的公众号](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/images/limaojishuwo.jpeg)
+![我的公众号](../../_assets/73dc209a8c9d76430dde6920.webp)
 
 
 

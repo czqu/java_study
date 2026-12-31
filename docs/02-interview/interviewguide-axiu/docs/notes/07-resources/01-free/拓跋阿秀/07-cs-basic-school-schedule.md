@@ -28,13 +28,13 @@ comment: false
 
 内容真心赞！不光适合准备面试的朋友，同时也适合想学习操作系统和一些计算机组成知识的朋友。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202211282348670.png)
+![](../../../../../../../_assets/d5f3ccc79805c376c7f3bbb6.webp)
 
 获取的方式如下，没有任何套路。
 
 扫描下方二维码回复 “**计算机基础**” 即可获取下载链接。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202310061834557.jpg"" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp"" style="width: 300px; height: 300px;" /></div>
 
 
 
@@ -42,13 +42,13 @@ comment: false
 
 和《图解系统》类似的还有《图解计算机基础》，它的主要内容是操作系统基础+计算机组成基础。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202211282348466.png)
+![](../../../../../../../_assets/d6f062ac7c21d26e68f902b4.webp)
 
 获取的方式如下，没有任何套路。
 
 阿秀个人的公众号“**拓跋阿秀**”后台回复 “**计算机基础**” 即可获取下载链接。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202310061834557.jpg"" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp"" style="width: 300px; height: 300px;" /></div>
 
 
 
@@ -56,11 +56,11 @@ comment: false
 
 计算机组成原理内容总结，涵盖 **计算机系统概论** 、**运算方法和运算部件** 、**主存储器** 、**指令系统** 等内容。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202211282336640.png)
+![](../../../../../../../_assets/f39fd994a94955f755135f18.webp)
 
 获取的方式如下，没有任何套路。
 
 阿秀个人的公众号“**拓跋阿秀**”后台回复 “**计算机基础**” 即可获取下载链接。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/%E6%8B%93%E8%B7%8B%E9%98%BF%E7%A7%80/picture/202310061834557.jpg"" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp"" style="width: 300px; height: 300px;" /></div>
 

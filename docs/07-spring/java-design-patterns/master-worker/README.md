@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Master-Worker sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/master-worker/etc/master-worker-sequence-diagram.png)
+![Master-Worker sequence diagram](../../../_assets/960f6f939e3f920d848e9f22.webp)
 
 ## Programmatic Example of Master-Worker Pattern in Java
 

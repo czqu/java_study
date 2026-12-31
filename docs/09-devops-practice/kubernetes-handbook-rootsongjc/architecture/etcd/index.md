@@ -40,7 +40,7 @@ Etcd 遵循客户端 - 服务器架构，其中多个 etcd 服务器实例形成
 
 下图展示了 etcd 的主要架构组件及其交互关系。
 
-![etcd 系统架构：客户端、接口层与服务器核心](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/etcd-system-architecture.svg)
+![etcd 系统架构：客户端、接口层与服务器核心](../../../../_assets/30f3b0bb819f59280efac99d.svg)
 
 Etcd 架构由以下关键组件组成：
 
@@ -56,11 +56,11 @@ Etcd 架构由以下关键组件组成：
 
 下图说明了不同类型的请求如何通过 etcd 系统处理。先看读请求：
 
-![etcd 读请求处理：可序列化读与线性化读](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/etcd-read-request-flow.svg)
+![etcd 读请求处理：可序列化读与线性化读](../../../../_assets/8941e2388bfab7a4ff49b81a.svg)
 
 读取操作可分为可序列化（可能过时）和线性化（保证最新）；写入操作则始终通过 Raft 共识过程以确保跨集群一致性：
 
-![etcd 写请求处理：始终经过 Raft 共识](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/etcd-write-request-flow.svg)
+![etcd 写请求处理：始终经过 Raft 共识](../../../../_assets/fe63c775ec7b2eb368242786.svg)
 
 ## 核心原理与组件
 
@@ -92,7 +92,7 @@ Etcd 采用 [Raft 共识算法](http://thesecretlivesofdata.com/raft/) 实现分
 
 etcd 使用 Raft 共识算法维护集群一致性。[server/etcdserver/raft.go](https://github.com/etcd-io/etcd/blob/eac44d59/server/etcdserver/raft.go) 中的 `raftNode` 结构封装了 Raft 协议实现：
 
-![raftNode 与 EtcdServer 的交互](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/raft-node-etcdserver-interaction.svg)
+![raftNode 与 EtcdServer 的交互](../../../../_assets/e5bc4834e038ebc04f2f4e16.svg)
 
 Raft 实现的关键方面：
 
@@ -105,7 +105,7 @@ Raft 实现的关键方面：
 
 etcd 的存储系统由多个层组成：
 
-![etcd 存储层次：MVCC、bbolt、WAL 与快照](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/etcd-storage-layers.svg)
+![etcd 存储层次：MVCC、bbolt、WAL 与快照](../../../../_assets/67826ac0776d5bf47ae5b0b3.svg)
 
 各层功能说明：
 
@@ -118,7 +118,7 @@ etcd 的存储系统由多个层组成：
 
 etcd 提供全面的安全模型，具有认证和基于角色的访问控制 (RBAC)：
 
-![etcd 认证与授权流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/etcd-auth-flow.svg)
+![etcd 认证与授权流程](../../../../_assets/1baba7398c37c2c16980af37.svg)
 
 关键安全特性：
 
@@ -375,7 +375,7 @@ etcd 使用 Raft 共识维护集群一致性，允许容忍机器故障，包括
 
 成员可动态添加、删除或更新。新节点可作为 "learner" 添加，然后提升为完整投票成员。
 
-![etcd 集群形成与成员管理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/etcd-cluster-membership.svg)
+![etcd 集群形成与成员管理](../../../../_assets/a2d9fca27b9cea5b62b756c2.svg)
 
 ### Leader 选举与日志复制
 
@@ -403,7 +403,7 @@ leader 选举过程确保在任何时候只存在一个 leader，防止脑裂场
 - 分布式并发原语（锁、选举）
 - 集群管理操作
 
-![clientv3 客户端库结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/etcd/etcd-clientv3-structure.svg)
+![clientv3 客户端库结构](../../../../_assets/80c0028b8d8f188607d989d4.svg)
 
 ### etcdctl 命令行界面
 

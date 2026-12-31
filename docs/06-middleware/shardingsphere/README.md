@@ -7,16 +7,16 @@ Building the standards and ecosystem on top of heterogeneous databases, empoweri
 [![GitHub Release](https://img.shields.io/github/release/apache/shardingsphere.svg)](https://github.com/apache/shardingsphere/releases)
 [![Lines of Code](https://sonarcloud.io/api/project_badges/measure?project=apache_shardingsphere&metric=ncloc)](https://sonarcloud.io/summary/new_code?id=apache_shardingsphere)
 
-[![CI](https://github.com/apache/shardingsphere/actions/workflows/ci.yml/badge.svg)](https://github.com/apache/shardingsphere/actions/workflows/ci.yml)
+[![CI](../../_assets/ad5834178f7599af9fdda116.svg)](https://github.com/apache/shardingsphere/actions/workflows/ci.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=apache_shardingsphere&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=apache_shardingsphere)
 [![Technical Debt](https://sonarcloud.io/api/project_badges/measure?project=apache_shardingsphere&metric=sqale_index)](https://sonarcloud.io/summary/new_code?id=apache_shardingsphere)
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=apache_shardingsphere&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=apache_shardingsphere)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=apache_shardingsphere&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=apache_shardingsphere)
 [![codecov](https://codecov.io/gh/apache/shardingsphere/branch/master/graph/badge.svg)](https://codecov.io/gh/apache/shardingsphere)
 
-[![OpenSSF Best Practices](https://bestpractices.coreinfrastructure.org/projects/5394/badge)](https://bestpractices.coreinfrastructure.org/projects/5394)
+[![OpenSSF Best Practices](../../_assets/636244a8f654578aecfb04e7.svg)](https://bestpractices.coreinfrastructure.org/projects/5394)
 
-[![Gitter](https://badges.gitter.im/shardingsphere/shardingsphere.svg)](https://gitter.im/shardingsphere/Lobby)
+[![Gitter](../../_assets/8a295569baf1682ef6e140cf.svg)](https://gitter.im/shardingsphere/Lobby)
 
 [![X](https://img.shields.io/twitter/url/https/twitter.com/ShardingSphere.svg?style=social&label=Follow%20%40ShardingSphere)](https://x.com/ShardingSphere)
 
@@ -267,7 +267,7 @@ Through the combination of ShardingSphere-JDBC & ShardingSphere-Proxy together w
 
 <hr>
 
-![Roadmap](https://shardingsphere.apache.org/document/current/img/roadmap_en.png)
+![Roadmap](../../_assets/debd9def9c96319a12ffd34f.png)
 
 ##
 
@@ -285,7 +285,7 @@ Check out [Wiki](https://github.com/apache/shardingsphere/wiki) section for deta
 
 <p align="center">
 <br/><br/>
-<img src="https://landscape.cncf.io/images/cncf-landscape-horizontal-color.svg" width="165"/>&nbsp;&nbsp;<img src="https://www.cncf.io/wp-content/uploads/2023/04/cncf-main-site-logo.svg" width="200"/>
+<img src="../../_assets/c1ab98dca01b86d9835ab3b3.svg" width="165"/>&nbsp;&nbsp;<img src="../../_assets/022b34a06b57cb0e3d1aae5b.svg" width="200"/>
 <br/><br/>
 Apache ShardingSphere enriches the <a href="https://landscape.cncf.io/?category=app-definition-and-development&grouping=category">CNCF CLOUD NATIVE Landscape</a>.
 </p>

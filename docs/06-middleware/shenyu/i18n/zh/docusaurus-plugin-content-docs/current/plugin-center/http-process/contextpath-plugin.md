@@ -32,7 +32,7 @@ description: contextPath插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/procedure-cn.png)
+![](../../../../../../../../_assets/51794407aa69f00dd361c676.webp)
 
 ## 2.2 导入 pom
 
@@ -50,18 +50,18 @@ description: contextPath插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `contextPath` 设置为开启。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/enable-cn.png)
+![](../../../../../../../../_assets/203482481602a95df2ba94b7.webp)
 
 ## 2.4 配置插件
 
 - 配置客户端项目的 contextPath
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/client-project-config.png)
+![](../../../../../../../../_assets/c7b4cc97779bd945ef699515.webp)
 
 - 选择器和规则设置，请参考：[选择器和规则管理](../../user-guide/admin-usage/selector-and-rule)。
 - shenyu-admin contextPath 插件配置，可以配置 contextPath 和 addPrefix：contextPath 定义了 contextPath 的值，addPrefix 定义了接口调用时需要自动增加的的前缀。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/plugin-config-cn.png)
+![](../../../../../../../../_assets/c90a50ee2a64e32fa210a6b6.webp)
 
 ## 2.5 示例
 
@@ -77,15 +77,15 @@ description: contextPath插件
 
 客户端项目可以直接使用 [shenyu-examples-http](https://github.com/apache/shenyu/tree/v2.7.2/shenyu-examples/shenyu-examples-http)，并在 application.yml 中配置 contextPath。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/client-project-config.png)
+![](../../../../../../../../_assets/c7b4cc97779bd945ef699515.webp)
 
 配置完成后启动，可以看到 shenyu-admin 中多了一条 context 的 selector 和 rule 配置。
  
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/context-path-selector-and-rule-cn.png)
+![](../../../../../../../../_assets/4d28bdce98463e518a5dee91.webp)
 
 #### 2.5.1.5 接口调用
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/invoke-interface.png)
+![](../../../../../../../../_assets/83d18d96294d62db231bd4b4.webp)
 
 ### 2.5.2 示例 增加前缀
 
@@ -99,23 +99,23 @@ description: contextPath插件
 
 客户端项目可以直接使用 [shenyu-examples-http](https://github.com/apache/shenyu/tree/v2.7.2/shenyu-examples/shenyu-examples-http)，并在 application.yml 中配置 contextPath。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/client-project-config.png)
+![](../../../../../../../../_assets/c7b4cc97779bd945ef699515.webp)
 
 配置完成后启动，可以看到 shenyu-admin 中多了一条 context 的 selector 和 rule 配置。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/context-path-selector-and-rule-cn.png) 
+![](../../../../../../../../_assets/4d28bdce98463e518a5dee91.webp) 
 
 #### 2.5.2.5 修改 addPrefix 的值
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/add-prefix-cn.png)
+![](../../../../../../../../_assets/bedb88b3bdcce8e0fb6f3990.webp)
 
 #### 2.5.2.6 修改选择器和条件配置中 uri 的值，删除掉 addPrefix 部分，由于本例使用了 http 协议的服务，因此需要修改 divide 插件。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/remove-add-prefix-cn.png)
+![](../../../../../../../../_assets/a241ee5164dfb652e73b64a2.webp)
 
 #### 2.5.2.7 接口调用
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/invoke-interface-add-prefix.png)
+![](../../../../../../../../_assets/780877c7943a4d90bbc23064.webp)
 
 ### 2.5.3 示例 应用切流
 
@@ -131,20 +131,20 @@ description: contextPath插件
 
 启动后，可以看到 shenyu-admin 中多了2条 context 的 selector 和 rule 配置。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/context-path-selectors-cn.jpg)
+![](../../../../../../../../_assets/3bf3d8273da94e8d499e0c4a.webp)
 
 #### 2.5.3.5 修改 rewriteContextPath 的值
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/rewrite-context-path-cn.jpg)
+![](../../../../../../../../_assets/5be2fb501fe9b66a599e2b21.webp)
 
 注意：percentage可以调节切流比例，0~100，默认100，表示全部切流。
 
 #### 2.5.2.6 接口调用
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/invoke-interface-rewrite-context-path.jpg)
+![](../../../../../../../../_assets/2ea3ed601eb4f0fb7c6095fc.webp)
 
 # 3. 如何禁用插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `contextPath` 设置为禁用。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/context-path/disable-cn.png)
+![](../../../../../../../../_assets/09066446a21fdf5d8c97bae5.webp)

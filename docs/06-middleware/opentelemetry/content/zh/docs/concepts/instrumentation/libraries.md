@@ -18,7 +18,7 @@ OpenTelemetry 为许多库提供了[插桩库][instrumentation libraries]，
 - 通用的约定使用户能够在同一技术体系内或跨库、跨语言获取一致的遥测数据。
 - 遥测信号可以通过 OpenTelemetry 提供的众多、文档完善的可扩展点进行精细调控（过滤、处理、聚合）以适应不同使用场景。
 
-![原生插桩与插桩库对比](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/instrumentation/native-vs-libraries.svg)
+![原生插桩与插桩库对比](../../../../../../../_assets/04e6704e8eb9de6b3c62d610.svg)
 
 ## 语义约定 {#semantic-convention}
 
@@ -158,7 +158,7 @@ private Response selectWithTracing(Query query) {
 
 网络调用通常由 OpenTelemetry 的自动插桩功能通过相应客户端实现来进行追踪。
 
-![在 Jaeger UI 中展示嵌套的数据库和 HTTP Span](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/instrumentation/nested-spans.svg)
+![在 Jaeger UI 中展示嵌套的数据库和 HTTP Span](../../../../../../../_assets/f642ce93445462980f1bf221.svg)
 
 如果 OpenTelemetry 尚未支持你的网络客户端，请参考以下建议来决定是否要手动插桩：
 

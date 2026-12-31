@@ -13,7 +13,7 @@
 
 给定一个 $4 \times 4$ 的方盘，其中 $15$ 个方块随意排列．我们需要将它按照序号排列成下图所示的样子．移动规则为每次只能交换空方块和其相邻一个方块的位置．常见问题为找到可解决此问题的最少步骤，计算错位方块的个数，或找出是否能得到最终的有序排列．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/15puzzle-1.svg)
+![](../../../../_assets/5f6c5709bd6e68afb598ba79.svg)
 
 ## 可解性证明
 

@@ -258,17 +258,17 @@ curl --http3 -vk 'https://localhost:50052/org.apache.dubbo.demo.GreeterService/s
 
 #### 丢包率对 QPS 的影响
 
-![http3-qps.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/protocol/http3-qps.jpg)
+![http3-qps.jpg](../../../../../../../../../_assets/ba9bf98f6137d3655e4af18c.webp)
 
 #### 丢包率对 RT 的影响
 
-![http3-rt.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/protocol/http3-rt.jpg)
+![http3-rt.jpg](../../../../../../../../../_assets/40171985680ebcc5936e58ac.webp)
 
 <a name="NIoKX"></a>
 
 ### 架构图
 
-![http3-arch.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/protocol/http3-arch.jpg)
+![http3-arch.jpg](../../../../../../../../../_assets/809193ffc1936f825254a3a7.webp)
 
 ### 详情文档
 

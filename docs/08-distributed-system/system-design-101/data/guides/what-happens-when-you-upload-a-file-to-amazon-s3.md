@@ -11,7 +11,7 @@ tags:
   - "Cloud Storage"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0169-design-s3.jpg)
+![](../../../../_assets/50ac3ceb62bc1fac1527432f.webp)
 
 Before we dive into the design, let’s define some terms.
 

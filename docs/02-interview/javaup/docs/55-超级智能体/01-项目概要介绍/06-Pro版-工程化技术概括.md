@@ -16,7 +16,7 @@ keywords: [Nexus Agent Pro, Nexus Agent, 工程化, Java Python 混合架构, ra
 
 在拆解各项工程能力之前，先从全链路看 Nexus Agent Pro 是怎么运转的，流程图把 **离线知识构建** 和 **在线问答执行** 放在同一个架构视图中：文档先被解析并投影为多种可检索资产，用户问题再经过前置编排、五通道召回、融合精排和证据治理，最终由 LLM 基于受控证据生成答案并通过 SSE 返回。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/%E6%9E%B6%E6%9E%84%E5%9B%BE/%E6%9E%B6%E6%9E%84%E6%B5%81%E7%A8%8B%E5%9B%BE%28pro%29%28%E5%8A%A8%E6%80%81%29.svg" alt="Nexus Agent Pro 全链路动态架构流程图" width="100%" />
+<img src="../../../../../_assets/439037a288f733c2ddff5776.svg" alt="Nexus Agent Pro 全链路动态架构流程图" width="100%" />
 
 1. **文档解析与知识构建**：文档上传归档后，系统根据策略创建异步任务，由 Python 完成智能解析并输出统一解析产物。Java 再依据文档语法树、来源区间和页码覆盖层进行投影与构建调度，形成文档结构树、表格结构、父子分块、PGVector 与 ES 索引、知识图谱和摘要树。
 2. **在线会话与前置编排**：请求先经过业务网关、鉴权、知识范围校验和 Redis 会话租约，再装载滑动窗口、摘要记忆和上一轮证据锚点。查询理解、问题改写、子问题拆分、知识范围收缩和预算规划完成后，系统才决定进入检索问答、智能体执行还是信息澄清，而不是把原始问题直接交给模型。
@@ -31,7 +31,7 @@ keywords: [Nexus Agent Pro, Nexus Agent, 工程化, Java Python 混合架构, ra
 
 可以从能力分层的角度来看整体工程结构。更好地理解 **前端层、接口与流式层、会话编排、检索与证据链、文档解析知识构建、Python 算法服务、存储与基础设施、平台服务、模型扩展设施**，能直观看到 Nexus Agent Pro 的工程复杂度主要分布在哪些层面。
 
-![工程能力分层：super agent capacity pro](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/super-agent-capacity-pro.png)
+![工程能力分层：super agent capacity pro](../../../../../_assets/ab1a13ab58a0ea4c7a38593d.webp)
 
 能看到每一层都有清晰职责：前端层负责用户交互和运营控制台，接口与流式层负责请求接入、鉴权、SSE 和任务中断，核心链路负责从记忆到检索再到生成的主流程，底层基础设施则支撑数据存储、异步处理、图谱导航、工具扩展和全链路观测。
 
@@ -131,7 +131,7 @@ Java 侧所有调用统一走一个封装好的客户端，服务地址和各接
 
 下面这张管理端截图对应的正是这条离线知识构建链路。顶部列出了原始文档、解析块、父级块、检索子块、图谱证据和分层摘要等产物类型及数量；下方的结构链路把一个解析块的上游原文与下游产物串起来。通过这种产物视图，运营人员既能检查解析任务是否生成完整，也能沿关系回溯检索索引和最终引用的来源。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/pro/%E7%9F%A5%E8%AF%86%E6%9E%84%E5%BB%BA%E8%A7%86%E5%9B%BE-%E7%9F%A5%E8%AF%86%E4%BA%A7%E7%89%A9%E5%85%B3%E7%B3%BB%E5%9B%BE-%E7%BB%93%E6%9E%84%E9%93%BE%E8%B7%AF.png" alt="管理端文档解析产物视图：原始文档、解析块、父子块与下游知识产物" width="100%" />
+<img src="../../../../../_assets/d7bbd1be4674e5e127639e3e.webp" alt="管理端文档解析产物视图：原始文档、解析块、父子块与下游知识产物" width="100%" />
 
 *图：文档解析产物与下游知识资产的结构链路，体现解析、切块、索引和引用之间的工程化追踪关系。*
 

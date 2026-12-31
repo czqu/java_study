@@ -30,7 +30,7 @@ CAP 定理讨论 Consistency（一致性）、Availability（可用性）和 Par
 
 > **重要说明**：下文使用「偏 CP / 偏 AP」仅作直觉描述。严格按 CAP 定义（C=Linearizability，A=每个非故障节点都必须响应）时，许多系统并不能被干净归类——同一系统内不同操作的一致性/可用性特征不同，很多系统既不满足 CAP-C 也不满足 CAP-A。
 
-![](https://oss.javaguide.cn/2020-11/cap.png)
+![](../../../../../_assets/7eaa9322cbcba395a730bad2.png)
 
 CAP 理论的提出者布鲁尔在提出 CAP 猜想的时候，并没有对 **Consistency**、**Availability**、**Partition Tolerance** 给出严格定义。
 
@@ -46,7 +46,7 @@ CAP 理论的提出者布鲁尔在提出 CAP 猜想的时候，并没有对 **Co
 
 分布式系统中，多个节点之间的网络本来是连通的，但是因为某些故障（比如部分节点网络出了问题）某些节点之间不连通了，整个网络就分成了几块区域，这就叫 **网络分区**。
 
-![partition-tolerance](https://oss.javaguide.cn/2020-11/partition-tolerance.png)
+![partition-tolerance](../../../../../_assets/c1f81f3ff2c40e836c639916.png)
 
 ### 不是所谓的「3 选 2」
 
@@ -67,13 +67,13 @@ CAP 理论的提出者布鲁尔在提出 CAP 猜想的时候，并没有对 **Co
 
 下面这张图展示了 CAP 理论的核心权衡和常见系统的倾向：
 
-![网络分区时，CP 可能拒绝请求以保证强一致，AP 继续响应但可能返回旧值](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/cap-and-base-theorem/cap-partition.svg)
+![网络分区时，CP 可能拒绝请求以保证强一致，AP 继续响应但可能返回旧值](../../../../../_assets/ff31158bf60015bac3cc4c04.svg)
 
 这里需要引入 **PACELC 理论**（CAP 的扩展）来更全面地解释：
 
 Daniel J. Abadi 提出的 PACELC 理论指出：**如果存在分区（P），必须在可用性（A）和一致性（C）之间选择；否则（E，Else），必须在延迟（L）和一致性（C）之间选择。**
 
-![网络分区时权衡可用性和一致性，网络正常时权衡延迟和一致性](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/cap-and-base-theorem/pacelc-tradeoffs.svg)
+![网络分区时权衡可用性和一致性，网络正常时权衡延迟和一致性](../../../../../_assets/8716aa0ab3e7e3348095056a.svg)
 
 实际意义：即使无网络分区，分布式系统仍需在低延迟（异步复制）和强一致（同步复制）之间权衡。例如：
 
@@ -148,7 +148,7 @@ Daniel J. Abadi 提出的 PACELC 理论指出：**如果存在分区（P），�
 
 一个典型的忽视 CAP 导致的级联雪崩场景：
 
-![Redis 主从分区可能让限流失效，请求压垮线程池后，RPC 超时堆积，最终引发级联故障](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/cap-and-base-theorem/rate-limit-cascade.svg)
+![Redis 主从分区可能让限流失效，请求压垮线程池后，RPC 超时堆积，最终引发级联故障](../../../../../_assets/7b83e72b10f8c63ad7db0d23.svg)
 
 **防护措施**：
 
@@ -165,7 +165,7 @@ Daniel J. Abadi 提出的 PACELC 理论指出：**如果存在分区（P），�
 
 注册中心负责服务地址的注册与查找，相当于目录服务，服务提供者和消费者只在启动时与注册中心交互，注册中心不转发请求，压力较小。
 
-![](https://oss.javaguide.cn/2020-11/dubbo-architecture.png)
+![](../../../../../_assets/e028682c803337612e87cbc2.webp)
 
 常见的可以作为注册中心的组件有：ZooKeeper、Eureka、Nacos...。
 
@@ -291,13 +291,13 @@ BASE 理论承认并允许这种中间态的存在：
 
 下面通过一个对比图来直观理解 ACID 和 BASE 在事务处理上的不同模式：
 
-![ACID 转账只有整体提交或回滚，BASE 下单可能先扣库存，再创建订单或补回库存](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/cap-and-base-theorem/acid-base-transitions.svg)
+![ACID 转账只有整体提交或回滚，BASE 下单可能先扣库存，再创建订单或补回库存](../../../../../_assets/0e9bf461775259b276793ea1.svg)
 
 因此，**BASE 理论是 ACID 在分布式场景中的替代品**，而非 CAP 理论的补充。
 
 ### BASE 理论三要素
 
-![BASE理论三要素](https://imgconvert.csdnimg.cn/aHR0cHM6Ly91c2VyLWdvbGQtY2RuLnhpdHUuaW8vMjAxOC81LzI0LzE2MzkxNDgwNmQ5ZTE1YzY?x-oss-process=image/format,png)
+![BASE理论三要素](../../../../../_assets/a185dc7facda723f4b4d5c17.webp)
 
 #### 基本可用
 
@@ -388,7 +388,7 @@ BASE 理论承认并允许这种中间态的存在：
 
 **正确的理解**：
 
-![CAP 描述分区时的限制，ACID 定义事务保障，BASE 允许跨服务操作出现中间态并最终收敛](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/cap-and-base-theorem/cap-acid-base.svg)
+![CAP 描述分区时的限制，ACID 定义事务保障，BASE 允许跨服务操作出现中间态并最终收敛](../../../../../_assets/7b87f1910631fd239812c67d.svg)
 
 | 维度       | CAP 理论                 | BASE 理论                                  |
 | ---------- | ------------------------ | ------------------------------------------ |

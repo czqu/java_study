@@ -3,7 +3,7 @@
 English | [简体中文](README.md) · [Backend guide](eladmin/README.en.md) · [Frontend guide](eladmin-web/README.en.md)
 
 [![Apache 2.0](https://img.shields.io/badge/license-Apache%20License%202.0-blue.svg)](https://github.com/elunez/eladmin/blob/master/LICENSE)
-[![Gitee stars](https://gitee.com/elunez/eladmin/badge/star.svg?theme=white)](https://gitee.com/elunez/eladmin)
+[![Gitee stars](../../_assets/3a9eb0e22a18250baf616162.svg)](https://gitee.com/elunez/eladmin)
 [![GitHub stars](https://img.shields.io/github/stars/elunez/eladmin.svg?style=social&label=Stars)](https://github.com/elunez/eladmin)
 [![GitHub forks](https://img.shields.io/github/forks/elunez/eladmin.svg?style=social&label=Fork)](https://github.com/elunez/eladmin)
 

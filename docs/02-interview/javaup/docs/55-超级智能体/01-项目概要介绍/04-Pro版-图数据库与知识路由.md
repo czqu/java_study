@@ -23,7 +23,7 @@ Nexus Agent Pro 用了两个手段来解决这个问题：
 
 如果把文档入库、图谱建模、知识路由、混合检索、证据生成和影子路由放到一条线上看，会更容易理解这部分为什么叫“知识闭环”：
 
-![Pro版：图数据库知识路由：super agent knowledge closed loop](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/structure/super-agent-knowledge-closed-loop.png)
+![Pro版：图数据库知识路由：super agent knowledge closed loop](../../../../../_assets/c7740d9630ceafe53440b735.webp)
 
 这条闭环里，前半段负责把原始文档加工成可检索、可导航、可路由的知识资产；中间通过"领域 → 主题 → 文档"三级漏斗缩小检索范围；后半段通过向量检索、关键词检索、父子块聚合和证据控制生成可靠回答。最后，影子路由会把系统推荐结果和用户实际选择记录下来，持续反哺知识路由质量评估。
 
@@ -511,9 +511,9 @@ stop
 
 这两张项目截图是观测面板中"这轮回答的关键结果"视图。可以看到一次完整对话的核心决策链路：前置编排的诊断结果、检索执行情况、预处理阶段的各项判定，以及最终走了哪条路（比如"统一多通道检索、检索意图是结构导航"）。这些信息把知识路由、问题路由、检索引擎三者的协作过程完整呈现了出来：
 
-![知识路由和检索链路是怎么串起来的：检索汇流工作台](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/pro/%E6%A3%80%E7%B4%A2%E6%B1%87%E6%B5%81%E5%B7%A5%E4%BD%9C%E5%8F%B0.png)
+![知识路由和检索链路是怎么串起来的：检索汇流工作台](../../../../../_assets/d0b1ed43067e1334d24a9893.webp)
 
-![知识路由和检索链路是怎么串起来的：执行阶段时间线](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/pro/%E6%89%A7%E8%A1%8C%E9%98%B6%E6%AE%B5%E6%97%B6%E9%97%B4%E7%BA%BF.png)
+![知识路由和检索链路是怎么串起来的：执行阶段时间线](../../../../../_assets/f65e1683e135c8d991df5818.webp)
 
 ## 面试中怎么聊这块
 

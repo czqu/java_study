@@ -50,7 +50,7 @@ TiDB 全局排序功能增强了数据导入和 DDL（数据定义语言）操�
 
 全局排序功能的算法如下图所示：
 
-![全局排序功能算法](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dist-task/global-sort.jpeg)
+![全局排序功能算法](../../_assets/0c0511460f1519158b6a6579.webp)
 
 详细的实现原理如下：
 

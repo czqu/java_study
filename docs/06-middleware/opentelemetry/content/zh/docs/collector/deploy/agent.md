@@ -14,7 +14,7 @@ OpenTelemetry SDK [插桩][instrumentation]的各类应用，
 
 每个客户端 SDK 或下游 Collector 都会配置一个 Collector 位置：
 
-![去中心化 Collector 部署概念](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/otel-agent-sdk.svg)
+![去中心化 Collector 部署概念](../../../../../../../_assets/0ab99af4bd4760da1b34859a.svg)
 
 1. 在应用中，SDK 被配置为将 OTLP 数据发送到 Collector。
 2. Collector 被配置为将遥测数据发送到一个或多个后端。

@@ -38,7 +38,7 @@ Wikipedia says
 
 Flowchart
 
-![Collecting Parameter flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/collecting-parameter/etc/collecting-parameter-flowchart.png)
+![Collecting Parameter flowchart](../../../_assets/17d80172f162d056505c728a.webp)
 
 ## Programmatic Example of Collecting Parameter Pattern in Java
 

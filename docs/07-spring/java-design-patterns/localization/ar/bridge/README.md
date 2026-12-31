@@ -194,7 +194,7 @@ The item's glow fades.
 ## مخطط الفئات
 
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/bridge/etc/bridge.urm.png "Bridge diagrama de clases")
+![alt text](../../../../../_assets/1e709c164259919f9177883f.webp "Bridge diagrama de clases")
 
 ## القابلية للتطبيق
 

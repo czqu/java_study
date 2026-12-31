@@ -8,7 +8,7 @@
 
 来认识下什么是产品族: 位于不同产品等级结构中,功能相关的产品组成的家族。如下面的例子，就有两个产品族：跑车族和商务车族。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160419-0.png" alt="QQ20160419-0" width="637" height="408" class="alignnone size-full wp-image-1421" />][5]
+[<img src="../../../../../_assets/267104a65c221452d35d3047.webp" alt="QQ20160419-0" width="637" height="408" class="alignnone size-full wp-image-1421" />][5]
 
 ## 用途
 
@@ -38,7 +38,7 @@
 
 本文的例子采用一个汽车代工厂造汽车的例子。假设我们是一家汽车代工厂商，我们负责给奔驰和特斯拉两家公司制造车子。我们简单的把奔驰车理解为需要加油的车，特斯拉为需要充电的车。其中奔驰车中包含跑车和商务车两种，特斯拉同样也包含跑车和商务车。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160419-1.png" alt="QQ20160419-1" width="657" height="554" class="alignnone size-full wp-image-1422" />][6]
+[<img src="../../../../../_assets/422f8c1a46795299019a3156.webp" alt="QQ20160419-1" width="657" height="554" class="alignnone size-full wp-image-1422" />][6]
 
 以上场景，我们就可以把跑车和商务车分别对待，对于跑车有单独的工厂创建，商务车也有单独的工厂。这样，以后无论是再帮任何其他厂商造车，只要是跑车或者商务车我们都不需要再引入工厂。同样，如果我们要增加一种其他类型的车，比如越野车，我们也不需要对跑车或者商务车的任何东西做修改。
 
@@ -157,8 +157,8 @@
  [2]: http://www.hollischuang.com/archives/1401
  [3]: http://www.hollischuang.com/archives/1408
  [4]: http://www.hollischuang.com/archives/1391
- [5]: http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160419-0.png
- [6]: http://www.hollischuang.com/wp-content/uploads/2016/04/QQ20160419-1.png
+ [5]: ../../../../../_assets/267104a65c221452d35d3047.webp
+ [6]: ../../../../../_assets/422f8c1a46795299019a3156.webp
  [7]: https://github.com/hollischuang/DesignPattern
  [8]: http://s.click.taobao.com/t?e=m=2&s=R5B/xd29JVMcQipKwQzePOeEDrYVVa64K7Vc7tFgwiHjf2vlNIV67jN2wQzI0ZBVHBMajAjK1gBpS4hLH/P02ckKYNRBWOBBey11vvWwHXSniyi5vWXIZkKWZZq7zWpCC8X3k5aQlui0qVGgqDL2o8YMXU3NNCg/&pvid=10_42.120.73.203_224_1460382841310
  [9]: http://s.click.taobao.com/t?e=m%3D2%26s%3DObpq8Qxse2EcQipKwQzePOeEDrYVVa64K7Vc7tFgwiHjf2vlNIV67utJaEGcptl2kfkm8XrrgBtpS4hLH%2FP02ckKYNRBWOBBey11vvWwHXTpkOAWGyim%2Bw2PNKvM2u52N5aP5%2Bgx7zgh4LxdBQDQSXEqY%2Bakgpmw&pvid=10_121.0.29.199_322_1460465025379

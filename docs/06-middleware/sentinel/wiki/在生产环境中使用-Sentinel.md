@@ -26,7 +26,7 @@ Sentinel 目前已可用于生产环境，除了阿里巴巴以外，也有很�
 
 如果不做任何修改，Dashboard 的推送规则方式是通过 API 将规则推送至客户端并直接更新到内存中：
 
-![Original push rules from Sentinel Dashboard](https://cdn.nlark.com/lark/0/2018/png/47688/1536660296273-4f440bba-5b9e-4205-9402-fb6083b66912.png) 
+![Original push rules from Sentinel Dashboard](../../../_assets/a017e8b9b360350e7e974601.webp) 
 
 这种做法的好处是简单，无依赖；坏处是应用重启规则就会消失，仅用于简单测试，不能用于生产环境。
 
@@ -61,7 +61,7 @@ public class FileDataSourceInit implements InitFunc {
 
 本地文件数据源会定时轮询文件的变更，读取规则。这样我们既可以在应用本地直接修改文件来更新规则，也可以通过 Sentinel 控制台推送规则。以本地文件数据源为例，推送过程如下图所示：
 
-![Push rules from Sentinel Dashboard to local file](https://cdn.nlark.com/lark/0/2018/png/47688/1536660311826-addf4ff6-9fc9-4586-ba8b-4caf3a91457d.png) 
+![Push rules from Sentinel Dashboard to local file](../../../_assets/8dfa91cc4c838b4704726d39.webp) 
 
 首先 Sentinel 控制台通过 API 将规则推送至客户端并更新到内存中，接着注册的写数据源会将新的规则保存到本地的文件中。使用 pull 模式的数据源时一般不需要对 Sentinel 控制台进行改造。
 
@@ -71,7 +71,7 @@ public class FileDataSourceInit implements InitFunc {
 
 生产环境下一般更常用的是 push 模式的数据源。对于 push 模式的数据源,如远程配置中心（ZooKeeper, Nacos, Apollo等等），推送的操作不应由 Sentinel 客户端进行，而应该经控制台统一进行管理，直接进行推送，数据源仅负责获取配置中心推送的配置并更新到本地。因此推送规则正确做法应该是 **配置中心控制台/Sentinel 控制台 → 配置中心 → Sentinel 数据源 → Sentinel**，而不是经 Sentinel 数据源推送至配置中心。这样的流程就非常清晰了：
 
-![Remote push rules to config center](https://user-images.githubusercontent.com/9434884/53381986-a0b73f00-39ad-11e9-90cf-b49158ae4b6f.png)
+![Remote push rules to config center](../../../_assets/db2e95577ee798f67f7a23d2.webp)
 
 我们提供了 ZooKeeper, Apollo, Nacos 等的动态数据源实现。以 ZooKeeper 为例子，如果要使用第三方的配置中心作为配置管理，您需要做下面的几件事情:
 

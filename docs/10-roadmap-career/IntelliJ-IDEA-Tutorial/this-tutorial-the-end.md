@@ -8,7 +8,7 @@
 
 如果你发现本系列教程有错误或是表达不清的地方，请邮件（<judas.n@qq.com>）或下方微信联系，真心地万分感谢（鞠躬）。
 
-![微信](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/weixin.jpg)
+![微信](../../_assets/10cde4d4d5d1e2292bf64c16.webp)
 
 
  

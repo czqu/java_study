@@ -11,7 +11,7 @@ tags:
   - "Networking"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0025-a-beginner-s-guide-to-cdn.png)
+![](../../../../_assets/236c3f5559f26e6876eb8353.webp)
 
 A guest post by Love Sharma. You can read the full article [here](https://blog.devgenius.io/a-beginners-guide-to-cdn-what-it-is-and-how-it-works-f06946288fbb).
 

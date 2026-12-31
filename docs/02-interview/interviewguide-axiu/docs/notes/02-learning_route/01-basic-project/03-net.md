@@ -46,7 +46,7 @@ comment: false
 
 这是阿秀原创的学习路线以及项目推荐系列文章，如下图：
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202208220047450-20250323124658118.png)
+![](../../../../../../_assets/9dc45cb3e34940ad182fb7f9.webp)
 
 如有盗版，必回拿起法律武器捍卫自己的正当权利，《学习路线&项目推荐》的全部内容我将它放在了阿秀的学习圈中，欢迎了解[阿秀的学习圈](/notes/05-xiustar/01-xiustar_reading_guide/01-introduce.html#阿秀组建了一个校招学习圈子)。
 
@@ -66,7 +66,7 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 
 
-![计算机网络学习路线(求职版) @拓跋阿秀](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139878.png)
+![计算机网络学习路线(求职版) @拓跋阿秀](../../../../../../_assets/4d5bf98c556d773082949f8d.webp)
 
 
 
@@ -86,7 +86,7 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 大多数人觉得计算机网络这门课程难学的主要原因就是上来就直接对着谢希仁老师的那本计算机网络**啃**
 
-![经典的第七版谢希仁老师的计算机网络](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139859.png)
+![经典的第七版谢希仁老师的计算机网络](../../../../../../_assets/08a21afc92a9fe55dac0b19a.webp)
 
 ### 拒绝大黑书
 
@@ -94,7 +94,7 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 身为过来人，我不会推荐你你们直接上来就去啃这些转头书，因为很清楚，这是妥妥的劝退你们！
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139326.jpg)
+![](../../../../../../_assets/201720bd27a5868dc95b7634.jpg)
 
 计算机几门基石学科，操作系统、计算机网络、计算机组成原理以及计算机体系结构等的共同点就是它们具有十分复杂的体系结构，一环套一环，环环相扣！
 
@@ -116,13 +116,13 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 **从简单入门和入手，不香吗？**
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139504.jpg)
+![](../../../../../../_assets/83239da481ba467f792bd732.webp)
 
 
 
 如果你是**非计算机专业的小白**，对于计算机网络一窍不懂，连最基本的HTTP都没听过，那我建议你先去看看《**网络是怎样连接的**》。
 
-![网络是怎样连接的](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139548-20250323131525924.png)
+![网络是怎样连接的](../../../../../../_assets/e6345377f9176ad68aafa571.webp)
 
 这本书会从总体为你讲清楚计算机发送请求的整个过程！
 
@@ -130,7 +130,7 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 你搞明白了这个问题也就对计算机网络最常用的HTTP和TCPIP相关有个大概认识和了解了。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139435.png)
+![](../../../../../../_assets/cd72eb442869dd2b7cf98bff.webp)
 
 
 
@@ -144,7 +144,7 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 如果让我推荐一个计算机网络视频教程，我觉得非韩立刚老师的视频莫属了，韩老师讲课也很有亲和力，并且韩立刚老师的课堂氛围也很诙谐，没的说了。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139800.jpg)
+![](../../../../../../_assets/76f92fae7d852f3c133fe88a.webp)
 
 强烈推荐韩老师的计算机网络课程！
 
@@ -156,11 +156,11 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 这门课是最近两年刚火起来的，可能没有韩老师那么久，但这门课依然很是不错，教书匠教的更形象立体一些，他有很多不错的PPT动画，让你看的更明白和清楚！
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202208061219932-20250323131553696.png)
+![](../../../../../../_assets/a4fbbc287618dde7ec5e73e8.webp)
 
 视频下方的评论就能看出来，这门课有多受欢迎了。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202208061220102-20250323131556531.png)
+![](../../../../../../_assets/3d0b2c38b13888b9c23897eb.webp)
 
 
 
@@ -172,7 +172,7 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 不过如果你时间优先，优先看韩老师或者湖大教书匠的那门课就ok！
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139305.jpg)
+![](../../../../../../_assets/eb4d8a0e2210d4055f1896dc.webp)
 
 **地址**：[https://www.bilibili.com/video/BV19x411z7Pu](https://link.zhihu.com/?target=https%3A//www.bilibili.com/video/BV137411Z7LR)
 
@@ -194,11 +194,11 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 这两本书并不需要都看，选择一本就可以，毕竟从事信息安全或者网络安全的还是少数，大多数只需要掌握基本的抓包技能，学会排查由网络问题引发的服务问题就ok。
 
-![Wireshark 网络分析就这么简单](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139134.png)
+![Wireshark 网络分析就这么简单](../../../../../../_assets/77f42289c4dbbfd1dcf2e212.webp)
 
 
 
-![Wireshark网络分析的艺术](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139249.png)
+![Wireshark网络分析的艺术](../../../../../../_assets/6b2ba55f0f8fecd692adf0f1.webp)
 
 对于普通的亚发工程师而言，推荐《Wireshark 网络分析就这么简单》就足够了，这本书不务虚，不注水，页页干货。
 
@@ -216,7 +216,7 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 计算机网络相关比较经典的书籍不外乎就是《**计算机网络：自顶向下方法**》以及《**TCP/IP详解 卷1：协议**》这两本书了。
 
-![计算机网络：自顶向下方法](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139123.png)
+![计算机网络：自顶向下方法](../../../../../../_assets/f1f324466961bd7042f86556.webp)
 
 值得一提的是《**计算机网络：自顶向下方法》与**别的计算机网络相关书籍不一样。
 
@@ -226,13 +226,13 @@ Github地址：[https://github.com/forthespada/CS-Books](https://github.com/fort
 
 在看这本书的时候可以多看看我总结的大纲，重点掌握一些协议，比如HTTP、TCP、UDP等等。
 
-![一些重要的协议](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139628.png)
+![一些重要的协议](../../../../../../_assets/a79bb096823ea1a3b2e03fe7.webp)
 
 一般来说，你如果像我一样学完这些内容，基本上计算机网络不会成为你找工作的障碍了，你完全可以在面试求职过程中跟面试官侃侃而谈计算机网络中的经典问题，比如**SSL、对称加密、三握四挥**等等。
 
 对于最经久流传的TCPIP详解这本书来说，如果你不是从事信息安全、网络安全相关岗位的，或者像我一样是一名后端研发工程师，完全可以将这本书作为一本工具书来使用的，遇到具体不会的问题了再来查阅资料即可。
 
-![TCP/IP详解 卷1：协议](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/01-basic-project/03-net.assets/202205070139870.png)
+![TCP/IP详解 卷1：协议](../../../../../../_assets/413db46ed5b9999cd116ea90.webp)
 
 ## 总结
 

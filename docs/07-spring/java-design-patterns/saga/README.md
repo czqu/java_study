@@ -33,7 +33,7 @@ Wikipedia says
 
 Flowchart
 
-![Saga flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/saga/etc/saga-flowchart.png)
+![Saga flowchart](../../../_assets/0723f3e137c437c6f7ffe9a5.webp)
 
 ## Programmatic Example of Saga Pattern in Java
 

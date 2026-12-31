@@ -33,7 +33,7 @@ title: Secret
 APISIX Secret 允许用户在 APISIX 中通过一些密钥管理服务（Vault 等）来存储密钥，在使用的时候根据 key 进行读取，确保密钥在整个平台中不以明文的形式存在。
 
 其工作原理如图所示：
-![secret](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/secret.png)
+![secret](../../../../../../_assets/762aa3c4df6df594461eaa58.webp)
 
 APISIX 目前支持通过以下方式存储密钥：
 

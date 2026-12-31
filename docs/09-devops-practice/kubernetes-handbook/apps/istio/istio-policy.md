@@ -2,11 +2,11 @@
 
 Mixer 为应用程序和基础架构后端之间提供了一个通用的策略控制层，负责先决条件检查（如认证授权）、配额管理并从 Envoy 代理中收集遥测数据等。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-mixer%20%281%29.png)
+![](../../../../_assets/c7dbd62cc4f5b343f9abf2a1.webp)
 
 Mixer 是高度模块化和可扩展的组件。他的一个关键功能就是把不同后端的策略和遥测收集系统的细节抽象出来，使得 Istio 的其余部分对这些后端不知情。Mixer 处理不同基础设施后端的灵活性是通过使用通用插件模型实现的。每个插件都被称为 **Adapter**，Mixer通过它们与不同的基础设施后端连接，这些后端可提供核心功能，例如日志、监控、配额、ACL 检查等。通过配置能够决定在运行时使用的确切的适配器套件，并且可以轻松扩展到新的或定制的基础设施后端。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-adapters%20%282%29.png)
+![](../../../../_assets/9b4bce0db14fe45964f2cd8b.webp)
 
 ## 实现原理
 
@@ -17,7 +17,7 @@ Mixer 是高度模块化和可扩展的组件。他的一个关键功能就是�
 * 处理属性，生成 Adapter 参数
 * 分发请求到各个 Adapters 后端处理
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/istio-phase%20%282%29.png)
+![](../../../../_assets/8b08d75195e5193e778a30e5.webp)
 
 ## 流量限制示例
 

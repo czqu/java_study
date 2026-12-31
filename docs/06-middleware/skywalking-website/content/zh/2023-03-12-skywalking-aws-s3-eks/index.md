@@ -5,7 +5,7 @@ author: 杨普光
 description: 本文展示如何利用SkyWalking监控EKS和S3
 ---
 
-![icon.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/icon.png)
+![icon.png](../../../../../_assets/bd21fa1b11bdae22978559ae.webp)
 
 
 SKyWalking OAP 现有的 [OpenTelemetry receiver](https://skywalking.apache.org/docs/main/next/en/setup/backend/opentelemetry-receiver/) 可以通过[OTLP](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/protocol/otlp.md)协议接收指标(metrics)，并且使用[MAL](https://skywalking.apache.org/docs/main/next/en/concepts-and-designs/mal/)实时分析相关指标。从OAP 9.4.0开始，SkyWalking 新增了[AWS Firehose receiver](https://skywalking.apache.org/docs/main/next/en/setup/backend/aws-firehose-receiver/)，用来接收，分析CloudWatch metrics数据。本文将以EKS和S3为例介绍SkyWalking OAP 接收，分析 AWS 服务的指标数据的过程
@@ -24,7 +24,7 @@ SKyWalking OAP 现有的 [OpenTelemetry receiver](https://skywalking.apache.org/
 
 [OTLP](https://github.com/open-telemetry/opentelemetry-specification/blob/main/specification/protocol/otlp.md) 主要描述了如何通过gRPC，HTTP协议接收(拉取)指标数据。SKyWalking OAP的 [OpenTelemetry receiver](https://skywalking.apache.org/docs/main/next/en/setup/backend/opentelemetry-receiver/) 实现了OTLP/gRPC协议，通过OTLP/gRPC exporter可以将指标数据导出到OAP。通常一个Collector的数据流向如下:
 
-![collector.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/collector.png)
+![collector.png](../../../../../_assets/7bde63d3026802bbab35bb62.webp)
 
 #### 使用OTel监控EKS
 
@@ -68,11 +68,11 @@ SkyWalking OAP 默认统计 Node，Pod，Service 三个维度的网络、磁盘�
 
 ######  Pod 维度
 
-![eks-pod.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/eks-pod.png)
+![eks-pod.png](../../../../../_assets/5eab017b2fac71c4cd256c31.webp)
 
 ######  Service 维度
 
-![eks-service.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/eks-service.png)
+![eks-service.png](../../../../../_assets/3c6c86d5dff4f3bc6ab6a49e.webp)
 
 
 ###### EKS监控完整配置
@@ -317,7 +317,7 @@ spec:
 
 `aws-firehose-receiver` 就是提供了一个实现了Firehose Specifications的HTTP Endpoint:`/aws/firehose/metrics`。下图展示了通过CloudWatch监控DynamoDB，S3等服务，并利用Firehose将指标数据发送到SKywalking OAP的数据流向
 
-![aws-service.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/aws-service.png)
+![aws-service.png](../../../../../_assets/a787afcc76e94a5eacae5afc.webp)
 
 从上图可以看到 `aws-firehose-receiver` 将数据转换后交由 `OpenTelemetry-receiver`处理 ，所以  [OpenTelemetry receiver](https://skywalking.apache.org/docs/main/next/en/setup/backend/opentelemetry-receiver/) 中配置的 `otel-rules` 同样可以适用CloudWatch metrics
 
@@ -331,7 +331,7 @@ spec:
 1. 进入 S3控制台，通过 `Amazon S3 >> Buckets >> (Your Bucket) >> Metrics >> metrics >> View additional charts >> Request metrics` 为 `Request metrics` 创建filter
 
 
-![s3-create-filter.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/s3-create-filter.png)
+![s3-create-filter.png](../../../../../_assets/bc1cbdb3946e234d6e7075c1.webp)
 
 2. 进入Amazon Kinesis 控制台，创建一个delivery stream， `Source`选择 `Direct PUT`, `Destination` 选择 `HTTP Endpoint`. 并且设置`HTTP endpoint URL` 为 `https://your_domain/aws/firehose/metrics`。其他配置项:
 	*  `Buffer hints`: 设置缓存的大小和周期
@@ -340,15 +340,15 @@ spec:
 	* `Backup settings`: 备份设置，可选地将投递的数据同时备份到S3。
 
 
-![firehose-stream-create.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/firehose-stream-create.png)
+![firehose-stream-create.png](../../../../../_assets/4b060acb693ecae4fed5d1a4.webp)
 
 3.  进入 CloudWatch控制台，`Streams` 标签创建CloudWatch Stream。并且在`Select your Kinesis Data Firehose stream`项中配置第二步创建的delivery stream。注意需要设置`Change output format` 为 `OpenTelemetry v0.7.0`。
 
-![cloud-watch-stream.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/cloud-watch-stream.png)
+![cloud-watch-stream.png](../../../../../_assets/726f2819c46ff991afa049c6.webp)
 
 至此，S3监控配置设置完成。目前SkyWalking默认收集的S3 metrics 展示如下
 
-![s3-metrics.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-12-skywalking-aws-s3-eks/s3-metrics.png)
+![s3-metrics.png](../../../../../_assets/07ca3ef6b95b79a4f288cc94.webp)
 
 ### 其他服务
 

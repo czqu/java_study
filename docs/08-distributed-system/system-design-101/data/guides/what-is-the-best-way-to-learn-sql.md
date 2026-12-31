@@ -11,7 +11,7 @@ tags:
   - "Databases"
 ---
 
-![SQL Learning Path](https://assets.bytebytego.com/diagrams/0031-how-to-learn-sql.png)
+![SQL Learning Path](../../../../_assets/e40bd97dfaead7fe373ab325.webp)
 
 In 1986, SQL (Structured Query Language) became a standard. Over the next 40 years, it became the dominant language for relational database management systems. Reading the latest standard (ANSI SQL 2016) can be time-consuming. How can I learn it?
 

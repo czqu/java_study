@@ -25,40 +25,40 @@
     实际上，元素出堆操作中也包含第 `2.` 步和第 `3.` 步，只是多了一个弹出元素的步骤。
 
 === "<1>"
-    ![堆排序步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step1.svg)
+    ![堆排序步骤](../../../../_assets/c33e4496fd747d59f42a2afc.svg)
 
 === "<2>"
-    ![heap_sort_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step2.svg)
+    ![heap_sort_step2](../../../../_assets/144a2a39f76cd5334c46ab27.svg)
 
 === "<3>"
-    ![heap_sort_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step3.svg)
+    ![heap_sort_step3](../../../../_assets/6731866a287869fe56dfedb1.svg)
 
 === "<4>"
-    ![heap_sort_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step4.svg)
+    ![heap_sort_step4](../../../../_assets/4332c518d4bb8b10f47087ac.svg)
 
 === "<5>"
-    ![heap_sort_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step5.svg)
+    ![heap_sort_step5](../../../../_assets/3bae6200bc45317962032829.svg)
 
 === "<6>"
-    ![heap_sort_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step6.svg)
+    ![heap_sort_step6](../../../../_assets/10fe3edf3ca0009c0d91e91d.svg)
 
 === "<7>"
-    ![heap_sort_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step7.svg)
+    ![heap_sort_step7](../../../../_assets/81d5aa7a7f5efb0d03473531.svg)
 
 === "<8>"
-    ![heap_sort_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step8.svg)
+    ![heap_sort_step8](../../../../_assets/02470cd344aabe845f62b040.svg)
 
 === "<9>"
-    ![heap_sort_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step9.svg)
+    ![heap_sort_step9](../../../../_assets/17114bb5f3a01c585c0621de.svg)
 
 === "<10>"
-    ![heap_sort_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step10.svg)
+    ![heap_sort_step10](../../../../_assets/ad4951001c20ee208e349164.svg)
 
 === "<11>"
-    ![heap_sort_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step11.svg)
+    ![heap_sort_step11](../../../../_assets/0243c04de32dd0b23b126221.svg)
 
 === "<12>"
-    ![heap_sort_step12](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/heap_sort.assets/heap_sort_step12.svg)
+    ![heap_sort_step12](../../../../_assets/06ab52303c7e5c93ce6135d9.svg)
 
 在代码实现中，我们使用了与“堆”章节相同的从顶至底堆化 `sift_down()` 函数。值得注意的是，由于堆的长度会随着提取最大元素而减小，因此我们需要给 `sift_down()` 函数添加一个长度参数 $n$ ，用于指定堆的当前有效长度。代码如下所示：
 

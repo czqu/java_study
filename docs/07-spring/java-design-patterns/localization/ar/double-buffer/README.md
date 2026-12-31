@@ -228,7 +228,7 @@ private static void printBlackPixelCoordinate(Buffer buffer) {
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/double-buffer/etc/double-buffer.urm.png "مخطط فئة نمط المخزن المؤقت المزدوج")
+![alt text](../../../../../_assets/6e8b1d3d74be76a4a4c67bb7.webp "مخطط فئة نمط المخزن المؤقت المزدوج")
 
 ## القابلية للتطبيق
 

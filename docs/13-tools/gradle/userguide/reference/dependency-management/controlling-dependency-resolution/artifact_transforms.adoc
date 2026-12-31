@@ -36,13 +36,13 @@ Rather than requiring producers to explicitly publish every possible variant, Gr
 **Artifact Transforms** are a mechanism for converting one type of artifact into another during the build process.
 They provide the consumer an efficient and flexible mechanism for transforming the artifacts of a given producer to the required format without needing the producer to expose variants in that format.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/artifact-transform-2.png[]
+image::../../../../../../_assets/e80a2ead4ebc2bdf211ae411.webp[]
 
 Artifact Transforms are a lot like tasks.
 They are units of work with some inputs and outputs.
 Mechanisms like `UP-TO-DATE` and caching work for transforms as well.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/artifact-transform-1.png[]
+image::../../../../../../_assets/7c4631a8088ad62b6eee7897.webp[]
 
 The primary difference between tasks and transforms is how they are scheduled and put into the chain of actions Gradle executes when a build configures and runs.
 At a high level, transforms always run before tasks because they are executed during dependency resolution.
@@ -50,7 +50,7 @@ Transforms modify artifacts BEFORE they become an input to a task.
 
 Here's a brief overview of how to create and use Artifact Transforms:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/artifact-transform-3.png[]
+image::../../../../../../_assets/1bc909bc6dc0bbc0de88c147.webp[]
 
 1. **Implement a Transform**: You define an artifact transform by creating a class that implements the link:{javadocPath}/org/gradle/api/artifacts/transform/TransformAction.html[`TransformAction`] interface.
 This class specifies how the input artifact should be transformed into the output artifact.
@@ -132,7 +132,7 @@ These variants can each provide a different artifact set, meant to satisfy diffe
 Each variant is identified by a set of <<variant_aware_resolution.adoc#sec:abm-configuration-attributes,**attributes**>>.
 Attributes are key-value pairs that describe specific characteristics of the variant.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/artifact-transform-4.png[]
+image::../../../../../../_assets/24300617508af9ae383cd2b4.webp[]
 
 Let's use the following example where an external Maven dependency has two variants:
 
@@ -211,7 +211,7 @@ This is achieved by creating an `ArtifactView` that filters for artifacts with `
 When Gradle resolves a configuration and a variant in the graph does not have an artifact set with the requested attributes, it attempts to find a chain of one or more Artifact Transforms that can be run sequentially to create the desired artifact set.
 This process is called **Artifact Transform selection**:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/artifact-transform-5.png[]
+image::../../../../../../_assets/7ae077fc05fec11c39fe7b23.webp[]
 
 [[sec:the_artifact_transform_selection_process]]
 === The Artifact Transform Selection Process:

@@ -8,7 +8,7 @@
 
 我知道录友们在等图论等太久了，其实我比大家都着急。
 
-![大家一直都在催](https://file1.kamacoder.com/i/algo/20240613105618.png)
+![大家一直都在催](../../../../_assets/a909ea0345960bff07835922.webp)
 
 图论完整版目前已经开放在代码随想录网站：programmercarl.com
 
@@ -20,7 +20,7 @@
 * 拓扑排序
 * 最短路算法
 
-![](https://file1.kamacoder.com/i/algo/20240613104436.png)
+![](../../../../_assets/f83bccd64657b8b30424e8a4.webp)
 
 **耗时一年之久，代码随想录图论 终于面世了**!
 
@@ -32,21 +32,21 @@
 
 随便截一些图，大家感受一下：
 
-![](https://file1.kamacoder.com/i/algo/20240613104703.png)
+![](../../../../_assets/a236b227b0db54d497ccadd4.webp)
 
-![](https://file1.kamacoder.com/i/algo/20240613104824.png)
+![](../../../../_assets/fc64306f5440b68dee4816a4.webp)
 
-![](https://file1.kamacoder.com/i/algo/20240613104852.png)
+![](../../../../_assets/2baaff4304900cfa49cd5ade.webp)
 
-![](https://file1.kamacoder.com/i/algo/20240613104926.png)
+![](../../../../_assets/87094241c7371e567dccdbe8.webp)
 
-![](https://file1.kamacoder.com/i/algo/20240613105007.png)
+![](../../../../_assets/ba1e448cb4fad84bc1479f58.webp)
 
-![](https://file1.kamacoder.com/i/algo/20240613105030.png)
+![](../../../../_assets/b70ee56ea1d1be91c1c72c28.webp)
 
-![](https://file1.kamacoder.com/i/algo/20240613105106.png)
+![](../../../../_assets/248e0cd59c213a98c8d3f9d0.webp)
 
-![](https://file1.kamacoder.com/i/algo/20240613105143.png)
+![](../../../../_assets/e8e48ac2f5f04452ac99d76b.webp)
 
 具体内容，大家可以去代码随想录网站（programmercarl.com）去看看，非常精彩！
 
@@ -203,19 +203,19 @@ cout << result[result.size() - 1];
 
 当大家通过 代码随想录 提升了编程与算法能力，考上研或者找到好工作的时候，于我来说已经是很幸福的事情：
 
-![对笔试帮助大](https://file1.kamacoder.com/i/algo/20230914172536.png)
+![对笔试帮助大](../../../../_assets/18c6036a1e7ebd151c57635e.webp)
 
-![华为od将近满分](https://file1.kamacoder.com/i/algo/20230914172607.png)
+![华为od将近满分](../../../../_assets/e9cd66a72ee0b2ce6b997465.webp)
 
-![研究生复试](https://file1.kamacoder.com/i/algo/20240621103130.png)
+![研究生复试](../../../../_assets/cffd864024955f50247c5998.webp)
 
-![红包感谢代码随想录366](https://file1.kamacoder.com/i/algo/20231123151310.png)
+![红包感谢代码随想录366](../../../../_assets/6d4c914384dc3acae5266335.webp)
 
-![上岸亚马逊](https://file1.kamacoder.com/i/algo/20240206174151.png)
+![上岸亚马逊](../../../../_assets/fd09bd04fdecbcccddedd744.webp)
 
-![](https://file1.kamacoder.com/i/algo/20220718094112.png)
+![](../../../../_assets/5a4c911c21f13be3b07ff41d.webp)
 
-![](https://file1.kamacoder.com/i/algo/20220718094332.png)
+![](../../../../_assets/248d785cea5ded431451fd5b.webp)
 
 至此**图论内容 已完全免费开放在代码随想录网站（programmercarl.com），造福广大学习编程的录友们**！
 

@@ -40,7 +40,7 @@
 
 给定大小为 $n$ 的一组数据，我们可以使用线性搜索、二分查找、树查找、哈希查找等多种方法从中搜索目标元素。各个方法的工作原理如下图所示。
 
-![多种搜索策略](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_searching/searching_algorithm_revisited.assets/searching_algorithms.svg)
+![多种搜索策略](../../../../_assets/e1c810aecf386be57f556aa3.svg)
 
 上述几种方法的操作效率与特性如下表所示。
 

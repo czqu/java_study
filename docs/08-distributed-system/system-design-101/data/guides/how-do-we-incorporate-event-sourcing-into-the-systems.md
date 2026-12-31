@@ -11,7 +11,7 @@ tags:
   - "microservices"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0037-use-cases-for-event-sourcing.png)
+![](../../../../_assets/c24518f73616b5e7f3086afb.webp)
 
 Event sourcing changes the programming paradigm from persisting states to persisting events. The event store is the source of truth. Let's look at three examples.
 

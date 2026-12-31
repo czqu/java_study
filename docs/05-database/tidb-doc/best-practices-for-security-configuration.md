@@ -36,11 +36,11 @@ TiDB 安装时默认包含 Grafana 组件，其默认的用户名密码通常为
 
 - 首次登录 Grafana 时，根据提示完成新密码的修改。
 
-    ![Grafana Password Reset Guide](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/grafana-password-reset1.png)
+    ![Grafana Password Reset Guide](../../_assets/702aaeaa769db75159e61233.webp)
 
 - 进入 Grafana 个人配置中心完成新密码的修改。
 
-    ![Grafana Password Reset Guide](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/grafana-password-reset2.png)
+    ![Grafana Password Reset Guide](../../_assets/a44a83c06b789d906117da8a.webp)
 
 ## 提高 TiDB Dashboard 安全性
 

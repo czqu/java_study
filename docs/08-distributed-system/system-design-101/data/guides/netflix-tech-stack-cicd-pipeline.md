@@ -12,7 +12,7 @@ tags:
   - Streaming
 ---
 
-![](https://assets.bytebytego.com/diagrams/0287-netflix-ci-cd.png)
+![](../../../../_assets/150184c4075c71457db5a4e8.webp)
 
 *   **Planning:** Netflix Engineering uses JIRA for planning and Confluence for documentation.
 

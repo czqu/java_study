@@ -11,7 +11,7 @@ tags:
   - DevOps
 ---
 
-![](https://assets.bytebytego.com/diagrams/0248-kubernetes-command-cheatsheet.png)
+![](../../../../_assets/f5f24c37b12358f33dfa1eb1.webp)
 
 Kubernetes is an open-source container orchestration platform. It automates the deployment, scaling, and management of containerized applications.
 

@@ -158,7 +158,7 @@ The runtime values combine with the defaults in different ways:
 The result is applied over the chat model's own default options.
 * `system(...)` and `user(...)` replace the default text when they set one, and add their parameters and metadata to those of the default.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-chat-client-defaults.svg[How request values combine with the ChatClient defaults,890,opts=inline]
+image::../../../../../../../../../../_assets/b9fa274b3ab170f25a97e964.svg[How request values combine with the ChatClient defaults,890,opts=inline]
 
 For example, with `spring.ai.openai.chat.model=gpt-5.4-mini` as the model's default:
 

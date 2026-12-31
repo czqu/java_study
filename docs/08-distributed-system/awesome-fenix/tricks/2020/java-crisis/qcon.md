@@ -35,7 +35,7 @@ Java 与云原生的矛盾，来源于 Java 诞生之初，植入到它基因之
 面对挑战，Java 的开发者和社区都没有退缩，它们在各自的领域给出了很多优秀的解决方案。涌现了如[Quarkus](https://quarkus.io/)、[Micronaut](https://micronaut.io/)、[Helidon](https://helidon.io/)等一大批以提升 Java 在云原生环境下的适应性为卖点的框架。不过，今天我们的主题将聚焦在由 Java 官方本身所推进的项目上，在围绕 Java 25 周年的研讨和布道活动中，官方的设定是以“面向未来的变革”（Innovating for the Future）为基调，你有可能在此之前已经听说过其中某个（某些）项目的名字和改进点，但这里我们不仅关心这些项目改进的是什么，还更关心它们背后的动机与困难，带来的收益，以及要付出的代价。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/java-crisis/images/future.png)
+![](../../../../../_assets/4891b0c152eb1d99a60f804e.png)
 Innovating for the Future
 :::
 
@@ -44,7 +44,7 @@ Innovating for the Future
 对于原生语言的挑战，最有力最彻底的反击手段无疑是将字节码直接编译成可以脱离 Java 虚拟机的原生代码。如果真的能够生成脱离 Java 虚拟机运行的原生程序，将意味着启动时间长的问题能够彻底解决，因为此时已经不存在初始化虚拟机和类加载的过程；也意味着程序马上就能达到最佳的性能，因为此时已经不存在即时编译器运行时编译，所有代码都是在编译期编译和优化好的（如下图所示）；没有了 Java 虚拟机、即时编译器这些额外的部件，也就意味着能够省去它们原本消耗的那部分内存资源与镜像体积。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/java-crisis/images/matrices.png)
+![](../../../../../_assets/6b5025fb232bf2ff16311987.webp)
 Java Performance Matrices（[图片来源](https://itu.dk/people/thdy/teaching/pcpp2019/Week_3/lecture.pdf)）
 :::
 
@@ -60,7 +60,7 @@ Java 支持提前编译最大的困难在于它是一门动态链接的语言，
 2019 年起，Pivotal 的 Spring 团队与 Oracle Labs 的 GraalVM 团队共同孵化了 Spring GraalVM Native 项目，这个目前仍处于 Experimental / Alpha 状态的项目，能够让程序先以传统方式运行（启动）一次，自动化地找出程序中的反射、动态代理的代码，代替用户向编译器提供绝大部分所需的信息，并能将允许启动时初始化的 Bean 在编译期就完成初始化，直接绕过 Spring 程序启动最慢的阶段，这样从启动到程序可以提供服务，耗时竟能够低于 0.1 秒。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/java-crisis/images/startup.png)
+![](../../../../../_assets/8d6c3e95b42c8c5ac2ef0777.png)
 Spring Boot Startup Time（[数据来源](https://www.infoq.com/presentations/spring-boot-graalvm/)）
 :::
 
@@ -81,7 +81,7 @@ Line[] lines;
 面向对象的内存布局中，[对象标识符](<https://en.wikipedia.org/wiki/Identity_(object-oriented_programming)>)（Object Identity）存在的目的是为了允许在不暴露对象结构的前提下，依然可以引用其属性与行为，这是面向对象编程中多态性的基础。在 Java 中堆内存分配和回收、空值判断、引用比较、同步锁等一系列功能都会涉及到对象标识符，内存访问也是依靠对象标识符来进行链式处理的，譬如上面代码中的“若干条线段的集合”，在堆内存中将构成如下图的引用关系：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/java-crisis/images/inline.png)
+![](../../../../../_assets/10b7b4c1bbda312327c863ff.png)
 Object Identity / Memory Layout
 :::
 
@@ -108,7 +108,7 @@ Java 语言抽象出来隐藏了各种操作系统线程差异性的统一线程
 Loom 项目的目标是让 Java 支持额外的[N:M 线程模型](<https://en.wikipedia.org/wiki/Thread_(computing)#M:N_(hybrid_threading)>)，请注意是“额外支持”，而不是像当年从绿色线程过渡到内核线程那样的直接替换，也不是像 Solaris 平台的 HotSpot 虚拟机那样通过参数让用户二选其一。Loom 项目新增加一种“虚拟线程”（Virtual Thread，以前以 Fiber 为名进行宣传过，但因为要频繁解释啥是 Fiber 所以现在放弃了），本质上它是一种有栈协程（Stackful Coroutine），多条虚拟线程可以映射到同一条物理线程之中，在用户空间中自行调度，每条虚拟线程的栈容量也可由用户自行决定。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2020/java-crisis/images/threads.png)
+![](../../../../../_assets/3524f645555d96affa2ab663.png)
 Virtual Thread
 :::
 

@@ -21,7 +21,7 @@
 5.  **删除学生成绩**
 6.  **退出管理系统**
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/f6a711f9e5a4c1b69b9b489b03e3200a.webp)
+![](../../../../../_assets/a6b0400903aca7c4f54f7e5e.webp)
 
 ## 系统演示
 
@@ -29,45 +29,45 @@
 
 将我们的系统运行起来之后，应该有对应的系统菜单，然后可以根据我们的输入进行不同的操作。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/bfe4154dd6118b550917ddb901f47dd8.webp)
+![](../../../../../_assets/ea0217c07e2f801c5651cb2f.webp)
 
 2.  **录入学生成绩**
 
 进入录入学习成绩菜单后，会提示我们依次录入学号、年级、姓名、高数、英语、体育、Java、C++、政治、算法等科目的成绩，录入成功后进行下一次功能选择。
 
-![录入成绩流程](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/df5ca4c3b5b8bdfc89b48dfe2eae0025.gif)
+![录入成绩流程](../../../../../_assets/89770ab4fd8e16dff7731e4d.gif)
 
-![录入成绩结果](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/ac9e88ea870cb767ad3c2a6bf1524a92.webp)
+![录入成绩结果](../../../../../_assets/b8e483658a71559f2c10f181.webp)
 
 3.  **查找单个学生成绩**
 
 该功能主要通过我们所输入的学生学号，然后查询对应学号学生的成绩，如果查到则进行打印，如果没查到就进行提示。但无论是查询到成绩与否，都会进入下一次的功能选择。
 
-![查找对应学号的学生成绩](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/a05630543fdce0d842a9aa5cb3700bf3.gif)
+![查找对应学号的学生成绩](../../../../../_assets/7c0e1fb8839242cc10093260.gif)
 
 4.  **查询所有学生成绩**
 
 该功能可以查询当前数据库中的所有成绩，无论是否查询到成绩与否，都将进入下一次的功能选择。
 
-![查询所有成绩流程](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/7db05f589ccb5b95b1503db0424004b5.gif)
+![查询所有成绩流程](../../../../../_assets/fcc6c5a393fd2b5c931d6e9a.gif)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/65f58e6e27e551770c851159792af790.webp)
+![](../../../../../_assets/e10706036f97a8e5b77f6cd1.webp)
 
 5.  **更新学生成绩**
 
 该功能通过输入对应学号，然后如果找到对应学号的学生，则重新依次输入各科成绩，然后对数据库中的成绩进行更新。如果没有找到对应学号的学生，则进行提示。
 
-![更新学生成绩流程](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/61fa66e619999c83c1cf4a2b607085c1.gif)
+![更新学生成绩流程](../../../../../_assets/b8eaadb1b3d1e3eb85972ecc.webp)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/8147c951a74694471145a4aacbf376d4.webp)
+![](../../../../../_assets/269879d17bf8a727731ba5b8.webp)
 
 6.  **删除学生成绩**
 
 该功能通过对应学号，然后删除对应学号的学生成绩，如果没有对应学号的学生，则进行提示。
 
-![删除学生成绩流程](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/006240c16cf959ab0a65f85e0220cabe.gif)
+![删除学生成绩流程](../../../../../_assets/bc0f19f52f205b29aa4646b5.gif)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/in-action/assets/20220307-mysql-mybatis-stu-manag-sys/5cc1b56f3bf51c61d8eb105f251a3f1c.webp)
+![](../../../../../_assets/a6ed393b73c1ac7c22e1ccc5.webp)
 
 ## 功能设计与实现
 

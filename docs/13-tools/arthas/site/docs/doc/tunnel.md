@@ -84,7 +84,7 @@ id        URJZ5L48RPBR2ALI5K4V
 
 以上面的为例，在浏览器里访问 [http://47.75.156.201/arthas/?port=80](http://47.75.156.201/arthas/?port=80) ，输入 `agentId`，就可以连接到本机上的 arthas 了。
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-tunnel-server.png)
+![](../../../../../_assets/67e3129a49a51b3f7c1aea42.webp)
 
 ## 最佳实践
 
@@ -139,13 +139,13 @@ id         test_PE3LZO9NA9ENJYTPGL9L
 
 [http://localhost:8080/apps.html](http://localhost:8080/apps.html)
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/tunnel-server-apps.png)
+![](../../../../../_assets/85d7cf7ceee14cf439c18534.webp)
 
 再打开详情，则可以看到连接的所有 agent 列表：
 
 [http://localhost:8080/agents.html?app=test](http://localhost:8080/agents.html?app=test)
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/tunnel-server-agents.png)
+![](../../../../../_assets/e061da8cc9b0b6bc9ba0f6ef.webp)
 
 ## 安全和权限管理
 

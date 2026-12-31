@@ -13,7 +13,7 @@ Se utiliza para definir una fábrica de contenido inmutable con interfaces de co
 
 ## Diagrama de Clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/object-mother/etc/object-mother.png "Object Mother")
+![alt text](../../../../../_assets/c094870e9150f8605cca3176.png "Object Mother")
 
 ## Aplicabilidad
 

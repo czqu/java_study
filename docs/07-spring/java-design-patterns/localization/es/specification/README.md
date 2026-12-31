@@ -196,7 +196,7 @@ y alguna lógica booleana básica.
 | | | + Admite operaciones lógicas | - Todavía necesitas crear las clases base utilizadas como hojas |
 ## Class diagram
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/specification/etc/specification.png "Specification")
+![alt text](../../../../../_assets/7fe31b5732f983eca40c1c69.png "Specification")
 
 ## Diagrama de clases
 

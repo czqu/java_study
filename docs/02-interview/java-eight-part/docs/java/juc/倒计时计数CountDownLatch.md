@@ -1,6 +1,6 @@
 在日常编码中，Java 并发编程可是少不了，试试下面这些并发编程工具类：
 
-![image-20210912233756980](https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202105/20210912233757.png)
+![image-20210912233756980](../../../../../_assets/e80797fa71c1f5239777b5c9.webp)
 
 
 
@@ -16,7 +16,7 @@ CountDownLatch 能够使一个线程在等待另外一些线程完成各自工�
 
 
 
-![CountDownLatch 流程图 (1)](https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202105/20210912233121.png)
+![CountDownLatch 流程图 (1)](../../../../../_assets/b526c3fe81199b7543e5acbd.webp)
 
 
 
@@ -70,13 +70,13 @@ public void countDown() {
 
 当然我们可以使用单线程去完成，逐个完成每个操作，如下图所示：
 
-![CountDownLatch 下单流程 (1)](https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202105/20210912205856.png)
+![CountDownLatch 下单流程 (1)](../../../../../_assets/0673b476250315f913581c49.webp)
 
 但是这样效率就会非常低。如何解决单线程效率低的问题？当然是通过多线程啦。
 
 使用多线程也会遇到一个问题，子线程消息还没发送完，主线程可能就已经打出『所有的消息都已经发送完毕啦』，这在逻辑上肯定是不对的。我们期望所有子线程发完消息主线程才会打印消息，怎么实现呢？CountDownLatch就可以解决这一类问题。
 
-![CountDownLatch 下单流程2](https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202105/20210912205750.png)
+![CountDownLatch 下单流程2](../../../../../_assets/a35618f8165fd5878709c847.webp)
 
 
 

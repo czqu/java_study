@@ -11,7 +11,7 @@ tags:
   - Proxy
 ---
 
-![](https://assets.bytebytego.com/diagrams/0276-middleware-png.png)
+![](../../../../_assets/fad9c0171b8080e840a469dd.webp)
 
 There are two common ways to implement the read replica pattern:
 

@@ -163,7 +163,7 @@ ClickHouse 在一个公网 `S3` bucket 中提供了包含 1000 万个向量的�
 
     <div className="ch-image-md">
       <Frame>
-        ![向量相似度搜索结果](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/laion5b_visualization_1.webp)
+        ![向量相似度搜索结果](../../../../../_assets/344c0c1ba1d4a0f666c6c830.webp)
       </Frame>
     </div>
   </Step>

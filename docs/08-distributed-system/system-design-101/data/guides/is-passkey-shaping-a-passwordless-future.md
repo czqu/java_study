@@ -11,7 +11,7 @@ tags:
   - "Passkeys"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0296-is-passkey-shaping-a-passwordless-future.png)
+![](../../../../_assets/982d589bf15322ffe45e26e3.webp)
 
 Google recently announced PassKey support for both Android and Chrome.
 

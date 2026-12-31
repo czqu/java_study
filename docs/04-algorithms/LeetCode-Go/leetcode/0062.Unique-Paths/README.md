@@ -9,7 +9,7 @@ The robot can only move either down or right at any point in time. The robot is 
 
 How many possible unique paths are there?
 
-![](https://assets.leetcode.com/uploads/2018/10/22/robot_maze.png)
+![](../../../../_assets/0d20ad91997e3af0b0180069.png)
 
 Above is a 7 x 3 grid. How many possible unique paths are there?
 

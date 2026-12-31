@@ -37,7 +37,7 @@ head:
 
 复合索引中字段的顺序非常重要，例如下图中的复合索引由`{userid:1, score:-1}`组成，则该复合索引首先按照`userid`升序排序；然后再每个`userid`的值内，再按照`score`降序排序。
 
-![复合索引](https://oss.javaguide.cn/github/javaguide/database/mongodb/mongodb-composite-index.png)
+![复合索引](../../../_assets/b31b6ff0badb4dfecade222c.webp)
 
 在复合索引中，按照何种方式排序，决定了该索引在查询中是否能被应用到。
 
@@ -142,13 +142,13 @@ MongoDB 的复制集群又称为副本集群，是一组维护相同数据集合
 
 下图是一个典型的三成员副本集群：
 
-![](https://oss.javaguide.cn/github/javaguide/database/mongodb/replica-set-read-write-operations-primary.png)
+![](../../../_assets/0098f3135d026c0a2e7269b1.webp)
 
 主节点与备节点之间是通过 **oplog（操作日志）** 来同步数据的。oplog 是 local 库下的一个特殊的 **上限集合(Capped Collection)** ，用来保存写操作所产生的增量日志，类似于 MySQL 中 的 Binlog。
 
 > 上限集合类似于定长的循环队列，数据顺序追加到集合的尾部，当集合空间达到上限时，它会覆盖集合中最旧的文档。上限集合的数据将会被顺序写入到磁盘的固定空间内，所以，I/O 速度非常快，如果不建立索引，性能更好。
 
-![](https://oss.javaguide.cn/github/javaguide/database/mongodb/replica-set-primary-with-two-secondaries.png)
+![](../../../_assets/93a60bf92ead8876e80cb921.png)
 
 当主节点上的一个写操作完成后，会向 oplog 集合写入一条对应的日志，而从节点则通过这个 oplog 不断拉取到新的日志，在本地进行回放以达到数据同步的目的。
 
@@ -167,7 +167,7 @@ MongoDB 的复制集群又称为副本集群，是一组维护相同数据集合
 
 MongoDB 的分片集群由如下三个部分组成（下图来源于[官方文档对分片集群的介绍](https://www.mongodb.com/docs/manual/sharding/)）：
 
-![](https://oss.javaguide.cn/github/javaguide/database/mongodb/sharded-cluster-production-architecture.png)
+![](../../../_assets/44aac5035faa150eaf546274.webp)
 
 - **Config Servers**：配置服务器，本质上是一个 MongoDB 的副本集，负责存储集群的各种元数据和配置，如分片地址、Chunks 等
 - **Mongos**：路由服务，不存具体数据，从 Config 获取集群配置讲请求转发到特定的分片，并且整合分片结果返回给客户端。
@@ -214,7 +214,7 @@ MongoDB 支持两种分片算法来满足不同的查询需求（摘自[MongoDB 
 
 **1、基于范围的分片**：
 
-![](https://oss.javaguide.cn/github/javaguide/database/mongodb/example-of-scope-based-sharding.png)
+![](../../../_assets/092f6e46945d57c54ed96c69.webp)
 
 MongoDB 按照分片键（Shard Key）的值的范围将数据拆分为不同的块（Chunk），每个块包含了一段范围内的数据。当分片键的基数大、频率低且值非单调变更时，范围分片更高效。
 
@@ -224,7 +224,7 @@ MongoDB 按照分片键（Shard Key）的值的范围将数据拆分为不同的
 
 **2、基于 Hash 值的分片**
 
-![](https://oss.javaguide.cn/github/javaguide/database/mongodb/example-of-hash-based-sharding.png)
+![](../../../_assets/9da99f2e5ad6896fbc8708a7.webp)
 
 MongoDB 计算单个字段的哈希值作为索引值，并以哈希值的范围将数据拆分为不同的块（Chunk）。
 
@@ -242,13 +242,13 @@ MongoDB 计算单个字段的哈希值作为索引值，并以哈希值的范围
 
 从 [MongoDB 6.0.3](https://www.mongodb.com/docs/manual/reference/method/sh.setbalancerstate/) 开始，写入不再触发旧版的自动分裂机制。当前默认的[范围大小](https://www.mongodb.com/docs/manual/core/sharding-data-partitioning/)为 128 MB。下图展示一次范围迁移，注意迁移前后片键 49 和 50 分别落在哪个分片上。
 
-![片键从 50 到小于 100 的范围由 A 迁至 B，片键 49 仍在 A，50 迁到 B](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mongodb/images/mongodb-questions-02/shard-range-migration.svg)
+![片键从 50 到小于 100 的范围由 A 迁至 B，片键 49 仍在 A，50 迁到 B](../../../_assets/c903f4587912abab99a74c9b.svg)
 
 运行在配置服务器副本集主节点上的[均衡器（Balancer）](https://www.mongodb.com/docs/manual/core/sharding-balancer-administration/)会检查同一集合在各分片上的数据量分布。失衡达到迁移阈值时，它可以把一部分数据从较大的分片迁移到较小的分片。
 
 下图是按 Chunk 数量演示迁移方向的旧例。可以看到一个 Chunk 从 B 迁到了 C。判断当前版本是否需要迁移时，还要看各分片上的数据量。
 
-![Chunk 迁移](https://oss.javaguide.cn/github/javaguide/database/mongodb/mongo-reblance-three-shards.png)
+![Chunk 迁移](../../../_assets/675de0d6ab05097feac787ab.png)
 
 从 [MongoDB 7.0](https://www.mongodb.com/docs/manual/core/automerger-concept/) 开始，均衡器还可以自动合并满足条件的相邻 Chunk。
 

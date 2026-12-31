@@ -46,7 +46,7 @@ link:$$https://www.enterpriseintegrationpatterns.com/toc.html$$[EIP (Enterprise 
 provides a full overview of messaging icons and their descriptions.
 
 .Launch Batch Job
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/launch-batch-job.png[Launch Batch Job, scaledwidth="60%"]
+image::../../../../../../../_assets/8a68834c51712af83d2e5ae4.webp[Launch Batch Job, scaledwidth="60%"]
 
 
 [[transforming-a-file-into-a-joblaunchrequest]]

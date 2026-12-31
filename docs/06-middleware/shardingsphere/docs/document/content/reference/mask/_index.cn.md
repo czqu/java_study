@@ -9,7 +9,7 @@ weight = 8
 Apache ShardingSphere 通过对用户查询的 SQL 进行解析，并依据用户提供的脱敏规则对 SQL 执行结果进行装饰，从而实现对原文数据进行脱敏。
 ### 整体架构
 
-![1](https://shardingsphere.apache.org/document/current/img/mask/1_cn.png)
+![1](../../../../../../../_assets/8eb04dda6e9e3d7b0a6ef120.webp)
 
 脱敏模块将用户发起的 SQL 进行拦截，并通过 SQL 语法解析器进行解析、执行，再依据用户传入的脱敏规则，找出需要脱敏的字段和所使用的脱敏算法对查询结果进行装饰，返回给客户端。
 
@@ -18,7 +18,7 @@ Apache ShardingSphere 通过对用户查询的 SQL 进行解析，并依据用�
 
 在详解整套流程之前，我们需要先了解下脱敏规则与配置，这是认识整套流程的基础。脱敏配置主要分为三部分：数据源配置，脱敏算法配置，脱敏表配置：
 
-![2](https://shardingsphere.apache.org/document/current/img/mask/2_cn.png)
+![2](../../../../../../../_assets/d86600fa2bc25c1b9eab1b0d.webp)
 
 **数据源配置**：指数据源配置。
 
@@ -34,6 +34,6 @@ Apache ShardingSphere 通过对用户查询的 SQL 进行解析，并依据用�
 
 如下图所示：
 
-![3](https://shardingsphere.apache.org/document/current/img/mask/3_cn.png)
+![3](../../../../../../../_assets/a9827a9d6d7540a00a52eaa9.webp)
 
 

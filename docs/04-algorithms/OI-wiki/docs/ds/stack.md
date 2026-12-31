@@ -1,6 +1,6 @@
 ## 引入
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/stack.svg)
+![](../../../../_assets/6d4529c204924c98af7c60bc.svg)
 
 栈是 OI 中常用的一种线性数据结构．请注意，本文主要讲的是栈这种数据结构，而非程序运行时的系统栈/栈空间．
 

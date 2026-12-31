@@ -1,4 +1,4 @@
-<img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/logo/logo-simple.png" alt="apollo-logo" width="30%">
+<img src="../../../_assets/f56f54026c64cf06cf31bd61.webp" alt="apollo-logo" width="30%">
 
 > A reliable configuration management system
 

@@ -11,7 +11,7 @@ tags:
   - Scalability
 ---
 
-![](https://assets.bytebytego.com/diagrams/0124-uber-tech-stack-overall.png)
+![](../../../../_assets/20cdd26a24a01ad8c882249e.webp)
 
 This post is based on research from many Uber engineering blogs and open-source projects. If you come across any inaccuracies, please feel free to inform us. The corresponding links are added in the comment section.
 

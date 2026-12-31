@@ -37,7 +37,7 @@ DataFrame API and fully declarative.
 
 <figure style="text-align: center;">
   <img
-    src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/extending-spark-connect-labelled.png"
+    src="../../_assets/0cd62a42103f56f4ecc6a25d.webp"
     alt="Extending Spark Connect Diagram"
   />
   <figcaption>Figure 1: Architecture</figcaption>

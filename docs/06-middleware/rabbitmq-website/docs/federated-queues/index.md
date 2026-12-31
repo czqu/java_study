@@ -62,7 +62,7 @@ The following diagram demonstrates several federated and unfederated
 queues in two RabbitMQ nodes connected using queue federation:
 
 <figure className={"without-borders"} style={{maxWidth: '700px',}}>
-![Overview of federated queues](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-queues/federated_queues00.png)
+![Overview of federated queues](../../../../_assets/4d1f42b25f07aa8f0e9bf293.webp)
 </figure>
 
 When queue federation is used, usually only a subset of queues in a cluster is federated.
@@ -121,7 +121,7 @@ and what other nodes messages should be consumed from, _downstream_
 (consuming) nodes need to be configured.
 
 <figure className={"without-borders"} style={{maxWidth: '700px',}}>
-![Federated queue policies](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-queues/federated_queues01.png)
+![Federated queue policies](../../../../_assets/ef73fbcb50a64ea9c6404e75.webp)
 </figure>
 
 Federation configuration uses [runtime parameters and policies](./parameters), which means it can be configured

@@ -11,7 +11,7 @@ tags:
   - architecture
 ---
 
-![](https://assets.bytebytego.com/diagrams/0322-scale-to-million.jpg)
+![](../../../../_assets/5a0e049929031e1b889deaf1.webp)
 
 The diagram below illustrates the evolution of a simplified eCommerce website. It goes from a monolithic design on one single server, to a service-oriented/microservice architecture.
 

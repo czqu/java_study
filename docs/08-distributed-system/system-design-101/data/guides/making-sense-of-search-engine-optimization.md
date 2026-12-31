@@ -11,7 +11,7 @@ tags:
   - "Web Development"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0326-seo.jpg)
+![](../../../../_assets/fffd4e0aa5c4bec507d0c8c4.webp)
 
 You have just developed a new website. What does it take to be ranked at the top?
 

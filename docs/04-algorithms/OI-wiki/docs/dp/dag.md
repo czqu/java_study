@@ -25,7 +25,7 @@ DAG 即 [有向无环图](../graph/dag.md)，一些实际问题中的二元关�
 
 假设有两个砖块，三条边分别为 $31, 41, 59$ 和 $33, 83, 27$，那么整张 DAG 应该如下图所示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/dag-babylon.svg)
+![](../../../../_assets/442d420db1d6737e5ff9aded.svg)
 
 图中蓝色实线框所表示的是一个砖块拆解得到的一组砖块，之所以用 $\{\}$ 表示底面边长，是因为砖块一旦选取了高，底面边长就是无序的．
 

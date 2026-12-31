@@ -80,16 +80,16 @@
 1. 启动 Tableau Desktop（若已运行，请重启以加载驱动）。
 2. 在左侧菜单 **To a Server** 区域点击 **More**，在连接器列表中搜索 **MySQL**：
 
-    ![搜索 MySQL 连接器](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/QSrsbadm0oEiuHxyGv3clFhTnLh.png)
+    ![搜索 MySQL 连接器](../../../../../_assets/a2db3c0896391426312b0049.webp)
 
 3. 点击 **MySQL**，弹出连接配置对话框：
 
-    ![MySQL 连接配置对话框](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/DN47bCp5ZovHCmxH0DAc3fBonR3.png)
+    ![MySQL 连接配置对话框](../../../../../_assets/7c15e14ed319d518906ae6db.webp)
 
 4. 按对话框提示填入上一步准备好的连接信息。
 5. 点击 **Sign In**。连接成功后，将进入新的 Tableau 工作簿：
 
-    ![Tableau 工作簿](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/LJK9bPMptoAGjGxzoCtcY8Agnye.png)
+    ![Tableau 工作簿](../../../../../_assets/0fe42ddac1c56eaa99c80cca.webp)
 
 ## 步骤三：在 Tableau 中构建可视化
 
@@ -99,21 +99,21 @@
 
 1. 将 `customer` 表与 `orders` 表拖入工作簿，并在下方设置关联字段为 `Custkey`：
 
-    ![关联 customer 与 orders](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/ZJuBbDBc5o2Gnyxhn7icv30xnXw.png)
+    ![关联 customer 与 orders](../../../../../_assets/4856d6077f8d0f3068252901.webp)
 
 2. 将 `nation` 表拖入工作簿，并与 `customer` 表设置关联字段为 `Nationkey`：
 
-    ![关联 nation 与 customer](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/GPXQbcNUnobHtLx5sIocMHAwn2d.png)
+    ![关联 nation 与 customer](../../../../../_assets/253b67ed2b44f287a0e14441.webp)
 
 3. 三张表关联后，即构成一个可分析的数据源。点击工作簿底部的 `Sheet 1` 选项卡，进入工作台：
 
-    ![进入工作台](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/FsHmbUOKIoFT5YxWmGecLArLnjd.png)
+    ![进入工作台](../../../../../_assets/e6be45d01aee9ed3ba1bfd55.webp)
 
 ### 2. 场景示例 A：每年用户量汇总（折线图）
 
 将 `OrderDate`（来自 `orders`）拖入 `Columns`，将 `customer(count)`（来自 `customer`）拖入 `Rows`，Tableau 将生成折线图：
 
-![每年用户量折线图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/I9SCbCFzoo7TgLx6BP1cHdtRnWc.png)
+![每年用户量折线图](../../../../../_assets/0aa60652a6965c482ee3e3e7.webp)
 
 :::note
 TPC-H 数据集由脚本按默认规则生成，并非真实业务数据，结果仅用于功能演示与连通性验证。
@@ -129,19 +129,19 @@ TPC-H 数据集由脚本按默认规则生成，并非真实业务数据，结�
 
 4. 将 `Totalprice`（来自 `orders`）拖入表格中央，默认聚合方式为 `SUM`：
 
-    ![默认 SUM 聚合](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/Am9IbyUo4o30DixVi2ccoZvKn8b.png)
+    ![默认 SUM 聚合](../../../../../_assets/726ab34648b8fd7d44006762.webp)
 
 5. 点击 `SUM`，将 `Measure` 修改为 `Average`：
 
-    ![改为 Average](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/AaFwbMOKTo86NaxU54mcVYs1nJd.png)
+    ![改为 Average](../../../../../_assets/34d2d326b777643491a5dde0.webp)
 
 6. 在同一下拉菜单选择 `Format`，将 `Numbers` 设置为 `Currency (Standard)`：
 
-    ![格式化为货币](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/ZmRDbjws9o5Ampx4YZYcS6Umnqf.png)
+    ![格式化为货币](../../../../../_assets/24386530957dc45c850d6a8a.webp)
 
 7. 最终得到符合预期的报表：
 
-    ![最终报表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/tableau/MNb0bjoB2ozn4kxfKx9cVj2hnhb.png)
+    ![最终报表](../../../../../_assets/2e6eeb9673f023eba5f3800c.webp)
 
 至此，已成功将 Tableau 接入 Apache Doris，并完成了数据分析与可视化看板的制作。
 

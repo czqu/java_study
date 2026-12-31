@@ -92,7 +92,7 @@ Si nuestra operación `FindCustomer` lanzara una fatal `DatabaseNotFoundExceptio
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/retry/etc/retry.png "Retry")
+![alt text](../../../../../_assets/e48fc35c1474053b1b3d62c8.webp "Retry")
 
 ## Aplicabilidad
 

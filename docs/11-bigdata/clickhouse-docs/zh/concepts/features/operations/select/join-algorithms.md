@@ -12,7 +12,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![直接 JOIN 流水线：两个并行流读取左表，两个连接阶段在支撑右表的字典中逐行查找，没有构建阶段](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/direct-join.png)
+    ![直接 JOIN 流水线：两个并行流读取左表，两个连接阶段在支撑右表的字典中逐行查找，没有构建阶段](../../../../../../../_assets/4bd33399f12165940bdb119b.webp)
   </Frame>
 </div>
 
@@ -42,7 +42,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![哈希 JOIN 管道：两个流将右表读入单个 in-memory 哈希表，随后两个并行流读取左表，并通过在该哈希表中查找来连接每一行](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/hash-join.png)
+    ![哈希 JOIN 管道：两个流将右表读入单个 in-memory 哈希表，随后两个并行流读取左表，并通过在该哈希表中查找来连接每一行](../../../../../../../_assets/1c89f0f85b0d2c82f626e87d.webp)
   </Frame>
 </div>
 
@@ -60,7 +60,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![并行哈希 JOIN 管道：右表的行按 JOIN 键的哈希值拆分到两个桶中，两个哈希表被并发填充；左表的行通过同一哈希函数路由到对应的哈希表](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/parallel-hash-join.png)
+    ![并行哈希 JOIN 管道：右表的行按 JOIN 键的哈希值拆分到两个桶中，两个哈希表被并发填充；左表的行通过同一哈希函数路由到对应的哈希表](../../../../../../../_assets/676d14e5825784d48c5f9f94.webp)
   </Frame>
 </div>
 
@@ -72,7 +72,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![grace_hash_join_initial_buckets = 3 时 Grace 哈希 JOIN 的第一阶段：两张表的行按 JOIN 键的哈希值拆分到各个桶中；第一个桶在内存中完成连接，两张表的其余桶则延迟写入临时存储](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/grace-hash-join.png)
+    ![grace_hash_join_initial_buckets = 3 时 Grace 哈希 JOIN 的第一阶段：两张表的行按 JOIN 键的哈希值拆分到各个桶中；第一个桶在内存中完成连接，两张表的其余桶则延迟写入临时存储](../../../../../../../_assets/094e8ff2dcfb65e4a8033c3d.webp)
   </Frame>
 </div>
 
@@ -93,7 +93,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![全排序合并 JOIN 管道：两个表的块按 JOIN 键并行排序，并可落盘到临时存储；每个表各有一个合并排序 stream，共同输入单个归并连接阶段](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/full-sorting-merge-join.png)
+    ![全排序合并 JOIN 管道：两个表的块按 JOIN 键并行排序，并可落盘到临时存储；每个表各有一个合并排序 stream，共同输入单个归并连接阶段](../../../../../../../_assets/35b7d4e79ca867db3ca3ea70.webp)
   </Frame>
 </div>
 
@@ -116,7 +116,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![部分合并 JOIN 管道：右表的块经排序后，与每个块对应的最小值-最大值索引一起写入临时存储；左表的块在内存中排序，并与已存储的右侧块进行连接](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/partial-merge-join.png)
+    ![部分合并 JOIN 管道：右表的块经排序后，与每个块对应的最小值-最大值索引一起写入临时存储；左表的块在内存中排序，并与已存储的右侧块进行连接](../../../../../../../_assets/2ab7922dadc02473ca47349a.webp)
   </Frame>
 </div>
 
@@ -203,7 +203,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![direct、并行哈希、哈希、Grace 哈希、全排序合并和部分合并 JOIN 算法的相对内存使用量与执行时间](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/joins-2.png)
+    ![direct、并行哈希、哈希、Grace 哈希、全排序合并和部分合并 JOIN 算法的相对内存使用量与执行时间](../../../../../../../_assets/f7060a54a31813a92db88905.webp)
   </Frame>
 </div>
 

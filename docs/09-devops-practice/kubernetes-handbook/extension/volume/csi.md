@@ -32,7 +32,7 @@ Sidecar 容器版本
 
 由于 CSI 监听在 unix socket 文件上， kube-controller-manager 并不能直接调用 CSI 插件。为了协调 Volume 生命周期的管理，并方便开发者实现 CSI 插件，Kubernetes 提供了几个 sidecar 容器并推荐使用下述方法来部署 CSI 插件：
 
-![Recommended CSI Deployment Diagram](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/container-storage-interface_diagram1%20%282%29.png)
+![Recommended CSI Deployment Diagram](../../../../_assets/c1729c022d76fb82a6c2e18a.webp)
 
 该部署方法包括：
 

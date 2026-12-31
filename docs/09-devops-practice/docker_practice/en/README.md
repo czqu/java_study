@@ -16,7 +16,7 @@ Start with a single container, deploy a multi-service application with Compose, 
 
 This book assumes a basic knowledge of Linux. It also serves as a reference for developers and operators who work with containers. The examples use [Docker Engine 29.x](https://docs.docker.com/engine/release-notes/29/).
 
-<img src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/cover.png" width="150" alt="Cover of the open-source edition of Docker Practice">
+<img src="../../../_assets/7984a92ebccfa86eacff8b0c.webp" width="150" alt="Cover of the open-source edition of Docker Practice">
 
 <a name="zheng-shi-chu-ban"></a>
 <a name="jin-jie-yue-du"></a>
@@ -29,7 +29,7 @@ The published Chinese edition covers selected topics in more depth.
 
 [JD Books](https://item.jd.com/15245456.html) · [Douban Read](https://read.douban.com/ebook/685863553/) · [China Machine Press](https://ebooks.cmpbook.com/detail?id=28975)
 
-<img src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/_images/docker_primer4.jpg" width="165" alt="Cover of Docker Container Technology in Action, 4th edition">
+<img src="../../../_assets/131459f5bea85a01803cc5dd.webp" width="165" alt="Cover of Docker Container Technology in Action, 4th edition">
 
 <details>
 
@@ -101,7 +101,7 @@ Both PDF previews track the default branch. For the latest stable edition, see [
 To support the project, scan the code below.
 
 <p align="center">
-<img width="200" src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/_images/donate.jpeg" alt="Donation QR code">
+<img width="200" src="../../../_assets/364e79472a56ceaa844532f2.webp" alt="Donation QR code">
 </p>
 
 </details>
@@ -112,7 +112,7 @@ To support the project, scan the code below.
 
 <p align="center">
   <a href="https://star-history.com/#yeasy/docker_practice&Date">
-    <img src="https://api.star-history.com/svg?repos=yeasy/docker_practice&type=Date" alt="GitHub stars over time">
+    <img src="../../../_assets/d8901b9a16da3aec2195da9f.svg" alt="GitHub stars over time">
   </a>
 </p>
 

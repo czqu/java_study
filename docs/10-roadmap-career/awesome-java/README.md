@@ -1,6 +1,6 @@
 <!-- Generated from README_SOURCE.md by .github/scripts/GenerateReadme.java. Do not edit README.md directly. -->
 
-# Awesome Java [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Java [![Awesome](../../_assets/55513f3aa5f9a3c961db3c8e.svg)](https://awesome.re)
 
 A curated list of noteworthy Java frameworks, libraries, tools and resources.
 

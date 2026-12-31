@@ -11,7 +11,7 @@ tags:
   - Configuration Management
 ---
 
-![](https://assets.bytebytego.com/diagrams/0056-how-we-manage-configuration.png)
+![](../../../../_assets/d40fab714519ee7dbec68d3c.webp)
 
 The diagram shows a comparison between traditional configuration management and IaC (Infrastructure as Code).
 

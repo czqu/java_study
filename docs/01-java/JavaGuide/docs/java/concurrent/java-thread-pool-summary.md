@@ -44,7 +44,7 @@ head:
 
 如下图所示，包括任务执行机制的核心接口 **`Executor`**，以及继承自 `Executor` 接口的 **`ExecutorService` 接口。`ThreadPoolExecutor`** 和 **`ScheduledThreadPoolExecutor`** 这两个关键类实现了 **`ExecutorService`** 接口。
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/executor-class-diagram.png)
+![](../../../../../_assets/3fbb5cc3f8f0d73b6c0a2357.webp)
 
 这里提了很多底层的类关系，但是，实际上我们需要更多关注的是 `ThreadPoolExecutor` 这个类，这个类在我们实际使用线程池的过程中，使用频率还是非常高的。
 
@@ -74,7 +74,7 @@ public class ScheduledThreadPoolExecutor
 
 **`Executor` 框架的使用示意图**：
 
-![主线程向 ExecutorService 提交任务，execute 接收 Runnable 并返回 void，submit 接收 Runnable 或 Callable 并返回 Future](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-thread-pool-summary/executor-task-submission.svg)
+![主线程向 ExecutorService 提交任务，execute 接收 Runnable 并返回 void，submit 接收 Runnable 或 Callable 并返回 Future](../../../../../_assets/a8dfde567a832eed0218e12d.svg)
 
 1. 主线程首先要创建实现 `Runnable` 或者 `Callable` 接口的任务对象。
 2. 把创建完成的实现 `Runnable`/`Callable` 接口的 对象直接交给 `ExecutorService` 执行: `ExecutorService.execute（Runnable command）`）或者也可以把 `Runnable` 对象或 `Callable` 对象提交给 `ExecutorService` 执行（`ExecutorService.submit（Runnable task）` 或 `ExecutorService.submit（Callable <T> task）`）。
@@ -134,7 +134,7 @@ public class ScheduledThreadPoolExecutor
 
 下面用一个线程池示例说明各参数如何配合（参考《Java 性能调优实战》）。
 
-![线程池正常运行时，工作线程数达到核心值 2 后优先入队。队列已满时可以继续增至 4 个工作线程，队满且达到上限后触发拒绝策略](https://oss.javaguide.cn/github/javaguide/java/concurrent/pool-size-and-queue.svg)
+![线程池正常运行时，工作线程数达到核心值 2 后优先入队。队列已满时可以继续增至 4 个工作线程，队满且达到上限后触发拒绝策略](../../../../../_assets/853387b078581c391bd08c40.svg)
 
 ### 线程池生命周期状态
 
@@ -209,7 +209,7 @@ public static class CallerRunsPolicy implements RejectedExecutionHandler {
 
 **方式一：通过 `ThreadPoolExecutor` 构造函数直接创建（推荐）**
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/threadpoolexecutor-construtors.png)
+![](../../../../../_assets/ef63e0ad1d4afbba10809052.webp)
 
 图中的“默认线程工厂”和“默认拒绝策略”，指的是当前构造函数没有显式传入对应参数时，`ThreadPoolExecutor` 会使用默认实现，并不是方法和说明错位。
 
@@ -219,7 +219,7 @@ public static class CallerRunsPolicy implements RejectedExecutionHandler {
 
 `Executors` 工具类提供的创建线程池的方法如下图所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/executors-new-thread-pool-methods.png)
+![](../../../../../_assets/7e23140755693650422e3dae.webp)
 
 可以看出，通过 `Executors` 工具类可以创建多种类型的线程池，包括：
 
@@ -466,7 +466,7 @@ Finished all threads  // 任务全部执行完了才会跳出来，因为executo
 
 > **补充说明**：很多人误以为非核心线程只在任务队列满的时候才会被创建，之后就“闲着”等销毁。实际上，非核心线程执行完初始任务后，并不会立刻销毁，而是会**主动从任务队列中拉取任务执行**（通过 `getTask()` 方法）。具体来说，核心线程使用 `workQueue.take()` 阻塞等待任务，而非核心线程使用 `workQueue.poll(keepAliveTime, unit)` ——如果在存活时间内从队列中取到了任务，就会继续执行；只有超时没有取到任务，非核心线程才会被回收。这意味着，即使新任务被放入了队列，空闲的非核心线程也会抢先从队列中取走任务来执行，而不是等队列满了才被动响应。
 
-![图解线程池实现原理](https://oss.javaguide.cn/github/javaguide/java/concurrent/thread-pool-principle.png)
+![图解线程池实现原理](../../../../../_assets/75c8f68d303e9b5c3806f6a4.png)
 
 在 `execute` 方法中，多次调用 `addWorker` 方法。`addWorker` 这个方法主要用来创建新的工作线程，如果返回 true 说明创建和启动工作线程成功，否则的话返回的就是 false。
 
@@ -723,7 +723,7 @@ Exception in thread "main" java.util.concurrent.TimeoutException
 
 以 `newFixedThreadPool(2)` 为例，依次提交 A、B、C、D 四个任务。假设 A 先完成，线程 1 接下来会从队首取出 C（下图参考《Java 并发编程的艺术》重绘）。
 
-![两个工作线程分别执行 A 和 B，A 先完成后线程 1 取出 C，D 继续排队](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-thread-pool-summary/fixed-thread-pool.svg)
+![两个工作线程分别执行 A 和 B，A 先完成后线程 1 取出 C，D 继续排队](../../../../../_assets/c633038b1c9625e55cc8e545.svg)
 
 **上图说明：**
 
@@ -774,7 +774,7 @@ Exception in thread "main" java.util.concurrent.TimeoutException
 
 同样依次提交 A、B、C、D 四个任务，`SingleThreadExecutor` 只有一个工作线程。A 完成后，排在队首的是 B（下图参考《Java 并发编程的艺术》重绘）。
 
-![单个工作线程执行完 A 后取出 B，C 和 D 继续排队](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-thread-pool-summary/single-thread-executor.svg)
+![单个工作线程执行完 A 后取出 B，C 和 D 继续排队](../../../../../_assets/26c731f0f7ad6faf84665edf.svg)
 
 **上图说明** :
 
@@ -819,7 +819,7 @@ Exception in thread "main" java.util.concurrent.TimeoutException
 
 向 `CachedThreadPool` 提交任务 C 时，线程池会先尝试把它直接交给正在等待任务的工作线程（下图参考《Java 并发编程的艺术》重绘）。
 
-![SynchronousQueue 的 offer 成功时复用等待中的线程，失败时线程池尝试新建线程执行任务](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/java-thread-pool-summary/cached-thread-pool.svg)
+![SynchronousQueue 的 offer 成功时复用等待中的线程，失败时线程池尝试新建线程执行任务](../../../../../_assets/276b85d3935852a3180a1377.svg)
 
 **上图说明：**
 

@@ -20,11 +20,11 @@
 
 下面是一个全局平衡二叉树建树的例子．第一张图是原树，以节点 1 为根节点．实线是重边．
 
-![global-bst-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/global-bst-1.svg)
+![global-bst-1](../../../../_assets/3ff43df5c7554c423ae05c7e.svg)
 
 第二张图是建出来的全局平衡二叉树，其中虚线是轻边，实线是重边，每一棵二叉树用红圈表示．
 
-![global-bst-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/global-bst-2.svg)
+![global-bst-2](../../../../_assets/3226d69804288a9a8360c36d.svg)
 
 ## 建树
 

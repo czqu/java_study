@@ -11,7 +11,7 @@ tags:
   - "Networking"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0175-dns-record-types-you-should-know.png)
+![](../../../../_assets/cf648ed0a8c256e338b080a1.webp)
 
 Here are the 8 most commonly used DNS Record Types.
 

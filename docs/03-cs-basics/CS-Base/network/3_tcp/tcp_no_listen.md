@@ -4,7 +4,7 @@
 
 早上看到一个读者说面字节三面的时候，问了这个问题：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/5f5b9c96c86580e3f14978d5c10c7721.jpeg)
+![图片](../../../../_assets/4442abe3c2b35a0b6293e51d.webp)
 
 这位读者的角度是以为服务端没有调用 listen，客户端会 ping 不通服务器，很明显，搞错了。
 
@@ -66,13 +66,13 @@ int main(int argc, char *argv[])
 
 然后，我用浏览器访问这个地址：http://121.43.173.240:8888/
 
-![图片](https://img-blog.csdnimg.cn/img_convert/5bdb5443db5b97ff724ab94e014af6a5.png)
+![图片](../../../../_assets/b21fc0feca5f0763a93502c7.webp)
 
 报错连接服务器失败。
 
 同时，我也用抓包工具，抓了这个过程。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/a77921ffafbbff86d07983ca0db3e6e0.png)
+![图片](../../../../_assets/08b58b09937894bcd9e60968.webp)
 
 可以看到，客户端对服务端发起 SYN 报文后，服务端回了 RST 报文。
 
@@ -98,7 +98,7 @@ int tcp_v4_rcv(struct sk_buff *skb)
 
 __inet_lookup_skb 函数首先查找连接建立状态的 socket（__inet_lookup_established），在没有命中的情况下，才会查找监听套接口（__inet_lookup_listener）。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/88416aa95d255495e07fb3a002b2167b.png)
+![图片](../../../../_assets/0f1cbd1522a727084e397f9a.webp)
 
 查找监听套接口（__inet_lookup_listener）这个函数的实现是，根据目的地址和目的端口算出一个哈希值，然后在哈希表找到对应监听该端口的 socket。
 
@@ -106,7 +106,7 @@ __inet_lookup_skb 函数首先查找连接建立状态的 socket（__inet_lookup
 
 所以，__inet_lookup_skb 函数最终找不到对应的 socket，于是跳转到 no_tcp_socket。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/54ee363e149ee3dfba30efb1a542ef5c.png)
+![图片](../../../../_assets/2607844fce45caa6e8ee70bd.webp)
 
 在这个错误处理中，只要收到的报文（skb）的「校验和」没问题的话，内核就会调用 tcp_v4_send_reset 发送 RST 中止这个连接。
 
@@ -114,7 +114,7 @@ __inet_lookup_skb 函数首先查找连接建立状态的 socket（__inet_lookup
 
 其实很多网络的问题，大家都可以自己做实验来找到答案的。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/8d04584bf7fa40f02229d611a569f370.jpeg)
+![图片](../../../../_assets/a399e1ef02cc131d0fb75bea.webp)
 
 ## 没有 listen，能建立 TCP 连接吗？
 
@@ -219,12 +219,12 @@ int main(void)
 
 编译运行：
 
-![](https://img-blog.csdnimg.cn/9db974179b9e4a279f7edb0649752c27.png)
+![](../../../../_assets/98dc29cb34b3e75832435d54.webp)
 
 
 通过 netstat 命令命令客户端自连接的 TCP 连接：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/e2b116e843c14e468eadf9d30e1b877c.png)
+![在这里插入图片描述](../../../../_assets/78226c6489562e66b3f66e85.webp)
 
 从截图中，可以看到 TCP socket 成功的“连接”了自己，并发送和接收了数据包，netstat 的输出更证明了 TCP 的两端地址和端口是完全相同的。
 
@@ -232,4 +232,4 @@ int main(void)
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

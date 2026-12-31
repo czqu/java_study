@@ -335,7 +335,7 @@ DevOps engineering
 
 Figure A-2 shows a suggested learning order from top to bottom. You can study the blue topics in the same row in parallel.
 
-![Learning order: basic concepts, image builds, data management with networking and Compose, hands-on projects, security with performance and monitoring, production environments, Kubernetes, and enterprise platform design](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/appendix/_images/learning-roadmap.svg)
+![Learning order: basic concepts, image builds, data management with networking and Compose, hands-on projects, security with performance and monitoring, production environments, Kubernetes, and enterprise platform design](../../../../_assets/b72648ab2a72734cfcb38546.svg)
 
 Figure A-2. Suggested learning order
 

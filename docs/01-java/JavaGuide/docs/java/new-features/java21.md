@@ -30,7 +30,7 @@ JDK 21 共有 15 个新特性，这篇文章会挑选其中较为重要的一些
 
 下图对比了 JDK 8 到 JDK 25 各版本的发布时间和新特性数量。
 
-![JDK 8 至 JDK 25 的发布时间和新特性数量](https://oss.javaguide.cn/github/javaguide/java/new-features/jdk8~jdk24.png)
+![JDK 8 至 JDK 25 的发布时间和新特性数量](../../../../../_assets/9787b275b7d69ffe1dc99898.webp)
 
 ## JEP 430: String Templates（字符串模板，预览）
 

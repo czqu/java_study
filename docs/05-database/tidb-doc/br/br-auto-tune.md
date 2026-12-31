@@ -74,6 +74,6 @@ tikv-ctl --host=<tikv-ip:port> modify-tikv-config -n backup.enable-auto-tune -v 
 
 在监控面板的“Backup CPU Utilization”中，可以看到自动限流目前选择的线程池的大小：
 
-![Grafana dashboard example of backup auto-tune metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/br/backup-auto-throttle.png)
+![Grafana dashboard example of backup auto-tune metrics](../../../_assets/76f6ada1d13e464c1a18d088.webp)
 
 图片中，黄色半透明的填充部分为开启自动调节后备份任务可用的线程，即备份任务能使用的所有资源。从中可以看到备份任务的 CPU 使用率不会超过黄色部分。

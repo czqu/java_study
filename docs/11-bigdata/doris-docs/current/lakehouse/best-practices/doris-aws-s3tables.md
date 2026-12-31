@@ -25,11 +25,11 @@ S3 Tables 的发布，进一步简化 Lakehouse 的架构，并为云原生的�
 
 S3 Table Bucket 是 S3 推出的第三种 Bucket 类型，和之前的 General purpose bucket 以及 Directory bucket 平级。
 
-![AWS S3 Table Bucket](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/s3-table-bucket.png)
+![AWS S3 Table Bucket](../../../../../_assets/a0e774a63e4e2d352f220b15.webp)
 
 这里我们创建一个名为 doris-s3-table-bucket 的 Table Bucket。创建后我们将得到一个 ARN 表示的 Table Bucket
 
-![AWS S3 Table Bucket Create](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/Lakehouse/s3-table-bucket-create.png)
+![AWS S3 Table Bucket Create](../../../../../_assets/02bc3168e14aa5b22537440b.webp)
 
 ### 02 创建 Iceberg Catalog
 

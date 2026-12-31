@@ -38,7 +38,7 @@ The following image shows one way that remote chunking works when you use Spring
 together with Spring Integration:
 
 .Remote Chunking
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/remote-chunking-sbi.png[Remote Chunking, scaledwidth="60%"]
+image::../../../../../../../_assets/2262bafd36f09fdfe43f14cc.webp[Remote Chunking, scaledwidth="60%"]
 
 Taking things one step further, you can also externalize the
 chunk processing by using the
@@ -366,7 +366,7 @@ NOTE: The `RemoteChunkingManagerStepBuilderFactory` bean and the
 These APIs take care of configuring a number of components, as the following diagram shows:
 
 .Remote Chunking Configuration
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/remote-chunking-config.png[Remote Chunking Configuration, scaledwidth="80%"]
+image::../../../../../../../_assets/f2118b5b7a87734eb40e7a93.webp[Remote Chunking Configuration, scaledwidth="80%"]
 
 On the manager side, the `RemoteChunkingManagerBuilder` lets you configure a manager step by
 declaring:
@@ -453,7 +453,7 @@ link:$$https://github.com/spring-projects/spring-batch/tree/main/spring-batch-sa
 The following image shows a typical remote partitioning situation:
 
 .Remote Partitioning
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/remote-partitioning.png[Remote Partitioning, scaledwidth="60%"]
+image::../../../../../../../_assets/cb5b47223d59dc92c4695149.webp[Remote Partitioning, scaledwidth="60%"]
 
 Remote Partitioning, on the other hand, is useful when it
 is not the processing of items but rather the associated I/O that
@@ -713,10 +713,10 @@ partitioning setup. This annotation provides two beans that are useful for remot
 These APIs take care of configuring a number of components, as the following diagrams show:
 
 .Remote Partitioning Configuration (with job repository polling)
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/remote-partitioning-polling-config.png[Remote Partitioning Configuration (with job repository polling), scaledwidth="80%"]
+image::../../../../../../../_assets/6ef64402328f09374bb71c1f.webp[Remote Partitioning Configuration (with job repository polling), scaledwidth="80%"]
 
 .Remote Partitioning Configuration (with replies aggregation)
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/remote-partitioning-aggregation-config.png[Remote Partitioning Configuration (with replies aggregation), scaledwidth="80%"]
+image::../../../../../../../_assets/9490286991b8b27756f3283b.webp[Remote Partitioning Configuration (with replies aggregation), scaledwidth="80%"]
 
 On the manager side, the `RemotePartitioningManagerStepBuilderFactory` lets you
 configure a manager step by declaring:

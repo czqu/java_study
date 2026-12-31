@@ -51,4 +51,4 @@
 
 
 - **全栈开发社区**
-- <a  target="_blank" href="https://zhuanlan.zhihu.com/frankfeekr" rel="nofollow"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/master/assets/wechat-fullstack3.png" alt="QQ群" data-canonical-src="" style="max-width:100%;"></a>
+- <a  target="_blank" href="https://zhuanlan.zhihu.com/frankfeekr" rel="nofollow"><img src="../../../../_assets/6d255b5e521061a39e8e9830.webp" alt="QQ群" data-canonical-src="" style="max-width:100%;"></a>

@@ -109,11 +109,11 @@ OK
 
 默认情况下，arthas 使用 3658 端口，则可以打开： [http://localhost:3658/arthas-output/](http://localhost:3658/arthas-output/) 查看到`arthas-output`目录下面的 profiler 结果：
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-output.jpg)
+![](../../../../../_assets/cffac7ed963231f48b78de83.webp)
 
 点击可以查看具体的结果：
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-output-svg.jpg)
+![](../../../../../_assets/fe4a7411380527140f2a046d.webp)
 
 ::: tip
 如果是 chrome 浏览器，可能需要多次刷新。

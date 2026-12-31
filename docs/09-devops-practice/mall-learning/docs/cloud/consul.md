@@ -22,7 +22,7 @@ Spring Cloud Consul 具有如下特性：
 
 - 首先我们从官网下载Consul，地址：https://www.consul.io/downloads.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_consul_01.png)
+![](../../../../_assets/83c227507125bb8c3f0a1f99.webp)
 
 - 下载完成后只有一个exe文件，双击运行；
 
@@ -46,7 +46,7 @@ consul agent -dev
 
 - 通过以下地址可以访问Consul的首页：http://localhost:8500
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_consul_02.png)
+![](../../../../_assets/cbb81e37ae4a543fa807a561.webp)
 
 ### 创建应用注册到Consul
 
@@ -85,7 +85,7 @@ spring:
 
 - 运行两个consul-user-service和一个consul-ribbon-service，在Consul页面上可以看到如下信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_consul_03.png)
+![](../../../../_assets/067716ffe330dc9f0f42e7db.webp)
 
 ### 负载均衡功能
 
@@ -183,7 +183,7 @@ config:
 
 - 存储信息截图如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_consul_04.png)
+![](../../../../_assets/39b79f03d0c0bb5b8e05e872.webp)
 
 - 启动consul-config-client，调用接口查看配置信息：http://localhost:9101/configInfo
 

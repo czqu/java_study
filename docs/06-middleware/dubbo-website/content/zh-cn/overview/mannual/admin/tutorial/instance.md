@@ -20,7 +20,7 @@ weight: 2
 - **RPC 元数据**：实例 IP、RPC 端口、所属应用、注册状态、Dubbo 版本、协议与自定义标签（如 `region`、`env` 等）；
 - **基础设施信息**：对应的 Pod 名称、所属工作负载、所在节点、容器镜像与部署状态等。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-detail" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/instance/instance-detail.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-detail" src="../../../../../../../../_assets/c7c37745db7387bbf8482525.webp"/>
 
 ## 监控
 
@@ -29,7 +29,7 @@ weight: 2
 - 包含该实例的 QPS、响应耗时、成功率及运行态资源指标；
 - 适合在应用整体出现抖动时，快速对比并定位是否存在单机热点、慢节点或异常实例。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-metric-dashboard" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/instance/instance-metric.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-metric-dashboard" src="../../../../../../../../_assets/b585ca3a6ad75705dfd8c9ad.webp"/>
 
 ## 链路追踪
 
@@ -38,7 +38,7 @@ weight: 2
 - 可直接查看经过该实例的请求链路与耗时分布；
 - 便于排查特定节点上的超时、重试或下游依赖异常。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-trace-dashboard" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/instance/instance-trace.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-trace-dashboard" src="../../../../../../../../_assets/7e793fc9cb8289e7e81fa015.webp"/>
 
 ## 日志
 
@@ -47,7 +47,7 @@ weight: 2
 - 默认按当前实例 IP 自动过滤日志流，展示时间、日志级别、Pod 名称、Trace ID 及日志内容；
 - 支持按 Trace ID 精准筛选并在 `Message` 列展开查看完整堆栈或报文。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-log" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/instance/instance-log.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-log" src="../../../../../../../../_assets/ec45f55407863bcb727e7058.webp"/>
 
 ## 事件
 
@@ -56,13 +56,13 @@ weight: 2
 - 涵盖该 Pod 的 Kubernetes 调度、镜像拉取、启停事件，以及注册中心的实例注册、下线与元数据变更事件（查看 Pod 事件需确保 Dubbo Admin 具备 `events` 资源的 `list`/`watch` 权限，最新部署清单已内置）；
 - 支持按「全部 / 正常 / 告警」筛选，便于快速复盘单实例重启、探针失败或流量摘除过程。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-event" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/instance/instance-event.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-event" src="../../../../../../../../_assets/65ce56b6fa7c89aeebefd258.webp"/>
 
 ## 场景配置
 
 ### 访问日志
 实例的访问日志Tab与应用的访问日志功能相同，区别在于实例的 tab 可以单独指定当前实例开启访问日志。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-accesslog" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/instance/instance-accesslog.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-accesslog" src="../../../../../../../../_assets/05d247d8e3dd4b73a3541195.webp"/>
 
 开启后Dubbo Admin会下发一个动态配置规则，其中`{ip}` 为具体的实例地址。
 
@@ -80,6 +80,6 @@ configs:
 ```
 ### 流量禁用 
 在 Dubbo 实例出现异常、需要临时下线维护或有安全风险时，通过​**​流量禁用功能​**​可立即切断该实例的请求接收，避免故障扩散或资源耗尽，同时通过页面底部的​**​提交​**​按钮使配置即时生效，保障服务整体稳定性。
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-traffic-disable.png" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/instance/instance-traffic-disable.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="instance-traffic-disable.png" src="../../../../../../../../_assets/b3fd4398f58d8f66e25f77b6.webp"/>
 
 > 由于流量禁用背后的动态配置规则不会随着实例下线而删除，在排查完问题后，需要手动恢复实例流量！

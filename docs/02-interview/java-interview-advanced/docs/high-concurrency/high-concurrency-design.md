@@ -37,7 +37,7 @@
 - 读写分离
 - ElasticSearch
 
-![high-concurrency-system-design](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/images/high-concurrency-system-design.png)
+![high-concurrency-system-design](../../../../_assets/017dca9f162e578b04a3c78c.webp)
 
 ### 系统拆分
 将一个系统拆分为多个子系统，用 dubbo 来搞。然后每个系统连一个数据库，这样本来就一个库，现在多个数据库，不也可以扛高并发么。

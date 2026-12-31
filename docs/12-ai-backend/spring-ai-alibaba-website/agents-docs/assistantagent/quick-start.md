@@ -74,7 +74,7 @@ mvn spring-boot:run
 
 启动后，访问 `http://localhost:8080/chatui/index.html` 即可与 Agent 进行可视化对话。
 
-![Agent Chat UI](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/chatui/agent-chat-ui.gif)
+![Agent Chat UI](../../../../_assets/0b3f6758e0fab35fad953783.webp)
 
 > 项目默认集成了 [Spring AI Alibaba Studio](https://java2ai.com/docs/frameworks/studio/quick-start)，提供开箱即用的可视化对话界面。
 

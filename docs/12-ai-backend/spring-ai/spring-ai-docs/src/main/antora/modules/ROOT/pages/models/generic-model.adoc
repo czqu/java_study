@@ -8,7 +8,7 @@ The following sections walk through this API.
 
 == Class Diagram
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-generic-model-api.svg[The generic Model API,900,opts=inline]
+image::../../../../../../../../../../_assets/3695114b3495397417fae865.svg[The generic Model API,900,opts=inline]
 
 == Model
 

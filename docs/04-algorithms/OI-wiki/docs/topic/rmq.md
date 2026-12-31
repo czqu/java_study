@@ -86,7 +86,7 @@ Four Russians 是一个由四位俄罗斯籍的计算机科学家提出来的基
 
 不了解笛卡尔树的朋友请移步 [笛卡尔树](../ds/cartesian-tree.md)．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/cartesian-tree-1.svg)
+![](../../../../_assets/1d3ee791b8791365ab9a1fe7.svg)
 
 不难发现，原序列上两个点之间的 min/max，等于笛卡尔树上两个点的 LCA 的权值．根据这一点就可以借助 $O(n) \sim O(1)$ 求解树上两个点之间的 LCA 进而求解 RMQ．$O(n) \sim O(1)$ 树上 LCA 在 [LCA - 标准 RMQ](../graph/lca.md#标准-rmq) 已经有描述，这里不再展开．
 

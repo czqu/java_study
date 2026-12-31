@@ -22,11 +22,11 @@ summary: 了解如何将 Grafana 监控数据导出为快照以及如何将快�
 
 * **导出快照**：提供一段在浏览器开发者工具上运行的用户脚本。你可以使用这个脚本在任意 Grafana v6.x.x 服务器上下载当前 Dashboard 中所有可见面板的快照。
 
-    ![运行用户脚本后的 MetricsTool Exporter 截图](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/metricstool-export.png)
+    ![运行用户脚本后的 MetricsTool Exporter 截图](../../_assets/33c7b798da4f5fe9770076af.png)
 
 * **快照可视化**：通过网页端可视化工具 Visualizer 将快照导出文件可视化。快照经过可视化后，操作起来与实际的 Grafana Dashboard 无异。
 
-    ![MetricsTool Visualizer 截图](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/metricstool-visualize.png)
+    ![MetricsTool Visualizer 截图](../../_assets/21e22779c8f30e554ff6ba41.png)
 
 * **导入快照**：介绍如何将导出的快照重新导入到已有的 Grafana 实例中。
 

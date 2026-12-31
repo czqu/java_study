@@ -26,7 +26,7 @@ ClickHouse 中的分区允许根据某个列或 SQL 表达式在磁盘上对数�
 
 <div className="ch-image-md">
   <Frame>
-    ![分区](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-14.webp)
+    ![分区](../../../../../../../_assets/452609ff37a97861bcd34da6.webp)
   </Frame>
 </div>
 

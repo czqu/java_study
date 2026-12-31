@@ -23,7 +23,7 @@ Nacos Config uses DataId and GROUP to determine a configuration.
 The following figure shows that the DataId uses `myDataid`, GROUP uses `DEFAULT_GROUP`, and configures a configuration item of the format Properties:
 
 .Nacos Config Item
-image::https://img.alicdn.com/tfs/TB1N2nxbRr0gK0jSZFnXXbRRXXa-2448-1194.png[]
+image::../../_assets/2f08a0f4bf0547df44b9ba86.webp[]
 
 ==== Initialize Nacos Server
 

@@ -21,7 +21,7 @@ Sidecar 容器（Sidecar Container）是指与主容器（Main Container）共�
 
 下图展示了 Sidecar 容器与主容器的协作关系：
 
-![Sidecar 容器与主容器协作关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/sidecar-container/sidecar-main-collaboration.svg)
+![Sidecar 容器与主容器协作关系](../../../../_assets/6d4ff5a16b960c3dc7c848ff.svg)
 
 在 Kubernetes v1.29 之前，"Sidecar"只是一种设计模式：把辅助容器和主容器并列写进 `spec.containers`，由用户自行解决启动顺序、退出时机等问题。自 v1.29 起，Kubernetes 提供了**原生 Sidecar 容器**（Native Sidecar Containers）这一正式特性（KEP-753，v1.29 Beta 并默认开启，v1.33 GA），本文以原生 Sidecar 为主线展开。
 

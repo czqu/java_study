@@ -17,7 +17,7 @@ SQL 中的连接查询有四种方式，它们之间其实并没有太大区别�
 
 例如我们有两张表： 
 
-![20150603222647340](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/20150603222647340-2.png)
+![20150603222647340](../../../_assets/a321b0699fecedffd12f51d1.png)
 
 **Orders** 表通过外键 **Id_P** 和 **Persons** 表进行关联。
 
@@ -35,7 +35,7 @@ ORDER BY Persons.LastName
 
 查询结果集： 
 
-![20150603222827804](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/20150603222827804.png)
+![20150603222827804](../../../_assets/10003c9e9a4e8a45e2cdde37.png)
 
 此种连接方式 Orders 表中 Id_P 字段在 Persons 表中找不到匹配的，则不会列出来。
 
@@ -54,7 +54,7 @@ ORDER BY Persons.LastName
 ```
 查询结果如下： 
 
-![20150603223638605](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/20150603223638605.png)
+![20150603223638605](../../../_assets/0312dc691ad824d6f83c1619.png)
 
 可以看到，左表（Persons表）中 LastName 为 Bush 的行的 Id_P 字段在右表（Orders表）中没有匹配，但查询结果仍然保留该行。
 
@@ -74,7 +74,7 @@ ORDER BY Persons.LastName
 
  查询结果如下：
 
-![20150603224352995](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/20150603224352995.png)
+![20150603224352995](../../../_assets/08e853f1e73b93883fd4b45e.png)
 
 Orders 表中最后一条记录 Id_P 字段值为 65，在左表中没有记录与之匹配，但依然保留。
 
@@ -92,7 +92,7 @@ ORDER BY Persons.LastName
 
 查询结果如下： 
 
-![20150603224604636](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/20150603224604636.png)
+![20150603224604636](../../../_assets/4564e26c6364159565956687.png)
 
 查询结果是 left join 和 right join 的并集。
 

@@ -10,19 +10,19 @@ author: AtomAlpaca, billchenchina, caibyte, Chrogeek, Early0v0, EndlessCheng, En
 | ------ | --- | -------- | -------- | -------- | --------- | --------- | --------- |
 | $f(x)$ | $0$ | $0.8415$ | $0.9093$ | $0.1411$ | $-0.7568$ | $-0.9589$ | $-0.2794$ |
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/interp-1.svg)
+![](../../../../../_assets/fbd1ac5726847b5992a20e51.svg)
 
 其中 $f(x)$ 未知，插值法可以按一定形式拟合 $f(x)$，估算未知的数据点．
 
 例如，我们可以用分段线性函数拟合 $f(x)$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/interp-2.svg)
+![](../../../../../_assets/2f6eff5c5cdda384d4a9fb47.svg)
 
 这种插值方式叫做 [线性插值](https://en.wikipedia.org/wiki/Linear_interpolation)．
 
 我们也可以用多项式拟合 $f(x)$：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/interp-3.svg)
+![](../../../../../_assets/9b14b5f25ad26cf7a06bb790.svg)
 
 这种插值方式叫做 [多项式插值](https://en.wikipedia.org/wiki/Polynomial_interpolation)．
 

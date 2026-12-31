@@ -64,8 +64,8 @@ export JAVA_HOME=/usr/java/jdk1.8.0_201
 
 出现对应的版本信息则代表配置成功。
 
-![flume-version](https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/flume-version.png)
+![flume-version](../../../../_assets/0834099b999b22cb5333aacc.png)
 
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

@@ -11,7 +11,7 @@ tags:
   - Git
 ---
 
-![](https://assets.bytebytego.com/diagrams/0302-pinterest-one-line-change.png)
+![](../../../../_assets/6787a880e75d9518912f6523.webp)
 
 While it may sound cliché, small changes can definitely create a big impact.
 

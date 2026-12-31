@@ -19,7 +19,7 @@
 
 ### Java内存区域怎么划分的？
 运行时数据区域包含以下五个区域：程序计数器，Java虚拟机栈，本地方法栈，堆，方法区（其中前三个区域各线程私有，相互独立，后面两个区域所有线程共享）
-![](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/16f98e68c8fed611.png)
+![](../../../_assets/eb58d7f23490bdfbaf1947b7.webp)
 
 ### 线程私用的部分(Java虚拟机栈,本地方法栈,程序计数器)
 
@@ -54,7 +54,7 @@
 
 这是网上看到的一张流程图：
 
-![java对象创建流程](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/20160505123459787.jpeg)
+![java对象创建流程](../../../_assets/4f1e71a6060cafbd04436504.webp)
 
 #### 1.类加载检查
 
@@ -115,7 +115,7 @@
 
 这是网上看到的一张图：
 
-![5401975-4c082ac80e1c042c](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/5401975-4c082ac80e1c042c.png)
+![5401975-4c082ac80e1c042c](../../../_assets/c7dd1272604bf67c7214ee42.webp)
 
 #### 对象头
 
@@ -123,7 +123,7 @@
 
 **Mark Word**：存储对象自身的运行时数据，例如hashCode，GC分代年龄，锁状态标志，线程持有的锁等等。在32位系统占4字节，在64位系统中占8字节。
 
-![在这里插入图片描述](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/watermark%2Ctype_ZmFuZ3poZW5naGVpdGk%2Cshadow_10%2Ctext_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L3FxXzI5NDY4NTcz%2Csize_16%2Ccolor_FFFFFF%2Ct_70.jpeg)
+![在这里插入图片描述](../../../_assets/5fb66365bc22d5ca1d6faaab.webp)
 
  **Class Pointer**：用来指向对象对应的Class对象（其对应的元数据对象）的内存地址。在开启了指针压缩时，占4字节。（默认是开启的）
 
@@ -186,7 +186,7 @@
 
 ### 双亲委派机制是什么？
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/4491294-8edc15f60a58bd0b.png)
+![img](../../../_assets/b893d74cc87be2f574490879.webp)
 
 就是类加载器一共有三种：
 
@@ -317,7 +317,7 @@ public class DelegationClassLoader extends ClassLoader {
 
 类加载器是 Java 运行时环境（Java Runtime Environment）的一部分，负责动态加载 Java 类到 Java 虚拟机的内存空间中。**类通常是按需加载，即第一次使用该类时才加载。** 由于有了类加载器，Java 运行时系统不需要知道文件与文件系统。每个 Java 类必须由某个类加载器装入到内存。
 
-![jvm_classloader_architecture](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/jvm_classlaoder_architecture.svg)
+![jvm_classloader_architecture](../../../_assets/4a0c68ff7be15fed76b671a1.svg)
 
 类装载器除了要定位和导入二进制 class 文件外，还必须负责验证被导入类的正确性，为变量分配初始化内存，以及帮助解析符号引用。这些动作必须严格按一下顺序完成：
 
@@ -477,7 +477,7 @@ Java中的类在编译后会生成class文件，class文件除了包含变量，
 
 垃圾回收算法一般有四种
 
-![1581500802565](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/1581500802565.jpg)
+![1581500802565](../../../_assets/0626ddf5d77533bdf1b9f9aa.webp)
 
 #### 标记-清除算法(一般用于老年代)
 
@@ -545,7 +545,7 @@ GCRoots对象一般是当前肯定不会被回收的对象，一般是虚拟机�
 
 #### 内存划分策略：
 
-![image-20200303152150129](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200303152150129.png)
+![image-20200303152150129](../../../_assets/3cbb9dde96fb8bdc0c9d2234.webp)
 
 Serial收集器中，新生代与老年代的内存分配是1：2，然后新生代分为Eden区，From区，To区，比例是8:1:1。
 
@@ -650,7 +650,7 @@ Full GC：也叫 Major GC，对整个堆进行回收，包括新生代和老年�
 
 跟Serial收集器一样，不过是应用于老年代，使用标记-整理算法。
 
-![image-20200228184419205](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228184419205.png)
+![image-20200228184419205](../../../_assets/bcbf475321a6f3c9ba1d6372.webp)
 
 #### ParNew收集器（标记-复制算法）
 
@@ -658,7 +658,7 @@ ParNew收集器是Serial收集器的多线程并行版本，在进行垃圾收�
 
 与Serial收集器主要区别就是支持多线程收集，ParNew收集器应用广泛（JDK9以前，服务端模式垃圾收集组合官方推荐的是ParNew+CMS），因为只有Serial和ParNew才能配合CMS收集器(应用于老年代的并发收集器)一起工作。
 
-![image-20200228185412716](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228185412716.png)
+![image-20200228185412716](../../../_assets/7e38291782cbd08f3eb6eab1.webp)
 
 #### Parallel Scanvenge收集器（吞吐量优先收集器）
 
@@ -668,7 +668,7 @@ ParNew收集器是Serial收集器的多线程并行版本，在进行垃圾收�
 
 是Parallel Scanvenge老年代版本，支持多线程收集，使用标记整理法实现的。
 
-![image-20200228191619466](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228191619466.png)
+![image-20200228191619466](../../../_assets/d34aa4131bca0969aa621e1b.webp)
 
 #### CMS 收集器（老年代并发低停顿收集器）
 
@@ -676,7 +676,7 @@ CMS收集器是第一个支持并发收集的垃圾收集器，在垃圾收集�
 
 CMS英文是Concurrent Mark Sweep，是基于标记-清除法+标记-整理算法实现的，步骤如下：
 
-![image-20200228195544758](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228195544758.png)
+![image-20200228195544758](../../../_assets/4ba22e923610298cc3a1cef2.webp)
 
 #### 1.初始标记
 
@@ -706,14 +706,14 @@ CMS英文是Concurrent Mark Sweep，是基于标记-清除法+标记-整理算�
 
 ##### 1.对于多标的情况，会生成浮动垃圾
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/7779607-7a5ce353116237e2.png)
+![img](../../../_assets/8428d2cde371eb80e4dd431f.webp)
 对于这种多标的情况，对象E/F/G是“应该”被回收的。然而因为E已经变为灰色了，其仍会被当作存活对象继续遍历下去。最终的结果是：这部分对象仍会被标记为存活，即本轮GC不会回收这部分内存。
 这部分本应该回收 但是 没有回收到的内存，被称之为“浮动垃圾”。浮动垃圾并不会影响垃圾回收的正确性，只是需要等到下一轮垃圾回收中才被清除。
 另外，针对并发标记开始后的新对象，通常的做法是直接全部当成黑色，本轮不会进行清除。这部分对象期间可能会变为垃圾，这也算是浮动垃圾的一部分。
 
 ##### 2.对于引用变动后导致漏标情况的处理
 
- ![](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/7779607-dab8f35ecb417433.png)
+ ![](../../../_assets/357f432b72ef5c59db52ab9b.webp)
 ##### 增量更新法
 
 对于这种漏标的情况，CMS垃圾收集器使用的是增量更新法，就是将引用变化后的引用情况进行记录，然后之后进行标记。也就是当E->G变成了E->null,D->G，会对更改后的引用D->G进行记录，用于在重新标记阶段对这种情况进行处理。
@@ -737,7 +737,7 @@ JDK9以前，服务端模式默认的收集器是Parallel Scavenge+Serial Old。
 
 JDK 8 和9中，Region的大小是通过(最大堆大小+最小堆大小)的平均值/2048，一般是需要在1到32M之间。G1认为2048是比较理想的Region数量
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640.jpeg)
+![img](../../../_assets/9a61f99d4c14ad993f9e7f24.webp)
 
 **G1对象分配策略**
 
@@ -758,7 +758,7 @@ JDK 8 和9中，Region的大小是通过(最大堆大小+最小堆大小)的平�
 
 Young GC主要是对Eden区进行GC，它在Eden空间耗尽时会被触发。在这种情况下，Eden空间的数据移动到Survivor空间中，如果Survivor空间不够，Eden空间的部分数据会直接晋升到年老代空间。Survivor区的数据移动到新的Survivor区中，也有部分数据晋升到老年代空间中。最终Eden空间的数据为空，GC停止工作，应用线程继续执行。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20200510171526372.jpeg)
+![img](../../../_assets/f7bbe61f68e8f999e011b48d.webp)
 
 ##### Region如何解决跨代指针？
 
@@ -776,7 +776,7 @@ Young GC主要是对Eden区进行GC，它在Eden空间耗尽时会被触发。�
 
 如果Rset是记录每个外来Region对当前Region中对象的引用，这样数量就太多了，所以Card Table只是有很多Byte字节，每个字节记录了Region对应的一个内存区域(卡页)是否是dirty的，为1代表dirty，也就是有其他Region对这个卡页中的对象进行引用。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/2579123-e0b8898d895aee05.png)
+![img](../../../_assets/de507a9b8debd0cda7d60abc.webp)
 
 **G1 MixGC**
 
@@ -804,7 +804,7 @@ MixGC不仅进行正常的新生代垃圾收集，同时也回收部分后台扫
 
 ##### 收集步骤：
 
-![image-20200302181639409](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200302181639409.png)
+![image-20200302181639409](../../../_assets/c9bc34d2439bc233aecb1647.webp)
 
 **初始标记** 只标记GC Roots直接引用的对象
 
@@ -882,7 +882,7 @@ JDK8默认情况下服务端模式下JVM垃圾回收参数是-XX:+UseParallelGC�
 
 
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/519126-20180623154635076-953076776.png)
+![img](../../../_assets/494111d1c5edfabeba479053.webp)
 
 ### 容器的内存和 jvm 的内存有什么关系？参数怎么配置？
 
@@ -898,7 +898,7 @@ JDK8默认情况下服务端模式下JVM垃圾回收参数是-XX:+UseParallelGC�
 下面是MaxRAMFraction取不同的值时，最大堆内存与容器最大内存限制的比例。考虑到除了内存中除了最大堆内存以外，还有方法区，线程栈等需要需要占用内存，所以MaxRAMFraction一般至少取2会比较合适。如果取值为1，在最大堆内存占满时，可能Java应用占用的总内存会超过容器最大内存限制。
 
 
-![image-20210207145307777](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20210207145307777.png)
+![image-20210207145307777](../../../_assets/8d38497beedd1f9034b5e558.webp)
 
 3.在JDK8以后，JVM增加了容器感知功能，就是如果不显示指定-Xmx2048m 最大堆内存大小， -Xms2048m最小堆内存大小，会取容器所在的物理机的内存的25%作为最大堆内存大小，也可以通过这几个参数来设置堆内存占容器内存的比例
 -XX:MinRAMPercentage 最小堆内存大小占容器内存限制的比例
@@ -978,7 +978,7 @@ jmap -dump:format=b,file=/home/admin/logs/heap.hprof 6214
 
  PS：有一个网站，可以对上传GC.log的日志进行分析，解析日志文件，统计出垃圾收集总占用的时间，以及新生代，老年代的内存使用峰值，https://gceasy.io/
 
-![image-20210208162512025](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20210208162512025.png)
+![image-20210208162512025](../../../_assets/bf7643bf5a61df4bc863d7fc.webp)
 
 ### cpu 使用率特别高，怎么排查？通用方法？定位代码？cpu高的原因？
 
@@ -1053,7 +1053,7 @@ jstat -gc 5828 1000 100
 
 打印结果如下：
 
-![image-20200725204237083](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200725204237083.png)
+![image-20200725204237083](../../../_assets/11175131dcdced2d67870968.webp)
 
 各个参数的含义如下：
 
@@ -1087,7 +1087,7 @@ jstat -gc 5828 1000 100
 
 例如，S0代表 新生代中第一个survivor区的空间使用了73.19%，E代表新生代Eden区使用了51%，O代表老年代食堂了98%
 
-![image-20200725204859356](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200725204859356.png)
+![image-20200725204859356](../../../_assets/cf5d10fa9b99f925da94541c.webp)
 
 | 参数 | 描述                                                     |
 | ---- | -------------------------------------------------------- |
@@ -1102,7 +1102,7 @@ jstat -gc 5828 1000 100
 | FGCT | 老年代垃圾回收消耗时间                                   |
 | GCT  | 垃圾回收消耗总时间                                       |
 
-![image-20200731152050340](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200731152050340.png)
+![image-20200731152050340](../../../_assets/969c45edd5076f7eb080b329.webp)
 
 #### jstack
 
@@ -1150,11 +1150,11 @@ public static void main(String[] args) {
 
 使用`jstack -l 进程id`就可以打印出当前的线程信息
 
-![image-20200726165954263](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726165954263.png)
+![image-20200726165954263](../../../_assets/69370847a9348de7c5007b62.png)
 
 以及各个线程的状态，执行的方法（pool-1-thread-1和pool-1-thread-2分别代表线程池的第一个线程和第二个线程）：
 
-![image-20200726170056096](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726170056096.png)
+![image-20200726170056096](../../../_assets/93430a5aecd4429c78684497.png)
 
 #### jmap
 
@@ -1164,7 +1164,7 @@ public static void main(String[] args) {
 
 使用jmap -heap查看内存使用情况的案例
 
-![image-20200726173723112](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726173723112.png)
+![image-20200726173723112](../../../_assets/fc5be45ba73a67c423c780d4.png)
 
 ##### jmap -histo
 
@@ -1178,7 +1178,7 @@ class name列：表示的就是当前类的名称，class name 对于基本数�
 对象数组用`[L+类名`表示 
 ```
 
-![image-20200726174009407](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726174009407.png) 
+![image-20200726174009407](../../../_assets/57662dcad2381802bf7873cd.png) 
 
 
 
@@ -1222,15 +1222,15 @@ public class Test018 {
 
 造成OOM问题的代码位置：
 
-![image-20200726190137193](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726190137193.png)
+![image-20200726190137193](../../../_assets/5898df90f291c73638010b1c.png)
 
 堆内对象列表
 
-![image-20200726190451781](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726190451781.png)
+![image-20200726190451781](../../../_assets/caa28e2dc2153448d1ec3d8f.webp)
 
 占用内存最多的实例对象就是这个placeholder对象
 
-![image-20200726190549717](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726190549717.png)
+![image-20200726190549717](../../../_assets/a9400ec9f7526a295e1bb416.webp)
 
 #### MAT
 
@@ -1256,21 +1256,21 @@ public class Test018 {
 
 在详情页面Shortest Paths To the Accumulation Point表示GC root对象到内存消耗聚集点的最短路径，内存聚集点的意思就是占用了大量内存的对象，也就是可能发生； 内存泄露的对象。
 
-![image-20200726205127282](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726205127282.png)
+![image-20200726205127282](../../../_assets/8160394c8a0bb462a2362564.png)
 
 
 
 然后在主页点击Histogram，进入Histogram页面可以看到对象列表，with incomming references 也就是可以查看所有对这个对象的引用（思路一般优先看占用内存最大对象；其次看数量最多的对象。）。我们这个例子中主要是byte[]数组分配了占用了大量的内存空间，而byte[]主要来自于Test018类的静态变量arrayList的每个TestObject类型的元素的placeholder属性。
 
-![image-20200726205515840](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726205515840.png)
+![image-20200726205515840](../../../_assets/cd48263ec9cf04c07235428b.webp)
 
-![image-20200726205837727](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200726205837727.png)
+![image-20200726205837727](../../../_assets/8c113f5dd43663591cfe7b46.png)
 
 同时可以点击 内存快照对比 功能对两个dump文件进行对比，判断两个dump文件生成间隔期间，各个对象的数量变化，以此来判断内存泄露问题。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20200726210041919.jpeg)
+![img](../../../_assets/9a5f566576dec7fb1904b429.webp)
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20200726210058837.jpeg)
+![img](../../../_assets/893797af8803f28d5fa65036.webp)
 
 ### happens-before指的是什么？
 happens-before主要是为保证Java多线程操作时的有序性和可见性，防止了编译器重排序对程序结果的影响。

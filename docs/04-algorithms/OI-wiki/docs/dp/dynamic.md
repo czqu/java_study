@@ -37,7 +37,7 @@ $$
 
 首先对这棵树做树链剖分，假设有这样一条重链：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/dp/images/dynamic.svg)
+![](../../../../_assets/e34b59f30e689dce4b203d4c.svg)
 
 设 $g_{i,0}$ 表示不选择 $i$ 且只允许选择 $i$ 的轻儿子所在子树的最大答案，$g_{i,1}$ 表示不考虑 $son_i$ 时选择 $i$ 的最大答案，$son_i$ 表示 $i$ 的重儿子．
 

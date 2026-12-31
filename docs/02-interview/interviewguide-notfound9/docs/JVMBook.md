@@ -8,7 +8,7 @@
 ### 2.2运行时数据区域
 
 运行时数据区域包含以下五个区域：程序计数器，Java虚拟机栈，本地方法栈，堆，方法区（其中前三个区域各线程私有，相互独立，后面两个区域所有线程共享）
-![](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/16f98e68c8fed611.png)
+![](../../../_assets/eb58d7f23490bdfbaf1947b7.webp)
 
 ### 线程私用的部分(Java虚拟机栈,本地方法栈,程序计数器)
 
@@ -43,7 +43,7 @@
 
 这是网上看到的一张流程图：
 
-![java对象创建流程](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/20160505123459787.jpeg)
+![java对象创建流程](../../../_assets/4f1e71a6060cafbd04436504.webp)
 
 #### 1.类加载检查
 
@@ -104,7 +104,7 @@
 
 这是网上看到的一张图：
 
-![5401975-4c082ac80e1c042c](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/5401975-4c082ac80e1c042c.png)
+![5401975-4c082ac80e1c042c](../../../_assets/c7dd1272604bf67c7214ee42.webp)
 
 #### 对象头
 
@@ -225,7 +225,7 @@ GC Roots对象只有包括以下几种：
 
 垃圾回收算法一般有四种
 
-![1581500802565](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/1581500802565.jpg)
+![1581500802565](../../../_assets/0626ddf5d77533bdf1b9f9aa.webp)
 
 #### 标记-清除算法
 
@@ -347,7 +347,7 @@ CPU中的缓存系统是以缓存行为单位存储的，一个缓存行会包�
 
 跟Serial收集器一样，不过是应用于老年代，使用标记-整理算法。
 
-![image-20200228184419205](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228184419205.png)
+![image-20200228184419205](../../../_assets/bcbf475321a6f3c9ba1d6372.webp)
 
 #### ParNew收集器（标记-复制算法）
 
@@ -355,7 +355,7 @@ ParNew收集器是Serial收集器的多线程并行版本，在进行垃圾收�
 
 与Serial收集器主要区别就是支持多线程收集，ParNew收集器应用广泛（JDK9以前，服务端模式垃圾收集组合官方推荐的是ParNew+CMS），因为只有Serial和ParNew才能配合CMS收集器(应用于老年代的并发收集器)一起工作。
 
-![image-20200228185412716](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228185412716.png)
+![image-20200228185412716](../../../_assets/7e38291782cbd08f3eb6eab1.webp)
 
 #### Parallel Scanvenge收集器（吞吐量优先收集器）
 
@@ -365,7 +365,7 @@ ParNew收集器是Serial收集器的多线程并行版本，在进行垃圾收�
 
 是Parallel Scanvenge老年代版本，支持多线程收集，使用标记整理法实现的，
 
-![image-20200228191619466](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228191619466.png)
+![image-20200228191619466](../../../_assets/d34aa4131bca0969aa621e1b.webp)
 
 #### CMS 收集器（老年代并发低停顿收集器）
 
@@ -381,7 +381,7 @@ CMS英文是Concurrent Mark Sweep，是基于标记-清除法实现的，步骤�
 
 并发清除：清除标记阶段判断的已经死亡的对象，由于不需要移动存活对象，这个阶段也可以与用户线程并发执行。
 
-![image-20200228195544758](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200228195544758.png)
+![image-20200228195544758](../../../_assets/4ba22e923610298cc3a1cef2.webp)
 
 #### G1收集器（Garbage First收集器，标记-整理算法，老年代，新生代都进行回收）
 
@@ -405,7 +405,7 @@ Region如何解决跨代指针
 
 
 
-![image-20200302181639409](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200302181639409.png)
+![image-20200302181639409](../../../_assets/c9bc34d2439bc233aecb1647.webp)
 
 
 
@@ -413,7 +413,7 @@ shenandoah和ZGC都是处于实验阶段的垃圾收集器
 
 ### 内存分配和回收策略
 
-![image-20200303152150129](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200303152150129.png)
+![image-20200303152150129](../../../_assets/3cbb9dde96fb8bdc0c9d2234.webp)
 
 Serial收集器中，
 
@@ -465,7 +465,7 @@ class中数据结构分为两种
 
 ### 类加载
 
-![img](https://pic.yupoo.com/crowhawk/2a1c6490/d926d9a2.png)
+![img](../../../_assets/c40fff23302bf779252e28d3.webp)
 
 将描述类的数据从class文件加载到内存，并对数据进行校验，转换解析和初始化，变成虚拟机可以直接使用的java类型的过程。
 

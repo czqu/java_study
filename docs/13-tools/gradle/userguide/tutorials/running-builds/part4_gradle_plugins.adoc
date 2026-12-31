@@ -113,7 +113,7 @@ A new set of publishing tasks are now available called `publish`, and `publishTo
 
 Similarly, the new tasks from the Maven Publish plugin are now available in IntelliJ in the Gradle right-hand pane.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/intellij-idea-plugin.png[]
+image::../../../../../_assets/4591376efb53cccc22040b5f.webp[]
 
 [[rb_part4_step3]]
 == Step 3. Configuring the Plugin
@@ -150,7 +150,7 @@ publishMavenPublicationToMavenLocal - Publishes Maven publication 'maven' to the
 publishToMavenLocal - Publishes all Maven publications produced by this project to the local Maven cache.
 ----
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/intellij-idea-pub.png[]
+image::../../../../../_assets/e20ced243f9034501d3ba8d8.webp[]
 
 [[rb_part4_step4]]
 == Step 4. Using the Plugin
@@ -180,7 +180,7 @@ It then _installs_ them into the local Maven repository.
 
 You can view the POM and GMM file in the `build` directory:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/intellij-idea-dist.png[]
+image::../../../../../_assets/efd7d42152915cad7f560aa0.webp[]
 
 You can also view the files in your Maven Local directory: `~/.m2/repository/com/gradle/tutorial/tutorial/1.0`.
 

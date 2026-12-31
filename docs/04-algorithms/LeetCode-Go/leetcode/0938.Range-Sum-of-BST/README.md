@@ -7,7 +7,7 @@ Given the `root` node of a binary search tree, return *the sum of values of a
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/11/05/bst1.jpg](https://assets.leetcode.com/uploads/2020/11/05/bst1.jpg)
+![https://assets.leetcode.com/uploads/2020/11/05/bst1.jpg](../../../../_assets/f5a38bb48681a618ea7ddc38.webp)
 
 ```
 Input: root = [10,5,15,3,7,null,18], low = 7, high = 15
@@ -17,7 +17,7 @@ Output: 32
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/11/05/bst2.jpg](https://assets.leetcode.com/uploads/2020/11/05/bst2.jpg)
+![https://assets.leetcode.com/uploads/2020/11/05/bst2.jpg](../../../../_assets/f4b41041a1ff3cdbfb4ddbd2.webp)
 
 ```
 Input: root = [10,5,15,3,7,13,18,1,null,6], low = 6, high = 10

@@ -11,7 +11,7 @@ tags:
   - Databases
 ---
 
-![](https://assets.bytebytego.com/diagrams/0181-eight-ds-db.jpg)
+![](../../../../_assets/1405b68c4f060961d25aa5a6.webp)
 
 The answer will vary depending on your use case. Data can be indexed in memory or on disk. Similarly, data formats vary, such as numbers, strings, geographic coordinates, etc. The system might be write-heavy or read-heavy. All of these factors affect your choice of database index format.
 

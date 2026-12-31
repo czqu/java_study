@@ -1,4 +1,4 @@
-![1.jpeg](https://i.loli.net/2018/06/12/5b1fea79e07cb.jpeg)
+![1.jpeg](../../../../_assets/adbc841c3eabc729e1db3a08.webp)
 
 ## 前言
 
@@ -120,12 +120,12 @@ Google 出的 [Guava](https://github.com/google/guava) 是 Java 核心增强的�
 
 [https://github.com/crossoverJie/Java-Interview/blob/master/src/main/java/com/crossoverjie/guava/CacheLoaderTest.java](https://github.com/crossoverJie/Java-Interview/blob/master/src/main/java/com/crossoverjie/guava/CacheLoaderTest.java)
 
-![8.png](https://i.loli.net/2018/06/13/5b2008f4c1003.png)
+![8.png](../../../../_assets/680e4d5a5242b132badc88cb.webp)
 
 
 为了能看出 Guava 是怎么删除过期数据的在获取缓存之前休眠了 5 秒钟，达到了超时条件。
 
-![2.png](https://i.loli.net/2018/06/13/5b1ffe4eebae0.png)
+![2.png](../../../../_assets/2a2d695f00c6a6de05b4dcc7.webp)
 
 最终会发现在 `com.google.common.cache.LocalCache` 类的 2187 行比较关键。
 
@@ -136,20 +136,20 @@ Google 出的 [Guava](https://github.com/google/guava) 是 Java 核心增强的�
 
 接着往下跟到：
 
-![3.png](https://i.loli.net/2018/06/13/5b1fffc88c3e6.png)
+![3.png](../../../../_assets/1b01b2311520b5270d6ad2ee.webp)
 
 2761 行，根据方法名称可以看出是判断当前的 Entry 是否过期，该 entry 就是通过 key 查询到的。
 
 
-![](https://i.loli.net/2019/06/26/5d13945fe1cae45017.jpg)
+![](../../../../_assets/41b8706cfaf3551fa5633c5c.webp)
 
 这里就很明显的看出是根据根据构建时指定的过期方式来判断当前 key 是否过期了。
 
-![5.png](https://i.loli.net/2018/06/13/5b20017f32ff0.png)
+![5.png](../../../../_assets/780a4ab1d97a09b71ff201c7.webp)
 
 如果过期就往下走，尝试进行过期删除（需要加锁，后面会具体讨论）。
 
-![6.png](https://i.loli.net/2018/06/13/5b2001eeb40d5.png)
+![6.png](../../../../_assets/84961fe1ddc29522ac6637f9.webp)
 
 到了这里也很清晰了：
 
@@ -172,7 +172,7 @@ Google 出的 [Guava](https://github.com/google/guava) 是 Java 核心增强的�
 
 其实在上文跟代码时会发现通过一个 key 定位数据时有以下代码：
 
-![7.png](https://i.loli.net/2018/06/13/5b20040d257cb.png)
+![7.png](../../../../_assets/b40276d2ea9e6cc09ed10e85.webp)
 
 如果有看过 [ConcurrentHashMap 的原理](https://github.com/crossoverJie/Java-Interview/blob/master/MD/ConcurrentHashMap.md) 应该会想到这其实非常类似。
 
@@ -354,7 +354,7 @@ Guava 就是利用了上文的两个特性来实现了**引用回收**及**移�
 
 来自定义键和值的引用关系。
 
-![](https://i.loli.net/2019/06/26/5d139460a52cf85772.jpg)
+![](../../../../_assets/566db5c6bef4c4c790a82280.webp)
 
 在上文的分析中可以看出 Cache 中的 `ReferenceEntry` 是类似于 HashMap 的 Entry 存放数据的。
 
@@ -411,13 +411,13 @@ Guava 就是利用了上文的两个特性来实现了**引用回收**及**移�
 
 根据 `ValueReference<K, V> getValueReference();` 的实现：
 
-![](https://i.loli.net/2019/06/26/5d139461408fd93335.jpg)
+![](../../../../_assets/56cf98efdd581fb170e58b96.webp)
 
 具有强引用和弱引用的不同实现。
 
 key 也是相同的道理：
 
-![](https://i.loli.net/2019/06/26/5d139461d363838006.jpg)
+![](../../../../_assets/edd0be2480e150f6d4da0f09.webp)
 
 当使用这样的构造方式时，弱引用的 key 和 value 都会被垃圾回收。
 
@@ -479,19 +479,19 @@ loadingCache = CacheBuilder.newBuilder()
 
 那么 Guava 是如何实现的呢？
 
-![](https://i.loli.net/2019/06/26/5d13946796ed610501.jpg)
+![](../../../../_assets/c3dc03d4e15fbda59688ce3e.webp)
 
 根据 LocalCache 中的 `getLiveValue()` 中判断缓存过期时，跟着这里的调用关系就会一直跟到：
 
-![](https://i.loli.net/2019/06/26/5d139468716d365202.jpg)
+![](../../../../_assets/bfe834574380b73f828104c2.webp)
 
 `removeValueFromChain()` 中的：
 
-![](https://i.loli.net/2019/06/26/5d1394692e8d362414.jpg)
+![](../../../../_assets/7e10dc49c24e2fbec4dc3ad4.webp)
 
 `enqueueNotification()` 方法会将回收的缓存（包含了 key，value）以及回收原因包装成之前定义的事件接口加入到一个**本地队列**中。
 
-![](https://i.loli.net/2019/06/26/5d139469c776a45831.jpg)
+![](../../../../_assets/043f03e82bac7ff40fddc031.webp)
 
 这样一看也没有回调我们初始化时候的事件啊。
 
@@ -499,11 +499,11 @@ loadingCache = CacheBuilder.newBuilder()
 
 我们回到获取缓存的地方：
 
-![](https://i.loli.net/2019/06/26/5d13946c8960257603.jpg)
+![](../../../../_assets/bc7c03f2e547e23acc969be8.webp)
 
 在 finally 中执行了 `postReadCleanup()` 方法；其实在这里面就是对刚才的队列进行了消费：
 
-![](https://i.loli.net/2019/06/26/5d139471de1d710535.jpg)
+![](../../../../_assets/0052d81bf0ef8446d799de16.webp)
 
 一直跟进来就会发现这里消费了队列，将之前包装好的移除消息调用了我们自定义的事件，这样就完成了一次事件回调。
 

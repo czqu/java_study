@@ -101,11 +101,11 @@ permalink: /resume
 :::not-print
 <br/>
 <swiper :autoPlay='false'  :showIndicator='true' >
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix3.jpg" /></slide>
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix.jpg" /></slide>
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix2.jpg" /></slide>
-<slide><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/introduction/images/icyfenix4.jpg" /></slide>
+<slide><img src="../../../../_assets/d1a1fe5927ad73558a3fd248.jpg" /></slide>
+<slide><img src="../../../../_assets/d575b3c190124e568cbaf916.webp" /></slide>
+<slide><img src="../../../../_assets/1ad37e96a95693b49108adbd.webp" /></slide>
+<slide><img src="../../../../_assets/593a0b34c6beb549e57744e1.webp" /></slide>
 </swiper>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=icyfenix/resume" alt="visitors">
+<img src="../../../../_assets/4bcec7e9fba891eb41dc96cb.svg" alt="visitors">
 :::

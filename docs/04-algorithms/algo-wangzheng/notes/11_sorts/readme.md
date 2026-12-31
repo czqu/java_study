@@ -31,7 +31,7 @@
 * 每次循环都从序列起始位置开始
 * 循环中的每个动作，都对比相邻两个元素的大小是否满足偏序要求，若不满足，则交换顺序
 
-![冒泡排序例图](https://static001.geekbang.org/resource/image/88/34/8890cbf63ea80455ce82490a23361134.jpg)
+![冒泡排序例图](../../../../_assets/2884b454313c80746f20b0ad.webp)
 
 分析：
 
@@ -61,7 +61,7 @@
 3. 遍历已排序区间，按照偏序关系，寻找合适的位置，插入未排序区间的第一个元素
 4. 重复 2 -- 3 直至未排序区间长度为零
 
-![插入排序例图](https://static001.geekbang.org/resource/image/fd/01/fd6582d5e5927173ee35d7cc74d9c401.jpg)
+![插入排序例图](../../../../_assets/f7d932ec16020c7eef1a3751.webp)
 
 分析：
 
@@ -79,7 +79,7 @@
 3. 交换上述最小元素与未排序区间中的第一个元素的位置
 4. 重复 2 -- 3 直至未排序区间长度为零
 
-![选择排序例图](https://static001.geekbang.org/resource/image/32/1d/32371475a0b08f0db9861d102474181d.jpg)
+![选择排序例图](../../../../_assets/b5967d5d744839bf986ea3da.webp)
 
 分析：
 
@@ -97,4 +97,4 @@
 
 另有插入排序的优化版本[希尔排序](https://zh.wikipedia.org/wiki/%E5%B8%8C%E5%B0%94%E6%8E%92%E5%BA%8F)。
 
-![小结](https://static001.geekbang.org/resource/image/34/50/348604caaf0a1b1d7fee0512822f0e50.jpg)
+![小结](../../../../_assets/05bf5d85a3c61afa8afd3055.webp)

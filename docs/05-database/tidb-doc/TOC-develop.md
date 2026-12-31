@@ -49,7 +49,7 @@
       - [Rails](/develop/dev-guide-sample-application-ruby-rails.md)
     - C#
       - [C#](/develop/dev-guide-sample-application-cs.md)
-  - 通过 TiDB Cloud Serverless Driver 连接 ![BETA](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/blank_transparent_placeholder.png)
+  - 通过 TiDB Cloud Serverless Driver 连接 ![BETA](../../_assets/b2cb924bdcc3d489225691e8.png)
     - [概览](/develop/serverless-driver.md)
     - [Node.js 示例](/develop/serverless-driver-node-example.md)
     - [Prisma 示例](/develop/serverless-driver-prisma-example.md)
@@ -78,7 +78,7 @@
     - [Follower Read](/develop/dev-guide-use-follower-read.md)
     - [Stale Read](/develop/dev-guide-use-stale-read.md)
   - [HTAP 查询](/develop/dev-guide-hybrid-oltp-and-olap-queries.md)
-- [向量搜索](/develop/dev-guide-vector-search.md) ![BETA](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/blank_transparent_placeholder.png)
+- [向量搜索](/develop/dev-guide-vector-search.md) ![BETA](../../_assets/b2cb924bdcc3d489225691e8.png)
 - 事务处理
   - [概览](/develop/dev-guide-transaction-overview.md)
   - [乐观事务和悲观事务](/develop/dev-guide-optimistic-and-pessimistic-transaction.md)

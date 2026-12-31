@@ -31,7 +31,7 @@ OpenFaaS 具备以下主要特性：
 
 下图展示了 OpenFaaS 的整体架构及各组件关系。
 
-![OpenFaaS 架构图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/openfaas/openfaas-architecture.svg)
+![OpenFaaS 架构图](../../../../_assets/5341639e62619cd7f3ee0cd9.svg)
 
 ### 组件说明
 

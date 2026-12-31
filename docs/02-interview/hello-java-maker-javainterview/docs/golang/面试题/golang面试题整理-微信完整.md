@@ -219,7 +219,7 @@ byte 等同于int8，常用来处理ascii字符
 
 rune 等同于int32,常用来处理unicode或utf-8字符
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/3wgqfEribn6fXH7I19WrA9zDKjjmfnh6uvufYzu884pVVTs93HTicKncwIbXWzxftNmicFZDkkP6bqdojwN5LicfXw/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+![图片](../../../../../_assets/01fc7e00b44587e5e07f78c5.webp)
 #### 7、 golang 中解析 tag 是怎么实现的？反射原理是什么？(中高级肯定会问，比较难，需要自己多去总结)
 
 参考如下连接golang中struct关于反射tag (https://blog.csdn.net/paladinosment/article/details/42570937)
@@ -412,13 +412,13 @@ slices maps functions
 
 #### 2、go channel 的底层实现原理 （数据结构）
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/3wgqfEribn6fXH7I19WrA9zDKjjmfnh6uAhBkuiacRMG4zqoayxUrPtUZQHoNxic9GOvXljTCre35EUTwzrp88LaQ/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+![图片](../../../../../_assets/f213c2a6232e5e7e8020e078.webp)
 
 底层结构需要描述出来，这个简单，buf，发送队列，接收队列，lock。
 
 #### 3、nil、关闭的 channel、有数据的 channel，再进行读、写、关闭会怎么样？（各类变种题型，重要）
 
-![图片](https://mmbiz.qpic.cn/mmbiz_png/3wgqfEribn6fXH7I19WrA9zDKjjmfnh6ucsjGfTGOQjmefjjU9H1cVmvqKCNniaszG72rlBlJsl5yKic2kDG0WVcA/640?wx_fmt=png&wxfrom=5&wx_lazy=1&wx_co=1)
+![图片](../../../../../_assets/a2cb58c07dee5a9ebd2ae49e.webp)
 
 还要去了解一下单向channel,如只读或者只写通道常见的异常问题，这块还需要大家自己总结总结，有懂的大佬也可以评论发送答案。
 

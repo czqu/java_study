@@ -15,11 +15,11 @@
 
 集群消费模式适用于每条消息只需要被处理一次的场景，也就是说整个消费组会Topic收到全量的消息，而消费组内的消费分担消费这些消息，因此可以通过扩缩消费者数量，来提升或降低消费能力，具体示例如下图所示，是最常见的消费方式。
 
-![集群消费模式](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E9%9B%86%E7%BE%A4%E6%B6%88%E8%B4%B9%E6%A8%A1%E5%BC%8F.png)
+![集群消费模式](../../../../_assets/546b6415e2ea1979b770eca2.webp)
 
 广播消费模式适用于每条消息需要被消费组的每个消费者处理的场景，也就是说消费组内的每个消费者都会收到订阅Topic的全量消息，因此即使扩缩消费者数量也无法提升或降低消费能力，具体示例如下图所示。
 
-![广播消费模式](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E5%B9%BF%E6%92%AD%E6%B6%88%E8%B4%B9%E6%A8%A1%E5%BC%8F.png)
+![广播消费模式](../../../../_assets/3c0dd1105e480a5d8d221aea.webp)
 
 ## 负载均衡
 
@@ -35,17 +35,17 @@ Apache RocketMQ 提供了多种集群模式下的分配策略，包括平均分�
 
 在平均分配的算法下，可以通过增加消费者的数量来提高消费的并行度。比如下图中，通过增加消费者来提高消费能力。
 
-![消费者扩容1](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E6%B6%88%E8%B4%B9%E8%80%85%E6%89%A9%E5%AE%B91.jpeg)
+![消费者扩容1](../../../../_assets/4eff5fc443d2bf32210b3b4d.webp)
 
-![消费者扩容2](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E6%B6%88%E8%B4%B9%E8%80%85%E6%89%A9%E5%AE%B92.jpeg)
+![消费者扩容2](../../../../_assets/7b453d8d445c2d22db4b61cc.webp)
 
 但也不是一味地增加消费者就能提升消费能力的，比如下图中Topic的总队列数小于消费者的数量时，消费者将分配不到队列，即使消费者再多也无法提升消费能力。
 
-![消费者扩容3](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E6%B6%88%E8%B4%B9%E8%80%85%E6%89%A9%E5%AE%B93.jpeg)
+![消费者扩容3](../../../../_assets/642fa0e508005c0af6e85935.webp)
 
 ## 消费位点
 
-![消费位点](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E6%B6%88%E8%B4%B9%E4%BD%8D%E7%82%B9.png)
+![消费位点](../../../../_assets/77f225bee001227ac3651c9d.webp)
 
 如上图所示，在Apache RocketMQ中每个队列都会记录自己的最小位点、最大位点。针对于消费组，还有消费位点的概念，在集群模式下，消费位点是由客户端提给交服务端保存的，在广播模式下，消费位点是由客户端自己保存的。一般情况下消费位点正常更新，不会出现消息重复，但如果消费者发生崩溃或有新的消费者加入群组，就会触发重平衡，重平衡完成后，每个消费者可能会分配到新的队列，而不是之前处理的队列。为了能继续之前的工作，消费者需要读取每个队列最后一次的提交的消费位点，然后从消费位点处继续拉取消息。但在实际执行过程中，由于客户端提交给服务端的消费位点并不是实时的，所以重平衡就可能会导致消息少量重复。
 

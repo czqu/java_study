@@ -19,7 +19,7 @@ weight: 20
 path, group, version, dubbo, token, timeout 几个 key 是保留字段，请使用其它值。
 {{% /alert %}}
 
-![/user-guide/images/context.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/context.png)
+![/user-guide/images/context.png](../../../../../../_assets/c352a71d0146b62c7073bcae.webp)
 
 #### 在服务消费方端设置隐式参数
 

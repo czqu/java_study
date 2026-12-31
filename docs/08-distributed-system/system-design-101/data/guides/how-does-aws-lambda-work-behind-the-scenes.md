@@ -11,7 +11,7 @@ tags:
   - "Serverless"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0249-lambda.jpg)
+![](../../../../_assets/03a0fa5987095ab9dd4c73cf.webp)
 
 **Serverless** is one of the hottest topics in cloud services. How does AWS **Lambda** work behind the scenes?
 

@@ -461,7 +461,7 @@ $$
 ???+ example "例子（续）"
     本文讨论的例子中，可行域是一个有五个顶点的三维多面体，如下图所示：
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/simplex-geo.svg)
+    ![](../../../../_assets/f76e92cb6dc9ca213f645854.svg)
     
     前述求解过程，从几何直观上看，就对应着多面体的顶点间的如下路径：
     

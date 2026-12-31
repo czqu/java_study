@@ -8,7 +8,7 @@
 
 图 18-1 用蓝色标出两者的隔离边界。
 
-![虚拟机以虚拟机管理程序为隔离边界，容器以宿主机内核的多种机制为隔离边界](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/18_security/_images/container-isolation.svg)
+![虚拟机以虚拟机管理程序为隔离边界，容器以宿主机内核的多种机制为隔离边界](../../../_assets/2499d6873457a9ce3611d392.svg)
 
 图 18-1：虚拟机与容器的隔离边界
 

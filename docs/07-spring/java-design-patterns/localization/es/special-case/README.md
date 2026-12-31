@@ -346,7 +346,7 @@ Salida del programa de cada solicitud:
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/special-case/etc/special_case_urm.png "Special Case")
+![alt text](../../../../../_assets/453cde61b47e4946e2e6cca8.webp "Special Case")
 
 ## Aplicabilidad
 

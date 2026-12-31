@@ -106,7 +106,7 @@ export JAVA_HOME=/usr/java/jdk1.8.0_201
 
 验证方式二 ：访问 HBaseWeb UI 页面，默认端口为 `16010` 。
 
-<div align="center"> <img src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hbase-web-ui.png"/> </div>
+<div align="center"> <img src="../../../../_assets/0a585a2eec511a8b36f948aa.webp"/> </div>
 
 
 ## 三、伪集群模式安装（Pseudo-Distributed）
@@ -224,7 +224,7 @@ hadoop001
 
 验证方式二 ：访问 HBase Web UI 界面，需要注意的是 1.2 版本的 HBase 的访问端口为 `60010`
 
-<div align="center"> <img src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hbase-60010.png"/> </div>
+<div align="center"> <img src="../../../../_assets/1c1d5f79fd6915d254f40473.webp"/> </div>
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

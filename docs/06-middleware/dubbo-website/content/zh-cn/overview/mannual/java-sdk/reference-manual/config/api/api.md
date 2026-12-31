@@ -315,7 +315,7 @@ public class DemoConsumer {
 2. 一些业务方的定制逻辑需要支持动态热部署模式，具体体现在动态对某个虚拟环境进行销毁，这需要 Dubbo 内的生命周期管理更加完善。
 3. 阿里集团内有多个对 Spring 容器进行定制化开发的框架，需要 Dubbo 能够支持多个 Spring Context 独立管理生命周期的场景。
 
-![多实例架构图](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/multi-instance/arch.png)
+![多实例架构图](../../../../../../../../../../_assets/3c9f5bc0ef3b46b3fb08476b.webp)
 
 
 整个 Dubbo 多实例的设计我们按照了三层模型来配置，分别是 Framework 框架层、Application 应用层、Module 模块层。

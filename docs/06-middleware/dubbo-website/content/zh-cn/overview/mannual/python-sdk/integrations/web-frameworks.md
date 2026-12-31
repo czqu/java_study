@@ -8,7 +8,7 @@ weight: 1
 
 Web 框架擅长通过 HTTP 为浏览器和 App 提供接口，而它们需要的数据往往来自后端的多个服务。两者可以分工：Web 框架负责 HTTP 接口和登录；Dubbo 负责对服务的调用，包括服务发现、负载均衡、超时和重试：
 
-![浏览器通过 HTTP 访问 Web 应用，应用内的 Dubbo 消费者调用用户服务和推荐服务。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/fastapi.svg)
+![浏览器通过 HTTP 访问 Web 应用，应用内的 Dubbo 消费者调用用户服务和推荐服务。](../../../../../../../../_assets/123bd4a0b2b173d5471691c1.svg)
 
 Python 的异步 Web 框架大多遵循 [ASGI](https://asgi.readthedocs.io/)，它是框架与运行框架的服务器（例如 Uvicorn）之间的标准接口。ASGI 也规定了启动和停止的过程，称为 lifespan。因此，Dubbo 与这些框架的连接点都相同：
 

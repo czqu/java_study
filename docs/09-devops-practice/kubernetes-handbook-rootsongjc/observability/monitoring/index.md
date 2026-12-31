@@ -16,7 +16,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 下图展示了 Kubernetes 监控体系的分层结构及数据流转关系。
 
-![Kubernetes 监控层次结构：基础设施层、平台层、应用层与业务层](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/monitoring/monitoring-layers.svg)
+![Kubernetes 监控层次结构：基础设施层、平台层、应用层与业务层](../../../../_assets/5050b629e1de82321dbd718c.svg)
 
 监控体系覆盖：
 
@@ -41,7 +41,7 @@ Prometheus 是云原生监控的事实标准，具备强大的数据模型和查
 
 下图展示了 Prometheus 的核心架构及数据流转。
 
-![Prometheus 架构与数据流：数据收集、Prometheus 核心与数据消费](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/monitoring/prometheus-architecture.svg)
+![Prometheus 架构与数据流：数据收集、Prometheus 核心与数据消费](../../../../_assets/d05c1adb2162e061f4db5139.svg)
 
 核心特性：
 

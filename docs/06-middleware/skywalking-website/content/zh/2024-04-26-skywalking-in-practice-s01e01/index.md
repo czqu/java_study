@@ -18,4 +18,4 @@ Apache SkyWalking从2015年开源到2024年，已经走过了9个年头，项目
 
 想参与直播的小伙伴，可以关注后续的直播安排和我们的B站直播预约
 
-![schedule](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-26-skywalking-in-practice-s01e01/schedule.png)
+![schedule](../../../../../_assets/359d8534a5e0773f0c6ed68b.webp)

@@ -25,7 +25,7 @@ tags:
 
 TraceID 和 SpanID 是分布式追踪的基础，它们为分布式系统中请求的追踪提供了一个统一的标识，方便用户查询、管理和分析请求的追踪信息。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f1.svg)
+![img](../../../../../_assets/d134fc3c2f1ddd50cc6e8033.svg)
 
 下面是分布式追踪的过程：
 
@@ -207,15 +207,15 @@ istioctl dashboard skywalking
 
 SkyWalking 的 General Service 页面展示了 bookinfo 应用中的所有服务。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f2.jpg)
+![img](../../../../../_assets/d1afc019ec2543a13bee1110.webp)
 
 你还可以看到实例、端点、拓扑、追踪等信息。例如下图展示了 bookinfo 应用的服务拓扑。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f3.jpg)
+![img](../../../../../_assets/11d59cf1d1fd1cfc8e4df3e5.webp)
 
 SkyWalking 的追踪视图有多种显示形式，如列表、树形、表格和统计。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f4.jpg)SkyWalking 通用服务追踪支持多种显示样式
+![img](../../../../../_assets/930223871cacd8daf419549d.webp)SkyWalking 通用服务追踪支持多种显示样式
 
 为了方便我们检查，将追踪的采样率设置为 100%：
 
@@ -246,19 +246,19 @@ kubectl delete namespace istio-system
 
 在 Apache SkyWalking UI 中导航到 General Service 分页，查看最近的 `istio-ingressgateway` 服务的追踪信息，表视图如下所示。图中展示了此次请求所有 Span 的基本信息，点击每个 Span 可以查看详细信息。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f5.jpg)
+![img](../../../../../_assets/3d28c7aa1efbd95d6762060f.webp)
 
 切换为列表视图，可以看到每个 Span 的执行顺序及持续时间，如下图所示。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f6.jpg)
+![img](../../../../../_assets/6939509d3fb75d5cd8f2c879.webp)
 
 你可能会感到困惑，为什么这么简单的一个应用会产生如此多的 Span 信息？因为我们为 Pod 注入了 Envoy 代理之后，每个服务间的请求都会被 Envoy 拦截和处理，如下图所示。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f7.svg)
+![img](../../../../../_assets/ff79bf7ccfb47f63fc13b81a.svg)
 
 整个追踪流程如下图所示。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/how-to-use-skywalking-for-distributed-tracing-in-istio/f8.svg)
+![img](../../../../../_assets/55cfb5aeebd6b2ab23f8f046.svg)
 
 图中给每一个 Span 标记了序号，并在括号里注明了耗时。为了便于说明我们将所有 Span 汇总在下面的表格中。
 

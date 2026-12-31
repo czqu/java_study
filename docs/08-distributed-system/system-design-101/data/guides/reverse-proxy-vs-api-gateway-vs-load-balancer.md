@@ -11,7 +11,7 @@ tags:
   - Load Balancing
 ---
 
-![](https://assets.bytebytego.com/diagrams/0320-reverse-gateway-lb.png)
+![](../../../../_assets/f8408b96b2c46ddbccb453ca.webp)
 
 As modern websites and applications are like busy beehives, we use a variety of tools to manage the buzz. Here we'll explore three superheroes: Reverse Proxy, API Gateway, and Load Balancer.
 

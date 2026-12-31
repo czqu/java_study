@@ -39,7 +39,7 @@ CIDR（Classless Inter-Domain Routing）是一种基于可变长度子网掩码�
 
 下图展示了 ip-masq-agent 的基本工作流程：
 
-![ip-masq-agent 的工作原理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/ip-masq-agent/ip-masq-agent-flow.svg)
+![ip-masq-agent 的工作原理](../../../../_assets/cdb3d31ac22a7e30490d53c4.svg)
 
 ip-masq-agent 的主要流程如下：
 

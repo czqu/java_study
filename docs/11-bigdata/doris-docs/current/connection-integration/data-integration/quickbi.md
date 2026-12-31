@@ -59,25 +59,25 @@ Quick BI 是一款基于数据仓库的商业智能工具，可以帮助企业�
 
 2. 在当前工作区下点击新建数据源。
 
-    ![新建数据源](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quickbi/bi-quickbi-en-1.png)
+    ![新建数据源](../../../../../_assets/6ce26adfed76649ddd0930d2.webp)
 
 ### 第二步：新建 Doris 数据源
 
 在新建数据源页面选择 **Apache Doris**，并填写对应的 Doris 连接信息。
 
-![填写 Doris 连接信息](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quickbi/bi-quickbi-en-2.png)
+![填写 Doris 连接信息](../../../../../_assets/d4e24fa356a8b125c4085622.webp)
 
 ### 第三步：确认数据源连接结果
 
 连接成功后，可以在数据源列表中看到已创建的 Doris 数据源。
 
-![查看数据源](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quickbi/bi-quickbi-en-3.png)
+![查看数据源](../../../../../_assets/f08be78fcf0abd9948193789.webp)
 
 ### 第四步：创建数据集并配置报表
 
 在已创建的数据源中创建数据集。本文以 TPC-H 数据集为例，创建数据集后即可设置对应的报表。
 
-![创建 Doris 数据集](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quickbi/bi-quickbi-en-4.png)
+![创建 Doris 数据集](../../../../../_assets/4f44ebf6b7dc9c862842e5b0.webp)
 
 ## 完成结果
 

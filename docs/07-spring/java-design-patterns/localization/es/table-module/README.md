@@ -112,7 +112,7 @@ La salida del programa:
 
 ## Diagrama de clases
 
-![](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/table-module/etc/table-module.urm.png "table module")
+![](../../../../../_assets/5eb4f63ca88e0f858c3ce784.webp "table module")
 
 ## Aplicabilidad
 

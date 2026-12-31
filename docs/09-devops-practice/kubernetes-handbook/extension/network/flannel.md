@@ -19,7 +19,7 @@
 }
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/flannel%20%282%29.png)
+![](../../../../_assets/4911a98beb5c83c8f056313d.webp)
 
 除了UDP，Flannel还支持很多其他的Backend：
 
@@ -93,7 +93,7 @@ $ cat /etc/cni/net.d/10-flannel.conf
 }
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/flannel-components.png)
+![](../../../../_assets/fe9208be590cb7b815847fe3.png)
 
 flanneld自动连接kubernetes API，根据`node.Spec.PodCIDR`配置本地的flannel网络子网，并为容器创建vxlan和相关的子网路由。
 
@@ -110,7 +110,7 @@ $ ip -d link show flannel.1
     vxlan id 1 local 10.146.0.2 dev ens4 srcport 0 0 dstport 8472 nolearning ageing 300 udpcsum addrgenmode eui64
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/flannel-network%20%281%29.png)
+![](../../../../_assets/01fe46f54e1a0fcf8239b7d0.webp)
 
 ## 优点
 

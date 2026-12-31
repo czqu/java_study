@@ -10,13 +10,13 @@ Kubernetes 社区由三部分组成
 * [Special Interest Groups \(SIG\)](https://github.com/kubernetes/community/blob/master/sig-list.md)
 * [Working Groups \(WG\)](https://github.com/kubernetes/community/blob/master/sig-list.md#master-working-group-list)
 
-![SIG-diagram.png](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/SIG-diagram.png)
+![SIG-diagram.png](../../../_assets/8045438491618dcfa73994e0.webp)
 
 ## 提交 Pull Request 到主分支
 
 当需要修改 Kubernetes 代码时，可以给 Kubernetes 主分支提 Pull Request。这其实是一个标准的 Github 工作流：
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/git_workflow%20%283%29.png)
+![](../../../_assets/2936dbe6c94e3a307afd4862.webp)
 
 一些加快 PR 合并的方法：
 

@@ -71,7 +71,7 @@ ${you spi name} = ${you class path}
 
 * 在 `Admin` 后台 ---> 基础管理 ---> 字典管理 ,  找到字典编码为 `ALGORITHM_*`，新增一条数据，注意字典名称要为: `${you spi name}`。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/custom-rate-limiter-zh.jpg" width="40%" height="30%" />
+<img src="../../../../../../../../_assets/5bc4baff71f11599fb0ee652.webp" width="40%" height="30%" />
 
 * 或者执行以下自定义`SQL`语句：
 

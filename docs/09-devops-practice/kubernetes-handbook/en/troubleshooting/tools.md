@@ -109,11 +109,11 @@ kubectl -n weave get service weave-scope-app
 
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/en/troubleshooting/images/weave-scope.png)
+![](../../../../_assets/001616a08c5857da9ee3dbbd.webp)
 
 Pod details
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/en/troubleshooting/images/scope-pod.png)
+![](../../../../_assets/3e0eb5a065a9d5ff9f62dbaf.webp)
 
 ### Known Issues
 

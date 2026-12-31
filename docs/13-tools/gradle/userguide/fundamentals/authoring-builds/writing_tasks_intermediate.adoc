@@ -17,7 +17,7 @@
 
 The work that Gradle can do on a project is defined by one or more _tasks_.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-14.png[]
+image::../../../../../_assets/e3dbaccef7574d16cddf85d8.webp[]
 
 A *task* represents some independent unit of work that a build performs.
 This might be compiling some classes, creating a JAR, generating Javadoc, or publishing some archives to a repository.

@@ -40,7 +40,7 @@ ShenYu 2.4.0
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -62,13 +62,13 @@ ShenYu 2.4.0
 
 关于选择器和规则配置的更多说明，请参考：[选择器和规则管理](../../user-guide/admin-usage/selector-and-rule)， 这里只对部分字段进行了介绍。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/hystrix/selector.png)
+![](../../../../../../../../_assets/66924341abc377d2fa8b6cb6.webp)
 
 ### 2.4.3 规则配置
 
 用于对流量最终筛选，有规则处理逻辑，隔离模式支持 `thread` 和 `semaphore` 。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/hystrix/rule.png)
+![](../../../../../../../../_assets/1a090e0a9cdd3dbcdb3da918.webp)
 
 * `hystrix`处理详解：
 
@@ -101,13 +101,13 @@ ShenYu 2.4.0
 
 #### 2.5.1.2 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/hystrix/selector.png)
+![](../../../../../../../../_assets/66924341abc377d2fa8b6cb6.webp)
 
 #### 2.5.1.3 规则配置
 
 * 以下图片的规则仅为测试使用，实际情况取决于特定的场景而定。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/hystrix/hystrix-example-rule-zh.png)
+![](../../../../../../../../_assets/4656331c1acd25e3ecdae879.webp)
 
 * 测试案例
 
@@ -130,11 +130,11 @@ public class HttpTestController {
 
 #### 2.5.1.4 使用`Apache Jmeter`发送请求
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/hystrix/hystrix-send-request.png)
+![](../../../../../../../../_assets/05b320da6f42a61532f0fcb4.webp)
 
 #### 2.5.1.5 验证结果
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/hystrix/hystrix-result.png)
+![](../../../../../../../../_assets/40e3b7db0b5cb900afff99a7.webp)
 
 # 3. 如何禁用插件
 

@@ -11,7 +11,7 @@ tags:
   - "Geospatial Data"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0306-proximity-service-design.jpg)
+![](../../../../_assets/a0d8f8de511d1c23c9b85c71.webp)
 
 How do we find nearby restaurants on Yelp or Google Maps? Here are some design details behind the scenes.
 

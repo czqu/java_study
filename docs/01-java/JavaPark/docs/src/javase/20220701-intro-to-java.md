@@ -113,7 +113,7 @@ Java 应用广泛，在我们日常中就能经常见到由 Java 所开发的程
 2.  **Java 虚拟机**
 3.  **Java API 类库**
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220701-intro-to-java/java-system.png)
+![](../../../../../_assets/ef1b330f18ae356ccc38b17e.png)
 
 同时，Java 技术体系又可以主要分为以下 3 个平台。
 
@@ -129,7 +129,7 @@ Java Enterprise Editon，即 Java 企业版。从它的名字就不难看出，�
 
 Java Micro Edition，即 Java 小型版。主要是 Java 针对移动设备应用所提供的一套解决方案，主要运行在手机、pad 等移动端。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220701-intro-to-java/java-platform.png)
+![](../../../../../_assets/c7e7e8ad374ba83bf8b38cff.png)
 
 ## 六、总结
 

@@ -39,7 +39,7 @@ Pod 中的容器共享以下环境：
 
 下图展示了多容器 Pod 的典型架构，便于理解容器间的协作关系：
 
-![多容器 Pod 通过共享卷协作](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/pod-architecture/pod-shared-volume.svg)
+![多容器 Pod 通过共享卷协作](../../../../_assets/3e654257308b77ac43b3a9f3.svg)
 
 ## Pod 的设计理念
 
@@ -116,7 +116,7 @@ Pod 的生命周期分为多个阶段，合理管理可提升系统稳定性。
 
 下图展示了 Pod 的生命周期主要阶段及状态转换：
 
-![Pod 生命周期流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/pod-architecture/pod-lifecycle-states.svg)
+![Pod 生命周期流程](../../../../_assets/2173633de7c5880a31decb36.svg)
 
 ## Pod 网络和存储
 

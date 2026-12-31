@@ -251,8 +251,8 @@ Trace 查询通常通过可视化界面（如 Grafana）完成，常见场景包
 
 - 通过时间段和服务名筛选，展示 Trace 概览，包括延迟分布图与最新的若干条 Trace。
 
-    ![Trace 列表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/trace-list.png)
+    ![Trace 列表](../../../../_assets/b487c2dfccc61ab8ad55281b.webp)
 
 - 点击链接可查看 Trace 详情。
 
-    ![Trace 查询](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/trace-detail.png)
+    ![Trace 查询](../../../../_assets/061b514003288ed45f518687.webp)

@@ -29,7 +29,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![选择套餐](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/signup_page.webp)
+            ![选择套餐](../../../../../_assets/cd65e1312e40e380a1b8c0a1.webp)
           </Frame>
         </div>
 
@@ -39,7 +39,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![新建 ClickHouse 服务](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/createservice1.webp)
+            ![新建 ClickHouse 服务](../../../../../_assets/7a4c53bd966751b7071de61c.webp)
           </Frame>
         </div>
 
@@ -51,7 +51,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![扩缩容限制](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/scaling_limits.webp)
+            ![扩缩容限制](../../../../../_assets/40f7d5e5c0ac73c696076457.webp)
           </Frame>
         </div>
 
@@ -74,7 +74,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![SQL 控制台](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/createservice8.webp)
+            ![SQL 控制台](../../../../../_assets/e28da1e215353d1e093bee0b.webp)
           </Frame>
         </div>
 
@@ -88,7 +88,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![SQL 控制台](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/show_databases.webp)
+            ![SQL 控制台](../../../../../_assets/0db1ff1989d9bb916149159f.webp)
           </Frame>
         </div>
 
@@ -102,7 +102,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![服务连接](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/service_connect.webp)
+            ![服务连接](../../../../../_assets/cf354d320f8fea5abdbb5647.webp)
           </Frame>
         </div>
 
@@ -116,7 +116,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![数据源](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/data_sources.webp)
+            ![数据源](../../../../../_assets/39f5fe7d04632777d107402b.webp)
           </Frame>
         </div>
 
@@ -136,7 +136,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![选择数据源](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/select_data_source.webp)
+            ![选择数据源](../../../../../_assets/a02ddb8869e69ed17734bb57.webp)
           </Frame>
         </div>
 
@@ -244,7 +244,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![clickhouse 客户端连接详情](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/client_details.webp)
+            ![clickhouse 客户端连接详情](../../../../../_assets/bd57812f7f28aed80a31292c.webp)
           </Frame>
         </div>
 
@@ -354,7 +354,7 @@ import CloudQuickstartCLI from "/snippets/zh/quickstarts/_cloud_quickstart_cli.m
 
         <div className="ch-image-lg">
           <Frame>
-            ![从 CSV 文件导入的新行](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/new_rows_from_csv.webp)
+            ![从 CSV 文件导入的新行](../../../../../_assets/bc6af400282edd88c31ee0a4.webp)
           </Frame>
         </div>
 

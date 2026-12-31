@@ -199,11 +199,11 @@ preserved.register.source|注册实例注册时服务框架类型（例如Dubbo,
 
 随后，重启您的 Dubbo 应用，Dubbo 的服务提供和消费信息在 Nacos 控制台中可以显示：
 
-![dubbo-registry-nacos-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-registry-nacos-1.png)
+![dubbo-registry-nacos-1.png](../../../../../../../../../_assets/1e0287c9d439f979a66cbe4c.webp)
 
 如图所示，服务名前缀为 `providers:` 的信息为服务提供者的元信息，`consumers:` 则代表服务消费者的元信息。点击“**详情**”可查看服务状态详情：
 
-![image-dubbo-registry-nacos-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-registry-nacos-2.png)
+![image-dubbo-registry-nacos-2.png](../../../../../../../../../_assets/3bce45bc5cf48827fe727bbc.webp)
 
 ### 3.2 Dubbo3 注册数据
 应用级服务发现的 "服务名" 为应用名

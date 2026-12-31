@@ -13,7 +13,7 @@ tags:
 
 Data is used everywhere, but do you know all the commonly used data terms?
 
-![](https://assets.bytebytego.com/diagrams/0158-data-terms.png)
+![](../../../../_assets/65dbb62f4c7c9933f7fc760d.webp)
 
 - **Data Warehouse:** A large, structured repository of integrated data from various sources, used for complex querying and historical analysis.
 - **Data Mart:** A more focused, department-specific subset of a data warehouse providing quick data retrieval and analysis.

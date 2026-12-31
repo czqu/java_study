@@ -63,7 +63,7 @@ metadataConfig.setAddress("nacos://127.0.0.1:8848");
 
 在 Nacos 的控制台上可看到服务提供者、消费者注册的服务运维相关的元数据信息：
 
-![image-dubbo-metadata-nacos-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-metadata-nacos-1.png)
+![image-dubbo-metadata-nacos-1.png](../../../../../../../../../_assets/5d93b8cc65e25afd23acac15.webp)
 
 在 Nacos 中，本身就存在配置中心这个概念，正好用于元数据存储。在配置中心的场景下，存在命名空间- namespace 的概念，在 namespace 之下，还存在 group 概念。即通过 namespace 和 group 以及 dataId 去定位一个配置项，在不指定 namespace 的情况下，默认使用 ```public``` 作为默认的命名空间。
 
@@ -79,11 +79,11 @@ Consumer: namespace: 'public', dataId: '{service name}:::consumer:{application n
 
 Providers接口元数据详情 (通过 `report-definition=true` 控制此部分数据是否需要上报)：
 
-![image-dubbo-metadata-nacos-3.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-metadata-nacos-3.png)
+![image-dubbo-metadata-nacos-3.png](../../../../../../../../../_assets/55693710c4aef8d61141e580.webp)
 
 Consumers接口元信息详情（通过 `report-consumer-definition=true` 控制是否上报，默认 false）：
 
-![image-dubbo-metadata-nacos-4.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-metadata-nacos-4.png)
+![image-dubbo-metadata-nacos-4.png](../../../../../../../../../_assets/c3ee7b289878bdb49015e27a.webp)
 
 ### 4.2 [地址发现 - 接口-应用映射](../overview//#11-接口---应用映射关系)
 在上面提到，service name 和 application name 可能是一对多的，在 nacos 中，使用单个 key-value 进行保存，多个 application name 通过英文逗号`,`隔开。由于是单个 key-value 去保存数据，在多客户端的情况下可能会存在并发覆盖的问题。因此，我们使用 nacos 中 publishConfigCas 的能力去解决该问题。在 nacos 中，使用 publishConfigCas 会让用户传递一个参数 casMd5，该值的含义是之前配置内容的 md5 值。不同客户端在更新之前，先去查一次 nacos 的 content 的值，计算出 md5 值，当作本地凭证。在更新时，把凭证 md5 传到服务端比对 md5 值, 如果不一致说明在此期间被其他客户端修改过，重新获取凭证再进行重试(CAS)。目前如果重试6次都失败的话，放弃本次更新映射行为。
@@ -96,7 +96,7 @@ configService.publishConfigCas(key, group, content, ticket);
 
 映射信息位于 namespace: 'public', dataId: '{service name}', group: 'mapping'.
 
-![nacos-metadata-report-service-name-mapping.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-metadata-report-service-name-mapping.png)
+![nacos-metadata-report-service-name-mapping.png](../../../../../../../../../_assets/ed2a69a62b1594379508691c.webp)
 
 ### 4.3 [地址发现 - 接口配置元数据](../overview/#12-接口配置元数据)
 
@@ -115,4 +115,4 @@ dubbo.metadata-report.report-metadata=true
 
 Nacos server 中的元数据信息详情如下：
 
-![image-dubbo-metadata-nacos-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/dubbo-metadata-nacos-2.png)
+![image-dubbo-metadata-nacos-2.png](../../../../../../../../../_assets/45c77c4f8cfd53b3bd6e45f0.png)

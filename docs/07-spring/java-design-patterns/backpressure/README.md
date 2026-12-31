@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Backpressure sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/backpressure/etc/backpressure-sequence-diagram.png)
+![Backpressure sequence diagram](../../../_assets/91aae80ac14076d153d0bf5f.webp)
 
 ## Programmatic Example of Backpressure Pattern in Java
 

@@ -11,7 +11,7 @@ tags:
   - "Performance"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0362-things-to-consider-when-using-cache.png)
+![](../../../../_assets/0cb71aee6eed509539fbd5ac.webp)
 
 Caching is one of the 𝐦𝐨𝐬𝐭 𝐜𝐨𝐦𝐦𝐨𝐧𝐥𝐲 used techniques when building fast online systems. When using a cache, here are the top 5 things to consider:
 

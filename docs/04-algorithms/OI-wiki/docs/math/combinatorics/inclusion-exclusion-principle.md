@@ -11,7 +11,7 @@ $$
 |A\cup B\cup C|=|A|+|B|+|C|-|A\cap B|-|B\cap C|-|C\cap A|+|A\cap B\cap C|
 $$
 
-![容斥原理 - venn 图示例](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/combinatorics/images/incexcp.svg)
+![容斥原理 - venn 图示例](../../../../../_assets/8442d1275db4037a2825cc63.svg)
 
 把上述问题推广到一般情况，就是我们熟知的容斥原理．
 

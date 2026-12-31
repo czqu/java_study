@@ -63,7 +63,7 @@ prometheus.exe --config.file=prometheus.yml
 ```
 
 通过访问http://{ip}:9090/graph可以看到prometheus的采集数据，在搜索栏搜索nacos_monitor可以搜索到Nacos数据说明采集数据成功
-![IMAGE](https://img.alicdn.com/tfs/TB1LThVCQvoK1RjSZFwXXciCFXa-2832-1576.png)
+![IMAGE](../../../../../../../../../_assets/7f2fef7e4d98fb43cd8fa956.webp)
 
 ## 搭建grafana图形化展示metrics数据
 和prometheus在同一台机器上安装grafana，使用 yum 安装grafana
@@ -89,18 +89,18 @@ sudo service grafana-server start
 
 
 配置prometheus数据源
-![IMAGE](https://img.alicdn.com/tfs/TB1bTafCOLaK1RjSZFxXXamPFXa-2832-1568.png)
+![IMAGE](../../../../../../../../../_assets/d9bdce85b2fc85c51aea3610.webp)
 
 导入Nacos grafana监控[模版](https://github.com/nacos-group/nacos-template/blob/master/nacos-grafana.json)
-![IMAGE](https://img.alicdn.com/tfs/TB1JadVCPDpK1RjSZFrXXa78VXa-2742-1338.png)
+![IMAGE](../../../../../../../../../_assets/8d19e68b1996306043d5424e.webp)
 
 Nacos监控分为三个模块:
 - nacos monitor展示核心监控项
-![IMAGE](https://img.alicdn.com/tfs/TB1PMpUCQvoK1RjSZFDXXXY3pXa-2832-1584.png)
+![IMAGE](../../../../../../../../../_assets/fc25bb2bf7f5f9b6efcef599.webp)
 - nacos detail展示指标的变化曲线
-![IMAGE](https://img.alicdn.com/tfs/TB1ZBF4CNjaK1RjSZFAXXbdLFXa-2742-1480.png)
+![IMAGE](../../../../../../../../../_assets/dacb46404f06fb8687eecfa6.webp)
 - nacos alert为告警项
-![IMAGE](https://img.alicdn.com/tfs/TB1ALlUCFzqK1RjSZFCXXbbxVXa-2742-1476.png)
+![IMAGE](../../../../../../../../../_assets/4219e6aa4ad3cca492258596.webp)
 
 ## 配置grafana告警
 
@@ -108,13 +108,13 @@ Nacos监控分为三个模块:
 
 ### 钉钉告警
 钉钉可以通过配置钉钉机器人
-![IMAGE](https://img.alicdn.com/tfs/TB1eJ0RCSzqK1RjSZFjXXblCFXa-2742-1482.png)
+![IMAGE](../../../../../../../../../_assets/0d9c1b45725d9eadfea25b11.webp)
 
 配置钉钉通知url
-![IMAGE](https://img.alicdn.com/tfs/TB1ERtQCSzqK1RjSZFjXXblCFXa-2832-1578.png)
+![IMAGE](../../../../../../../../../_assets/53e58209b6eaaaa7057747f7.webp)
 
 测试告警项
-![IMAGE](https://img.alicdn.com/tfs/TB1KvXPCHPpK1RjSZFFXXa5PpXa-996-504.png)
+![IMAGE](../../../../../../../../../_assets/c7ba35e58813452e11f4a792.png)
 
 ### 邮件告警
 
@@ -137,7 +137,7 @@ from_address = xxxxxx@126.com
 ```
 
 配置通知邮箱
-![IMAGE](https://img.alicdn.com/tfs/TB12qyhCNnaK1RjSZFtXXbC2VXa-2832-1576.png)
+![IMAGE](../../../../../../../../../_assets/6f33a5be8d5458aa5f5e2965.webp)
 
 
 ## Nacos metrics含义
@@ -218,9 +218,9 @@ nacos_client_request_seconds_sum|请求的总耗时，包括多种(url,方法,co
 
 Nacos-Sync监控同样也分为三个模块:
 - nacos-sync monitor展示核心监控项 
-![monitor](https://img.alicdn.com/tfs/TB1GeNWKmzqK1RjSZFHXXb3CpXa-2834-1588.png)
+![monitor](../../../../../../../../../_assets/bdf4d76cec7e24bc28875c3c.webp)
 - nacos-sync detail和alert展示监控曲线和告警
-![detail](https://img.alicdn.com/tfs/TB1kP8UKbvpK1RjSZPiXXbmwXXa-2834-1570.png)
+![detail](../../../../../../../../../_assets/aee8d7fb7956705c7d843b14.webp)
 
 ## Nacos-Sync metrics含义
 Nacos-Sync的metrics分为jvm层和应用层

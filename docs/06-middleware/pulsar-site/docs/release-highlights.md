@@ -114,7 +114,7 @@ A benchmark compared Pulsar 4.0.13 and 5.0.0 on a simplified version of this use
 
 Once the broker reached its CPU limit, contention between threads in 4.0.13 left the consumers stalled behind the producers: they received almost nothing until publishing ended, and the backlog grew to almost 4 million messages. 4.0.13 accepted messages faster only because it was barely delivering any. Pulsar 5.0.0 shares the broker fairly between publishing and dispatch, so consumers stay at the tail and it sustains about **1.7× the total load**, published plus consumed.
 
-![Throughput of one run of Pulsar 4.0.13 and of 5.0.0: published and consumed messages per second, in separate panels with the same axes](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/release-highlights-5.0/throughput-4.0.13-vs-5.0.0-separate.svg)
+![Throughput of one run of Pulsar 4.0.13 and of 5.0.0: published and consumed messages per second, in separate panels with the same axes](../../../_assets/bb96a429b05d15f00070d2a6.svg)
 
 The gains come mainly from fewer thread handoffs and batched publish submission, which keep dispatch moving instead of waiting behind one executor task per entry. These results describe this workload, not general broker capacity. Consumers still need enough processing capacity to keep up with producers.
 
@@ -246,6 +246,6 @@ Pulsar's source build now uses **Gradle**, with incremental development tasks an
 
 An **IoT telemetry simulation** is part of Pulsar's [system performance testing framework](https://github.com/apache/pulsar/tree/master/tests/performance). It models many publishers, keyed telemetry, independent consuming applications, and client restarts. Runs verify delivery, ordering, and duplicates while recording throughput, latency, and backlog.
 
-![IoT telemetry simulation with device gateways publishing to Pulsar and independent applications consuming the telemetry.](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/iot-system-overview.svg)
+![IoT telemetry simulation with device gateways publishing to Pulsar and independent applications consuming the telemetry.](../../../_assets/49b73c87b4fad5c081dbc1b1.svg)
 
 The Docker-based framework supports repeatable comparisons between revisions, CPU and allocation profiling, off-CPU analysis, and **AI-assisted performance analysis, profiling, and optimization**. Contributors can use the reports and recordings to find bottlenecks, test changes, and turn real workload observations into improvements. These scenarios are part of development, rather than an automated CI performance regression gate.

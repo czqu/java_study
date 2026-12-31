@@ -45,7 +45,7 @@ Wikipedia says
 
 Flowchart
 
-![Value Object Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/value-object/etc/value-object-flowchart.png)
+![Value Object Pattern Flowchart](../../../_assets/5743b5d6032caab89da1ee38.webp)
 
 ## Programmatic Example of Value Object Pattern in Java
 

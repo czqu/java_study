@@ -20,7 +20,7 @@ weight: 1
 
 线上商城的架构图如下：
 
-![shop-arc](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/traffic/shop-arc.png)
+![shop-arc](../../../../../../../../../_assets/bf53b0254f2b6b843c89aefe.webp)
 
 系统由 5 个微服务应用组成：
 * `Frontend 商城主页`，作为与用户交互的 web 界面，通过调用 `User`、`Detail`、`Order` 等提供用户登录、商品展示和订单管理等服务。
@@ -39,7 +39,7 @@ kubectl apply -f https://raw.githubusercontent.com/apache/dubbo-samples/master/1
 
 完整的部署架构图如下：
 
-![shop-arc](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/traffic/shop-arc-deploy2.png)
+![shop-arc](../../../../../../../../../_assets/06c59ee564f53a9ad0e1a396.webp)
 
 `Order 订单服务`有两个版本 `v1` 和 `v2`，`v2` 是订单服务优化后发布的新版本。
 * 版本 v1 只是简单的创建订单，不展示订单详情

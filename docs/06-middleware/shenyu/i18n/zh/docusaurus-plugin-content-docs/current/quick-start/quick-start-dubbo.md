@@ -11,7 +11,7 @@ description: Dubbo快速开始
 
 启动成功后，需要在基础配置`->`插件管理中，把`dubbo` 插件设置为开启，并设置你的注册地址，请确保注册中心在你本地已经开启。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/dubbo/dubbo-enable-zh.jpg)
+![](../../../../../../../_assets/85b05816ffeafa30cafab3dc.webp)
 
 
 启动网关，如果是通过源码的方式，直接运行`shenyu-bootstrap`中的`ShenyuBootstrapApplication`。
@@ -135,11 +135,11 @@ description: Dubbo快速开始
 打开`插件列表 -> rpc proxy -> dubbo`可以看到插件规则配置列表：
 
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/dubbo/rule-list.jpg)
+![](../../../../../../../_assets/eeaf2838be9da5743fef404a.webp)
 
 下面使用`postman`模拟`http`的方式来请求你的`dubbo`服务：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/dubbo/postman-findbyid.jpg)
+![](../../../../../../../_assets/5646ce86b00bd69b0692aaf0.png)
 
 复杂多参数示例：对应接口实现类为`org.apache.shenyu.examples.alibaba.dubbo.service.impl.DubboMultiParamServiceImpl#batchSaveAndNameAndId`
 
@@ -154,7 +154,7 @@ public DubboTest batchSaveAndNameAndId(List<DubboTest> dubboTestList, String id,
 }
 ```
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/dubbo/postman-multiparams.jpg)
+![](../../../../../../../_assets/32c843bf9a98e4da2b9df9e5.webp)
 
 当你的参数不匹配时会报如下异常：
 

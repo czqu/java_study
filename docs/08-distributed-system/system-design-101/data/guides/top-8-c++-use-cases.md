@@ -11,7 +11,7 @@ tags:
   - "Use Cases"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0384-top-8-c-use-cases.png)
+![](../../../../_assets/eb3cf0f8a8c0e94495fd863a.webp)
 
 C++ is a highly versatile programming language that is suitable for a wide range of applications.
 

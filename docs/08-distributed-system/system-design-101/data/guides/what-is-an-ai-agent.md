@@ -11,7 +11,7 @@ tags:
   - Machine Learning
 ---
 
-[![What is an AI Agent?](https://assets.bytebytego.com/diagrams/0412-what-is-an-ai-agent.png)]()
+[![What is an AI Agent?](../../../../_assets/b0114dc25277da83afbd49be.webp)]()
 
 An AI agent is a software program that can interact with its environment, gather data, and use that data to achieve predetermined goals. AI agents can choose the best actions to perform to meet those goals.
 

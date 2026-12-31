@@ -15,7 +15,7 @@ weight: 5
 
 为了更好地管理各种配置，Dubbo 抽象了一套结构化的配置组件，各组件总体以用途划分，分别控制不同作用域的行为。
 
-![dubbo-config](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-config.jpg)
+![dubbo-config](../../../../../../../../../_assets/46f6c09aa867d3524154a894.webp)
 
 
 组件名称 | 描述 | 范围 | 是否必须配置
@@ -465,7 +465,7 @@ Dubbo 默认支持 6 种配置来源：
 
 Dubbo 配置加载大概分为两个阶段：
 
-![配置加载流程](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/config/config-load.svg)
+![配置加载流程](../../../../../../../../../_assets/1f2e6b8d1d4a71c00f384edb.svg)
 
 * 第一阶段为DubboBootstrap初始化之前，在Spring context启动时解析处理XML配置/注解配置/Java-config 或者是执行API配置代码，创建config bean并且加入到ConfigManager中。
 * 第二阶段为DubboBootstrap初始化过程，从配置中心读取外部配置，依次处理实例级属性配置和应用级属性配置，最后刷新所有配置实例的属性，也就是[属性覆盖](../principle#32-属性覆盖)。
@@ -478,7 +478,7 @@ Dubbo 配置加载大概分为两个阶段：
 
 #### 3.2.1 不同配置源
 
-![覆盖关系](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/configuration.jpg)
+![覆盖关系](../../../../../../../../../_assets/a904669c75202a090c1b2025.webp)
 
 #### 3.2.1 相同配置源
 
@@ -506,7 +506,7 @@ dubbo.{config-type}.{config-item}={config-item-value}
 
 按照优先级从高到低依次查找，如果找到此前缀开头的属性，则选定使用这个前缀提取属性，忽略后面的配置。
 
-![属性覆盖流程](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/config/properties-override.svg)
+![属性覆盖流程](../../../../../../../../../_assets/832459850f8777bfe7fe0b88.svg)
 
 ### 3.3 外部化配置
 
@@ -543,7 +543,7 @@ dubbo.application.qos.port=33333
 
 2. 在相应的配置中心（zookeeper、Nacos 等）增加全局配置项，如下以 Nacos 为例：
 
-![nacos-extenal-properties](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/config-center/nacos-extenal-properties.png)
+![nacos-extenal-properties](../../../../../../../../../_assets/234b5193dfc10371a25d7777.webp)
 
 开启外部化配置后，registry、metadata-report、protocol、qos 等全局范围的配置理论上都不再需要在应用中配置，应用开发侧专注业务服务配置，一些全局共享的全局配置转而由运维人员统一配置在远端配置中心。
 

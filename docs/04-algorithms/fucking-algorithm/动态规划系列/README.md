@@ -10,4 +10,4 @@
 
 欢迎关注我的公众号 labuladong，查看全部文章：
 
-![labuladong二维码](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/qrcode.jpg)
+![labuladong二维码](../../../_assets/cc98412936fdc61a9b38a801.webp)

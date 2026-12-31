@@ -41,7 +41,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Client-Side UI Composition sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-client-side-ui-composition/etc/microservices-client-side-ui-composition-sequence-diagram.png)
+![Client-Side UI Composition sequence diagram](../../../_assets/a42d0433b449bc3aa3b769b8.webp)
 
 ## Programmatic Example of Client-Side UI Composition in Java
 

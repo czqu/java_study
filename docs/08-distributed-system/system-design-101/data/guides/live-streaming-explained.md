@@ -11,7 +11,7 @@ tags:
   - "Video Streaming"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0260-live-streaming-updated.png)
+![](../../../../_assets/a00c505d3223855e13be4862.webp)
 
 How do video live streamings work on YouTube, TikTok live, or Twitch? The technique is called live streaming.
 

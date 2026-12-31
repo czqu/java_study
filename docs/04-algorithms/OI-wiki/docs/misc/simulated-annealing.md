@@ -37,7 +37,7 @@ $$
 
 引用一张 [Simulated annealing - Wikipedia](https://en.wikipedia.org/wiki/Simulated_annealing) 的图片（随着温度的降低，跳跃越来越不随机，最优解也越来越稳定）．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/simulated-annealing.gif)
+![](../../../../_assets/c89aba202997328f29cff4aa.webp)
 
 ## 实现
 

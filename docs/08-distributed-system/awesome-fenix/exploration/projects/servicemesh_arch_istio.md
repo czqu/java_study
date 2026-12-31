@@ -4,15 +4,15 @@
 
 <p align="center">
   <a href="https://icyfenix.cn" target="_blank">
-    <img width="180" src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/logo-color.png" alt="logo">
+    <img width="180" src="../../../../_assets/33ca097578c85e7107b12893.png" alt="logo">
   </a>
 </p>
 <p align="center">
-    <a href="https://icyfenix.cn"  style="display:inline-block"><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/Release-v1.svg"></a>
+    <a href="https://icyfenix.cn"  style="display:inline-block"><img src="../../../../_assets/03605792da5e40f70dc74859.svg"></a>
     <a href="https://travis-ci.com/fenixsoft/servicemesh_arch_istio" target="_blank"  style="display:inline-block"><img src="https://travis-ci.com/fenixsoft/monolithic_arch_istio.svg?branch=master" alt="Travis-CI"></a>
-    <a href="https://www.apache.org/licenses/LICENSE-2.0"  target="_blank" style="display:inline-block"><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/License-Apache.svg" alt="License"></a>
-<a href="https://creativecommons.org/licenses/by/4.0/"  target="_blank" style="display:inline-block"><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/DocLicense-CC-red.svg" alt="Document License"></a>
-    <a href="https://icyfenix.cn/introduction/about-me.html" target="_blank" style="display:inline-block"><img src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/Author-IcyFenix-blue.svg" alt="About Author"></a>
+    <a href="https://www.apache.org/licenses/LICENSE-2.0"  target="_blank" style="display:inline-block"><img src="../../../../_assets/bebef1ce4825210ce0058385.svg" alt="License"></a>
+<a href="https://creativecommons.org/licenses/by/4.0/"  target="_blank" style="display:inline-block"><img src="../../../../_assets/fe8242baab7ae9dd2c9d006c.svg" alt="Document License"></a>
+    <a href="https://icyfenix.cn/introduction/about-me.html" target="_blank" style="display:inline-block"><img src="../../../../_assets/191c6fb1f12204810db79b5e.svg" alt="About Author"></a>
 </p>
 </GitHubWrapper>
 
@@ -38,7 +38,7 @@ Kubernetes 给予了我们强大的虚拟化基础设施，这是一把好用的
 <GitHubWrapper>
 
 <p align="center">
-    <img  src="https://raw.githubusercontent.com/fenixsoft/awesome-fenix/master/.vuepress/public/images/istio-ms.png" >
+    <img  src="../../../../_assets/cd3fb1b5aa5c611f0533fade.png" >
 </p>
 
 </GitHubWrapper>

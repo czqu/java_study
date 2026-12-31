@@ -37,7 +37,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![添加示例数据集](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/1.webp)
+    ![添加示例数据集](../../../../../../../_assets/343592d2a8d07b9cbc569f00.webp)
   </Frame>
 </div>
 
@@ -45,7 +45,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![选择英国房产成交价格数据集](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/2.webp)
+    ![选择英国房产成交价格数据集](../../../../../../../_assets/fe1a3d9f2c26e10429cf089b.webp)
   </Frame>
 </div>
 
@@ -53,7 +53,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![导入英国房产成交价格数据集](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/3.webp)
+    ![导入英国房产成交价格数据集](../../../../../../../_assets/882ccf55e8f017f079a94b47.webp)
   </Frame>
 </div>
 
@@ -90,7 +90,7 @@ jupyter notebook
 
 <div className="ch-image-md">
   <Frame>
-    ![创建新笔记本](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/4.webp)
+    ![创建新笔记本](../../../../../../../_assets/0351e9718c047d7670e2147d.webp)
   </Frame>
 </div>
 
@@ -99,7 +99,7 @@ jupyter notebook
 
 <div className="ch-image-md">
   <Frame>
-    ![选择内核](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/5.webp)
+    ![选择内核](../../../../../../../_assets/4305273708b677443012ea04.webp)
   </Frame>
 </div>
 
@@ -181,7 +181,7 @@ df.head()
 
 <div className="ch-image-md">
   <Frame>
-    ![数据框预览](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/6.webp)
+    ![数据框预览](../../../../../../../_assets/745e08ae99c8aa022b0b91c2.webp)
   </Frame>
 </div>
 
@@ -222,7 +222,7 @@ plt.show()
 
 <div className="ch-image-md">
   <Frame>
-    ![数据框预览](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/7.webp)
+    ![数据框预览](../../../../../../../_assets/bb695730ddef61195adf7db5.webp)
   </Frame>
 </div>
 
@@ -282,7 +282,7 @@ df_2.head()
 
 <div className="ch-image-md">
   <Frame>
-    ![数据框预览](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/8.webp)
+    ![数据框预览](../../../../../../../_assets/44e617e606aa6d8ccaae9d93.webp)
   </Frame>
 </div>
 
@@ -332,7 +332,7 @@ plt.show()
 
 <div className="ch-image-md">
   <Frame>
-    ![远程数据集和本地数据集的图表](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/9.webp)
+    ![远程数据集和本地数据集的图表](../../../../../../../_assets/cf744c5060ed7cce201bed7f.webp)
   </Frame>
 </div>
 

@@ -11,7 +11,7 @@ tags:
   - Best Practices
 ---
 
-![](https://assets.bytebytego.com/diagrams/0385-top-8-tips-for-restful-api-design.png)
+![](../../../../_assets/e21e7484bd046fdd1f249b69.webp)
 
 *   **Domain Model Driven**
     When designing the path structure of a RESTful API, we can refer to the domain model.

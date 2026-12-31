@@ -8,7 +8,7 @@
 
 Fluentd是一款开源的日志收集功能，致力于为用户搭建统一的日志收集层，和Elasticsearch、Kibana一起使用可以搭建EFK日志收集系统。什么是统一的日志收集层呢？看下下面这张图就清楚了！
 
-![来自Fluentd官网](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/efk_fluent_01.png)
+![来自Fluentd官网](../../../../_assets/290355a558e87ff5c59dabe2.webp)
 
 ## 安装
 
@@ -349,11 +349,11 @@ logstash:
 
 - 在`Management->Kibana->Index Patterns`中可以创建`Index Patterns`，Kibana服务访问地址：http://192.168.3.101:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/efk_fluent_02.png)
+![](../../../../_assets/0a5694738cbccfd3fb8afdfe.png)
 
 - 创建完成后查看日志，可以看出该日志收集功能和我们之前搭建的ELK系统完全相同。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/efk_fluent_03.png)
+![](../../../../_assets/b8ec91754f84c5cf19972c17.png)
 
 ## Logstash vs Fluentd
 

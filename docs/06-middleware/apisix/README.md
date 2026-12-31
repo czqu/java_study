@@ -19,9 +19,9 @@
 
 # Apache APISIX API Gateway ｜ AI Gateway
 
-<img src="https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/logos/apisix-white-bg.jpg" alt="APISIX logo" height="150px" align="right" />
+<img src="../../_assets/22007f0efd4bbdaaf7ed66ca.webp" alt="APISIX logo" height="150px" align="right" />
 
-[![Build Status](https://github.com/apache/apisix/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/apache/apisix/actions/workflows/build.yml)
+[![Build Status](../../_assets/ad5834178f7599af9fdda116.svg)](https://github.com/apache/apisix/actions/workflows/build.yml)
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/apache/apisix/blob/master/LICENSE)
 [![GitHub release](https://img.shields.io/github/v/release/apache/apisix?color=blue)](https://github.com/apache/apisix/releases)
 [![GitHub stars](https://img.shields.io/github/stars/apache/apisix?style=flat&color=blue)](https://github.com/apache/apisix/stargazers)
@@ -54,7 +54,7 @@ APISIX is built on top of NGINX and etcd. Compared with traditional API gateways
 
 The technical architecture of Apache APISIX:
 
-![Technical architecture of Apache APISIX](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/apisix.png)
+![Technical architecture of Apache APISIX](../../_assets/63054581196847eba0b0029e.webp)
 
 ## AI Gateway
 
@@ -206,7 +206,7 @@ A/B testing, canary release, blue-green deployment, limit rate, defense against 
 
 - **Multi-Language support**
   - Apache APISIX is a multi-language gateway for plugin development and provides support via `RPC` and `Wasm`.
-  ![Multi Language Support into Apache APISIX](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/external-plugin.png)
+  ![Multi Language Support into Apache APISIX](../../_assets/e44b7f74d4c3fd4f217e30f9.webp)
   - The RPC way, is the current way. Developers can choose the language according to their needs and after starting an independent process with the RPC, it exchanges data with APISIX through local RPC communication. Till this moment, APISIX has support for [Java](https://github.com/apache/apisix-java-plugin-runner), [Golang](https://github.com/apache/apisix-go-plugin-runner), [Python](https://github.com/apache/apisix-python-plugin-runner) and Node.js.
   - The Wasm or WebAssembly, is an experimental way. APISIX can load and run Wasm bytecode via APISIX [wasm plugin](https://github.com/apache/apisix/blob/master/docs/en/latest/wasm.md) written with the [Proxy Wasm SDK](https://github.com/proxy-wasm/spec#sdks). Developers only need to write the code according to the SDK and then compile it into a Wasm bytecode that runs on Wasm VM with APISIX.
 

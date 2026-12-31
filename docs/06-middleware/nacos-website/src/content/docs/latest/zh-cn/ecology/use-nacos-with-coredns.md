@@ -45,7 +45,7 @@ sh build.sh
 ```
 $GOPATH/src/coredns/coredns   -conf $path_to_corefile   -dns.port $dns_port 
 ```
-![](https://cdn.nlark.com/yuque/0/2022/png/29425667/1663504581023-95437fee-0e3d-4b6a-851c-44a352dedd81.png)
+![](../../../../../../../../_assets/9325eb5758125218c599cae9.png)
 
 ## 服务发现例子
 - 输入服务名 **($nacos_service_name)** ，以及插件的IP地址 **($dns_ip)** 和端口 **($dns_port)**
@@ -53,4 +53,4 @@ $GOPATH/src/coredns/coredns   -conf $path_to_corefile   -dns.port $dns_port
 ```
 dig   $nacos_service_name   @$dns_ip   -p $dns_port 
 ```
-![](https://cdn.nlark.com/yuque/0/2022/png/29425667/1663504588231-341b38fe-da55-41eb-a24b-e3752b86faa4.png)
+![](../../../../../../../../_assets/fa2c0cbd68b127b5e3c1b2ad.png)

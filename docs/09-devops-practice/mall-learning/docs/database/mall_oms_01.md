@@ -118,26 +118,26 @@ create table oms_order_operate_history
 ### 管理端展现
 
 #### 订单列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_33.png)
+![](../../../../_assets/2c536c76b87ed36afcddcdeb.webp)
 
 #### 查看订单
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_34.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_35.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_36.png)
+![](../../../../_assets/55c8157f91a6af8578cc8715.webp)
+![](../../../../_assets/1fd06f5c85c10c0742117405.webp)
+![](../../../../_assets/16c427ed2c4a325eb69a22e4.png)
 
 #### 订单发货
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_38.png)
+![](../../../../_assets/bcf6c6db42cae6dd19d794ba.webp)
 
 ### 移动端展现
 
 #### 不同状态下的订单
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_39.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_40.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_41.png)
+![](../../../../_assets/6021345616a4e37a49548026.webp)
+![](../../../../_assets/5f56b3ca349ef093976f874b.webp)
+![](../../../../_assets/f05a926933cb257545f86985.png)
 
 #### 订单详情
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_42.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_43.png)
+![](../../../../_assets/a1299191d717741dc6708bf9.webp)
+![](../../../../_assets/105c8afcf43e77bcfd1dd1dd.webp)
 
 
 ## 订单设置
@@ -163,7 +163,7 @@ create table oms_order_setting
 
 ### 管理端展现
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_37.png)
+![](../../../../_assets/3818998aa129621cf8a7570e.webp)
 
 ## 公众号
 

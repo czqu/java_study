@@ -147,7 +147,7 @@ customerDao.getAllCustomers(): java.util.stream.ReferencePipeline$Head@6ec8211c
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/dao/etc/dao.png "Data Access Object")
+![alt text](../../../../../_assets/7c93d40f8aeced8194948b10.webp "Data Access Object")
 
 ## 适用性
 

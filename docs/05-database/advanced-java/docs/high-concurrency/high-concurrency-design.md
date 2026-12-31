@@ -41,7 +41,7 @@
 -   读写分离
 -   ElasticSearch
 
-![high-concurrency-system-design](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-concurrency/images/high-concurrency-system-design.png)
+![high-concurrency-system-design](../../../../_assets/811d88405a2ee51e498119ed.webp)
 
 ### 系统拆分
 

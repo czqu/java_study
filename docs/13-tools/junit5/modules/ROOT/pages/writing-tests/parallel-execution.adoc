@@ -148,7 +148,7 @@ gantt
     B.test2() :bcc2, 0, 1
 
 ////
-image::https://raw.githubusercontent.com/junit-team/junit5/2768a843eb39d73ef3c6ec46542a1caad3d9d83b/documentation/modules/ROOT/images/writing-tests_execution_mode.svg[caption='',title='Default execution mode configuration combinations']
+image::../../../../../../_assets/ee4a0d545c3405a324af2758.svg[caption='',title='Default execution mode configuration combinations']
 
 If the `junit.jupiter.execution.parallel.mode.classes.default` configuration parameter is
 not explicitly set, the value for `junit.jupiter.execution.parallel.mode.default` will be

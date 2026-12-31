@@ -11,7 +11,7 @@ tags:
   - Authentication
 ---
 
-![](https://assets.bytebytego.com/diagrams/0325-secure-api.png)
+![](../../../../_assets/1b50ecfb044b536f57bfd5aa.webp)
 
 When we open web API access to users, we need to make sure each API call is authenticated. This means the user must be who they claim to be.
 

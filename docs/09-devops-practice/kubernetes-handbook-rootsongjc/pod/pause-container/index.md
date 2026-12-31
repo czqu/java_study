@@ -49,7 +49,7 @@ Pod 是 Kubernetes 的基本调度单元，本质为逻辑概念。为实现 Pod
 
 Pause 容器的核心作用是为 Pod 内所有业务容器提供统一的命名空间基础。下图展示了 Pause 容器实现网络共享的流程：
 
-![Pause 容器网络共享机制](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/pause-container/pause-network-sharing.svg)
+![Pause 容器网络共享机制](../../../../_assets/fe6a35326efc59e921b04c29.svg)
 
 ### 网络共享机制
 
@@ -91,7 +91,7 @@ crictl ps | grep pause
 
 下图展示了 Pause 容器在 Pod 内部的资源共享机制：
 
-![Pause 容器持有 Pod 的命名空间](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/pause-container/pause-container-namespaces.svg)
+![Pause 容器持有 Pod 的命名空间](../../../../_assets/330566ca790dff44a4cded95.svg)
 
 以下演示借助 Docker CLI 手动复现 kubelet 与 CRI 运行时创建 Pod 的过程。Docker 在这里只是便于观察的实验工具，真实集群中这些动作由 containerd/CRI-O 通过 CRI 完成，读者也可以用 `nerdctl` 执行相同命令。
 

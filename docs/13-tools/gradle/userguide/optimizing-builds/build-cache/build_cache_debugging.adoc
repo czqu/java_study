@@ -104,7 +104,7 @@ BUILD SUCCESSFUL
 You should see all cacheable tasks loaded from cache, while non-cacheable tasks should be executed.
 
 [.screenshot]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-cache/fully-cached-task-execution.png[]
+image::../../../../../_assets/55d13c874105759bca3182f7.webp[]
 
 Again, use the below methods to <<#diagnosing_cache_miss,diagnose>> and <<common_caching_problems.adoc#common-problems,fix>> cacheability issues.
 
@@ -242,7 +242,7 @@ Therefore, you should locate the first cacheable task which was executed and con
 This can be done from the timeline view in a Build Scan(TM):
 
 [.screenshot]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-cache/first-non-cached-task.png[]
+image::../../../../../_assets/6403a4d27a2aed622820e44b.webp[]
 
 At first, you should check if the implementation of the task changed. This would mean checking the class names and classloader hashes
 for the task class itself and for each of its actions. If there is a change, this means that the build script, `buildSrc` or the Gradle version has changed.

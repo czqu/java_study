@@ -77,19 +77,19 @@ doris://<用户名>:<密码>@<主机地址>:<端口>/<Catalog>.<数据库名>
 
 1. 访问 Superset Web 界面，点击右上角 **Settings** → **Database Connectors**。
 
-    ![进入数据库连接器](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/02-superset-connect.png)
+    ![进入数据库连接器](../../../../../_assets/4ccd530aa2ecd140f35bd085.webp)
 
 2. 点击 **+ Add Database**，在 **Connect a Database** 弹窗中选择 **Apache Doris**。
 
-    ![选择 Apache Doris](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/03-superset-choose-db.png)
+    ![选择 Apache Doris](../../../../../_assets/5361c21cfdddf0125f89e065.webp)
 
 3. 在连接信息中填写 SQLAlchemy URI，完成连接验证后，点击 **Connect**。
 
-    ![填写连接信息](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/04-superset-choose-test-connect.png)
+    ![填写连接信息](../../../../../_assets/76acfeabb3859ac8df46c76b.webp)
 
 4. 添加成功后，界面将显示已添加的数据源。
 
-    ![添加成功](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/05-superset-after-connect.png)
+    ![添加成功](../../../../../_assets/fa1bd154842431758aa48c27.webp)
 
 ---
 
@@ -105,7 +105,7 @@ doris://<用户名>:<密码>@<主机地址>:<端口>/<Catalog>.<数据库名>
 
 1. 点击左侧导航栏 **Datasets** → **+ Add Dataset**。
 
-    ![添加 Dataset](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/06-superset-add-dataset.png)
+    ![添加 Dataset](../../../../../_assets/6dd573f658c12808a5ce5db1.webp)
 
 2. 依次选择配置后，点击右下角 **Create dataset and create chart**：
 
@@ -113,7 +113,7 @@ doris://<用户名>:<密码>@<主机地址>:<端口>/<Catalog>.<数据库名>
     - **Schema**：tpch
     - **Table**：lineitem
 
-    ![选择数据表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/07-superset-add-db.png)
+    ![选择数据表](../../../../../_assets/5fa124d21796c581271bb559.webp)
 
 ### 2. 添加自定义指标
 
@@ -122,13 +122,13 @@ doris://<用户名>:<密码>@<主机地址>:<端口>/<Catalog>.<数据库名>
     - **Metric Key**：Revenue
     - **SQL Expression**：`SUM(l_extendedprice * (1 - l_discount))`
 
-    ![添加指标](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/09-superset-metrics.png)
+    ![添加指标](../../../../../_assets/cd8b1d539021c6f1e665e7a2.webp)
 
 ### 3. 创建图表
 
 1. 进入 **Chart** 页面，点击 **+ Add Chart**，选择 **lineitem** 作为数据集，**Line Chart** 作为图表类型。
 
-    ![选择图表类型](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/10-superset-add-chart.png)
+    ![选择图表类型](../../../../../_assets/1619729b3aa402c9e8cf2e90.webp)
 
 2. 配置图表参数：
 
@@ -136,11 +136,11 @@ doris://<用户名>:<密码>@<主机地址>:<端口>/<Catalog>.<数据库名>
     - 将 **Revenue** 指标拖拽到 **Metrics** 区域
     - 将 **l_shipmode** 列拖拽到 **Dimensions** 区域
 
-    ![配置图表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/11-superset-edit-chart.png)
+    ![配置图表](../../../../../_assets/ff3a7e58b695fc9459dbb8d8.webp)
 
 3. 点击 **Update chart** 预览图表，确认无误后点击 **Save** 保存看板。
 
-    ![保存看板](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/superset/12-superset-edit-save-chart.png)
+    ![保存看板](../../../../../_assets/4b03f73b74bd81ef44737f67.webp)
 
 ---
 

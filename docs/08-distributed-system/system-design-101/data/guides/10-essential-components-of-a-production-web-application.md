@@ -11,7 +11,7 @@ tags:
   - System Design
 ---
 
-![](https://assets.bytebytego.com/diagrams/0395-typical-architecture-of-a-web-application.png)
+![](../../../../_assets/5eff4f536254a5132f067ed8.webp)
 
 1. It all starts with CI/CD pipelines that deploy code to the server instances. Tools like Jenkins and GitHub help over here.
 2. The user requests originate from the web browser. After DNS resolution, the requests reach the app servers.

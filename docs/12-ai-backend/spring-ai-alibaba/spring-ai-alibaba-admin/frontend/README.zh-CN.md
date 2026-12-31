@@ -1,4 +1,4 @@
-![](https://gw.alicdn.com/imgextra/i4/O1CN01e5pj8L1K9T2t2TP1u_!!6000000001121-1-tps-1000-625.gif)
+![](../../../../_assets/7189b5100456ccf403084ddd.webp)
 
 <p align="center"><a href="./README.md">English</a> | 中文</p>
 

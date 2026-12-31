@@ -11,7 +11,7 @@ tags:
   - Ports
 ---
 
-![](https://assets.bytebytego.com/diagrams/0030-18-common-ports-you-must-know.png)
+![](../../../../_assets/59d4d5ad8cce59a9b6e85758.webp)
 
 *   **FTP (File Transfer Protocol):** Uses TCP Port 21
 *   **SSH (Secure Shell for Login):** Uses TCP Port 22

@@ -11,7 +11,7 @@ tags:
   - "Serverless"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0417-what-makes-aws-lambda-so-fast.png)
+![](../../../../_assets/aae14f041eec7ebaf0b4ed86.webp)
 
 There are 4 main pillars:
 

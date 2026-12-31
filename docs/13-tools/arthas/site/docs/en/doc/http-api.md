@@ -494,7 +494,7 @@ curl -Ss -XPOST http://localhost:8563/api -d '''
 
 ## Web UI
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-web-ui.png "arthas web ui")
+![](../../../../../../_assets/6ddaa52c67eb2e68390df1bc.webp "arthas web ui")
 
 A Web UI based on Http API, visit url :
 [http://127.0.0.1:8563/ui](http://127.0.0.1:8563/ui) .

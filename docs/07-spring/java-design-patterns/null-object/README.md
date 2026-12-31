@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Null Object sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/null-object/etc/null-object-sequence-diagram.png)
+![Null Object sequence diagram](../../../_assets/9cf98f5eae695cbaa6ae30b3.webp)
 
 ## Programmatic Example of Null Object in Java
 

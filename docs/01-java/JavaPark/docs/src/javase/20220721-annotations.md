@@ -68,7 +68,7 @@ public class OverrideTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220721-annotations/override.png)
+![](../../../../../_assets/b5bae24bdc50b037d9299278.png)
 
 ### `@Deprecated`
 
@@ -109,7 +109,7 @@ public class DeprecateTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220721-annotations/deprecated.png)
+![](../../../../../_assets/0fe8de58176c0cadd6392663.png)
 
 ### `@SuppressWarnings`
 
@@ -161,7 +161,7 @@ public class SuppressWarningsTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220721-annotations/suppressWarnings.png)
+![](../../../../../_assets/3c7275479ea95307c3f7aab8.png)
 
 ## 自定义注解
 

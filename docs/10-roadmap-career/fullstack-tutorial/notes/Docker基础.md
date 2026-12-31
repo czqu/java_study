@@ -52,13 +52,13 @@ A simple, interactive and fun playground to learn Docker：[Play with Docker](ht
 
 　　下面的图片比较了 Docker 和传统虚拟化方式的不同之处。传统虚拟机技术是虚拟出一套硬件后，在其上运行一个完整操作系统，在该系统上再运行所需应用进程；而容器内的应用进程直接运行于宿主的内核，容器内没有自己的内核，而且也没有进行硬件虚拟。因此容器要比传统虚拟机更为轻便。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/VMs-and-Containers.jpg)
+![img](../../../_assets/95860a50245baa6f0bc10b33.webp)
 
 
 
 ### 为什么要使用 Docker
 
-![Docker architecture](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/docker-architecture.png)
+![Docker architecture](../../../_assets/49941795ccc3768c92c553eb.webp)
 
 　　作为一种新兴的虚拟化方式，Docker 跟传统的虚拟化方式相比具有众多的优势。
 
@@ -204,7 +204,7 @@ curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s http://f1361db2
 
 ## Docker 常用命令
 
-![docker-cmd](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/docker-cmd.png)
+![docker-cmd](../../../_assets/2880e0f2294e83d950ae285d.webp)
 
 ### 1. 启动、停止、重启服务
 

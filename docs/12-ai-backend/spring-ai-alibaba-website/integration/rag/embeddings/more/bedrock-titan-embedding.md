@@ -209,7 +209,7 @@ https://github.com/spring-projects/spring-ai/blob/main/models/spring-ai-bedrock/
 
 以下类图说明了 TitanEmbeddingBedrockApi 接口和构建块：
 
-![bedrock-titan-embedding-low-level-api](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/bedrock/bedrock-titan-embedding-low-level-api.jpg)
+![bedrock-titan-embedding-low-level-api](../../../../../../_assets/e4b2e1f6d968fd2f260221dc.webp)
 
 TitanEmbeddingBedrockApi 支持 `amazon.titan-embed-image-v1` 和 `amazon.titan-embed-image-v1` 模型，用于单个和批量 embedding 计算。
 

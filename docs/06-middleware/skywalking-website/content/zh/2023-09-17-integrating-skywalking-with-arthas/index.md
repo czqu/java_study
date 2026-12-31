@@ -17,7 +17,7 @@ Arthas 是一款常用的 Java 诊断工具，我们可以在 SkyWalking 监控�
 SkyWalking Java Agent 伴随 Java 服务一起启动，并定期上报服务、实例信息给OAP Server。我们可以借助 SkyWalking Java Agent 的插件化能力，开发一个 Arthas 控制插件，
 由该插件管理 Arthas 运行生命周期，通过页面化的方式，完成Arthas的启动与停止。最终实现效果可以参考下图：
 
-![skywalking-x-arthas](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-09-17-integrating-skywalking-with-arthas/skywalking-x-arthas-ui.png)
+![skywalking-x-arthas](../../../../../_assets/ee7500aeefa7b788fbbfbd49.webp)
 
 要完成上述功能，我们需要实现以下几个关键点：
 1. 开发 agent arthas-control-plugin，执行 arthas 的启动与停止命令
@@ -27,10 +27,10 @@ SkyWalking Java Agent 伴随 Java 服务一起启动，并定期上报服务、�
 以上各个模块之间的交互流程如下图所示：
 
 ### connect
-![skywalking-x-arthas](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-09-17-integrating-skywalking-with-arthas/connect-sequence.png)
+![skywalking-x-arthas](../../../../../_assets/8274466d28c7d2289c551bf2.webp)
 
 ### disconnect
-![skywalking-x-arthas](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-09-17-integrating-skywalking-with-arthas/disconnect-sequence.png)
+![skywalking-x-arthas](../../../../../_assets/d757cbd7dbc177a13c472c1c.webp)
 
 本文涉及的所有代码均已发布在 github [skywalking-x-arthas](https://github.com/weixiang1862/skywalking-x-arthas) 上，如有需要，大家可以自行下载代码测试。
 文章后半部分将主要介绍代码逻辑及其中包含的SkyWalking扩展点。

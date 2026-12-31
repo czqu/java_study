@@ -20,7 +20,7 @@ category: article
 
 Spring AI Alibaba 是一款以 Spring AI 为基础，深度集成百炼平台，支持 ChatBot、工作流、多智能体应用开发模式的 AI 框架。
 
-![Spring AI Alibaba 1.0 GA](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-alibaba-ga/img.png)
+![Spring AI Alibaba 1.0 GA](../../../_assets/63d9955b95f204b378d4c6e6.webp)
 
 在 1.0 版本中，Spring AI Alibaba 提供以下核心能力，让开发者可以快速构建自己的 Agent、Workflow 或 Multi-Agent 应用。
 
@@ -67,7 +67,7 @@ Spring AI Alibaba 官方社区开发了一个**包含完整 “前端 UI+后端�
 
 整体运行后的界面效果如下所示：
 
-![Spring AI Alibaba 1.0 GA](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-alibaba-ga/img_1.png)
+![Spring AI Alibaba 1.0 GA](../../../_assets/4b9750e85040459bc95de7ef.webp)
 
 您可以[本地部署 Playground 示例](https://github.com/springaialibaba/spring-ai-alibaba-examples/tree/main/spring-ai-alibaba-playground)并通过浏览器访问体验，或者拷贝源码并按照自己的业务需求调整，以这种方式快速搭建一套自己的 AI 应用。
 
@@ -113,7 +113,7 @@ Spring AI Alibaba Graph 核心能力：
 ### 企业级 AI 应用生态集成
 在 Agent 生产落地过程中，用户需要解决智能体效果评估、MCP 工具集成、Prompt 管理、Token 上下文、可视化 Tracing 等各种问题，Spring AI Alibaba 通过与 Nacos3、Higress AI 网关、阿里云 ARMS、阿里云向量检索数据库、百炼智能体平台等深度集成，提供全面的智能体企业级生产解决方案，加速智能体从 Demo 走向生产落地。
 
-![Spring AI Alibaba 1.0 GA](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-alibaba-ga/img_2.png)
+![Spring AI Alibaba 1.0 GA](../../../_assets/8d5d6e83750294930b0d362c.webp)
 
 1. **企业级 MCP 部署与代理方案**
 
@@ -143,7 +143,7 @@ Spring AI 在多个关键节点都做了 SDK 默认埋点，用来记录运行�
 ### 聊天机器人（ChatBot）
 AI 应用开发不只是无状态大模型的 API 调用过程，由于大模型预训练的特性，AI 应用还需要具备领域数据检索（RAG）、会话记忆（Memory）、工具调用（Tool）等集成能力，这些对外集成统称为模型增强模式（The Augmented LLM），它允许开发者将自己的数据和外部 API 直接带入模型的推理过程。
 
-![Spring AI Alibaba 1.0 GA](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-alibaba-ga/img_3.png)
+![Spring AI Alibaba 1.0 GA](../../../_assets/930eec51bcdc4cd11f554233.webp)
 
 此图出自 Anthropic《Building Effective AI Agents》文章
 
@@ -165,7 +165,7 @@ Flux<String> response = chatClient.prompt(query)
 
 应用 Spring AI Alibaba Graph 可以轻松开发工作流，声明不同的节点，并将节点串联成一个流程图。
 
-![Spring AI Alibaba 1.0 GA](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-alibaba-ga/img_4.png)
+![Spring AI Alibaba 1.0 GA](../../../_assets/6584a1db5095e04aefccda36.webp)
 
 Spring AI Alibaba Graph 提供 `LlmNode`、`QuestionClassifierNode` 和 `ToolNode` 等预置节点。应用可以直接把模型调用、问题分类和工具执行组合进工作流。
 
@@ -198,7 +198,7 @@ Spring AI Alibaba 定位为以 `ChatClient`、`Graph` 抽象为核心的智能�
 
 随着我们对于通用智能体等方向的深度探索，我们对于 JManus 通用智能体的最终产品定位也进行了调整。Manus 的横空出世，让通用智能体自动规划、执行规划的能力给了人们无限想象空间，它非常擅长解决开放性问题，在日常生活、工作等场景都能有广泛的应用。但在实践中人们也开始认识到，基于当前以及未来相当长时间内的模型能力，完全依赖通用智能体的自动规划模式很难解决一些确定性极强的企业场景问题。企业级业务场景的典型特点是确定性，我们需要定制化的工具、子agent，需要稳定而又确定性强的规划与流程，为此，我们期望 JManus 能成为一个智能体开发平台，让用户能以最直观、低成本的方式构建自己垂直领域的智能体实现。
 
-![Spring AI Alibaba 1.0 GA](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-alibaba-ga/img_6.png)
+![Spring AI Alibaba 1.0 GA](../../../_assets/cb204e1d3dc98ff31c72d811.webp)
 
 当前，JManus 具备以下核心能力：
 
@@ -230,7 +230,7 @@ DeepResearch 是一款基于 Spring AI Alibaba Graph 开发的 Deep Research 智
 
 以下是 DeepResearch 多智能体应用架构：
 
-![Spring AI Alibaba 1.0 GA](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/spring-ai-alibaba-ga/img_7.png)
+![Spring AI Alibaba 1.0 GA](../../../_assets/f23afed9aa210eb3cdfb2272.webp)
 
 DeepResearch 智能体还在持续开发建设中，请关注[官方仓库源码](https://github.com/alibaba/spring-ai-alibaba/tree/main/spring-ai-alibaba-deepresearch)及后续发布动态。
 

@@ -82,7 +82,7 @@
 
 ### Spring由哪些模块组成？
 
-*   Spring 总共大约有 20 个模块， 由 1300 多个不同的文件构成。 而这些组件被分别整合在`核心容器（Core Container）` 、 `AOP（Aspect Oriented Programming）和设备支持（Instrmentation）` 、`数据访问与集成（Data Access/Integeration）` 、 `Web`、 `消息（Messaging）` 、 `Test`等 6 个模块中。 以下是 Spring 5 的模块结构图： ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717443eb25a3d9b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+*   Spring 总共大约有 20 个模块， 由 1300 多个不同的文件构成。 而这些组件被分别整合在`核心容器（Core Container）` 、 `AOP（Aspect Oriented Programming）和设备支持（Instrmentation）` 、`数据访问与集成（Data Access/Integeration）` 、 `Web`、 `消息（Messaging）` 、 `Test`等 6 个模块中。 以下是 Spring 5 的模块结构图： ![在这里插入图片描述](../../../../../_assets/4433d4f38330fe8c16501375.webp)
 
 *   spring core：提供了框架的基本组成部分，包括控制反转（Inversion of Control，IOC）和依赖注入（Dependency Injection，DI）功能。
 *   spring beans：提供了BeanFactory，是工厂模式的一个经典实现，Spring将管理对象称为Bean。
@@ -258,7 +258,7 @@ class Client {
 
 *   为了更直观的展示 “低级容器” 和 “高级容器” 的关系，这里通过常用的 ClassPathXmlApplicationContext 类来展示整个容器的层级 UML 关系。
 
-![img](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717443eb634549a~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![img](../../../../../_assets/cd3c89e1f1f84443fe7fd614.webp)
 
 *   有点复杂？ 先不要慌，我来解释一下。
 
@@ -393,7 +393,7 @@ class Client {
 
 *   在传统的Java应用中，bean的生命周期很简单。使用Java关键字new进行bean实例化，然后该bean就可以使用了。一旦该bean不再被使用，则由Java自动进行垃圾回收。相比之下，Spring容器中的bean的生命周期就显得相对复杂多了。正确理解Spring bean的生命周期非常重要，因为你或许要利用Spring提供的扩展点来自定义bean的创建过程。下图展示了bean装载到Spring应用上下文中的一个典型的生命周期过程。
 
-![](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717443ebe68c24f~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![](../../../../../_assets/e9a3557d7f120b64174afb98.webp)
 
 *   bean在Spring容器中从创建到销毁经历了若干阶段，每一阶段都可以针对Spring如何管理bean进行个性化定制。
 
@@ -767,7 +767,7 @@ spring事务的传播行为说的是，当多个事务同时存在的时候，sp
     *   如何在 advice 中编写切面代码.
 *   可以简单地认为, 使用 @Aspect 注解的类就是切面.
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/1717443ebe76a748~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/1c5e6b0a49e88e8b242061aa.webp)
 ### 解释基于XML Schema方式的切面实现
 
 *   在这种情况下，切面由常规类以及基于XML的配置实现。

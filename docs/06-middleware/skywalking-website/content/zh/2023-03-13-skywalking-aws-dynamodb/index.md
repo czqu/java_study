@@ -6,7 +6,7 @@ description: 本文将展示如何使用 Apache SkyWalking 监控 Amazon DynamoD
 ---
 
 
-![icon.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-13-skywalking-aws-dynamodb/icon.png)
+![icon.png](../../../../../_assets/a12e2268697c7c09329387c5.webp)
 
 
 ## 背景
@@ -20,7 +20,7 @@ description: 本文将展示如何使用 Apache SkyWalking 监控 Amazon DynamoD
 
 整体过程流程图如下：
 
-![aws-service.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-13-skywalking-aws-dynamodb/aws-service.png)
+![aws-service.png](../../../../../_assets/a787afcc76e94a5eacae5afc.webp)
 
 ###### 注意
 
@@ -32,11 +32,11 @@ description: 本文将展示如何使用 Apache SkyWalking 监控 Amazon DynamoD
 
 1. 进入 [Kinesis 控制台](https://console.aws.amazon.com/kinesis/home)，创建数据流， `Source`选择 `Direct PUT`, `Destination` 选择 `HTTP Endpoint`. 并且设置`HTTP Endpoint URL` 为 `Gateway对应URL`。 其余配置选项可由需要自行配置。
 
-![image.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-13-skywalking-aws-dynamodb/kinesis.png)
+![image.png](../../../../../_assets/b1c60e2af79268651721ceee.webp)
 
 2. 进入 [CloudWatch 控制台](https://console.aws.amazon.com/cloudwatch/home)，在左侧控制面板中选择`Metrics-Stream`，点击Create metric stream。其中，`namespace` 选择 `AWS/DynamoDB`。同时，根据需要，也可以增加其他命名空间。 `Kinesis Data Firehose`选择在第一步中创建好的数据流。最后，设置输出格式为opentelemetry0.7。其余配置选项可由需要自行配置。
 
-![cloudwatch.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-13-skywalking-aws-dynamodb/cloudwatch.png)
+![cloudwatch.png](../../../../../_assets/97c47a9f1e9aa19d4b10e4ab.webp)
 
 至此，DynamoDB监控配置的AWS方面设置完成。
 ## SkyWalking OAP 指标处理分析
@@ -44,7 +44,7 @@ SkyWalking 利用 aws-firehose-receiver 接收并解码由Gateway转发来的 AW
 
 其中 MAL 部分以及 UI 部分，SkyWalking支持用户自由定制，从而更多样性的展示指标数据。详情请参考[MAL doc](https://skywalking.apache.org/docs/main/next/en/concepts-and-designs/mal/) 以及 [UI doc](https://skywalking.apache.org/docs/main/next/en/ui/readme/)。
 
-![gateway_to_ui.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-13-skywalking-aws-dynamodb/gateway_to_ui.png)
+![gateway_to_ui.png](../../../../../_assets/1b713c41d0e113890f6a34e1.webp)
 
 ## 典型指标分析
 ### 作用域
@@ -335,11 +335,11 @@ terraform apply
 
 **账户指标:**
 
-![service.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-13-skywalking-aws-dynamodb/service.png)
+![service.png](../../../../../_assets/18077ebf048e551c9e1e9235.webp)
 
 **表指标：**
 
-![endpoint.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-13-skywalking-aws-dynamodb/endpoint.png)
+![endpoint.png](../../../../../_assets/c073870f316b4e4ed44239d0.webp)
 
 ##### 现已支持的服务
 

@@ -9,7 +9,7 @@ Given an n-ary tree, return the *level order* traversal of its nodes' values.
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2018/10/12/narytreeexample.png](https://assets.leetcode.com/uploads/2018/10/12/narytreeexample.png)
+![https://assets.leetcode.com/uploads/2018/10/12/narytreeexample.png](../../../../_assets/a526e305a984fcef8d6b795d.webp)
 
 ```
 Input: root = [1,null,3,2,4,null,5,6]
@@ -19,7 +19,7 @@ Output: [[1],[3,2,4],[5,6]]
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png](https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png)
+![https://assets.leetcode.com/uploads/2019/11/08/sample_4_964.png](../../../../_assets/5d3e338ef1e4bf4fddf6304c.webp)
 
 ```
 Input: root = [1,null,2,3,4,5,null,null,6,7,null,8,null,9,10,null,null,11,null,12,null,13,null,null,14]

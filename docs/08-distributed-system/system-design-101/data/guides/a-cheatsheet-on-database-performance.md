@@ -11,7 +11,7 @@ tags:
   - "performance"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0062-a-cheatsheet-on-database-performance.png)
+![](../../../../_assets/94d4e3977b26995fbd3441f3.webp)
 
 ## Database Performance Cheatsheet
 

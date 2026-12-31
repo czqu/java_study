@@ -125,7 +125,7 @@ Note that ActiveMQ will create the tables it needs the first time it connects to
 
 The ActiveMQ-in-WebLogic combination looks like this:
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/activemq-in-weblogic.png)
+![](../../../../../../_assets/c6ac9ca4222147f4a0371464.webp)
 
 To summarize this diagram:
 

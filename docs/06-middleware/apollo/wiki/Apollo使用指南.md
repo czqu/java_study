@@ -323,52 +323,52 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 1. 10.32.21.19
 2. 10.32.21.22
 
-![initial-instance-list](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/initial-instance-list.png)
+![initial-instance-list](../../../_assets/433b9618e3cedad2f2731116.webp)
 
 **灰度目标：**
 
 * 当前有一个配置timeout=2000，我们希望对10.32.21.22灰度发布timeout=3000，对10.32.21.19仍然是timeout=2000。
 
-![initial-config](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/initial-config.png)
+![initial-config](../../../_assets/ec0ac356da4b14988ad93c19.webp)
 
 ## 5.2 创建灰度
 首先点击application namespace右上角的`创建灰度`按钮。
 
-![create-gray-release](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/create-gray-release.png)
+![create-gray-release](../../../_assets/58fac733dc208bae0a0ca99a.webp)
 
 点击确定后，灰度版本就创建成功了，页面会自动切换到`灰度版本`Tab。
 
-![initial-gray-release-tab](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/initial-gray-release-tab.png)
+![initial-gray-release-tab](../../../_assets/9d6f6070927b4f1cb0414eef.webp)
 
 ## 5.3 灰度配置
 点击`主版本的配置`中，timeout配置最右侧的`对此配置灰度`按钮
 
-![initial-gray-release-tab](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/edit-gray-release-config.png)
+![initial-gray-release-tab](../../../_assets/5b8ce2a23a7bb7cc92f7fc74.webp)
 
 在弹出框中填入要灰度的值：3000，点击提交。
 
-![submit-gray-release-config](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/submit-gray-release-config.png)
+![submit-gray-release-config](../../../_assets/8e21e97f4d51482e48a42a77.webp)
 
-![gray-release-config-submitted](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/gray-release-config-submitted.png)
+![gray-release-config-submitted](../../../_assets/bff63ee59b53a2239387dc6e.webp)
 
 ## 5.4 配置灰度规则
 切换到`灰度规则`Tab，点击`新增规则`按钮
 
-![new-gray-release-rule](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/new-gray-release-rule.png)
+![new-gray-release-rule](../../../_assets/8a179238225ad7bd82746731.webp)
 
 在弹出框中`灰度的IP`下拉框会默认展示当前使用配置的机器列表，选择我们要灰度的IP，点击完成。
 
-![select-gray-release-ip](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/select-gray-release-ip.png)
+![select-gray-release-ip](../../../_assets/93168f66274129e1d4709b92.webp)
 
-![gray-release-ip-selected](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/gray-release-ip-selected.png)
+![gray-release-ip-selected](../../../_assets/4da9bedd6137f77169ebd4e5.webp)
 
-![gray-release-rule-saved](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/gray-release-rule-saved.png)
+![gray-release-rule-saved](../../../_assets/6d21b8aedf26e2f09a0de23b.webp)
 
 如果下拉框中没找到需要的IP，说明机器还没从Apollo取过配置，可以点击手动输入IP来输入，输入完后点击添加按钮
 
-![manual-input-gray-release-ip](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/manual-input-gray-release-ip.png)
+![manual-input-gray-release-ip](../../../_assets/92265e293ce7a769535589b2.webp)
 
-![manual-input-gray-release-ip-2](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/manual-input-gray-release-ip-2.png)
+![manual-input-gray-release-ip-2](../../../_assets/df40c5b3db03f1588f937fc7.webp)
 
 >注：对于公共Namespace的灰度规则，需要先指定要灰度的appId，然后再选择IP。
 
@@ -377,19 +377,19 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 
 再次检查灰度的配置部分，如果没有问题，点击`灰度发布`。
 
-![prepare-to-do-gray-release](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/prepare-to-do-gray-release.png)
+![prepare-to-do-gray-release](../../../_assets/2aafb62adc0b137f27c5d1cf.webp)
 
 在弹出框中可以看到主版本的值是2000，灰度版本即将发布的值是3000。填入其它信息后，点击发布。
 
-![gray-release-confirm-dialog](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/gray-release-confirm-dialog.png)
+![gray-release-confirm-dialog](../../../_assets/7ea72c6c197cf584e3e18d08.webp)
 
 发布后，切换到`灰度实例列表`Tab，就能看到10.32.21.22已经使用了灰度发布的值。
 
-![gray-release-instance-list](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/gray-release-instance-list.png)
+![gray-release-instance-list](../../../_assets/69c86cd146cd0838f09e6fa3.webp)
 
 切换到`主版本`的`实例列表`，会看到主版本配置只有10.32.21.19在使用了。
 
-![master-branch-instance-list](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/master-branch-instance-list.png)
+![master-branch-instance-list](../../../_assets/6dc3a22cbeaf64d1e69a74c1.webp)
 
 后面可以继续配置的修改或规则的更改。配置的修改需要点击灰度发布后才会生效，规则的修改在规则点击完成后就会实时生效。
 
@@ -402,27 +402,27 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 2. 主版本的配置会自动进行一次发布
 3. 在全量发布页面，可以选择是否保留当前灰度版本，默认为不保留。
 
-![prepare-to-full-release](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/prepare-to-full-release.png)
+![prepare-to-full-release](../../../_assets/9741b8753a8910617df94367.webp)
 
-![full-release-confirm-dialog](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/full-release-confirm-dialog.png)
+![full-release-confirm-dialog](../../../_assets/e033e70068dbe5b95670599f.webp)
 
-![full-release-confirm-dialog-2](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/full-release-confirm-dialog-2.png)
+![full-release-confirm-dialog-2](../../../_assets/d20415ddb139a14a4aa396b8.webp)
 
 我选择了不保留灰度版本，所以发布完的效果就是主版本的配置更新、灰度版本删除。点击主版本的实例列表，可以看到10.32.21.22和10.32.21.19都使用了主版本最新的配置。
 
-![master-branch-instance-list-after-full-release](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/master-branch-instance-list-after-full-release.png)
+![master-branch-instance-list-after-full-release](../../../_assets/23de092ae3930c0426acd33a.webp)
 
 ## 5.7 放弃灰度
 如果灰度版本不理想或者不需要了，可以点击`放弃灰度`。
 
-![abandon-gray-release](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/abandon-gray-release.png)
+![abandon-gray-release](../../../_assets/58b2f3988f8f97ca537237c6.webp)
 
 ## 5.8 发布历史
 点击主版本的`发布历史`按钮，可以看到当前namespace的主版本以及灰度版本的发布历史。
 
-![view-release-history](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/view-release-history.png)
+![view-release-history](../../../_assets/d7239916df61d5b969b786f6.webp)
 
-![view-release-history-detail](https://raw.githubusercontent.com/ctripcorp/apollo/master/doc/images/gray-release/view-release-history-detail.png)
+![view-release-history-detail](../../../_assets/a2a1dbc5bfeff59f10f3acd1.webp)
 
 # 六、其它功能配置
 
@@ -436,17 +436,17 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 
 配置方式很简单，用超级管理员账号登录后，进入`管理员工具 - 系统参数`页面新增或修改`configView.memberOnly.envs`配置项即可。
 
-![configView.memberOnly.envs](https://user-images.githubusercontent.com/837658/46456519-c155e100-c7e1-11e8-969b-8f332379fa29.png)
+![configView.memberOnly.envs](../../../_assets/b63aa6a688317c7f4d2ef2b7.webp)
 
 ## 6.2 配置访问密钥
 
 Apollo从1.6.0版本开始增加访问密钥机制，从而只有经过身份验证的客户端才能访问敏感配置。如果应用开启了访问密钥，客户端需要配置密钥，否则无法获取配置。
 
 1. 项目管理员打开管理密钥页面
-![管理密钥入口](https://user-images.githubusercontent.com/837658/94990081-f4d3cd80-05ab-11eb-9470-fed5ec6de92e.png)
+![管理密钥入口](../../../_assets/e0c69a88ae6cc593d8be807a.webp)
 
 2. 为项目的每个环境生成访问密钥，注意默认是禁用的，建议在客户端都配置完成后再开启
-![密钥配置页面](https://user-images.githubusercontent.com/837658/94990150-788dba00-05ac-11eb-9a12-727fdb872e42.png)
+![密钥配置页面](../../../_assets/6ed6ee21072b13bbb2bc6244.webp)
 
 3. 客户端侧[配置访问密钥](https://github.com/ctripcorp/apollo/wiki/Java%E5%AE%A2%E6%88%B7%E7%AB%AF%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97#1244-%E9%85%8D%E7%BD%AE%E8%AE%BF%E9%97%AE%E5%AF%86%E9%92%A5)
 

@@ -12,7 +12,7 @@ You have to rotate the image **[in-place](https://en.wikipedia.org/wiki/In-plac
 
 **Example 1**:
 
-![](https://assets.leetcode.com/uploads/2020/08/28/mat1.jpg)
+![](../../../../_assets/d906842cd222e68cfbcd8ce9.webp)
 
     Given input matrix = 
     [
@@ -31,7 +31,7 @@ You have to rotate the image **[in-place](https://en.wikipedia.org/wiki/In-plac
 
 **Example 2**:
 
-![](https://assets.leetcode.com/uploads/2020/08/28/mat2.jpg)
+![](../../../../_assets/0339cf8f3f7ab69964affe67.webp)
 
     Given input matrix =
     [

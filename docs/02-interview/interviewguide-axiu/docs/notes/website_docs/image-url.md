@@ -1,1 +1,1 @@
-![](http://oss.interviewguide.cn/img/202205042214927.png)
+![](../../../../../_assets/7f82c2ed5f05218596143369.webp)

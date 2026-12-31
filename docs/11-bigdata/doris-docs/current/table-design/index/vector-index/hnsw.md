@@ -72,7 +72,7 @@ HNSW 算法在论文 [Efficient and robust approximate nearest neighbor search u
 | 查询路由阶段的迭代次数随数据量呈幂律级别增长 | 大规模数据下查询代价急剧上升 |
 | 难以构建高质量的 proximity graph，容易出现局部聚集 | 图缺乏全局连通性，部分节点难以被路由到 |
 
-![低质量 proximity graph 示意图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/low-quality-pgraph.png)
+![低质量 proximity graph 示意图](../../../../../../_assets/4e2f20ce87d63ae70a01e779.webp)
 
 上图直观展示了一个不理想的 proximity graph：颜色越深的点连通性越差，部分点几乎找不到自己的邻居，搜索阶段也就难以路由到这些点。
 
@@ -106,7 +106,7 @@ NSW 之所以是多重对数复杂度，是因为总的距离计算次数大致�
 
 **HNSW 通过加速 zoom-out 过程将查询时间复杂度降低为对数时间复杂度。**
 
-![HNSW 分层结构示意图](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/hnsw.png)
+![HNSW 分层结构示意图](../../../../../../_assets/d81cdefcc6da92992be2f73d.webp)
 
 HNSW 中的「分层」指：按照顶点边的典型长度范围（characteristic radius），将 NSW 图中的顶点分层。搜索流程如下：
 

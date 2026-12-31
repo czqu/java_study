@@ -13,7 +13,7 @@ description: 日前，观察性分析平台和应用性能管理系统 SkyWalkin
 
 相比传统的巨石（Monolith）应用，微服务的一个主要变化是将应用中的不同模块拆分为了独立的进程。在微服务架构下，原来进程内的方法调用成为了跨进程的远程方法调用。相对于单一进程内的方法调用而言，跨进程调用的调试和故障分析是非常困难的，难以使用传统的代码调试程序或者日志打印来对分布式的调用过程进行查看和分析。
 
-![分布式追踪示意图](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-28-skywalking-and-mosn/0081Kckwly1gkl55lnpujj30pj0d5t9h.jpg)
+![分布式追踪示意图](../../../../../_assets/654decdc2a72e3b6bf9a42df.webp)
 
 如上图右边所示，微服务架构中系统中各个微服务之间存在复杂的调用关系。
 
@@ -27,7 +27,7 @@ MOSN 的 tracing 框架由 Driver、Tracer 和 Span 三个部分组成。
 
 Driver 是 Tracer 的容器，管理注册的 Tracer 实例，Tracer 是 tracing 的入口，根据请求信息创建一个 Span，Span 存储当前跨度的链路信息。
 
-![MOSN 中的 tracing 架构](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-28-skywalking-and-mosn/0081Kckwly1gkl55l75ydj316u0gddgw.jpg)
+![MOSN 中的 tracing 架构](../../../../../_assets/318ffe16c34f6b7c30aaf833.webp)
 
 目前 MOSN tracing 有 [SOFATracer](http://github.com/sofastack/sofa-tracer) 和 SkyWalking 两种实现。SOFATracer 支持 http1 和 xprotocol 协议的链路追踪，将 trace 数据写入本地日志文件中。SkyWalking 支持 http1 协议的链路追踪，使用原生的 Go 语言探针 [go2sky](https://github.com/SkyAPM/go2sky) 将 trace 数据通过 gRPC 上报到 SkyWalking 后端服务。
 
@@ -107,7 +107,7 @@ go run client.go
 
 打开 [http://127.0.0.1:8080](http://127.0.0.1:8080/) 查看 SkyWalking-UI，SkyWalking Dashboard 界面如下图所示。
 
-![SkyWalking Dashboard](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-28-skywalking-and-mosn/0081Kckwly1gkl55m257wj31hc0r2781.jpg)
+![SkyWalking Dashboard](../../../../../_assets/ea2115703d2f373f1da10ff2.webp)
 
 在打开 Dashboard 后请点击右上角的 `Auto` 按钮以使页面自动刷新。
 
@@ -115,7 +115,7 @@ go run client.go
 
 下面来看一下该 Demo 的操作视频。
 
-[![Demo](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-04-28-skywalking-and-mosn/0081Kckwly1gkl55mj6f5j31bs0qo76f.jpg)](https://www.bilibili.com/video/BV17i4y1t7mZ/)
+[![Demo](../../../../../_assets/4ad6157ce077435ed990538a.webp)](https://www.bilibili.com/video/BV17i4y1t7mZ/)
 
 ### 清理
 

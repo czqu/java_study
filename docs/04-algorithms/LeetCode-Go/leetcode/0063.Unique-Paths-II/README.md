@@ -9,7 +9,7 @@ The robot can only move either down or right at any point in time. The robot is 
 
 Now consider if some obstacles are added to the grids. How many unique paths would there be?
 
-![](https://assets.leetcode.com/uploads/2018/10/22/robot_maze.png)
+![](../../../../_assets/0d20ad91997e3af0b0180069.png)
 
 An obstacle and empty space is marked as `1` and `0` respectively in the grid.
 

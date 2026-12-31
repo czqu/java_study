@@ -238,7 +238,7 @@ public class LoadBalancerClientConfiguration {
 ```
 
 ## RoundRobinLoadBalancer结构图
-![RoundRobinLoadBalancer结构图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/Spring-Cloud-Loadblancer/RoundRobinLoadBalancer%E7%BB%93%E6%9E%84%E5%9B%BE.png)
+![RoundRobinLoadBalancer结构图](../../../../../_assets/45219eb0a7ae9e0e0910601c.webp)
 所以`loadBalancerClientFactory.getInstance(serviceId)`返回的就是`RoundRobinLoadBalancer`，然后就会调用此策略进行执行
 
 ## RoundRobinLoadBalancer.choose

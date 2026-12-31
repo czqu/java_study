@@ -319,11 +319,11 @@ C++11 引入了 [`std::partition_point`](https://zh.cppreference.com/w/cpp/algor
     
         因为搜到最后，会这样（以合法的最大值为例）：
     
-        ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/binary-final-1.svg)
+        ![](../../../../_assets/ca7c94ac159072aee282f64c.svg)
     
         然后会
     
-        ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/binary-final-2.svg)
+        ![](../../../../_assets/1798d5f740f82f2476578184.svg)
     
         合法的最小值恰恰相反．
     2.  为何返回左边值？
@@ -361,7 +361,7 @@ C++11 引入了 [`std::partition_point`](https://zh.cppreference.com/w/cpp/algor
 
 三分法与二分法的基本思想类似，但每次操作需在当前区间 $[l,r]$（下图中两个橙点之间）内任取两点 $\textit{lmid} < \textit{rmid}$（下图中的两个蓝点）．如下图所示，如果 $f(\textit{lmid})<f(\textit{rmid})$，则在 $[l,\textit{lmid})$（下图中的红色部分）中函数必然单调递增，最大值点（下图中的绿点）必然不在这一区间内，可舍去这一区间；但是，无法排除最大值点在 $\textit{rmid}$ 右侧的可能性，所以无法舍去更多区间．反之亦然．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/ternary.svg)
+![](../../../../_assets/90996968e0c97b52a704952b.svg)
 
 三分法的正确性并不依赖于 $\textit{lmid}$ 和 $\textit{rmid}$ 的具体选择，只需保证它们是区间内的两个不同点，通常可以取两个三等分点．但是，它们的选择会影响三分法的效率．每次操作都会舍去两侧区间中的一个，因此也可以取靠近中点的两个分点，以增大能舍去的区间．若取 $\textit{mid}\pm\delta$，其中 $\delta>0$ 足够小，此时比较函数值相当于判断近似导数 $\dfrac{f(\textit{mid}+\delta)-f(\textit{mid}-\delta)}{2\delta}$ 的符号．由于算法竞赛中遇到的函数往往都有良好的光滑性，所以可以据此粗略判定极值点位于 $\textit{mid}$ 哪一侧，从而达到接近二分法的效率．
 
@@ -422,7 +422,7 @@ $$
 
 黄金分割点分割线段具有自相似结构．也就是说，$m^l$ 是线段 $[l,r]$ 的左黄金分割点，也是线段 $[l,m^r]$ 的右黄金分割点．这样选取分点的好处是，第 $k>1$ 轮迭代选取的分点中，总有一个分点已经计算过，可以直接复用计算结果．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/golden-section-search.svg)
+![](../../../../_assets/02493c0a13d1e4d3e1948f28.svg)
 
 这样选取分点后，要达到精度 $\varepsilon$，只需要
 

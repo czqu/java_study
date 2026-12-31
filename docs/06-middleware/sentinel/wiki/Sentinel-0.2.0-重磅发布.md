@@ -40,7 +40,7 @@ try {
 
 这时候就可以使用 Sentinel 的 [热点参数限流功能](https://github.com/alibaba/Sentinel/wiki/%E7%83%AD%E7%82%B9%E5%8F%82%E6%95%B0%E9%99%90%E6%B5%81)。热点参数限流会统计传入参数中的热点参数，并根据配置的限流阈值与模式，对包含热点参数的资源调用进行限流。热点参数限流可以看做是一种特殊的流量控制，仅对包含热点参数的资源调用生效。
 
-![Sentinel Parameter Flow Control](https://github.com/alibaba/Sentinel/wiki/image/sentinel-hot-param-overview-1.png)
+![Sentinel Parameter Flow Control](../../../_assets/f6d23447b9c9a7dad42eeeb0.webp)
 
 Sentinel 利用 LRU 策略，结合底层的滑动窗口机制来实现热点参数统计。LRU 策略可以统计单位时间内，最近最常访问的热点参数，而滑动窗口机制可以帮助统计每个参数的 QPS。Sentinel 还支持配置参数限流例外项，可以指定对某个特定的值配置单独的限流阈值。
 
@@ -56,7 +56,7 @@ Sentinel 内部是通过一系列的 slot 组成的 slot chain 来完成各种�
 
 Sentinel 0.2.0 将 `SlotChainBuilder` 作为 SPI 接口进行扩展，使得 Slot Chain 具备了扩展的能力。用户可以自行加入自定义的 slot 并编排 slot 间的顺序，从而可以给 Sentinel 添加自定义的功能。
 
-![Slot Chain SPI](https://user-images.githubusercontent.com/9434884/46783631-93324d00-cd5d-11e8-8ad1-a802bcc8f9c9.png)
+![Slot Chain SPI](../../../_assets/8255fd9512484064ef897d95.webp)
 
 比如我们想要在请求 pass 后记录当前的 context 和资源信息，则可以实现一个简单的 slot：
 

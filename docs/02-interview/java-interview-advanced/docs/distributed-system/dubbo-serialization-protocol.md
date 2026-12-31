@@ -9,7 +9,7 @@ dubbo 支持哪些通信协议？支持哪些序列化协议？说一下 Hessian
 ## 面试题剖析
 **序列化**，就是把数据结构或者是一些对象，转换为二进制串的过程，而**反序列化**是将在序列化过程中所生成的二进制串转换成数据结构或者对象的过程。
 
-![serialize-deserialize](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/images/serialize-deserialize.png)
+![serialize-deserialize](../../../../_assets/b43dfb248b5fe761a641c7c9.png)
 
 ### dubbo 支持不同的通信协议
 - dubbo 协议
@@ -20,11 +20,11 @@ dubbo 支持哪些通信协议？支持哪些序列化协议？说一下 Hessian
 
 长连接，通俗点说，就是建立连接过后可以持续发送请求，无须再建立连接。
 
-![dubbo-keep-connection](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/images/dubbo-keep-connection.png)
+![dubbo-keep-connection](../../../../_assets/5cffd9fe2e237fdc3952204e.png)
 
 而短连接，每次要发送请求之前，需要先重新建立一次连接。
 
-![dubbo-not-keep-connection](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/images/dubbo-not-keep-connection.png)
+![dubbo-not-keep-connection](../../../../_assets/801c6d1931cccbcd91a04a6a.png)
 
 - rmi 协议
 

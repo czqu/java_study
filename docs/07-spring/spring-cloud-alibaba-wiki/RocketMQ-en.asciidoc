@@ -139,7 +139,7 @@ Alternatively, you can also use the Spring Cloud Stream RocketMQ Starter:
 This is the implementation architecture of Spring Cloud Stream RocketMQ Binder:
 
 .SCS RocketMQ Binder
-image::https://img.alicdn.com/tfs/TB1v8rcbUY1gK0jSZFCXXcwqXXa-1236-773.png[]
+image::../../_assets/a3bf070c5c20adf5cd9fe446.png[]
 
 The implementation of RocketMQ Binder depend on the https://github.com/apache/rocketmq-spring[RocketMQ-Spring] framework.
 

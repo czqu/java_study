@@ -21,7 +21,7 @@ description: 远程拉取swagger 注册 API文档
 默认已开启。在`Apache ShenYu`网关管理系统 --> 基础配置 --> 字典管理， 找到字典编码为 `apidoc`的数据，修改 字典值: `true`。
 > 【注意】字典值：`true`表示开关已开启，`false`表示已关闭。若关闭后，`shenyu-admin`不会自动拉取各个微服务的swaggger文档。
 
-![apidoc-dictionary-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/api-doc/apidoc-dictionary-cn.png)
+![apidoc-dictionary-cn](../../../../../../../../_assets/db09542bcce260a608efbbf5.webp)
 
 ## 3. 运行示例项目
 
@@ -37,11 +37,11 @@ examples项目会根据 `shenyu.register.serverLists` 配置的地址，通过 S
 
 在`Apache ShenYu`网关管理系统 --> 文档说明 --> API文档，你可以看到已经聚合好的API文档。
 
-![apidoc-swagger-list-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/api-doc/apidoc-swagger-list-cn.png)
+![apidoc-swagger-list-cn](../../../../../../../../_assets/f4e3efd3d268abf7207e16b8.webp)
 
 ### 4.2 API详情效果
 
-![apidoc-detail-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/api-doc/apidoc-detail-cn.png)
+![apidoc-detail-cn](../../../../../../../../_assets/c7ea88b47586f57696dfa18a.webp)
 
 ## 5. 如何自动更新API文档
 
@@ -54,4 +54,4 @@ examples项目会根据 `shenyu.register.serverLists` 配置的地址，通过 S
 在 proxy插件--> 选择器，找到目标服务，然后修改启动时间。
 > 注意：新设置的启动时间一定不能早于原启动时间，否则不会触发自动拉取并刷新API文档。
 
-![app-proxy-startuptime-cn](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/api-doc/app-proxy-startuptime-cn.png)
+![app-proxy-startuptime-cn](../../../../../../../../_assets/751902a3c791078ea955aa37.webp)

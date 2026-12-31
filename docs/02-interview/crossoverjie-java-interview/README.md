@@ -1,7 +1,7 @@
 
 <div align="center">  
 
-<img src="https://s2.loli.net/2024/05/17/D8brxzCPh5vpOFk.png" width=""/> 
+<img src="../../_assets/e361a4ca8ffc27924b6d6274.webp" width=""/> 
 <br/>
 
 [![Build Status](https://travis-ci.org/crossoverJie/JCSprout.svg?branch=master)](https://travis-ci.org/crossoverJie/JCSprout)
@@ -21,7 +21,7 @@
 
 <div align="center">  
 
-<a href="https://t.zsxq.com/odQDJ" target="_blank"><img src="https://s2.loli.net/2024/05/17/zRkabDu2SKfChLX.png" alt="202405171520366.png"></a>
+<a href="https://t.zsxq.com/odQDJ" target="_blank"><img src="../../_assets/5b470ac0759c434cfbf41643.webp" alt="202405171520366.png"></a>
 </div>
 
 最近开通了知识星球，感谢大家对 `JCSprout` 的支持，为大家提供 100 份 10 元优惠券，也就是 69-10=59 元，具体福利大家可以扫码参考再决定是否加入。
@@ -130,4 +130,4 @@
 
 > crossoverJie#gmail.com
 
-![index.jpg](https://i.loli.net/2021/10/12/ckQW9LYXSxFogJZ.jpg) 
+![index.jpg](../../_assets/b1ce992d0875c3ec7d951a2b.webp) 

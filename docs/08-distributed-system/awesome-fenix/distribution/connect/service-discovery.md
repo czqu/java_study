@@ -24,7 +24,7 @@
 
 :::center
 
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/connect/images/sd1.png)
+![](../../../../_assets/a2b27e815d0e2d000a170a37.png)
 
 图 7-1 概念模型中的服务发现
 
@@ -34,7 +34,7 @@
 
 :::center
 
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/connect/images/sd2.png)
+![](../../../../_assets/a34d58c9a928b691a745628f.png)
 
 图 7-2 真实系统中的服务发现
 

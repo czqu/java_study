@@ -148,7 +148,7 @@ ListNode* reverseList(ListNode* head) {
 
 现有一个链表 -- head = [4,5,1,9]，它可以表示为:
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/03-algorithm/03-leetcode/total/03-%E9%93%BE%E8%A1%A8/easy/easy.assets/237_example.png)
+![](../../../../../../../../../../_assets/e0d92e9ab301748a2c0c37e6.png)
 
  
 

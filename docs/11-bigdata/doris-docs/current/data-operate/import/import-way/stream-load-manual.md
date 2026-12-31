@@ -50,7 +50,7 @@ Stream Load 适用于以下典型场景：
 
 下图展示了 Stream Load 的主要流程：
 
-![Stream Load 基本原理](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/stream-load.png)
+![Stream Load 基本原理](../../../../../../_assets/c8a052bcafc7a1bc9d96823f.webp)
 
 执行流程如下：
 

@@ -95,7 +95,7 @@ printf '0x%x\n' <tid>  # 仅在 nid 用十六进制显示时需要
 
 下面在同一个 Linux 容器里对 JDK 25 的**平台线程**采样，只保留相关字段。虚拟线程可能在不同的载体线程上运行，不能按固定的操作系统线程 ID 追踪。`top -H` 中的线程号是 36，两次 `jcmd` 输出都能直接找到 `nid=36`。如果输出使用十六进制，对应的值就是 `0x24`。
 
-![Linux 下 top 的线程号 36 与两次 jcmd 输出的 nid=36 一致，栈顶均为 Hot.sum](https://oss.javaguide.cn/github/javaguide/java/jvm/screenshot-hotspot-thread-id.webp)
+![Linux 下 top 的线程号 36 与两次 jcmd 输出的 nid=36 一致，栈顶均为 Hot.sum](../../../../../_assets/6bd60a98f220e582f0756110.webp)
 
 两次采样中，`order-cpu` 的累计 CPU 时间从约 1911 ms 增加到 2765 ms，栈顶都指向 `Hot.sum(Hot.java:6)`。可以从这一行开始排查。
 
@@ -307,7 +307,7 @@ Redis 服务端重点看：
 
 假设连接池里只有一个连接可供请求 A、B 使用。两个请求的到达时间不变，只有 A 的 SQL 变慢了。B 多花的时间用在了哪里？
 
-![请求 A 执行慢 SQL 时延迟归还连接，原本能直接执行查询的请求 B 开始排队](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/jvm-in-action/slow-sql-pool-queue.svg)
+![请求 A 执行慢 SQL 时延迟归还连接，原本能直接执行查询的请求 B 开始排队](../../../../../_assets/bf53204616fd4bd94049eb0f.svg)
 
 ## 修复以后怎么验证？
 

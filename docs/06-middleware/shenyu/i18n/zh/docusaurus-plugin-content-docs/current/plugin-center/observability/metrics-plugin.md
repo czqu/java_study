@@ -13,7 +13,7 @@ description: Metrics插件
 ## 技术方案
 
 * 流程图
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/monitor/shenyu-metrics.png)
+  ![](../../../../../../../../_assets/81ba82c5562f3aafbb47d1fa.webp)
 
 * 异步或者同步的方式，在 `Apache ShenYu` 网关里面进行 `metrics` 埋点。
 
@@ -174,7 +174,7 @@ shenyu:
 
 * 配置完成之后，在 `windows` 下可以直接双击 `prometheus.exe` 启动即可，默认启动端口为 `9090` ，访问 http://localhost:9090/ ，点击`status`->`Targets`，验证是否成功。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-6.png)
+![](../../../../../../../../_assets/b00f75a8c81e91cd43bace7a.webp)
 
 ### MacOS 环境下安装Prometheus
 
@@ -226,9 +226,9 @@ brew services start grafana
 
 配置数据源，选择prometheus，注意数据源名字为prometheus。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-7.png)
+![](../../../../../../../../_assets/e453c23046462c450ddbc90d.webp)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-8.png)
+![](../../../../../../../../_assets/4b026d680229a0bf1983e3c9.webp)
 
 * 配置自定义metric面板`request_total`、`http_request_total`
 
@@ -236,12 +236,12 @@ brew services start grafana
 
 最终自定义 `Http` 请求监控面板效果如下：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-1.png)
+![](../../../../../../../../_assets/fb67b463f103045b5d0b5d33.webp)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-2.png)
+![](../../../../../../../../_assets/1ed0dc71b972ac3ae4910b26.webp)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-3.png)
+![](../../../../../../../../_assets/9a2d0068b3818d67fd16429e.webp)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-4.png)
+![](../../../../../../../../_assets/3f092ded4c0e5da44b528d02.webp)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/monitor/request-metric-5.png)
+![](../../../../../../../../_assets/b83dcd64df7b892051d087ec.webp)

@@ -28,7 +28,7 @@ CRI 引入了抽象层，将编排（kubelet）与容器生命周期管理（运
 
 下图展示了 CRI 作为抽象层的演进过程：
 
-![CRI 作为抽象层：从紧耦合到运行时无关](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/cri/cri-abstraction-layer.svg)
+![CRI 作为抽象层：从紧耦合到运行时无关](../../../../_assets/64da5b5ea3455873b2a53764.svg)
 
 抽象层允许运行时实现独立演进，同时为 kubelet 保持稳定接口。
 
@@ -46,7 +46,7 @@ CRI 定义了两个主要的 gRPC 服务，各自职责如下：
 
 下图展示了 CRI 的两大服务及其主要操作：
 
-![CRI 的两大 gRPC 服务及其操作](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/cri/cri-two-services.svg)
+![CRI 的两大 gRPC 服务及其操作](../../../../_assets/da8adefd38bcb7412612c9d1.svg)
 
 RuntimeService 与 ImageService 的分离为运行时管理镜像和容器提供了灵活性。
 
@@ -59,7 +59,7 @@ CRI 基于两项核心技术：
 
 下图展示了 gRPC 与 Protocol Buffers 在 CRI 中的作用和调用关系：
 
-![gRPC 与 Protocol Buffers 在 CRI 中的作用](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/cri/cri-grpc-protobuf.svg)
+![gRPC 与 Protocol Buffers 在 CRI 中的作用](../../../../_assets/19d5441e117b98e3cd4d2b0d.svg)
 
 ## 关键概念
 

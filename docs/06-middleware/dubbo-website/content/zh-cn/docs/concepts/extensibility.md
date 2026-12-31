@@ -57,7 +57,7 @@ Dubbo 中的扩展能力是从 JDK 标准的 SPI 扩展点发现机制加强而�
 
 Dubbo 加载扩展的整个流程如下：
 
-![//imgs/v3/concepts/extension-load.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/extension-load.png)
+![//imgs/v3/concepts/extension-load.png](../../../../../../_assets/7fd74092b24dda9ada48822f.webp)
 
 主要步骤为 4 个：
 * 读取并解析配置文件
@@ -95,7 +95,7 @@ public class TripleHttp2Protocol extends Http2WireProtocol {
 
 Dubbo 的扩展能力非常灵活，在自身功能的实现上无处不在。
 
-![//imgs/v3/concepts/extension-use.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/extension-use.png)
+![//imgs/v3/concepts/extension-use.png](../../../../../../_assets/2258eddaeaedc65a38fbeeaa.webp)
 
 Dubbo 扩展能力使得 Dubbo 项目很方便的切分成一个一个的子模块，实现热插拔特性。用户完全可以基于自身需求，替换 Dubbo 原生实现，来满足自身业务需求。
 

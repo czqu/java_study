@@ -44,7 +44,7 @@ Kafka 主要有两大应用场景：
 
 #### 队列模型：早期的消息模型
 
-![队列模型](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/%E9%98%9F%E5%88%97%E6%A8%A1%E5%9E%8B23.png)
+![队列模型](../../../../../_assets/c2ed1a4654cd11c157f8b843.png)
 
 **使用队列（Queue）作为消息通信载体，满足生产者与消费者模式，一条消息只能被一个消费者使用，未被消费的消息在队列中保留直到被消费或超时。** 比如：我们生产者发送 100 条消息的话，两个消费者来消费一般情况下两个消费者会按照消息发送的顺序各自消费一半（也就是你一个我一个的消费。）
 
@@ -58,7 +58,7 @@ Kafka 主要有两大应用场景：
 
 发布-订阅模型主要是为了解决队列模型存在的问题。
 
-![发布订阅模型](https://oss.javaguide.cn/java-guide-blog/%E5%8F%91%E5%B8%83%E8%AE%A2%E9%98%85%E6%A8%A1%E5%9E%8B.png)
+![发布订阅模型](../../../../../_assets/aab801433028b1f89c2a7232.png)
 
 发布订阅模型（Pub-Sub） 使用**主题（Topic）** 作为消息通信载体，类似于**广播模式**；发布者发布一条消息，该消息通过主题传递给所有的订阅者，**在一条消息广播之后才订阅的用户则是收不到该条消息的**。
 
@@ -74,7 +74,7 @@ Kafka 主要有两大应用场景：
 
 Kafka 将生产者发布的消息发送到 **Topic（主题）** 中，需要这些消息的消费者可以订阅这些 **Topic（主题）**，如下图所示：
 
-![Topic 订单有两个分区，各自的 Leader 分布在不同 Broker。消费组 A 由两名消费者分担，组 B 的一名消费者可独立读取这两个分区](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/kafka-topic-layout.svg)
+![Topic 订单有两个分区，各自的 Leader 分布在不同 Broker。消费组 A 由两名消费者分担，组 B 的一名消费者可独立读取这两个分区](../../../../../_assets/07c37e75d8db50898c009bbb.svg)
 
 上面这张图也为我们引出了，Kafka 比较重要的几个概念：
 
@@ -108,7 +108,7 @@ Kafka 将生产者发布的消息发送到 **Topic（主题）** 中，需要这
 
 下图就是我的本地 ZooKeeper，它成功和我本地的 Kafka 关联上（以下文件夹结构借助 idea 插件 ZooKeeper tool 实现）。
 
-![ZooKeeper 中与 Kafka 相关的节点信息](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/zookeeper-kafka.jpg)
+![ZooKeeper 中与 Kafka 相关的节点信息](../../../../../_assets/a4cd0f89e1f3988197880783.webp)
 
 ZooKeeper 主要为 Kafka 提供元数据的管理的功能。
 
@@ -125,7 +125,7 @@ ZooKeeper 主要为 Kafka 提供元数据的管理的功能。
 
 不过，要提示一下：老集群从 ZooKeeper 模式迁移到 KRaft 模式需要按官方迁移流程执行，不能简单改配置重启。新集群建议优先按官方当前推荐模式部署。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/kafka3.3.1-kraft-production-ready.png)
+![](../../../../../_assets/dcf3ebf752e29afae8b0de40.webp)
 
 ## Kafka 消费顺序、消息丢失和重复消费
 
@@ -140,7 +140,7 @@ ZooKeeper 主要为 Kafka 提供元数据的管理的功能。
 
 我们知道 Kafka 中 Partition(分区)是真正保存消息的地方，我们发送的消息都被放在了这里。而我们的 Partition(分区) 又存在于 Topic(主题) 这个概念中，并且我们可以给特定 Topic 指定多个 Partition。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/KafkaTopicPartionsLayout.png)
+![](../../../../../_assets/c2e8c396e295ac7f48248caf.webp)
 
 每次添加消息到 Partition(分区) 的时候都会采用尾加法，如上图所示。 **Kafka 只能为我们保证 Partition(分区) 中的消息有序。**
 
@@ -198,7 +198,7 @@ if (sendResult.getRecordMetadata() != null) {
 
 Kafka 为分区内的每条消息分配一个偏移量（offset）。消费者拉取到哪里、业务实际处理到哪里、消费组提交了哪个位点，三者可能不同。提交的位点表示下次恢复消费时要读取的位置。
 
-![同一消费组已拉取 8 到 11，只处理完 8 和 9。若提前提交下一条位点 12，崩溃重启后将跳过 10 和 11](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/kafka-offset-skip.svg)
+![同一消费组已拉取 8 到 11，只处理完 8 和 9。若提前提交下一条位点 12，崩溃重启后将跳过 10 和 11](../../../../../_assets/c86c0651597139b3be28779e.svg)
 
 图中消费者拉取了 8～11，只处理完 8 和 9，却已经提交位点 12。此时如果进程崩溃，重启后就会从 12 开始读，跳过尚未处理的 10 和 11。比如，开启自动提交后把消息交给其他线程异步处理，消费线程继续调用 `poll()`，就可能出现这种情况。
 
@@ -228,7 +228,7 @@ Kafka 为分区内的每条消息分配一个偏移量（offset）。消费者�
 
 假设一个分区有 3 个副本，`min.insync.replicas=2`，每次写入期间 ISR 保持不变。ISR 中有 3 个副本时，`acks=all` 要等几个副本确认？
 
-![当最小同步副本数为 2 且 ISR 稳定，acks=all 等待全部 ISR 副本，ISR 只剩 1 个时拒绝写入](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/kafka-questions-01/kafka-acks-isr.svg)
+![当最小同步副本数为 2 且 ISR 稳定，acks=all 等待全部 ISR 副本，ISR 只剩 1 个时拒绝写入](../../../../../_assets/ff87303f05cc95d7c2e7299b.svg)
 
 **设置 unclean.leader.election.enable = false**
 
@@ -264,7 +264,7 @@ Consumer Group 中消费者数量变化、订阅 Topic 变化、消费者长时�
 
 假设消费组在这个分区已提交的位点是 10。消费者 A 把偏移量为 10 的消息写入数据库，还没来得及提交下一位点 11，分区就交给了同组的 B。B 会从哪里开始读？
 
-![消费组已提交的位点仍为 10，B 接手后会重读 A 已处理过的消息 10](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/kafka-questions-01/kafka-rebalance-replay.svg)
+![消费组已提交的位点仍为 10，B 接手后会重读 A 已处理过的消息 10](../../../../../_assets/8b0f92ff1654a55af8b6d61e.svg)
 
 常见优化思路：
 

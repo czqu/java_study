@@ -11,7 +11,7 @@ tags:
   - "Leap Seconds"
 ---
 
-![Leap Seconds](https://assets.bytebytego.com/diagrams/0363-do-you-know-why-meta-google-and-amazon-all-stop-using-leap-seconds.jpeg)
+![Leap Seconds](../../../../_assets/395da11cb585468a52ee19db.webp)
 
 Every few years, there is a special phenomenon that the second after “23:59:59” is not “00:00:00” but “23:59:60”. It is called leap second, which could easily cause time-processing bugs if not handled carefully.
 

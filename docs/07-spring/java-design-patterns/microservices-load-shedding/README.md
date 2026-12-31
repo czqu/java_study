@@ -49,7 +49,7 @@ flowchart TD
     G --> H[REJECTED response<br/>fail fast, retry later]
 ```
 
-![Load Shedding class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-load-shedding/etc/microservices-load-shedding.urm.png)
+![Load Shedding class diagram](../../../_assets/f4c13c0cd6aec0f2e436ac7e.webp)
 
 ## Programmatic Example of Load Shedding Pattern in Java
 

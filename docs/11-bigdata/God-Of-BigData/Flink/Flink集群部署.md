@@ -40,7 +40,7 @@ Slave: 192.168.246.136
 三台机器首先要做ssh免登，具体方法很简单，可以百度。
 
 下载一个包到本地：
-![5cd146f0daa759be76f96435a36f5ecb](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Flink/Flink%E9%9B%86%E7%BE%A4%E9%83%A8%E7%BD%B2.resources/551E446E-EC51-4389-B180-04C4B0BD425F.png)
+![5cd146f0daa759be76f96435a36f5ecb](../../../_assets/e3eaafe45296f27297fefb1a.webp)
 这里我选择了1.7.2版本+Hadoop2.8+Scala2.11版本
 然后，分发
 ```
@@ -92,7 +92,7 @@ parallelism.default: 1
 ## Flink on yarn集群部署
 
 ### Yarn的简介：
-![b1afbe55f1f2480530635cb86b6798e8](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Flink/Flink%E9%9B%86%E7%BE%A4%E9%83%A8%E7%BD%B2.resources/4655360C-0DCA-41C9-B5B5-AF1293920C66.png)
+![b1afbe55f1f2480530635cb86b6798e8](../../../_assets/249fb66e7096b2a356ac9ac6.webp)
 
 * ResourceManager
 ResourceManager 负责整个集群的资源管理和分配，是一个全局的资源管理系统。 NodeManager 以心跳的方式向 ResourceManager 汇报资源使用情况（目前主要是 CPU 和内存的使用情况）。RM 只接受 NM 的资源回报信息，对于具体的资源处理则交给 NM 自己处理。
@@ -129,7 +129,7 @@ export HADOOP_CONF_DIR=这里是你自己的hadoop路径
 bin/yarn-session.sh -h 查看使用方法:
 
 
-![4f6f481ebaa405fec89a32f848555352](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Flink/Flink%E9%9B%86%E7%BE%A4%E9%83%A8%E7%BD%B2.resources/A4B3DD87-69AF-4CB0-ADA2-F925F9639564.png)
+![4f6f481ebaa405fec89a32f848555352](../../../_assets/b5191044b7c1774e27036e5c.webp)
 
 在启动的是可以指定TaskManager的个数以及内存(默认是1G)，也可以指定JobManager的内存，但是JobManager的个数只能是一个
 

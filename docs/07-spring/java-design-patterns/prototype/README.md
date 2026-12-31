@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Prototype sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/prototype/etc/prototype-sequence-diagram.png)
+![Prototype sequence diagram](../../../_assets/f0ce3239a72e03f74d493ed1.webp)
 
 ## Programmatic Example of Prototype Pattern in Java
 

@@ -15,7 +15,7 @@ While it may be inexpensive or even free to get started, the complexity often le
 
 The purpose of this post is not to discourage using the cloud. I’m a big fan of the cloud. I simply want to raise awareness about this issue, as it's one of the critical topics that isn't often discussed.
 
-![](https://assets.bytebytego.com/diagrams/0148-cloud-hidden-costs.png)
+![](../../../../_assets/b8817d4b7b7f25c1b9f6a670.webp)
 
 While AWS is used as an example, similar cost structures apply to other cloud providers.
 

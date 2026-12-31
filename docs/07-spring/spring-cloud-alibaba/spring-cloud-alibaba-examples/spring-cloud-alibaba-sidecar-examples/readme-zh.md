@@ -105,11 +105,11 @@ management:
 IDE 直接启动：找到主类 `com.alibaba.cloud.sidecar.DemoApplication`，执行 main 方法启动应用。
 
 注意：本文是以 `spring-cloud-alibaba-sidecar-nacos-example`项目为例，所以启动的是它下面的`DemoApplication`启动类。
-![idea.png](https://cdn.nlark.com/yuque/0/2022/png/1752280/1662550869316-98d574af-d1ba-4c00-a0af-5e33e13075fd.png)
+![idea.png](../../../../_assets/b0fd01912e6c82f521d9fb01.webp)
 
 ### Step4: 查看服务注册情况
 
-![nacos.png](https://cdn.nlark.com/yuque/0/2022/png/1752280/1662548324337-566cc824-4d08-4041-ac83-1968c7347a9e.png)
+![nacos.png](../../../../_assets/8f8a40cdb92d6d752f106f76.webp)
 
 
 
@@ -122,7 +122,7 @@ IDE 直接启动：找到主类 `com.alibaba.cloud.sidecar.DemoApplication`，�
 http://127.0.0.1:8070/node-service/health.json
 能调通则说明整合成功。
 
-![](https://cdn.nlark.com/yuque/0/2022/png/1752280/1662549893322-1b7a761a-ecd7-44ae-88b6-872eca43a866.png)
+![](../../../../_assets/11adf5f56062357229a5ce52.png)
 
 ## More
 

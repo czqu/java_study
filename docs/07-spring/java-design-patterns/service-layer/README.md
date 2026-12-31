@@ -38,7 +38,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Service Layer Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/service-layer/etc/service-layer-architecture-diagram.png)
+![Service Layer Architecture Diagram](../../../_assets/cfe440615fe1d2ffde049c28.webp)
 
 ## Programmatic Example of Service Layer Pattern in Java
 

@@ -52,7 +52,7 @@ configCenter.setAddress("zookeeper://127.0.0.1:2181");
 
 默认节点结构：
 
-![zk-configcenter-governance](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zk-configcenter-governance.jpg)
+![zk-configcenter-governance](../../../../../../_assets/4e83a9a28e3e9ed3bdd5c3fb.webp)
 
 - namespace，用于不同配置的环境隔离。
 - config，Dubbo 约定的固定节点，不可更改，所有配置和服务治理规则都存储在此节点下。
@@ -63,7 +63,7 @@ configCenter.setAddress("zookeeper://127.0.0.1:2181");
 
 所有的服务治理规则都是全局性的，默认从公共命名空间 `dubbo` 读取和订阅：
 
-![apollo-configcenter-governance.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-governance.jpg)
+![apollo-configcenter-governance.jpg](../../../../../../_assets/e3126660a2c5e4c90d6f3342.webp)
 
 不同的规则以不同的 key 后缀区分：
 
@@ -76,7 +76,7 @@ configCenter.setAddress("zookeeper://127.0.0.1:2181");
 
 所有的服务治理规则都是全局的，默认从 namespace: `public` 下进行读取， 通过 dataId: `interface name` 以及 group: `dubbo` 去读取和订阅：
 
-![nacos-configcenter-governance.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-configcenter-governance.png)
+![nacos-configcenter-governance.jpg](../../../../../../_assets/599ad25ebbed61b3d749606e.webp)
 
 不同的规则以 dataId 的后缀区分：
 

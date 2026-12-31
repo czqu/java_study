@@ -8,7 +8,7 @@
 
 发车！
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/Reactor/reactor提纲.jpeg)
+![](../../../../_assets/fdd4a2439594146e23d30dd1.webp)
 
 ---
 
@@ -40,7 +40,7 @@
 
 I/O 多路复用技术会用一个系统调用函数来监听我们所有关心的连接，也就说可以在一个监控线程里面监控很多的连接。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/多路复用/多路复用.png)
+![](../../../../_assets/ca2c5eaac5005d495d83502c.webp)
 
 我们熟悉的 select/poll/epoll 就是内核提供给用户态的多路复用系统调用，线程可以通过一个系统调用函数从内核中获取多个事件。
 
@@ -115,7 +115,7 @@ Reactor 模式是灵活多变的，可以应对不同的业务场景，灵活在
 
 我们来看看「**单 Reactor 单进程**」的方案示意图：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/Reactor/单Reactor单进程.png)
+![](../../../../_assets/bfe9a25efe020f1942881178.webp)
 
 
 可以看到进程里有 **Reactor、Acceptor、Handler** 这三个对象：
@@ -150,7 +150,7 @@ Redis 是由 C 语言实现的，它采用的正是「单 Reactor 单进程」�
 
 闻其名不如看其图，先来看看「单 Reactor 多线程」方案的示意图如下：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/Reactor/单Reactor多线程.png)
+![](../../../../_assets/a66835d4e9e94a8fbefd3767.webp)
 
 详细说一下这个方案：
 
@@ -183,7 +183,7 @@ Redis 是由 C 语言实现的，它采用的正是「单 Reactor 单进程」�
 
 老规矩，闻其名不如看其图。多 Reactor 多进程 / 线程方案的示意图如下（以线程为例）：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/Reactor/主从Reactor多线程.png)
+![](../../../../_assets/779d758f9cd2ce2f16939e72.webp)
 
 方案详细说明如下：
 
@@ -217,12 +217,12 @@ Redis 是由 C 语言实现的，它采用的正是「单 Reactor 单进程」�
 
 注意，**阻塞等待的是「内核数据准备好」和「数据从内核态拷贝到用户态」这两个过程**。过程如下图：
 
-![阻塞 I/O](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F/%E9%98%BB%E5%A1%9E%20I_O.png)
+![阻塞 I/O](../../../../_assets/2df709a4b68cf5fe3c6a87b6.webp)
 
 
 知道了阻塞 I/O，来看看**非阻塞 I/O**，非阻塞的 read 请求在数据未准备好的情况下立即返回，可以继续往下执行，此时应用程序不断轮询内核，直到数据准备好，内核将数据拷贝到应用程序缓冲区，`read` 调用才可以获取到结果。过程如下图：
 
-![非阻塞 I/O](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F/%E9%9D%9E%E9%98%BB%E5%A1%9E%20I_O%20.png)
+![非阻塞 I/O](../../../../_assets/d5e6a0210dea5ec354ae94ec.webp)
 
 
 注意，**这里最后一次 read 调用，获取数据的过程，是一个同步的过程，是需要等待的过程。这里的同步指的是内核态的数据拷贝到用户程序的缓存区这个过程。**
@@ -236,7 +236,7 @@ Redis 是由 C 语言实现的，它采用的正是「单 Reactor 单进程」�
 
 当我们发起 `aio_read` （异步 I/O）之后，就立即返回，内核自动将数据从内核空间拷贝到用户空间，这个拷贝过程同样是异步的，内核自动完成的，和前面的同步操作不一样，**应用程序并不需要主动发起拷贝动作**。过程如下图：
 
-![异步 I/O](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F/%E5%BC%82%E6%AD%A5%20I_O.png)
+![异步 I/O](../../../../_assets/b1f8934f352907e5acfd1e98.webp)
 
 举个你去饭堂吃饭的例子，你好比应用程序，饭堂好比操作系统。
 
@@ -266,7 +266,7 @@ Proactor 正是采用了异步 I/O 技术，所以被称为异步网络模型。
 
 接下来，一起看看 Proactor 模式的示意图：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/Reactor/Proactor.png)
+![](../../../../_assets/8a256dfeb2294a0552276fbf.webp)
 
 介绍一下 Proactor 模式的工作流程：
 
@@ -308,4 +308,4 @@ Reactor 可以理解为「来了事件操作系统通知应用进程，让应用
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/1186afdb4071cf51ca0a3417.webp)

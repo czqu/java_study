@@ -45,7 +45,7 @@ $ sh bin/mqadmin clusterList -n 127.0.0.1:9876
 
 If everything goes well, the following content will appear:
 
-![ClusterList](https://img.alicdn.com/5476e8b07b923/TB11Z.ZyCzqK1RjSZFLXXcn2XXa)
+![ClusterList](../../../../../_assets/f09d0ddd37c6a42a1bede1b9.webp)
 
 （BID is 0 indicate Master, the others are Follower）
 

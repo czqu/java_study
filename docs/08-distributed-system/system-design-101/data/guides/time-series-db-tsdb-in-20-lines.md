@@ -11,7 +11,7 @@ tags:
   - "TimeSeries"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0364-time-series-db-tsdb-in-20-lines.jpeg)
+![](../../../../_assets/3bc19b08a7efa4220d3c7ae9.webp)
 
 What is **Time-Series DB** (TSDB)? How is it different from Relational DB?
 

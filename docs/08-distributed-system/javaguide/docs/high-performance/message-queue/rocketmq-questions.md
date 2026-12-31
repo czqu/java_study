@@ -37,13 +37,13 @@ RocketMQ 面试一般不会停在“消息队列是什么”。更常见的追�
 
 以购票系统为例，需求是用户在购买完成之后能接收到购买完成的短信通知。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef37fee7e09230.jpg)
+![](../../../../../_assets/0a29f0b6b51ee01b04b1b8d2.jpg)
 
 我们省略中间的网络通信时间消耗，假如购票系统处理需要 150ms ，短信系统处理需要 200ms ，那么整个处理流程的时间消耗就是 150ms + 200ms = 350ms。
 
 当然，乍看没什么问题。但仔细分析会发现问题：用户购票在购票系统处理完成时就已经完成了购买动作，而现在通过同步调用非要让整个请求时间变长。短信系统只是一个辅助功能，用于增强用户体验感，并非核心业务。整个调用流程显得 **头重脚轻**——购票是一个不太耗时的流程，但因为同步调用，必须等待发送短信这个较耗时的操作完成才能返回结果。如果再加一个发送邮件的需求呢？
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef380429cf373e.jpg)
+![](../../../../../_assets/7b4f44db9fc24366f039ee13.jpg)
 
 这样整个系统的调用链又变长了，整个时间就变成了 550ms。
 
@@ -61,7 +61,7 @@ RocketMQ 面试一般不会停在“消息队列是什么”。更常见的追�
 
 所以，为了解决这一个问题，聪明的程序员在中间也加了个类似于服务员的中间件——消息队列。这个时候我们就可以把模型给改造了。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef38124f55eaea.jpg)
+![](../../../../../_assets/f948fb426ea2ae2693d6ffc8.webp)
 
 这样，我们在将消息存入消息队列之后我们就可以直接返回了(我们告诉服务员我们要吃什么然后玩手机)，所以整个耗时只是 150ms + 10ms = 160ms。
 
@@ -71,21 +71,21 @@ RocketMQ 面试一般不会停在“消息队列是什么”。更常见的追�
 
 回到最初同步调用的过程，我们写个伪代码简单概括一下。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef381a505d3e1f.jpg)
+![](../../../../../_assets/b5f17d0eeb0b5b3683f9c219.png)
 
 那么第二步，我们又添加了一个发送邮件，我们就得重新去修改代码，如果我们又加一个需求：用户购买完还需要给他加积分，这个时候我们是不是又得改代码？
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef381c4e1b1ac7.jpg)
+![](../../../../../_assets/9276b7948b2c1f3c5050c67e.webp)
 
 如果还觉得可以接受，那么当需要移除发送邮件服务时，是不是又得改代码、又得重启应用？
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef381f273a66bd.jpg)
+![](../../../../../_assets/882a617cc0e03f23c3920c82.jpg)
 
 这样频繁改动代码显然很麻烦，此时可以 **使用消息队列进行解耦** 。需要注意的是，后面的发送短信、发送邮件、添加积分等操作都依赖于 `result`，即购票的处理结果（如订单号、用户账号等），也就是说后续服务都需要相同的消息来进行处理。因此可以通过 **“广播消息”** 模式来实现。
 
 这里所说的“广播”并不是真正的广播，而是下游系统作为消费者去 **订阅** 特定的主题。比如主题可以命名为 `订票`，购买系统作为生产者将消息发送到消息队列，消费者订阅该主题后，从消息队列中拉取消息并消费。在生产者端只需要关注 **生产消息到指定主题** ，**消费者只需要关注从指定主题中拉取消息** 。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef382674b66892.jpg)
+![](../../../../../_assets/f948fb426ea2ae2693d6ffc8.webp)
 
 > 如果没有消息队列，每当一个新的业务接入，我们都要在主系统调用新接口、或者当我们取消某些业务，我们也得在主系统删除某些接口调用。有了消息队列，我们只需要关心消息是否送达了队列，至于谁希望订阅，接下来收到消息如何处理，是下游的事情，无疑极大地减少了开发和联调的工作量。
 
@@ -93,7 +93,7 @@ RocketMQ 面试一般不会停在“消息队列是什么”。更常见的追�
 
 回到同步调用系统的场景，思考一下：如果此时有大量用户请求购票，整个系统会变成什么样？
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef382a9756bb1c.jpg)
+![](../../../../../_assets/94d0c619576dd5b48a88f9f6.webp)
 
 假设有一万个请求进入购票系统，运行主业务的服务器配置通常较好，购票系统可以承受这一万个用户请求。但这意味着同时也会产生一万个调用短信服务的请求。短信系统并非主要业务，配备的硬件资源不会太高。此时短信系统能否承受这一万的峰值？很可能系统会 **直接崩溃** 。
 
@@ -105,7 +105,7 @@ RocketMQ 面试一般不会停在“消息队列是什么”。更常见的追�
 
 总结起来就是三个关键词：**异步、解耦、削峰**。这不仅是消息队列的核心价值，更是分布式架构设计的重要思想。
 
-![订单服务发消息后先响应，短信和积分服务各自处理，队列缓冲突发流量](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/mq-benefits.svg)
+![订单服务发消息后先响应，短信和积分服务各自处理，队列缓冲突发流量](../../../../../_assets/8c29a0fa51fc1bfd90c00605.svg)
 
 ### 消息队列会带来副作用吗？
 
@@ -137,13 +137,13 @@ RocketMQ 面试一般不会停在“消息队列是什么”。更常见的追�
 
 可用性降低、复杂度上升，同时还带来重复消费、顺序消费、分布式事务、消息堆积等一系列问题。这些问题如何解决？
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef382d709abc9d.png)
+![](../../../../../_assets/3617992bc8dd4f2647a0b4fa.jpg)
 
 下面我们逐一讨论这些问题的解决方案。
 
 ## RocketMQ 是什么？
 
-![RocketMQ 官网介绍](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef383014430799.jpg)
+![RocketMQ 官网介绍](../../../../../_assets/1fe3f2fba76ef54eb5ecb9ae.webp)
 
 在讨论上述问题的解决方案之前，我们先来了解一下 RocketMQ 的内部构造。建议带着问题去阅读和了解。
 
@@ -167,11 +167,11 @@ RocketMQ 具备高吞吐、低延迟、高可用的特点，经过了双十一�
 
 就像我们理解队列一样，消息中间件的队列模型就真的只是一个队列。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef3834ae653469.jpg)
+![](../../../../../_assets/dfab37a485d778c057b856e3.jpg)
 
 队列模型的特点：**一个消息只能被一个消费者消费**。
 
-![队列中的 M1 交给消费者 1，M2 交给消费者 2，两人分担消息](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/queue-competing-consumers.svg)
+![队列中的 M1 交给消费者 1，M2 交给消费者 2，两人分担消息](../../../../../_assets/41014771dc3370f46a45e21a.svg)
 
 在一开始我跟你提到了一个 **“广播”** 的概念，也就是说如果我们此时我们需要将一个消息发送给多个消费者(比如此时我需要将信息发送给短信系统和邮件系统)，这个时候单个队列即不能满足需求了。
 
@@ -187,11 +187,11 @@ RocketMQ 具备高吞吐、低延迟、高可用的特点，经过了双十一�
 
 其中，发布者将消息发送到指定主题中，订阅者需要 **提前订阅主题** 才能接受特定主题的消息。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef3837887d9a54sds.jpg)
+![](../../../../../_assets/9aae8e530f13085b0f2be8b2.webp)
 
 主题模型的特点：**一个 Topic 可以被多个消费者组订阅，每个消费者组都有独立的消费进度**。在集群消费模式下，同一消费者组内通常只由一个消费者实例处理某条消息；在广播消费模式下，同一消费者组内的每个消费者都会收到消息。
 
-![三个组订阅同一主题，组 1 已处理两条，组 2 只处理一条，组 3 还未开始](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/topic-independent-groups.svg)
+![三个组订阅同一主题，组 1 已处理两条，组 2 只处理一条，组 3 还未开始](../../../../../_assets/362522153600015446a0e82d.svg)
 
 ### RocketMQ 中的消息模型
 
@@ -201,7 +201,7 @@ RocketMQ 中的消息模型就是按照 **主题模型** 所实现的。那么 *
 
 所以，RocketMQ 中的 **主题模型** 到底是如何实现的呢？先看一张图：
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef383d3e8c9788.jpg)
+![](../../../../../_assets/43e674537dc4911b0deb8e0f.webp)
 
 我们可以看到在整个图中有 `Producer Group`、Topic、`Consumer Group` 三个角色。这个图更接近早期和兼容模型，理解 5.x 时要记住：新版领域模型里生产者本身是轻量、匿名的，生产者组不再是重点概念。
 
@@ -217,14 +217,14 @@ RocketMQ 中的消息模型就是按照 **主题模型** 所实现的。那么 *
 
 下面对比的是**同一消费者组内的集群消费（共享消费）**。负载均衡粒度取决于客户端类型和消费协议，不能只看 Broker 的版本：传统 3.x/4.x Remoting SDK 的消费者采用队列粒度；5.x 新版 SDK 的 PushConsumer、SimpleConsumer 采用消息粒度；PullConsumer 仍采用队列粒度。
 
-![按队列分配时第 4 个消费者空闲，按消息分配时同一队列的普通消息可以交给不同消费者](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/balance-granularity.svg)
+![按队列分配时第 4 个消费者空闲，按消息分配时同一队列的普通消息可以交给不同消费者](../../../../../_assets/940cfe51e2ceef2a3d6c5917.svg)
 
 - **队列粒度负载均衡**：在分配稳定时，同一消费者组内，一个队列只分配给一个消费者实例；一个消费者可以分到多个队列。如果某个消费者挂掉，会通过重平衡把它的队列分配给组内其他消费者。如果消费者数多于队列数，就会有消费者分不到队列。这种模式容易出现负载不均：某个消费者处理速度较慢，或者分到的队列消息较多，就可能出现该消费者积压、其他消费者空闲的情况。不同消费者组可以分别消费同一个队列，不受组内独占分配的限制。
 - **消息粒度负载均衡**：5.x 新版 SDK 的 PushConsumer、SimpleConsumer 可以让同一消费者组内的多个消费者分担同一个队列中的不同消息。图中只是一次分配示例，消息不会固定绑定到某个消费者。消息被取走后，在不可见时间内不会再投递给**同组**其他消费者；消费失败或超时仍可能触发重试，因此不代表绝不会重复消费。这种方式可以缓解队列分配不均和消费者处理能力差异造成的积压，但不能消除业务处理慢等所有瓶颈。顺序消息还受消息组顺序约束，不能把同一消息组内的消息任意并行处理。
 
 下面这张图仅适用于**队列粒度负载均衡**。消费者个数小于队列个数并不是问题，一个消费者可以消费多个队列；如果希望扩容后的消费者都能分到队列，就需要有足够的队列。消息粒度负载均衡下，消费者实例数则不受队列数的直接限制。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef3850c808d707.jpg)
+![](../../../../../_assets/a34e907a63cddfe15cb0bb35.webp)
 
 **为什么不同消费者组要分别记录每个队列的消费进度？**
 
@@ -249,7 +249,7 @@ Q0 和 Q1 的 offset 分别在各自队列内递增。Group A 推进 Q0 的位�
 
 答案是 **提高并发能力**。每个主题中只存在一个队列也是可行的，不同消费者组仍可以分别订阅它，并维护各自的消费进度。下图展示的是队列粒度负载均衡下的单队列场景。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef38600cdb6d4b.jpg)
+![](../../../../../_assets/84fc079c7a6522a89abae48b.webp)
 
 只有一个队列时，生产者的消息都写入这个队列，无法利用多个队列分散到不同 Broker。在队列粒度负载均衡下，同组也只有一个消费者实例能分到该队列，其他实例无法分担；这是队列分配策略的限制，不是维护消费位点必然导致的。消息粒度负载均衡允许组内多个消费者分担单队列中的不同消息，多队列仍有利于存储和读写负载的分散。
 
@@ -261,7 +261,7 @@ Q0 和 Q1 的 offset 分别在各自队列内递增。Group A 推进 Q0 的位�
 
 RocketMQ 的核心组件包括 **NameServer、Broker、Producer、Consumer**，在 5.0 版本中还引入了 **Proxy** 组件。
 
-![Broker 注册路由，传统客户端通过 Remoting 直连 Broker，gRPC 客户端经 Proxy 访问 Broker](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/broker-access-paths.svg)
+![Broker 注册路由，传统客户端通过 Remoting 直连 Broker，gRPC 客户端经 Proxy 访问 Broker](../../../../../_assets/f29a2c2e74e2970b3aa8efef.svg)
 
 ### 核心组件要点
 
@@ -284,7 +284,7 @@ NameServer 负责元数据的存储，扮演着集群“中枢神经系统”的
 
 **心跳机制：**
 
-![Broker 每 30 秒上报心跳，NameServer 每 10 秒检查，距上次心跳超过 120 秒才剔除路由](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/broker-heartbeat.svg)
+![Broker 每 30 秒上报心跳，NameServer 每 10 秒检查，距上次心跳超过 120 秒才剔除路由](../../../../../_assets/e5c98df713e4b9fe1e6801be.svg)
 
 **元数据包含：**
 
@@ -308,13 +308,13 @@ Broker 负责消息的存储、投递和查询以及服务高可用保证。
 
 Topic 消息量都比较均匀的情况下，如果某个 Broker 上的队列越多，则该 Broker 压力越大。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef38687488a5a4.jpg)
+![](../../../../../_assets/e5b7584e128251d43b1b6af8.webp)
 
 ### Producer（生产者）
 
 **发送流程：**
 
-![生产者获取路由后选定队列，连接对应的 Broker 并发送消息](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/producer-routing.svg)
+![生产者获取路由后选定队列，连接对应的 Broker 并发送消息](../../../../../_assets/f341bdcb1498a9ea6934a870.svg)
 
 **三种发送方式：**
 
@@ -326,7 +326,7 @@ Topic 消息量都比较均匀的情况下，如果某个 Broker 上的队列越
 
 **消费流程：**
 
-![消费者先查路由，再从 Broker 获取消息，处理成功后提交消费位点](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/consumer-offset.svg)
+![消费者先查路由，再从 Broker 获取消息，处理成功后提交消费位点](../../../../../_assets/48cefb1a8e5e24fe2b403952.svg)
 
 **三种消费模式：**
 
@@ -379,7 +379,7 @@ Proxy 的价值不只是“多一层代理”。在云原生场景下，它可�
 
 先看一个简单的架构模型：
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef386c6d1e8bdb.jpg)
+![](../../../../../_assets/1868f7940744a53cdef9b172.webp)
 
 你可能会发现一个问题：NameServer 是做什么的？直接让 Producer、Consumer 和 Broker 进行生产和消费消息不行吗？
 
@@ -391,7 +391,7 @@ NameServer 是 **无状态的、各节点之间互不通信** 的。这与 ZooKe
 
 下面是官网的架构图：
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef386fa3be1e53.jpg)
+![](../../../../../_assets/7b58030b5500b9242c12a599.webp)
 
 和前面的简化架构图相比，主要是一些细节上的差别：
 
@@ -411,7 +411,7 @@ NameServer 是 **无状态的、各节点之间互不通信** 的。这与 ZooKe
 
 **普通消息生命周期**
 
-![普通消息写入后即可消费，提交消费结果后由服务端按策略清理](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/message-lifecycle.svg)
+![普通消息写入后即可消费，提交消费结果后由服务端按策略清理](../../../../../_assets/f9a323785513eb8170437774.svg)
 
 - 初始化：消息被生产者构建并完成初始化，待发送到服务端的状态。
 - 待消费：消息被发送到服务端，对消费者可见，等待消费者消费的状态。
@@ -458,7 +458,7 @@ RocketMQ 定时消息设置的定时时间是一个预期触发的系统时间�
 
 **定时消息生命周期**
 
-![定时消息到期才进入待消费状态，提交消费结果后由服务端按策略清理](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/scheduled-message-lifecycle.svg)
+![定时消息到期才进入待消费状态，提交消费结果后由服务端按策略清理](../../../../../_assets/dec19a209fd080267f429896.svg)
 
 - **初始化**：消息被生产者构建并完成初始化，待发送到服务端的状态。
 - **定时中**：消息被发送到服务端，和普通消息不同的是，服务端不会直接构建消息索引，而是会将定时消息**单独存储在定时存储系统中**，等待定时时刻到达。
@@ -511,7 +511,7 @@ RocketMQ 顺序消息的顺序关系通过消息组（MessageGroup）判定和�
 
 基于消息组的顺序判定逻辑，支持按照业务逻辑做细粒度拆分，可以在满足业务局部顺序的前提下提高系统的并行度和吞吐能力。
 
-![队列 1 混存三个订单的消息，同一消息组内 M1 先于 M2，不同组之间可交错](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/message-group-order.svg)
+![队列 1 混存三个订单的消息，同一消息组内 M1 先于 M2，不同组之间可交错](../../../../../_assets/8fcb4fccfb716280a3439e83.svg)
 
 **说明**：
 
@@ -578,7 +578,7 @@ RocketMQ 事务消息的方案，具备高性能、可扩展、业务开发简�
 
 **事务消息处理流程**
 
-![半事务消息先持久化，本地事务提交才可投递，回滚不投递，结果未知或确认丢失时由 Broker 回查](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/transaction-message-check.svg)
+![半事务消息先持久化，本地事务提交才可投递，回滚不投递，结果未知或确认丢失时由 Broker 回查](../../../../../_assets/ebc84ec9f7d64cc921e0ea0d.svg)
 
 1. 生产者将消息发送至 RocketMQ 服务端
 2. 服务端将消息持久化成功之后，向生产者返回 Ack 确认消息已经发送成功，此时消息被标记为“暂不能投递”，这种状态下的消息即为**半事务消息**
@@ -707,7 +707,7 @@ PushConsumer 消费时，不允许使用以下方式处理消息：
 
 假设 A、B 属于同一个消费组。A 调用 `receive(10, Duration.ofSeconds(30))` 获取普通消息，一次最多取 10 条，每条消息的不可见时间为 30 秒。以其中一条为例，假设 A 没有延长不可见时间，消息也还没达到重试上限。
 
-![A 在第 15 秒确认成功就不会触发超时重试。若第 30 秒到期仍未确认，同组的 B 可能取到消息，此时 A 仍可能在处理](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/simple-consumer-ack-timeout.svg)
+![A 在第 15 秒确认成功就不会触发超时重试。若第 30 秒到期仍未确认，同组的 B 可能取到消息，此时 A 仍可能在处理](../../../../../_assets/d8108cf037f66651d71f03e9.svg)
 
 如果 A 在第 15 秒成功提交 ACK，这条消息就不会因为本次超时而重试。如果 30 秒到期仍未确认，B 就有机会取到同一条消息。此时 A 的业务代码可能还在执行，所以消费逻辑需要保证幂等。处理时间较长时，可以在到期前调用 `changeInvisibleDuration()` 延长不可见时间。
 
@@ -891,7 +891,7 @@ RocketMQ 5.x 新版领域模型里，**生产者是轻量、匿名的运行实�
 
 **消费者组的核心作用：**
 
-![同一消费组内，集群模式分担两个队列，广播模式每个实例都消费全部消息](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/cluster-and-broadcast.svg)
+![同一消费组内，集群模式分担两个队列，广播模式每个实例都消费全部消息](../../../../../_assets/d9b67799e68667e2a3f47f7d.svg)
 
 消费者分组中的订阅关系、投递顺序性、消费重试策略是一致的。
 
@@ -937,7 +937,7 @@ RocketMQ 服务端 3.x/4.x 历史版本：上述消费逻辑由消费者客户�
 
 那么，我们现在使用了 **普通顺序模式** ，我们从上面学习知道了在 Producer 生产消息的时候会进行轮询(取决你的负载均衡策略)来向同一主题的不同消息队列发送消息。那么如果此时我有几个消息分别是同一个订单的创建、支付、发货，在轮询的策略下这 **三个消息会被发送到不同队列** ，因为在不同的队列此时就无法使用 RocketMQ 带来的队列有序特性来保证消息有序性了。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef3874585e096e.jpg)
+![](../../../../../_assets/de17c4f142fa685de7b7452e.webp)
 
 那么，怎么解决呢？
 
@@ -1026,7 +1026,7 @@ RocketMQ 消费端幂等可以优先按业务唯一键设计，而不是只依�
 
 在 RocketMQ 中使用的是 **事务消息加上事务反查机制** 来解决分布式事务问题的。我画了张图，大家可以对照着图进行理解。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef38798d7a987f.png)
+![](../../../../../_assets/ea495cf57dd9e32b3c311e7d.webp)
 
 **事务消息处理流程详解**
 
@@ -1272,7 +1272,7 @@ public class ConsumerAddViewHistory implements RocketMQListener<Message> {
 >
 > RocketMQ 5.x 的 PushConsumer 和 SimpleConsumer 默认使用**消息粒度负载均衡策略**，同一消费者分组内的多个消费者可以按照消息粒度共同消费同一个队列中的消息，因此即使消费者数量多于队列数量，仍能提升消费并行度。PullConsumer 仍是队列粒度，扩容时还是要关注队列数。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef387d939ab66d.jpg)
+![](../../../../../_assets/43e674537dc4911b0deb8e0f.webp)
 
 生产排查消息堆积时，可以按这个顺序来：
 
@@ -1292,7 +1292,7 @@ public class ConsumerAddViewHistory implements RocketMQListener<Message> {
 
 ### 传统 IO 方式
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/31699457085_.pic.jpg)
+![](../../../../../_assets/e3ea360bf28dcb89d4f1c3b6.webp)
 
 传统的 IO 读写其实就是 read + write 的操作，整个过程会分为如下几步
 
@@ -1315,7 +1315,7 @@ mmap（memory map）是一种内存映射文件的方法，即将一个文件或
 
 简单地说就是内核缓冲区和应用缓冲区共享，从而减少了从读缓冲区到用户缓冲区的一次 CPU 拷贝。基于此上述架构图可变为：
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/41699457086_.pic.jpg)
+![](../../../../../_assets/129520a0af45076fa29abe2f.webp)
 
 基于 mmap IO 读写其实就变成 mmap + write 的操作，也就是用 mmap 替代传统 IO 中的 read 操作。
 
@@ -1332,7 +1332,7 @@ MappedByteBuffer mappedByteBuffer = fileChannel.map(FileChannel.MapMode.READ_WRI
 
 sendfile()跟 mmap()一样，也会减少一次 CPU 拷贝，但是它同时也会减少两次上下文切换。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/51699457087_.pic.jpg)
+![](../../../../../_assets/82f1c779cc54962f4d444150.webp)
 
 如图，用户在发起 sendfile()调用时会发生切换 1，之后数据通过 DMA 拷贝到内核缓冲区，再由内核把数据发送到 Socket 相关缓冲区，最后写入网卡，sendfile()返回，发生切换 2。不同操作系统和网卡能力下具体拷贝次数会有差异，但核心收益是减少用户态和内核态之间的数据拷贝与上下文切换。Java 也提供了相应 api：
 
@@ -1358,7 +1358,7 @@ RocketMQ 快不只是因为 mmap。更关键的是 CommitLog 顺序追加写、P
 
 ### 同步刷盘和异步刷盘
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef387fba311cda-20230814005009889.jpg)
+![](../../../../../_assets/c186ac16e4963fe4b1bc212f.webp)
 
 如上图所示，在同步刷盘中需要等待一个刷盘成功的 ACK ，同步刷盘对 `MQ` 消息可靠性来说是一种不错的保障，但是 **性能上会有较大影响** ，一般地适用于金融等特定业务场景。
 
@@ -1383,7 +1383,7 @@ RocketMQ 快不只是因为 mmap。更关键的是 CommitLog 顺序追加写、P
 
 在单主从架构中，如果一个主节点挂掉了，那么整个系统就不能再生产消息了。那么这个可用性的问题能否解决呢？**可以通过多主从架构来解决**，在最初的架构图中，每个 Topic 是分布在不同 Broker 中的。
 
-![](https://oss.javaguide.cn/github/javaguide/high-performance/message-queue/16ef38687488a5asadasfg4.jpg)
+![](../../../../../_assets/e5b7584e128251d43b1b6af8.webp)
 
 但是这种复制方式同样也会带来一个问题，那就是无法保证 **严格顺序** 。在上文中我们提到了如何保证的消息顺序性是通过将一个语义的消息发送在同一个队列中，使用 Topic 下的队列来保证顺序性的。如果此时我们主节点 A 负责的是订单 A 的一系列语义消息，然后它挂了，这样其他节点是无法代替主节点 A 的，如果我们任意节点都可以存入任何消息，那就没有顺序性可言了。
 
@@ -1405,7 +1405,7 @@ RocketMQ 快不只是因为 mmap。更关键的是 CommitLog 顺序追加写、P
 
 总结来说，整个消息存储的结构，最主要的就是 `CommitLog` 和 ConsumeQueue。MessageQueue 是 Topic 下的逻辑队列，ConsumeQueue 是这个逻辑队列对应的物理索引文件，不要把两者完全等同。
 
-![订单与支付队列各自维护 ConsumeQueue 索引，在同一 Broker 中按物理偏移量定位共享 CommitLog 内交错存放的消息](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/rocketmq-log-layout.svg)
+![订单与支付队列各自维护 ConsumeQueue 索引，在同一 Broker 中按物理偏移量定位共享 CommitLog 内交错存放的消息](../../../../../_assets/243697f83ca1351164e44b28.svg)
 
 RocketMQ 采用的是 **混合型的存储结构** ，即 Broker 单个实例下所有的队列共用一个日志数据文件（CommitLog）来存储消息。而 Kafka 会为每个分区（Partition）分配一个独立的存储文件。
 
@@ -1415,7 +1415,7 @@ RocketMQ 这么做的原因是 **提高数据的写入效率** ，不分 Topic �
 
 以订单队列 Q0 中序号为 1 的消息为例，看看怎样从索引找到消息正文。
 
-![定位到 ConsumeQueue 中字节偏移量为 20 的索引项，再根据 offset 400 B 和 size 160 B 从 CommitLog 中读出订单 C](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/message-queue/images/rocketmq-questions/rocketmq-offset-lookup.svg)
+![定位到 ConsumeQueue 中字节偏移量为 20 的索引项，再根据 offset 400 B 和 size 160 B 从 CommitLog 中读出订单 C](../../../../../_assets/144b694c244b357f4011bc8c.svg)
 
 1. 队列序号从 0 开始。每个索引项占 20 字节，所以序号 1 对应的索引项从字节偏移量 20 开始。
 2. 从该索引项中读出 `offset = 400`、`size = 160`，单位都是字节。

@@ -94,7 +94,7 @@ captain.row();
 
 ## 클레스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/adapter/etc/adapter.urm.png)
+![alt text](../../../../../_assets/beb4eb0d982971520239025a.webp)
 
 ## 적용 가능성
 

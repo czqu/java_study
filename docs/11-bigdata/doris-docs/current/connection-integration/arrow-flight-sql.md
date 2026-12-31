@@ -43,7 +43,7 @@ Doris 中查询结果以列存格式的 Block 组织。在 2.1 之前的版本�
 
 基于 Arrow Flight SQL 构建的高速数据传输链路，若客户端同样支持 Arrow 列存格式，整体传输过程将完全避免序列化/反序列化操作，彻底消除由此带来的时间及性能损耗。
 
-![Arrow_Flight_SQL](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/arrow-flight.jpg)
+![Arrow_Flight_SQL](../../../../_assets/39e7b38ed3061e4904f1cec7.webp)
 
 延伸阅读：
 
@@ -395,7 +395,7 @@ $ env _JAVA_OPTIONS="--add-opens=java.base/java.nio=ALL-UNNAMED" java -jar ...
 
 在 IntelliJ IDEA 中调试时，需要在 `Run/Debug Configurations` 的 `Build and run` 中增加该参数，参考下图：
 
-![arrow-flight-sql-IntelliJ](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/db-connect/arrow-flight-sql/arrow-flight-sql-IntelliJ.png)
+![arrow-flight-sql-IntelliJ](../../../../_assets/eec99907c7e89df7a3aacc33.webp)
 :::
 
 ### 方式一：`jdbc:arrow-flight-sql`

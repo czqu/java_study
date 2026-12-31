@@ -30,7 +30,7 @@ To get started, see [Setting up Spark Connect](spark-connect-setup.html).
 {:toc}
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/spark-connect-api.png" title="Spark Connect API" alt="Spark Connect API Diagram" />
+  <img src="../../_assets/bf72092ccd20643067a7804c.webp" title="Spark Connect API" alt="Spark Connect API Diagram" />
 </p>
 
 ## How Spark Connect works
@@ -54,7 +54,7 @@ Spark's optimizations and enhancements. Results are streamed back to the
 client through gRPC as Apache Arrow-encoded row batches.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/spark-connect-communication.png" title="Spark Connect communication" alt="Spark Connect communication" />
+  <img src="../../_assets/2bc2890dc127b44df1aaac14.webp" title="Spark Connect communication" alt="Spark Connect communication" />
 </p>
 
 ### How Spark Connect client applications differ from classic Spark applications

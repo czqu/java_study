@@ -17,7 +17,7 @@ description: Tars快速开始
 
 启动成功后，需要在基础配置`->`插件管理中，把`tars` 插件设置为开启。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/tars/tars-plugin-enable.png" width="60%" height="50%" />
+<img src="../../../../../../../_assets/f0bdfc491190af96b7add753.webp" width="60%" height="50%" />
 
 启动网关，如果是通过源码的方式，直接运行`shenyu-bootstrap`中的`ShenyuBootstrapApplication`。
 
@@ -100,9 +100,9 @@ The session manager service started...
 打开`插件列表 -> rpc proxy -> tars` 可以看到插件规则配置列表：
 
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/tars/rule-list.png)
+![](../../../../../../../_assets/83e0327cb89f91027c3ba559.webp)
 
 下面使用`postman`模拟`http`的方式来请求你的`tars`服务：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/tars/postman-test.png)
+![](../../../../../../../_assets/97d0d357d65397d91daf64dd.webp)
 

@@ -11,7 +11,7 @@ tags:
   - "storage"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0268-memory-storage.png)
+![](../../../../_assets/a3ed19ab2688884d62e1f3b8.webp)
 
 Diving into the world of computer memory and storage.
 

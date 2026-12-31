@@ -11,7 +11,7 @@ tags:
   - Netflix
 ---
 
-![](https://assets.bytebytego.com/diagrams/0007-4-ways-netflix-uses-caching.png)
+![](../../../../_assets/99db2205a756cc262763e054.webp)
 
 The goal of Netflix is to keep you streaming for as long as possible. But a user’s typical attention span is just 90 seconds.
 

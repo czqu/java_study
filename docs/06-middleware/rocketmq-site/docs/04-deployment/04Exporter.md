@@ -9,7 +9,7 @@
 :::
 
 `Rocketmq-exporter` 获取监控指标的流程如下图所示，Exporter 通过 MQAdminExt 向 MQ 集群请求数据，请求到的数据通过 MetricService 规范化成 Prometheus 需要的格式，然后通过 /metrics 接口暴露给 Prometheus。
-![165754739545](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/RocketMQ%20Prometheus%20Exporter-1.jpeg)
+![165754739545](../../../../_assets/da27c8336ab377faa79d11cc.webp)
 
 
 
@@ -131,7 +131,7 @@ MetricCollectTask 类中有 5 个定时任务，分别为 collectTopicOffset、c
 
 ### Rocketmq-exporter 收集指标流程图
 
-![dafcvznvkldaf](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/RocketMQ%20Prometheus%20Exporter%20-%202.jpeg)
+![dafcvznvkldaf](../../../../_assets/6fb8a1fcece0ca5b8690a1ae.webp)
 
 ## 快速开始
 
@@ -159,7 +159,7 @@ MetricCollectTask 类中有 5 个定时任务，分别为 collectTopicOffset、c
 
 本地启动默认为: localhost:9090 ,则可对收集到的指标值进行查看,如下图所示:
 
-![3298559603](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/RocketMQ%20Prometheus%20Exporter-3.jpeg)
+![3298559603](../../../../_assets/22ff2926c0dc994c41adec57.webp)
 
 :::tip
 为了达到更好的可视化效果,观察指标值变化趋势, prometheus 搭配 grafana 效果更佳哦!

@@ -39,7 +39,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 - 备份与快照：使用 CSI 快照（VolumeSnapshot）与定期备份（对象存储），并演练恢复流程。
 - 安全与多租户：使用 Pod 安全准入（PodSecurity，PSP 已于 v1.25 移除）或 Kyverno/Gatekeeper 策略、NetworkPolicy、最小权限 SecurityContext、只读根文件系统等；v1.32 GA 的 `persistentVolumeClaimRetentionPolicy` 可按需在缩容/删除时自动清理 PVC。
 
-![StatefulSet 与相关组件架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/using-statefulset/statefulset-architecture.svg)
+![StatefulSet 与相关组件架构](../../../../_assets/f23fed6f2b144e6698eb7819.svg)
 
 ## 推荐的部署流程（高层）
 
@@ -56,7 +56,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 6. 监控与告警：Exporter、Prometheus、AlertManager、日志聚合。
 7. 持续演练：升级演练、灾难恢复（DR）流程验证。
 
-![有状态应用部署流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/using-statefulset/statefulset-deployment-workflow.svg)
+![有状态应用部署流程](../../../../_assets/ac865497168ce9ea58620746.svg)
 
 ## 精简示例：Headless Service + StatefulSet（最佳实践要素）
 
@@ -184,7 +184,7 @@ spec:
             storage: 50Gi
 ```
 
-![StatefulSet 顺序创建与滚动更新时序](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/using-statefulset/statefulset-ordered-rollout.svg)
+![StatefulSet 顺序创建与滚动更新时序](../../../../_assets/2364c26c529e3d8015f77dce.svg)
 
 ## 生产建议清单（要点速查）
 

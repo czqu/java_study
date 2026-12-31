@@ -56,7 +56,7 @@ JUnit 是一个编写可重复测试的简单框架，是单元测试框架 xUni
 
 以 IDEA 为例，依次打开 `File -> Project Structure -> Project Settings -> Modules -> Dependencies -> 点击 + -> Library... -> Java`，最后找到下载的 JUnit 文件即可；
 
-<img src="https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220718-test-with-junit/dependency.png" />
+<img src="../../../../../_assets/fa2d59b84112337a737145ad.webp" />
 
 - **Maven 安装**
 
@@ -177,17 +177,17 @@ public class CalcTest {
 
 如果测试成功，则在 IDE 中会出现如下提示。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220718-test-with-junit/%40test.png)
+![](../../../../../_assets/1df4b84e0054899d126209c6.png)
 
 一般来讲，测试成功一般是绿色，而测试失败则是红色。
 
 - 测试成功的界面
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220718-test-with-junit/success.png)
+![](../../../../../_assets/0ef5c92d624707858d3819ca.png)
 
 - 测试失败的界面
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220718-test-with-junit/fail.png)
+![](../../../../../_assets/4d718b255a1a8de952df7bf8.png)
 
 总结起来，我们针对一个方法的具体测试的步骤如下：
 
@@ -278,7 +278,7 @@ public class CalcTest {
 
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220718-test-with-junit/assert.png)
+![](../../../../../_assets/fdf8b53a571331e3d6774066.webp)
 
 ## 总结
 

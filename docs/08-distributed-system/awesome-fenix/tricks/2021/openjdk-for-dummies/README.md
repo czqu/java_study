@@ -17,13 +17,13 @@
 
 2. 容器启动后，在浏览器中打开[http://localhost:8887](http://localhost:8887)，出现如下界面：
    :::center
-   ![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2021/openjdk-for-dummies/images/reg.png)
+   ![](../../../../../_assets/07c9fe38e5d525d73bda98f8.png)
    :::
    CLion 并没有像 IDEA 那样提供免费的社区版，所以这步买了 JetBrains 产品的同学填账号，没有买的就选择"Evaluate for free"试用 30 天。JetBrains IDE[允许](https://github.com/JetBrains/projector-docker#license)以 Projector 方式封装为 Docker 镜像去使用，但 IDE 本身是收费的，JetBrains 对学生、开源作者都有免费授权，产品也极为优秀，希望你能支持正版。
 
 3. 进入主界面，选择 Open，笔者在 HOME 目录下放了一份 JDK15 源码，此源码在镜像编译时已自动生成了 Slow Debug 配置项，并生成好了对应的[Compilation Database](https://hg.openjdk.java.net/jdk/jdk/raw-file/tip/doc/ide.html)和 CLion 的工程配置，因此你可以直接在 IDE 中导入这个工程。
    :::center
-   ![index](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2021/openjdk-for-dummies/images/index.png)
+   ![index](../../../../../_assets/241f9410cf86f61f824c6bcd.png)
    :::
 
 4. 打开工程，待 IDE 自动更新符号表、索引文件结束之后（视宿主机的性能不同，可能要几分钟时间），你即可以：
@@ -31,14 +31,14 @@
    - 阅读浏览 OpenJDK 源码。<br/>CLion 的各种代码导航、辅助功能可以帮助你更方便地了解工程结构。
    - 修改 OpenJDK 源码并重编译。<br/>通过 Build 菜单中的 Build Project 或 Rebuild Project 选项，可增量编译或全量编译源码。全量编译可能需要十分钟以上的时间，但增量编译一般较快，所以在 Run/Debug Configurations 中默认也会进行增量编译，如果你不希望这样做，可自行在 Before Luanch 菜单中移除。
      :::center
-     ![build](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2021/openjdk-for-dummies/images/build.png)
+     ![build](../../../../../_assets/19ea655e58ad803b58a358ca.png)
      :::
      另再次强调笔者预置的编译配置项为 Slow Debug，保留了符号表，禁用了大部分优化，这意味着它很适合调试，但不适合真正地应用于生产环境。如果你需要发布正式产品，请自行建立 Release 配置项，做法可参见“编译镜像”一节。。
 
    - 跟踪调试 HotSpot 虚拟机。
      笔者预置提供了`java -version`和`java Helloworld`两个运行配置。如果你是刚刚开始接触 OpenJDK 源码，不妨在`~/jdk/java.base/share/native/libjli/java.c`的`JavaMain(void * _args)`方法上打个断点，由此开启你学习 HotSpot 内部实现的旅程。
      :::center
-     ![debug](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/tricks/2021/openjdk-for-dummies/images/debug.png)
+     ![debug](../../../../../_assets/bb071df7affa89cde8e040f2.png)
      :::
      在开始调试之前，你最好至少进行过一次编译，生成了二进制的可运行程序，否则将会在首次运行时自动进行全量编译。
 

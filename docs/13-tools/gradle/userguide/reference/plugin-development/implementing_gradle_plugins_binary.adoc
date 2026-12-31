@@ -41,7 +41,7 @@ A typical Gradle plugin is composed of three cooperating parts:
 | Model inputs/outputs with `@Input`, `@InputFile`, `@OutputFile`, etc., to enable incremental builds and caching.
 |===
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin_anatomy.png[]
+image::../../../../../_assets/982f793000138ae1476fc9b6.webp[]
 
 [[example_of_a_binary_plugin]]
 == Example of a binary plugin

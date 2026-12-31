@@ -1,13 +1,13 @@
 [简体中文](./README.md) | [繁體中文](./README_zh_TW.md) | [English](./README_en.md) | [日本語](./README_ja.md) | 한국어 | [Русский](./README_ru.md)
 
 <p align="center">
-	<img alt="logo" src="https://sa-token.com/logo.png" width="150" height="150">
+	<img alt="logo" src="../../_assets/bf21213e15674e1c3407b7f3.png" width="150" height="150">
 </p>
 <h1 align="center" style="margin: 30px 0 30px; font-weight: bold;">Sa-Token v1.46.0</h1>
 <h4 align="center">✨ 오픈 소스, 무료, 원스톱 Java 권한 인증 프레임워크로 인증을 간단하고 우아하게 만듭니다! </h4>
 <p align="center">
-	<a href="https://gitee.com/dromara/sa-token/stargazers"><img src="https://gitee.com/dromara/sa-token/badge/star.svg?theme=gvp"></a>
-	<a href="https://gitee.com/dromara/sa-token/members"><img src="https://gitee.com/dromara/sa-token/badge/fork.svg?theme=gvp"></a>
+	<a href="https://gitee.com/dromara/sa-token/stargazers"><img src="../../_assets/f7a06c518b4cdad7eeb01881.svg"></a>
+	<a href="https://gitee.com/dromara/sa-token/members"><img src="../../_assets/d5c1a8be97a85c1be4aade2b.svg"></a>
 	<a href="https://atomgit.com/dromara/sa-token/stargazers"><img src="https://atomgit.com/dromara/Sa-Token/star/badge.svg"></a>
 	<a href="https://github.com/dromara/sa-token/stargazers"><img src="https://img.shields.io/github/stars/dromara/sa-token?style=flat-square&logo=GitHub"></a>
 	<a href="https://github.com/dromara/sa-token/network/members"><img src="https://img.shields.io/github/forks/dromara/sa-token?style=flat-square&logo=GitHub"></a>
@@ -40,7 +40,7 @@ Sa-Token은 현재 로그인 인증, 권한 인증, Single Sign-On, OAuth2.0 및
 
 아직도 다음 기능을 손수 만들고 계신가요? **Stop, Sa-Token에게 맡기세요!**
 
-![sa-token-jss](https://sa-token.com/big-file/index/intro/sa-token-jss--tran.png)
+![sa-token-jss](../../_assets/9a841581a1b776dabcb9eca6.webp)
 
 SpringBoot 프로젝트에서 Sa-Token을 사용하려면 pom.xml에 종속성을 도입하기만 하면 됩니다.
 
@@ -165,7 +165,7 @@ registry.addInterceptor(new SaInterceptor(handler -> {
 
 Sa-Token SSO는 `同域、跨域、共享Redis、跨Redis、前后端一体、前后端分离、纯 js、vue2、vue3、java 项目、非 java 项目`과 같은 아키텍처에서 SSO 인증 요구 사항을 해결할 수 있는 세 가지 모드로 구분됩니다.
 
-![sa-token-jss](https://sa-token.com/big-file/doc/sso/sa-token-sso--white.png)
+![sa-token-jss](../../_assets/00e2d6881f92ea3ac3f0e9e5.webp)
 
 
 | 시스템 아키텍처 | 채택 패턴 | 소개 | 문서 링크 |
@@ -245,17 +245,17 @@ Sa-Token은 Apache-2.0 오픈 소스 프로토콜을 채택하고 프레임워�
 
 <table align="center">
  <tr>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/gvp.jpg" title="GVP - Gitee 最有价值开源项目" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/g-star.jpg" title="GitCode G-Star 优质开源项目" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/osc-2021.jpg" title="OSCHINA 2021 人气指数 TOP 30 开源项目" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/osc-2022--chang.jpg" title="OSCHINA 2022 年度最火热中国开源项目社区" /></td>
+    <td align="center" width="330"><img src="../../_assets/562c43f07904d7ed402294c0.webp" title="GVP - Gitee 最有价值开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/c27afa440a526b6027be0f47.webp" title="GitCode G-Star 优质开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/322c32afa01e4620e8dbdc28.webp" title="OSCHINA 2021 人气指数 TOP 30 开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/784d58189874c6bb506792df.webp" title="OSCHINA 2022 年度最火热中国开源项目社区" /></td>
     <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/kexin.jpg" title="可信开源社区共同体预备成员" /></td>
  </tr>
  <tr>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/gitee-star-5000.jpg" title="Gitee 5000 star 专属奖杯" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/gitee-2025--chang.jpg" title="Gitee 2025年度开源项目 Web应用开发 Top 2" /></td>
+    <td align="center" width="330"><img src="../../_assets/b134238ad07e3460393ddb51.webp" title="Gitee 5000 star 专属奖杯" /></td>
+    <td align="center" width="330"><img src="../../_assets/c566165c7f3604c309955f08.webp" title="Gitee 2025年度开源项目 Web应用开发 Top 2" /></td>
     <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/dromara.jpg" title="Dromara 组织顶尖项目（之一）" /></td>
-    <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/kaifangyuanzi2--chang.jpg" title="开放原子基金会2023快速成长开源项目" /></td>
+    <td align="center" width="330"><img src="../../_assets/a219c21eb0e1968308702ea5.webp" title="开放原子基金会2023快速成长开源项目" /></td>
     <td align="center" width="330"><img src="https://sa-token.com/big-file/index/awards-zip/dromara-2024-tzds.jpg" title="Dromara 荣获《2024中国互联网发展创新与投资大赛（开源）》二等奖" /></td>
  </tr>
 </table>
@@ -314,7 +314,7 @@ Sa-Token 커뮤니티 회원은 다국어 구현 버전에 기여했습니다.
 
 다운로드 주소: [https://sa-token.com/doc.html#/more/download-demos](https://sa-token.com/doc.html#/more/download-demos)
 
-<img class="s-w" src="https://sa-token.com/big-file/contact/show/sa-token-demos-pre-liubai.png" />
+<img class="s-w" src="../../_assets/016d07c206f21d8e07be172c.webp" />
 
 
 
@@ -334,7 +334,7 @@ WeChat 커뮤니케이션 그룹:
 
 <br>
 
-<img class="s-w" src="https://sa-token.com/big-file/contact/show/wx-group-show3--liubai.png" style="max-width: 50%;" alt="微信群" />
+<img class="s-w" src="../../_assets/7f6d03d57d3fe0af58bdf890.webp" style="max-width: 50%;" alt="微信群" />
 
 
 그룹 채팅에 참여하면 얻을 수 있는 이점:

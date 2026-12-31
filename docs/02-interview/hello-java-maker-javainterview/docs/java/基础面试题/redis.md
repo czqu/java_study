@@ -126,7 +126,7 @@
 
 *   RDB是Redis默认的持久化方式。按照一定的时间将内存的数据以快照的形式保存到硬盘中，对应产生的数据文件为dump.rdb。通过配置文件中的save参数来定义快照的周期。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/1717449419419e78~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/62a2a1eeb36ce1cd68e73223.webp)
 
 *   优点：
 
@@ -150,7 +150,7 @@
 
 *   当两种方式同时开启时，数据恢复Redis会优先选择AOF恢复
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744941b1f2a80~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/23add793f1a63522cfde6e0e.webp)
 
 *   优点：
 
@@ -332,7 +332,7 @@ Redis会将一个事务中的所有命令序列化，然后按顺序执行。
 
 ### 1、哨兵模式
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744941b28481b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/963d91e69f343c6b31a7def6.webp)
 
 **哨兵的介绍**
 
@@ -356,7 +356,7 @@ Redis会将一个事务中的所有命令序列化，然后按顺序执行。
 
 ### 2、官方Redis Cluster 方案(服务端路由查询)
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744941e2adfa4~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/b79cbca14454e53259c3f9ce.webp)
 
 *   redis 集群模式的工作原理能说一下么？在集群模式下，redis 的 key 是如何寻址的？分布式寻址都有哪些算法？了解一致性 hash 算法吗？
 
@@ -404,7 +404,7 @@ Redis会将一个事务中的所有命令序列化，然后按顺序执行。
 
 ### 3、基于客户端分配
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744941eba6627~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**简介**
+![在这里插入图片描述](../../../../../_assets/f369aedb16bd4ed02b16bea2.webp)**简介**
 
 *   Redis Sharding是Redis Cluster出来之前，业界普遍使用的多Redis实例集群方法。其主要思想是采用哈希算法将Redis数据的key进行散列，通过hash函数，特定的key会映射到特定的Redis节点上。Java redis客户端驱动jedis，支持Redis Sharding功能，即ShardedJedis以及结合缓存池的ShardedJedisPool
 
@@ -419,7 +419,7 @@ Redis会将一个事务中的所有命令序列化，然后按顺序执行。
 
 ### 4、基于代理服务器分片
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744941f4fe2e4~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/22d71954a43c5ca75d24203d.webp)
 
 **简介**
 
@@ -440,7 +440,7 @@ Redis会将一个事务中的所有命令序列化，然后按顺序执行。
 
 *   单机的 redis，能够承载的 QPS 大概就在上万到几万不等。对于缓存来说，一般都是用来支撑**读高并发**的。因此架构做成主从(master-slave)架构，一主多从，主负责写，并且将数据复制到其它的 slave 节点，从节点负责读。所有的**读请求全部走从节点**。这样也可以很轻松实现水平扩容，**支撑读高并发**。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744945c7745d8~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/3112d096edb92166841c29a4.webp)
 
 `redis replication -> 主从架构 -> 读写分离 -> 水平扩容支撑读高并发`
 
@@ -471,7 +471,7 @@ Redis会将一个事务中的所有命令序列化，然后按顺序执行。
 
 *   slave node 如果跟 master node 有网络故障，断开了连接，会自动重连，连接之后 master node 仅会复制给 slave 部分缺少的数据。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744945c8008f8~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**过程原理**
+![在这里插入图片描述](../../../../../_assets/e37760f66bc620ecd5b119a1.webp)**过程原理**
 
 1.  当从库和主库建立MS关系后，会向主数据库发送SYNC命令
 2.  主库接收到SYNC命令后会开始在后台保存快照(RDB持久化过程)，并将期间接收到的写命令缓存起来
@@ -557,7 +557,7 @@ Redis会将一个事务中的所有命令序列化，然后按顺序执行。
 
 *   返回值：设置成功，返回 1 。设置失败，返回 0 。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/1717449461a98262~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/85597dc444605ff3e4a05658.webp)
 
 *   使用setNx完成同步锁的流程及事项如下：
 

@@ -46,7 +46,7 @@ Raft 有一个前提假设：**非拜占庭容错（CFT）**。说白了就是�
 
 这通常是通过**复制状态机**来实现的：给每个节点发一本一模一样的账本（日志）。只要大家按照同样的顺序去执行账本上的命令，最后得到的结果自然完全一样。所以，共识算法本质上干的就是一件事——**保证所有节点的账本绝对一致**。共识是可容错系统中的一个基本问题：即使面对故障，服务器也可以在共享状态上达成一致。
 
-![共识算法架构](https://oss.javaguide.cn/github/javaguide/paxos-rsm-architecture.png)
+![共识算法架构](../../../../../_assets/ad126b665416194b644d47d1.webp)
 
 ## 2 基础概念
 
@@ -62,11 +62,11 @@ Raft 有一个前提假设：**非拜占庭容错（CFT）**。说白了就是�
 
 在正常的情况下，只有一个服务器是 Leader，剩下的服务器是 Follower。Follower 是被动的，它们不会发送任何请求，只是响应来自 Leader 和 Candidate 的请求。
 
-![Raft 服务器状态转换示意图](https://oss.javaguide.cn/github/javaguide/paxos-server-state.png)
+![Raft 服务器状态转换示意图](../../../../../_assets/ae95b0fc18955f9da5ead080.webp)
 
 ### 2.2 任期
 
-![任期（term）示意图](https://oss.javaguide.cn/github/javaguide/paxos-term.png)
+![任期（term）示意图](../../../../../_assets/8c2a0d3c5666e2f37dead368.png)
 
 Raft 算法将时间划分为任意长度的任期（term），任期用连续的数字表示，看作当前 term 号。每一个任期的开始都是一次选举，在选举开始时，一个或多个 Candidate 会尝试成为 Leader。如果一个 Candidate 赢得了选举，它就会在该任期内担任 Leader。如果没有选出 Leader（例如出现分票 split vote），该任期可能没有 Leader；随后在新的选举超时后会进入下一个任期并重新发起选举。只要多数节点可用且网络最终可达，系统通常能够在若干轮选举后选出 Leader。
 
@@ -74,7 +74,7 @@ Raft 算法将时间划分为任意长度的任期（term），任期用连续�
 
 下面这张图是我手绘的，更容易理解一些，就很贴心：
 
-![Raft 任期逻辑演进 (Term Progression)](https://oss.javaguide.cn/github/javaguide/distributed-system/protocol/raft-term-progression.png)
+![Raft 任期逻辑演进 (Term Progression)](../../../../../_assets/33eae72570c1c5beda4ac30a.png)
 
 ### 2.3 日志
 
@@ -87,7 +87,7 @@ Raft 算法将时间划分为任意长度的任期（term），任期用连续�
 
 ## 3 领导人选举
 
-![Raft Leader 选举流程](https://oss.javaguide.cn/github/javaguide/distributed-system/protocol/raft-election.png)
+![Raft Leader 选举流程](../../../../../_assets/4709bd1b0fb8909b860ec711.png)
 
 Raft 使用心跳机制来触发 Leader 的选举。
 
@@ -189,7 +189,7 @@ Leader 为每个 Follower 维护一个 `nextIndex`，表示下一次要发送的
 
 下图采用逐条回退。`nextIndex` 从 6 退到 4 时，双方在索引 3 的任期都是 2。接着，Follower 收到索引 4、任期 4 的新条目，发现本地同一索引的任期是 3，才删除索引 4 及其后的旧条目，并追加新日志。
 
-![Raft 两条日志在索引 3 的任期相同，Follower 收到冲突的新条目后从索引 4 替换旧后缀](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/protocol/images/raft-algorithm/raft-log-conflict-repair.svg)
+![Raft 两条日志在索引 3 的任期相同，Follower 收到冲突的新条目后从索引 4 替换旧后缀](../../../../../_assets/b7bf051c798fcbdaa20d506d.svg)
 
 如果请求只是一条不带新日志的心跳，前一条日志匹配也不会让 Follower 删除后面的条目。
 

@@ -20,7 +20,7 @@ aliases: ['/docs-cn/dev/dashboard/dashboard-cluster-info/']
 
 点击**实例** (Instances) 可查看实例列表：
 
-![实例](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-cluster-info-instances-v650.png)
+![实例](../../../_assets/7689fc150ce8f9faefca64ef.webp)
 
 实例列表列出了该集群中 TiDB、TiKV、PD 和 TiFlash 组件所有实例的概况信息。
 
@@ -54,7 +54,7 @@ aliases: ['/docs-cn/dev/dashboard/dashboard-cluster-info/']
 
 点击**主机** (Hosts) 可查看主机列表：
 
-![主机](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-cluster-info-hosts-v650.png)
+![主机](../../../_assets/ae21df3d4f5f3d8c13efb0cb.webp)
 
 主机列表列出了该集群中 TiDB、TiKV、PD 和 TiFlash 组件所有实例对应主机的运行情况。
 
@@ -74,7 +74,7 @@ aliases: ['/docs-cn/dev/dashboard/dashboard-cluster-info/']
 
 点击**磁盘** (Disks) 可查看磁盘列表：
 
-![磁盘](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-cluster-info-disks-v650.png)
+![磁盘](../../../_assets/ea4ee20f06b77d6c5a28cdc7.webp)
 
 磁盘列表列出了该集群中 TiDB、TiKV、PD 和 TiFlash 组件所有实例对应主机磁盘的情况。
 

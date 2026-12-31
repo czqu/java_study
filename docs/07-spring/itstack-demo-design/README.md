@@ -6,21 +6,21 @@
 
 <br/>
 <div align="center">
-    <a href="https://bugstack.cn" style="text-decoration:none"><img src="https://bugstack.cn/images/system/CodeGuide-LOGO.png?raw=true" width="256px"></a>
+    <a href="https://bugstack.cn" style="text-decoration:none"><img src="../../_assets/64aad0991904d1c5904a77c7.webp" width="256px"></a>
 </div>
 <br/>
 
 <div align="center">
-	<a href="https://bugstack.cn/md/other/guide-to-reading.html"><img src="https://bugstack.cn/images/system/CodeGuide-Read.svg"></a>
-	<a href="https://bugstack.cn/images/personal/qrcode.png"><img src="https://bugstack.cn/images/system/CodeGuide-WeiXinCode.svg"></a>
-	<a href="https://bugstack.cn/md/knowledge/pdf/2021-01-26-Java%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8CPDF%E4%B8%8B%E8%BD%BD.html"><img src="https://bugstack.cn/images/system/CodeGuide-JavaPDF.svg"></a>
-	<a href="https://mp.weixin.qq.com/s/VthCUlT8oAJqKOoq5_NzSQ"><img src="https://bugstack.cn/images/system/CodeGuide-Lottery.svg"></a>
+	<a href="https://bugstack.cn/md/other/guide-to-reading.html"><img src="../../_assets/0f58260e16c7308885e03576.svg"></a>
+	<a href="https://bugstack.cn/images/personal/qrcode.png"><img src="../../_assets/afea51d4491484ec2e063131.svg"></a>
+	<a href="https://bugstack.cn/md/knowledge/pdf/2021-01-26-Java%E9%9D%A2%E7%BB%8F%E6%89%8B%E5%86%8CPDF%E4%B8%8B%E8%BD%BD.html"><img src="../../_assets/939512e99317572c58f0d9d9.svg"></a>
+	<a href="https://mp.weixin.qq.com/s/VthCUlT8oAJqKOoq5_NzSQ"><img src="../../_assets/26622815138661b9630d200a.svg"></a>
 	<a href="https://github.com/fuzhengwei/CodeGuide"><img src="https://badgen.net/github/stars/fuzhengwei/CodeGuide?icon=github&color=4ab8a1"></a>
 </div>
 
 <br/>
 <div align="center">
-    <a href="https://bugstack.cn" style="text-decoration:none"><img src="https://github.com/fuzhengwei/itstack-demo-design/blob/master/pdf.png?raw=true" width="500"></a>
+    <a href="https://bugstack.cn" style="text-decoration:none"><img src="../../_assets/f43781a69fe2c14421e192ed.webp" width="500"></a>
 </div>
 <br/>  
 
@@ -144,11 +144,11 @@
 
 - **加群交流** 本群的宗旨是给大家提供一个良好的技术学习交流平台，所以杜绝一切广告！由于微信群人满 100 之后无法加入，请扫描下方二维码先添加作者 “小傅哥” 微信(fustack)，备注：加群。
 
-<img src="https://bugstack.cn/images/personal/fustack.png" width="180px">
+<img src="../../_assets/81fce060b754f7a413917aec.webp" width="180px">
 
 - **公众号(bugstack虫洞栈)** - 沉淀、分享、成长，专注于原创专题案例，以最易学习编程的方式分享知识，让自己和他人都能有所收获。
 
-<img src="https://bugstack.cn/images/personal/qrcode.png" width="180px">
+<img src="../../_assets/1837b6a9868f28e40b21f7a1.webp" width="180px">
 
 ## 致谢
 
@@ -157,13 +157,13 @@
 **:seedling: 感谢大家对仓库建设的贡献**
 
 <a href="https://github.com/6freeair2016">
-    <img src="https://avatars.githubusercontent.com/u/20253565?v=4" style="border-radius:5px" width="50px">
+    <img src="../../_assets/6be3133dc851325ba45903f1.png" style="border-radius:5px" width="50px">
 </a> 
 <a href="https://github.com/LittleBrotherFu">
-    <img src="https://avatars.githubusercontent.com/u/25544835?v=4" style="border-radius:5px" width="50px">
+    <img src="../../_assets/c93573b34b618df1b447d142.webp" style="border-radius:5px" width="50px">
 </a> 
 <a href="https://github.com/MichaelHan0228">
-    <img src="https://avatars.githubusercontent.com/u/33157567?v=4" style="border-radius:5px" width="50px">
+    <img src="../../_assets/6170dc30ac2a624dbdead936.jpg" style="border-radius:5px" width="50px">
 </a>
 
 

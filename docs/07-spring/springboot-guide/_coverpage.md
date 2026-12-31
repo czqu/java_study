@@ -10,4 +10,4 @@
 [GitHub](https://github.com/Snailclimb/springboot-guide)
 [开始阅读](#重要知识点)
 
-![](https://raw.githubusercontent.com/Snailclimb/springboot-guide/c9d3479f879a7ae26a3af03a7f3bb652f55a976c/media/zhao-chen-hvuLPoMM19I-unsplash.jpg)
+![](../../_assets/6789ecfb0a97ed2663e0d880.webp)

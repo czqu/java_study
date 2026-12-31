@@ -25,7 +25,7 @@ zh_tags:
 
 这里有一个拓扑图的例子包含了4个项目，包括kafka和两个外部依赖。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44oveesj31gr0u00u1.jpg)
+![](../../../../../_assets/7c6807b7dc46bf5b6e02a9ff.webp)
 
 <p align="center">-在skywalking的可选择UI0RocketBot的拓扑图-</p>
 
@@ -41,11 +41,11 @@ Skywalking v6包含两种追踪视图:
 # 发生错误
 
 在trace视图，最简单的部分是定位错误，可能是由代码异常或网络故障引起的。通过span详情提供的细节，ListMode和TreeMode都能够找到错误
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44lh09oj32ha0se42w.jpg)
+![](../../../../../_assets/08ed0af84c3c94ec5b5a91f8.webp)
 
 <p align="center">-ListMode 错误span-</p>
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44kwl6nj31q20u0dl0.jpg)
+![](../../../../../_assets/637256e94a7335ed6956da47.webp)
 
 <p align="center">-TreeMode 错误span-</p>
 
@@ -53,7 +53,7 @@ Skywalking v6包含两种追踪视图:
 
 一个高优先级的特性是识别跟踪中最慢的span。这将使用应用程序代理捕获的执行持续时间。在旧的ListMode跟踪视图中，由于嵌套，父span几乎总是包括子span的持续时间。换句话说，一个缓慢的span通常会导致它的父节点也变慢，在Skywalking 6中，我们提供了 `最慢的前5个span` 过滤器来帮助你您直接定位span。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44odek5j31sd0u0q8f.jpg)
+![](../../../../../_assets/ee8376ea3c67c310596b3bfb.webp)
 
 <p align="center">-最慢的前5个span-</p>
 
@@ -61,17 +61,17 @@ Skywalking v6包含两种追踪视图:
 # 太多子span
 
 在某些情况下，个别持续时间很快，但跟踪速度仍然很慢，如：
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44mxmddj310i0lktbp.jpg)
+![](../../../../../_assets/0a7e33d396d581d10e1b2a2e.webp)
 
 <p align="center">-没有慢span的追踪-</p>
 
 如果要了解根问题是否与太多操作相关，请使用子范围号的`Top 5 of children span number`,筛选器显示每个span的子级数量，突出显示前5个。
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44nbryhj31fa0tcafl.jpg)
+![](../../../../../_assets/fee6ad6a5bf8611d9a5795cd.webp)
 
 <p align="center">-13个数据库访问相关的span-</p>
 
 在这个截图中，有一个包含13个子项的span，这些子项都是数据库访问。另外，当您看到跟踪的概述时，这个2000ms跟踪的数据库花费了1380ms。
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44lzkbwj31040famyy.jpg)
+![](../../../../../_assets/7d4953780fa94762d745617e.webp)
 
 <p align="center">-1380ms花费在数据库访问-</p>
 
@@ -80,7 +80,7 @@ Skywalking v6包含两种追踪视图:
 # 链路深度
 
 跟踪深度也与延迟有关。像[太多子span](#太多子span)的场景一样，每个span延迟看起来不错，但整个链路追踪的过程很慢。
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-02-understand-trace-trans2cn/0081Kckwly1gkl44nv4gfj32600u0q7a.jpg)
+![](../../../../../_assets/adefc3c5ca5fdcad230c4f51.webp)
 
 <p align="center">-链路深度-</p>
 

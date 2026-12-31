@@ -69,9 +69,9 @@
 
 > 分享一份大彬精心整理的大厂面试手册，包含计**算机基础、Java基础、多线程、JVM、数据库、Redis、Spring、Mybatis、SpringMVC、SpringBoot、分布式、微服务、设计模式、架构、校招社招分享**等高频面试题，非常实用，有小伙伴靠着这份手册拿过字节offer~
 >
-> ![](http://img.topjavaer.cn/image/image-20211127150136157.png)
+> ![](../../../../../_assets/955364544f714ca703441cd6.webp)
 >
-> ![](http://img.topjavaer.cn/image/image-20220316234337881.png)
+> ![](../../../../../_assets/4ac65eeb02071fd9fff4bb80.webp)
 >
 > 需要的小伙伴可以自行**下载**：
 >
@@ -323,9 +323,9 @@ while (true) {
 
 最后给大家分享**200多本计算机经典书籍PDF电子书**，包括**C语言、C++、Java、Python、前端、数据库、操作系统、计算机网络、数据结构和算法、机器学习、编程人生**等，感兴趣的小伙伴可以自取：
 
-![](http://img.topjavaer.cn/image/Image.png)
+![](../../../../../_assets/3c56522996522d88a57675e3.webp)
 
-![](http://img.topjavaer.cn/image/image-20221030094126118.png)
+![](../../../../../_assets/3ba42fa4d9e4bb25acc213a1.webp)
 
 **200多本计算机经典书籍PDF电子书**：https://pan.xunlei.com/s/VNlmlh9jBl42w0QH2l4AJaWGA1?pwd=j8eq#
 

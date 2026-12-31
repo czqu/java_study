@@ -21,7 +21,7 @@ Note:
 
 ## EventParser Design
 
-![Canal-parser-en](https://raw.githubusercontent.com/wiki/alibaba/canal/imgs/Canal-parser-en.jpg)
+![Canal-parser-en](../../../_assets/052c8d485d2e53c68eab1b50.webp)
 
 The whole parser process can be roughly divided into several steps:
 
@@ -61,7 +61,7 @@ The whole parser process can be roughly divided into several steps:
 
 ## EventSink Design
 
-![canal sink-en](https://raw.githubusercontent.com/wiki/alibaba/canal/imgs/canal-sink-en.jpg)
+![canal sink-en](../../../_assets/95f3430835a799d993b498e6.webp)
 
 - Data filtering: support wildcard matching in table name, column name, etc.
 - Date route/dispatch: 1 parser to n store destination
@@ -103,7 +103,7 @@ Below is how RingBuffer is designed:
 
 Referring to the implementation of RingBuffer by dismemberor, flatten the RingBuffer to see:
 
-![canal-store-flatten](https://raw.githubusercontent.com/wiki/alibaba/canal/imgs/canal-store-flatten.png)
+![canal-store-flatten](../../../_assets/3d15331f2b42f32d9706284d.webp)
 
 More details:
 
@@ -136,7 +136,7 @@ The server represents a running instance of Canal. To facilitate componentizatio
 
 ## Increment Subscription/Compusumption Design
 
-![img](https://raw.githubusercontent.com/wiki/alibaba/canal/imgs/Canal-Meta-en.jpg)
+![img](../../../_assets/e307718c61e629831fa2cd90.webp)
 
 For the specific protocol format, please refer to: [CanalProtocol.proto](https://github.com/alibaba/canal/blob/master/protocol/src/main/java/com/alibaba/otter/canal/protocol/CanalProtocol.proto)
 
@@ -206,7 +206,7 @@ Both canal server and canal client has implemented HA machanism:
 
 The control of the whole HA mechanism mainly relies on several features of ZooKeeper, watcher and EPHEMERAL nodes (bound to session Life cycle).
 
-![Canal HA-en](https://raw.githubusercontent.com/wiki/alibaba/canal/imgs/Canal-HA-en.jpg)
+![Canal HA-en](../../../_assets/552103bde6fd5fff33083445.webp)
 
 Steps:
 

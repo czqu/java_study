@@ -12,10 +12,10 @@
 #### (1)服务注册发现的原理
 
 集群模式
-![ZooKeeper](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/eureka-register.png)
+![ZooKeeper](../../../../_assets/49f6bc87d44640f3564e4e56.webp)
 
 **Eureka，peer-to-pee**r，部署一个集群，**但是集群里每个机器的地位是对等的，各个服务可以向任何一个Eureka实例服务注册和服务发现，集群里任何一个Euerka实例接收到写请求之后，会自动同步给其他所有的Eureka实例**
-![ZooKeeper](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/zookeeper-register.png)
+![ZooKeeper](../../../../_assets/dfd475a1ef13be0b6d38a884.webp)
 
 **ZooKeeper，服务注册和发现的原理，Leader + Follower两种角色，只有Leader可以负责写也就是服务注册，他可以把数据同步给Follower，读的时候leader/follower都可以读**
 

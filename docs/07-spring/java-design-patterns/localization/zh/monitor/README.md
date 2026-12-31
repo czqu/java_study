@@ -64,7 +64,7 @@ getBalance 始终返回总金额，并且每次转账后总金额应相同
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/monitor/etc/monitor.urm.png "Monitor class diagram")
+![alt text](../../../../../_assets/677696bf0d1204353d5abb57.png "Monitor class diagram")
 
 ## 适用性
 

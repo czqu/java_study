@@ -35,7 +35,7 @@ head:
 
 在 Java 里，虚拟线程、平台线程和操作系统线程大致是这样的关系：
 
-![虚拟线程、平台线程和系统内核线程的关系](https://oss.javaguide.cn/github/javaguide/java/new-features/virtual-threads-platform-threads-kernel-threads-relationship.png)
+![虚拟线程、平台线程和系统内核线程的关系](../../../../../_assets/d9a4c9a79c01acd5b27de1bc.webp)
 
 在 Windows、Linux 等主流操作系统中，HotSpot JVM 的平台线程通常采用一对一线程模型，也就是一个平台线程对应一个操作系统线程。虚拟线程引入后，JDK 在平台线程之上又加了一层调度：
 
@@ -302,7 +302,7 @@ public synchronized String load() throws IOException {
 
 如果你使用 JDK 24 或更高版本，`synchronized` 导致的主要 Pinning 问题已经被 JEP 491 解决。选择 `synchronized` 还是 `java.util.concurrent.locks`，可以重新回到代码语义、可维护性和锁能力本身来判断。
 
-![在 synchronized 内等待网络读取时，JDK 21 至 23 的虚拟线程 A 可能固定载体，JDK 24 起 A 通常可卸载，载体可运行不争用该锁的 B](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/virtual-thread/virtual-thread-unmount.svg)
+![在 synchronized 内等待网络读取时，JDK 21 至 23 的虚拟线程 A 可能固定载体，JDK 24 起 A 通常可卸载，载体可运行不争用该锁的 B](../../../../../_assets/c5d2a1fbfec51a3dbe4cfc96.svg)
 
 ## 使用虚拟线程有哪些注意事项？
 

@@ -11,7 +11,7 @@ MapReduce是一种非常简单又非常强大的编程模型。
 我们以WordCount程序为例。WordCount主要解决文本处理中的词频统计问题，就是统计文本中每一个单词出现的次数。如果只是统计一篇文章的词频，几十K到几M的数据，那么写一个程序，将数据读入内存，建一个Hash表记录每个词出现的次数就可以了，如下图。
 
 
-![1cf32673aae43e61a75847b066884057](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/MapReduce%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E5%92%8C%E8%AE%A1%E7%AE%97%E6%A1%86%E6%9E%B6%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86.resources/9BC09734-6728-4F29-A798-AE7684F1C04E.png)
+![1cf32673aae43e61a75847b066884057](../../../_assets/093f1b07b95f8fbb272c4760.webp)
 
 
 但是如果想统计全世界互联网所有网页（数万亿计）的词频数（这正是google这样的搜索引擎典型需求），你不可能写一个程序把全世界的网页都读入内存，这时候就需要用MapReduce编程来解决。
@@ -72,7 +72,7 @@ reduce函数的计算过程就是，将这个集合里的1求和，再将单词�
 
 假设有两个block的文本数据需要进行词频统计，MapReduce计算过程如下图。
 
-![3ecd6347527aa0562dc545c6e8e1997c](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/MapReduce%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E5%92%8C%E8%AE%A1%E7%AE%97%E6%A1%86%E6%9E%B6%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86.resources/80C38BAC-B7B6-413A-9504-44AF99C5FB27.png)
+![3ecd6347527aa0562dc545c6e8e1997c](../../../_assets/bc3f08c5f089c0e7a24800f7.webp)
 
 ### MapReduce计算过程
 
@@ -90,7 +90,7 @@ reduce函数的计算过程就是，将这个集合里的1求和，再将单词�
 * 这两个关键问题正好对应文章中“MapReduce计算过程”一图中两处“MapReduce框架处理”。
 
 
-![fe3a4f4e8603397638a92d67964c8b0e](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/MapReduce%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E5%92%8C%E8%AE%A1%E7%AE%97%E6%A1%86%E6%9E%B6%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86.resources/0EAF1DCB-D641-4F33-A093-41B6AFE34EE2.png)
+![fe3a4f4e8603397638a92d67964c8b0e](../../../_assets/f604a4eb7f9dab8d84bc5105.webp)
 
 
 我们先看下MapReduce是如何启动处理一个大数据计算应用作业的。
@@ -108,7 +108,7 @@ reduce函数的计算过程就是，将这个集合里的1求和，再将单词�
 如下图所示。
 
 
-![56113971e19e97cdacc9f4b4f9993b76](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/MapReduce%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E5%92%8C%E8%AE%A1%E7%AE%97%E6%A1%86%E6%9E%B6%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86.resources/011912DD-397C-4C64-B978-F932E333E232.png)
+![56113971e19e97cdacc9f4b4f9993b76](../../../_assets/a95fc3413041d7dab2313320.webp)
 
 
 具体作业启动和计算过程如下：
@@ -146,4 +146,4 @@ return (key.hashCode() & Integer.MAX_VALUE) % numReduceTasks;
 
 shuffle是大数据计算过程中发生奇迹的地方，不管是MapReduce还是Spark，只要是大数据批处理计算，一定会有shuffle过程，让数据关联起来，数据的内在关系和价值才会呈现出来。不理解shuffle，就会在map和reduce编程中产生困惑，不知道该如何正确设计map的输出和reduce的输入。shuffle也是整个MapReduce过程中最难最消耗性能的地方，在MapReduce早期代码中，一半代码都是关于shuffle处理的。
 
-![e0eb09bb5187517b530feb90ab55f767](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Hadoop/MapReduce%E7%BC%96%E7%A8%8B%E6%A8%A1%E5%9E%8B%E5%92%8C%E8%AE%A1%E7%AE%97%E6%A1%86%E6%9E%B6%E6%9E%B6%E6%9E%84%E5%8E%9F%E7%90%86.resources/8DB07269-807E-435E-B65D-3A0A16E05D07.png)
+![e0eb09bb5187517b530feb90ab55f767](../../../_assets/f94f419a07c82cc37c8e885c.webp)

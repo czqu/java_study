@@ -23,7 +23,7 @@ Kruskal 算法是一种常见并且好写的最小生成树算法，由 Kruskal 
 
 图示：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mst-2.apng)
+![](../../../../_assets/2970ca51099fb50a1b760824.png)
 
 伪代码：
 
@@ -121,7 +121,7 @@ Prim 算法是另一种常见并且好写的最小生成树算法．该算法的
 
 图示：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mst-3.apng)
+![](../../../../_assets/ec13f5a7909dbef942756d25.png)
 
 具体来说，每次要选择距离最小的一个结点，以及用新的边更新其他结点的距离．
 
@@ -212,7 +212,7 @@ $$
 
 下面通过一张动态图来举一个例子（图源自 [维基百科](https://en.wikipedia.org/wiki/Bor%C5%AFvka%27s_algorithm)）：
 
-![eg](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mst-1.apng)
+![eg](../../../../_assets/8c7aa96e1bef979c6a5f2ce2.png)
 
 当原图连通时，每次迭代连通块数量至少减半，算法只会迭代不超过 $O(\log V)$ 次，而原图不连通时相当于多个子问题，因此算法复杂度是 $O(E\log V)$ 的．给出算法的伪代码：（修改自 [维基百科](https://en.wikipedia.org/wiki/Bor%C5%AFvka%27s_algorithm)）
 
@@ -329,7 +329,7 @@ $$
 
 例如下图：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mst-5.svg)
+![](../../../../_assets/6e1d5307168e2af96c2ffb87.svg)
 
 1 到 4 的最小瓶颈路显然有以下两条：1-2-3-4．1-3-4．
 
@@ -357,11 +357,11 @@ $$
 
 举个例子：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mst-5.svg)
+![](../../../../_assets/6e1d5307168e2af96c2ffb87.svg)
 
 这张图的 Kruskal 重构树如下：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/mst-6.svg)
+![](../../../../_assets/adae30bacf7ca16e9ced0c60.svg)
 
 ### 性质
 

@@ -29,5 +29,5 @@
 
 **欢迎我的关注公众号一起交流：**
 
-![](https://crossoverjie.top/uploads/weixinfooter1.jpg)
+![](../../../_assets/abe4665b2437bc68e90f2042.webp)
 

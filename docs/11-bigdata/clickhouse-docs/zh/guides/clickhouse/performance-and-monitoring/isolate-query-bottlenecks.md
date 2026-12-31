@@ -70,7 +70,7 @@ SET optimize_use_implicit_projections = 0;
 
 <div className="ch-image-lg">
   <Frame>
-    ![用于从查询日志中识别候选查询并隔离测试变更的工作流](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/query_optimization_diagram_1.webp)
+    ![用于从查询日志中识别候选查询并隔离测试变更的工作流](../../../../../../_assets/8a429a9b2a3d77e0b43aca4f.webp)
   </Frame>
 </div>
 

@@ -22,7 +22,7 @@ variations in how individual database vendors handle data types. The following i
 shows an ERD model of all six tables and their relationships to one another:
 
 .Spring Batch Meta-Data ERD
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/meta-data-erd.png[Spring Batch Meta-Data ERD, scaledwidth="60%"]
+image::../../../../../../_assets/630386767f06e61579856329.webp[Spring Batch Meta-Data ERD, scaledwidth="60%"]
 
 [[exampleDDLScripts]]
 === Example DDL Scripts

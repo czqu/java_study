@@ -16,14 +16,14 @@ http://en.wikipedia.org/wiki/Fsync[`fsync`] 来确保段被物理性地写入磁
 
 [[img-pre-refresh]]
 .在内存缓冲区中包含了新文档的 Lucene 索引
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1104.png["A Lucene index with new documents in the in-memory buffer"]
+image::../../../_assets/7c40976c6f12034558bf4d1e.webp["A Lucene index with new documents in the in-memory buffer"]
 
 Lucene 允许新段被写入和打开--使其包含的文档在未进行一次完整提交时便对搜索可见。
 这种方式比进行一次提交代价要小得多，并且在不影响性能的前提下可以被频繁地执行。
 
 [[img-post-refresh]]
 .缓冲区的内容已经被写入一个可被搜索的段中，但还没有进行提交
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1105.png["The buffer contents have been written to a segment, which is searchable, but is not yet commited"]
+image::../../../_assets/cafb4fcc9ae1ff0a21d93bab.webp["The buffer contents have been written to a segment, which is searchable, but is not yet commited"]
 
 
 [[refresh-api]]

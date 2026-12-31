@@ -10,13 +10,13 @@
 
 单体应用中，一个业务操作需要调用三个模块完成，此时数据的一致性由本地事务来保证。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_05.png)
+![](../../../../_assets/d539107862a23864eb0717c7.webp)
 
 ### 微服务应用
 
 随着业务需求的变化，单体应用被拆分成微服务应用，原来的三个模块被拆分成三个独立的应用，分别使用独立的数据源，业务操作需要调用三个服务来完成。此时每个服务内部的数据一致性由本地事务来保证，但是全局的数据一致性问题没法保证。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_06.png)
+![](../../../../_assets/004054db6e20dcb000899911.webp)
 
 ### 小结
 
@@ -32,7 +32,7 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
 
 我们可以把一个分布式事务理解成一个包含了若干分支事务的全局事务，全局事务的职责是协调其下管辖的分支事务达成一致，要么一起成功提交，要么一起失败回滚。此外，通常分支事务本身就是一个满足ACID的本地事务。这是我们对分布式事务结构的基本认识，与 XA 是一致的。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_07.png)
+![](../../../../_assets/e7d0c67bab0573b3fa25e052.webp)
 
 ### 协议分布式事务处理过程的三个组件
 
@@ -40,7 +40,7 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
 - Transaction Manager (TM)： 控制全局事务的边界，负责开启一个全局事务，并最终发起全局提交或全局回滚的决议；
 - Resource Manager (RM)： 控制分支事务，负责分支注册、状态汇报，并接收事务协调器的指令，驱动分支（本地）事务的提交和回滚。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_08.png)
+![](../../../../_assets/78027704dcd12ad2ab760f92.webp)
 
 ### 一个典型的分布式事务过程
 
@@ -50,7 +50,7 @@ Seata 是一款开源的分布式事务解决方案，致力于提供高性能�
 - TM 向 TC 发起针对 XID 的全局提交或回滚决议；
 - TC 调度 XID 下管辖的全部分支事务完成提交或回滚请求。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_09.png)
+![](../../../../_assets/983748c8e4ec87add8a861d7.webp)
 
 ## seata-server的安装与配置
 
@@ -183,7 +183,7 @@ INSERT INTO `seat-account`.`account` (`id`, `user_id`, `total`, `used`, `residue
 
 ### 完整数据库示意图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_01.png)
+![](../../../../_assets/f4118e1946b4776b9d3798f1.webp)
 
 ## 制造一个分布式事务问题
 
@@ -359,11 +359,11 @@ public class OrderServiceImpl implements OrderService {
 
 - 数据库初始信息状态：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_02.png)
+![](../../../../_assets/35f2e451fc91ce38704ea64e.webp)
 
 - 调用接口进行下单操作后查看数据库：http://localhost:8180/order/create?userId=1&productId=1&count=10&money=100
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_03.png)
+![](../../../../_assets/382f716dcc5295c4534a642b.webp)
 
 - 我们在seata-account-service中制造一个超时异常后，调用下单接口：
 
@@ -399,7 +399,7 @@ public class AccountServiceImpl implements AccountService {
 
 - 此时我们可以发现下单后数据库数据并没有任何改变；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_03.png)
+![](../../../../_assets/382f716dcc5295c4534a642b.webp)
 
 - 我们可以在seata-order-service中注释掉@GlobalTransactional来看看没有Seata的分布式事务管理会发生什么情况：
 
@@ -426,7 +426,7 @@ public class OrderServiceImpl implements OrderService {
 
 - 由于seata-account-service的超时会导致当库存和账户金额扣减后订单状态并没有设置为已经完成，而且由于远程调用的重试机制，账户余额还会被多次扣减。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_seata_04.png)
+![](../../../../_assets/8c937cf3c9320dbe0bc89d4d.webp)
 
 ## 参考资料
 

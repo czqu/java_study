@@ -15,7 +15,7 @@ Kubernetes 网络架构是云原生基础设施的核心组成部分，涵盖了
 
 Kubernetes 网络需要应对容器环境下的动态变化和多样化需求。下图总结了容器网络的主要挑战及对应解决方案。
 
-![容器网络挑战与对应解决方案](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/challenges-and-solutions.svg)
+![容器网络挑战与对应解决方案](../../../../_assets/8445a1fbce6791f98d52aac8.svg)
 
 Kubernetes 网络设计遵循以下核心原则：
 
@@ -29,7 +29,7 @@ Kubernetes 网络设计遵循以下核心原则：
 
 Kubernetes 网络模型分为多个层次，便于理解各组件的职责和作用。下图展示了网络层次结构及通信对象。
 
-![Kubernetes 网络模型层次与通信对象](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/network-model-layers.svg)
+![Kubernetes 网络模型层次与通信对象](../../../../_assets/b9c847d76294a828dcd4a172.svg)
 
 ### 集群网络 (Cluster Network)
 
@@ -50,7 +50,7 @@ Kubernetes 网络模型分为多个层次，便于理解各组件的职责和作
 
 Kubernetes 支持多种通信模式，满足不同场景下的流量需求。下图展示了主要通信模式及其实现机制。
 
-![Kubernetes 四种通信模式及其实现机制](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/communication-patterns.svg)
+![Kubernetes 四种通信模式及其实现机制](../../../../_assets/70ae380f4f8bc4db0c1f50cb.svg)
 
 ### Pod-to-Pod 通信
 
@@ -67,17 +67,17 @@ Kubernetes 支持多种通信模式，满足不同场景下的流量需求。下
 
 Service 是 Kubernetes 网络的核心抽象，支持多种访问模型。下图展示了 Service 类型与网络实现的关系。
 
-![Service 类型与网络实现](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/service-types-and-implementations.svg)
+![Service 类型与网络实现](../../../../_assets/1cf20eed608895735865b47b.svg)
 
 Service 的 Endpoint 与网络拓扑如下图所示，便于理解流量分发过程。
 
-![Service、Endpoints 与 Pod 的网络拓扑](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/service-endpoint-topology.svg)
+![Service、Endpoints 与 Pod 的网络拓扑](../../../../_assets/f6237c02e12954ced9058990.svg)
 
 ## 网络策略与安全机制
 
 Kubernetes 通过 NetworkPolicy 实现细粒度流量控制和零信任安全。下图展示了 NetworkPolicy 的模型结构。
 
-![NetworkPolicy 模型结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/networkpolicy-model.svg)
+![NetworkPolicy 模型结构](../../../../_assets/3ee63c34729d1f16dd57b13c.svg)
 
 以下是一个典型的零信任 NetworkPolicy 配置示例：
 
@@ -116,7 +116,7 @@ spec:
 
 Kubernetes 支持多种 CNI 网络插件，满足不同场景下的性能、安全和运维需求。下图展示了主流插件分类及其网络模型。
 
-![CNI 插件分类：网络模型与主流实现](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/cni-plugin-classification.svg)
+![CNI 插件分类：网络模型与主流实现](../../../../_assets/20ee123f0429e56e7cb669c8.svg)
 
 选择网络插件时需综合考虑性能、安全、可观测性、运维复杂度和云兼容性等因素。下表对比了主流插件的关键维度。
 
@@ -139,7 +139,7 @@ Kubernetes 支持多种 CNI 网络插件，满足不同场景下的性能、安�
 
 Kubernetes 网络架构从单体应用逐步演进到微服务和云原生模式。下图展示了架构演进过程及网络复杂度提升。
 
-![网络架构演进：从单体到微服务](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/network-architecture-evolution.svg)
+![网络架构演进：从单体到微服务](../../../../_assets/0a0a1dfe9f0036e0c82e47e7.svg)
 
 当前云原生网络发展趋势主要包括：
 
@@ -154,7 +154,7 @@ Kubernetes 网络架构从单体应用逐步演进到微服务和云原生模式
 
 系统性排查方法有助于快速定位和解决网络问题。下图展示了故障排查流程。
 
-![网络故障排查流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/networking/overview/network-troubleshooting-flow.svg)
+![网络故障排查流程](../../../../_assets/9f4a04b3824263d995d49036.svg)
 
 常用诊断工具如下，便于实际运维排查：
 

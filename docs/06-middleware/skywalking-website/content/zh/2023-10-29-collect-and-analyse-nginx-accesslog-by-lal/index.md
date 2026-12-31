@@ -122,7 +122,7 @@ rules:
 ```
 经过 LAL 处理后，我们已经可以在日志面板看到日志信息了，接下来我们将对 LAL 中提取的指标进行进一步分析：
 
-![nginx-log](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-10-29-collect-and-analyse-nginx-accesslog-by-lal/nginx-log.jpg)
+![nginx-log](../../../../../_assets/a8b1424ca58162cd80695082.webp)
 
 ### MAL定义
 在 MAL 中，我们可以对上一步 LAL 中提取的指标进行进一步的分析聚合，下面的例子里：
@@ -148,7 +148,7 @@ metricsRules:
 ```
 最后，我们便可以来到 SkyWalking UI 页面新建 Nginx 仪表板，使用刚刚 MAL 中定义的指标信息创建 Nginx Dashboard（也可以通过上文提到[仓库](https://github.com/weixiang1862/nginx-fluent-bit)中的 dashboard.json 直接导入测试）：
 
-![nginx-metric](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-10-29-collect-and-analyse-nginx-accesslog-by-lal/nginx-metric.jpg)
+![nginx-metric](../../../../../_assets/b08ada15986cb7da32f60b3d.webp)
 
 ## 参考文档
 - [Fluent Bit lua Filter](https://docs.fluentbit.io/manual/pipeline/filters/lua)

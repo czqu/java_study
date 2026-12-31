@@ -104,7 +104,7 @@ clubbedTroll.fleeBattle(); // The troll shrieks in horror and runs away!
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/decorator/etc/decorator.urm.png "Decorator pattern class diagram")
+![alt text](../../../../../_assets/a76154de68f967ae8cf9c265.webp "Decorator pattern class diagram")
 
 ## 适用性
 使用装饰者

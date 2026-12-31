@@ -104,7 +104,7 @@ a keyboard.
 File security is hard, and operates on many level. What is it you're
 trying to secure against?
 
-[![$5 wrench](https://imgs.xkcd.com/comics/security.png)](https://xkcd.com/538/)
+[![$5 wrench](../../../_assets/1dfd9f6409fccd5316779b99.webp)](https://xkcd.com/538/)
 
  - Offline attacks (someone steals your laptop while it's off): turn on
    full disk encryption. ([cryptsetup +

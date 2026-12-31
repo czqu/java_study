@@ -35,7 +35,7 @@ In plain words
 
 Flowchart
 
-![Filterer flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/filterer/etc/filterer-flowchart.png)
+![Filterer flowchart](../../../_assets/be37ed87553f9286dd65af51.webp)
 
 ## Programmatic Example of Filterer Pattern in Java
 

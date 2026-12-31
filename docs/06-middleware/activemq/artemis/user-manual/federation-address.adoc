@@ -16,14 +16,14 @@ Just add the needed permissions to the address for the downstream broker.
 The same applies for downstream configurations.
 
 .Address Federation
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federation-address.png[]
+image::../../../../_assets/e71274cbaa157e412f75d2d4.webp[]
 
 == Topology Patterns
 
 === Symmetric
 
 .Address Federation - Symmetric
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federation-address-symetric.png[]
+image::../../../../_assets/0a39e4a9d279388598f2802a.webp[]
 
 As seen above, a publisher and consumer are connected to each broker.
 Queues _(consumers of those queues)_ can receive messages published by either publisher.
@@ -34,7 +34,7 @@ If `max-hops` is not configured correctly, consumers will get multiple copies of
 === Full Mesh
 
 .Address Federation - Full Mesh
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federation-address-complete-graph.png[]
+image::../../../../_assets/f5765941e9a5bb624e41e722.webp[]
 
 This setup is identical to symmetric above.
 All brokers are symmetrically federating each other, creating a full mesh.
@@ -48,7 +48,7 @@ If `max-hops` is not configured correctly, consumers will get multiple copies of
 === Ring
 
 .Address Federation - Ring
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federation-address-ring.png[]
+image::../../../../_assets/41c605af21ecb5425163f28c.webp[]
 
 In a ring of brokers each federated address is `upstream` to just one other in the ring.
 To avoid the cyclic issue, it is important to set `max-hops` to `n - 1` where `n` is the number of nodes in the ring.
@@ -60,7 +60,7 @@ If a single broker fails then the ring fails.
 === Fan out
 
 .Address Federation - Fan Out
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/federation-address-fan-out.png[]
+image::../../../../_assets/c6b81ef68e019058ee6f41d8.webp[]
 
 One main address (requires no configuration) is linked to a tree of downstream federated addresses.
 The tree can extend to any depth and can be extended further without needing to re-configure existing brokers.

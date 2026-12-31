@@ -6,7 +6,7 @@
 
 ## 运行模型
 
-![datax-transformer-workflow](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/transformer-workflow.svg)
+![datax-transformer-workflow](../../../../_assets/563a8fdbf6427c4f6fa1853a.svg)
 
 ## UDF手册
 1. dx_substr

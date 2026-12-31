@@ -1,6 +1,6 @@
 author: GoodCoder666, Ir1d, H-J-Granger, NachtgeistW, StudyingFather, Enter-tainer, abc1763613206, Anti-Li, shenyouran, Chrogeek, SukkaW, Henry-ZHR, Early0v0, andylizf, tootal, Marcythm, CoelacanthusHex, indevn, qinyihao, peasoft
 
-![头图](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-header.png)
+![头图](../../../../_assets/6c54444ca844809507322088.webp)
 
 本章主要介绍了在 Windows 系统下使用 Windows Subsystem for Linux 运行 Linux 环境的方法．
 
@@ -104,7 +104,7 @@ Windows 10 在一周年更新时推出了 Linux 子系统（WSL），在 2020 �
 
 使用图形界面：
 
-![Windows 功能](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-windows-features.png)
+![Windows 功能](../../../../_assets/73fd688d1f561fee8436eed4.webp)
 
 1.  打开「控制面板」
 
@@ -137,7 +137,7 @@ wsl --set-default-version 2
 
 #### 安装 WSL 分发版
 
-![搜索页](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-search-page.png)
+![搜索页](../../../../_assets/60c7ea27ee993065c51cd698.webp)
 
 进入 Microsoft Store，搜索「Ubuntu」，然后选择「Ubuntu」，点击「安装」．也可打开 [Ubuntu 的商店页面](https://www.microsoft.com/zh-cn/p/ubuntu/9nblggh4msv6)．
 
@@ -318,7 +318,7 @@ $ sudo service xrdp restart
 
 为了防止和计算机原有的远程桌面冲突，需要更换默认端口．
 
-![不换端口的结果](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-result-of-not-changing-ports.png)
+![不换端口的结果](../../../../_assets/153ca9d42a1543acd85aee53.png)
 
 运行命令 `sudo sed -i 's/port=[0-9]\{1,5\}/port=otherport/' /etc/xrdp/xrdp.ini`，其中 `otherport` 为其他端口（如 `3390`）．
 
@@ -328,9 +328,9 @@ $ sudo service xrdp restart
 
 运行 `sudo service xrdp restart`，然后去开始菜单，用 `localhost:otherport` 来访问．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-login-using-non-root.png)
+![](../../../../_assets/f0785826423c126a88264b8a.png)
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-first-login.png)
+![](../../../../_assets/08cec5e3fc46235f39a426f0.webp)
 
 ### 使用 Xming 连接
 
@@ -344,11 +344,11 @@ $ sudo service xrdp restart
 
 从 [Xming X Server 下载地址](https://sourceforge.net/projects/xming/) 下载最新的 Xming Server，然后安装：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-xming-setup-wizard.png)
+![](../../../../_assets/fd8c521a21c7ed8d60e6dc42.webp)
 
 如果安装完后忘记勾选 Launch Xming，需在开始菜单里打开 Xming：
 
-![别忘了！](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-xming.png)
+![别忘了！](../../../../_assets/007048fcc6d3b3a7b33f48c6.webp)
 
 之后再回到 Ubuntu，键入如下指令：
 
@@ -356,7 +356,7 @@ $ sudo service xrdp restart
 $ DISPLAY=:0 xterm
 ```
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-open-xterm.png)
+![](../../../../_assets/7ecea14b5694ca93c56178c2.png)
 
 如果使用了 xfce4，可以在弹出的窗口中使用如下命令激活 xfce4：
 
@@ -364,11 +364,11 @@ $ DISPLAY=:0 xterm
 $ xfce4-session
 ```
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-open-xfce4-session.png)
+![](../../../../_assets/5d51fc024f338e2f0b84ce0c.png)
 
 运行结果如图．（在 Xming 中使用<kbd>Ctrl</kbd>+<kbd>C</kbd>就可以退出该界面．）
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/wsl-xfce.png)
+![](../../../../_assets/25f4fa43988b244d247691b1.webp)
 
 ### WSL 与 Windows 文件的互访问
 

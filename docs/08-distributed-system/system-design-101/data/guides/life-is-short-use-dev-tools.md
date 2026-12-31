@@ -11,7 +11,7 @@ tags:
   - "Dev Tools"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0256-life-is-short-use-dev-tools.png)
+![](../../../../_assets/bc54e4a569c3975ccbfbdd50.webp)
 
 The right dev tool can save you precious time, energy, and perhaps the weekend as well.
 

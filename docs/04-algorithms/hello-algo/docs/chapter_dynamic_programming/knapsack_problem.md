@@ -10,7 +10,7 @@
 
 观察下图，由于物品编号 $i$ 从 $1$ 开始计数，数组索引从 $0$ 开始计数，因此物品 $i$ 对应重量 $wgt[i-1]$ 和价值 $val[i-1]$ 。
 
-![0-1 背包的示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_example.svg)
+![0-1 背包的示例数据](../../../../_assets/5bb3d5f1271a9d09d141e05e.svg)
 
 我们可以将 0-1 背包问题看作一个由 $n$ 轮决策组成的过程，对于每个物体都有不放入和放入两种决策，因此该问题满足决策树模型。
 
@@ -64,7 +64,7 @@ $$
 
 观察递归树，容易发现其中存在重叠子问题，例如 $dp[1, 10]$ 等。而当物品较多、背包容量较大，尤其是相同重量的物品较多时，重叠子问题的数量将会大幅增多。
 
-![0-1 背包问题的暴力搜索递归树](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dfs.svg)
+![0-1 背包问题的暴力搜索递归树](../../../../_assets/12e39dff640e86015f62fc7a.svg)
 
 ### 方法二：记忆化搜索
 
@@ -78,7 +78,7 @@ $$
 
 下图展示了在记忆化搜索中被剪掉的搜索分支。
 
-![0-1 背包问题的记忆化搜索递归树](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dfs_mem.svg)
+![0-1 背包问题的记忆化搜索递归树](../../../../_assets/f4d2459bba93dfdbe2ee1059.svg)
 
 ### 方法三：动态规划
 
@@ -91,46 +91,46 @@ $$
 如下图所示，时间复杂度和空间复杂度都由数组 `dp` 大小决定，即 $O(n \times cap)$ 。
 
 === "<1>"
-    ![0-1 背包问题的动态规划过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step1.svg)
+    ![0-1 背包问题的动态规划过程](../../../../_assets/54cdc568ea3769fb099ddb05.svg)
 
 === "<2>"
-    ![knapsack_dp_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step2.svg)
+    ![knapsack_dp_step2](../../../../_assets/4df4edf04aa02cdb8f808468.svg)
 
 === "<3>"
-    ![knapsack_dp_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step3.svg)
+    ![knapsack_dp_step3](../../../../_assets/626cd68a9be72d91a658dd6f.svg)
 
 === "<4>"
-    ![knapsack_dp_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step4.svg)
+    ![knapsack_dp_step4](../../../../_assets/db1fa21a00cccf5ddba45169.svg)
 
 === "<5>"
-    ![knapsack_dp_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step5.svg)
+    ![knapsack_dp_step5](../../../../_assets/15d8d569a20f2aed27c187fa.svg)
 
 === "<6>"
-    ![knapsack_dp_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step6.svg)
+    ![knapsack_dp_step6](../../../../_assets/daed8105d0591afebe1facec.svg)
 
 === "<7>"
-    ![knapsack_dp_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step7.svg)
+    ![knapsack_dp_step7](../../../../_assets/8aad401c6da5211332e3fc32.svg)
 
 === "<8>"
-    ![knapsack_dp_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step8.svg)
+    ![knapsack_dp_step8](../../../../_assets/5d895f30c383469449d5950c.svg)
 
 === "<9>"
-    ![knapsack_dp_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step9.svg)
+    ![knapsack_dp_step9](../../../../_assets/3474ecf22497fb2fb2b1af5f.svg)
 
 === "<10>"
-    ![knapsack_dp_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step10.svg)
+    ![knapsack_dp_step10](../../../../_assets/c2e3455b9ea1df825236edae.svg)
 
 === "<11>"
-    ![knapsack_dp_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step11.svg)
+    ![knapsack_dp_step11](../../../../_assets/6df8f248647e25b37f3bb21e.svg)
 
 === "<12>"
-    ![knapsack_dp_step12](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step12.svg)
+    ![knapsack_dp_step12](../../../../_assets/9639593b68d043aad6499ce9.svg)
 
 === "<13>"
-    ![knapsack_dp_step13](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step13.svg)
+    ![knapsack_dp_step13](../../../../_assets/ba0b86cb788ef84ef59ad04f.svg)
 
 === "<14>"
-    ![knapsack_dp_step14](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_step14.svg)
+    ![knapsack_dp_step14](../../../../_assets/5194df82299bb7cafac59d7d.svg)
 
 ### 空间优化
 
@@ -144,22 +144,22 @@ $$
 下图展示了在单个数组下从第 $i = 1$ 行转换至第 $i = 2$ 行的过程。请思考正序遍历和倒序遍历的区别。
 
 === "<1>"
-    ![0-1 背包的空间优化后的动态规划过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_comp_step1.svg)
+    ![0-1 背包的空间优化后的动态规划过程](../../../../_assets/af85b1094dee32fada9739fe.svg)
 
 === "<2>"
-    ![knapsack_dp_comp_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_comp_step2.svg)
+    ![knapsack_dp_comp_step2](../../../../_assets/639b6f9025ebc7bb741cdeb7.svg)
 
 === "<3>"
-    ![knapsack_dp_comp_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_comp_step3.svg)
+    ![knapsack_dp_comp_step3](../../../../_assets/ac6336caf8cc183643204e66.svg)
 
 === "<4>"
-    ![knapsack_dp_comp_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_comp_step4.svg)
+    ![knapsack_dp_comp_step4](../../../../_assets/8d2b2eef9841af102aab75e4.svg)
 
 === "<5>"
-    ![knapsack_dp_comp_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_comp_step5.svg)
+    ![knapsack_dp_comp_step5](../../../../_assets/f15792b63fd12c257b4a11cd.svg)
 
 === "<6>"
-    ![knapsack_dp_comp_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/knapsack_problem.assets/knapsack_dp_comp_step6.svg)
+    ![knapsack_dp_comp_step6](../../../../_assets/59a7a3a4fa3c242e93ebf9c7.svg)
 
 在代码实现中，我们仅需将数组 `dp` 的第一维 $i$ 直接删除，并且把内循环更改为倒序遍历即可：
 

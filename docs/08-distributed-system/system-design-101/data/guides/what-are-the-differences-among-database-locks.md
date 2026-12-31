@@ -11,7 +11,7 @@ tags:
   - "Concurrency Control"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0022-9-types-of-database-locks.png)
+![](../../../../_assets/eb9cb3d066b6b2b3c0023ee0.webp)
 
 In database management, locks are mechanisms that prevent concurrent access to data to ensure data integrity and consistency.
 

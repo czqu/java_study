@@ -142,11 +142,11 @@ curl "http://127.0.0.1:9080/anything"
 
 导航到 Zipkin Web UI [http://127.0.0.1:9411/zipkin](http://127.0.0.1:9411/zipkin) 并点击 __Run Query__，你应该看到一个与请求对应的 trace：
 
-![来自请求的追踪](https://static.api7.ai/uploads/2024/01/23/MaXhacYO_zipkin-run-query.png)
+![来自请求的追踪](../../../../../../_assets/f9b010d5d66633f517900c60.webp)
 
 点击 __Show__ 查看更多 trace 细节：
 
-![v2 trace span](https://static.api7.ai/uploads/2024/01/23/3SmfFq9f_trace-details.png)
+![v2 trace span](../../../../../../_assets/b68f7ee13d62830e4214627a.webp)
 
 请注意，使用 span 版本 2 时，每个被 trace 的请求会创建以下 span：
 
@@ -180,7 +180,7 @@ curl "http://127.0.0.1:9080/anything"
 
 在 Zipkin Web UI 中，你应该看到一个具有以下细节的新 trace：
 
-![v1 trace span](https://static.api7.ai/uploads/2024/01/23/OPw2sTPa_v1-trace-spans.png)
+![v1 trace span](../../../../../../_assets/c0d1b11cdcd79fecc0c5456f.webp)
 
 请注意，使用较旧的 span 版本 1 时，每个被追踪的请求会创建以下 span：
 
@@ -239,11 +239,11 @@ curl "http://127.0.0.1:9080/anything"
 
 导航到 Jaeger Web UI [http://127.0.0.1:16686](http://127.0.0.1:16686)，选择 APISIX 作为服务，并点击 __Find Traces__，你应该看到一个与请求对应的 trace：
 
-![jaeger trace](https://static.api7.ai/uploads/2024/01/23/X6QdLN3l_jaeger.png)
+![jaeger trace](../../../../../../_assets/1f5fcaee55e931c2898b90e2.webp)
 
 同样地，一旦点击进入一个追踪，你应该会找到更多 span 细节：
 
-![jaeger 细节](https://static.api7.ai/uploads/2024/01/23/iP9fXI2A_jaeger-details.png)
+![jaeger 细节](../../../../../../_assets/9c5cea66b7144efbbd9647fd.webp)
 
 ### 在日志中使用追踪变量
 

@@ -12,7 +12,7 @@
 
 网站地址：https://topjavaer.cn
 
-![](http://img.topjavaer.cn/img/image-20221030165150524.png)
+![](../../_assets/f4c6a4de5172b28996fe9c87.webp)
 
 # 仓库相关
 
@@ -26,17 +26,17 @@
 
 如果大家想要实时关注我更新的文章以及分享的干货的话，可以关注我的**公众号『 程序员大彬 』**，后台回复『 PDF 』可以**下载最新版本的大厂高频面试题目PDF版本**。
 
-<div align="center"><img src="http://img.topjavaer.cn/img/公众号.jpg" style="zoom:90%;" />
+<div align="center"><img src="../../_assets/ad4d406e0b2cd15dd6ca635f.webp" style="zoom:90%;" />
     <p>个人公众号</p>
 </div>
 <p align="center">
     <br>
-    <a href="http://img.topjavaer.cn/img/个人微信索隆（交流群）.png"><img src="http://img.topjavaer.cn/img/微信交流群.png" alt="微信交流群"></a>
-<a href="http://img.topjavaer.cn/img/公众号.jpg"><img src="http://img.topjavaer.cn/img/公众号.png" alt="公众号"></a>
-  <a href="https://www.zhihu.com/people/dai-shu-bin-13"><img src="http://img.topjavaer.cn/img/知乎.png" alt="知乎"></a>
-       <a href="https://www.nowcoder.com/profile/8683776/myDiscussPost"><img src="http://img.topjavaer.cn/img/牛客网.png" alt="牛客网"></a>
-       <a href="https://juejin.cn/user/201965869218574/posts"><img src="http://img.topjavaer.cn/img/掘金.png" alt="掘金"></a>
-           <a href="https://github.com/Tyson0314/java-books"><img src="http://img.topjavaer.cn/img/免费计算机电子书籍.png" alt="免费PDF"></a>
+    <a href="http://img.topjavaer.cn/img/个人微信索隆（交流群）.png"><img src="../../_assets/4cd4bb385d95a9f1ef050cfa.png" alt="微信交流群"></a>
+<a href="http://img.topjavaer.cn/img/公众号.jpg"><img src="../../_assets/33a89bcaab64c9b9ed6a8417.png" alt="公众号"></a>
+  <a href="https://www.zhihu.com/people/dai-shu-bin-13"><img src="../../_assets/007114b04b9417821fb6771c.png" alt="知乎"></a>
+       <a href="https://www.nowcoder.com/profile/8683776/myDiscussPost"><img src="../../_assets/b36efbae9b985fcca2b5f56e.png" alt="牛客网"></a>
+       <a href="https://juejin.cn/user/201965869218574/posts"><img src="../../_assets/23f90c57eefa11f8c7e5089b.png" alt="掘金"></a>
+           <a href="https://github.com/Tyson0314/java-books"><img src="../../_assets/26b6852da7daf56932383e44.png" alt="免费PDF"></a>
         </p>
 
 
@@ -377,7 +377,7 @@
 
 如果想进**技术、面试交流群**，可以扫描下方二维码加我微信，**备注加群**，我拉你进群，群里有BAT大佬，互相学习~
 
-<div align="center"><img src="http://img.topjavaer.cn/img/202306241420398.png" style="zoom:60%;" />
+<div align="center"><img src="../../_assets/ee281d72373315a9f1a6347a.webp" style="zoom:60%;" />
     <p></p>
 </div>
 
@@ -390,7 +390,7 @@
 
 | 微信                                          | 支付宝                                            |
 | --------------------------------------------- | ------------------------------------------------- |
-| ![](http://img.topjavaer.cn/img/微信收款.png) | ![](http://img.topjavaer.cn/img/支付宝赞赏码.png) |
+| ![](../../_assets/8e3ab64e5b9dcacbc463a444.webp) | ![](../../_assets/fbddeecf25bde94328883f15.webp) |
 
 每笔赞赏我会在下面记录下来，感谢你们，我会更加努力，砥砺前行~
 

@@ -23,11 +23,11 @@ ActiveMQ 5.0 takes a hybrid approach, allowing messages to pass from producer to
 
 When Message Consumers are both active and fast - keeping up with the Message Producer
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/DispatchFastConsumers.png)  
+![](../../../../../../_assets/f508c1e8da1363a052926c0d.webp)  
 
 If a Consumer becomes active after messages are pending from the store for it, or it's slower than the producer, then messages are paged in to the dispatch queue from a pending cursor: 
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/DispatchSlowConsumers.png)
+![](../../../../../../_assets/4945aff619d60e53fc8d5aa6.webp)
 
 ### Types of Cursor
 
@@ -35,19 +35,19 @@ The default message cursor type in ActiveMQ 5.0 is Store based.  It behaves as
 
 #### VM Cursor
 
-The VM Cursor is how ActiveMQ 4.x works: references to a message are held in memory, and passed to the dispatch queue when needed. This can be very fast, but also has the downside of not being able to handle very slow consumers or consumers that have been inactive for a long time: ![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/VMCursor.png)
+The VM Cursor is how ActiveMQ 4.x works: references to a message are held in memory, and passed to the dispatch queue when needed. This can be very fast, but also has the downside of not being able to handle very slow consumers or consumers that have been inactive for a long time: ![](../../../../../../_assets/b33a7be44bd76058c0c23452.webp)
 
 #### File based Cursor
 
 The File based Cursor is dervied from the VM Cursor.  When memory in the broker reaches its limit, it can page messages to temporary files on disk. This type of cursor can be used when the message store might be relatively slow, but consumers are generally fast. By buffering to disk, it allows the message broker to handle message bursts from producers without resorting to paging in from slow storage: 
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/FileCursor.png)
+![](../../../../../../_assets/30e4db79069143e79411c700.webp)
 
 #### Paging for Non-Persistent Messages
 
 The store based cursor also handles cursors for non-persistent messages, which are not stored in the message store. Non-persistent messages are passed directly to the cursor, so the store based cursor embeds a file based cursor just for these types of messages: 
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/NonPersistentMsgs.png)
+![](../../../../../../_assets/7baed3701b27bf6f1f38a123.webp)
 
 ### Configuring Cursors
 

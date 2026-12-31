@@ -26,7 +26,7 @@ OAuth 2.0是用于授权的行业标准协议。OAuth 2.0为简化客户端开�
 
 ### 授权码模式
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_01.png)
+![](../../../../_assets/a97c2ff44c2a52f435428562.png)
 
 - (A)客户端将用户导向认证服务器；
 - (B)用户在认证服务器进行登录并授权；
@@ -36,7 +36,7 @@ OAuth 2.0是用于授权的行业标准协议。OAuth 2.0为简化客户端开�
 
 ### 密码模式
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_02.png)
+![](../../../../_assets/e2cebdb9080afc83deb9d98b.png)
 
 - (A)客户端从用户获取用户名和密码；
 - (B)客户端通过用户的用户名和密码访问认证服务器；
@@ -233,11 +233,11 @@ public class UserController {
 - 在浏览器访问该地址进行登录授权：http://localhost:9401/oauth/authorize?response_type=code&client_id=admin&redirect_uri=http://www.baidu.com&scope=all&state=normal
 - 输入账号密码进行登录操作：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_03.png)
+![](../../../../_assets/bb4e6a0620e9a04974b6762a.png)
 
 - 登录后进行授权操作：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_04.png)
+![](../../../../_assets/a210fa0c8294de505078e176.png)
 
 - 之后会浏览器会带着授权码跳转到我们指定的路径：
 
@@ -249,15 +249,15 @@ https://www.baidu.com/?code=eTsADY&state=normal
 
 - 使用Basic认证通过client_id和client_secret构造一个Authorization头信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_05.png)
+![](../../../../_assets/35c1f32185852a6d34a7685c.webp)
 
 - 在body中添加以下参数信息，通过POST请求获取访问令牌；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_06.png)
+![](../../../../_assets/39c59dbe2f206612ca5bd497.webp)
 
 - 在请求头中添加访问令牌，访问需要登录认证的接口进行测试，发现已经可以成功访问：http://localhost:9401/user/getCurrentUser
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_07.png)
+![](../../../../_assets/b25da4fd0cf148e85842aa01.webp)
 
 ### 密码模式使用
 
@@ -265,11 +265,11 @@ https://www.baidu.com/?code=eTsADY&state=normal
 
 - 使用Basic认证通过client_id和client_secret构造一个Authorization头信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_05.png)
+![](../../../../_assets/35c1f32185852a6d34a7685c.webp)
 
 - 在body中添加以下参数信息，通过POST请求获取访问令牌；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spingcloud_security_08.png)
+![](../../../../_assets/d6a7e13f90dfeedeeece8bd1.webp)
 
 ## 使用到的模块
 

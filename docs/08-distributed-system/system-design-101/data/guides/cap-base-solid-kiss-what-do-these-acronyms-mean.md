@@ -13,7 +13,7 @@ tags:
 
 The diagram below explains the common acronyms in system designs.
 
-![diagram](https://assets.bytebytego.com/diagrams/0350-cap-base-solid-kiss.png)
+![diagram](../../../../_assets/6a402e8a869f3d480b29443f.webp)
 
 *   **CAP**
 

@@ -93,7 +93,7 @@ Java 允许在 Mapper 接口中声明重载方法，但 MyBatis 查找映射语�
 5. JDBC 执行 SQL，`ResultSetHandler` 将结果映射为对象。
 6. `Executor` 按规则缓存并返回结果。
 
-![MyBatis 启动时注册映射，执行查询时按参数生成 BoundSql，缓存未命中后绑定参数、执行 SQL 并映射结果](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/mybatis/images/mybatis-interview/mybatis-query-execution.svg)
+![MyBatis 启动时注册映射，执行查询时按参数生成 BoundSql，缓存未命中后绑定参数、执行 SQL 并映射结果](../../../../../../_assets/ed658725c0e893196bfeb2ed.svg)
 
 插件可能包裹 `Executor`、`StatementHandler`、`ParameterHandler` 和 `ResultSetHandler`，因此分页、审计和 SQL 改写可能插入这条链路。
 
@@ -236,7 +236,7 @@ MyBatis 解析动态 SQL 时，会把 XML 节点构造成一棵 `SqlNode` 组合
 
 例如，先用一条 SQL 查出 3 笔订单。要拿到每笔订单的明细，可以逐单查，也可以把 3 个订单 ID 放进同一个 `IN` 条件里批量查。
 
-![查 3 笔订单，逐单查明细共需 4 条 SQL，用 IN 批量查明细共需 2 条](https://oss.javaguide.cn/github/javaguide/system-design/framework/mybatis/mybatis-orders-batch-details.webp)
+![查 3 笔订单，逐单查明细共需 4 条 SQL，用 IN 批量查明细共需 2 条](../../../../../../_assets/bf58740fd627c8d98c5fe9e7.webp)
 
 Join 也不是越多越好。一对多层级较深时，笛卡尔积会让结果集急剧增大，分两次批量查询往往更容易控制。
 
@@ -297,7 +297,7 @@ MyBatis 默认使用 `EnumTypeHandler` 按枚举名称存储，例如 `ACTIVE`�
 
 假设同一个 Mapper 连续两次按 ID 查询同一位用户，期间没有更新数据或清空缓存。下面比较两次调用共用一个 `SqlSession` 和各用一个新 `SqlSession` 的情况。
 
-![使用 MyBatis 默认一级缓存时，两次相同查询共用会话只查库一次，分属两个新会话则查库两次](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/mybatis/images/mybatis-interview/mybatis-session-cache-scope.svg)
+![使用 MyBatis 默认一级缓存时，两次相同查询共用会话只查库一次，分属两个新会话则查库两次](../../../../../../_assets/6fc689d6932d674ad0b8d123.svg)
 
 因此，同一个 Service 方法中连续调用两次 Mapper，如果没有进入 Spring 事务，不能假设它们一定共享一级缓存。也不应为了“命中缓存”随意扩大事务范围，事务长度仍应由业务一致性决定。
 

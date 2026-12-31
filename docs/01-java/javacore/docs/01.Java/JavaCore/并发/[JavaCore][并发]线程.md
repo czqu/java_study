@@ -39,7 +39,7 @@ permalink: /pages/98284130/
 - 线程比进程划分更细，所以执行开销更小，并发性更高
 - 进程是一个实体，拥有独立的资源；而同一个进程中的多个线程共享进程的资源。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/concurrent/processes-vs-threads.jpg)
+![](../../../../../../_assets/f10449f7eeae87b90906d536.webp)
 
 JVM 在单个进程中运行，JVM 中的线程共享属于该进程的堆。这就是为什么几个线程可以访问同一个对象。线程共享堆并拥有自己的堆栈空间。这是一个线程如何调用一个方法以及它的局部变量是如何保持线程安全的。但是堆不是线程安全的并且为了线程安全必须进行同步。
 
@@ -727,7 +727,7 @@ public class Piped {
 
 ## 线程生命周期
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/08/bbb471da0cb743b088dc9fe58ec57993.png)
+![](../../../../../../_assets/aa3e01630f6c0e6f2f60cf33.webp)
 
 `java.lang.Thread.State` 中定义了 **6** 种不同的线程状态，在给定的一个时刻，线程只能处于其中的一个状态。
 

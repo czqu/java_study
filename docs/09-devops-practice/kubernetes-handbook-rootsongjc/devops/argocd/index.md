@@ -29,7 +29,7 @@ Argo CD 遵循 GitOps 原则，其中应用定义、配置和环境是声明式�
 
 Argo CD 采用微服务架构运行在 Kubernetes 上。下图展示了主要组件及其交互关系，有助于理解整体系统设计。
 
-![Argo CD 核心架构：用户经 CLI / Web UI 调用 API Server，API Server 与 Application Controller 共用 Repository Server 与 Redis，Controller 把 Application 资源协调到目标集群](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/argocd-core-architecture.svg)
+![Argo CD 核心架构：用户经 CLI / Web UI 调用 API Server，API Server 与 Application Controller 共用 Repository Server 与 Redis，Controller 把 Application 资源协调到目标集群](../../../../_assets/734711adc2e9c1f818074f0c.svg)
 
 ## 核心组件
 
@@ -49,7 +49,7 @@ API Server 为 Web UI、CLI 和 CI/CD 系统提供 gRPC/REST API，是用户和�
 
 API Server 的配置通过 `argocd-cmd-params-cm` ConfigMap 处理，包括认证设置、TLS 配置、Redis 连接等。
 
-![API Server 组件结构：argocd-server 对外处理 REST / gRPC API 并提供 Web UI，对内使用 Dex、Repository、Kubernetes 客户端并管理 Application 资源](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/api-server-component.svg)
+![API Server 组件结构：argocd-server 对外处理 REST / gRPC API 并提供 Web UI，对内使用 Dex、Repository、Kubernetes 客户端并管理 Application 资源](../../../../_assets/990226e9692d209ed8692f18.svg)
 
 ### Application Controller (argocd-application-controller)
 
@@ -65,7 +65,7 @@ Application Controller 持续监控应用并比较实际状态与期望目标状
 
 控制器通过 ConfigMap 配置，包括协调时机、自愈设置、并行限制等。
 
-![Application Controller 组件结构：监听 Application 资源，使用 Repository 与 Kubernetes 客户端，维护 Live State Cache，通过状态比较执行同步操作](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/application-controller-component.svg)
+![Application Controller 组件结构：监听 Application 资源，使用 Repository 与 Kubernetes 客户端，维护 Live State Cache，通过状态比较执行同步操作](../../../../_assets/d40f7363ead81b7546c072ff.svg)
 
 ### Repository Server (argocd-repo-server)
 
@@ -79,7 +79,7 @@ Repository Server 负责维护 Git 仓库的本地缓存并生成 Kubernetes man
 - 为其他组件提供 manifest 生成服务
 - 与配置管理插件（CMPs）集成
 
-![Repository Server 组件结构：克隆 Git 仓库，使用 Helm、Kustomize、Jsonnet 与 CMP 插件生成 manifests，维护仓库缓存并通过 Manifest API 提供](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/repository-server-component.svg)
+![Repository Server 组件结构：克隆 Git 仓库，使用 Helm、Kustomize、Jsonnet 与 CMP 插件生成 manifests，维护仓库缓存并通过 Manifest API 提供](../../../../_assets/8e9b5c3fc491077b9710d3b5.svg)
 
 ### Redis
 
@@ -95,7 +95,7 @@ Dex Server 是一个 OpenID Connect (OIDC) 提供商，与外部身份提供商�
 - 提供基于 OIDC 的认证
 - 支持单点登录（SSO）
 
-![Dex Server 认证流程：连接 LDAP、SAML、OAuth、GitHub 等身份提供商，并为 API Server 签发令牌](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/dex-authentication-flow.svg)
+![Dex Server 认证流程：连接 LDAP、SAML、OAuth、GitHub 等身份提供商，并为 API Server 签发令牌](../../../../_assets/cf6465d6a87e4b9b683d1204.svg)
 
 ## 附加组件
 
@@ -110,7 +110,7 @@ ApplicationSet Controller 通过模板自动化创建 Application 资源，简�
 - 从模板自动化创建 Application 资源
 - 支持多种生成器（List、Cluster、Git、SCM Provider）
 
-![ApplicationSet Controller 结构：监听 ApplicationSet 资源，使用 List、Cluster、Git、SCM Provider 生成器生成 Application 资源](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/applicationset-controller-structure.svg)
+![ApplicationSet Controller 结构：监听 ApplicationSet 资源，使用 List、Cluster、Git、SCM Provider 生成器生成 Application 资源](../../../../_assets/fe2619fd5374c4bed134d87c.svg)
 
 ### Notifications Controller
 
@@ -131,7 +131,7 @@ Application 资源是 Argo CD 的核心，表示已部署的应用实例，定�
 - `spec.syncPolicy`：控制自动同步行为
 - `spec.project`：此应用所属的项目
 
-![Application 资源结构：Application 通过 spec 引用 ApplicationSpec，ApplicationSpec 通过 source 引用 ApplicationSource](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/application-resource-class.svg)
+![Application 资源结构：Application 通过 spec 引用 ApplicationSpec，ApplicationSpec 通过 source 引用 ApplicationSource](../../../../_assets/7e44cd65b6b9e41f4adf0d00.svg)
 
 ### AppProject 资源
 
@@ -154,7 +154,7 @@ ApplicationSet 资源基于模板和生成器自动化创建 Application 资源�
 - `spec.generators`：定义如何为模板生成参数
 - `spec.template`：用于生成 Application 的应用模板
 
-![ApplicationSet 资源结构：ApplicationSet 通过 spec 引用包含 generators 与 template 的 ApplicationSetSpec](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/argocd/applicationset-resource-class.svg)
+![ApplicationSet 资源结构：ApplicationSet 通过 spec 引用包含 generators 与 template 的 ApplicationSetSpec](../../../../_assets/e7edad7cfe9c8fbf90cb7fca.svg)
 
 ## GitOps 工作流
 

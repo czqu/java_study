@@ -241,7 +241,7 @@ As one can see, outputs of the Wordcount application is actually a continuous st
 
 The two diagrams below illustrate what is essentially happening behind the scenes. The first column shows the evolution of the current state of the `KTable<String, Long>` that is counting word occurrences for `count`. The second column shows the change records that result from state updates to the KTable and that are being sent to the output Kafka topic **streams-wordcount-output**. 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-table-updates-02.png) ![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-table-updates-01.png)
+![](../../../../../../_assets/509b89017740e9b861136d55.webp) ![](../../../../../../_assets/442dbc96f46e35ecc6ceeadb.webp)
 
 First the text line "all streams lead to kafka" is being processed. The `KTable` is being built up as each new word results in a new table entry (highlighted with a green background), and a corresponding change record is sent to the downstream `KStream`. 
 

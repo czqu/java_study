@@ -57,7 +57,7 @@ SHOW SESSION VARIABLES LIKE 'binlog_row_image';
 2. 展开 **数据保护（Data Protection）**，启用自动备份。如果页面显示 **高级选项（Advanced options）**，展开该选项。
 3. 勾选 **启用时间点恢复（Enable point-in-time recovery）**，设置日志保留天数并保存。
 
-![Cloud SQL 时间点恢复和行镜像配置对应的 MySQL Binlog 检查值](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/cloud-sql-mysql.svg)
+![Cloud SQL 时间点恢复和行镜像配置对应的 MySQL Binlog 检查值](../../../../../../../../_assets/666d1be714cb7ca0008fffd5.svg)
 
 实例恢复运行后，重新连接并执行步骤一的查询。如果 `binlog_row_image` 不是 `FULL`，在 **标志（Flags）** 中将其设为 `full` 并保存。重新建立写入连接，再次确认会话值为 `FULL`。
 

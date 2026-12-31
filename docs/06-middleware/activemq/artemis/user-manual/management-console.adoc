@@ -41,7 +41,7 @@ A login screen will be presented.
 If your broker is secured, you will need to use a user with admin role.
 If it is unsecured, enter any user/password.
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/console-login.png[Apache Artemis Console Login]
+image::../../../../_assets/26c35b93d316aac33595676a.webp[Apache Artemis Console Login]
 
 Once logged in check out the https://artemis.apache.org/components/artemis-console/documentation/version/${artemis-console-version}[Artemis Console documentation] for details on how to use the console.
 

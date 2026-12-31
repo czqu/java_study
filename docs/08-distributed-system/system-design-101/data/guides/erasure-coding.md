@@ -11,7 +11,7 @@ tags:
   - "Data Redundancy"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0187-erasure-coding.png)
+![](../../../../_assets/3977a046e208bb3d879161d7.webp)
 
 A really cool technique that’s commonly used in object storage such as S3 to improve durability is called **Erasure Coding**. Let’s take a look at how it works.
 

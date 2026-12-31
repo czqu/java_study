@@ -23,15 +23,15 @@ kubectl apply -f https://raw.githubusercontent.com/romana/romana/master/docs/kub
 
 ## 工作原理
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/romana%20%282%29.png)
+![](../../../../_assets/9801e40e9cf18fc466da5eb2.webp)
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/routeagg%20%282%29.png)
+![](../../../../_assets/4a03d4e429d4aab01d603c39.webp)
 
 * layer 3 networking，消除overlay带来的开销
 * 基于iptables ACL的网络隔离
 * 基于hierarchy CIDR管理Host/Tenant/Segment ID
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/cidr%20%282%29.png)
+![](../../../../_assets/028951e869f60768a4bb8a71.webp)
 
 ## 优点
 

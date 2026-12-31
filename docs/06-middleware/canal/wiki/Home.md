@@ -2,12 +2,12 @@
 [![codecov](https://codecov.io/gh/alibaba/canal/branch/master/graph/badge.svg)](https://codecov.io/gh/alibaba/canal)
 ![maven](https://img.shields.io/maven-central/v/com.alibaba.otter/canal.svg)
 ![license](https://img.shields.io/github/license/alibaba/canal.svg)
-[![average time to resolve an issue](http://isitmaintained.com/badge/resolution/alibaba/canal.svg)](http://isitmaintained.com/project/alibaba/canal "average time to resolve an issue")
-[![percentage of issues still open](http://isitmaintained.com/badge/open/alibaba/canal.svg)](http://isitmaintained.com/project/alibaba/canal "percentage of issues still open")
+[![average time to resolve an issue](../../../_assets/62645ab9e1f48ecc4f08effb.svg)](http://isitmaintained.com/project/alibaba/canal "average time to resolve an issue")
+[![percentage of issues still open](../../../_assets/7cd8f2a0ac48b59a8399297d.svg)](http://isitmaintained.com/project/alibaba/canal "percentage of issues still open")
 
 ## 简介
 
-![](https://img-blog.csdnimg.cn/20191104101735947.png)
+![](../../../_assets/9f3540d669a3642b9ecf67ee.webp)
 
 **canal [kə'næl]**，译意为水道/管道/沟渠，主要用途是基于 MySQL 数据库增量日志解析，提供增量数据订阅和消费
 
@@ -25,7 +25,7 @@
 ## 交流渠道
 
 - 先加管理员，后拉群
-<img src="https://canalopensource.oss-cn-hangzhou.aliyuncs.com/system2.jpeg" height="30%" width="30%"/>
+<img src="../../../_assets/ae5aa20878960ce7c70e8bbe.webp" height="30%" width="30%"/>
 
 ## QuickStart 
 See the page for quick start: [[QuickStart]].

@@ -177,7 +177,7 @@ String 的哈希值经常被使用，例如 String 用作 HashMap 的 key。内�
 
 用字面量创建字符串时，如果 String Pool 中已经有内容相同的字符串，就直接取得池中对象的引用。只有 String 是不可变的，才可能使用 String Pool：下图中 s1 和 s2 引用的是同一个对象，如果可以通过 s1 修改它，s2 的值也会跟着改变。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/java-string-pool.png" width="640px"/> </div><br>
+<div align="center"> <img src="../../../_assets/b905ca61fb4feb63871b52b2.webp" width="640px"/> </div><br>
 
 #### 3. 安全性
 
@@ -364,7 +364,7 @@ public class PassByValueExample {
 
 两种情况的区别如下图。需要注意的是，getObjectAddress() 输出的 @ 后面是哈希码，不是内存地址，这里只用来区分对象。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/java-pass-by-value.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e45876c1f4c910b81b4036b0.webp" width="760px"/> </div><br>
 
 传入 String 也一样：方法中执行 `s = s + "1024";` 只是让形参指向新的字符串，调用方的变量不变。要把结果带回调用方，可以返回新的字符串，或者传入 StringBuilder 这类可变对象。
 
@@ -743,7 +743,7 @@ HashSet 内部用一个 HashMap 存放元素，元素作为键。HashMap 查找�
 
 当 e1 和 e2 的哈希值不同时，多半落在不同的桶中；即使落在同一个桶，也会因为哈希值不同而被跳过，equals() 根本没有机会被调用（JDK 21 实测，见[附录 A7](#a7-hashcode-的生成与比较顺序)）。重写 hashCode() 后，两个等价对象落在同一个桶中且哈希值相等，equals() 才有机会被调用：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/java-hashset-equals.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/8581d8ddcc843f4eb374ad38.webp" width="760px"/> </div><br>
 
 反过来，只重写 hashCode() 而沿用 Object.equals() 也不行：即使两个不同实例的哈希值相等，Object 的 equals() 比较的仍是引用，HashSet 中仍然会保留两个对象。
 
@@ -931,7 +931,7 @@ e1.set(2, 222);
 System.out.println(e2.get(2)); // 2
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/shallow-deep-copy.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/eaca0f79d0216a8b22fcd469.webp" width="760px"/> </div><br>
 
 引用的对象中还有可变对象时，深拷贝要把对象图中的可变对象都复制一遍，String 这类不可变对象可以共享。例如订单 1024 包含一个 List\<Item\>：
 
@@ -1275,7 +1275,7 @@ class SubClass extends SuperClass {
 
 下面的代码中，ba 的静态类型是 A，运行时的对象是 B，ba.show(b) 的两步如下图；ba.show(d) 在编译时选定 show(C obj)，B 没有重写它，所以调用的是 A.show(C)。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/java-method-dispatch.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/d338e4709d67aaa9a765dbe4.webp" width="760px"/> </div><br>
 
 ```java
 /*
@@ -1399,7 +1399,7 @@ getMethod()、getField() 只能找到 public 成员，包括继承的；getDecla
 
 一次反射调用经过的步骤如下图：JDK 18 起通过 JEP 416 改用方法句柄（Method Handle）实现核心反射，JDK 21 的常规 Method.invoke() 路径使用 DirectMethodHandleAccessor，不再使用旧版的 15 次 inflation 阈值和动态生成访问器类机制；JDK 17 及之前默认先通过本地方法调用，超过 15 次后再生成直接调用目标方法的类。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/java-reflect-invoke.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/b66056960cd10beb6b86e4ee.webp" width="760px"/> </div><br>
 
 反射的用途：
 
@@ -1422,7 +1422,7 @@ Throwable 是所有可抛出类型的基类，最常用的两个直接子类是 
 - 受检异常：例如 IOException、SQLException，需要用 try...catch... 语句捕获并进行处理，或者用 throws 声明抛出，否则编译不通过，这类异常通常可以恢复；
 - 非受检异常：RuntimeException 及其子类（连同上述 Error 及其子类均属非受检异常），是程序运行时错误，例如整数除以 0 会引发 ArithmeticException（浮点数除以 0 得到 Infinity 或 NaN，不抛异常），通过 null 访问实例字段或调用实例方法会引发 NullPointerException。编译器不强制处理这类异常，通常应该修改代码来避免，而不是捕获之后恢复。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/java-exceptions.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/bf7b09e54c01caf5305df8e7.webp" width="760px"/> </div><br>
 
 finally 块无论是否发生异常、try 或 catch 中是否执行了 return，都会在离开 try 语句之前执行，通常用来释放锁、关闭资源。实现了 AutoCloseable 的资源更常用 try-with-resources 自动关闭，close() 按声明的相反顺序调用；try 中已经抛出异常时，close() 抛出的异常附加在原异常上，用 getSuppressed() 取出，不会覆盖原异常。finally 与 final、finalize() 只是名字相近：final 是修饰符，见 [final](#final)；finalize() 是 Object 的方法，对象被回收前可能被调用，JDK 9 起已经废弃，见 [finalize()](Java%20虚拟机.md#4-finalize)。
 

@@ -74,7 +74,7 @@ Libraries make a distinction between private (implementation details) and public
 You can also configure sources for each binary build for those cases where sources are compiled only on certain target machines.
 
 .Sources and Swift compilation
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/swift-sourcesets-compilation.png[]
+image::../../../../../../_assets/9b7011d7428604f31558fd4b.png[]
 
 // TODO once we have the testing chapter
 //Test sources are configured on each test suite script block. See <<swift_testing.adoc#swift_testing,Testing Swift projects>> chapter.

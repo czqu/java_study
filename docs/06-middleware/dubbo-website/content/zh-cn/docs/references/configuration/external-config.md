@@ -69,7 +69,7 @@ configCenter.setAddress("zookeeper://127.0.0.1:2181");
 
 默认所有的配置都存储在 `/dubbo/config` 节点，具体节点结构图如下：
 
-![zk-configcenter.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zk-configcenter.jpg)
+![zk-configcenter.jpg](../../../../../../../_assets/ca382933ac2a0786aff82730.webp)
 
 - namespace，用于不同配置的环境隔离。
 - config，Dubbo约定的固定节点，不可更改，所有配置和服务治理规则都存储在此节点下。
@@ -88,14 +88,14 @@ Apollo中的一个核心概念是命名空间 - namespace（和上面zookeeper�
 
 默认情况下，Dubbo会从名叫`dubbo`（由于 Apollo 不支持特殊后缀 `.properties` ）的命名空间中读取全局配置（`<dubbo:config-center namespace="your namespace">`）
 
-![apollo-configcenter-dubbo.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-dubbo.png)
+![apollo-configcenter-dubbo.png](../../../../../../../_assets/e844d3a447359bba03d1a2d0.webp)
 
 由于 Apollo 也默认将会在 `dubbo` namespace 中存储服务治理规则（如路由规则），建议通过单独配置 `group` 将服务治理和配置文件托管分离开，以 XML 配置方式为例：
 ```xml
 <dubbo namespace="governance" group ="dubbo"/>
 ```
 这里，服务治理规则将存储在 governance namespace，而配置文件将存储在 dubbo namespace，如下图所示：
-![apollo-configcenter-governance-dubbo.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-governance-dubbo.png)
+![apollo-configcenter-governance-dubbo.png](../../../../../../../_assets/46227574ca028d5f389f242e.webp)
 
 > 关于文件配置托管，相当于是把 `dubbo.properties` 配置文件的内容存储在了 Apollo 中，应用通过关联共享的 `dubbo` namespace 继承公共配置,
 >  应用也可以按照 Apollo 的做法来覆盖个别配置项。
@@ -111,10 +111,10 @@ Nacos虽然也存在命名空间 - namespace 的概念，但在 namespace 之下
 在默认情况下，全局配置会读取 namespace : `public`，dataId: `dubbo.properties`，group: `dubbo` 配置项中的内容作为全局配置。应用级别的 group 和全局级别的 group 存在一点差异， 应用级别会读取 namespace: `public`，dataId: `dubbo.properties`，group: `your application name` 作为应用级别的配置。
 
 全局：
-![nacos-configcenter-global-properties.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-configcenter-global-properties.png)
+![nacos-configcenter-global-properties.png](../../../../../../../_assets/315205129d383f8e937f3c06.webp)
 
 应用级别：
-![nacos-configcenter-application-properties.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-configcenter-application-properties.png)
+![nacos-configcenter-application-properties.png](../../../../../../../_assets/abac8bcbc05853135c1cd14a.webp)
 
 
 ### 自己加载外部化配置

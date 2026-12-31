@@ -11,7 +11,7 @@ tags:
   - Notifications
 ---
 
-![](https://assets.bytebytego.com/diagrams/0042-design-a-notification-push-system.png)
+![](../../../../_assets/97264dc591aef8addc6e2966.webp)
 
 The diagram above shows the architecture of a notification system that covers major notification channels:
 

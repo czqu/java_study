@@ -17,7 +17,7 @@
 
 存算一体架构是 Apache Doris 的经典部署模式，由 **Frontend（FE）** 和 **Backend（BE）** 两类进程组成。
 
-![存算一体架构](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/system-arch/compute-storage-coupled.jpg)
+![存算一体架构](../../../../_assets/0616ce35b79fe58bcc44b8c9.webp)
 
 ### 核心组件
 
@@ -71,7 +71,7 @@ BE 是计算和存储节点：
 
 从 3.0 版本引入，计算层与存储层完全分离，支持独立弹性扩展。
 
-![存算分离架构](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/system-arch//compute-storage-decoupled.jpg)
+![存算分离架构](../../../../_assets/f77b0facff9eeae858d94c59.webp)
 
 ### 核心组件
 

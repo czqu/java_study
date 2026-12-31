@@ -17,7 +17,7 @@ head:
 
 “好的，三妹，这篇内容就来带你认识一下什么是 JVM， JVM 是 Java 体系中非常重要，又有一些难度的知识，但每个想要更加优秀的程序员都应该掌握它。尤其是想去大厂或者中厂的球友，更应该掌握它，因为 JVM 在大中厂面试的时候，比重很大，我随便从《[Java 面试指南](https://javabetter.cn/zhishixingqiu/mianshi.html)》中截张图大家感受一下。”我回答。
 
-![](https://cdn.paicoding.com/stutymore/what-is-jvm-20231223101555.png)
+![](../../../../../_assets/a549cce5b4da01ffdb7994b4.webp)
 
 “JVM 在校招面试中的比重还是非常大的；同时，对于工作党来说，如果项目遇到内存泄露、CPU飙升的问题，也需要通过 JVM 的性能监控进行定位和解决。好，那就让我们开始吧！”我继续补充道。
 
@@ -25,7 +25,7 @@ head:
 
 一开始，项目组打算使用 C++，但 C++ 无法达到跨平台的要求，比如在 Windows 系统下编译的 Hello.exe 无法直接拿到 Linux 环境下执行。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/seven-01.png)
+![](../../../../../_assets/00157b0e85bc5158ffac2891.webp)
 
 在当时，C++ 已经非常流行了，但无法跨平台，只能忍痛割爱了。
 
@@ -35,7 +35,7 @@ head:
 
 “那在每个操作系统上装一个直译器就好了，跨平台的目的就达到了啊。”三妹插话道。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/seven-02.png)
+![](../../../../../_assets/e53e14b481ee9c1e5aa6b256.webp)
 
 “但直译器有个缺点，就是没法像编译器那样对一些热点代码进行优化，从而让程序在机器上跑得更快一些。”我回答说。
 
@@ -43,11 +43,11 @@ head:
 
 来个结合体呗，编译器和直译器一块上！
 
-![](https://cdn.paicoding.com/stutymore/what-is-jvm-20231019153456.png)
+![](../../../../../_assets/af20f02a6703a3a20cdb7d48.webp)
 
 编译器负责把 Java 源代码编译成[字节码](https://javabetter.cn/jvm/bytecode.html)，Java 虚拟机负责把字节码转换成机器码。转换的时候，可以做一些压缩或者优化，通过 [JIT](https://javabetter.cn/jvm/jit.html) 来完成，这样的程序跑起来就快多了。
 
-![](https://cdn.paicoding.com/stutymore/what-is-jvm-20231223102608.png)
+![](../../../../../_assets/eee109e2d98bea221b572375.webp)
 
 >- Java 虚拟机：Java Virtual Machine，简称 JVM，也就是我们接下来要学习的重点。
 >- 字节码：[Bytecode](https://javabetter.cn/jvm/bytecode.html)，接下来会细讲。
@@ -69,7 +69,7 @@ head:
 
 来看下面这张思维导图，一目了然。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/seven-04.png)
+![](../../../../../_assets/22ae8cd0cf3bc827d6c9162a.webp)
 
 除了我们经常看到、听到的 Hotspot VM，还有很多，下面我来简单介绍一下。
 
@@ -84,7 +84,7 @@ head:
 - Apache Harmony 和 Google Android Dalvik VM 并不是 严格意义上的 Java 虚拟机，但对 Java 虚拟机的发展起到了很大的刺激作用。但它们终究没有熬过时间。
 - Microsoft JVM：在早期的 Java Applets 年代，微软为了在 IE 中支持 Applets 开发了自己的 Java 虚拟机。你敢相信？Microsoft JVM 只有 Windows 版本，它与 JVM 实现的“一次编译，到处运行”的理念完全沾不上边。关键是，1997 年 10 月，Sun 公司因为这事把微软告了，最后微软赔给了 Sun 公司 2000 万美金，并且终止了在 Java 虚拟机方面的发展。如果，我是说如果，如果微软保持着对 Java 的热情，后面还有 .Net 什么事？
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/seven-05.png)
+![](../../../../../_assets/15108fadf9ea5d1c1d9fe401.webp)
 
 最后再来讲一下：HotSpot VM，它是OracleJDK（商用）和 OpenJDK（开源）的默认虚拟机，也是目前使用最广泛的 Java 虚拟机，也就是传说中的太子，Java 虚拟机中的嫡长子。
 
@@ -100,11 +100,11 @@ HotSpot 的技术优势就在于热点代码探测技术（名字就从这来的
 
 JVM 大致可以划分为三个部门，分别是类加载器（Class Loader）、运行时数据区（Runtime Data Areas）和执行引擎（Excution Engine），见下图。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/seven-06.png)
+![](../../../../../_assets/f05cd03f1ae37910feb5e5f8.webp)
 
 这三个部门具体又是干什么的，可以通过下面这幅图来了解。
 
-![](https://cdn.paicoding.com/stutymore/what-is-jvm-20231030185742.png)
+![](../../../../../_assets/a0cebd2764f77ac8a5544efc.webp)
 
 ### 类加载器
 
@@ -120,11 +120,11 @@ JVM 大致可以划分为三个部门，分别是类加载器（Class Loader）�
 
 JVM 定义了 Java 程序运行期间需要使用到的内存区域，简单来说，这块内存区域存放了字节码信息以及程序执行过程的数据，[垃圾收集器](https://javabetter.cn/jvm/gc-collector.html)也会针对运行时数据区进行对象回收的工作。看下面这张图就能理解（JVM 规范）：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/overview/seven-07.png)
+![](../../../../../_assets/b50e7dbf0aebe03ddcdad1df.webp)
 
 运行时数据区通常包括：方法区、堆、虚拟机栈、本地方法栈以及程序计数器五个部分。不过，运行时数据区的划分也随着JDK的发展不断变迁，JDK 1.6、JDK 1.7、JDK 1.8 的内存划分都会有所不同。
 
-![](https://cdn.paicoding.com/stutymore/neicun-jiegou-20240110195211.png)
+![](../../../../../_assets/657a2173a372878bb4d72cca.webp)
 
 我们会在[后面的章节单独来讲](https://javabetter.cn/jvm/neicun-jiegou.html)。
 
@@ -134,7 +134,7 @@ JVM 定义了 Java 程序运行期间需要使用到的内存区域，简单来�
 
 执行引擎的任务就是将[字节码指令](https://javabetter.cn/jvm/zijiema-zhiling.html)解释/编译为对应平台上的本地机器指令才可以。简单来说，JVM 中的执行引擎充当了将高级语言翻译为机器语言的译者。
 
-![](https://cdn.paicoding.com/stutymore/what-is-jvm-20231223155202.png)
+![](../../../../../_assets/b41d1aa7b0630fd7efef0059.webp)
 
 - 解释器：读取字节码，然后执行指令。因为它是一行一行地解释和执行指令，所以它可以很快地解释字节码，但是执行起来会比较慢（毕竟要一行执行完再执行下一行）。
 - [即时编译器](https://javabetter.cn/jvm/jit.html)：执行引擎首先按照解释执行的方式来执行，随着时间推移，即时编译器会选择性的把一些热点代码编译成本地代码。执行本地代码比一条一条进行解释执行的速度快很多，因为本地代码是保存在缓存里的。
@@ -150,7 +150,7 @@ JVM 定义了 Java 程序运行期间需要使用到的内存区域，简单来�
 
 总的来说，JVM 是 Java 程序执行的环境，它隐藏了底层操作系统和硬件的复杂性，提供了一个统一、稳定和安全的运行平台。
 
-![](https://cdn.paicoding.com/stutymore/what-is-jvm-20231223154127.png)
+![](../../../../../_assets/b663e67c0b527ef0f0f0f5c2.webp)
 
 我们把 Java 源代码编译后的字节码文件扔给它，它就可以在 JVM 中执行，不管是在 Windows、Linux 还是 MacOS 环境下编译的，它都可以跑，屏蔽了底层操作系统的差异。
 
@@ -161,4 +161,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

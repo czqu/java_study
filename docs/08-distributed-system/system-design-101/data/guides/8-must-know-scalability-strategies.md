@@ -13,7 +13,7 @@ tags:
 
 What do Amazon, Netflix, and Uber have in common? They are extremely good at scaling their system whenever needed.
 
-![](https://assets.bytebytego.com/diagrams/0013-8-must-know-strategies-to-scale-your-system.png)
+![](../../../../_assets/78cc77c1ac6e94aa62c92b43.webp)
 
 Here are 8 must-know strategies to scale your system.
 

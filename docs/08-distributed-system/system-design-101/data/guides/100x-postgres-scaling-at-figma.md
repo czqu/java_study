@@ -11,7 +11,7 @@ tags:
   - Scaling
 ---
 
-![](https://assets.bytebytego.com/diagrams/0048-100x-postgres-scaling-at-figma.png)
+![](../../../../_assets/10523f7ffd572d47bbdbd6c8.webp)
 
 With 3 million monthly users, Figma’s user base has increased by 200% since 2018.
 

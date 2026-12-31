@@ -226,7 +226,7 @@ $ gradle dist --exclude-task test
 include::{snippetsPath}/reference/runtime-configuration/excludeTasks/tests/excludeTask.out[]
 ----
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/commandLineTutorialTasks.png[]
+image::../../../../../_assets/eb696b270754361f43d69db4.png[]
 
 You can see that the `test` task is not executed, even though the `dist` task depends on it.
 The `test` task’s dependencies, such as `compileTest`, are not executed either.
@@ -476,7 +476,7 @@ $ ./gradlew myTask --scan
 
 This will give you a link to a web-based report, where you can find <<viewing_debugging_dependencies.adoc#sec:debugging-build-scans,dependency information>> like this:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-core-test-build-scan-dependencies.png[Build Scan dependencies report]
+image::../../../../../_assets/8a02dbebb64621056ad1b689.webp[Build Scan dependencies report]
 
 [[sec:listing_project_dependencies]]
 === Listing project dependencies
@@ -569,7 +569,7 @@ include::{snippetsPath}/reference/runtime-configuration/projectReports/tests/pro
 
 Gradle provides `bash` and `zsh` tab completion support for tasks, options, and Gradle properties through https://github.com/gradle/gradle-completion[gradle-completion] (installed separately):
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-completion-4.0.gif[]
+image::../../../../../_assets/d1970df2b864cd77822ab100.gif[]
 
 [[sec:command_line_debugging]]
 == Debugging options
@@ -658,7 +658,7 @@ Generates a high-level performance report in the `layout.buildDirectory.dir("rep
 `--scan`::
 Generate a Build Scan with detailed performance diagnostics.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-core-test-build-scan-performance.png[Build Scan performance report]
+image::../../../../../_assets/be8b8ca44afe15e6bf750609.webp[Build Scan performance report]
 
 `--watch-fs`, `--no-watch-fs`::
 Toggles <<file_system_watching.adoc#sec:daemon_watch_fs,watching the file system>>.
@@ -800,7 +800,7 @@ Past the stack-capture cap (50 problems by default, 5000 under <<isolated_projec
 
 In the rich console, the progress of the build is shown at the bottom of the console, below the output of the build.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/rich-cli.png[alt="Gradle Rich Console"]
+image::../../../../../_assets/530d51fc79557accc8af4ef3.png[alt="Gradle Rich Console"]
 
 The first line is the status bar.
 It has a progress bar, the percentage of completed work in the current phase, the name of the phase, and the time since the start of the build:

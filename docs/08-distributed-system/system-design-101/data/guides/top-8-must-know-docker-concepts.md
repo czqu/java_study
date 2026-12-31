@@ -11,7 +11,7 @@ tags:
   - "Containers"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0012-8-must-know-docker-concepts.png)
+![](../../../../_assets/16ad0d9d73a09995da308550.webp)
 
 ## Dockerfile
 

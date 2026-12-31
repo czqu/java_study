@@ -2,7 +2,7 @@
 
 在对吞吐率有一定要求的情况下，Apache RocketMQ可以将一些消息聚成一批以后进行发送，可以增加吞吐率，并减少API和网络调用次数。
 
-![batch](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/batch.png)
+![batch](../../../../_assets/d83174bc257a01b91a849739.webp)
 
 ```java
 public class SimpleBatchProducer {

@@ -158,7 +158,7 @@ public interface DemoService {
 ### HTTP 接入方式
 由于 dubbo 协议无法支持 http 流量直接接入，因此需要有一层网关实现前端 http 协议到后端 dubbo 协议的转换过程（`http -> dubbo`）。Dubbo 框架提供了 `泛化调用` 能力，可以让网关在无服务接口定义的情况下对后端服务发起调用。
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gateway/http-to-dubbo.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/e5930574caad43d9a80f4d70.webp"/>
 
 目前社区有很多开源网关产品（Higress、Shenyu、APISIX、Tengine等）支持 `http -> dubbo` 的，它们大部分都提供了可视化界面配置参数映射（泛化调用），同时还支持基于 Nacos、Zookeeper 等主流注册中心的自动地址发现，具体请查看 [【使用教程 - HTTP网关接入】](/zh-cn/overview/mannual/java-sdk/tasks/gateway/dubbo/)。
 
@@ -222,7 +222,7 @@ dubbo:
 
 基于以上配置，如果应用中有服务 DemoService，则既可以通过 dubbo 协议访问 DemoService，也可以通过 triple 协议访问 DemoService，其工作原理图如下：
 
-<img alt="多协议" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/protocol/multiple-protocols.png"/>
+<img alt="多协议" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/7418486eb8f560eb59d6b18d.webp"/>
 
 1. 提供者实例同时监听两个端口 20880 和 50051
 2. 同一个实例，会在注册中心注册两条地址 url
@@ -240,7 +240,7 @@ dubbo:
 
 除了以上发布多个端口、注册多条 url 到注册中心的方式。对于 dubbo、triple 这两个内置协议，框架提供了在单个端口上同时发布 dubbo 和 triple 协议的能力。这对于老用户来说是一个非常重要的能力，因为它可以做到不增加任何负担的情况下，让使用 dubbo 协议的用户可以额外发布 triple 协议，这样当所有的应用都实现多协议发布之后，我们就可以设置消费端去通过 triple 协议发起调用了。
 
-<img alt="单端口多协议" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/protocol/multiple-protocols-on-same-port.png"/>
+<img alt="单端口多协议" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/b76699fb37f8b39648d003cf.webp"/>
 
 单端口多协议的基本配置如下：
 

@@ -119,7 +119,7 @@ When compression is enabled, the whole batch will be compressed at once.
 After opening a TCP connection to a broker, typically on port 6650, the client
 is responsible to initiate the session.
 
-![Connect interaction](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/binary-protocol-connect.png)
+![Connect interaction](../../../_assets/ee7373347f3fbf12e42c9990.png)
 
 After receiving a `Connected` response from the broker, the client can
 consider the connection ready to use. Alternatively, if the broker doesn't
@@ -185,7 +185,7 @@ authorized to publish on the topic.
 Once the client gets confirmation of the producer creation, it can publish
 messages to the broker, referring to the producer ID negotiated before.
 
-![Producer interaction](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/binary-protocol-producer.png)
+![Producer interaction](../../../_assets/39c599d2fb696b96561c1b4c.webp)
 
 If the client does not receive a response indicating producer creation success or failure,
 the client should first send a command to close the original producer before sending a
@@ -317,7 +317,7 @@ A consumer is used to attach to a subscription and consume messages from it.
 After every reconnection, a client needs to subscribe to the topic. If a
 subscription is not already there, a new one will be created.
 
-![Consumer](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/binary-protocol-consumer.png)
+![Consumer](../../../_assets/dedd0a5a7a507b7da0226356.webp)
 
 :::note
 
@@ -542,7 +542,7 @@ connect to, or a broker hostname to which retry the lookup.
 The `LookupTopic` command has to be used in a connection that has already
 gone through the `Connect` / `Connected` initial handshake.
 
-![Topic lookup](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/binary-protocol-topic-lookup.png)
+![Topic lookup](../../../_assets/f09bb35986051621593214c1.webp)
 
 ```protobuf
 message CommandLookupTopic {

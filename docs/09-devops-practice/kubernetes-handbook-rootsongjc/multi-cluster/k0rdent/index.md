@@ -44,7 +44,7 @@ k0rdent 的架构由多个模块组成，每个模块对应一个平台职责。
 
 下图展示了 k0rdent 在多集群体系中的位置与组件关系，有助于理解其整体架构设计：
 
-![k0rdent 多集群架构关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/k0rdent/k0rdent-multi-cluster-architecture.svg)
+![k0rdent 多集群架构关系](../../../../_assets/08084a1d6034b71d09b1d0e9.svg)
 
 实现视角：管理集群（Management Cluster）是控制平面的核心，运行 KCM、KSM、KOF 等控制器。用户通过 GitOps（如 ArgoCD）或 kubectl 将声明式模板应用到管理集群，随后 KCM 与 Cluster API 协同调用云/基础设施 API 完成子集群的创建与配置。
 
@@ -59,11 +59,11 @@ k0rdent 遵循声明式管理模式（Declarative Management），其工作流�
 
 为了更直观地理解 k0rdent 的自动化流程，下面分两个阶段给出简略的序列图。第一阶段是声明式创建子集群：
 
-![k0rdent 自动化流程（一）：声明式创建子集群](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/k0rdent/k0rdent-cluster-provisioning.svg)
+![k0rdent 自动化流程（一）：声明式创建子集群](../../../../_assets/bd20e398e156266eca92ad87.svg)
 
 子集群可用后，进入第二阶段：KSM 下发状态与策略、KOF 接入观测，并由三个组件持续对齐集群状态：
 
-![k0rdent 自动化流程（二）：下发状态、接入观测与持续对齐](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/multi-cluster/k0rdent/k0rdent-cluster-operations.svg)
+![k0rdent 自动化流程（二）：下发状态、接入观测与持续对齐](../../../../_assets/781f7a6f1f2b98c43e7e324d.svg)
 
 该流程体现了 k0rdent 的声明式、自动化和闭环治理特性。
 

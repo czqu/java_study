@@ -79,4 +79,4 @@ JVM 内部线程包括下面几种：
 
 ## 截图展示
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/dashboard.png "dashboard")
+![](../../../../../_assets/26648c026a019574077b12e2.webp "dashboard")

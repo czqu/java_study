@@ -282,7 +282,7 @@ The `TIME` type does not promote to any other type. Note that Spark's `TIME` typ
 Special rules apply for untyped NULL. A NULL can be promoted to any other type.
 
 This is a graphical depiction of the precedence list as a directed tree:
-<img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/type-precedence-list.png" width="60%" title="Type Precedence List" alt="Type Precedence List">
+<img src="../../_assets/c4fdf6f80b571890e8193cb7.webp" width="60%" title="Type Precedence List" alt="Type Precedence List">
 
 #### Least Common Type Resolution
 The least common type from a set of types is the narrowest type reachable from the precedence list by all elements of the set of types.

@@ -210,7 +210,7 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 
 - AI视频介绍
 
-[![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/jeecg_aivideo.png)](https://www.bilibili.com/video/BV1zmd7YFE4w)
+[![](../../_assets/56bc071b6d2eb17241dca9c0.webp)](https://www.bilibili.com/video/BV1zmd7YFE4w)
 
 
 为什么选择JeecgBoot?
@@ -506,131 +506,131 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 
 ##### AI模型与应用管理
 
-![](https://oscimg.oschina.net/oscnet/up-0b1779e923566ccebb2d5a9cc9220c78b4a.png)
+![](../../_assets/c9a9219f4ad0808c45a67791.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-c8956df1d37d66b2d40136afaeca677628b.png)
+![](../../_assets/531abb4a7c161549497d55df.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-8c348eeafd89673ca8cd1a2705014e3ac04.png)
+![](../../_assets/670c8f90ba74baefbc335b04.webp)
 
 AI流程编排
 
-![](https://oscimg.oschina.net/oscnet/up-2343657de2c7ac8010bc471470d084075ae.png)
+![](../../_assets/ffc7bdddcd17f12d7bc042c4.webp)
 
 MCP和工具管理
 
-![](https://oscimg.oschina.net/oscnet/up-8119d5dbc72e534236a3d042e11534c52ad.png)
+![](../../_assets/dc9420e87a0530145b59a75e.webp)
 
 AI知识库（支持各种文档格式，尤其markdown适配很好）
 
-![](https://oscimg.oschina.net/oscnet/up-e2e9c118982ea366ed7f2b9827d4bb46c5d.png)
+![](../../_assets/a953a8a6e60af4d9adff4eb0.webp)
 
 AI工具箱
 
-![](https://oscimg.oschina.net/oscnet/up-bf2a808d22a11fd83e577ad74741d97884b.png)
+![](../../_assets/d57c2cc2e9a3b48354a912a6.webp)
 
 AI聊天助手
 
-![](https://oscimg.oschina.net/oscnet/up-2a51accc2ff0b647e0ee058a58d291fe811.png)
+![](../../_assets/719329948aa8e33a80e8e629.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-ea1069c2a92a3ab2963d88763016cb037c2.png)
+![](../../_assets/91898ce00d6330a567e0698e.webp)
 
-![](https://oscimg.oschina.net/oscnet//65298d5710b4e6039a5f802b5f8505c5.png)
+![](../../_assets/f55c8b1cc760928121d7c35f.webp)
 
 
 AI绘图
 
-![](https://oscimg.oschina.net/oscnet/up-a03658e8580be04d69821601de9dc5dc52d.png)
+![](../../_assets/61f7bdd1a09de09fa9a3b2a8.webp)
 
 AI写文章
 
-![](https://oscimg.oschina.net/oscnet/up-e3ee5b1fe497308805aa5e324b72994af79.png)
+![](../../_assets/f83332dc74d15ef62f126dad.webp)
 
 
 
 ##### PC端
-![](https://oscimg.oschina.net/oscnet/up-000530d95df337b43089ac77e562494f454.png)
+![](../../_assets/cf93ef903e21be0d1b1553a2.webp)
 
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14155402_AmlV.png "在这里输入图片标题")
+![输入图片说明](../../_assets/519f2014bf91b31c9bd0e850.webp "在这里输入图片标题")
 
-![](https://oscimg.oschina.net/oscnet/up-9d6f36f251e71a0b515a01323474b03004c.png)
+![](../../_assets/2b72cab23d6389a65a882b86.webp)
 
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160813_KmXS.png "在这里输入图片标题")
+![输入图片说明](../../_assets/7cdf36bc28af89c9a8698a31.webp "在这里输入图片标题")
 
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160935_Nibs.png "在这里输入图片标题")
+![输入图片说明](../../_assets/80cd87fe63154af88adabc04.webp "在这里输入图片标题")
 
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14161004_bxQ4.png "在这里输入图片标题")
+![输入图片说明](../../_assets/223b9344841cd85a950e2905.webp "在这里输入图片标题")
 
 #####  系统交互
-![](https://oscimg.oschina.net/oscnet/up-78b151fc888d4319377bf1cc311fe826871.png)
+![](../../_assets/1e0ed5db04ff5d05626065f4.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-16c07e000278329b69b228ae3189814b8e9.png)
+![](../../_assets/49a879eb65042fef1866b55d.webp)
 
 
 
 
 #####  仪表盘设计器
 
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/darg20240726105556.png)
+![](../../_assets/c2d65bea28ea714be19d6f95.webp)
 
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240724135626.png)
+![](../../_assets/f8de595823eb268c5dcc1dd2.webp)
 
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240724135619.png)
+![](../../_assets/4762578a08ea671eb53feb5d.webp)
 
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240724135630.png)
+![](../../_assets/a3f5ed39a09eda4596d00e5c.webp)
 
-![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/drag20240726105547.png)
+![](../../_assets/64ba97d028b1cd5147917a36.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-fad98d42b2cf92f92a903c9cff7579f18ec.png)
+![](../../_assets/813d74687ae6420c917ea44c.webp)
 
 
 ##### 报表设计器
-![](https://oscimg.oschina.net/oscnet/up-64648de000851f15f6c7b9573d107ebb5f8.png)
+![](../../_assets/bf71844ac842f5969037a07f.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-fa52b44445db281c51d3f267dce7450d21b.gif)
+![](../../_assets/1bd5716b5bd76a1ebf527ec5.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-68a19149d640f1646c8ed89ed4375e3326c.png)
+![](../../_assets/2aa2422c6e3dde74c534efb4.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-f7e9cb2e3740f2d19ff63b40ec2dd554f96.png)
+![](../../_assets/787c46916f2e8fd6006d3f77.webp)
 
 
 ##### 手机端
-![](https://oscimg.oschina.net/oscnet/da543c5d0d57baab0cecaa4670c8b68c521.jpg)
-![](https://oscimg.oschina.net/oscnet/fda4bd82cab9d682de1c1fbf2060bf14fa6.jpg)
+![](../../_assets/649a361325d403f0881785c3.webp)
+![](../../_assets/a5bcc93564bc0fd100c7788c.webp)
 
 ##### PAD端
-![](https://oscimg.oschina.net/oscnet/e90fef970a8c33790ab03ffd6c4c7cec225.jpg)
-![](https://oscimg.oschina.net/oscnet/d78218803a9e856a0aa82b45efc49849a0c.jpg)
-![](https://oscimg.oschina.net/oscnet/59c23b230f52384e588ee16309b44fa20de.jpg)
+![](../../_assets/f3aff9f774f8c2afd11fd7dc.webp)
+![](../../_assets/e33c6bff2f7dde4e6c4098dd.webp)
+![](../../_assets/9a231e51c447bd51ef8242f0.webp)
 
 
 ##### 图表示例
-![](https://oscimg.oschina.net/oscnet/up-218bc6a1669496b241ebb23506440c0083e.png)
+![](../../_assets/4aace45ed52d56f839f39acb.webp)
 
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160834_Lo23.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160842_QK7B.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160849_GBm5.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160858_6RAM.png "在这里输入图片标题")
+![输入图片说明](../../_assets/4edb1994e80589459248852a.webp "在这里输入图片标题")
+![输入图片说明](../../_assets/e038d23c1ae288f9c651b08e.webp "在这里输入图片标题")
+![输入图片说明](../../_assets/70d351bd5b78c5e405de3e6a.webp "在这里输入图片标题")
+![输入图片说明](../../_assets/be24408724eecb13961759e1.webp "在这里输入图片标题")
 
 ##### 在线接口文档
-![输入图片说明](https://static.oschina.net/uploads/img/201908/27095258_M2Xq.png "在这里输入图片标题")
-![输入图片说明](https://static.oschina.net/uploads/img/201904/14160957_hN3X.png "在这里输入图片标题")
+![输入图片说明](../../_assets/3b1873682e57343e2997406e.webp "在这里输入图片标题")
+![输入图片说明](../../_assets/27481e0310b56281d96a764b.webp "在这里输入图片标题")
 
 
 ##### UNIAPP效果
 
-![](https://oscimg.oschina.net/oscnet/up-aac943fbd26561879c57a41f7a406edf274.png)
+![](../../_assets/7beb82ebf074dc84b15971d8.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-9a44ba2e82b09c750629d12fafd7f60f553.png)
+![](../../_assets/f03a10a314241900e7da20ea.webp)
 
 
 ##### 大屏设计器
-![](https://oscimg.oschina.net/oscnet/up-402a6034124474bfef8dfc5b4b2bac1ce5c.png)
+![](../../_assets/bb37642bbaaf3089dc36bea9.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-6f7ba2e2ebbeea0d203db8d69fd87644c9f.png)
+![](../../_assets/afb1e48cfcc1fdd6ed0e0d12.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-ee8d34f318da466b8a6070a6e3111d12ce7.png)
+![](../../_assets/8f3ec73c453f1a573c2782c3.webp)
 
-![](https://oscimg.oschina.net/oscnet/up-6b81781b43086819049c4421206810667c5.png)
+![](../../_assets/4a31e1ff0f91273994e69f93.webp)
 
 
 
@@ -639,18 +639,18 @@ AI写文章
 
 
 #### 微服务架构图
-![微服务架构图](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/jeecgboot_springcloud2022.png "在这里输入图片标题")
+![微服务架构图](../../_assets/183da8c1b7dca8c7037f09ef.webp "在这里输入图片标题")
 
 
 
 ### Jeecg Boot 产品功能蓝图
-![功能蓝图](https://jeecgos.oss-cn-beijing.aliyuncs.com/upload/test/Jeecg-Boot-lantu202005_1590912449914.jpg "在这里输入图片标题")
+![功能蓝图](../../_assets/05ab41dfa039fd9c3c51dd3c.webp "在这里输入图片标题")
 
 
 
 ####  系统功能架构图
 
-![](https://oscimg.oschina.net/oscnet/up-1569487b95a07dbc3599fb1349a2e3aaae1.png)
+![](../../_assets/8508d44c5da89750b08173d2.webp)
 
 
 
@@ -658,7 +658,7 @@ AI写文章
 
 如果觉得还不错，请作者喝杯咖啡吧 ☺
 
-![](https://static.oschina.net/uploads/img/201903/08155608_0EFX.png)
+![](../../_assets/9c8d76bc6943d6082919fff3.webp)
 
 
 ## 免责声明

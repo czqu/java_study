@@ -79,7 +79,7 @@ After completing the above selection and configuration, simply run the `Schedule
 
 Create two application launch configurations in IDEA, each with the startup parameter `--server.port={port}` to start the corresponding application processes. The example project defaults to using `shedlock`, 
 We can observe that `job1` will be triggered by both applications, whereas `job2` which has been annotated with `@SchedulerLock` will only be triggered in one application at the same time.
-![idea-server-port](https://raw.githubusercontent.com/alibaba/spring-cloud-alibaba/f244619792a44b2b3d562c903851e7ffbc79f998/spring-cloud-alibaba-examples/spring-cloud-scheduling-example/images/idea-server-port.png)
+![idea-server-port](../../../../_assets/f6342bee4686f672539c560d.webp)
 
 - ScheduleApplication-1, startup parameter: `--server.port=18080`, application logs：
 ```text

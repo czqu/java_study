@@ -20,7 +20,7 @@ Doris 采用 **分区（Partition）+ 分桶（Bucket）** 的两层数据划分
 - **分区**：按列值（如时间、地区）将表水平切分为更小的子集，便于查询裁剪与数据生命周期管理；
 - **分桶**：在每个分区内进一步将数据均匀打散到多个数据分片（Tablet）中，以充分利用集群并行能力。
 
-![doris-data-partitioning](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/data-partitioning.jpg)
+![doris-data-partitioning](../../../../../_assets/720a3a7b55601c946cb58183.webp)
 
 数据流向可概括为：
 

@@ -2,7 +2,7 @@
 
 
 
-![](https://labuladong.online/algo/images/souyisou1.png)
+![](../../../_assets/d910a2369d0b43aa8b79cfe4.webp)
 
 **通知：为满足广大读者的需求，网站上架 [速成目录](https://labuladong.online/algo/intro/quick-learning-plan/)，如有需要可以看下，谢谢大家的支持~另外，建议你在我的 [网站](https://labuladong.online/algo/) 学习文章，体验更好。**
 
@@ -120,13 +120,13 @@ int bfs(int s, int target) {
 
 比如说输入的二维数组 `board = [[4,1,2],[5,0,3]]`，算法应该返回 5：
 
-![](https://labuladong.online/algo/images/sliding_puzzle/5.jpeg)
+![](../../../_assets/cf2809ae208403395a544b54.webp)
 
 如果输入的是 `board = [[1,2,3],[5,4,0]]`，则算法返回 -1，因为这种局面下无论如何都不能赢得游戏。
 
 我感觉这题还挺有意思的，小时候玩过类似的拼图游戏，比如华容道：
 
-![](https://labuladong.online/algo/images/sliding_puzzle/2.jpeg)
+![](../../../_assets/0ea76f2d7fc3d4bf89b34435.jpg)
 
 你需要移动这些方块，想办法让曹操从初始位置移动到最下方的出口位置。
 
@@ -166,7 +166,7 @@ int bfs(int s, int target) {
 
 起点的邻居节点是谁？把数字 0 和上下左右的数字进行交换，其实就是起点的四个邻居节点嘛（由于本题中棋盘的大小是 2x3，所以索引边界内的实际邻居节点会小于四个）：
 
-![](https://labuladong.online/algo/images/sliding_puzzle/3.jpeg)
+![](../../../_assets/b6c4ec3a6249ce1648cc3d2e.webp)
 
 以此类推，这四个邻居节点还有各自的四个邻居节点，那这不就是一幅图结构吗？
 
@@ -242,7 +242,7 @@ int[][] neighbor = new int[][]{
 
 **这个映射的含义就是，在一维字符串中，索引 `i` 在二维数组中的的相邻索引为 `neighbor[i]`**：
 
-![](https://labuladong.online/algo/images/sliding_puzzle/4.jpeg)
+![](../../../_assets/058d328da09195244a583e62.webp)
 
 :::: details 如果是 `m x n` 的二维数组，怎么办？
 
@@ -558,9 +558,9 @@ class Solution {
 
 就好比有 A 和 B 两个人，传统 BFS 就相当于 A 出发去找 B，而 B 待在原地不动；双向 BFS 则是 A 和 B 一起出发，双向奔赴。那当然第二种情况下 A 和 B 可以更快相遇。
 
-![](https://labuladong.online/algo/images/bfs/1.jpeg)
+![](../../../_assets/f76fed08035645241826a307.webp)
 
-![](https://labuladong.online/algo/images/bfs/2.jpeg)
+![](../../../_assets/dc48bf2d93f8beceb5c222c7.webp)
 
 图示中的树形结构，如果终点在最底部，按照传统 BFS 算法的策略，会把整棵树的节点都搜索一遍，最后找到 `target`；而双向 BFS 其实只遍历了半棵树就出现了交集，也就是找到了最短距离。
 
@@ -745,4 +745,4 @@ class Solution {
 
 
 
-![](https://labuladong.online/algo/images/souyisou2.png)
+![](../../../_assets/3d660ab7c2d8ba036d680927.webp)

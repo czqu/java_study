@@ -60,7 +60,7 @@ Here is a diagram showing a single upstream exchange (the source exchange) in on
 node linking to a single downstream exchange (the federated exchange) in another node:
 
 <figure className={"without-borders"}>
-![Basic federated exchange](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-exchanges/federated-exchange.svg)
+![Basic federated exchange](../../../../_assets/2bf36f33f831572a4d0534a5.svg)
 </figure>
 
 When exchange federation is used, usually only a subset of exchanges in a cluster is federated.
@@ -255,7 +255,7 @@ potential publisher clients are shown publishing to both
 exchanges.
 
 <figure className={"without-borders"}>
-![Simple federation](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-exchanges/federation01.png)
+![Simple federation](../../../../_assets/f2eef6981880673587aa775e.webp)
 </figure>
 
 Publications to either exchange may be received by queues bound to
@@ -288,7 +288,7 @@ height="15"/> it can be a cluster of nodes or a standalone node.
         </div>
 
         <figure className={"without-borders"}>
-        ![Symmetric pair](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-exchanges/federation02.png)
+        ![Symmetric pair](../../../../_assets/6718284c2a2224cd8e1b60df.webp)
         </figure>
 
         <div>
@@ -308,7 +308,7 @@ height="15"/> it can be a cluster of nodes or a standalone node.
         </div>
 
         <figure className={"without-borders"}>
-        ![Three-way federation](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-exchanges/federation03.png)
+        ![Three-way federation](../../../../_assets/bf3ba74d684fe89bd34dfca1.webp)
         </figure>
 
         <div>
@@ -330,7 +330,7 @@ height="15"/> it can be a cluster of nodes or a standalone node.
         </div>
 
         <figure className={"without-borders"}>
-        ![Fan-out](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-exchanges/federation04.png)
+        ![Fan-out](../../../../_assets/f255f7ad00997f47d08fcd52.webp)
         </figure>
 
         <div>
@@ -353,7 +353,7 @@ height="15"/> it can be a cluster of nodes or a standalone node.
         </div>
 
         <figure className={"without-borders"}>
-        ![Ring](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/federated-exchanges/federation05.png)
+        ![Ring](../../../../_assets/5812113d2bc4f9e0db299581.webp)
         </figure>
 
         <div>

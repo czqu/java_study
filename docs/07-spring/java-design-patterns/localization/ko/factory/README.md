@@ -105,7 +105,7 @@ This Ferrari.
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/factory/etc/factory.urm.png)
+![alt text](../../../../../_assets/84cd2df40de242674b4180fc.webp)
 
 ## 적용 가능성
 

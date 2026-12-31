@@ -72,11 +72,11 @@ Sentinel 支持多样化的流量整形策略，在 QPS 过高的时候可以自
 
 - 慢启动预热模式：当流量激增的时候，控制流量通过的速率，让通过的流量缓慢增加，在一定时间内逐渐增加到阈值上限，给冷系统一个预热的时间，避免冷系统被压垮。
 
-![WarmUp](https://github.com/alibaba/Sentinel/wiki/image/warmup.gif)
+![WarmUp](../../../_assets/48871c5bc6b168344ca10bc8.gif)
 
 - 匀速器模式：利用 Leaky Bucket 算法实现的匀速模式，严格控制了请求通过的时间间隔，同时堆积的请求将会排队，超过超时时长的请求直接被拒绝。
 
-![Uniform rate (Virtual Queue)](https://github.com/alibaba/Sentinel/wiki/image/uniform-speed-queue.png)
+![Uniform rate (Virtual Queue)](../../../_assets/5ffddc49989cbdda36106c7d.webp)
 
 Sentinel 还支持 [基于调用关系的限流](https://github.com/alibaba/Sentinel/wiki/%E6%B5%81%E9%87%8F%E6%8E%A7%E5%88%B6#%E5%9F%BA%E4%BA%8E%E8%B0%83%E7%94%A8%E5%85%B3%E7%B3%BB%E7%9A%84%E6%B5%81%E9%87%8F%E6%8E%A7%E5%88%B6)，包括基于调用方限流、基于调用链入口限流、关联流量限流等，依托于 Sentinel 强大的调用链路统计信息，可以提供精准的不同维度的限流。
 
@@ -94,7 +94,7 @@ Sentinel 提供 HTTP API 用于获取[实时的监控信息](https://github.com/
 
 [Sentinel 控制台](https://github.com/alibaba/Sentinel/wiki/%E6%8E%A7%E5%88%B6%E5%8F%B0)（Dashboard）提供了机器发现、配置规则、查看实时监控、查看调用链路信息等功能，使得用户可以非常方便地去查看监控和进行配置。
 
-![Sentinel Dashboard](https://github.com/alibaba/Sentinel/wiki/image/dashboard.png)
+![Sentinel Dashboard](../../../_assets/8b8cc5754df95fb9d92ea222.webp)
 
 ### 生态
 

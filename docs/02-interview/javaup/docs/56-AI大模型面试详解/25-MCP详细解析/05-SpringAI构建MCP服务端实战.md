@@ -456,7 +456,7 @@ npx @modelcontextprotocol/inspector@latest
 
 启动后访问 `http://localhost:6274`，会看到一个Web界面。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/mcp/MCP-Inspector-1.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/f7c71795065862a8979cf7dd.webp" alt="讲解" width="100%" />
 
 **测试Streamable HTTP模式**：
 
@@ -464,15 +464,15 @@ npx @modelcontextprotocol/inspector@latest
 2. URL填入：`http://localhost:7090/mcp`
 3. 点击Connect
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/mcp/MCP-Inspector-2.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/76bcee0c209f511ca14c1f01.webp" alt="讲解" width="100%" />
 
 连接成功后，点击Tools标签页，可以看到我们注册的所有工具。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/mcp/MCP-Inspector-3.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/7eda9520526f61ca7cde5e8f.webp" alt="讲解" width="100%" />
 
 选择一个工具，填入参数，点击Run Tool即可测试。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/mcp/MCP-Inspector-4.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/01bf36c32d8f96afff61d287.webp" alt="讲解" width="100%" />
 
 
 **测试Stdio模式**：
@@ -504,7 +504,7 @@ npx @modelcontextprotocol/inspector@latest
 
 Cursor会自动调用`checkAttendance`工具并返回结果。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/mcp/cursor%E4%BD%BF%E7%94%A8mcp.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/6159525800eec6ce4a60ee85.webp" alt="讲解" width="100%" />
 
 ## 进阶：复杂参数处理
 

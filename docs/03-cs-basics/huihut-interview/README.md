@@ -792,7 +792,7 @@ int main()
 
 面向对象程序设计（Object-oriented programming，OOP）是种具有对象概念的程序编程典范，同时也是一种程序开发的抽象方针。
 
-![面向对象特征](https://gitee.com/huihut/interview/raw/master/images/面向对象基本特征.png)
+![面向对象特征](../../_assets/7aa4911d9878635759f3987a.webp)
 
 面向对象三大特征 —— 封装、继承、多态
 
@@ -1405,7 +1405,7 @@ typedef struct {
 } SqStack;
 ```
 
-![](https://gitee.com/huihut/interview/raw/master/images/SqStack.png)
+![](../../_assets/622b3858bc5931da63149357.png)
 
 #### 队列（Sequence Queue）
 
@@ -1424,7 +1424,7 @@ typedef struct {
 
 非循环队列图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/SqQueue.png)
+![](../../_assets/d7272df653266f3ef97fd138.png)
 
 `SqQueue.rear++`
 
@@ -1432,7 +1432,7 @@ typedef struct {
 
 循环队列图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/SqLoopStack.png)
+![](../../_assets/d92d160c82f52682f2e67607.webp)
 
 `SqQueue.rear = (SqQueue.rear + 1) % SqQueue.maxSize`
 
@@ -1451,7 +1451,7 @@ typedef struct {
 } SqList;
 ```
 
-![](https://gitee.com/huihut/interview/raw/master/images/SqList.png)
+![](../../_assets/63ea9530fec135b37f468620.png)
 
 
 ### 链式结构
@@ -1473,7 +1473,7 @@ typedef struct LNode {
 
 链队列图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/LinkQueue.png)
+![](../../_assets/dcc0d8838fe1d18b5db0b713.png)
 
 #### 线性表的链式表示
 
@@ -1481,19 +1481,19 @@ typedef struct LNode {
 
 单链表图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/LinkList.png)
+![](../../_assets/7d9c29dbca572d834123beff.png)
 
 ##### 双向链表（Du-Link-List）
 
 双向链表图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/DuLinkList.png)
+![](../../_assets/70491eafdbeadcc935312fc0.png)
 
 ##### 循环链表（Cir-Link-List）
 
 循环链表图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/CirLinkList.png)
+![](../../_assets/efd68860b6f52f578e802133.png)
 
 ### 哈希表
 
@@ -1538,7 +1538,7 @@ typedef struct {
 }HashTable;
 ```
 
-![](https://gitee.com/huihut/interview/raw/master/images/HashTable.png)
+![](../../_assets/d056769d477ec442bc5529b4.png)
 
 ### 递归
 
@@ -1586,7 +1586,7 @@ typedef struct GLNode {
 } *GList, GLNode;
 ```
 
-![](https://gitee.com/huihut/interview/raw/master/images/GeneralizedList1.png)
+![](../../_assets/da92b8c158389aa037e619a0.png)
 
 ##### 扩展线性链表存储表示
 
@@ -1609,7 +1609,7 @@ typedef struct GLNode1 {
 } *GList1, GLNode1;
 ```
 
-![](https://gitee.com/huihut/interview/raw/master/images/GeneralizedList2.png)
+![](../../_assets/c14b0888d8b0dfe3d355f8d3.png)
 
 ### 二叉树
 
@@ -1642,13 +1642,13 @@ typedef struct BiTNode
 
 二叉树顺序存储图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/SqBinaryTree.png)
+![](../../_assets/703438b2dbf90cd6ce1d43b3.webp)
 
 ##### 链式存储
 
 二叉树链式存储图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/LinkBinaryTree.png)
+![](../../_assets/488df2d39c9c181ee59c5adf.webp)
 
 #### 遍历方式
 
@@ -1693,7 +1693,7 @@ typedef struct BiTNode
 
 平衡二叉树图片
 
-![](https://gitee.com/huihut/interview/raw/master/images/Self-balancingBinarySearchTree.png)
+![](../../_assets/3dee6fc9f3638625763b20b5.png)
 
 ##### 最小失衡树
 
@@ -2037,8 +2037,8 @@ B树/B+树 |O(log<sub>2</sub>n) |   |
 
 大端小端图片
 
-![大端序](https://gitee.com/huihut/interview/raw/master/images/CPU-Big-Endian.svg.png)
-![小端序](https://gitee.com/huihut/interview/raw/master/images/CPU-Little-Endian.svg.png)
+![大端序](../../_assets/ff3bb931cad6ab09311e470e.png)
+![小端序](../../_assets/4dc41f715e0ef3d641f67a3b.png)
 
 ##### 判断大端小端
 
@@ -2104,7 +2104,7 @@ int main()
 
 计算机网络体系结构：
 
-![计算机网络体系结构](https://gitee.com/huihut/interview/raw/master/images/计算机网络体系结构.png)
+![计算机网络体系结构](../../_assets/c7112a288814be89fda2b126.webp)
 
 ### 各层作用及协议
 
@@ -2183,13 +2183,13 @@ E  类 | 前五位固定为 11110，后面保留为今后所用
 
 IP 数据报格式：
 
-![IP 数据报格式](https://gitee.com/huihut/interview/raw/master/images/IP数据报格式.png)
+![IP 数据报格式](../../_assets/aecced85dc68adf5e0bce77f.webp)
 
 #### ICMP 网际控制报文协议
 
 ICMP 报文格式：
 
-![ICMP 报文格式](https://gitee.com/huihut/interview/raw/master/images/ICMP报文格式.png)
+![ICMP 报文格式](../../_assets/144055817d51965e16d53c54.png)
 
 应用：
 * PING（Packet InterNet Groper，分组网间探测）测试两个主机之间的连通性
@@ -2259,11 +2259,11 @@ TCP 如何保证可靠传输：
 
 TCP 报文结构
 
-![TCP 报文](https://gitee.com/huihut/interview/raw/master/images/TCP报文.png)
+![TCP 报文](../../_assets/d3d2cf5a654b0dbdfe9894df.png)
 
 TCP 首部
 
-![TCP 首部](https://gitee.com/huihut/interview/raw/master/images/TCP首部.png)
+![TCP 首部](../../_assets/35a00507f2d5902f71490d99.webp)
 
 TCP：状态控制码（Code，Control Flag），占 6 比特，含义如下：
 * URG：紧急比特（urgent），当 `URG＝1` 时，表明紧急指针字段有效，代表该封包为紧急封包。它告诉系统此报文段中有紧急数据，应尽快传送(相当于高优先级的数据)， 且上图中的 Urgent Pointer 字段也会被启用。
@@ -2287,11 +2287,11 @@ TCP：状态控制码（Code，Control Flag），占 6 比特，含义如下：
 
 UDP 报文结构
 
-![UDP 报文](https://gitee.com/huihut/interview/raw/master/images/UDP报文.png)
+![UDP 报文](../../_assets/18c80f3847dfcd89ec5b1356.png)
 
 UDP 首部
 
-![UDP 首部](https://gitee.com/huihut/interview/raw/master/images/UDP首部.png)
+![UDP 首部](../../_assets/dfea5f41011af51f8abacb2f.webp)
 
 > TCP/UDP 图片来源于：<https://github.com/JerryC8080/understand-tcp-udp>
 
@@ -2328,7 +2328,7 @@ TCP 是一个基于字节流的传输服务（UDP 基于报文的），“流”
 
 利用可变窗口进行流量控制
 
-![](https://gitee.com/huihut/interview/raw/master/images/利用可变窗口进行流量控制举例.png)
+![](../../_assets/224cdd598f0c4de21312f7bd.webp)
 
 #### TCP 拥塞控制
 
@@ -2345,9 +2345,9 @@ TCP 是一个基于字节流的传输服务（UDP 基于报文的），“流”
 
 TCP的拥塞控制图
 
-![](https://gitee.com/huihut/interview/raw/master/images/TCP拥塞窗口cwnd在拥塞控制时的变化情况.png)
-![](https://gitee.com/huihut/interview/raw/master/images/快重传示意图.png)
-![](https://gitee.com/huihut/interview/raw/master/images/TCP的拥塞控制流程图.png)
+![](../../_assets/6ec78adb7cae8492d68eac4d.webp)
+![](../../_assets/eb521c499d8b022919772abb.webp)
+![](../../_assets/2f2ff114bcf5c2b2721461bd.webp)
 
 #### TCP 传输连接管理
 
@@ -2355,7 +2355,7 @@ TCP的拥塞控制图
 
 ##### TCP 三次握手建立连接
 
-![TCP 三次握手](https://gitee.com/huihut/interview/raw/master/images/TCP三次握手建立连接.png)
+![TCP 三次握手](../../_assets/c82f5f3f3cd9a798e08dffcf.webp)
 
 【TCP 建立连接全过程解释】
 
@@ -2380,7 +2380,7 @@ TCP的拥塞控制图
 
 ##### TCP 四次挥手释放连接
 
-![TCP 四次挥手](https://gitee.com/huihut/interview/raw/master/images/TCP四次挥手释放连接.png)
+![TCP 四次挥手](../../_assets/31d15f6a9f38d95cf671a2a9.webp)
 
 【TCP 释放连接全过程解释】
 
@@ -2413,7 +2413,7 @@ TCP的拥塞控制图
 
 TCP 有限状态机图片
 
-![TCP 的有限状态机](https://gitee.com/huihut/interview/raw/master/images/TCP的有限状态机.png)
+![TCP 的有限状态机](../../_assets/b692a80328a0c677f18a1e83.webp)
 
 ### 应用层
 
@@ -2504,7 +2504,7 @@ TRACE | 回显服务器收到的请求，主要用于测试或诊断
 
 > [Linux Socket 编程（不限 Linux）](https://www.cnblogs.com/skynet/archive/2010/12/12/1903949.html)
 
-![Socket 客户端服务器通讯](https://gitee.com/huihut/interview/raw/master/images/socket客户端服务器通讯.jpg)
+![Socket 客户端服务器通讯](../../_assets/8030db94685deb0516bca698.webp)
 
 
 #### Socket 中的 read()、write() 函数
@@ -2540,7 +2540,7 @@ ssize_t write(int fd, const void *buf, size_t count);
 
 这样就完成了三次握手，但是这个三次握手发生在 Socket 的那几个函数中呢？请看下图：
 
-![socket 中发送的 TCP 三次握手](http://images.cnblogs.com/cnblogs_com/skynet/201012/201012122157467258.png)
+![socket 中发送的 TCP 三次握手](../../_assets/fd0af98dec99b92e6007bc96.png)
 
 从图中可以看出：
 1. 当客户端调用 connect 时，触发了连接请求，向服务器发送了 SYN J 包，这时 connect 进入阻塞状态；  
@@ -2552,7 +2552,7 @@ ssize_t write(int fd, const void *buf, size_t count);
 
 上面介绍了 socket 中 TCP 的三次握手建立过程，及其涉及的 socket 函数。现在我们介绍 socket 中的四次挥手释放连接的过程，请看下图：
 
-![socket 中发送的 TCP 四次挥手](http://images.cnblogs.com/cnblogs_com/skynet/201012/201012122157487616.png)
+![socket 中发送的 TCP 四次挥手](../../_assets/6fd410d4d0f40f4b400a7f32.png)
 
 图示过程如下：
 
@@ -3113,11 +3113,11 @@ LoadLibrary 与 FreeLibrary 流程图
 
 ##### LoadLibrary
 
-![WindowsLoadLibrary](https://gitee.com/huihut/interview/raw/master/images/WindowsLoadLibrary.png)
+![WindowsLoadLibrary](../../_assets/c9e13b950ca964be4f5ab7c1.webp)
 
 ##### FreeLibrary
 
-![WindowsFreeLibrary](https://gitee.com/huihut/interview/raw/master/images/WindowsFreeLibrary.png)
+![WindowsFreeLibrary](../../_assets/807187a36a417f950ad77cbb.webp)
 
 #### DLL 库的编写（导出一个 DLL 模块）
 
@@ -3463,5 +3463,5 @@ int main( void )
 
 本仓库遵循 CC BY-NC-SA 4.0（署名 - 非商业性使用 - 相同方式共享） 协议，转载请注明出处，不得用于商业目的。
 
-[![CC BY-NC-SA 4.0](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png)](https://github.com/huihut/interview/blob/master/LICENSE)
+[![CC BY-NC-SA 4.0](../../_assets/c15eb6363ffed47e29132295.png)](https://github.com/huihut/interview/blob/master/LICENSE)
 

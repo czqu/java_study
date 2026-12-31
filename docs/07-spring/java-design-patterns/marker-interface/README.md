@@ -39,7 +39,7 @@ Wikipedia says
 
 Flowchart
 
-![Marker Interface flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/marker-interface/etc/marker-interface-flowchart.png)
+![Marker Interface flowchart](../../../_assets/f4bf93a0d2eb5199c07787fe.webp)
 
 ## Programmatic Example of Marker Interface Pattern in Java
 

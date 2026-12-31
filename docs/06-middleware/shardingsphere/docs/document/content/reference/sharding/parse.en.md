@@ -19,7 +19,7 @@ SELECT id, name FROM t_user WHERE status = 'ACTIVE' AND age > 18
 
 After the above SQL is parsed, its AST (Abstract Syntax Tree) is as follows:
 
-![SQL AST](https://shardingsphere.apache.org/document/current/img/sharding/sql_ast.png)
+![SQL AST](../../../../../../../_assets/d1aad67c8f44588ea90d106e.webp)
 
 The tokens for keywords in the AST are green, while the tokens for variables are red, and gray ones indicate that further splitting is required.
 

@@ -362,7 +362,7 @@ AQS 的关键方法采用模板方法设计模式串联起来：
 - `synchronized` **更简单**：自动管理锁，适合基础同步需求。
 - **性能差异**：JDK 6 后，synchronized 经过一系列优化，两者性能接近，但 `ReentrantLock` 在高竞争场景仍略有优势。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/72f68a611c89a3e96031ae820b8e151b.png)
+![](../../../../../../_assets/76c1a61dc68879bf00be46c0.webp)
 
 :::info synchronized 和 ReentrantLock 详细对比
 
@@ -1161,7 +1161,7 @@ CAS（Compare-And-Swap）是一种无锁并发编程技术，广泛用于 Java �
 
 - **影响**：可能导致数据不一致（如链表操作时节点被替换但指针仍有效）。
 
-  ![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/618355492f7d56b0f59daaa20d9b406c.png)
+  ![](../../../../../../_assets/927161a9e1aea94f39226563.webp)
 
 - **解决方案**：
   - 使用 **版本号/时间戳**（如 `AtomicStampedReference`）。
@@ -1446,7 +1446,7 @@ ThreadLocal 是**线程本地变量**，核心作用是为每个线程创建独�
 
 :::
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/6af22e21d042986b11a54ef0ba0f4a10.jpg)
+![](../../../../../../_assets/b8fa25146fb3e845ce3bc1d4.webp)
 
 |      角色      |              作用（记忆点）              |                  核心关系                   |
 | :------------: | :--------------------------------------: | :-----------------------------------------: |
@@ -1588,7 +1588,7 @@ ThreadLocal 失去强引用（如局部变量出作用域）
 
 **为什么线程池场景「必现」**：普通线程执行完即销毁，`threadLocals` 随线程对象一起被 GC，泄漏窗口很短；线程池的核心线程**与 JVM 同生命周期**，一个未 remove 的 value 会随线程无限期存活，且每次任务叠加新的 value，泄漏持续累积。线上典型症状：老年代缓慢爬升、Full GC 后回落不明显，MAT 分析可见 `ThreadLocalMap$Entry` retained 大对象。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/c2f30f54363ae780b9297fc0b5939f59.jpg)
+![](../../../../../../_assets/577271fecd23a321aa88793d.webp)
 
 ::: info ThreadLocal 内存泄露场景
 

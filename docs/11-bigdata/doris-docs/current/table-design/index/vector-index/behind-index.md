@@ -64,7 +64,7 @@ Apache Doris 从 2.x 的倒排文本检索、3.x 的存算分离，演进到 4.x
 
 在 768 维、10M 行的数据规模上，Doris 的导入性能达到业界先进水平：
 
-![Doris 向量索引导入性能对比](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/image-1.png)
+![Doris 向量索引导入性能对比](../../../../../../_assets/81d0a5e44c6fd291f4c2fb0f.webp)
 
 ### 多层级分片
 
@@ -79,7 +79,7 @@ Doris 内表天然是分布式表。用户在查询或导入时仅感知到一�
 | Rowset | 每次导入事务在 tablet 上生成的版本控制单位 |
 | Segment | rowset 下真正承载数据的文件，**ANN 索引作用于 segment 粒度** |
 
-![表到分片的层级示意](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/image.png)
+![表到分片的层级示意](../../../../../../_assets/0cde6093094236791430e7d7.webp)
 
 向量索引（如 HNSW）依赖多个关键超参数，这些参数直接决定索引质量与查询性能，且通常需在固定数据规模下才能达到理想效果。
 
@@ -169,7 +169,7 @@ FAISS_PRAGMA_IMPRECISE_FUNCTION_END
 
 开箱即用的测试表明，Doris 的查询性能已达到业界主流专用向量数据库的水平。下图展示了 Doris 与其他具备向量搜索能力的数据库在 Performance768D10M 数据集上的对比；其他数据库数据来自 Zilliz 开源的 [VectorDBBench](https://github.com/zilliztech/VectorDBBench) 框架：
 
-![Doris 与主流向量数据库的查询性能对比](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/image-2.png)
+![Doris 与主流向量数据库的查询性能对比](../../../../../../_assets/ba9be31e920bb38ded30b4c6.webp)
 
 > 注：图中仅包含部分数据库的开箱测试结果。OpenSearch 与 Elastic Cloud 可通过优化索引文件数量进一步提升查询性能。
 
@@ -202,11 +202,11 @@ ANN 索引除返回命中行号外，还可返回向量间距离。为高效利�
 
 **朴素流程**：Scan 将谓词下推至索引，索引返回行号；Scan 按行号读取数据页（Data Page），再计算表达式并向上返回 N 行结果。
 
-![朴素 Scan 流程](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/image-3.jpg)
+![朴素 Scan 流程](../../../../../../_assets/973d330d0e83778aea36a050.webp)
 
 **应用 Index Only Scan 后**：
 
-![Index Only Scan 流程](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/image-4.jpg)
+![Index Only Scan 流程](../../../../../../_assets/31b0a47f6e7c6d0ff3499be1.webp)
 
 例如：
 

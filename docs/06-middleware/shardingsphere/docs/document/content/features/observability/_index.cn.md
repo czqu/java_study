@@ -25,9 +25,9 @@ Apache ShardingSphere 团队与 Apache SkyWalking 团队共同合作，在 SkyWa
 
 Metrics 则用于收集和展示整个集群的统计指标。Apache ShardingSphere 默认提供了对 Prometheus 的支持。
 
-![概述](https://shardingsphere.apache.org/document/current/img/apm/overview_v3.png)
+![概述](../../../../../../../_assets/25ca7a45625b2cc2b67597e4.webp)
 
-![Agent ClassLoader](https://shardingsphere.apache.org/document/current/img/apm/agent-class-loader.png)
+![Agent ClassLoader](../../../../../../../_assets/5ef0194435eb9c155138c773.webp)
 
 ## 挑战
 

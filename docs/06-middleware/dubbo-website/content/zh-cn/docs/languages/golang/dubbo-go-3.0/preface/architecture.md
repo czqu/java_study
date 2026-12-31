@@ -14,7 +14,7 @@ type: docs
 {{% /pageinfo %}}
 
 # 架构
-![architecture](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/dubbo-go-architecture.png)
+![architecture](../../../../../../../../../_assets/4d733ca7333afc2a3531d84f.webp)
 
 #### 节点说明
 

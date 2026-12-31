@@ -71,7 +71,7 @@ public class JavaSPITest {
 
 最后来看一下测试结果，如下：
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/java-spi-result.jpg)
+![img](../../../../../../../_assets/b8ccbfc4fda47a901e65c9f5.webp)
 
 从测试结果可以看出，我们的两个实现类被成功的加载，并输出了相应的内容。关于 Java SPI 的演示先到这里，接下来演示 Dubbo SPI。
 
@@ -103,7 +103,7 @@ public class DubboSPITest {
 
 测试结果如下：
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-spi-result.jpg)
+![img](../../../../../../../_assets/691e7f0ae4b710c7a5151ba7.webp)
 
 Dubbo SPI 除了支持按需加载接口实现类，还增加了 IOC 和 AOP 等特性，这些特性将会在接下来的源码分析章节中一一进行介绍。
 

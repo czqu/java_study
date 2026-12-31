@@ -47,7 +47,7 @@ optimizing resource usage by reusing existing threads instead of creating new on
 
 ### Class diagram
 
-![Thread-pool-executor Class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/thread-pool-executor/etc/thread-pool-executor.urm.png)
+![Thread-pool-executor Class diagram](../../../_assets/afa1e06dda04ef6c0930a5d6.webp)
 
 ## Programmatic Example of Thread-Pool Executor Pattern in Java
 

@@ -7,7 +7,7 @@ You can integrate it into your Sentinel application, and then get the sentinel m
 ## How it works
 
 when the prometheus server collect the sentinel metrics,it get metrics from sentinel logs
-![image](https://github.com/alibaba/Sentinel/assets/71377602/2982209b-a3c7-403b-ae50-1dc7a17f90b7)
+![image](../../../../_assets/1a43cfb20afa3b46d43ba31d.webp)
 
 ## How to use
 
@@ -99,4 +99,4 @@ set the appName when do PromSQL
 
 ## how it looks
 
-![image](https://github.com/alibaba/Sentinel/assets/71377602/dedde134-53ed-4b4e-b184-98e55184aacf)
+![image](../../../../_assets/e23287d15b11ecffd909b68a.webp)

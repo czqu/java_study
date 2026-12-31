@@ -18,7 +18,7 @@ weight: 3
 Redis 过期数据通过心跳的方式检测脏数据，服务器时间必须同步，并且对服务器有一定压力，否则过期检测会不准确
 {{% /alert %}}
 
-![/user-guide/images/dubbo-redis-registry.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-redis-registry.jpg)
+![/user-guide/images/dubbo-redis-registry.jpg](../../../../../../../../_assets/5589664897c2673bf242ee2c.webp)
 
 使用 Redis 的 Key/Map 结构存储数据结构：
 

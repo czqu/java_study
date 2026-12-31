@@ -33,7 +33,7 @@ cd spring-ai-alibaba
 Open the browser and visit [http://localhost:8080/chatui/index.html](http://localhost:8080/chatui/index.html) to chat with the ChatBot.
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/docs/imgs/chatbot-chat-ui.gif" alt="chatbot-ui" style="max-width: 740px; height: 508px" />
+    <img src="../../../../_assets/b03579d0be0b5f609e81cb0c.webp" alt="chatbot-ui" style="max-width: 740px; height: 508px" />
 </p>
 
 ## More Examples

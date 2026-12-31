@@ -46,7 +46,7 @@ LZ4 和 ZSTD 都出自同一位作者，但取舍各不相同。
 
 <div className="ch-image-md">
   <Frame>
-    ![说明 ClickHouse 压缩块结构的示意图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-compression/ch_compression_block.webp)
+    ![说明 ClickHouse 压缩块结构的示意图](../../../../../../../_assets/9d02f3da21085cce96942e91.webp)
   </Frame>
 </div>
 

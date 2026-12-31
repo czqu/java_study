@@ -178,7 +178,7 @@ $ kubeadm init \
 命令执行完毕，当看到下面信息之后，说明集群主节点已经安装完毕了。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/kubernetes-initialized.png)
+![](../../../../../_assets/79e1f46ea93423989a91fbc9.webp)
 :::
 
 这信息先恭喜你已经把控制平面安装成功了，但还有三行“you need……”、“you should……”、“you can……”开头的内容，这是三项后续的“可选”工作，下面继续介绍。
@@ -223,7 +223,7 @@ $ kubectl taint nodes --all node-role.kubernetes.io/master-
 做到这步，如果你只有一台机器的话，那 Kubernetes 的安装已经宣告结束了，可以使用此环境来完成后续所有的部署。你还可以通过`cluster-info`和`get nodes`子命令来查看一下集群的状态，类似如下所示：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/kubernetes-setup-completed.png)
+![](../../../../../_assets/31eb873562db48fbb4d7763a.webp)
 :::
 
 ## 调整 NodePort 范围 <Badge text="可选" type="warning"/>

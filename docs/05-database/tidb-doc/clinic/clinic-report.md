@@ -54,7 +54,7 @@ PingCAP Clinic Server 云诊断平台（以下简称为 Clinic Server）可以�
 
 打开 Clinic Server 集群页，点击页面上的 **Benchmark Report**，在 **All Reports** 列表中点击 **View** 可以查看相应的报告，报告内容示例如下：
 
-![benchmark-report](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/clinic-benchmark-report.png)
+![benchmark-report](../../../_assets/1c4993f19141e0f3f8c736de.webp)
 
 > **注意：**
 >
@@ -87,7 +87,7 @@ Comparison Report 会基于所选的两个时间段的 Metrics 和日志进行�
 
 打开 Clinic Server 集群页，点击页面上的 **Comparison Report**，在 **All Reports** 列表中点击 **View** 可以查看相应的报告，报告内容示例如下：
 
-![comparison-report](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/clinic-comparison-report.png)
+![comparison-report](../../../_assets/76c58e5ae683d8cc48dec788.webp)
 
 > **注意：**
 >

@@ -22,7 +22,7 @@ Spring 是一款开源的轻量级 Java 开发框架，旨在提高开发人员�
 
 我们一般说 Spring 框架指的都是 Spring Framework，它是很多模块的集合，使用这些模块可以很方便地协助我们进行开发，比如说 Spring 支持 IoC（Inversion of Control:控制反转） 和 AOP(Aspect-Oriented Programming:面向切面编程)、可以很方便地对数据库进行访问、可以很方便地集成第三方组件（电子邮件，任务，调度，缓存等等）、对单元测试支持比较好、支持 RESTful Java 应用程序的开发。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/38ef122122de4375abcd27c3de8f60b4.png)
+![](../../../../../../_assets/81904cde0619707fa3ba44c9.png)
 
 Spring 最核心的思想就是不重新造轮子，开箱即用，提高开发效率。
 
@@ -39,17 +39,17 @@ Spring 提供的核心功能主要是 IoC 和 AOP。学习 Spring ，一定要�
 
 **Spring4.x 版本**：
 
-![Spring4.x主要模块](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/jvme0c60b4606711fc4a0b6faf03230247a.png)
+![Spring4.x主要模块](../../../../../../_assets/32e8dc0a52f398525e9ba4fd.png)
 
 **Spring5.x 版本**：
 
-![Spring5.x主要模块](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/20200831175708.png)
+![Spring5.x主要模块](../../../../../../_assets/3396ddbdbd886ddcce619ca8.png)
 
 Spring5.x 版本中 Web 模块的 Portlet 组件已经被废弃掉，同时增加了用于异步响应式处理的 WebFlux 组件。
 
 Spring 各个模块的依赖关系如下：
 
-![Spring 各个模块的依赖关系](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/20200902100038.png)
+![Spring 各个模块的依赖关系](../../../../../../_assets/785f8ebb1ac0e0d67b26e585.png)
 
 #### Core Container
 
@@ -101,11 +101,11 @@ Spring 包含了多个功能模块（上面刚刚提到过），其中最重要�
 
 下图对应的是 Spring 4.x 版本。Spring 5.0 引入了用于响应式处理的 WebFlux，并逐步淘汰了 Portlet 相关支持；现代 Spring 版本的模块组成请以官方文档为准。
 
-![Spring主要模块](https://oss.javaguide.cn/github/javaguide/jvme0c60b4606711fc4a0b6faf03230247a.png)
+![Spring主要模块](../../../../../../_assets/32e8dc0a52f398525e9ba4fd.png)
 
 Spring MVC 是 Spring 中的一个很重要的模块，主要赋予 Spring 快速构建 MVC 架构的 Web 程序的能力。MVC 是模型(Model)、视图(View)、控制器(Controller)的简写，其核心思想是通过将业务逻辑、数据、显示分离来组织代码。
 
-![](https://oss.javaguide.cn/java-guide-blog/image-20210809181452421.png)
+![](../../../../../../_assets/2ef3f89041b5bb56e3932579.png)
 
 使用 Spring 进行开发各种配置过于麻烦比如开启某些 Spring 特性时，需要用 XML 或 Java 进行显式配置。于是，Spring Boot 诞生了！
 
@@ -131,7 +131,7 @@ IoC （Inversion of Control ）即控制反转/反转控制。它是一种思想
 - **控制** ：指的是对象创建（实例化、管理）的权力
 - **反转** ：控制权交给外部环境（IoC 容器）
 
-![IoC 图解](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/IoC&Aop-ioc-illustration.png)
+![IoC 图解](../../../../../../_assets/15a5843b9e320cd10eedd401.png)
 
 ### ⭐️IoC 解决了什么问题?
 
@@ -148,11 +148,11 @@ IoC 的思想就是两方之间不互相依赖，由第三方容器来管理相�
 
 开发过程中突然接到一个新的需求，针对`IUserDao` 接口开发出另一个具体实现类。因为 Server 层依赖了`IUserDao`的具体实现，所以我们需要修改`UserServiceImpl`中 new 的对象。如果只有一个类引用了`IUserDao`的具体实现，可能觉得还好，修改起来也不是很费力气，但是如果有许许多多的地方都引用了`IUserDao`的具体实现的话，一旦需要更换`IUserDao` 的实现方式，那修改起来将会非常的头疼。
 
-![IoC&Aop-ioc-illustration-dao-service](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/IoC&Aop-ioc-illustration-dao-service.png)
+![IoC&Aop-ioc-illustration-dao-service](../../../../../../_assets/bb61ad761cf235af9543d46c.png)
 
 使用 IoC 的思想，我们将对象的控制权（创建、管理）交由 IoC 容器去管理，我们在使用的时候直接向 IoC 容器 “要” 就可以了
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/IoC&Aop-ioc-illustration-dao.png)
+![](../../../../../../_assets/c26d86d4d6877d66b6f30856.png)
 
 ### 什么是 Spring Bean？
 
@@ -169,7 +169,7 @@ IoC 的思想就是两方之间不互相依赖，由第三方容器来管理相�
 
 下图简单地展示了 IoC 容器如何使用配置元数据来管理对象。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/062b422bd7ac4d53afd28fb74b2bc94d.png)
+![](../../../../../../_assets/8dd745454b23b0f8d8a72196.png)
 
 `org.springframework.beans`和 `org.springframework.context` 这两个包是 IoC 实现的基础，如果想要研究 IoC 相关的源码的话，可以去看看
 
@@ -588,7 +588,7 @@ public interface InitializingBean {
 
 下图以普通单例 Bean 为例（参考 [如何记忆 Spring Bean 的生命周期](https://chaycao.github.io/2020/02/15/如何记忆Spring-Bean的生命周期.html)）。
 
-![普通单例 Bean 实例化并填充属性后执行感知回调，初始化方法位于 BeanPostProcessor 前后处理之间。单例投入使用后，在容器关闭时执行销毁回调](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/bean-init-callback-order.svg)
+![普通单例 Bean 实例化并填充属性后执行感知回调，初始化方法位于 BeanPostProcessor 前后处理之间。单例投入使用后，在容器关闭时执行销毁回调](../../../../../../_assets/e93236f5f18a8f8adbca2c7e.svg)
 
 ## Spring AOP
 
@@ -598,7 +598,7 @@ AOP(Aspect-Oriented Programming:面向切面编程)能够将那些与业务无�
 
 Spring AOP 基于动态代理实现。JDK 动态代理实现目标接口，CGLIB 通过生成目标类的子类来代理方法调用。目标类没有可用的业务接口时，通常需要使用类代理。有接口时，也可以通过配置选择类代理。
 
-![JDK 代理实现业务接口，CGLIB 代理继承目标类。调用经过代理和拦截器链后，可以到达目标对象的方法](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/proxy-types-and-invocation.svg)
+![JDK 代理实现业务接口，CGLIB 代理继承目标类。调用经过代理和拦截器链后，可以到达目标对象的方法](../../../../../../_assets/e9c4cdcf73530d07a790c55a.svg)
 
 当然你也可以使用 **AspectJ** ！Spring AOP 已经集成了 AspectJ ，AspectJ 应该算的上是 Java 生态系统中最完整的 AOP 框架了。
 
@@ -633,7 +633,7 @@ AOP 切面编程涉及到的一些专业术语：
 
 ### ⭐️AOP 常见的通知类型有哪些？
 
-![以 Spring 6 同一切面为例，Around 调用 proceed 后执行 Before 和目标方法。正常返回触发 AfterReturning，异常退出触发 AfterThrowing，两条路径都执行 After](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/advice-return-and-throw.svg)
+![以 Spring 6 同一切面为例，Around 调用 proceed 后执行 Before 和目标方法。正常返回触发 AfterReturning，异常退出触发 AfterThrowing，两条路径都执行 After](../../../../../../_assets/de9fa203c8a129f8388b120c.svg)
 
 - **Before**（前置通知）：目标对象的方法调用之前触发
 - **After**（后置通知）在目标方法正常返回或抛出异常后都会执行，语义类似 `finally`。
@@ -676,11 +676,11 @@ public class LoggingAspect implements Ordered {
 
 MVC 是模型(Model)、视图(View)、控制器(Controller)的简写，其核心思想是通过将业务逻辑、数据、显示分离来组织代码。
 
-![](https://oss.javaguide.cn/java-guide-blog/image-20210809181452421.png)
+![](../../../../../../_assets/2ef3f89041b5bb56e3932579.png)
 
 网上有很多人说 MVC 不是设计模式，只是软件设计规范，我个人更倾向于 MVC 同样是众多设计模式中的一种。**[java-design-patterns](https://github.com/iluwatar/java-design-patterns)** 项目中就有关于 MVC 的相关介绍。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/159b3d3e70dd45e6afa81bf06d09264e.png)
+![](../../../../../../_assets/1a414cfa14facb28de6991a4.png)
 
 想要真正理解 Spring MVC，我们先来看看 Model 1 和 Model 2 这两个没有 Spring MVC 的时代。
 
@@ -690,7 +690,7 @@ MVC 是模型(Model)、视图(View)、控制器(Controller)的简写，其核心
 
 这个模式下 JSP 即是控制层（Controller）又是表现层（View）。显而易见，这种模式存在很多问题。比如控制逻辑和表现逻辑混杂在一起，导致代码重用率极低；再比如前端和后端相互依赖，难以进行测试维护并且开发效率极低。
 
-![mvc-mode1](https://oss.javaguide.cn/java-guide-blog/mvc-mode1.png)
+![mvc-mode1](../../../../../../_assets/8cad10332d0d143f8cb84da9.webp)
 
 **Model 2 时代**
 
@@ -700,7 +700,7 @@ MVC 是模型(Model)、视图(View)、控制器(Controller)的简写，其核心
 - View：展示模型中的数据，只是用来展示。
 - Controller：接受用户请求，并将请求发送至 Model，最后返回数据给 JSP 并展示给用户
 
-![](https://oss.javaguide.cn/java-guide-blog/mvc-model2.png)
+![](../../../../../../_assets/2086f4a2655abb2b6d745506.webp)
 
 Model2 模式下还存在很多问题，Model2 的抽象和封装程度还远远不够，使用 Model2 进行开发时不可避免地会重复造轮子，这就大大降低了程序的可维护性和复用性。
 
@@ -728,7 +728,7 @@ MVC 是一种设计模式，Spring MVC 是一款很优秀的 MVC 框架。Spring
 
 控制器返回逻辑视图名和使用 `@ResponseBody` 直接写响应体时，后续处理路径有所不同。
 
-![DispatcherServlet 通过 HandlerMapping 查找处理器，经 HandlerAdapter 调用控制器。视图名交给视图解析器，响应体则由消息转换器写出](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/spring-knowledge-and-questions-summary/mvc-handler-results.svg)
+![DispatcherServlet 通过 HandlerMapping 查找处理器，经 HandlerAdapter 调用控制器。视图名交给视图解析器，响应体则由消息转换器写出](../../../../../../_assets/2a0fc1ce4cf751e508aac0ee.svg)
 
 **先看视图渲染这条路径。**
 
@@ -915,7 +915,7 @@ class B {
 - Spring 调用三级缓存中工厂的 `getObject()`，通过 `getEarlyBeanReference()` 取得 A 的早期引用，将引用放入二级缓存，移除三级缓存中的工厂，再把引用注入 B。
 - B 初始化完成后，Spring 把 B 注入 A。等 A 也完成初始化，Spring 将最终的 A 放入一级缓存，并清理二级缓存中 A 的早期引用。
 
-![允许循环依赖时，B 通过三级缓存中的工厂取得 A 的早期引用，A 初始化完成后进入一级缓存](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/spring-knowledge-and-questions-summary/spring-early-reference.svg)
+![允许循环依赖时，B 通过三级缓存中的工厂取得 A 的早期引用，A 初始化完成后进入一级缓存](../../../../../../_assets/acf3f3dca027ad6d43d32c9c.svg)
 
 **只用两级缓存够吗？** 如果提前为每个单例准备好早期引用，两级缓存也能处理这类循环依赖。Spring 用三级缓存保存工厂，等其他 Bean 确实需要早期引用时，才调用工厂并按需创建代理。之后再请求同一个早期引用，就可以直接复用二级缓存中的对象。
 
@@ -998,7 +998,7 @@ SpringBoot 2.6.x 以后，如果你不想重构循环依赖的代码的话，也
 
 已有事务时，支持 JDBC 保存点的事务管理器可以在同一物理事务中创建保存点，允许内部方法局部回滚。内部方法正常返回后，外层事务回滚仍会撤销两者的写入。没有事务时，行为与 `PROPAGATION_REQUIRED` 相同。
 
-![A 经代理调用 B 后回滚，REQUIRED 和 NESTED 的写入一起回滚，REQUIRES_NEW 已独立提交的 B 写入保留](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/spring-transaction/spring-inner-commit.svg)
+![A 经代理调用 B 后回滚，REQUIRED 和 NESTED 的写入一起回滚，REQUIRES_NEW 已独立提交的 B 写入保留](../../../../../../_assets/710a6db9e81aa565dc06d2df.svg)
 
 **4.`TransactionDefinition.PROPAGATION_MANDATORY`**
 
@@ -1054,7 +1054,7 @@ public enum Isolation {
 
 `@Transactional` 注解默认回滚策略是只有在遇到`RuntimeException`(运行时异常) 或者 `Error` 时才会回滚事务，而不会回滚 `Checked Exception`（受检查异常）。这是因为 Spring 认为`RuntimeException`和 Error 是不可预期的错误，而受检异常是可预期的错误，可以通过业务逻辑来处理。
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/spring-transactional-rollbackfor.png)
+![](../../../../../../_assets/5bf4e96277260e9dffef74c4.webp)
 
 如果想要修改默认的回滚策略，可以使用 `@Transactional` 注解的 `rollbackFor` 和 `noRollbackFor` 属性来指定哪些异常需要回滚，哪些异常不需要回滚。例如，如果想要让所有的异常都回滚事务，可以使用如下的注解：
 
@@ -1167,7 +1167,7 @@ Spring Security 重要的是实战，这里仅对小部分知识点进行总结�
 
 ### 有哪些控制请求访问权限的方法？
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/image-20220728201854641.png)
+![](../../../../../../_assets/fcfee22420989f3dfb45071e.webp)
 
 - `permitAll()`：无条件允许任何形式访问，不管你登录还是没有登录。
 - `anonymous()`：允许匿名访问，也就是没有登录才可以访问。
@@ -1205,7 +1205,7 @@ public interface PasswordEncoder {
 }
 ```
 
-![](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/image-20220728183540954.png)
+![](../../../../../../_assets/5ade4ae20f382ef422e5d8ae.webp)
 
 官方推荐使用可调节工作因子的自适应单向函数，并根据系统性能调优验证耗时，例如 bcrypt、PBKDF2、scrypt 或 Argon2。
 

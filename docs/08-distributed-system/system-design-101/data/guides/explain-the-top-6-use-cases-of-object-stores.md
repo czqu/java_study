@@ -11,7 +11,7 @@ tags:
   - "Data Management"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0117-explain-the-top-6-use-cases-of-object-stores.png)
+![](../../../../_assets/46f8b6ee3193d724f918d29b.webp)
 
 What is an object store?
 

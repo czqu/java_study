@@ -126,7 +126,7 @@ Program output:
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/acyclic-visitor/etc/acyclic-visitor.png "Acyclic Visitor")
+![alt text](../../../../../_assets/74cfcfbae10d29d120878ba0.webp "Acyclic Visitor")
 
 ## प्रयोज्यता
 

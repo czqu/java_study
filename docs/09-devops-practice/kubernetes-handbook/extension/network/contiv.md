@@ -4,7 +4,7 @@
 
 > 注：Contiv 项目已不在活跃维护状态，建议用户切换到其他更活跃的项目。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/Contiv_Blog_image.jpg)
+![](../../../../_assets/adfce7a4654ffb503482f7cf.webp)
 
 主要特征
 
@@ -14,13 +14,13 @@
   * Routed network, e.g. vxlan, BGP, ACI
 * Network Policy，如Bandwidth, Isolation等
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/contiv%20%281%29.png)
+![](../../../../_assets/52be8e4a2652fa9ef5286583.webp)
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/contiv2%20%281%29.png)
+![](../../../../_assets/408a100ea54e740923578642.webp)
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/contiv3.png)
+![](../../../../_assets/744d4c95a97fc28e2895074b.webp)
 
-![](https://raw.githubusercontent.com/contiv/ofnet/master/docs/Architecture.jpg)
+![](../../../../_assets/e3c43932983c4b5e4d4085cb.webp)
 
 ## Kubernetes集成
 

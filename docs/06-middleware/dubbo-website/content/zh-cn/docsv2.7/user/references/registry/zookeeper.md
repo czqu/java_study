@@ -12,7 +12,7 @@ weight: 1
 
 [Zookeeper](http://zookeeper.apache.org) 是 Apache Hadoop 的子项目，是一个树型的目录服务，支持变更推送，适合作为 Dubbo 服务的注册中心，工业强度较高，可用于生产环境，并推荐使用 [^1]。
 
-![/user-guide/images/zookeeper.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zookeeper.jpg)
+![/user-guide/images/zookeeper.jpg](../../../../../../../../_assets/64de09f1d9a8daba750f5e2a.webp)
 
 流程说明：
 

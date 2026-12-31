@@ -15,7 +15,7 @@ ETL（Extract、Transform、Load）把原始数据读取为 `Document`，切分�
 
 ETL pipeline 创建、转换和存储 `Document` 实例。
 
-![Spring AI Message API](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/spring-ai-document1-api.jpg)
+![Spring AI Message API](../../../../_assets/c7b9cdb6e965258a58fe0e69.webp)
 
 `Document` 类包含文本、元数据，以及可选的额外媒体类型，如图像、音频和视频。
 
@@ -29,7 +29,7 @@ ETL pipeline 有三个主要组件：
 
 要构建一个简单的 ETL pipeline，可以将每种类型的实例链接在一起。
 
-![ETL Pipeline](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/etl-pipeline.jpg)
+![ETL Pipeline](../../../../_assets/9879284d45ef1d1e1137829a.webp)
 
 假设我们有这三种 ETL 类型的以下实例：
 
@@ -99,7 +99,7 @@ public interface DocumentWriter extends Consumer<List<Document>> {
 
 ### ETL 类图 {#etl-class-diagram}
 
-![ETL Class Diagram](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/etl-class-diagram.jpg)
+![ETL Class Diagram](../../../../_assets/3481070626923b63fe4e5654.webp)
 
 ## DocumentReaders
 

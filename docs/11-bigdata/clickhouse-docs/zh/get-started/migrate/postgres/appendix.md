@@ -38,7 +38,7 @@ ClickHouse 中的复制过程 (1) 始于数据被插入任意一个副本时。�
 
 <div className="ch-image-md">
   <Frame>
-    ![最终一致性](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/data-ingestion/dbms/postgres-replicas.webp)
+    ![最终一致性](../../../../../../_assets/a4f79ecd7330379e68e6ee23.webp)
   </Frame>
 </div>
 

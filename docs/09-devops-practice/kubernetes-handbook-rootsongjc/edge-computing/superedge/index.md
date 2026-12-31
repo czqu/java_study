@@ -21,11 +21,11 @@ SuperEdge 整体架构延续了“中心云 + 若干边缘站点”的模式。�
 
 下图展示了 SuperEdge 的架构示意，帮助理解其云边协同与分布式健康机制：
 
-![SuperEdge 架构：云端控制面与边缘节点](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/superedge/superedge-architecture.svg)
+![SuperEdge 架构：云端控制面与边缘节点](../../../../_assets/c243a963504c5624380d9b24.svg)
 
 SuperEdge 还实现了更细致的云 - 边 - 站点分层架构，支持多级自治和 Kins 边缘集群能力。下图展示了 Kins 方案的整体架构：
 
-![Kins 方案整体架构：云端控制面、边缘组件与可选 K3s 集群](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/superedge/kins-cloud-edge-architecture.svg)
+![Kins 方案整体架构：云端控制面、边缘组件与可选 K3s 集群](../../../../_assets/2e9773ec6c57a3ea1d39ea4e.svg)
 
 为了便于查阅，下面以表格形式列出 SuperEdge 的主要云端与边缘组件及其功能。
 
@@ -57,7 +57,7 @@ SuperEdge 在云端和边缘节点均引入了多种创新组件。下方列表�
 
 下图进一步说明组件间的分布与交互关系：
 
-![SuperEdge 组件分布与交互关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/superedge/component-interaction.svg)
+![SuperEdge 组件分布与交互关系](../../../../_assets/75d6f421271b1d1d72b619fd.svg)
 
 ## 主要特性
 
@@ -73,7 +73,7 @@ SuperEdge 具备多项面向边缘场景的核心能力，以下列表对其主�
 
 SuperEdge 通过 tunnel-cloud 与 tunnel-edge 组件实现云边安全互通，支持 gRPC/TLS、HTTP/TCP 等协议。下图展示了云边通信的主要流程：
 
-![SuperEdge 云边通信流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/superedge/cloud-edge-tunnel-flow.svg)
+![SuperEdge 云边通信流程](../../../../_assets/9aa96453fe467d40176b27b2.svg)
 
 ## 分布式应用与服务治理
 
@@ -102,7 +102,7 @@ SuperEdge 支持多级自治能力，适应不同场景下的边缘需求。下�
 
 下图展示了 Kins 方案的架构细节：
 
-![Kins 架构细节：site-manager 为 NodeUnit 下发 K3s 集群](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/superedge/kins-nodeunit-architecture.svg)
+![Kins 架构细节：site-manager 为 NodeUnit 下发 K3s 集群](../../../../_assets/fed37f4697ae641d2805466b.svg)
 
 ## 适用场景
 

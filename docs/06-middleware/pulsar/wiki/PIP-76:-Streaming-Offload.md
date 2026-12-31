@@ -21,7 +21,7 @@ So, this proposal aims to decouple the data offloading and ledger rollover and o
 
 In this proposal, we will introduce a segment-based data offloading mechanism for Pulsar. The core idea is distributing the data of the ledgers into the offload segments.
 
-![](https://static.slab.com/prod/uploads/cam7h8fn/posts/images/VgexgMSW237oig_Wwy7NzR4S.png)
+![](../../../_assets/fe9a1ce752f58040cacc0959.webp)
 
 As shown in the above illustration, the data of a ledger can be offloaded as several offload segments and the data of several ledgers can be offloaded as an offload segment.
 
@@ -194,7 +194,7 @@ Index key: ${uuid}-index
 
 Also check the format in Figure at
 
-![](https://static.slab.com/prod/uploads/cam7h8fn/posts/images/meMvI5KdpoHXClWyRWlRduPu.svg)
+![](../../../_assets/e544ac4b1e9379f5440a69d7.svg)
 
 ## Interface Change
 

@@ -116,7 +116,7 @@ $$
 
 二项树（实际上和一般的二项树不太一样），其中 j 是常数，$T_k$ 为一个 $T_{k-1}$ 加上一个 $T_{k-j}$ 作为根节点的儿子．
 
-![二项树](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/dsu-complexity.svg)
+![二项树](../../../../_assets/68d8854e25557f890488feee.svg)
 
 边界条件，$T_1$ 到 $T_j$ 都是一个单独的点．
 

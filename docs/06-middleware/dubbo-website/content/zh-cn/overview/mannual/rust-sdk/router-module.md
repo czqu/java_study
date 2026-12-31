@@ -115,7 +115,7 @@ dubbo rust目前还没有实现对于**应用**的区分，无法区分服务来
 因此对于标签路由和条件路由，都仅能配置一条应用级别的配置，配置名称（name）指定为application
 
 #### 例：
-![nacos-example.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/rust/router-example/nacos-example.png)
+![nacos-example.png](../../../../../../../_assets/67cd0e3a10173240b90ba975.webp)
 #### 对应的配置项：
 
 *服务级别的条件路由配置：*

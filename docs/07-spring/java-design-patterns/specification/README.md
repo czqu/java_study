@@ -39,7 +39,7 @@ Wikipedia says
 
 Flowchart
 
-![Specification Pattern flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/specification/etc/specification-flowchart.png)
+![Specification Pattern flowchart](../../../_assets/9b28b1f70dcf8b88ac52bd19.webp)
 
 ## Programmatic Example of Specification Pattern in Java
 

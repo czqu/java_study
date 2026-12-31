@@ -78,7 +78,7 @@ docker push 192.168.3.101:5000/busybox:v1.0
 
 - 访问`docker-registry-ui`管理界面，即可查看到`busybox`镜像，地址：http://192.168.3.101:8280
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/maven_fabric8_start_01.png)
+![](../../../../_assets/711c08e3b6a304ad8edb9556.png)
 
 ## 插件使用
 
@@ -88,11 +88,11 @@ docker push 192.168.3.101:5000/busybox:v1.0
 
 - 一般我们如果没有使用IDEA，都是手敲Maven命令来执行，在IDEA中我们只要双击右侧面板中的Maven命令即可执行，非常方便。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/maven_fabric8_start_02.png)
+![](../../../../_assets/a7e2d321824a7b7f80aef129.png)
 
 - 如果你想使用自定义命令的话，可以使用`Execute Maven Goal`这个功能，这里我使用的是`mvn clean package`命令。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/maven_fabric8_start_03.png)
+![](../../../../_assets/7e734b6853629adf0f2362b7.png)
 
 ### 构建镜像
 
@@ -208,7 +208,7 @@ mvn docker:push
 
 - 之后在我们的私有镜像仓库就可以看到镜像了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/maven_fabric8_start_04.png)
+![](../../../../_assets/312ab1b215519cb8b109dfb6.png)
 
 ### 操作容器
 

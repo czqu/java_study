@@ -11,7 +11,7 @@ tags:
   - rendering
 ---
 
-![](https://assets.bytebytego.com/diagrams/0090-browser-render-page.jpg)
+![](../../../../_assets/c4e221a4e203ab9755bf392d.webp)
 
 *   **Parse HTML and generate a Document Object Model (DOM) tree.**
 

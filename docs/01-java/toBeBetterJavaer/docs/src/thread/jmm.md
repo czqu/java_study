@@ -37,7 +37,7 @@ Java 内存模型（Java Memory Model，JMM）定义了 Java 程序中的变量�
 
 这两种模型之间的区别如下图所示：
 
-![两种并发模型的比较](https://cdn.paicoding.com/tobebetterjavaer/images/thread/jmm-a610752d-ef73-47f2-b02c-6954eb3d62bf.png)
+![两种并发模型的比较](../../../../../_assets/57e0f075bfedd87f65b28285.png)
 
 **Java 使用的是共享内存并发模型**。
 
@@ -47,7 +47,7 @@ Java 内存模型（Java Memory Model，JMM）定义了 Java 程序中的变量�
 
 先来看一下运行时数据区，相信大家一点都不陌生：
 
-![Java运行时数据区域](https://cdn.paicoding.com/tobebetterjavaer/images/thread/jmm-0b9e4b1e-90e2-41bb-be89-f65e3a10fa08.png)
+![Java运行时数据区域](../../../../../_assets/e1a3e132da9d8a93b88c14c2.webp)
 
 对于每一个线程来说，栈都是私有的，而堆是共有的。
 
@@ -65,7 +65,7 @@ Java 内存模型（Java Memory Model，JMM）定义了 Java 程序中的变量�
 
 Java 线程之间的通信由 Java 内存模型（简称 JMM）控制，从抽象的角度来说，JMM 定义了线程和主存之间的抽象关系。JMM 的抽象示意图如图所示：
 
-![JMM抽象示意图](https://cdn.paicoding.com/tobebetterjavaer/images/thread/jmm-f02219aa-e762-4df0-ac08-6f4cceb535c2.jpg)
+![JMM抽象示意图](../../../../../_assets/72511546130f33f3ee0de355.webp)
 
 从图中可以看出：
 
@@ -79,7 +79,7 @@ Java 线程之间的通信由 Java 内存模型（简称 JMM）控制，从抽�
 
 注意，根据 JMM 的规定，**线程对共享变量的所有操作都必须在自己的本地内存中进行，不能直接从主存中读取**。
 
-![](https://cdn.paicoding.com/stutymore/jmm-20230823201006.png)
+![](../../../../../_assets/fbdde94800d4e47335f28153.webp)
 
 - 主内存：Java堆中对象实例数据部分，对应于物理硬件的内存
 - 工作内存：Java栈中的部分区域，优先存储于寄存器和高速缓存
@@ -118,7 +118,7 @@ Java 运行时内存区域描述的是在 JVM 运行时，如何将内存划分�
 
 Java 内存模型 (JMM) 主要针对的是多线程环境下，如何在主内存与工作内存之间安全地执行操作。
 
-![](https://cdn.paicoding.com/stutymore/jmm-20230823200720.png)
+![](../../../../../_assets/dc79d82eaa0389dd9230bf19.webp)
 
 它涵盖的主题包括变量的可见性、指令重排、原子操作等，旨在解决由于多线程并发编程带来的一些问题。
 
@@ -195,7 +195,7 @@ Java 内存模型（JMM）对于正确同步多线程程序的内存一致性做
 
 假设**正确使用了同步**，A 线程的 3 个操作执行后释放锁，B 线程获取同一个锁。那么在**顺序一致性模型**中的执行效果如下所示：
 
-![正确同步图](https://cdn.paicoding.com/tobebetterjavaer/images/thread/jmm-9ce5973e-6100-41e6-96b8-29ddb738e7f8.png)
+![正确同步图](../../../../../_assets/ffa9e2e102a2e3feac8b5727.png)
 
 操作的执行整体上有序，并且两个线程都只能看到这个执行顺序。
 
@@ -203,7 +203,7 @@ Java 内存模型（JMM）对于正确同步多线程程序的内存一致性做
 
 假设**没有使用同步**，那么在**顺序一致性模型**中的执行效果如下所示：
 
-![没有正确同步图](https://cdn.paicoding.com/tobebetterjavaer/images/thread/jmm-6357c025-a6e0-4c89-939d-040e549fac12.png)
+![没有正确同步图](../../../../../_assets/426175f93bc27a6036797b75.png)
 
 操作的执行整体上无序，但是两个线程都只能看到这个执行顺序。之所以可以得到这个保证，是因为顺序一致性模型中的**每个操作必须立即对任意线程可见**。
 
@@ -310,4 +310,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 [加入二哥的编程星球](https://javabetter.cn/thread/)，在星球的第二个置顶帖「[知识图谱](https://javabetter.cn/thread/)」里就可以获取 PDF 版本。
 
-![二哥的并发编程进阶之路获取方式](https://cdn.paicoding.com/stutymore/mianshi-20240723112714.png)
+![二哥的并发编程进阶之路获取方式](../../../../../_assets/ac84250d8215109331d86952.webp)

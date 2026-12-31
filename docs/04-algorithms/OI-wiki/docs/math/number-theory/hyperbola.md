@@ -16,7 +16,7 @@ $$
 
 求和式遍历的点集恰为第一象限（不含坐标轴）中双曲线 $xy=n$ 下方的整点集合．设整点 $(x,y)$ 的权值为 $f(x)g(y)$，那么 $H(n)$ 就是这一权值的和．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/dirichlet-hyperbola.svg)
+![](../../../../../_assets/04bdc4d151a7ca415e8f0201.svg)
 
 如图所示，这一权值和可以通过容斥原理计算：
 

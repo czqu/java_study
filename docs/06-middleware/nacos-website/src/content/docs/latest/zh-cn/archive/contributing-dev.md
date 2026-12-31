@@ -20,7 +20,7 @@ description: 欢迎来到Nacos！本文档是关于如何为Nacos做出贡献的
 
 Nacos欢迎任何角色的新参与者，包括用户，贡献者，提交者和PMC。
 
-![](http://acm-public.oss-cn-hangzhou.aliyuncs.com/contributor_definition.png)
+![](../../../../../../../../_assets/6986ffa9a9401a4c2908d208.webp)
 
 
 我们鼓励新来者积极参与Nacos社区，社区有一套机制可以使您，从用户角色到提交者角色，甚至是PMC角色。为了实现这一目标，新来者需要积极参与Nacos社区。以下段落介绍了如何为Nacos做出贡献并且晋升社区角色。
@@ -124,4 +124,4 @@ Nacos欢迎任何角色的新参与者，包括用户，贡献者，提交者和
     
  - 详细说明您提交的前三的PR和相关issues
 
-![](http://acm-public.oss-cn-hangzhou.aliyuncs.com/nomination_process.png)
+![](../../../../../../../../_assets/cf469aa44654176c841464d8.webp)

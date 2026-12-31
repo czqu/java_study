@@ -9,7 +9,7 @@ In a **[complete binary tree](http://en.wikipedia.org/wiki/Binary_tree#Types_of
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2018/12/15/complete-binary-tree-1.png](https://assets.leetcode.com/uploads/2018/12/15/complete-binary-tree-1.png)
+![https://assets.leetcode.com/uploads/2018/12/15/complete-binary-tree-1.png](../../../../_assets/21cae2b085d314d36108d665.png)
 
 ```
 Input: root = [1,2,3,4,5,6]
@@ -20,7 +20,7 @@ Explanation: Every level before the last is full (ie. levels with node-values {1
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2018/12/15/complete-binary-tree-2.png](https://assets.leetcode.com/uploads/2018/12/15/complete-binary-tree-2.png)
+![https://assets.leetcode.com/uploads/2018/12/15/complete-binary-tree-2.png](../../../../_assets/8db2b535f5fca2e56ee4babe.png)
 
 ```
 Input: root = [1,2,3,4,5,null,7]

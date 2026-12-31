@@ -95,7 +95,7 @@ Follower Read 包含一系列将 TiKV 读取负载从 Region 的 leader 副本�
 
 TiKV follower 节点处理读取请求时，首先使用 Raft `ReadIndex` 协议与 Region 当前的 leader 节点进行一次交互，来获取当前 Raft group 最新的 commit index（read index）。本地 apply 到所获取的 leader 节点最新 commit index 后，便可以开始正常的读取请求处理流程。
 
-![read-index-flow](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/follower-read/read-index.png)
+![read-index-flow](../../_assets/59f08c79aaa730ffec5d26b9.webp)
 
 ### Follower 副本选择策略
 

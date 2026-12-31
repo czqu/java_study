@@ -36,7 +36,7 @@ API 聚合层由两个关键组件构成：
 
 当请求到达主 API Server 时，如果路径匹配某个注册的 `APIService`，则会被代理转发到对应的扩展 API Server。
 
-![API 聚合层架构：kube-apiserver 与扩展 API Server](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/apiservice/api-aggregation-architecture.svg)
+![API 聚合层架构：kube-apiserver 与扩展 API Server](../../../../_assets/79b881eeca26a7bc38a6b97d.svg)
 
 ## 注册机制
 
@@ -91,7 +91,7 @@ kubectl get --raw /apis/metrics.k8s.io/v1beta1/nodes
 - **Service Endpoint**：主 API Server 通过 `spec.service` 字段找到扩展服务的 ClusterIP。
 - **身份验证**：kube-apiserver 在反向代理前会验证目标服务的证书链。
 
-![APIService 证书与安全通信流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/apiservice/apiservice-tls-proxy-flow.svg)
+![APIService 证书与安全通信流程](../../../../_assets/8918b53eebccb1221c15cdc1.svg)
 
 ## 开发与部署流程
 

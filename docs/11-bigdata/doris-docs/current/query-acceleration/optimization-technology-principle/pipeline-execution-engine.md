@@ -41,7 +41,7 @@ SELECT k1, SUM(v1) FROM A,B WHERE A.k2 = B.k2 GROUP BY k1 ORDER BY SUM(v1);
 
 FE 首先会把这条 SQL 翻译成如下逻辑计划，计划中每个节点就是一个 PlanNode。每种 Node 的具体含义可参考查看物理计划的介绍。
 
-![pip_exec_1](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/pip_exec_1.png)
+![pip_exec_1](../../../../../_assets/1e74542268ce716f66d1dc98.webp)
 
 ### 物理计划
 
@@ -51,7 +51,7 @@ FE 首先会把这条 SQL 翻译成如下逻辑计划，计划中每个节点就
 - 拆分完成后，每个 PlanFragment 包含一部分 PlanNode，可作为独立任务发送给 BE。
 - 每个 BE 完成 PlanFragment 内 PlanNode 的计算后，再通过 `DataSink` 和 `ExchangeNode` 把数据 shuffle 到其他 BE 上继续计算。
 
-![pip_exec_2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/pip_exec_2.png)
+![pip_exec_2](../../../../../_assets/46e15fe8602ceb817d4b48d5.webp)
 
 ### 三层规划结构
 
@@ -76,7 +76,7 @@ PlanFragment 是 FE 发往 BE 执行任务的最小单位。BE 可能会收到�
 2. 启动多个 PipelineTask 实现并行执行。
 3. 提升查询效率。
 
-![pip_exec_3](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/pip_exec_3.png)
+![pip_exec_3](../../../../../_assets/e363fe07dfa494a52b744041.webp)
 
 ### Pipeline
 
@@ -86,7 +86,7 @@ PlanFragment 是 FE 发往 BE 执行任务的最小单位。BE 可能会收到�
 - 中间的多个其他 **Operator**。
 - 一个 **SinkOperator**：表示数据的输出，可以是通过网络 shuffle 到别的节点（如 `DataStreamSinkOperator`），也可以是输出到 HashTable（如 Agg 算子的 `JoinBuildHashTable` 等）。
 
-![pip_exec_4](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/pip_exec_4.png)
+![pip_exec_4](../../../../../_assets/f59334458c3e3c7bdd6b56f9.webp)
 
 #### Pipeline 之间的依赖关系（Dependency）
 
@@ -135,7 +135,7 @@ Pipeline 实际上仍是一个逻辑概念，并不是可执行实体。要真�
 - 每个 Scanner 在做数据扫描时完成相应的数据解压、过滤等计算任务。
 - Scanner 把数据发送给一个 DataQueue，供 ScanOperator 读取。
 
-![pip_exec_5](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/pip_exec_5.png)
+![pip_exec_5](../../../../../_assets/2a65f1e43dfabe1d72bb9925.webp)
 
 **收益**：通过并行扫描技术，可以有效避免由于分桶不合理或数据倾斜导致的某些 ScanOperator 执行时间过长，从而拖慢整个查询延时的问题。
 
@@ -156,7 +156,7 @@ Pipeline 实际上仍是一个逻辑概念，并不是可执行实体。要真�
 
 下面以前述例子中的 Pipeline-1 为例，说明 Local Exchange 如何避免数据倾斜。
 
-![pip_exec_6](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/pip_exec_6.png)
+![pip_exec_6](../../../../../_assets/10228a29904143224d8b087e.webp)
 
 如上图所示，通过在 Pipeline 1 中插入 Local Exchange，把 Pipeline 1 进一步拆分为：
 
@@ -165,7 +165,7 @@ Pipeline 实际上仍是一个逻辑概念，并不是可执行实体。要真�
 
 假设当前并发等于 3（每个 Pipeline 有 3 个 task），每个 task 读取存储层的一个 bucket，3 个 bucket 中数据行数分别是 1、1、7。则插入 Local Exchange 前后的执行变化如下：
 
-![pip_exec_7](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/pip_exec_7.png)
+![pip_exec_7](../../../../../_assets/0220ec94ae525b4d7e5195b2.webp)
 
 从图右可以看出，HashJoin 和 Agg 算子需要处理的数据量从 (1, 1, 7) 变成了 (3, 3, 3)，从而避免了数据倾斜。
 

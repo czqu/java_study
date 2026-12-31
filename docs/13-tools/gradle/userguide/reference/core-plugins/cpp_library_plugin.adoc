@@ -67,12 +67,12 @@ The following diagram shows the relationships between tasks added by this plugin
 Note the default linkage of a {cpp} library is shared linkage as shown in the diagram.
 
 .{cpp} Library Plugin default task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-shared-library-task-graph.png[]
+image::../../../../../_assets/78c7a9e55e9a936f9786fb34.png[]
 
 With static linkage, the diagram changes to the following:
 
 .{cpp} Library Plugin static library only task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-static-library-task-graph.png[]
+image::../../../../../_assets/779f7c5c48448661ad6e8808.png[]
 
 [[sec:cpp_library_task_variants]]
 === Variant-dependent Tasks
@@ -82,7 +82,7 @@ Read the <<building_cpp_projects.adoc#sec:introducing_build_variants-cpp,introdu
 The following diagrams show the relationship between variant-dependent tasks.
 
 .{cpp} Library Plugin variant-dependent task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-library-variant-task-graph.png[]
+image::../../../../../_assets/07f964ce0bcd182cd3241f12.png[]
 NOTE: Depending on the linkage property
 
 `compile__Variant__Cpp` (e.g. `compileDebugCpp` and `compileReleaseCpp`)  - link:{groovyDslPath}/org.gradle.language.cpp.tasks.CppCompile.html[CppCompile]::
@@ -138,7 +138,7 @@ Read the <<building_cpp_projects.adoc#sec:introducing_build_variants-cpp,introdu
 The following graph describes the configurations added by the {cpp} Library Plugin:
 
 .{cpp} Library Plugin configurations
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/cpp-library-configurations.png[]
+image::../../../../../_assets/7938ed0d9bceec215013f02a.webp[]
 
 * The configurations in white are the ones a user should use to declare dependencies
 * The configurations in pink, also known as consumable denoted by \(C), are the ones used when a component compiles, links, or runs against the library

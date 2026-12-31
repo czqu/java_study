@@ -73,7 +73,7 @@ weight: 4
 
 ### 服务提供者暴露一个服务的详细过程
 
-![/dev-guide/images/dubbo_rpc_export.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo_rpc_export.jpg)
+![/dev-guide/images/dubbo_rpc_export.jpg](../../../../../../_assets/4caf757787d057455c8f105f.webp)
 
 上图是服务提供者暴露服务的主过程：
 
@@ -91,7 +91,7 @@ RMI 协议的 `Invoker` 转为 `Exporter` 发生在 `RmiProtocol`类的 `export`
 
 ### 服务消费者消费一个服务的详细过程
 
-![/dev-guide/images/dubbo_rpc_refer.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo_rpc_refer.jpg)
+![/dev-guide/images/dubbo_rpc_refer.jpg](../../../../../../_assets/24e8d1a775a68bf49f578969.webp)
 
 上图是服务消费的主过程：
 
@@ -104,7 +104,7 @@ RMI 协议的 `Invoker` 转为 `Exporter` 发生在 `RmiProtocol`类的 `export`
 由于 `Invoker` 是 Dubbo 领域模型中非常重要的一个概念，很多设计思路都是向它靠拢。这就使得 `Invoker` 渗透在整个实现代码里，对于刚开始接触 Dubbo 的人，确实容易给搞混了。
 下面我们用一个精简的图来说明最重要的两种 `Invoker`——服务提供 `Invoker` 和服务消费 `Invoker`：
 
-![/dev-guide/images/dubbo_rpc_invoke.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo_rpc_invoke.jpg)
+![/dev-guide/images/dubbo_rpc_invoke.jpg](../../../../../../_assets/b5ae86104a130ca67be50c93.webp)
 
 为了更好的解释上面这张图，我们结合服务消费和提供者的代码示例来进行说明：
 
@@ -144,7 +144,7 @@ public class DemoServiceImpl implements DemoService {
 
 ### 协议头约定
 
-![/dev-guide/images/dubbo_protocol_header.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo_protocol_header.png)
+![/dev-guide/images/dubbo_protocol_header.jpg](../../../../../../_assets/7f946f030c216009c5c88e71.webp)
 
 
 - Magic - Magic High & Magic Low (16 bits)
@@ -219,7 +219,7 @@ Service name bytes  (换行符)
 
 ### 线程派发模型
 
-![/dev-guide/images/dubbo-protocol.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-protocol.jpg)
+![/dev-guide/images/dubbo-protocol.jpg](../../../../../../_assets/12c4b3307b2d8e34781626f3.webp)
 
 * Dispather: `all`, `direct`, `message`, `execution`, `connection`
 * ThreadPool: `fixed`, `cached`

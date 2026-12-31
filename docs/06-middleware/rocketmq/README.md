@@ -243,7 +243,7 @@ This software uses Apache Commons Crypto (https://commons.apache.org/proper/comm
 support authentication, and encryption and decryption of data sent across the network between
 services.
 
-[maven-build-image]: https://github.com/apache/rocketmq/actions/workflows/maven.yaml/badge.svg
+[maven-build-image]: ../../_assets/9cd3f06e7e066cdf52fc7697.svg
 [maven-build-url]: https://github.com/apache/rocketmq/actions/workflows/maven.yaml
 [codecov-image]: https://codecov.io/gh/apache/rocketmq/branch/master/graph/badge.svg
 [codecov-url]: https://codecov.io/gh/apache/rocketmq
@@ -253,9 +253,9 @@ services.
 [release-url]: https://rocketmq.apache.org/download/
 [license-image]: https://img.shields.io/badge/license-Apache%202-4EB1BA.svg
 [license-url]: https://www.apache.org/licenses/LICENSE-2.0.html
-[average-time-to-resolve-an-issue-image]: http://isitmaintained.com/badge/resolution/apache/rocketmq.svg
+[average-time-to-resolve-an-issue-image]: ../../_assets/f0dab1212b9778c7f70cfb6e.svg
 [average-time-to-resolve-an-issue-url]: http://isitmaintained.com/project/apache/rocketmq
-[percentage-of-issues-still-open-image]: http://isitmaintained.com/badge/open/apache/rocketmq.svg
+[percentage-of-issues-still-open-image]: ../../_assets/8d3aaf09c04ca3b806b6ffad.svg
 [percentage-of-issues-still-open-url]: http://isitmaintained.com/project/apache/rocketmq
 [twitter-follow-image]: https://img.shields.io/twitter/follow/ApacheRocketMQ?style=social
 [twitter-follow-url]: https://twitter.com/intent/follow?screen_name=ApacheRocketMQ

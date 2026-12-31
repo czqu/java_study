@@ -381,11 +381,11 @@ table. Let’s understand this model in more detail.
 Consider the input data stream as the "Input Table". Every data item that is
 arriving on the stream is like a new row being appended to the Input Table.
 
-![Stream as a Table](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-stream-as-a-table.png "Stream as a Table")
+![Stream as a Table](../../../_assets/3e7dd9b66772cad50abd7dd1.webp "Stream as a Table")
 
 A query on the input will generate the "Result Table". Every trigger interval (say, every 1 second), new rows get appended to the Input Table, which eventually updates the Result Table. Whenever the result table gets updated, we would want to write the changed result rows to an external sink.
 
-![Model](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-model.png)
+![Model](../../../_assets/fdeb50a8afb7d8097a39acd7.webp)
 
 The "Output" is defined as what gets written out to the external storage. The output can be defined in a different mode:
 
@@ -406,7 +406,7 @@ will continuously check for new data from the socket connection. If there is
 new data, Spark will run an "incremental" query that combines the previous
 running counts with the new data to compute updated counts, as shown below.
 
-![Model](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-example-model.png)
+![Model](../../../_assets/a29485574bc5e3521e74e8aa.webp)
 
 **Note that Structured Streaming does not materialize the entire table**. It reads the latest
 available data from the streaming data source, processes it incrementally to update the result,

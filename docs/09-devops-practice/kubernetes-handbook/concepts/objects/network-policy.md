@@ -319,7 +319,7 @@ $ kubectl create -f nginx-external-policy.yaml
 kubectl run web --image=nginx --labels app=web,env=prod --expose --port 80
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/15022447799137%20%281%29.jpg)
+![](../../../../_assets/5dd79c96488fc27d664f713e.webp)
 
 网络策略
 
@@ -341,7 +341,7 @@ spec:
 kubectl run apiserver --image=nginx --labels app=bookstore,role=api --expose --port 80
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/15022448622429%20%282%29.jpg)
+![](../../../../_assets/4f5703e173cc54bc0a4562d2.webp)
 
 网络策略
 
@@ -364,7 +364,7 @@ spec:
 
 ### 禁止 namespace 中所有 Pod 之间的相互访问
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/15022451724392%20%283%29.gif)
+![](../../../../_assets/d3eb6c7f3833e3fe37552a8b.gif)
 
 ```yaml
 apiVersion: networking.k8s.io/v1
@@ -384,7 +384,7 @@ kubectl run web --namespace secondary --image=nginx \
     --labels=app=web --expose --port 80
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/15022452203435%20%281%29.gif)
+![](../../../../_assets/11adc0d242cf5a45ea441639.gif)
 
 网络策略
 
@@ -409,7 +409,7 @@ kubectl run web --image=nginx \
     --labels=app=web --expose --port 80
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/15022453441751.gif)
+![](../../../../_assets/a6f708bd6f02ca11f3eeb361.gif)
 
 网络策略
 
@@ -436,7 +436,7 @@ kubectl run web --image=nginx --labels=app=web --port 80
 kubectl expose deployment/web --type=LoadBalancer
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/15022454444461%20%283%29.gif)
+![](../../../../_assets/0c2bb14831b4517b7f1a2014.gif)
 
 网络策略
 

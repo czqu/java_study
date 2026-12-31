@@ -27,7 +27,7 @@ head:
 
 另外，`Unsafe` 提供的这些功能的实现需要依赖本地方法（Native Method）。你可以将本地方法看作是 Java 中使用其他编程语言编写的方法。本地方法使用 **`native`** 关键字修饰，Java 代码中只是声明方法头，具体的实现则交给 **本地代码**。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/unsafe/image-20220717115231125.png)
+![](../../../../../_assets/e768804435c56fdd32551cc5.webp)
 
 **为什么要使用本地方法呢？**
 
@@ -219,7 +219,7 @@ Value at newAddr (full 8 bytes): 144680345659310337
 
 `DirectByteBuffer` 是 Java 用于实现堆外内存的一个重要类，通常用在通信过程中做缓冲池，如在 Netty、MINA 等 NIO 框架中应用广泛。`DirectByteBuffer` 对于堆外内存的创建、使用、销毁等逻辑均由 Unsafe 提供的堆外内存 API 来实现。
 
-![DirectByteBuffer 对象位于 Java 堆中，缓冲区数据存放在堆外内存](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/direct-byte-buffer.svg)
+![DirectByteBuffer 对象位于 Java 堆中，缓冲区数据存放在堆外内存](../../../../../_assets/06156dae302b7986e9a225b9.svg)
 
 **为什么要使用堆外内存？**
 
@@ -379,7 +379,7 @@ public native void putOrderedLong(Object o, long offset, long x);
 
 顺序写入与 `volatile` 写入的差别在于，在顺序写时加入的内存屏障类型为 `StoreStore` 类型，而在 `volatile` 写入时加入的内存屏障是 `StoreLoad` 类型，如下图所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/unsafe/image-20220717144834132.png)
+![](../../../../../_assets/32dcac52d91064afb8b3f5da.webp)
 
 在有序写入方法中，使用的是 `StoreStore` 屏障，该屏障确保 `Store1` 立刻刷新数据到内存，这一操作先于 `Store2` 以及后续的存储指令操作。而在 `volatile` 写入中，使用的是 `StoreLoad` 屏障，该屏障确保 `Store1` 立刻刷新数据到内存，这一操作先于 `Load2` 及后续的装载指令，并且，`StoreLoad` 屏障会使该屏障之前的所有内存访问指令，包括存储指令和访问指令全部完成之后，才执行该屏障之后的内存访问指令。
 
@@ -436,7 +436,7 @@ public native int arrayIndexScale(Class<?> arrayClass);
 
 这两个与数据操作相关的方法，在 `java.util.concurrent.atomic` 包下的 `AtomicIntegerArray`（可以实现对 `Integer` 数组中每个元素的原子性操作）中有典型的应用，如下图 `AtomicIntegerArray` 源码所示，通过 `Unsafe` 的 `arrayBaseOffset`、`arrayIndexScale` 分别获取数组首元素的偏移地址 `base` 及单个元素大小因子 `scale`。后续相关原子性操作，均依赖于这两个值进行数组中元素的定位，如下图二所示的 `getAndAdd` 方法即通过 `checkedByteOffset` 方法获取某数组元素的偏移地址，而后通过 CAS 实现原子性操作。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/unsafe/image-20220717144927257.png)
+![](../../../../../_assets/ca0a3c93827822ee631026ab.webp)
 
 ### CAS 操作
 
@@ -543,7 +543,7 @@ private void incrementAndPrint(int targetValue) {
 
 这种机制确保了每个数字（从 1 到 9）只会被成功设置并打印一次，并且是按顺序进行的。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/unsafe/image-20220717144939826.png)
+![](../../../../../_assets/6f396c71f7b440514249ac7d.webp)
 
 需要注意的是：
 
@@ -617,7 +617,7 @@ unpark mainThread success
 
 程序运行的流程也比较容易看懂，子线程开始运行后先进行睡眠，确保主线程能够调用 `park` 方法阻塞自己，子线程在睡眠 5 秒后，调用 `unpark` 方法唤醒主线程，使主线程能继续向下执行。整个流程如下图所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/unsafe/image-20220717144950116.png)
+![](../../../../../_assets/21c92f5af9c29eb26ec430c6.webp)
 
 ### Class 操作
 
@@ -707,7 +707,7 @@ private static void defineTest() {
 
 在上面的历史代码中，首先读取一个 `class` 文件并通过文件流将它转化为字节数组，之后使用 `defineClass` 动态创建类并实例化。以这种方式定义的类仍要经过 JVM 的 class 文件格式检查、字节码验证以及相应的加载约束，并不会跳过所有安全检查。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/unsafe/image-20220717145000710.png)
+![](../../../../../_assets/e875431622859468169ebdf9.webp)
 
 旧版本 Unsafe 还曾提供 `defineAnonymousClass` 方法：
 

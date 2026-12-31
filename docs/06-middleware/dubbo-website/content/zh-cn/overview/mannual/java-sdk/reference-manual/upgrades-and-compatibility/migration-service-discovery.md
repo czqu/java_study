@@ -64,12 +64,12 @@ dubbo:
 在默认情况下，Dubbo3 框架会同时注册接口级、应用级两种服务发现地址，因此，集群中的新老应用都能够正常的发现改应用地址，并正常发起调用。如下图所示：
 
 
-<img alt="dubbo应用级服务发现" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/provider-registration.png"/>
+<img alt="dubbo应用级服务发现" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/6ec682d6f915281a32723213.webp"/>
 
 ### 消费者端订阅行为
 在默认情况下，Dubbo3 框架具备同时发现 Dubbo2 与 Dubbo3 地址列表的能力。在默认情况下，如果集群中存在可以消费的 Dubbo3 的地址，将自动消费 Dubbo3 的地址，如果不存在新地址则自动消费 Dubbo2 的地址（Dubbo3 提供了开关来控制这个行为），具体如下图所示：
 
-<img alt="dubbo应用级服务发现" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/consumer-subscription.png"/>
+<img alt="dubbo应用级服务发现" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/dbc4eeaa81352fad09c19f10.webp"/>
 
 ### 状态收敛
 

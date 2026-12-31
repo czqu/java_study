@@ -70,7 +70,7 @@
 
 我们先回到上面的例子中来，看一下调用过程中实际上发生了什么？
 
-<img src="http://www.hollischuang.com/wp-content/uploads/2018/04/pass21.png" alt="pass2" width="832" height="732" class="aligncenter size-full wp-image-2307" />
+<img src="../../../../../_assets/1fa81f57ede7a53b230cbe10.webp" alt="pass2" width="832" height="732" class="aligncenter size-full wp-image-2307" />
 
 在参数传递的过程中，实际参数的地址`0X1213456`被拷贝给了形参。这个过程其实就是值传递，只不过传递的值得内容是对象的应用。
 
@@ -100,7 +100,7 @@
 
 再看一下整个过程中发生了什么：
 
-<img src="http://www.hollischuang.com/wp-content/uploads/2018/04/pass1.png" alt="pass1" width="859" height="721" class="aligncenter size-full wp-image-2293" />
+<img src="../../../../../_assets/adf2d1cc4b3bbe76c6be1c86.webp" alt="pass1" width="859" height="721" class="aligncenter size-full wp-image-2293" />
 
 这个过程，就好像你复制了一把钥匙给到你的朋友，你的朋友拿到你给他的钥匙之后，找个锁匠把他修改了一下，他手里的那把钥匙变成了开他家锁的钥匙。这时候，他打开自己家，就算是把房子点了，对你手里的钥匙，和你家的房子来说都是没有任何影响的。
 
@@ -134,7 +134,7 @@ OK，以上就是本文的全部内容，不知道本文是否帮助你解开了
 
 [Passing by Value vs. by Reference Visual Explanation][6]
 
- [3]: https://docs.oracle.com/javase/tutorial/java/javaOO/arguments.html
+ [3]: ../../../../../_assets/b197ce93f97dc1761d460616.svg
  [4]: https://en.wikipedia.org/wiki/Evaluation_strategy
  [5]: https://stackoverflow.com/questions/40480/is-java-pass-by-reference-or-pass-by-value
  [6]: https://blog.penjee.com/passing-by-value-vs-by-reference-java-graphical/

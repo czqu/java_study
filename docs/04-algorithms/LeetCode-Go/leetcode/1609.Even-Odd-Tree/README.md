@@ -12,7 +12,7 @@ Given the root of a binary tree, return true if the binary tree is Even-Odd, oth
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2020/09/15/sample_1_1966.png](https://assets.leetcode.com/uploads/2020/09/15/sample_1_1966.png)
+![https://assets.leetcode.com/uploads/2020/09/15/sample_1_1966.png](../../../../_assets/b17ce9e657bd3f9595431234.webp)
 
     Input: root = [1,10,4,3,null,7,9,12,8,6,null,null,2]
     Output: true
@@ -25,7 +25,7 @@ Given the root of a binary tree, return true if the binary tree is Even-Odd, oth
 
 **Example 2**:
 
-![https://assets.leetcode.com/uploads/2020/09/15/sample_2_1966.png](https://assets.leetcode.com/uploads/2020/09/15/sample_2_1966.png)
+![https://assets.leetcode.com/uploads/2020/09/15/sample_2_1966.png](../../../../_assets/3268a2fd5fd5baea775fba7d.png)
 
     Input: root = [5,4,2,3,3,7]
     Output: false
@@ -37,7 +37,7 @@ Given the root of a binary tree, return true if the binary tree is Even-Odd, oth
 
 **Example 3**:
 
-![https://assets.leetcode.com/uploads/2020/09/22/sample_1_333_1966.png](https://assets.leetcode.com/uploads/2020/09/22/sample_1_333_1966.png)
+![https://assets.leetcode.com/uploads/2020/09/22/sample_1_333_1966.png](../../../../_assets/7cd1363d8aba9ef7dd752cf0.webp)
 
     Input: root = [5,9,1,3,5,7]
     Output: false

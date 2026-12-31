@@ -14,10 +14,10 @@
 > 本项目全部案例详细教程，同步在 个人**公众号：程序员小富** , 欢迎关注交流指正，加群学习！
 
 <div style="text-align:">
-<img src='http://fire-blog.oss-cn-beijing.aliyuncs.com//images/20240415141903.png' width="200" height="200">
+<img src='../../_assets/c4bf5eff109a4e05a1d14d12.webp' width="200" height="200">
 </div>
 
-![](https://raw.githubusercontent.com/chengxy-nds/Springboot-Notebook/c6dded9d533f5d1ba324c2f8d2aa7255c3bf97ad/wx/person.png)
+![](../../_assets/90e75a72b05efc14469f6c80.png)
 [**作者小富，目前就职某大厂，点击一起来了解下**](https://mp.weixin.qq.com/s?__biz=MzAxNTM4NzAyNg==&mid=2247500646&idx=1&sn=5a0993997dc1fc609da4eda5ba610681&chksm=9b86539bacf1da8d2bc22b569d27e1b7b85a21a0ec7d5a5f4a6660148a5f40f076e2d42e4885&token=1045698719&lang=zh_CN#rd)
 
 
@@ -65,7 +65,7 @@
 
 | ![个人公众号](https://img.shields.io/static/v1?label=wechat&message=微信公众号&logo=wechat&color=07C160)  | ![个人公众号](https://img.shields.io/static/v1?label=wechat&message=个人微信&logo=wechat&color=07C160)  |
 | ---------| ------- |
-|  <img src="http://fire-blog.oss-cn-beijing.aliyuncs.com//images/20240415141903.png" style="width:15rem; height:15rem;"> |  <img src="http://fire-blog.oss-cn-beijing.aliyuncs.com//images/20240415141919.png" style="width:15rem; height:15rem;">                                                       |
+|  <img src="../../_assets/c4bf5eff109a4e05a1d14d12.webp" style="width:15rem; height:15rem;"> |  <img src="../../_assets/b122607473f5b4395e8418a5.webp" style="width:15rem; height:15rem;">                                                       |
 | 关注公众号：程序员小富   | 接搜微信号：<span style="color: #ff0606">xiaofucode</span>|
 
 
@@ -78,7 +78,7 @@
 获取方式：《ShardingSphere5.x分库分表原理与实战》PDF，**公众号：程序员小富**内回复[ **分库分表** ] Get。
 
 <div style="text-align:">
-<img src='http://fire-blog.oss-cn-beijing.aliyuncs.com//images/20240415141903.png' width="200" height="200">
+<img src='../../_assets/c4bf5eff109a4e05a1d14d12.webp' width="200" height="200">
 </div>
 
 系列往期精选：
@@ -118,14 +118,14 @@ Springboot101 上百个 Springboot 开发实战案例分享，开发工作拿来
 **获取方式**：[公众号：**程序员小富** , 回复[ **1222** ]](https://mp.weixin.qq.com/s?__biz=MzAxNTM4NzAyNg==&mid=2247500646&idx=1&sn=5a0993997dc1fc609da4eda5ba610681&chksm=9b86539bacf1da8d2bc22b569d27e1b7b85a21a0ec7d5a5f4a6660148a5f40f076e2d42e4885&token=1045698719&lang=zh_CN#rd)
 
 <div style="text-align:">
-<img src='http://fire-blog.oss-cn-beijing.aliyuncs.com//images/20240415141903.png' width="200" height="200">
+<img src='../../_assets/c4bf5eff109a4e05a1d14d12.webp' width="200" height="200">
 </div>
 
 ### 电子书
 
 [**2000本电子书 下载**](https://github.com/chengxy-nds/Firebook-Library)
 
-![](https://raw.githubusercontent.com/chengxy-nds/Springboot-Notebook/c6dded9d533f5d1ba324c2f8d2aa7255c3bf97ad/wx/book.png)
+![](../../_assets/d5d401cc80e509d96b7ddab5.png)
 
 ## 优质文章精选
 

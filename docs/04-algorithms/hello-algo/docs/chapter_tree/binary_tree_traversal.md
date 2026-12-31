@@ -10,7 +10,7 @@
 
 层序遍历本质上属于<u>广度优先遍历（breadth-first traversal）</u>，也称<u>广度优先搜索（breadth-first search, BFS）</u>，它体现了一种“一圈一圈向外扩展”的逐层遍历方式。
 
-![二叉树的层序遍历](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/binary_tree_bfs.svg)
+![二叉树的层序遍历](../../../../_assets/f890799cf64a714322537aeb.svg)
 
 ### 代码实现
 
@@ -31,7 +31,7 @@
 
 下图展示了对二叉树进行深度优先遍历的工作原理。**深度优先遍历就像是绕着整棵二叉树的外围“走”一圈**，在每个节点都会遇到三个位置，分别对应前序遍历、中序遍历和后序遍历。
 
-![二叉搜索树的前序、中序、后序遍历](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/binary_tree_dfs.svg)
+![二叉搜索树的前序、中序、后序遍历](../../../../_assets/bd7e09f546f328ec0e98f5bf.svg)
 
 ### 代码实现
 
@@ -51,37 +51,37 @@
 2. “归”表示函数返回，代表当前节点已经访问完毕。
 
 === "<1>"
-    ![前序遍历的递归过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step1.svg)
+    ![前序遍历的递归过程](../../../../_assets/71d9f680e2a1590b91377b65.svg)
 
 === "<2>"
-    ![preorder_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step2.svg)
+    ![preorder_step2](../../../../_assets/9bb0a0c97e312b17f3eb0285.svg)
 
 === "<3>"
-    ![preorder_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step3.svg)
+    ![preorder_step3](../../../../_assets/a2469fe1221c120f7e828c3c.svg)
 
 === "<4>"
-    ![preorder_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step4.svg)
+    ![preorder_step4](../../../../_assets/c19878c50641c56e278deaa7.svg)
 
 === "<5>"
-    ![preorder_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step5.svg)
+    ![preorder_step5](../../../../_assets/1775451b08583b54ad608777.svg)
 
 === "<6>"
-    ![preorder_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step6.svg)
+    ![preorder_step6](../../../../_assets/906bb94df39dffda44f9bfb2.svg)
 
 === "<7>"
-    ![preorder_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step7.svg)
+    ![preorder_step7](../../../../_assets/bd0dee4f3e00a58afe3b16ed.svg)
 
 === "<8>"
-    ![preorder_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step8.svg)
+    ![preorder_step8](../../../../_assets/64f35ce5738fdeeadce87a25.svg)
 
 === "<9>"
-    ![preorder_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step9.svg)
+    ![preorder_step9](../../../../_assets/e74ea5d09fbe44b585238752.svg)
 
 === "<10>"
-    ![preorder_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step10.svg)
+    ![preorder_step10](../../../../_assets/ef02d5970719b1948f0889f4.svg)
 
 === "<11>"
-    ![preorder_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_tree/binary_tree_traversal.assets/preorder_step11.svg)
+    ![preorder_step11](../../../../_assets/adfc04219b6c59d53694d53d.svg)
 
 ### 复杂度分析
 

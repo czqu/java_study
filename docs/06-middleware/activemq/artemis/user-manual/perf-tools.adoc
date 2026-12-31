@@ -244,11 +244,11 @@ Below is the visualization of the HDR histograms collected while adding to the p
 
 Whole test execution shows tagged latencies, to distinguish `warmup` ones:
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/test.png[]
+image::../../../../_assets/e6083cc98ff9c4ac4de9dcf4.webp[]
 
 Filtering out `warmup` latencies, it looks like
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/hot_test.png[]
+image::../../../../_assets/33dbb5b2df0a8c4652281bc0.webp[]
 
 Latency results shows that at higher percentiles `transfer` latency is way higher than the `sent` one (reminder: `sent` it's the time to acknowledge sent messages), probably meaning that some queuing-up is happening on the broker.
 
@@ -324,7 +324,7 @@ $ ./artemis perf client --rate 30000 --hdr /tmp/30K.hdr --warmup 20 --max-pendin
 We've now achieved sub-millisecond `transfer` latencies until `90.00 pencentile`.
 + Opening `/tmp/30K.hdr` makes easier to see it:
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/30K.png[test]
+image::../../../../_assets/de3578ed1d631a09d2f979e0.webp[test]
 
 Now `send` and `transfer` time looks quite similar and there's no sign of queueing, but...
 
@@ -343,7 +343,7 @@ A sane run of a target rate test should keep `delay send time` under control or 
 
 By running a `--rate 90000` test under the same conditions, latencies will look as
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/90K.png[test]
+image::../../../../_assets/755c39cc9d87462c0d7a9257.webp[test]
 
 It clearly shows that the load generator is getting delayed and cannot keep-up with the expected rate.
 

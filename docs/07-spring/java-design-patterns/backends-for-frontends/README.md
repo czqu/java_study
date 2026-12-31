@@ -95,7 +95,7 @@ shown in the diagram.
 
 ## Class Diagram
 
-![Backends For Frontends class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/backends-for-frontends/etc/backends-for-frontends.png)
+![Backends For Frontends class diagram](../../../_assets/b6e33d44cb2460bf401413dc.webp)
 
 ## When to Use the Backends For Frontends Pattern in Java
 

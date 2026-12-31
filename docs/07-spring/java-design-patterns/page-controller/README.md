@@ -33,7 +33,7 @@ In plain words
 
 Architecture diagram
 
-![Page Controller Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/page-controller/etc/page-controller-architecture-diagram.png)
+![Page Controller Architecture Diagram](../../../_assets/8060bb432af5996604806a3e.webp)
 
 ## Programmatic Example of Page Controller Pattern in Java
 

@@ -6,39 +6,39 @@ IntelliJ IDEA 有很多人性化的设置我们必须单独拿出来讲解，也
 
 ## 常用设置
 
-![常用设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxvi-a-settings-introduce-17.gif)
+![常用设置](../../_assets/e80e7160cf73ce09cfef84b7.webp)
 
 - 如上图 Gif 所示，默认 Java 代码的头个花括号是不换行的，但是有人喜欢对称结构的花括号，可以进行此设置。对于此功能我倒是不排斥，我个人也是颇喜欢这种对称结构的，但是由于这种结构会占行，使得文件行数变多，所以虽然我个人喜欢，但是也不这样设置。
 
 ----------------------------------------------------------------------------
 
-![常用设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxvi-a-settings-introduce-21.jpg)
+![常用设置](../../_assets/ae79bb8329c229f91f748682.webp)
 
 - 如上图箭头所示，该设置可以增加 `Ctrl + E` 弹出层显示的记录文件个数。
 
 ----------------------------------------------------------------------------
 
-![常用设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxvi-a-settings-introduce-23.jpg)
+![常用设置](../../_assets/d3300acdd35676e34d452af3.webp)
 
 - 如上图标注 1 所示，该区域的后缀类型文件在 IntelliJ IDEA 中将以标注 2 的方式进行打开。
 - 如上图标注 3 所示，我们可以在 IntelliJ IDEA 中忽略某些后缀的文件或是文件夹，比如我一般会把 `.idea` 这个文件夹忽略。
 
 ----------------------------------------------------------------------------
 
-![常用设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxvi-a-settings-introduce-41.gif)
+![常用设置](../../_assets/1ab06a26b726ec524cbc31fa.webp)
 
 - 如上图 Gif 所示，这是一个 Maven 多模块项目，在开发多模块的时候，经常会改到其他模块的代码，而模块与模块之间是相互依赖，如果不进行 install 就没办法使用到最新的依赖。
 - 所以，为了减少自己手动 install 的过程，可以把 install 过程放在项目启动之前，就像 Gif 所示那样。
 
 ----------------------------------------------------------------------------
 
-![常用设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxvi-a-settings-introduce-44.gif)
+![常用设置](../../_assets/9c42ef4b0dc76d6e119019d4.webp)
 
 - 如上图 gif 演示的：Load/Unload Modules 是 2017.2 引入的新特性，对于多模块的项目开发 Unload 部分少用到的模块可以减少计算机 CPU 和内存的消耗。
 
 ----------------------------------------------------------------------------
 
-![2017 新特性](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxvi-a-settings-introduce-45.jpg)
+![2017 新特性](../../_assets/2a2c2594d3e701d06f2a481f.webp)
 
 - 如上图所示 'Show in Run Dashboard'，在 2017.2.3 以后可以统一在一个 Tab 中管理全部模块应用。
 - 这对于开发分布式系统（Spring Boot / Spring Cloud）来讲非常方便。

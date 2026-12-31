@@ -1,4 +1,4 @@
-<img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/logo/logo-simple.png" alt="apollo-logo" width="40%">
+<img src="../../../../_assets/f56f54026c64cf06cf31bd61.webp" alt="apollo-logo" width="40%">
 
 # Introduction
 
@@ -15,7 +15,7 @@ For more details of the product introduction, please refer [Introduction to Apol
 To try Apollo locally, please refer [Quick Start](en/deployment/quick-start) or [Docker Quick Start](en/deployment/quick-start-docker).
 
 # Screenshots
-![Screenshot](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/en/images/apollo-home-screenshot.jpg)
+![Screenshot](../../../../_assets/fa4128b59640591b6796f19c.webp)
 
 # Features
 * **Unified management of the configurations of different environments and different clusters**

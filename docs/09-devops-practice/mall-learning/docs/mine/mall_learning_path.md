@@ -6,7 +6,7 @@
 
 由于mall项目涵盖了现阶段主流技术，如果你是个Java初学者的话，最好先看下面的资料打个基础，资料具体介绍可以参考[mall学习所需知识点](../foreword/mall_foreword_01.md)。
 
-![学习资料](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_01.svg)
+![学习资料](../../../../_assets/9636be399a524af2e1f53699.svg)
 
 ## 学习后端技术栈
 
@@ -14,7 +14,7 @@
 
 我们先来看下，mall项目中用到了哪些主流技术：
 
-![学习后端技术栈](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_02.svg)
+![学习后端技术栈](../../../../_assets/758799c3e123e4b81d12b9ba.svg)
 
 在《mall学习教程》参考篇当中，很多主流技术都有讲解了，其实学习这些知识点，看这些文章基本就够了。学习mall项目遇到没学过的技术不愁，看《mall学习教程》参考篇就对了！
 
@@ -58,7 +58,7 @@
 
 先看下都有哪些步骤：
 
-![搭建项目骨架](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_03.svg)
+![搭建项目骨架](../../../../_assets/fa291e137de161d8aecfee4c.svg)
 
 项目骨架搭建可以参考如下文章：
 
@@ -79,7 +79,7 @@
 
 看下mall项目都提供了哪些部署方式：
 
-![项目部署](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_04.svg)
+![项目部署](../../../../_assets/c5caa6814bce669efe988a85.svg)
 
 mall后端项目部署可以参考如下文章：
 
@@ -98,7 +98,7 @@ mall前端项目部署可以参考如下文章：
 
 下面是mall中已经实现了的业务模块，mall项目中的功能结构可以直接参考：[mall数据库表结构概览](../database/mall_database_overview.md)
 
-![电商业务](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_05.svg)
+![电商业务](../../../../_assets/cebd976ebedb4e0e330d8c4e.svg)
 
 如果你想知道更细致的数据库表和功能的对应关系，可以参考《mall学习教程》业务篇中的文章：
 
@@ -119,7 +119,7 @@ mall前端项目部署可以参考如下文章：
 
 来看下都有哪些技术要点值得解析的：
 
-![技术要点](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_06.svg)
+![技术要点](../../../../_assets/7b670616b464a8e2dadff05a.svg)
 
 如果你在项目中遇到了一些问题，可以参考《mall学习教程》技术要点篇中的文章，这些文章都是业务与技术结合比较多的技术解析：
 
@@ -143,13 +143,13 @@ mall前端项目部署可以参考如下文章：
 
 如何你想做个全栈开发的话，可以学习下mall的前端项目`mall-admin-web`。`mall-admin-web`采用Vue+Element-UI实现，《mall学习教程》中并没有专门的前端教程，学习前端的话这里有个学习方法，具体参考[如何在5天内学会Vue？聊聊我的学习方法！](../mine/vue_learning.md)。当你掌握了下面这些前端技术之后，可以看下`mall-admin-web`的源码，还是推荐按模块学习，可以先看下权限管理模块的源码，看懂这个模块，基本就可以看懂所有前端源码了。
 
-![前端技术栈](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_07.svg)
+![前端技术栈](../../../../_assets/fb933b5bcee0339a45d6e1d2.svg)
 
 ## 进阶微服务
 
 最近微服务技术很火，Java程序员哪有不会点微服务技术的？Spring Cloud是Java体系中主流的微服务技术，mall-swarm是mall项目的微服务版本，基于Spring Cloud技术栈。如果你想进阶学习微服务的话，学习mall-swarm项目准没错。下面是我们学习微服务需要掌握的一些内容，一份涵盖Spring Cloud&Alibaba核心组件的学习教程。
 
-![进阶微服务](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_08.svg)
+![进阶微服务](../../../../_assets/3284e07b9fb5249bc25d993f.svg)
 
 首先我们得学习下Spring Cloud&Alibaba中的核心组件，对Spring Cloud技术栈有个深入的了解，可以参考下面的文章：
 
@@ -191,7 +191,7 @@ mall前端项目部署可以参考如下文章：
 
 熟练掌握一些开发工具，对提高开发效率很有帮助。在开发mall项目的过程中，我把一些工具的使用技巧都整理成了文章，希望对大家有所帮助。
 
-![开发工具](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_09.svg)
+![开发工具](../../../../_assets/35ddb30a6f2f22c004a68085.svg)
 
 IDEA使用技巧可以参考：
 
@@ -232,7 +232,7 @@ Git仓库的两种搭建方式和使用可以参考：
 
 除了mall项目中涉及到的一些技术，还有一些其他实用的技术，或者是项目中某些技术的替代技术，我也写成了文章，大家有兴趣的话也可以看下。具体涵盖内容如下：
 
-![扩展学习](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_10.svg)
+![扩展学习](../../../../_assets/66fb0112e744677ca94417a6.svg)
 
 MySQL实用技术，主从复制、读写分离与数据同步：
 
@@ -289,6 +289,6 @@ Docker相关实用技术：
 
 ## 完整思维导图
 
-![mall学习路线](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_learning_path_11.svg)
+![mall学习路线](../../../../_assets/7c64e488675e69880007493f.svg)
 
 

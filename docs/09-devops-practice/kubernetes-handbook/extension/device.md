@@ -16,7 +16,7 @@ Device 插件实际上是一个 [gPRC 接口](https://github.com/kubernetes/comm
 * 插件启动后向 Kubelet 发送插件列表、按需分配设备并持续监控设备的实时状态
 * 插件启动后要持续监控 Kubelet 的状态，并在 Kubelet 重启后重新注册自己。比如，Kubelet 刚启动后会清空 `/var/lib/kubelet/device-plugins/` 目录，所以插件作者可以监控自己监听的 unix socket 是否被删除了，并根据此事件重新注册自己
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/device-plugin-overview.png)
+![](../../../_assets/2e47d90154c571fba33de7ed.webp)
 
 Device 插件一般推荐使用 DaemonSet 的方式部署，并将 `/var/lib/kubelet/device-plugins` 以 Volume 的形式挂载到容器中。当然，也可以手动运行的方式来部署，但这样就没有失败自动恢复的功能了。
 

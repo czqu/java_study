@@ -177,7 +177,7 @@ The project should be open following <<part1_gradle_init.adoc#part1_begin,part 1
 
 On the right-hand side of your window, open the `Gradle` pane to view all available tasks:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/intellij-idea-tasks.png[]
+image::../../../../../_assets/fe3160e22c6ff42a972eaa3a.webp[]
 
 [[rb_part2_step5]]
 == Step 5. Running Tasks in the IDE (Optional)
@@ -186,7 +186,7 @@ You can run a Gradle task via IntelliJ by double-clicking that task in the pane.
 
 Double-click **tutorial > app > build > build**.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/tutorial/intellij-idea-build.png[]
+image::../../../../../_assets/029aefb73cf4f72920976f50.webp[]
 
 Once the build finishes, make sure it is successful in the IntelliJ console:
 

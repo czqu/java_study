@@ -11,7 +11,7 @@ tags:
   - Web Development
 ---
 
-![](https://assets.bytebytego.com/diagrams/0232-http-status-code-shouldnt-exist.png)
+![](../../../../_assets/539080415f257206434231b8.webp)
 
 *   **451 Unavailable for Legal Reasons:** Access denied due to legal issues.
 *   **218 This is Fine:** Inspired by the meme, bypasses server error overrides.

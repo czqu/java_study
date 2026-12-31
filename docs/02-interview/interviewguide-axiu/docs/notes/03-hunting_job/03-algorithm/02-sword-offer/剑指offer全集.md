@@ -808,7 +808,7 @@ int jumpFloorII(int number) {
 
 比如n=3时，2*3的矩形块有3种覆盖方法：
 
-![](http://oss.interviewguide.cn/img/202205072310734.png)
+![](../../../../../../../_assets/f06cbe05e8f5c19b33e6b145.webp)
 
 
 

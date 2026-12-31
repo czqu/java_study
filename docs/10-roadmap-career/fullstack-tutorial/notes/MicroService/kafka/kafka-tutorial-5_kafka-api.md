@@ -33,7 +33,7 @@
 
 　　main 线程将消息发送给 RecordAccumulator，Sender 线程不断从 RecordAccumulator 中拉取消息发送到 Kafka broker。
 
-![](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/MicroService/kafka/assets/kafka-produce.png)
+![](../../../../../_assets/25d8fe99a655894613c6b8ae.webp)
 
 相关参数：
 - **batch.size**：只有数据积累到 batch.size 之后，sender 才会发送数据。
@@ -366,7 +366,7 @@ public class AsyncManualCommitOffset {
 
 　　无论是同步提交还是异步提交 offset，都有可能会造成数据的漏消费或者重复消费。先提交 offset 后消费，有可能造成数据的漏消费；而先消费后提交 offset，有可能会造成数据的重复消费。
 
-![](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/MicroService/kafka/assets/kafka-offset.png)
+![](../../../../../_assets/40fb8653b945a68f9ee9898c.webp)
 
 
 
@@ -471,7 +471,7 @@ public class CustomConsumer {
 - **需求 **
   实现一个简单的双 interceptor 组成的拦截链。第一个 interceptor 会在消息发送前将时间戳信息加到消息 value 的最前部；第二个 interceptor 会在消息发送后更新成功发送消息数或失败发送消息数。
 
-![](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/MicroService/kafka/assets/kafka-interceptor.png)
+![](../../../../../_assets/6a81dbd9a1efed1f21100998.png)
 
 ```java
 package com.tian.kafka.interceptor;

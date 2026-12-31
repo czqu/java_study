@@ -43,7 +43,7 @@ Non persistent messages are never stored anywhere in the broker. If you intend t
 
 To recover data from the retention folder, you can use the method link:https://artemis.apache.org/components/artemis/documentation/javadocs/javadoc-latest/org/apache/activemq/artemis/api/core/management/ActiveMQServerControl.html#replay(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[replay] on the management console:
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/replay-method.png[align="center"]
+image::../../../../_assets/17c89e197e64026ce7aadabf.webp[align="center"]
 
 The broker will scan the set of files accordingly to the parameters you passed and it will send these methods to a target queue that you selected.
 

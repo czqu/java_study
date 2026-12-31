@@ -1,5 +1,5 @@
 <p align="center">
-    <a href="https://hutool.cn/"><img src="https://cdn.jsdelivr.net/gh/looly/hutool-site/images/logo.jpg" width="45%"></a>
+    <a href="https://hutool.cn/"><img src="../../_assets/300197361021e31122d3b997.webp" width="45%"></a>
 </p>
 <p align="center">
     <strong>🍬A set of tools that keep Java sweet.</strong>
@@ -19,16 +19,16 @@
         <img src="https://img.shields.io/badge/JDK-8+-green.svg" />
     </a>
     <a target="_blank" href="https://app.travis-ci.com/chinabugotech/hutool">
-        <img src="https://api.travis-ci.com/chinabugotech/hutool.svg?branch=v5-master" />
+        <img src="../../_assets/4fa3938ec4ebe42a037799cc.svg" />
     </a>
     <a href="https://www.codacy.com/gh/chinabugotech/hutool/dashboard?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=chinabugotech/hutool&amp;utm_campaign=Badge_Grade">
-        <img src="https://app.codacy.com/project/badge/Grade/8a6897d9de7440dd9de8804c28d2871d"/>
+        <img src="../../_assets/10904395faaf674e6862121e.svg"/>
     </a>
     <a href="https://codecov.io/gh/chinabugotech/hutool">
         <img src="https://codecov.io/gh/chinabugotech/hutool/branch/v5-master/graph/badge.svg" />
     </a>
     <a target="_blank" href='https://gitee.com/chinabugotech/hutool/stargazers'>
-        <img src='https://gitee.com/chinabugotech/hutool/badge/star.svg?theme=gvp' alt='star'/>
+        <img src='../../_assets/cde5c056b5607c9f885a2513.svg' alt='star'/>
     </a>
     <a target="_blank" href='https://github.com/chinabugotech/hutool'>
         <img src="https://img.shields.io/github/stars/chinabugotech/hutool.svg?style=social" alt="github star"/>
@@ -37,7 +37,7 @@
         <img src="https://gitcode.com/chinabugotech/hutool/star/badge.svg" alt="gitcode star"/>
     </a>
     <a href="https://deepwiki.com/chinabugotech/hutool">
-        <img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki">
+        <img src="../../_assets/b05b874976fb5adc1d366417.svg" alt="Ask DeepWiki">
     </a>
 </p>
 
@@ -203,4 +203,4 @@ Hutool欢迎任何人为Hutool添砖加瓦，贡献代码，不过维护者是�
 
 ## ⭐Star Hutool
 
-[![Stargazers over time](https://starchart.cc/chinabugotech/hutool.svg)](https://starchart.cc/chinabugotech/hutool)
+[![Stargazers over time](../../_assets/091295de79634ccbef07ce13.svg)](https://starchart.cc/chinabugotech/hutool)

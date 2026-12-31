@@ -11,7 +11,7 @@ tags:
   - "Networking"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0044-top-4-udp-use-cases.png)
+![](../../../../_assets/bf1598514d24f0a3f6c08ce9.webp)
 
 ### UDP (User Datagram Protocol) is used in various software architectures for its simplicity, speed, and low overhead compared to other protocols like TCP.
 

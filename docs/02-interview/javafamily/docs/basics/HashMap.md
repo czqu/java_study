@@ -22,7 +22,7 @@
 >
 > 不过看样子这么年轻应该问不出什么深度的吧，嘻嘻。（哦？是么😏）
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pbe6ko1mj30hk0dedmn.jpg)
+![](../../../../_assets/491ea89a1f4d082d4f32fa9b.webp)
 
 > 小伙子，听前面的面试官说了，你Redis和消息队列都回答得不错，看来还是有点东西。
 
@@ -40,7 +40,7 @@
 
 大概如下，数组里面每个地方都存了Key-Value这样的实例，在Java7叫Entry在Java8中叫Node。
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pchhbrp3j30ez02ngli.jpg)
+![](../../../../_assets/f966c8d35ab29ad479c7f1ae.jpg)
 
 因为他本身所有的位置都为null，在put插入的时候会根据key的hash去计算一个index值。
 
@@ -48,17 +48,17 @@
 
 > hash（“帅丙”）= 2
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pcqyo35ij30et03d0sq.jpg)
+![](../../../../_assets/13e013c65f3f2d6d43a30620.jpg)
 
 > 你提到了还有链表，为啥需要链表，链表又是怎么样子的呢？
 
 我们都知道数组长度是有限的，在有限的长度里面我们使用哈希，哈希本身就存在概率性，就是”帅丙“和”丙帅“我们都去hash有一定的概率会一样，就像上面的情况我再次哈希”丙帅“极端情况也会hash到一个值上，那就形成了链表。
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pd6ckj3dj30eq06mmx8.jpg)
+![](../../../../_assets/4bb2ebad5bef9854d71e1a3d.webp)
 
 每一个节点都会保存自身的hash、key、value、以及下个节点，我看看Node的源码。
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pcz67kemj30fv097759.jpg)
+![](../../../../_assets/362527238539a91a1911fe4e.webp)
 
 > 说到链表我想问一下，你知道新的Entry节点在插入链表的时候，是怎么插入的么？
 
@@ -70,7 +70,7 @@
 
 这！！！这个问题，面试官可真会问！！！还好我饱读诗书，不然死定了！
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9qv6ra54qj3073073dfs.jpg)
+![](../../../../_assets/056e2c76365fe7949c45e462.jpg)
 
 有人认为是作者随性而为，没啥luan用，其实不然，其中暗藏玄机
 
@@ -83,7 +83,7 @@
 有两个因素：
 
 - Capacity：HashMap当前长度。
-- LoadFactor：负载因子，默认值0.75f。![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pdw39rwjj30xi056wf3.jpg)
+- LoadFactor：负载因子，默认值0.75f。![](../../../../_assets/5bd2a509e120da93b516210f.webp)
 
 怎么理解呢，就比如当前的容量大小为100，当你存进第76个的时候，判断发现需要进行resize了，那就进行扩容，但是HashMap的扩容也不是简单的扩大点容量这么简单的。
 
@@ -98,7 +98,7 @@
 
 卧槽这个问题！有点知识盲区呀！
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9qv87tgslj306y05h74b.jpg)
+![](../../../../_assets/e82bffa8488753c06e3011d2.jpg)
 
 1x1得 1  1x2 得 2  .... 有了，我想起来敖丙那天晚上在我耳边的话了：假如我年少有为不自卑，懂得什么是珍贵，那些美梦没给你，我一生有愧....什么鬼！
 
@@ -110,9 +110,9 @@ Hash的公式---> index = HashCode（Key） & （Length - 1）
 
 扩容前：
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pe8mz5zvj30en05jq30.jpg)
+![](../../../../_assets/eb9021626ec2aa5c29267fd0.webp)
 
-扩容后： ![](https://tva1.sinaimg.cn/large/006tNbRwly1g9ped28o4xj30m003jq2y.jpg)
+扩容后： ![](../../../../_assets/4b31ffe388f33ee654e62c54.webp)
 
 > 说完扩容机制我们言归正传，为啥之前用头插法，java8之后改成尾插了呢？
 
@@ -122,7 +122,7 @@ Hash的公式---> index = HashCode（Key） & （Length - 1）
 
 2*0.75 = 1 所以插入第二个就要resize了
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pgqt9dmvj30zy01i74i.jpg)
+![](../../../../_assets/4bda8b29d4ad19663023ecde.webp)
 
 现在我们要在容量为2的容器里面**用不同线程**插入A，B，C，假如我们在resize之前打个短点，那意味着数据都插入了但是还没resize那扩容前可能是这样的。
 
@@ -130,7 +130,7 @@ Hash的公式---> index = HashCode（Key） & （Length - 1）
 
 **Tip：A的下一个指针是指向B的**
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pkaxgg5ij305007odfr.jpg)
+![](../../../../_assets/f42521b37ac63b830b5dffff.jpg)
 
 因为resize的赋值方式，也就是使用了**单链表的头插入方式，同一位置上新元素总会被放在链表的头部位置**，在旧数组中同一条Entry链上的元素，通过重新计算索引位置后，有可能被放到了新数组的不同位置上。
 
@@ -140,11 +140,11 @@ B的下一个指针指向了A
 
 
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9phcpl968j309j054747.jpg)
+![](../../../../_assets/4171a35edb2949d8c476b7ba.jpg)
 
 一旦几个线程都调整完成，就可能出现环形链表
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pkh8omjyj30al06pmx4.jpg)
+![](../../../../_assets/7284c3d44efbc4c29a9ff3ce.webp)
 
 如果这个时候去取值，悲剧就出现了——Infinite Loop。
 
@@ -152,7 +152,7 @@ B的下一个指针指向了A
 
 > 诶卧槽，小伙子难不倒他呀！
 >
-> ![](https://tva1.sinaimg.cn/large/006tNbRwly1g9qvbtqdxbg305k05ka9y.gif)
+> ![](../../../../_assets/407ccfbe86c7c702eede183c.jpg)
 >
 > 小伙子有点东西呀，但是你都都说了头插是JDK1.7的那1.8的尾插是怎么样的呢？
 
@@ -164,7 +164,7 @@ B的下一个指针指向了A
 
 就是说原本是A->B，在扩容后那个链表还是A->B
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9plftqim3j309f04y0sn.jpg)
+![](../../../../_assets/4e3ef7c5ccb142081c557d6a.jpg)
 
 Java7在多线程操作HashMap时可能引起死循环，原因是扩容转移后前后链表顺序倒置，在转移过程中修改了原来链表中节点的引用关系。
 
@@ -182,7 +182,7 @@ Java8在同样的前提下并不会引起死循环，原因是扩容转移后前
 >
 > 小姐姐抿嘴一笑，小子你offer有了，耶稣都带不走你，我说的！
 >
-> ![](https://tva1.sinaimg.cn/large/006tNbRwly1g9qvf9i9lcj308o08k3yh.jpg)
+> ![](../../../../_assets/9b44140d8008104a23d0d3f9.jpg)
 >
 > 那我问你HashMap的默认初始化长度是多少？
 
@@ -198,7 +198,7 @@ Java8在同样的前提下并不会引起死循环，原因是扩容转移后前
 
 **在JDK1.8的 236 行有1<<4就是16**，为啥用位运算呢？直接写16不好么？
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9plqfeg1pj3174054jsb.jpg)
+![](../../../../_assets/1382c8a1f423c4900f786a1c.webp)
 
 我再次陷入沉思，疯狂脑暴，叮！
 
@@ -206,7 +206,7 @@ Java8在同样的前提下并不会引起死循环，原因是扩容转移后前
 
 面试官您好，我们在创建HashMap的时候，阿里巴巴规范插件会提醒我们最好赋初值，而且最好是2的幂。
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pluoz10nj30py052gma.jpg)
+![](../../../../_assets/cd4c0a861a01512dfc2a3516.webp)
 
 这样是为了位运算的方便，**位与运算比算数计算的效率高了很多**，之所以选择16，是为了服务将Key映射到index的算法。
 
@@ -216,11 +216,11 @@ Java8在同样的前提下并不会引起死循环，原因是扩容转移后前
 
 我打个比方，key为”帅丙“的十进制为766132那二进制就是 10111011000010110100
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pm4zheo1j30hc03yaac.jpg)
+![](../../../../_assets/67b77f976e39a84d8275a627.webp)
 
 我们再看下index的计算公式：index = HashCode（Key） & （Length- 1）
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9pmcjsou4j30ca01mjrd.jpg)
+![](../../../../_assets/5ac1ca6b1483196608b46f02.jpg)
 
 15的的二进制是1111，那10111011000010110100 &1111 十进制就是4
 
@@ -238,7 +238,7 @@ Java8在同样的前提下并不会引起死循环，原因是扩容转移后前
 >
 > 你能用HashMap给我举个例子么？
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9qvh4jpagj305i058745.jpg)
+![](../../../../_assets/d90ea79c557992447f057656.jpg)
 
 这都能被他问到，还好我看了敖丙的系列呀，不然真的完了！！！
 
@@ -267,7 +267,7 @@ Java8在同样的前提下并不会引起死循环，原因是扩容转移后前
 
 HashTable我看过他的源码，很简单粗暴，直接在方法上锁，并发度很低，最多同时允许一个线程访问，ConcurrentHashMap就好很多了，1.7和1.8有较大的不同，不过并发度都比前者好太多了。
 
-![](https://tva1.sinaimg.cn/large/006tNbRwly1g9qwe91q6lj30zo0e440r.jpg)
+![](../../../../_assets/ab0aba587c84b680c96bccc5.webp)
 
 > 那你能跟我聊聊ConcurrentHashMap么？
 

@@ -13,7 +13,7 @@ Implement the `OrderedStream` class:
 
 **Example:**
 
-![https://assets.leetcode.com/uploads/2020/11/10/q1.gif](https://assets.leetcode.com/uploads/2020/11/10/q1.gif)
+![https://assets.leetcode.com/uploads/2020/11/10/q1.gif](../../../../_assets/8db7e370c43a4076965da973.gif)
 
 ```
 Input

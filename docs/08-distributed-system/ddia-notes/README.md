@@ -34,7 +34,7 @@
 
 **《数据密集型应用系统设计》**，英文名称是 **《Designing Data-Intensive Application》**  ，也被简称为 **DDIA**。
 这是本神书，豆瓣评分高达 9.7 分。
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1640422511100-c244e105-53f4-4716-b7ad-8581cb21218f.png)
+![image.png](../../_assets/1d6e4d18ab2432dd03a316c3.webp)
 这本书的适合所有后台开发工程师、大数据工程师，也很适合面试前复习系统设计的同学。
 
 什么是「**数据密集型应用系统**」？
@@ -42,7 +42,7 @@
 > 当数据（数据量、数据复杂度、数据变化速度）是一个应用的主要挑战，那么可以把这个应用称为数据密集型的。与之相对的是计算密集型——处理器速度是主要瓶颈。
 
 其实我们平时遇到的大部分系统都是数据密集型的——应用代码访问内存、硬盘、数据库、消息队列中的数据，经过业务逻辑处理，再返回给用户。
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1640422789721-bf3ea9ed-5bee-4f28-9292-56be953c8c28.png)
+![image.png](../../_assets/decc211b2a7242811b5f529d.webp)
 
 - 很多应用都是在解决不同场景下的数据存储和检索问题——**MySQL，Redis，HBase，Kafka，ElasticSearch……**
 - 还有很多技术是围绕着数据展开——**索引，编码（JSON, XML, Thrift, ProtoBuffer），行列存储……**
@@ -54,7 +54,7 @@
 
 当我们学知识的时候，往往都是分门别类地学：这本书讲 MySQL 的，那本书讲 Redis 的。**这种学习方法使知识割裂，很难让我们掌握不同的技术之间的区别和联系。**
 在购物网站上搜「**数据库**」出来的基本都是某种数据库的用法。
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1640447091871-955246e3-14bc-40be-9953-1aa3586ee7f9.png)
+![image.png](../../_assets/152f768308538bf22a7d9770.webp)
 **《数据密集型应用系统设计》这本书，把所有跟「数据」有关的知识点做了剖析、整理、总结，从一个很高的层次把各项技术的共性和区别讲得透彻。** 当我们懂了底层原理之后，就明白了每项技术产生的背景是什么，解决了什么问题，有什么适用场景。
 
 这本书既有理论也有实践，基本没有公式，图很多，阅读起来很流畅，比较容易理解。
@@ -65,13 +65,13 @@
 - 第二部分：**分布式数据**，包括复制、分片、事务、一致性与共识；
 - 第三部分：**衍生数据**，包括批处理、流处理、数据系统的未来。
 
-![数据密集型应用系统设计三部分.001.png](https://picture-bed-1251805293.file.myqcloud.com/1640481447408-d7fb792f-35b6-4809-87a5-e84a6271c76e.png)
+![数据密集型应用系统设计三部分.001.png](../../_assets/d081488b35e056efe44c4a21.webp)
 第三章「存储与检索」真是精华，从一个最简单的数据库开始，越讲越深入，把常见数据库的存储与检索方式都讲完了。按照第三章的讲解，可以自己动手实现一个数据库，并且这个项目是能写到简历里面的。
 
 我在读《数据密集型应用系统设计》的时候，一边读，一边做笔记。虽然读得比较慢，但是收获确实很多。这种神书根本就读不快啊！里面到处都是我从未看到过的知识点，只能一边读一边思考。
 
 不过，**这时间花得值，解决了之前我对「数据」的理解只浮于表面、而没有深究的问题。**
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1640422921278-c676e774-7ad2-45be-9346-70487aff6692.png)
+![image.png](../../_assets/cd9293bb86bb0e0e7b1f7f0a.webp)
 强烈推荐《数据密集型应用系统设计》这本书！大家在阅读的同时也做好笔记，增加知识与大脑的「摩擦」可以记得更牢哦！
 
 这个专栏，就是我的阅读笔记，我是把全书的内容重点摘抄了一遍。采用一问一答的形式，并且用列表形式整理了原文。
@@ -118,7 +118,7 @@
 - 负雪明烛的读书笔记：[数据密集型应用系统设计](https://www.yuque.com/fuxuemingzhu/cdpqne?view=doc_embed)
 - 《数据密集型应用系统设计》纸质书（翻译水平比开源在线阅读版好很多，**强烈建议买书**）：[京东购买链接](https://union-click.jd.com/jdc?e=&p=JF8BAMIJK1olXDYCV1tfDkwUBl9MRANLAjZbERscSkAJHTdNTwcKBlMdBgABFksUBm0OHFgQQl9HCANtcz9TdjBcE0F1HE57VzUCSQhgfmx-a1cZbQcyV19dDUkeAW4BEmslXQEyAjBdCUoWAm4MH14dbQcyVFlYCU4UAWsME1kQWDYFVFdt0c6528WTzPKqi7SoZG5tC3snM284GGtXMw4CBl1YW0IQAjtfTl4dCQJRXAxbAR5CBTwBTwwcXQ5RZFxcCU8eMw)
 
-<img src="https://picture-bed-1251805293.file.myqcloud.com/1640423370576-4df0183f-c521-4bba-96c9-19bff3f684ac.png" alt="image.png" style="zoom:50%;" />
+<img src="../../_assets/e22502809dfdea635ca57c78.webp" alt="image.png" style="zoom:50%;" />
 
 ## 辅助资料
 
@@ -126,7 +126,7 @@
 
 这个仓库包含了《数据密集型应用系统设计》每章后面的所有参考文献对应的 pdf。
 地址是：[https://github.com/ept/ddia-references](https://github.com/ept/ddia-references)
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1643010807665-03279e24-3792-4021-a2c0-39e683a97d5d.png)
+![image.png](../../_assets/ffd5e3f00c2bed23f4a51b91.webp)
 
 ### Book Review
 
@@ -134,25 +134,25 @@
 全英文的，在油管可以看到。地址是：
 [https://www.youtube.com/watch?v=PdtlXdse7pw&list=PL4KdJM8LzAMecwInbBK5GJ3Anz-ts75RQ](https://www.youtube.com/watch?v=PdtlXdse7pw&list=PL4KdJM8LzAMecwInbBK5GJ3Anz-ts75RQ)
 
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1640427269497-f6ed35f7-26ee-48df-9c48-0a5ce4a98c86.png)
+![image.png](../../_assets/4b0b21bae6fe7b4f8ef7d5df.webp)
 
 ### MIT6.824
 
 看这本书的时候，你可以结合 MIT6.824 分布式系统课程。油管上这门课程的视频版本，地址：
 [https://www.youtube.com/channel/UC_7WrbZTCODu1o_kfUMq88g/videos](https://www.youtube.com/channel/UC_7WrbZTCODu1o_kfUMq88g/videos) 
-![](https://picture-bed-1251805293.file.myqcloud.com/1640425227868-08c31709-4425-4266-8947-ce4398cee310.webp)
+![](../../_assets/a23a8db8c363518141db15bb.webp)
 这门课程是全英文的，英文字幕。
 
 在 B 站有这个课程的中文字幕翻译合集，地址：[https://www.bilibili.com/video/av91748150](https://www.bilibili.com/video/av91748150)
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1640425390433-572cbfb5-f4d6-47f9-919c-00aebd7263b6.png)
+![image.png](../../_assets/cd249c0ece0ce999d767c369.webp)
 
 这门课程的中文文字版，地址：[https://mit-public-courses-cn-translatio.gitbook.io/mit6-824/ ](https://mit-public-courses-cn-translatio.gitbook.io/mit6-824/ )
-![](https://picture-bed-1251805293.file.myqcloud.com/1640425227842-c62b4372-e96e-4eac-9e97-5f958946258a.webp)
+![](../../_assets/47722558061619d138669a66.webp)
 
 ### 读书经验分享
 
 找到了油管上的一个 DDIA 读书分享，大概讲了这本书每章节的主要内容。不过分享者的普通话不是太好，有兴趣可以看下，[https://www.youtube.com/watch?v=5G_JHHSvmS0](https://www.youtube.com/watch?v=5G_JHHSvmS0)
-![image.png](https://picture-bed-1251805293.file.myqcloud.com/1640425712169-08344807-e200-45d1-b4dc-2b3d4d02ea11.png)
+![image.png](../../_assets/ab193a39585bee9aac2d360c.webp)
 
 ### 第三章辅助资料
 

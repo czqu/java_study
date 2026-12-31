@@ -17,6 +17,6 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/third-party-01.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/40e0f9bb6bc50e9fdde36bd4.webp)
   </Frame>
 </div>

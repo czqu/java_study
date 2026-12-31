@@ -40,7 +40,7 @@ ShenYu 2.5.0
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -54,7 +54,7 @@ ShenYu 2.5.0
 
 ### 2.4.1 插件配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-aliyun-sls/plugin-config-zh.jpg)
+![](../../../../../../../../_assets/19732534b13aa185400602f8.webp)
 
 | 配置项     | 类型    | 描述                                                  | 备注                  |
 | :-------------- | :------ | :----------------------------------------------------------- | :-----------------       |
@@ -113,23 +113,23 @@ ShenYu 2.5.0
 
 * 开启插件，并配置aliyun sls插件,配置如下：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-aliyun-sls/plugin-config-zh.jpg)
+![](../../../../../../../../_assets/19732534b13aa185400602f8.webp)
 
 #### 2.6.1.2 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-aliyun-sls/aliyun-sls-log-selector-zh.png)
+![](../../../../../../../../_assets/5efb7c7a735ae32017b31e81.webp)
 
 #### 2.6.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-aliyun-sls/aliyun-sls-log-rule-zh.png)
+![](../../../../../../../../_assets/3590f69e796bccb604663095.webp)
 
 #### 2.6.1.4 发送请求
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-aliyun-sls/call-service.png)
+![](../../../../../../../../_assets/32995938fecb2c4153be4ebf.webp)
 
 #### 2.6.1.5 aliyun sls 日志平台展示
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-aliyun-sls/aliyun-sls-log.jpg)
+![](../../../../../../../../_assets/81007be6f32d01db4024837f.webp)
 
 # 3. 如何禁用插件
 

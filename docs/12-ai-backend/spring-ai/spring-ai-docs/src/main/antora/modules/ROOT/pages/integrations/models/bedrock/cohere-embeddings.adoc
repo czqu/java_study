@@ -227,7 +227,7 @@ The https://github.com/spring-projects/spring-ai/blob/main/models/spring-ai-bedr
 
 Following class diagram illustrates the CohereEmbeddingBedrockApi interface and building blocks:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/bedrock/bedrock-cohere-embedding-low-level-api.jpg[align="center", width="800px"]
+image::../../../../../../../../../../../../_assets/6d26fd917d3eae3e2424e218.webp[align="center", width="800px"]
 
 The CohereEmbeddingBedrockApi supports the `cohere.embed-english-v3` and `cohere.embed-multilingual-v3` models for single and batch embedding computation.
 

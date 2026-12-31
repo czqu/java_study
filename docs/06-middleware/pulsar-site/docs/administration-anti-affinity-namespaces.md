@@ -13,7 +13,7 @@ Such a group of namespaces has anti-affinity to each other, that is, all the nam
 
 As illustrated in the following figure, Pulsar has 2 failure domains (Domain1 and Domain2) and each domain has 2 brokers in it. You can create an anti-affinity namespace group that has 4 namespaces in it, and all the 4 namespaces have anti-affinity to each other. The load manager tries to distribute namespaces evenly across all the brokers in the same domain. Since each domain has 2 brokers, every broker owns one namespace from this anti-affinity namespace group, and you can see each domain owns 2 namespaces, and each broker owns 1 namespace.
 
-![Distribute anti-affinity namespaces across failure domains](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/anti-affinity-namespaces-across-failure-domains.svg)
+![Distribute anti-affinity namespaces across failure domains](../../../_assets/bc2736e852fa89857c6ab483.svg)
 
 The load manager follows an even distribution policy across failure domains to assign anti-affinity namespaces. The following table outlines the even-distributed assignment sequence illustrated in the above figure.
 

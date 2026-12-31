@@ -31,7 +31,7 @@ In plain words
 
 Flowchart
 
-![Unit of Work Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/unit-of-work/etc/unit-of-work-flowchart.png)
+![Unit of Work Pattern Flowchart](../../../_assets/64f06c29b1c60ee3a230da46.webp)
 
 ## Programmatic Example of Unit of Work Pattern in Java
 

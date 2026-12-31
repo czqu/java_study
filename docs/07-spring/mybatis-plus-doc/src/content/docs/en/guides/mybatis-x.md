@@ -27,32 +27,32 @@ Contributions to the MyBatisX plugin are also welcome. Source code repository: [
 
 MyBatisX provides convenient navigation between XML mapping files and Java interfaces, allowing developers to quickly switch between them and improve development efficiency.
 
-![XML Navigation Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-jump.gif)
+![XML Navigation Demo](../../../../../../../_assets/b8ecb92104a607273a129d14.gif)
 
 ### Code Generation
 
 With MyBatisX, you can easily generate corresponding Java entity classes, Mapper interfaces, and XML mapping files based on your database table structure.
 
-![Code Generation Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-generate.gif)
+![Code Generation Demo](../../../../../../../_assets/8cd93f4551160eb5450f3557.webp)
 
 ### Template Reset
 
 MyBatisX allows you to reset code generation templates to restore default settings or customize template content.
 
-![Reset Template Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-reset-template.gif)
+![Reset Template Demo](../../../../../../../_assets/0cd7e0a038086068d983aaba.webp)
 
 ### JPA-Style Hints
 
 MyBatisX supports JPA-style code hints, including automatic code generation for insert, select, update, and delete operations.
 
 - Generate Insert Operation
-  ![Generate Insert Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-insert.gif)
+  ![Generate Insert Demo](../../../../../../../_assets/7d60d9c705defb6d1a2b6d2b.gif)
 - Generate Select Operation
-  ![Generate Select Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-select.gif)
+  ![Generate Select Demo](../../../../../../../_assets/09a00911c9f95606dd8ec028.webp)
 - Generate Update Operation
-  ![Generate Update Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-update.gif)
+  ![Generate Update Demo](../../../../../../../_assets/fce5263217f51537d4e74bca.gif)
 - Generate Delete Operation
-  ![Generate Delete Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-delete.gif)
+  ![Generate Delete Demo](../../../../../../../_assets/5f65c91c48f743270ba74e52.gif)
 
 ## Frequently Asked Questions
 
@@ -85,7 +85,7 @@ You can find the default provided templates in the `Scratches and Consoles -> Ex
 
 To reset templates to default settings, right-click the MyBatisX directory and select `Restore Default Extensions`.
 
-![Code Generation Template Configuration Demo](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-template-setting.webp)
+![Code Generation Template Configuration Demo](../../../../../../../_assets/0d772a95ed9cb79641068edd.webp)
 
 ### Custom Template Content
 

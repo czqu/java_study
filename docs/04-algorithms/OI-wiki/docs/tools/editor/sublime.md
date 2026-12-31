@@ -40,7 +40,7 @@ ST 并不支持中文，如需中文需要安装汉化插件．
 
 再次按下<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>输入 `Install` 后回车（完整命令是 `Package Control: Install Package`），等待加载完成，接下来应该是这个界面：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/sublime3-1.png)
+![](../../../../../_assets/13fb8f1ebd705e1aa353fbb2.webp)
 
 输入 `Chinese` 选择 ChineseLocalizations 并回车，等待安装完毕，完成后界面会自动切换为中文（如是 ST4，因为汉化插件未更新，会少一些新增的菜单项，但一般对编辑无影响）．
 
@@ -271,7 +271,7 @@ int main() {
 
 按<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>后输入语法即可，或者按右下角的 `Plain Text` 然后修改为需要的语言，同时在 `视图->语法` 中也可以设置．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/sublime3-2.png)
+![](../../../../../_assets/07b0040bb909b9bb58fd1605.png)
 
 ### 快捷键
 

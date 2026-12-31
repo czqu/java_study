@@ -68,8 +68,8 @@
 > 只有当子类真正是超类的子类型时，才适合用继承。换句话说，对于两个类A和B，只有当两者之间确实存在[`is-a`][1]关系的时候，类B才应该继承类A。《[Effective Java][6]》
 
  [1]: https://zh.wikipedia.org/wiki/Is-a
- [2]: http://www.hollischuang.com/wp-content/uploads/2016/03/Generalization.jpg
+ [2]: ../../../../../_assets/c64bab98aa5b4a6847109f82.webp
  [3]: https://en.wikipedia.org/wiki/Has-a
- [4]: http://www.hollischuang.com/wp-content/uploads/2016/03/Composition.jpg
+ [4]: ../../../../../_assets/add93c5bbf5341b549af3e44.webp
  [5]: http://s.click.taobao.com/t?e=m%3D2%26s%3DHzJzud6zOdocQipKwQzePOeEDrYVVa64K7Vc7tFgwiHjf2vlNIV67vo5P8BMUBgoEC56fBbgyn5pS4hLH%2FP02ckKYNRBWOBBey11vvWwHXSniyi5vWXIZhtlrJbLMDAQihpQCXu2JnPFYKQlNeOGCsYMXU3NNCg%2F&pvid=10_125.119.86.125_222_1458652212179
  [6]: http://s.click.taobao.com/t?e=m%3D2%26s%3DwIPn8%2BNPqLwcQipKwQzePOeEDrYVVa64K7Vc7tFgwiHjf2vlNIV67vo5P8BMUBgoUOZr0mLjusdpS4hLH%2FP02ckKYNRBWOBBey11vvWwHXSniyi5vWXIZvgXwmdyquYbNLnO%2BjzYQLqKnzbV%2FMLqnMYMXU3NNCg%2F&pvid=10_125.119.86.125_345_1458652241780

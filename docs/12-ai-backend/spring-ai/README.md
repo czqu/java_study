@@ -1,4 +1,4 @@
-# Spring AI [![build status](https://github.com/spring-projects/spring-ai/actions/workflows/build-and-deploy-snapshot.yml/badge.svg)](https://github.com/spring-projects/spring-ai/actions/workflows/build-and-deploy-snapshot.yml) [![Maven Central](https://img.shields.io/maven-central/v/org.springframework.ai/spring-ai-model?label=Maven%20Central&versionPrefix=2)](https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-model)
+# Spring AI [![build status](../../_assets/f0f4fa59a5b736a753672547.svg)](https://github.com/spring-projects/spring-ai/actions/workflows/build-and-deploy-snapshot.yml) [![Maven Central](https://img.shields.io/maven-central/v/org.springframework.ai/spring-ai-model?label=Maven%20Central&versionPrefix=2)](https://central.sonatype.com/artifact/org.springframework.ai/spring-ai-model)
 
 The Spring AI project provides a Spring-friendly API and abstractions for developing AI applications.
 
@@ -6,7 +6,7 @@ Its goal is to apply Spring ecosystem design principles, such as portability and
 
 At its core, Spring AI addresses the fundamental challenge of AI integration: connecting your enterprise __Data__ and __APIs__ with the __AI Models__.
 
-![The building blocks of Spring AI: the ChatClient and its features, the model APIs and providers, vector stores and retrieval, the Model Context Protocol, the Session API, observability, evaluation and resilience, and the Spring AI Community projects](https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-project-map-light.svg)
+![The building blocks of Spring AI: the ChatClient and its features, the model APIs and providers, vector stores and retrieval, the Model Context Protocol, the Session API, observability, evaluation and resilience, and the Spring AI Community projects](../../_assets/059cd7b0fff6ac64c946786b.svg)
 
 ## Getting Started
 

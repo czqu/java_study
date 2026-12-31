@@ -65,7 +65,7 @@ ConfigManager（应用级）、DubboBootstrap（类 Fluent API）、Registry、M
 ConsumerModel、ProviderModel、Router、Filter、ExtensionLoader
 
 
-![](https://intranetproxy.alipay.com/skylark/lark/0/2021/jpeg/15256464/1628824598406-95556f0d-7817-4010-97a7-0f8e84a175cb.jpeg)
+![](../../../../../../../../../../_assets/231702bcf4fb8aed9da9b760.webp)
 ## Dubbo 流程梳理
 
 ### Model 创建

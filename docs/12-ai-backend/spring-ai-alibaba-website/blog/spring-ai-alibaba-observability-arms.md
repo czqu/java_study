@@ -183,13 +183,13 @@ http://localhost:8080/ai/func/weather-service?subject=2024年8月12日杭州天�
 ```
 
 2. 登录 ARMS 控制台，找到 spring-ai-alibaba-chat-demo 应用查看对应调用链信息
-    ![spring ai alibaba tracing](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/observability-arms/tracing.png)
+    ![spring ai alibaba tracing](../../../_assets/0af1cc993cb46fceb8d22947.webp)
 
 3. 查看某一条特定的 trace，可以看到用量信息及其他关键信息，如大模型调用的 response id、模型名称、temperature 等：
-    ![spring ai alibaba arms tracing detail](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/observability-arms/tracing-detail.png)
+    ![spring ai alibaba arms tracing detail](../../../_assets/3f92e345f911c4318451b3b3.webp)
 
 4. 单击右侧的“Events”，可以查看到模型调用过程的输入输出信息：
-    ![spring ai alibaba arms tracing detail events](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/observability-arms/tracing-detail-events.png)
+    ![spring ai alibaba arms tracing detail events](../../../_assets/5d2dbf43f468ef9bd69d720f.webp)
 
 ## 展望
 

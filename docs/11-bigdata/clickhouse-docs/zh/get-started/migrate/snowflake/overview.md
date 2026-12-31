@@ -42,7 +42,7 @@ Snowflake 的架构通常被描述为共享存储 (shared-disk)
 
 <div className="ch-image-md">
   <Frame>
-    ![Snowflake 架构](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/onboard/discover/use_cases/snowflake_architecture.webp)
+    ![Snowflake 架构](../../../../../../_assets/89b3ef3f75a861ce7c17de17.webp)
   </Frame>
 </div>
 
@@ -65,7 +65,7 @@ S3 的可扩展性解决了共享磁盘
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse Cloud 架构](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/cloud/onboard/discover/use_cases/cloud_architecture.webp)
+    ![ClickHouse Cloud 架构](../../../../../../_assets/d845ab53ef05e44eeda88229.webp)
   </Frame>
 </div>
 

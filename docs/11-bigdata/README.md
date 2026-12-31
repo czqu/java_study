@@ -1,4 +1,6 @@
 # 11 · 大数据与数据工程
+> **图片说明（2027-01-01 更新）**：本目录文档引用的图片现已全部下载、压缩并集中存放在仓库根目录的 `docs/_assets/`，正文中的图片链接已改写为本地相对路径（离线可看图）。本文件及 `SOURCES.md` 中早先关于“图片外链 / 未落盘 / 需联网看图”的描述属于历史记录，不再适用；详情见根目录 `README.md`。
+
 
 > 本目录收录大数据与数据工程相关的中文/英文文字资料：大数据入门笔记（Hadoop / Hive / Spark / Flink / HBase / Kafka / Storm / 数仓）、
 > Apache 官方文档核心章节（Flink 中文、Spark、ClickHouse 中文、Doris 中文、SeaTunnel 中文）、数据集成工具文档（DataX / SeaTunnel）、

@@ -49,7 +49,7 @@ Since a problem was detected, Gradle discards the Configuration Cache entry, pre
 
 The linked HTML report provides details about the detected problems:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache/problems-report.png[]
+image::../../../../../_assets/630a53df6c15ea37b4cd7601.png[]
 
 The report presents issues in two ways:
 
@@ -60,7 +60,7 @@ Expanding the problem tree helps locate the root cause within the object graph.
 
 Additionally, the report lists detected build configuration inputs, such as system properties, environment variables, and value suppliers accessed during configuration:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/configuration-cache/inputs-report.png[]
+image::../../../../../_assets/06f5306e8f687bb0698cfd35.png[]
 
 [TIP]
 ====

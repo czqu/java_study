@@ -14,22 +14,22 @@
 
 一致 Hash 算法是将所有的哈希值构成了一个环，其范围在 `0 ~ 2^32-1`。如下图：
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E4%B8%80%E8%87%B4%E6%80%A7hash1.jpg)
+![](../../../_assets/64bbc8096d4524c52fae295e.webp)
 
 之后将各个节点散列到这个环上，可以用节点的 IP、hostname 这样的唯一性字段作为 Key 进行 `hash(key)`，散列之后如下：
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E4%B8%80%E8%87%B4%E6%80%A7hash2.jpg)
+![](../../../_assets/c975a81d7b3e431ac9bb2b36.webp)
 
 之后需要将数据定位到对应的节点上，使用同样的 `hash 函数` 将 Key 也映射到这个环上。
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E4%B8%80%E8%87%B4%E6%80%A7hash3.jpg)
+![](../../../_assets/f95962d7c445ed9f88878cb2.webp)
 
 这样按照顺时针方向就可以把 k1 定位到 `N1节点`，k2 定位到 `N3节点`，k3 定位到 `N2节点`。
 
 ### 容错性
 这时假设 N1 宕机了：
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E4%B8%80%E8%87%B4%E6%80%A7hash4.jpg)
+![](../../../_assets/cda6391b3320649f5cb4105b.webp)
 
 依然根据顺时针方向，k2 和 k3 保持不变，只有 k1 被重新映射到了 N3。这样就很好的保证了容错性，当一个节点宕机时只会影响到少少部分的数据。
 
@@ -37,7 +37,7 @@
 
 当新增一个节点时:
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E4%B8%80%E8%87%B4%E6%80%A7hash5.jpg)
+![](../../../_assets/2db8533ff7db632803a58dd3.webp)
 
 在 N2 和 N3 之间新增了一个节点 N4 ，这时会发现受影响的数据只有 k3，其余数据也是保持不变，所以这样也很好的保证了拓展性。
 
@@ -46,13 +46,13 @@
 
 当节点较少时会出现数据分布不均匀的情况：
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E4%B8%80%E8%87%B4%E6%80%A7hash6.jpg)
+![](../../../_assets/7b1d631908cac11454d80714.webp)
 
 这样会导致大部分数据都在 N1 节点，只有少量的数据在 N2 节点。
 
 为了解决这个问题，一致哈希算法引入了虚拟节点。将每一个节点都进行多次 hash，生成多个节点放置在环上称为虚拟节点:
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E4%B8%80%E8%87%B4%E6%80%A7hash7.jpg)
+![](../../../_assets/d0149e1ae27f666574f9f882.webp)
 
 计算时可以在 IP 后加上编号来生成哈希值。
 

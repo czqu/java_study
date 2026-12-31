@@ -143,7 +143,7 @@ spec:                   # 对象规范
 
 Kubernetes 对象的声明、创建、变更和删除遵循标准流程。下图展示了对象生命周期的主要阶段：
 
-![Kubernetes 对象生命周期与控制循环](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/resource-objects/object-lifecycle-control-loop.svg)
+![Kubernetes 对象生命周期与控制循环](../../../../_assets/f43bbf3599e70ec0009ec5b4.svg)
 
 ## 对象管理操作
 

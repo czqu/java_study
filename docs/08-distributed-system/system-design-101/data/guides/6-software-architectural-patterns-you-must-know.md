@@ -11,7 +11,7 @@ tags:
   - "Design Patterns"
 ---
 
-![Software Architectural Patterns](https://assets.bytebytego.com/diagrams/0008-6-software-architectural-patterns-you-must-know.png)
+![Software Architectural Patterns](../../../../_assets/c58a6b26dd9cf23b5092059b.webp)
 
 Choosing the right software architecture pattern is essential for solving problems efficiently.
 

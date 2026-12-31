@@ -11,7 +11,7 @@ Therefore, we hope to use DLedger to implement a consistency module (DLedger Con
 
 ### Core idea
 
-![架构图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/controller_design_1.png)
+![架构图](../../../../../_assets/b3a965a3ffbd40cccedfb965.webp)
 
 - The following is a description of the core architecture of the Controller mode, as shown in the figure:
   - DledgerController: Using DLedger, a DLedger controller that ensures the consistency of metadata is constructed. The Raft election will select an Active DLedger Controller as the main controller. The DLedger Controller can be embedded in the Nameserver or deployed independently. Its main function is to store and manage the SyncStateSet list of Brokers, and actively issue scheduling instructions to switch the Master of the Broker when the Master of the Broker is offline or network isolated.
@@ -21,7 +21,7 @@ Therefore, we hope to use DLedger to implement a consistency module (DLedger Con
 
 ## DLedgerController core design
 
-![image-20220605213143645](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/quick-start/controller.png)
+![image-20220605213143645](../../../../../_assets/5a6f4b261baeb23bc703c181.webp)
 
 - The following is a description of the core design of the DLedgerController:
   - DLedgerController can be embedded in Namesrv or deployed independently.
@@ -110,7 +110,7 @@ According to the above, we can know the AutoSwitchHaService protocol divides log
 
 1.AutoSwitchHaClient (Slave) will send a HandShake packet to the Master as follows：
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/controller_design_3.png)
+![示意图](../../../../../_assets/fe8d699b72c63a06363a4ff1.webp)
 
 `current state(4byte) + Two flags(4byte) + slaveBrokerId(8byte)`
 
@@ -122,7 +122,7 @@ According to the above, we can know the AutoSwitchHaService protocol divides log
 
 2.AutoSwitchHaConnection (Master) will send a HandShake packet back to the Slave as follows:
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/controller_design_4.png)
+![示意图](../../../../../_assets/30bb2969e35554d75d777861.webp)
 
 `current state(4byte) + body size(4byte) + offset(8byte) + epoch(4byte) + body`
 
@@ -138,7 +138,7 @@ After the Slave receives the packet sent back by the Master, it will perform the
 
 1.AutoSwitchHaConnection (Master) will continually send log packets to the Slave as follows：
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/controller_design_5.png)
+![示意图](../../../../../_assets/a808c37072adc75558500323.webp)
 
 `current state(4byte) + body size(4byte) + offset(8byte) + epoch(4byte)  + epochStartOffset(8byte) + additionalInfo(confirmOffset) (8byte)+ body`
 
@@ -152,7 +152,7 @@ After the Slave receives the packet sent back by the Master, it will perform the
 
 2.AutoSwitchHaClient (Slave) will send an ACK packet to the Master：
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/controller_design_6.png)
+![示意图](../../../../../_assets/203ebd59fece4a0bb57ba8c1.png)
 
 ` current state(4byte) + maxOffset(8byte)`
 

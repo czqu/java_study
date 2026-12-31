@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Optimistic Offline Lock sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/optimistic-offline-lock/etc/optimistic-offline-lock-sequence-diagram.png)
+![Optimistic Offline Lock sequence diagram](../../../_assets/d3d2085f02314e9d95a9e4bc.webp)
 
 ## Programmatic Example of Optimistic Offline Lock Pattern in Java
 

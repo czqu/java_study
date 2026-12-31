@@ -83,4 +83,4 @@
 或者哪一天你碰到一个面试官问你一些细节的时候，你也能有个印象，或者某一天你也可以拿这个出去面试问其他人~！啊哈哈哈。
 
  [1]: http://www.hollischuang.com/archives/2416
- [2]: http://www.hollischuang.com/wp-content/uploads/2019/12/15756974111211.jpg
+ [2]: ../../../../../_assets/b5b1962a9c66b20a88967235.webp

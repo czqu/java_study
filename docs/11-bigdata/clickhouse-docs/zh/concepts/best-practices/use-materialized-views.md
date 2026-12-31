@@ -16,7 +16,7 @@ ClickHouse 支持两种类型的materialized view：[**增量**](/zh/concepts/fe
 
 <div className="ch-image-lg">
   <Frame>
-    ![Materialized View](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/incremental_materialized_view.webp)
+    ![Materialized View](../../../../../_assets/895ef0d8484afb7856220f5a.webp)
   </Frame>
 </div>
 
@@ -24,7 +24,7 @@ ClickHouse 支持两种类型的materialized view：[**增量**](/zh/concepts/fe
 
 <div className="ch-image-lg">
   <Frame>
-    ![Refreshable materialized view diagram](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/refreshable_materialized_view.webp)
+    ![Refreshable materialized view diagram](../../../../../_assets/c328ca7962e5e7dd34128a01.webp)
   </Frame>
 </div>
 

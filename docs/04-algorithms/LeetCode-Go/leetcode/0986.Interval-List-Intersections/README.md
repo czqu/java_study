@@ -13,7 +13,7 @@ Return the intersection of these two interval lists.
 
 Example 1:
 
-![](https://assets.leetcode.com/uploads/2019/01/30/interval1.png)
+![](../../../../_assets/9ddd45dcf2fb8239ce77e0a5.webp)
 
 ```c
 Input: A = [[0,2],[5,10],[13,23],[24,25]], B = [[1,5],[8,12],[15,24],[25,26]]

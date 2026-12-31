@@ -60,7 +60,7 @@
 
 高精度加法，其实就是竖式加法啦．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/plus.svg)
+![](../../../../_assets/2ebcf843a72304bb19826486.svg)
 
 也就是从最低位开始，将两个加数对应位置上的数码相加，并判断是否达到或超过 $10$．如果达到，那么处理进位：将更高一位的结果上增加 $1$，当前位的结果减少 $10$．
 
@@ -79,7 +79,7 @@
 
 高精度减法，也就是竖式减法啦．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/subtraction.svg)
+![](../../../../_assets/4b980111e7098d862e001139.svg)
 
 从个位起逐位相减，遇到负的情况则向上一位借 $1$．整体思路与加法完全一致．
 
@@ -114,7 +114,7 @@ $a-b=-(b-a)$
 
 重整时，同样从个位开始逐位向上处理进位．但是这里的进位可能非常大，甚至远大于 $9$，因为各位上的乘积都可能达到 $9b$ 的数量级．所以这里的进位不能再简单地进行 $-10$ 运算，而是要通过除以 $10$ 的商以及余数计算．详见代码注释，也可以参考下图展示的一个计算高精度数 $1337$ 乘以单精度数 $42$ 的过程．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/multiplication-short.svg)
+![](../../../../_assets/d7bc8d45d05eccc0d0477af5.svg)
 
 即使非负整数 $b$ 能用 32 位 `int` 表示，单个数码与 $b$ 的乘积也可能超出 `int` 的范围．因此，下面的代码用 `1LL * a[i] * b` 让乘法在 `long long` 范围内进行，再加上低一位的进位．每次进位至多为 $b$，所以中间结果至多为 $9b+b=10b$，用 `long long` 足以存下．
 
@@ -130,7 +130,7 @@ $a-b=-(b-a)$
 
 于是可以将 $b$ 分解为它的所有数码，其中每个数码都是单精度数，将它们分别与 $a$ 相乘，再向左移动到各自的位置上相加即得答案．当然，最后也需要像上例一样处理进位．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/multiplication-long.svg)
+![](../../../../_assets/092be0f796d63e2a401903f6.svg)
 
 注意这个过程与竖式乘法不尽相同，我们的算法在每步相乘时不进位，而是将结果保留在对应位置，最后统一处理进位，但这不会影响结果．
 
@@ -142,7 +142,7 @@ $a-b=-(b-a)$
 
 高精度除法的一种实现方式就是竖式长除法．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/division.svg)
+![](../../../../_assets/c48cca160b8da5b458ee4993.svg)
 
 竖式长除法实际上可以看作一个逐次减法的过程．例如上图中商数十位的计算可以这样理解：将 $45$ 减去三次 $12$ 后变得小于 $12$，不能再减，故此位为 $3$．
 

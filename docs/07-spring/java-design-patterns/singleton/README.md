@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Singleton Pattern sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/singleton/etc/singleton-sequence-diagram.png)
+![Singleton Pattern sequence diagram](../../../_assets/573c46c3db533e94867a46a5.webp)
 
 ## Programmatic Example of Singleton Pattern in Java
 

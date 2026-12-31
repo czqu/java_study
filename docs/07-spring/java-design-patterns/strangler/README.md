@@ -34,7 +34,7 @@ Wikipedia says
 
 Flowchart
 
-![Strangler flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/strangler/etc/strangler-flowchart.png)
+![Strangler flowchart](../../../_assets/f1f6ff45f73a2d22ab3d4c28.webp)
 
 ## Programmatic Example of Strangler Pattern in Java
 

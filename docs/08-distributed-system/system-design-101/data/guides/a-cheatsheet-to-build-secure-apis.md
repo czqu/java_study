@@ -11,7 +11,7 @@ tags:
   - Security
 ---
 
-![](https://assets.bytebytego.com/diagrams/0064-a-cheatsheet-to-build-secure-apis.png)
+![](../../../../_assets/2c8692edf048adfde246b4f4.webp)
 
 An insecure API can compromise your entire application. Follow these strategies to mitigate the risk:
 

@@ -24,11 +24,11 @@ weight: 8
 
 正常情况下，商品详情页会展示来自顾客的商品评论信息。
 
-![mock1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/mock/mock1.png)
+![mock1.png](../../../../../../../../../_assets/e0d8c98f53983a0b720dd95f.webp)
 
 评论信息的缺失在很多时候并不会影响用户浏览和购买商品，因此，我们定义评论信息属于商品详情页面的弱依赖。接下来，我们就模拟在大促前夕常用的一个策略，通过服务降级提前关闭商品详情页对于评论服务的调用（返回一些本地预先准备好的历史评论数据），来降低集群整体负载水位并提高响应速度。
 
-![mock0.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/mock/mock0.png)
+![mock0.png](../../../../../../../../../_assets/fa6bcccbab16d508d08e0d41.webp)
 
 ### 通过降级规则短路 Comment 评论服务调用
 
@@ -39,11 +39,11 @@ weight: 8
 2. 在左侧导航栏选择【流量管控】>【服务降级】
 3. 点击 "创建"，输入服务 `org.apache.dubbo.samples.CommentService` 和降级规则。
 
-![Admin 服务降级规则配置截图](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/mock/mock_admin.png)
+![Admin 服务降级规则配置截图](../../../../../../../../../_assets/4c437af2578900ff7c77a79c.webp)
 
 等待降级规则推送完成之后，刷新商品详情页面，发现商品评论信息已经变为我们预先设置的 "Mock Comment"，因为商品详情页的 Comment 服务调用已经在本地短路，并没有真正的发送到后端服务提供者机器上。
 
-![mock2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/mock/mock2.png)
+![mock2.png](../../../../../../../../../_assets/3e595bf1f78cc51ed3f7fddd.webp)
 
 再次刷新页面
 

@@ -239,7 +239,7 @@ spring.cloud.nacos.config.namespace=NAMESPACE
 
 在浏览器地址栏输入 `http://127.0.0.1:18084/nacos/bean`，并点击调转，可以看到成功从 Nacos Server 中获取了数据。
 
-![get](https://tva1.sinaimg.cn/large/e6c9d24ely1h2gbowleyrj20o40bo753.jpg)
+![get](../../../../_assets/a3b1ad9793f789a92291c6e9.webp)
 
 ##### 验证动态刷新
 
@@ -251,7 +251,7 @@ spring.cloud.nacos.config.namespace=NAMESPACE
 
 2. 在浏览器地址栏输入 `http://127.0.0.1:18084/nacos/bean`，并点击调转，可以看到应用从 Nacos Server 中获取了最新的数据，group 变成了 DEFAULT_GROUP。
 
-![refresh](https://tva1.sinaimg.cn/large/e6c9d24ely1h2gbpram9rj20nq0ccmxz.jpg)
+![refresh](../../../../_assets/4d11351ea5a81651543de0ec.webp)
 
 #### 原理
 
@@ -303,7 +303,7 @@ Spring Boot 应用支持通过 Endpoint 来暴露相关信息，Spring Cloud Ali
 
 Spring Boot 3.x 可以通过访问 http://127.0.0.1:18084/actuator/nacosconfig 来访问。
 
-![actuator](https://cdn.nlark.com/lark/0/2018/png/54319/1536986344822-279e1edc-ebca-4201-8362-0ddeff240b85.png)
+![actuator](../../../../_assets/99e07ab5eb7781bd8a62f743.webp)
 
 如上图所示，Sources 表示此客户端从哪些 Nacos Config 配置项中获取了信息，RefreshHistory 表示动态刷新的历史记录，最多保存20条，NacosConfigProperties 则为 Nacos Config Starter 本身的配置。
 
@@ -395,7 +395,7 @@ SecretKey|spring.cloud.nacos.config.secret-key||
 
 在浏览器输入此地址 `http://127.0.0.1:8848/nacos/v1/ns/catalog/instances?accessToken=XXXXXXXXXXXXXXXXXXXXXX&serviceName=service-provider&clusterName=DEFAULT&pageSize=10&pageNo=1&namespaceId=`，并点击跳转，可以看到服务节点已经成功注册到 Nacos Server。
 
-![查询服务](https://cdn.nlark.com/lark/0/2018/png/54319/1536986288092-5cf96af9-9a26-466b-85f6-39ad1d92dfdc.png)
+![查询服务](../../../../_assets/42776cadbf03af142dec6fd5.webp)
 
 #### 服务发现集成 Spring Cloud Loadbalancer
 
@@ -512,11 +512,11 @@ spring.cloud.nacos.discovery.ip-type=IPv6
 
 1. 在浏览器地址栏中输入 [http://127.0.0.1:18083/echo-rest/1234](http://127.0.0.1:18083/echo-rest/1234)，点击跳转，可以看到浏览器显示了 nacos-discovery-provider-example 返回的消息 "hello Nacos Discovery 1234"，证明服务发现生效。
 
-![rest](https://cdn.nlark.com/lark/0/2018/png/54319/1536986302124-ee27670d-bdcc-4210-9f5d-875acec6d3ea.png)
+![rest](../../../../_assets/dc39e8233bfd72e963a4d019.webp)
 
 2. 在浏览器地址栏中输入 [http://127.0.0.1:18083/echo-feign/12345](http://127.0.0.1:18083/echo-feign/12345)，点击跳转，可以看到浏览器显示 nacos-discovery-provider-example 返回的消息 "hello Nacos Discovery 12345"，证明服务发现生效。
 
-![feign](https://cdn.nlark.com/lark/0/2018/png/54319/1536986311685-6d0c1f9b-a453-4ec3-88ab-f7922d210f65.png)
+![feign](../../../../_assets/8ec3ceb72590db18f177a2dd.webp)
 
 #### 原理
 
@@ -534,7 +534,7 @@ Spring Boot 应用支持通过 Endpoint 来暴露相关信息，Spring Cloud Ali
 
 Spring Boot 3.x 可以通过访问 http://127.0.0.1:18083/actuator/nacos-discovery 来访问。
 
-![actuator](https://cdn.nlark.com/lark/0/2018/png/54319/1536986319285-d542dc5f-5dff-462a-9f52-7254776bcd99.png)
+![actuator](../../../../_assets/3d0941cce58608ce222db7ab.webp)
 
 如上图所示，NacosDiscoveryProperties 则为 Spring Cloud Alibaba Nacos Discovery 本身的配置，也包括本机注册的内容，subscribe 为本机已订阅的服务信息。
 

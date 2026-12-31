@@ -11,7 +11,7 @@ tags:
   - "Image Processing"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0347-street-view-blurring-system.png)
+![](../../../../_assets/27a19d10ca2d775a7073ce13.webp)
 
 The diagram below presents a possible solution that might work in an interview setting.
 

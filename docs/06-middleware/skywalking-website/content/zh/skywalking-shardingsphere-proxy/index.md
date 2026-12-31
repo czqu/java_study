@@ -18,7 +18,7 @@ SkyWalking 默认已经提供了多种存储支持包括 H2、OpenSearch、Elast
 
 SkyWalking 使用 ShardingSphere-Proxy 的部署方式如下图所示。
 
-![部署架构](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/skywalking-shardingsphere-proxy/arch.jpg)
+![部署架构](../../../../../_assets/d99e428b57b1a028b53c03b4.webp)
 
 - SkyWalking OAP 由直连数据库的方式变成只与 [ShardingSphere-Proxy](https://shardingsphere.apache.org/document/current/en/overview/#shardingsphere-proxy) 进行交互；
 - 每一个 MySQL 节点暴露的连接都是一个数据源，由 [ShardingSphere-Proxy](https://shardingsphere.apache.org/document/current/en/overview/#shardingsphere-proxy) 进行统一管理；
@@ -116,7 +116,7 @@ SkyWalking 提供了多种不同的分表算法用于不同的数据模型：
 
 逻辑库表结构和实际库表如下图：
 
-![逻辑表结构和实际库表 1](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/skywalking-shardingsphere-proxy/f1.jpg)
+![逻辑表结构和实际库表 1](../../../../../_assets/76903ae28a71262f4f403c0f.webp)
 
 ### service_resp_time
 
@@ -128,7 +128,7 @@ SkyWalking 提供了多种不同的分表算法用于不同的数据模型：
 
 逻辑库表结构和实际库表如下图：
 
-![逻辑表结构和实际库表 2](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/skywalking-shardingsphere-proxy/f2.jpg)
+![逻辑表结构和实际库表 2](../../../../../_assets/15fc5c8183d486dd9a0a3f61.webp)
 
 ## 如何使用
 
@@ -189,7 +189,7 @@ SELECT * FROM SEGMENT
 
 显示结果如下：
 
-![查询结果](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/skywalking-shardingsphere-proxy/sql.jpg)
+![查询结果](../../../../../_assets/bbc3e21eea3a96905c39dd07.webp)
 
 Demo 提供的模拟业务程序可以通过请求 consumer 服务模拟业务请求，用于验证各类型数据分布：
 

@@ -101,6 +101,6 @@ pnpm build
 
 **生产环境**支持现代浏览器，不支持 IE。
 
-| [![IE](https://raw.githubusercontent.com/alrra/browser-logos/master/src/archive/internet-explorer_9-11/internet-explorer_9-11_48x48.png)](http://godban.github.io/browsers-support-badges/)IE | [![ Edge](https://raw.githubusercontent.com/alrra/browser-logos/master/src/edge/edge_48x48.png)](http://godban.github.io/browsers-support-badges/)Edge | [![Firefox](https://raw.githubusercontent.com/alrra/browser-logos/master/src/firefox/firefox_48x48.png)](http://godban.github.io/browsers-support-badges/)Firefox | [![Chrome](https://raw.githubusercontent.com/alrra/browser-logos/master/src/chrome/chrome_48x48.png)](http://godban.github.io/browsers-support-badges/)Chrome | [![Safari](https://raw.githubusercontent.com/alrra/browser-logos/master/src/safari/safari_48x48.png)](http://godban.github.io/browsers-support-badges/)Safari |
+| [![IE](../../../_assets/446e286c86c5e4f93b833a4c.png)](http://godban.github.io/browsers-support-badges/)IE | [![ Edge](../../../_assets/a189a6054451f74073ba27c9.png)](http://godban.github.io/browsers-support-badges/)Edge | [![Firefox](../../../_assets/98c4837a6cdce28d66cd51ea.png)](http://godban.github.io/browsers-support-badges/)Firefox | [![Chrome](../../../_assets/e21b5627de9316457ebcbb58.png)](http://godban.github.io/browsers-support-badges/)Chrome | [![Safari](../../../_assets/5f045abdc13e3546b069bb0b.png)](http://godban.github.io/browsers-support-badges/)Safari |
 | --- | --- | --- | --- | --- |
 | not support | last 2 versions | last 2 versions | last 2 versions | last 2 versions |

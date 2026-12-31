@@ -10,7 +10,7 @@
 
 地址：https://mdnice.com/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_01.png)
+![](../../../../_assets/f11a91ff016f3ad7a280f29c.png)
 
 ## Process On
 
@@ -18,7 +18,7 @@
 
 地址：https://www.processon.com/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_02.png)
+![](../../../../_assets/9e873d3bf386ffd832d2ddb1.webp)
 
 ## draw.io
 
@@ -26,7 +26,7 @@
 
 地址：https://www.draw.io/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_03.png)
+![](../../../../_assets/f802c4ef85a9b764323a65ed.png)
 
 ## 有道云笔记
 
@@ -34,7 +34,7 @@
 
 地址：http://note.youdao.com/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_04.png)
+![](../../../../_assets/a761e79afa88392a060c01e7.webp)
 
 ## Iconfont
 
@@ -42,7 +42,7 @@
 
 地址：https://www.iconfont.cn/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_05.png)
+![](../../../../_assets/cdd4ac9afee47abb9e28a7f8.webp)
 
 ## 稿定设计
 
@@ -50,7 +50,7 @@
 
 地址：https://www.gaoding.com
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_06.png)
+![](../../../../_assets/232391a65d7f20a2ca73fd90.png)
 
 ## Pexels
 
@@ -58,7 +58,7 @@ Pexels是一个提供海量共享图片素材的网站，每周都会定量更�
 
 地址：https://www.pexels.com/zh-tw/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_07.png)
+![](../../../../_assets/b85965dad07c972785cafac9.webp)
 
 ## Tinypng
 
@@ -66,7 +66,7 @@ Pexels是一个提供海量共享图片素材的网站，每周都会定量更�
 
 地址：https://tinypng.com/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_08.png)
+![](../../../../_assets/1738d9c543c136aa35970ba5.webp)
 
 ## Docsmall
 
@@ -74,7 +74,7 @@ Pexels是一个提供海量共享图片素材的网站，每周都会定量更�
 
 地址：https://docsmall.com/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_09.png)
+![](../../../../_assets/b20ca67195f56d81df952bf0.png)
 
 ## Markmap-lib
 
@@ -82,7 +82,7 @@ Markdown笔记转思维导图工具，你值得拥有！
 
 地址：https://markmap.js.org/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_10.png)
+![](../../../../_assets/cc6bb9921e385f93f5d1d743.png)
 
 ## Shields
 
@@ -90,7 +90,7 @@ Markdown笔记转思维导图工具，你值得拥有！
 
 地址：https://shields.io/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_11.png)
+![](../../../../_assets/85946cecdfe2a5cd39e6b4ae.png)
 
 ## 小码短连接
 
@@ -98,7 +98,7 @@ Markdown笔记转思维导图工具，你值得拥有！
 
 地址：https://xiaomark.com/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/my_web_tools_12.png)
+![](../../../../_assets/db8aeeaf36f9d70783bbd843.webp)
 
 ## 公众号
 

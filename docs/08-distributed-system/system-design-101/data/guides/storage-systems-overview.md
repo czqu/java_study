@@ -11,7 +11,7 @@ tags:
   - "Data Storage"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0346-storage-system.png)
+![](../../../../_assets/8a2da94ce6de3809613dac1b.webp)
 
 # **Storage systems overview**
 

@@ -6,7 +6,7 @@
 
 > _Everyone should enjoy CS if you have a good teacher to teach you a good course._
 
-<a href="https://trendshift.io/repositories/4643" target="_blank"><img src="https://trendshift.io/api/badge/repositories/4643" alt="PKUFlyingPig%2Fcs-self-learning | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/4643" target="_blank"><img src="../../_assets/46b03b72e35b21ea2c154c0a.svg" alt="PKUFlyingPig%2Fcs-self-learning | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 [![Website](https://img.shields.io/badge/website-csdiy.wiki-blue)](https://csdiy.wiki)
 [![License](https://img.shields.io/github/license/PKUFlyingPig/cs-self-learning)](https://github.com/PKUFlyingPig/cs-self-learning/blob/master/LICENSE)
@@ -43,7 +43,7 @@
 
 ## Star History
 
-[![Star History Chart](https://star-history.dera.page/svg?repos=PKUFlyingPig/cs-self-learning&type=Timeline)](https://star-history.dera.page/#PKUFlyingPig/cs-self-learning&Timeline)
+[![Star History Chart](../../_assets/bcccb960533851ec84435e18.svg)](https://star-history.dera.page/#PKUFlyingPig/cs-self-learning&Timeline)
 
 ## ✨ 鸣谢
 
@@ -51,7 +51,7 @@
 
 <!--  support by https://contrib.rocks -->
 <a href="https://github.com/PKUFlyingPig/cs-self-learning/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=PKUFlyingPig/cs-self-learning"/>
+  <img src="../../_assets/58a78a0ee66279f39df70b00.svg"/>
 </a>
 
 ## 许可

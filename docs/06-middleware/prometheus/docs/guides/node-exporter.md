@@ -104,7 +104,7 @@ Once Prometheus is installed you can start it up, using the `--config.file` flag
 
 Now that Prometheus is scraping metrics from a running Node Exporter instance, you can explore those metrics using the Prometheus UI (aka the [expression browser](/docs/visualization/browser/)). Navigate to `localhost:9090/graph` in your browser and use the main expression bar at the top of the page to enter expressions. The expression bar looks like this:
 
-![Prometheus expressions browser](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/prometheus-expression-bar.png)
+![Prometheus expressions browser](../../../../_assets/6d6fb934a9ab45f34ec85e6c.webp)
 
 Metrics specific to the Node Exporter are prefixed with `node_` and include metrics like `node_cpu_seconds_total` and `node_exporter_build_info`.
 

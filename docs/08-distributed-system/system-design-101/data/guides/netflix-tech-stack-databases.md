@@ -11,7 +11,7 @@ tags:
   - Tech Stack
 ---
 
-![diagram](https://assets.bytebytego.com/diagrams/0098-databases-used-in-netflix.jpg)
+![diagram](../../../../_assets/1209df9f9926591b7a6f8e30.webp)
 
 The Netflix Engineering team selects a variety of databases to empower streaming at scale.
 

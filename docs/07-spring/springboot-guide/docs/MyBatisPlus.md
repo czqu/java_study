@@ -128,7 +128,7 @@ Employee(id=3, lastName=jerry, email=jerry@qq.com, age=40)
 
 `BaseMapper` 提供了常用的一些增删改查方法：
 
-![](https://img-blog.csdnimg.cn/20210519084059865.png)
+![](../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 具体细节可以查阅其源码自行体会，注释都是中文的，非常容易理解。
 
@@ -205,7 +205,7 @@ public interface EmployeeMapper extends BaseMapper<Employee> {
 
 `MyBatisPlus` 默认扫描的是类路径下的 `mapper` 目录，这可以从源码中得到体现：
 
-![](https://img-blog.csdnimg.cn/20210519084046472.png)
+![](../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 所以我们直接将 `Mapper` 配置文件放在该目录下就没有任何问题，可如果不是这个目录，我们就需要进行配置，比如：
 
@@ -234,7 +234,7 @@ public class EmployeeServiceImpl extends ServiceImpl<EmployeeMapper, Employee> i
 
 在 `EmployeeServiceImpl` 中我们无需将 `EmployeeMapper` 注入进来，而是使用 `BaseMapper`，查看 `ServiceImpl` 的源码：
 
-![](https://img-blog.csdnimg.cn/2021051908403249.png)
+![](../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 可以看到它为我们注入了一个 `BaseMapper` 对象，而它是第一个泛型类型，也就是 `EmployeeMapper` 类型，所以我们可以直接使用这个 `baseMapper` 来调用 `Mapper` 中的方法，此时编写测试代码：
 
@@ -313,7 +313,7 @@ mysql> select * from tbl_employee;
 - **第 42~52 位** ：一共 10 位，一般来说，前 5 位表示机房 ID，后 5 位表示机器 ID（实际项目中可以根据实际情况调整）。这样就可以区分不同集群/机房的节点。
 - **第 53~64 位** ：一共 12 位，用来表示序列号。 序列号为自增值，代表单台机器每毫秒能够产生的最大 ID 数(2^12 = 4096),也就是说单台机器每毫秒最多可以生成 4096 个 唯一 ID。
 
-![](https://oscimg.oschina.net/oscnet/up-a7e54a77b5ab1d9fa16d5ae3a3c50c5aee9.png)
+![](../../../_assets/8923d60f62cf8c096cb51912.webp)
 
 这也就是为什么插入数据后新的数据 id 是一长串数字的原因了，我们可以在实体类中使用 `@TableId` 来设置主键的策略：
 
@@ -331,7 +331,7 @@ public class Employee {
 ```
 
 `MyBatisPlus` 提供了几种主键的策略：
-![](https://img-blog.csdnimg.cn/20210519084011745.png)
+![](../../../_assets/1a3c7bd719e69049802d260f.webp)
 其中 `AUTO` 表示数据库自增策略，该策略下需要数据库实现主键的自增（auto_increment)，`ASSIGN_ID` 是雪花算法，默认使用的是该策略，`ASSIGN_UUID` 是 UUID 策略，一般不会使用该策略。
 
 这里多说一点， 当实体类的主键名为 id，并且数据表的主键名也为 id 时，此时 `MyBatisPlus` 会自动判定该属性为主键 id，倘若名字不是 id 时，就需要标注 `@TableId` 注解，若是实体类中主键名与数据表的主键名不一致，则可以进行声明：
@@ -355,7 +355,7 @@ mybatis-plus:
 ## 属性自动填充
 
 翻阅《阿里巴巴Java开发手册》，在第 5 章 MySQL 数据库可以看到这样一条规范：
-![](https://img-blog.csdnimg.cn/20210426214821389.png)
+![](../../../_assets/ac7969131544ee4664431254.webp)
 对于一张数据表，它必须具备三个字段：
 
 - `id` : 唯一ID
@@ -535,7 +535,7 @@ public class MyMetaObjectHandler implements MetaObjectHandler {
 
 在这个数据为王的时代，数据就是财富，所以一般并不会有哪个系统在删除某些重要数据时真正删掉了数据，通常都是在数据库中建立一个状态列，让其默认为 0，当为 0 时，用户可见；当执行了删除操作，就将状态列改为 1，此时用户不可见，但数据还是在表中的。
 
-![](https://img-blog.csdnimg.cn/20210426215107210.png)
+![](../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 按照《阿里巴巴Java开发手册》第 5 章 MySQL 数据库相关的建议，我们来为数据表新增一个`is_deleted` 字段：
 
@@ -568,7 +568,7 @@ public class Employee {
 }
 ```
 
-![](https://img-blog.csdnimg.cn/2021042621530162.png)
+![](../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 还是参照《阿里巴巴Java开发手册》第 5 章 MySQL 数据库相关的建议，对于布尔类型变量，不能加 is 前缀，所以我们的属性被命名为 `deleted`，但此时就无法与数据表的字段进行对应了，所以我们需要使用 `@TableField` 注解来声明一下数据表的字段名，而 `@TableLogin` 注解用于设置逻辑删除属性；此时我们执行删除操作：
 
@@ -735,7 +735,7 @@ void contextLoads() {
 
 而 A 管理员马上也提交了修改操作，但是此时的版本号为 2，与最开始读取到的版本号并不对应，这就说明数据发生了冲突，此时应该提示 A 管理员操作失败，并让 A 管理员重新查询一次数据。
 
-![](https://img-blog.csdnimg.cn/20210426221408623.png)
+![](../../../_assets/2f67807f540a743bb3760217.webp)
 
 乐观锁的优势在于采取了更加宽松的加锁机制，能够提高程序的吞吐量，适用于读操作多的场景。
 
@@ -875,7 +875,7 @@ Shop(id=1, name=笔记本电脑, price=9000, version=2)
 
 在分页插件中我们简单地使用了一下条件构造器（`Wrapper`），下面我们来详细了解一下。
 先来看看 `Wrapper` 的继承体系：
-![](https://img-blog.csdnimg.cn/20210519083944315.png)
+![](../../../_assets/1a3c7bd719e69049802d260f.webp)
 分别介绍一下它们的作用：
 
 - `Wrapper`：条件构造器抽象类，最顶端的父类

@@ -11,7 +11,7 @@ tags:
   - Design Patterns
 ---
 
-![](https://assets.bytebytego.com/diagrams/0399-a-cheatsheet-for-uml-class-diagrams.png)
+![](../../../../_assets/d6771d865b22c9cc947c8f5a.webp)
 
 UML is a standard way to visualize the design of your system and class diagrams are used across the industry.
 

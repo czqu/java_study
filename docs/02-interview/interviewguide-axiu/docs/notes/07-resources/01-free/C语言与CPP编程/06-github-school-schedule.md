@@ -20,7 +20,7 @@ comment: false
 
 
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282331444.png)
+![](../../../../../../../_assets/41512cedd2b3dc52c749700e.webp)
 
 
 
@@ -33,7 +33,7 @@ comment: false
 
 
 <div align="center">
- <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202301191549506.jpg" style="zoom:50%;" />
+ <img src="../../../../../../../_assets/c2376c8c316be6318907d51c.webp" style="zoom:50%;" />
 </div>
 
 
@@ -48,7 +48,7 @@ Java 是当下企业开发最热门的编程语言，它有着强大的生态以
 
 路线图非常清楚直观，并且是 2021 的最新的 Java 学习路线版本!
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282347780.png)
+![](../../../../../../../_assets/80df26189f736a5956d9b93b.webp)
 
 ### 获取方式
 
@@ -57,7 +57,7 @@ Java 是当下企业开发最热门的编程语言，它有着强大的生态以
 
 
 <div align="center">
- <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202301191549506.jpg" style="zoom:50%;" />
+ <img src="../../../../../../../_assets/c2376c8c316be6318907d51c.webp" style="zoom:50%;" />
 </div>
 
 
@@ -68,13 +68,13 @@ Java 是当下企业开发最热门的编程语言，它有着强大的生态以
 
 因此，有越来越多的小伙伴投入到了 Go 语言的怀抱。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282331230.png)
+![](../../../../../../../_assets/adaf777052d93496b5cad81a.webp)
 
 ###  Rust
 
 Rust 是一种性能和安全性都很好的编程语言。由于 Rust 的性能太好，所以，其也是可以像 C 和 C++ 一样写操作系统或者游戏引擎的。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282332715.png)
+![](../../../../../../../_assets/47c0db81db0f9f01fbfeeb57.webp)
 
 项目地址：⇲https://github.com/anshulrgoyal/rust-web-developer-roadmap 。
 
@@ -82,25 +82,25 @@ Rust 是一种性能和安全性都很好的编程语言。由于 Rust 的性能
 
 国外使用 C# 和 .NET 还是非常多的，国内就比较少，很少
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282347581.png)
+![](../../../../../../../_assets/0b8f41bdd18fbc004688cf32.webp)
 
 ### Android
 
 国内的纯 Android 开发岗位比较少，如果是为了找工作的话，不太建议学习 Android 开发。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282347451.png)
+![](../../../../../../../_assets/3db7dd1b39f7559d59a85d5f.webp)
 
 ###  iOS
 
 和 Android 开发类似，国内的纯 iOS 开发岗位比较少，近几年从 iOS 转到别的方向的小伙伴也有很多。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282347368.png)
+![](../../../../../../../_assets/b5515e98869efc93657399c9.webp)
 
 ### 前端
 
 Web Developer Roadmap 是一个大一统的 Web 开发学习路线，涵盖了绝大部分 Web 开发工程师需要掌握的知识
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282348450.png)
+![](../../../../../../../_assets/2e7cc257be4b8ba1afc78811.webp)
 
 ###  其他
 
@@ -113,7 +113,7 @@ Web Developer Roadmap 是一个大一统的 Web 开发学习路线，涵盖了�
 
 
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211282348873.png)
+![](../../../../../../../_assets/41512cedd2b3dc52c749700e.webp)
 
 ### 获取方式
 
@@ -122,5 +122,5 @@ Web Developer Roadmap 是一个大一统的 Web 开发学习路线，涵盖了�
 
 
 <div align="center">
- <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202301191549506.jpg" style="zoom:50%;" />
+ <img src="../../../../../../../_assets/c2376c8c316be6318907d51c.webp" style="zoom:50%;" />
 </div>

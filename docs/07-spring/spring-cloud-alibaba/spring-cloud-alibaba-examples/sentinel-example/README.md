@@ -118,21 +118,21 @@ Hello
 
    > ** Note: If you do not find the application in the console, please call the URL or method with Sentinel buried points, because Sentinel uses lazy load policy. For detailed troubleshooting procedures, see [Sentinel FAQ](https://github.com/alibaba/Sentinel/wiki/FAQ). **
 
-<p align="center"><img src="https://cdn.nlark.com/lark/0/2018/png/54319/1532315951819-9ffd959e-0547-4f61-8f06-91374cfe7f21.png" width="700" heigh='400' ></p>
+<p align="center"><img src="../../../../_assets/08ff78d8b677e24d43729724.webp" width="700" heigh='400' ></p>
 
 2. Configure URL flow limit rule: click Add Flow Control Rule, fill in the URL relative path to be restricted for the resource name, select the threshold to be restricted for the single machine threshold, and click Add to confirm. (The value is set to 1 for demonstration purposes.).
 
-<p align="center"><img src="https://cdn.yuque.com/lark/0/2018/png/54319/1532078717483-62ab74cd-e5da-4241-a45d-66166b1bde99.png" width="480" heigh='180' ></p>
+<p align="center"><img src="../../../../_assets/b0352fd640b80c760a20639b.webp" width="480" heigh='180' ></p>
 
 3. Configure custom current limiting rules: click Add a flow control rule, fill in `@SentinelResource` the value of the comment `value` field for the resource name, select the threshold for current limiting for the single machine threshold, and click Add to confirm. (The value is set to 1 for demonstration purposes.).
 
-<p align="center"><img src="https://cdn.yuque.com/lark/0/2018/png/54319/1532080384317-2943ce0a-daaf-495d-8afc-79a0248a119a.png" width="480" heigh='180' ></p>
+<p align="center"><img src="../../../../_assets/dabf43157eec80829eea5475.webp" width="480" heigh='180' ></p>
 
 4. Visit the URL. When the QPS exceeds 1, you can see the effect of limiting the current as follows.
 
-<p align="center"><img src="https://cdn.yuque.com/lark/0/2018/png/54319/1532080652178-be119c4a-2a08-4f67-be70-fe5ed9a248a3.png" width="480" heigh='180' ></p>
+<p align="center"><img src="../../../../_assets/d7e87de3a7cb96659cfdfb4e.webp" width="480" heigh='180' ></p>
 
-<p align="center"><img src="https://cdn.yuque.com/lark/0/2018/png/54319/1532080661437-b84ee161-6c2d-4df2-bdb7-7cf0d5be92fb.png" width="480" heigh='180' ></p>
+<p align="center"><img src="../../../../_assets/55e4f151559ba3b040fa26a4.webp" width="480" heigh='180' ></p>
 
 #### Custom current limit processing logic
 
@@ -272,12 +272,12 @@ Before using it, you need to add `spring-boot-starter-actuator` dependencies in 
 
 Spring Boot 1.x can view Sentinel Endpoint information by visiting http://127.0.0.1:18083/sentinel . Spring Boot 2.x can be accessed by visiting http://127.0.0.1:18083/actuator/sentinel .
 
-<p align="center"><img src="https://cdn.yuque.com/lark/0/2018/png/54319/1532084199224-1a41591d-7a06-4680-be8a-5de319ac635d.png" width="480" heigh='360' ></p>
+<p align="center"><img src="../../../../_assets/99c645540cba75fcaaa4cd1c.webp" width="480" heigh='360' ></p>
 
 ## View real-time monitoring
 The Sentinel console supports real-time monitoring and viewing. You can view information such as the number of requests passed and the number of throttled flows for each link through the Sentinel console. Where `p_qps` is a pass flow controlled QPS and `b_qps` is a blocked QPS.
 
-<p align="center"><img src="https://cdn.nlark.com/lark/0/2018/png/54319/1532313595369-8428cd7d-9eb7-4786-a149-acf0da4a2daf.png" width="480" heigh='180' ></p>
+<p align="center"><img src="../../../../_assets/eb569f1196c6a38ba2d07c1a.webp" width="480" heigh='180' ></p>
 
 ## ReadableData Source support
 

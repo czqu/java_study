@@ -171,7 +171,7 @@ DRA（Dynamic Resource Allocation）架构对专用硬件资源管理进行了�
 
 下图展示了 DRA 工作流程图。
 
-![DRA 工作流程：从 ResourceClaim 到设备挂载](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/ai-native/k8s-device-plugin/dra-workflow.svg)
+![DRA 工作流程：从 ResourceClaim 到设备挂载](../../../../_assets/94056d390fabf336bd5c8be5.svg)
 
 这种分层架构将控制面与节点操作解耦，提升了可扩展性和安全性。DRA 还支持设备分区、健康监控、优先级列表等高级特性，极大增强了异构资源的表达能力和利用率。
 

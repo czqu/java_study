@@ -11,7 +11,7 @@ tags:
   - metrics
 ---
 
-![](https://assets.bytebytego.com/diagrams/0021-must-know-website-performance-metrics.png)
+![](../../../../_assets/84a14f111e994989b2709cfb.webp)
 
 ## Load Time
 

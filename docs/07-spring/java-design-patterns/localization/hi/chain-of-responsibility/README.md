@@ -151,7 +151,7 @@ Orc soldier handling request "collect tax"
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/chain-of-responsibility/etc/chain-of-responsibility.urm.png "Chain of Responsibility class diagram")
+![alt text](../../../../../_assets/3398909ce6c9832e62b542c3.webp "Chain of Responsibility class diagram")
 
 ## प्रयोज्यता
 

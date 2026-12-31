@@ -423,17 +423,17 @@ http://localhost:8080/sayHello?name=ABC
 
 ### 首页
 
-![/admin-guide/images/pinpoint-home.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/pinpoint-home.png)
+![/admin-guide/images/pinpoint-home.png](../../../../../../../_assets/2368ade39b8324c26ae4718c.webp)
 
 > 这里的用户请求是请求 DubboProvider 数量的双倍，原因是记录了 favicon.ico 图标请求导致的
 
 ### 调用树
 
-![/admin-guide/images/pinpoint-calltree.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/pinpoint-calltree.png)
+![/admin-guide/images/pinpoint-calltree.png](../../../../../../../_assets/ab1c5d0101750832ea71fb1d.webp)
 
 ### 深入跟踪
 
-![/admin-guide/images/pinpoint-mixedview.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/pinpoint-mixedview.png)
+![/admin-guide/images/pinpoint-mixedview.png](../../../../../../../_assets/09efcae34456b20ed17e44ca.webp)
 
 ### 其他
 

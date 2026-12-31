@@ -50,7 +50,7 @@ Kubernetes 主要由以下几个核心组件组成：
 * Container runtime 负责镜像管理以及 Pod 和容器的真正运行（CRI）；
 * kube-proxy 负责为 Service 提供 cluster 内部的服务发现和负载均衡
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/architecture%20%2810%29.png)
+![](../../../_assets/8a9d0868128bb9b2ca373001.webp)
 
 ## Kubernetes 版本
 

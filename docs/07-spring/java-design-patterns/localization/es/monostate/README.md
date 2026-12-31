@@ -14,7 +14,7 @@ Borg
 Impone un comportamiento como compartir el mismo estado entre todas las instancias.
 
 ## Diagrama de Clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/monostate/etc/monostate.png "MonoState")
+![alt text](../../../../../_assets/f867c91748f777aad9dae3e2.webp "MonoState")
 
 ## Applicability
 Utilice el patrón Monostate cuando

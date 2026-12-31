@@ -18,7 +18,7 @@
 Version declarations (including ranges) only affect the dependencies you declare *directly*.
 To control versions of *transitive* dependencies, use *dependency constraints*.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-constraints.png[]
+image::../../../../../../_assets/10d4b09ee3d63549e67e0188.webp[]
 
 A dependency constraint sets version requirements for a module without adding that module as a dependency.
 When the module is pulled in, the constraint participates in version conflict resolution just like a declared dependency version:

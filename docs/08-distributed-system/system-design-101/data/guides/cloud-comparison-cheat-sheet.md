@@ -11,7 +11,7 @@ tags:
   - Comparison
 ---
 
-![Cloud Comparison Cheat Sheet](https://assets.bytebytego.com/diagrams/0093-cloud-comparison-cheat-sheet.png)
+![Cloud Comparison Cheat Sheet](../../../../_assets/def7511bed711718b3ce2cea.webp)
 
 ## Cloud comparison Cheat Sheet
 

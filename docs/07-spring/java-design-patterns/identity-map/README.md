@@ -33,7 +33,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Identity Map sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/identity-map/etc/identity-map-sequence-diagram.png)
+![Identity Map sequence diagram](../../../_assets/b8cd1b8348cb916764585b18.webp)
 
 ## Programmatic Example of Identity Map Pattern in Java
 

@@ -26,7 +26,7 @@ Mount 和 Volume 都是来源自操作系统的常用术语，Mount 是动词，
 目前，Docker 内建支持了三种挂载类型，分别是 Bind（`--mount type=bind`）、Volume（`--mount type=volume`）和 tmpfs（`--mount type=tmpfs`），如图 13-1 所示。其中 tmpfs 用于在内存中读写临时数据，与本节主要讨论的对象持久化存储并不相符，所以后面我们只着重关注 Bind 和 Volume 两种挂载类型。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/storage/images/types-of-mounts.png)
+![](../../../../_assets/5dcfbbc107c633550ff97e4e.png)
 图 13-1 Docker 的三种挂载类型（图片来自[Docker 官网文档](https://docs.docker.com/storage/)）
 :::
 
@@ -47,7 +47,7 @@ docker run --mount type=bind,source=/icyfenix/html,destination=/usr/share/nginx/
 譬如，Bind Mount 只能让容器与本地宿主机之间建立了某个目录的映射，如果想要在不同宿主机上的容器共享同一份存储，就必须先把共享存储挂载到每一台宿主机操作系统的某个目录下，然后才能逐个挂载到容器内使用，这种跨宿主机共享存储的场景如图 13-2 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/storage/images/volume.png)
+![](../../../../_assets/8d014256c91b7eff1e604486.png)
 图 13-2 跨主机的共享存储需求（图片来自[Docker 官网文档](https://docs.docker.com/storage/volumes/)）
 :::
 
@@ -66,7 +66,7 @@ docker run --mount type=bind,source=/icyfenix/html,destination=/usr/share/nginx/
 从操作系统里传承下来的 Volume 概念，在 Docker 和 Kubernetes 中继续按照一致的逻辑延伸拓展，只不过 Kubernetes 为将其与普通 Volume 区别开来，专门取了 PersistentVolume 这个名字，你可以从从图 13-3 中直观地看出普通 Volume、PersistentVolume 和 Pod 之间的关系差异。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/storage/images/v-pv.png)
+![](../../../../_assets/4f453a3582462c8ca7fb82e3.png)
 图 13-3 普通 Volume 与 PersistentVolume 的差别
 :::
 
@@ -136,7 +136,7 @@ PersistentVolume 是 Volume 这个抽象概念的具象化表现，通俗地说�
 5. 以上几步都顺利完成的话，意味着 Pod 的存储需求得到满足，继续 Pod 的创建过程，整个过程如图 13-4 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/storage/images/pv-pvc.png)
+![](../../../../_assets/af4b6f22643fdd8ca84d1bb5.png)
 图 13-4 PersistentVolumeClaim 与 PersistentVolume 运作过程（图片来自《[Kubernetes in Action](https://www.manning.com/books/kubernetes-in-action)》）
 :::
 
@@ -181,7 +181,7 @@ Kubernetes 对 PersistentVolumeClaim 与 PersistentVolume 撮合的结果是产�
 6. 以上几步都顺利完成的话，意味着 Pod 的存储需求得到满足，继续 Pod 的创建过程，整个过程如图 13-5 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/storage/images/storage-class.png)
+![](../../../../_assets/41c7f943c2694dbe176989f5.png)
 图 13-5 StorageClass 运作过程（图片来自《[Kubernetes in Action](https://www.manning.com/books/kubernetes-in-action)》）
 :::
 

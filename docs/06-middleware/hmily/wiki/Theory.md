@@ -1,4 +1,4 @@
  ## 原理图
-![原理图](https://raw.githubusercontent.com/wiki/yu199195/happylifeplat-tcc/tcc.png)
+![原理图](../../../_assets/b21298e89d7f34240b405649.webp)
  ## 流程图
-![流程图](https://raw.githubusercontent.com/wiki/yu199195/happylifeplat-tcc/tccFlow.png)
+![流程图](../../../_assets/d1ff761b319686ebb28bdc51.webp)

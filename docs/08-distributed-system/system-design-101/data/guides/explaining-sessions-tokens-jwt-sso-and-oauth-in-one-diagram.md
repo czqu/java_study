@@ -11,7 +11,7 @@ tags:
   - Authorization
 ---
 
-![](https://assets.bytebytego.com/diagrams/0330-session-square.png)
+![](../../../../_assets/3ec2e9292b351c33db7294e6.webp)
 
 Understanding these backstage maneuvers helps us build secure, seamless experiences.
 

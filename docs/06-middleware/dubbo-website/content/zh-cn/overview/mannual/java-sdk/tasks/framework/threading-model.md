@@ -19,7 +19,7 @@ weight: 2
 
 **老的线程池模型**
 
-![消费端线程池.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/consumer-threadpool0.png)
+![消费端线程池.png](../../../../../../../../../_assets/6ce2b84ec4b381a45dd06ed5.webp)
 
 我们重点关注 Consumer 部分：
 
@@ -30,7 +30,7 @@ weight: 2
 
 **当前线程池模型**
 
-![消费端线程池新.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/consumer-threadpool1.png)
+![消费端线程池新.png](../../../../../../../../../_assets/46936e0f970f7f4966e026b6.webp)
 
 1. 业务线程发出请求，拿到一个 Future 实例。
 2. 在调用 future.get() 之前，先调用 ThreadlessExecutor.wait()，wait 会使业务线程在一个阻塞队列上等待，直到队列中被加入元素。
@@ -83,7 +83,7 @@ dubbo:
 
 下图是All Dispatcher的线程模型说明图：
 
-![dubbo-provider-alldispatcher](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/feature/performance/threading-model/dubbo-provider-alldispatcher.png)
+![dubbo-provider-alldispatcher](../../../../../../../../../_assets/d6b4e43fe46e1bd404dab0d5.webp)
 
 - 在IO线程中执行的操作有：
   1. sent操作在IO线程上执行。
@@ -96,7 +96,7 @@ dubbo:
 
 下图是Direct Dispatcher的线程模型说明图：
 
-![dubbo-provider-directDispatcher](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/feature/performance/threading-model/dubbo-provider-directDispatcher.png)
+![dubbo-provider-directDispatcher](../../../../../../../../../_assets/571b70656bd9ecf5d3d7096f.webp)
 
 - 在IO线程中执行的操作有：
   1. received、connected、disconnected、caught、sent操作在IO线程上执行。
@@ -107,7 +107,7 @@ dubbo:
 
 下图是Execution Dispatcher的线程模型说明图：
 
-![dubbo-provider-ExecutionDispatcher](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/feature/performance/threading-model/dubbo-provider-executionDispatcher.png)
+![dubbo-provider-ExecutionDispatcher](../../../../../../../../../_assets/5b3629bc49d6dc055a1aa2da.webp)
 
 - 在IO线程中执行的操作有：
   1. sent、connected、disconnected、caught操作在IO线程上执行。
@@ -122,7 +122,7 @@ dubbo:
 
 下图是Message Only Dispatcher的线程模型说明图：
 
-![dubbo-provider-ExecutionDispatcher](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/feature/performance/threading-model/dubbo-provider-executionDispatcher.png)
+![dubbo-provider-ExecutionDispatcher](../../../../../../../../../_assets/5b3629bc49d6dc055a1aa2da.webp)
 
 - 在IO线程中执行的操作有：
   1. sent、connected、disconnected、caught操作在IO线程上执行。
@@ -135,7 +135,7 @@ dubbo:
 
 下图是Connection Ordered Dispatcher的线程模型说明图：
 
-![dubbbo-provider-connectionOrderedDispatcher](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/feature/performance/threading-model/dubbbo-provider-connectionOrderedDispatcher.png)
+![dubbbo-provider-connectionOrderedDispatcher](../../../../../../../../../_assets/ba435b017db65ce8093a7b53.webp)
 
 - 在IO线程中执行的操作有：
   1. sent操作在IO线程上执行。
@@ -149,7 +149,7 @@ dubbo:
 
 下图为Triple协议 Provider端的线程模型
 
-![triple-provider](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/feature/performance/threading-model/triple-provider.png)
+![triple-provider](../../../../../../../../../_assets/f18dd3a71a2d8212f410f4d3.webp)
 
 Triple协议Provider线程模型目前还比较简单，目前序列化和反序列化操作都在Dubbo线程上工作，而IO线程并没有承载这些工作。
 

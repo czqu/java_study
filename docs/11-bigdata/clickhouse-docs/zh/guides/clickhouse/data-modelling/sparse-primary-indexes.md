@@ -316,7 +316,7 @@ ClickHouse 是一种<a href="/zh/get-started/about/distinctive-features#true-col
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 01](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-01.webp)
+    ![Sparse Primary Indices 01](../../../../../../_assets/f9907d2983010b5d17d38c97.webp)
   </Frame>
 </div>
 
@@ -343,7 +343,7 @@ ClickHouse 是一种<a href="/zh/get-started/about/distinctive-features#true-col
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 02](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-02.webp)
+    ![稀疏主索引 02](../../../../../../_assets/f4b440281e7fa84b5d6d7fa7.webp)
   </Frame>
 </div>
 
@@ -378,7 +378,7 @@ ClickHouse 是一种<a href="/zh/get-started/about/distinctive-features#true-col
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 03a](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-03a.webp)
+    ![稀疏主索引 03a](../../../../../../_assets/4f38c8f9d9ec6951a81c2093.webp)
   </Frame>
 </div>
 
@@ -386,7 +386,7 @@ ClickHouse 是一种<a href="/zh/get-started/about/distinctive-features#true-col
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 03b](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-03b.webp)
+    ![稀疏主索引 03b](../../../../../../_assets/96f3d6fc32f240240a03f370.webp)
   </Frame>
 </div>
 
@@ -606,7 +606,7 @@ LIMIT 10;
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 04](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-04.webp)
+    ![稀疏主索引 04](../../../../../../_assets/32b61f1485136313458b43a4.webp)
   </Frame>
 </div>
 
@@ -628,7 +628,7 @@ LIMIT 10;
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 05](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-05.webp)
+    ![稀疏主索引 05](../../../../../../_assets/74724f898f42b9bfd93da7e0.webp)
   </Frame>
 </div>
 
@@ -680,7 +680,7 @@ LIMIT 10;
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 06](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-06.webp)
+    ![稀疏主索引 06](../../../../../../_assets/d73731a35e993b8d7e630f1e.webp)
   </Frame>
 </div>
 
@@ -801,7 +801,7 @@ Processed 8.81 million rows,
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 06](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-07.webp)
+    ![稀疏主索引 06](../../../../../../_assets/dd6123e11721fb739a83276e.webp)
   </Frame>
 </div>
 
@@ -819,7 +819,7 @@ Processed 8.81 million rows,
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 06](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-08.webp)
+    ![稀疏主索引 06](../../../../../../_assets/b45798a16e2615fb82135d99.webp)
   </Frame>
 </div>
 
@@ -856,7 +856,7 @@ ClickHouse 现在又创建了一个额外索引，用于为每组 4 个连续的
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 13a](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-13a.webp)
+    ![Sparse Primary Indices 13a](../../../../../../_assets/d03dc665eed54efb36a0fdbb.webp)
   </Frame>
 </div>
 
@@ -898,7 +898,7 @@ ClickHouse 现在又创建了一个额外索引，用于为每组 4 个连续的
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 09a](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-09a.webp)
+    ![稀疏主索引 09a](../../../../../../_assets/1af9e77777acdff8c0074953.webp)
   </Frame>
 </div>
 
@@ -906,7 +906,7 @@ ClickHouse 现在又创建了一个额外索引，用于为每组 4 个连续的
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 09b](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-09b.webp)
+    ![稀疏主索引 09b](../../../../../../_assets/82fa7e6495cca7c90c7456e7.webp)
   </Frame>
 </div>
 
@@ -914,7 +914,7 @@ ClickHouse 现在又创建了一个额外索引，用于为每组 4 个连续的
 
 <div className="ch-image-lg">
   <Frame>
-    ![稀疏主索引 09c](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-09c.webp)
+    ![稀疏主索引 09c](../../../../../../_assets/28d9b84b2788dc9db0241cca.webp)
   </Frame>
 </div>
 
@@ -966,7 +966,7 @@ OPTIMIZE TABLE hits_URL_UserID FINAL;
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 10](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-10.webp)
+    ![Sparse Primary Indices 10](../../../../../../_assets/760381ca0f650d7df7a0ac36.webp)
   </Frame>
 </div>
 
@@ -974,7 +974,7 @@ OPTIMIZE TABLE hits_URL_UserID FINAL;
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 11](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-11.webp)
+    ![Sparse Primary Indices 11](../../../../../../_assets/88ddf728aa4508c68be6886e.webp)
   </Frame>
 </div>
 
@@ -1117,7 +1117,7 @@ Ok.
 
   <div className="ch-image-lg">
     <Frame>
-      ![Sparse Primary Indices 12b1](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-12b-1.webp)
+      ![Sparse Primary Indices 12b1](../../../../../../_assets/0996fd7a2b33bbe78605b9a8.webp)
     </Frame>
   </div>
 
@@ -1125,7 +1125,7 @@ Ok.
 
   <div className="ch-image-md">
     <Frame>
-      ![Sparse Primary Indices 12b2](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-12b-2.webp)
+      ![Sparse Primary Indices 12b2](../../../../../../_assets/7ac683ee738c05cff93fb2ed.webp)
     </Frame>
   </div>
 </Note>
@@ -1207,7 +1207,7 @@ ALTER TABLE hits_UserID_URL
 
   <div className="ch-image-lg">
     <Frame>
-      ![Sparse Primary Indices 12c1](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-12c-1.webp)
+      ![Sparse Primary Indices 12c1](../../../../../../_assets/a4739fb7e4456bf8d67ee48d.webp)
     </Frame>
   </div>
 
@@ -1215,7 +1215,7 @@ ALTER TABLE hits_UserID_URL
 
   <div className="ch-image-sm">
     <Frame>
-      ![Sparse Primary Indices 12c2](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-12c-2.webp)
+      ![Sparse Primary Indices 12c2](../../../../../../_assets/4e2b5fedf08224a92172a87a.webp)
     </Frame>
   </div>
 </Note>
@@ -1495,7 +1495,7 @@ ORDER BY Ratio ASC
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 14a](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-14a.webp)
+    ![Sparse Primary Indices 14a](../../../../../../_assets/cdeb2817d5300999623e36b6.webp)
   </Frame>
 </div>
 
@@ -1511,7 +1511,7 @@ ORDER BY Ratio ASC
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 14b](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-14b.webp)
+    ![Sparse Primary Indices 14b](../../../../../../_assets/ef85ce6e68313917f867929d.webp)
   </Frame>
 </div>
 
@@ -1556,7 +1556,7 @@ ORDER BY Ratio ASC
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 15a](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-15a.webp)
+    ![Sparse Primary Indices 15a](../../../../../../_assets/829d98c9f8400f5a3832133d.webp)
   </Frame>
 </div>
 
@@ -1577,7 +1577,7 @@ ORDER BY Ratio ASC
 
 <div className="ch-image-lg">
   <Frame>
-    ![Sparse Primary Indices 15b](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/best-practices/sparse-primary-indexes-15b.webp)
+    ![Sparse Primary Indices 15b](../../../../../../_assets/82c68919f71f84d199e5a41d.webp)
   </Frame>
 </div>
 

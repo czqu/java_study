@@ -21,14 +21,14 @@ The following table lists a known subset of directory servers and their complian
 
 Vendor|Product|Version|[RFC2307](http://www.ietf.org/rfc/rfc2307.txt)|[draft-ietf-ldapext-psearch-03.txt](http://www.ietf.org/proceedings/01aug/I-D/draft-ietf-ldapext-psearch-03.txt)
 ---|---|---|---|---
-Apache|ApacheDS|1.0.x|![(tick)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/check.png)|![(tick)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/check.png)
-Microsoft|Active Directory|Windows 2000, Windows 2003|![(warning)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/warning.png)|![(error)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/error.png)
-Microsoft|Active Directory|Windows 2003 R2|![(tick)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/check.png)|![(error)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/error.png)
-Sun|OpenDS|0.9.x|![(tick)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/check.png)|![(tick)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/check.png)
-OpenLDAP|OpenLDAP|2.3.x, 2.4.x|![(tick)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/check.png)|![(error)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/error.png)
+Apache|ApacheDS|1.0.x|![(tick)](../../../../../../_assets/d59ef72a135dc262203b2691.png)|![(tick)](../../../../../../_assets/d59ef72a135dc262203b2691.png)
+Microsoft|Active Directory|Windows 2000, Windows 2003|![(warning)](../../../../../../_assets/65419e0f00fa83d8543eb6ee.png)|![(error)](../../../../../../_assets/ea5062abe76b371e98ac215c.png)
+Microsoft|Active Directory|Windows 2003 R2|![(tick)](../../../../../../_assets/d59ef72a135dc262203b2691.png)|![(error)](../../../../../../_assets/ea5062abe76b371e98ac215c.png)
+Sun|OpenDS|0.9.x|![(tick)](../../../../../../_assets/d59ef72a135dc262203b2691.png)|![(tick)](../../../../../../_assets/d59ef72a135dc262203b2691.png)
+OpenLDAP|OpenLDAP|2.3.x, 2.4.x|![(tick)](../../../../../../_assets/d59ef72a135dc262203b2691.png)|![(error)](../../../../../../_assets/ea5062abe76b371e98ac215c.png)
 
-![(warning)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/warning.png) LDAP v3 directory server which do not support [RFC2307](http://www.ietf.org/rfc/rfc2307.txt) by default. Support can be added by manually importing them. See vendor specific setup requirements on how to do this.  
-![(error)](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/error.png) LDAP v3 directory servers which do not support the [draft-ietf-ldapext-psearch-03.txt](http://www.ietf.org/proceedings/01aug/I-D/draft-ietf-ldapext-psearch-03.txt).
+![(warning)](../../../../../../_assets/65419e0f00fa83d8543eb6ee.png) LDAP v3 directory server which do not support [RFC2307](http://www.ietf.org/rfc/rfc2307.txt) by default. Support can be added by manually importing them. See vendor specific setup requirements on how to do this.  
+![(error)](../../../../../../_assets/ea5062abe76b371e98ac215c.png) LDAP v3 directory servers which do not support the [draft-ietf-ldapext-psearch-03.txt](http://www.ietf.org/proceedings/01aug/I-D/draft-ietf-ldapext-psearch-03.txt).
 
 LDAP Network Connector Properties
 ---------------------------------
@@ -55,7 +55,7 @@ Example 1: Simple Network of Brokers
 
 Topology|LDAP v3 Directory Structure|Entry
 ---|---|---
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/Example1-Topology.jpg)|![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/Example1-DirectoryStructure.jpg)|![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/Example1-Entry.jpg)
+![](../../../../../../_assets/d04df64fc947663d177bd8a2.jpg)|![](../../../../../../_assets/d09db08e80cd2be56597e8f2.jpg)|![](../../../../../../_assets/9f43615c2b32e3fe0e04aac5.webp)
 
 ### ActiveMQ Configuration (activemq.xml)
 
@@ -97,7 +97,7 @@ Example 2: Larger Network of Brokers
 
 Topology|LDAP v3 Directory Structure
 ---|---
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/Example2-Topology.jpg)|![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/Example2-DirectoryStructure.jpg)
+![](../../../../../../_assets/0c42a8e93fac615a078a773b.jpg)|![](../../../../../../_assets/a453cac185f09a30bad51910.webp)
 
 ### ActiveMQ Configuration (activemq.xml)
 

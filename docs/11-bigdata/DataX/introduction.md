@@ -4,7 +4,7 @@
 
 	DataX 是一个异构数据源离线同步工具，致力于实现包括关系型数据库(MySQL、Oracle等)、HDFS、Hive、ODPS、HBase、FTP等各种异构数据源之间稳定高效的数据同步功能。
 
-![datax_why_new](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/datax_why_new.png)
+![datax_why_new](../../_assets/3ea7611a81dddf201361e22a.webp)
 
 
 
@@ -20,7 +20,7 @@
 
 ## 二、DataX3.0框架设计	
 
-![datax_framework_new](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/datax_framework_new.png)
+![datax_framework_new](../../_assets/3c4330c5f575e31216f37802.webp)
 
 DataX本身作为离线数据同步框架，采用Framework + plugin架构构建。将数据源读取和写入抽象成为Reader/Writer插件，纳入到整个同步框架中。
 
@@ -41,7 +41,7 @@ DataX Framework提供了简单的接口与插件交互，提供简单的插件�
 
 DataX 3.0 开源版本支持单机多线程模式完成同步作业运行，本小节按一个DataX作业生命周期的时序图，从整体架构设计非常简要说明DataX各个模块相互关系。
 
-![datax_arch](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/datax_arch.png)
+![datax_arch](../../_assets/a72d5c7372bc02b18f5c75d0.webp)
 
 #### 核心模块介绍：
 
@@ -119,12 +119,12 @@ DataX 3.0 开源版本支持单机多线程模式完成同步作业运行，本�
 
     - 传输过程中打印传输速度、进度等	
 
-      ![datax_run_speed](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/datax_run_speed.png)
+      ![datax_run_speed](../../_assets/8c62d64bf386089ed4f65e22.webp)
 
     - 传输过程中会打印进程相关的CPU、JVM等
 
-      ![datax_run_cpu](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/datax_run_cpu.png)
+      ![datax_run_cpu](../../_assets/489098766d7e96efea94bf9d.webp)
 
     - 在任务结束之后，打印总体运行情况
 
-      ![datax_end_info](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/datax_end_info.png)
+      ![datax_end_info](../../_assets/40ae02dc91d3cee1f3f613c9.webp)

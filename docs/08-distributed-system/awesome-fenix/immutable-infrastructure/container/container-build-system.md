@@ -58,7 +58,7 @@ Pod 的另外一个基本职责是实现原子性调度，如果容器编排不�
 Pod 是隔离与调度的基本单位，也是我们接触的第一种 Kubernetes 资源。Kubernetes 将一切皆视为资源，不同资源之间依靠层级关系相互组合协作，这个思想是贯穿 Kubernetes 整个系统的两大核心设计理念之一，不仅在容器、Pod、主机、集群等计算资源上是这样，在工作负载、持久存储、网络策略、身份权限等其他领域中也都有着一致的体现。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/pods.png)
+![](../../../../_assets/95f96ffadde863f7d79efc68.png)
 图 11-4 Kubernetes 的计算资源
 :::
 
@@ -85,7 +85,7 @@ Pod 是隔离与调度的基本单位，也是我们接触的第一种 Kubernete
 [Kubernetes 官方文档](https://kubernetes.io/zh/docs/concepts/architecture/controller/)是以房间中空调自动调节温度为例子介绍了控制回路的一般工作过程的：当你设置好了温度，就是告诉空调你对温度的“期望状态”（Desired State），而传感器测量出的房间实际温度是“当前状态”（Current State）。根据当前状态与期望状态的差距，控制器对空调制冷的开关进行调节控制，就能让其当前状态逐渐接近期望状态。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/controller.png)
+![](../../../../_assets/2340a364044bd352e64c9e65.png)
 图 11-5 控制回路
 :::
 
@@ -129,7 +129,7 @@ ReplicaSet 本身就能满足场景五中的第一项能力，可以保证 Pod �
 之所以`kubectl rolling-update`命令会被淘汰，是因为这样的命令式交互完全不符合 Kubernetes 的设计理念（这是台面上的说法，笔者觉得淘汰的根本原因主要是因为它不够好用），如果你希望改变某个资源的某种状态，应该将期望状态告诉 Kubernetes，而不是去教 Kubernetes 具体该如何操作。因此，新的部署资源（Deployment）与部署控制器被设计出来，可以由 Deployment 来创建 ReplicaSet，再由 ReplicaSet 来创建 Pod，当你更新 Deployment 中的信息（譬如更新了镜像的版本）以后，部署控制器就会跟踪到你新的期望状态，自动地创建新 ReplicaSet，并逐渐缩减旧的 ReplicaSet 的副本数，直至升级完成后彻底删除掉旧 ReplicaSet，如图 11-6 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/container/images/rolling.png)
+![](../../../../_assets/ff52c583d6094ae12c34e66f.png)
 图 11-6 Deployment 滚动更新过程
 :::
 

@@ -34,7 +34,7 @@ Executors 是一个Java中的工具类。提供工厂方法来创建不同类型
 但是为什么我说不建议大家使用这个类来创建线程池呢？
 
 我提到的是『不建议』，但是在阿里巴巴Java开发手册中也明确指出，而且用的词是『不允许』使用Executors创建线程池。
-<img src="http://www.hollischuang.com/wp-content/uploads/2018/10/15406254121131.jpg" alt="" style="width:1177px" />￼
+<img src="../../../../../_assets/e9ba2343093cdcd6e2ce8021.webp" alt="" style="width:1177px" />￼
 
 ### Executors存在什么问题
 
@@ -150,4 +150,4 @@ Java中的`BlockingQueue`主要有两种实现，分别是`ArrayBlockingQueue` �
 文中提到的《阿里巴巴Java开发手册》，请关注公众号Hollis，回复：手册。即可获得完整版PDF。
 
  [1]: https://mp.weixin.qq.com/s/-89-CcDnSLBYy3THmcLEdQ
- [2]: http://www.hollischuang.com/wp-content/uploads/2018/10/15406248096737.jpg
+ [2]: ../../../../../_assets/9f00b99e6e0838b43c340cf4.webp

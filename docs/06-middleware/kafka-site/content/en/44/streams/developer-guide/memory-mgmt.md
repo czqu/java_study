@@ -104,7 +104,7 @@ The effect of these two configurations is described in the figure below. The rec
 
 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-cache-and-commit-interval.png)
+![](../../../../../../../_assets/ff77cdca17631d561352c254.webp)
 
 # Record caches in the Processor API
 

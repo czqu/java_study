@@ -100,7 +100,7 @@ public boolean insertOrder(Order order) throws Exception {
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/embedded-value/etc/embedded-value.urm.png "مخطط فئة القيمة المدمجة")
+![alt text](../../../../../_assets/fea7cc6a61854b08533eaa54.webp "مخطط فئة القيمة المدمجة")
 
 ## القابلية للتطبيق
 

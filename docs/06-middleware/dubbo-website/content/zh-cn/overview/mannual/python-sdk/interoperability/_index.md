@@ -9,7 +9,7 @@ no_list: true
 
 在许多企业中，核心服务用 Java 或 Go 编写，数据处理、算法和 AI 应用用 Python 编写。Python 应用可以直接与 Java、Go 和 gRPC 应用互相调用，不需要在中间另建一层 HTTP 接口。对方通常不需要改动：在它们看来，Python 提供者和消费者与其他应用没有区别。
 
-![Java、Python 和 Go 应用共用一个注册中心。Python 与 Java 通过 Triple 或 Dubbo 协议互相调用，与 Go 通过 Triple 互相调用。gRPC 应用不需要注册中心。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/interoperability.svg)
+![Java、Python 和 Go 应用共用一个注册中心。Python 与 Java 通过 Triple 或 Dubbo 协议互相调用，与 Go 通过 Triple 互相调用。gRPC 应用不需要注册中心。](../../../../../../../../_assets/b45ab91a8c49cebb874dc94f.svg)
 
 需要保持一致的有两点：**注册中心**一致，应用才能互相发现；**服务定义**一致，应用才能互相理解。如何编写服务定义，取决于你要对接的服务：
 

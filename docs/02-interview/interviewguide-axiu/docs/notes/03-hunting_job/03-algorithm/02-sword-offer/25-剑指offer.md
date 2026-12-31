@@ -50,7 +50,7 @@ comment: false
 
 
 
-![](http://oss.interviewguide.cn/img/202305051042207.png)
+![](../../../../../../../_assets/239ad9e9857ef67cca5ba8c1.webp)
 
 示例:
 
@@ -68,7 +68,7 @@ comment: false
 
 如下图:
 
-![](http://oss.interviewguide.cn/img/202305051042319.png)
+![](../../../../../../../_assets/57e87d07ab6062d456ddc7a5.webp)
 
 **示例1**
 

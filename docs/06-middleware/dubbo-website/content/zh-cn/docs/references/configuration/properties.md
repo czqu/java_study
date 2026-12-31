@@ -65,7 +65,7 @@ Dubbo属性配置有两个职责：
 
 下图展示了配置覆盖关系的优先级，从上到下优先级依次降低：
 
-![覆盖关系](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/configuration.jpg)
+![覆盖关系](../../../../../../../_assets/a904669c75202a090c1b2025.webp)
 
 请参考相关内容：[属性覆盖](../properties#属性覆盖)。
 
@@ -277,7 +277,7 @@ dubbo.{config-type}.{config-item}={config-item-value}
 
 按照优先级从高到低依次查找，如果找到此前缀开头的属性，则选定使用这个前缀提取属性，忽略后面的配置。
 
-![属性覆盖流程](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/config/properties-override.svg)
+![属性覆盖流程](../../../../../../../_assets/832459850f8777bfe7fe0b88.svg)
 
 
 ## 单复数配置对照表

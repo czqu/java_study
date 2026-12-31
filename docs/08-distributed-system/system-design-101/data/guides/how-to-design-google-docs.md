@@ -11,7 +11,7 @@ tags:
   - "Real-time Collaboration"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0206-google-doc.png)
+![](../../../../_assets/d2bfcd5cdcf578cc66b44584.webp)
 
 1. Clients send document editing operations to the WebSocket Server.
 

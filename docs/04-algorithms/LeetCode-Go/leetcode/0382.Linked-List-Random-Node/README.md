@@ -12,7 +12,7 @@ Implement the `Solution` class:
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/03/16/getrand-linked-list.jpg](https://assets.leetcode.com/uploads/2021/03/16/getrand-linked-list.jpg)
+![https://assets.leetcode.com/uploads/2021/03/16/getrand-linked-list.jpg](../../../../_assets/a36de50112c838f8b9330f80.jpg)
 
 ```
 Input

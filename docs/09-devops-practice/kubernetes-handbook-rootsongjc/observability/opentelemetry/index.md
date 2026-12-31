@@ -38,7 +38,7 @@ OpenTelemetry 的主要组成部分如下：
 
 了解 OpenTelemetry 在云原生中的架构有助于理解其数据流转过程。下图展示了 OTel 在云原生环境中的典型数据流转路径：
 
-![OpenTelemetry 架构总览：应用代码经 Collector Agent、Gateway 到后端系统](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/otel-architecture-overview.svg)
+![OpenTelemetry 架构总览：应用代码经 Collector Agent、Gateway 到后端系统](../../../../_assets/6c3433385fa60237ebcd4f15.svg)
 
 该架构主要分为以下几个层次：
 
@@ -48,17 +48,17 @@ OpenTelemetry 的主要组成部分如下：
 
 为了进一步清晰展现 OpenTelemetry 组件间的关系，下图详细展示了 API、SDK、Exporter 等模块的交互：
 
-![OpenTelemetry API、SDK 与 Exporter 的交互](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/api-sdk-exporter-interaction.svg)
+![OpenTelemetry API、SDK 与 Exporter 的交互](../../../../_assets/04318ac0da1777d3bd16ba08.svg)
 
 此外，OpenTelemetry 强调 API/SDK 分离、信号分层、上下文传递与可扩展性。下图进一步说明其架构原则：
 
-![OpenTelemetry 架构原则：API 与 SDK 分离、信号分层、可扩展传输](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/otel-architecture-principles.svg)
+![OpenTelemetry 架构原则：API 与 SDK 分离、信号分层、可扩展传输](../../../../_assets/b68c821e2a80dcc0545aedf6.svg)
 
 ## Collector 详解与部署模式
 
 Collector 是 OpenTelemetry 的核心组件，主要负责数据的接收、处理与导出。下图为 Collector 内部结构示意：
 
-![Collector 组件结构：Receiver、Processor、Exporter](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/collector-components.svg)
+![Collector 组件结构：Receiver、Processor、Exporter](../../../../_assets/5ff72cb74fb6768fdf02f5eb.svg)
 
 Collector 主要包含以下模块：
 
@@ -70,7 +70,7 @@ Collector 主要包含以下模块：
 
 在 Kubernetes 集群中，OpenTelemetry Collector 可灵活部署于不同层级。以下架构图直观展示了各组件在集群内的分布：
 
-![Kubernetes 集群中的 OTel Collector 部署](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/collector-deployment-in-kubernetes.svg)
+![Kubernetes 集群中的 OTel Collector 部署](../../../../_assets/b324985da0323a6be4e7ef54.svg)
 
 总结来看：
 
@@ -91,25 +91,25 @@ OpenTelemetry 支持多种信号类型（Signal），全面覆盖云原生可观
 
 下图解释了各信号类型的结构与流转关系：
 
-![OpenTelemetry 信号类型与核心组件](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/otel-signal-types.svg)
+![OpenTelemetry 信号类型与核心组件](../../../../_assets/5c15ac0fdf1f7e32482fdd63.svg)
 
 ### Trace 结构示意
 
 为了帮助理解 Trace 的层次结构，以下图展示了分布式链路的父子 Span 关系：
 
-![Trace 结构示意：父子 Span 组成的调用树](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/trace-structure.svg)
+![Trace 结构示意：父子 Span 组成的调用树](../../../../_assets/556d6cd83d1610d5a10c875b.svg)
 
 ### Metrics 数据流
 
 Metrics 的采集、处理与导出流程如下图所示：
 
-![Metrics 数据流：从测量值到遥测后端](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/metrics-data-flow.svg)
+![Metrics 数据流：从测量值到遥测后端](../../../../_assets/5704eef568b26835ecfe43d3.svg)
 
 ### 上下文与跨服务传播
 
 OpenTelemetry 通过 Context 机制实现 Trace、Baggage 等的跨服务传播。下图展示了典型的上下文传递流程：
 
-![OpenTelemetry 上下文与跨服务传播](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/context-propagation-across-services.svg)
+![OpenTelemetry 上下文与跨服务传播](../../../../_assets/a9483c0d5b698c5d071ca9bd.svg)
 
 #### 资源（Resource）
 
@@ -192,7 +192,7 @@ EOF
 
 下图展示了 OpenTelemetry 的角色分工与扩展点，帮助开发者理解系统可扩展性：
 
-![OpenTelemetry 的角色分工与扩展点](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/observability/opentelemetry/roles-and-extension-points.svg)
+![OpenTelemetry 的角色分工与扩展点](../../../../_assets/6fe00ec4af8a7ee9e0942ca1.svg)
 
 ## 总结
 

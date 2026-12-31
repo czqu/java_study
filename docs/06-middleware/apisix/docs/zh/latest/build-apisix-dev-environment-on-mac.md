@@ -82,7 +82,7 @@ docker exec -it apisix-dev-env make stop
 
 更改你的 Docker-Desktop 的 `File Sharing` 设置：
 
-![Docker-Desktop File Sharing 设置](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/update-docker-desktop-file-sharing.png)
+![Docker-Desktop File Sharing 设置](../../../../../_assets/59146fe82febfca6ff00c6bf.webp)
 
 修改为 `gRPC FUSE` 或 `osxfs` 都可以解决此问题。
 

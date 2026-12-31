@@ -11,7 +11,7 @@ tags:
   - "Productivity"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0039-30-useful-ai-apps-that-can-help-you-in-2025.png)
+![](../../../../_assets/6af2e0e83b5f5e8be9ece75b.webp)
 
 AI apps are taking over the world. There’s an AI app for every conceivable use case. Here are some AI apps for different categories:
 

@@ -1,6 +1,6 @@
 在使用SimpleDateFormat的时候，需要通过字母来描述时间元素，并组装成想要的日期和时间模式。常用的时间元素和字母的对应表(JDK 1.8)如下：
 
-![](http://www.hollischuang.com/wp-content/uploads/2020/01/15781278483147.jpg)
+![](../../../../../_assets/20c316cb27d8ac984f40b817.webp)
 
 可以看到，*y表示Year ,而Y表示Week Year*
 
@@ -14,7 +14,7 @@
 
 比如下图是2019年12月-2020年1月的一份日历。
 
-![](http://www.hollischuang.com/wp-content/uploads/2020/01/15781286552869.jpg)
+![](../../../../../_assets/bdb50477fe98e4c62c0c6a08.webp)
 
 
 

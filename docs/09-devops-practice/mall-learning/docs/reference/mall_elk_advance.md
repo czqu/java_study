@@ -569,35 +569,35 @@ logging:
 
 - 首先启动我们的测试Demo，然后通用调用接口（可以使用Swagger），产生一些日志信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_01.png)
+![](../../../../_assets/75187d0d771f46495150bba3.png)
 
 - 调用完成后在`Management->Kibana->Index Patterns`中可以创建`Index Patterns`，Kibana服务访问地址：http://192.168.3.101:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_02.png)
+![](../../../../_assets/959c21d08b1d7f81eb3a456c.png)
 
 - 创建完成后可以在`Discover`中查看所有日志，调试日志只需直接查看`mall-tiny-debug*`模式的日志即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_03.png)
+![](../../../../_assets/2d18d82a9fb264578be993f1.png)
 
 - 对于日志搜索，kibana有非常强大的提示功能，可以通过搜索栏右侧的`Options`按钮打开；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_04.png)
+![](../../../../_assets/ffb145ea77a7aad414c0a92f.png)
 
 - 记录日志只需直接查看`mall-tiny-record*`模式的日志即可，如果我们想要搜索uri为`/brand/listAll`的记录日志，只需在搜索栏中输入`uri : "/brand/listAll"`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_05.png)
+![](../../../../_assets/12b56f5496a5fdfc5452272f.png)
 
 - 错误日志，只需直接查看`mall-tiny-error*`模式的日志即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_06.png)
+![](../../../../_assets/108f95e795b5779725ae4c8d.png)
 
 - 业务日志，只需直接查看`mall-tiny-business*`模式的日志即可，这里我们可以查看一些SQL日志的输出；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_07.png)
+![](../../../../_assets/a3370bc5969b1cd9bd41ad3b.png)
 
 - 如果日志太大了，可以通过`Elasticsearch->Index Management`选择删除即可。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_advance_08.png)
+![](../../../../_assets/b6f3657f66f2fd62c9837d51.png)
 
 ## 项目源码地址
 

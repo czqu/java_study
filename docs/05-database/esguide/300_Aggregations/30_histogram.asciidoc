@@ -93,7 +93,7 @@ GET /cars/transactions/_search
 
 [[barcharts-histo1]]
 .Sales and Revenue per price bracket
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_28in01.png["Sales and Revenue per price bracket"]
+image::../../../_assets/e2535a46a18c6dd7d71025b9.webp["Sales and Revenue per price bracket"]
 
 当然，我们可以为任何聚合输出的分类和统计结果创建条形图，而不只是 `直方图` 桶。让我们以最受欢迎 10 种汽车以及它们的平均售价、标准差这些信息创建一个条形图。
 我们会用到 `terms` 桶和 `extended_stats` ((("extended_stats metric")))度量：
@@ -131,7 +131,7 @@ std_err = std_deviation / count
 
 [[barcharts-bar1]]
 .Average price of all makes, with error bars
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_28in02.png["Average price of all makes, with error bars"]
+image::../../../_assets/701f831f1fb6af1df4d1d5d2.webp["Average price of all makes, with error bars"]
 
 
 ((("bar charts, building from aggregations", range="endofrange", startref="ix_barcharts")))

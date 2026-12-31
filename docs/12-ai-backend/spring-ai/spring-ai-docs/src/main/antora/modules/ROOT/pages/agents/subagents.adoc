@@ -43,7 +43,7 @@ Unlike a subgraph, which is a fragment of the same agent, a subagent brings its 
 `ChatClientAgent` brings an existing xref:agents/chat-client.adoc[`ChatClient`] into the graph, with its own model, tools and advisors.
 The following agent handles a cancelled flight: a `ChatClient` triages the message of the passenger into a `Disruption`, then two agents search for rebooking options at once, each with its own instructions and tools, and the first option found wins:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/agents/graph-agent.svg[A GraphAgent running a ChatClientAgent, then two ModelGraphAgents in parallel]
+image::../../../../../../../../../../_assets/829a01aba4a8c2e937ff5360.svg[A GraphAgent running a ChatClientAgent, then two ModelGraphAgents in parallel]
 
 [tabs]
 ======

@@ -11,7 +11,7 @@ hide_table_of_contents: true
 
 A number of the folks I referred have completed their interviews and are in the midst of deciding which company's offer to accept for their internship/full-time roles. Hence I figured it might be a good time to write about my experience at Meta (previously Facebook) so far as it could be helpful in helping some of them make their first important career decision!
 
-![Meta logo](https://raw.githubusercontent.com/yangshun/tech-interview-handbook/8c005d83f117e1341b30c9bdd377e3d8a80bf086/apps/website/static/img/meta-facebook.jpg)
+![Meta logo](../../../../../_assets/07a4dde0ac54c0c517f1a820.jpg)
 
 **Disclaimer: Opinions are my own and do not represent the views of my employer (Meta)**
 

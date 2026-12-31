@@ -39,6 +39,6 @@
 (参考：深入理解Java虚拟机）
 
 
- [1]: http://www.hollischuang.com/wp-content/uploads/2018/12/15442554190788.jpg
- [2]: http://www.hollischuang.com/wp-content/uploads/2018/12/15442554407298.jpg
- [3]: http://www.hollischuang.com/wp-content/uploads/2018/12/15442554705166.jpg
+ [1]: ../../../../../_assets/40cebedcaae8c3638d7453f0.webp
+ [2]: ../../../../../_assets/4b70a89d84d87c55edeb1b52.webp
+ [3]: ../../../../../_assets/8bd5d95a270f5a194257dc48.webp

@@ -9,7 +9,7 @@ OpenContrail 主要由控制器和 vRouter 组成：
 * 控制器提供虚拟网络的配置、控制和分析功能
 * vRouter 提供分布式路由，负责虚拟路由器、虚拟网络的建立以及数据转发
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/Figure01%20%282%29.png)
+![](../../../../_assets/e64a457c9003e61f2a3ec4de.webp)
 
 vRouter 支持三种模式
 
@@ -17,7 +17,7 @@ vRouter 支持三种模式
 * DPDK vRouter：类似于 ovs-dpdk
 * Netronome Agilio Solution \(商业产品 \)：支持 DPDK, SR-IOV and Express Virtio \(XVIO\)
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/image05%20%282%29.png)
+![](../../../../_assets/e8b8b631ae32ea1870785c7f.webp)
 
 **参考文档**
 

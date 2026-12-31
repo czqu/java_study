@@ -23,7 +23,7 @@ This page covers two practices that protect the repository layer:
 1. *Use trusted repositories:* declare only repositories you control or explicitly vet, over HTTPS, in one central place.
 2. *Filter repository content:* restrict which coordinates each repository is allowed to serve, and route sensitive artifacts to exclusive sources.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/securing-builds/securing-builds-2.png[]
+image::../../../../_assets/5b067c4a41b5b96525eb0516.webp[]
 
 [[sec:trusted_repositories]]
 == Use Trusted Repositories

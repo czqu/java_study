@@ -11,7 +11,7 @@ tags:
   - "Web Crawling"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0089-bloomfilter.png)
+![](../../../../_assets/c3162034f6723efbf4135444.webp)
 
 Option 1: Use a Set data structure to check if a URL already exists or not. Set is fast, but it is not space-efficient.
 

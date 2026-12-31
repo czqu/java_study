@@ -44,7 +44,7 @@ ChunkViz是一个免费的在线分块可视化工具，支持两种分块策略
 
 **ChunkViz界面：**
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/rag/ChunkViz%E7%95%8C%E9%9D%A2.png" alt="ChunkViz界面" width="100%" />
+<img src="../../../../../_assets/a4499c0fd938c326482c65d5.webp" alt="ChunkViz界面" width="100%" />
 
 ## 实验准备：测试文本
 
@@ -76,7 +76,7 @@ Java是一种面向对象的编程语言，由Sun公司于1995年推出。Java�
 
 **配置**：CharacterTextSplitter，chunk_size=100，overlap=20
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/rag/%E5%9B%BA%E5%AE%9A%E5%A4%A7%E5%B0%8F%E5%88%86%E5%9D%97.png" alt="固定大小分块效果" width="100%" />
+<img src="../../../../../_assets/0f975fb647269af772dfce98.webp" alt="固定大小分块效果" width="100%" />
 
 **观察结果**：
 
@@ -93,7 +93,7 @@ Java是一种面向对象的编程语言，由Sun公司于1995年推出。Java�
 
 **配置**：RecursiveCharacterTextSplitter，chunk_size=200，overlap=0
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/rag/%E9%80%92%E5%BD%92%E5%88%86%E5%9D%97.png" alt="递归分块效果" width="100%" />
+<img src="../../../../../_assets/b72966c58438a5477e3244bd.webp" alt="递归分块效果" width="100%" />
 
 **观察结果**：
 
@@ -124,7 +124,7 @@ Spring事务的传播机制详解
 
 **配置**：RecursiveCharacterTextSplitter，chunk_size=80
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/rag/%E5%BD%93%E6%96%87%E6%9C%AC%E7%BB%93%E6%9E%84%E5%A4%8D%E6%9D%82%E6%97%B6.png" alt="复杂文本分块效果" width="100%" />
+<img src="../../../../../_assets/99203097b7da7c2641ea386d.webp" alt="复杂文本分块效果" width="100%" />
 
 **观察结果**：
 

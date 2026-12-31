@@ -236,7 +236,7 @@ STOMP supports multiple different destinations, including those that assume pre-
 There's a metric for unroutable dropped messages:
 
 <figure>
-![Unroutable message metrics](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/publishers/mgmt-ui-unroutable-message-metrics.png)
+![Unroutable message metrics](../../../../_assets/62b2fa1e8525aa018987a97f.webp)
 </figure>
 
 In the example above, all published messages are dropped as unroutable (and non-mandatory).
@@ -653,7 +653,7 @@ that there is inbound message activity (ingress rate above zero) and what the bi
 In the following example the exchange has no bindings, so no messages will be routed anywhere:
 
 <figure>
-![An exchange without bindings](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/publishers/mgmt-ui-exchange-without-bindings.png)
+![An exchange without bindings](../../../../_assets/8f8710eef6d9344b6f6ab87d.webp)
 </figure>
 
 Bindings can also be listed using [rabbitmq-diagnostics](./cli):
@@ -670,7 +670,7 @@ In the example above the command yields no results.
 Starting with RabbitMQ 3.8, there's a new metric for unroutable dropped messages:
 
 <figure>
-![Unroutable message metrics](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/publishers/mgmt-ui-unroutable-message-metrics.png)
+![Unroutable message metrics](../../../../_assets/62b2fa1e8525aa018987a97f.webp)
 </figure>
 
 In the example above, all published messages are dropped as unroutable (and non-mandatory).

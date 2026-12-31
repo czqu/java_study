@@ -119,19 +119,19 @@ Hello
 
    > **注意：如果您在控制台没有找到应用，请调用一下进行了 Sentinel 埋点的 URL 或方法，因为 Sentinel 使用了 lazy load 策略。详细的排查过程请参见 [Sentinel FAQ](https://github.com/alibaba/Sentinel/wiki/FAQ)。**
 
-<img src="https://raw.githubusercontent.com/alibaba/spring-cloud-alibaba/f244619792a44b2b3d562c903851e7ffbc79f998/spring-cloud-alibaba-examples/sentinel-example/images/image-20240428171413303.png" alt="image-20240428171413303" style="zoom:50%;" />
+<img src="../../../../_assets/d0332ea1b0c0cac2a03e619a.webp" alt="image-20240428171413303" style="zoom:50%;" />
 
 2. 配置 URL 限流规则：点击新增流控规则，资源名填写需要限流的 URL 相对路径，单机阈值选择需要限流的阈值，点击新增进行确认。(为了便于演示效果，这里将值设置成了 1)。
 
-<img src="https://raw.githubusercontent.com/alibaba/spring-cloud-alibaba/f244619792a44b2b3d562c903851e7ffbc79f998/spring-cloud-alibaba-examples/sentinel-example/images/image-20240428171245517.png" alt="image-20240428171245517" style="zoom: 50%;" />
+<img src="../../../../_assets/fd18b69fa1a8b74568b8ed19.webp" alt="image-20240428171245517" style="zoom: 50%;" />
 
 3. 配置自定义限流规则：点击新增流控规则，资源名填写 `@SentinelResource` 注解 `value` 字段的值，单机阈值选择需要限流的阈值，点击新增进行确认。(为了便于演示效果，这里将值设置成了 1)。
 
-<img src="https://raw.githubusercontent.com/alibaba/spring-cloud-alibaba/f244619792a44b2b3d562c903851e7ffbc79f998/spring-cloud-alibaba-examples/sentinel-example/images/image-20240428171608519.png" alt="image-20240428171608519" style="zoom:50%;" />
+<img src="../../../../_assets/f0bdf79860c36de1a08b118b.webp" alt="image-20240428171608519" style="zoom:50%;" />
 
 4. 访问 URL，当 QPS 超过 1 时,可以看到限流效果如下。
 
-   ![image-20240428171907705](https://raw.githubusercontent.com/alibaba/spring-cloud-alibaba/f244619792a44b2b3d562c903851e7ffbc79f998/spring-cloud-alibaba-examples/sentinel-example/images/image-20240428171907705.png)
+   ![image-20240428171907705](../../../../_assets/0b09969475c7ea8d4ba2c9e9.png)
 
 #### 自定义限流处理逻辑
 
@@ -274,13 +274,13 @@ Spring Boot 应用支持通过 Endpoint 来暴露相关信息，`spring-cloud-st
 
 Spring Boot 1.x 可以通过访问 http://127.0.0.1:18083/sentinel 来查看 Sentinel Endpoint 的信息。Spring Boot 2.x 可以通过访问 http://127.0.0.1:18083/actuator/sentinel 来访问。
 
-<p align="center"><img src="https://cdn.yuque.com/lark/0/2018/png/54319/1532084199224-1a41591d-7a06-4680-be8a-5de319ac635d.png" width="480" heigh='360' ></p>
+<p align="center"><img src="../../../../_assets/99c645540cba75fcaaa4cd1c.webp" width="480" heigh='360' ></p>
 
 ## 查看实时监控
 Sentinel 控制台支持实时监控查看，您可以通过 Sentinel 控制台查看各链路的请求的通过数和被限流数等信息。
 其中 `p_qps` 为通过(pass) 流控的 QPS，`b_qps` 为被限流 (block) 的 QPS。
 
-<p align="center"><img src="https://cdn.nlark.com/lark/0/2018/png/54319/1532313595369-8428cd7d-9eb7-4786-a149-acf0da4a2daf.png" width="480" heigh='180' ></p>
+<p align="center"><img src="../../../../_assets/eb569f1196c6a38ba2d07c1a.webp" width="480" heigh='180' ></p>
 
 ## ReadableDataSource 支持
 

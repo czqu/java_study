@@ -1,7 +1,7 @@
 # Why does SkyWalking use RPC(gRPC and RESTful) rather than MQ as transport layer by default?
 This is often asked by those who are first introduced to SkyWalking. Many believe that MQ should have better performance and should be able to support higher throughput, like the following:
 
-<img src="https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/FAQ/MQ-involved-architecture.png"/>
+<img src="../../../../../_assets/517ce1c0e61855ed1c3d10cc.webp"/>
 
 Here's what we think.
 

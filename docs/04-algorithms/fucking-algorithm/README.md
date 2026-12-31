@@ -1,4 +1,4 @@
-[![Star History Chart](https://api.star-history.com/svg?repos=labuladong/fucking-algorithm&type=Date)](https://star-history.com/#labuladong/fucking-algorithm&Date)
+[![Star History Chart](../../_assets/b78f367bfa48ea58ed976a35.svg)](https://star-history.com/#labuladong/fucking-algorithm&Date)
 
 
 English version is on [labuladong.online](https://labuladong.online/algo/en/) too. Just enjoy：)
@@ -40,27 +40,27 @@ English version is on [labuladong.online](https://labuladong.online/algo/en/) to
 
 内容当然是我的系列算法教程中最核心的部分，我的算法教程都发布在网站 [labuladong.online](https://labuladong.online/algo/) 上，相信你会未来会在这里花费大量的学习时间，而不是仅仅加入收藏夹~
 
-![](https://labuladong.github.io/pictures/简介/web_intro1.jpg)
+![](../../_assets/a0e88a5943f9d327e81d6c0d.webp)
 
 ### 三、Chrome 插件
 
 **主要功能**：Chrome 插件可以在中文版力扣或英文版 LeetCode 上快捷查看我的「题解」或「思路」，并添加了题目和算法技巧之间的引用关系，可以和我的网站/公众号/课程联动，给我的读者提供最丝滑的刷题体验。安装使用手册见下方目录。
 
-![](https://labuladong.github.io/pictures/简介/chrome_intro.jpg)
+![](../../_assets/1be554a47c7240113c2de00a.webp)
 
 
 ### 四、vscode 插件
 
 **主要功能**：和 Chrome 插件功能基本相同，习惯在 vscode 上刷题的读者可以使用该插件。安装使用手册见下方目录。
 
-![](https://labuladong.github.io/pictures/简介/vs_intro.jpg)
+![](../../_assets/8db52292d7d62b0e476b0327.webp)
 
 
 ### 五、Jetbrains 插件
 
 **主要功能**：和 Chrome 插件功能基本相同，习惯在 Jetbrains 家的 IDE（PyCharm/Intellij/Goland 等）上刷题的读者可以使用该插件。安装使用手册见下方目录。
 
-![](https://labuladong.github.io/pictures/简介/jb_intro.jpg)
+![](../../_assets/7e28f42e8c266e2f7d3b4938.webp)
 
 
 最后祝大家学习愉快，在题海中自在遨游！
@@ -495,4 +495,4 @@ Ziming
 
 如果本仓库对你有帮助，可以请作者喝杯速溶咖啡
 
-<img src="https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/pay.jpg" width = "200" align=center />
+<img src="../../_assets/719e81dbc290fdb9ddd53cfb.webp" width = "200" align=center />

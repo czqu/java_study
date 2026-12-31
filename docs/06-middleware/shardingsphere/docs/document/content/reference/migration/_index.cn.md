@@ -26,7 +26,7 @@ weight = 6
 3. 增量数据同步阶段；
 4. 流量切换阶段。
 
-![迁移总览](https://shardingsphere.apache.org/document/current/img/migration/principle.png)
+![迁移总览](../../../../../../../_assets/a4e651a710b2846fe7368e85.webp)
 
 
 ## 执行阶段说明

@@ -38,7 +38,7 @@ In plain words
 
 Sequence diagram
 
-![Context Object sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/context-object/etc/context-object-sequence-diagram.png)
+![Context Object sequence diagram](../../../_assets/fe1927dcf8e0cae493ecc3c5.webp)
 
 ## Programmatic Example of Context Object in Java
 

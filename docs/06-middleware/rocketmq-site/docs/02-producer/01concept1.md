@@ -18,7 +18,7 @@ RocketMQ 消息构成非常简单，如下图所示。
 :::
 
 <center>
-<img src="https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/Message.png"  width="500"></img>
+<img src="../../../../_assets/2fcf0d5c6abdccf2c05f650b.webp"  width="500"></img>
 </center>
 
 Message 可以设置的属性值包括：
@@ -53,7 +53,7 @@ Topic 与 Tag 都是业务上用来归类的标识，区别在于 Topic 是一�
 
 Topic 和 Tag 的关系如下图所示。
 
-![Tag](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/Tag.png)
+![Tag](../../../../_assets/0c7145ecdc6295d99b1adf90.webp)
 
 ### 什么时候该用 Topic，什么时候该用 Tag？
 
@@ -83,7 +83,7 @@ Apache RocketMQ 每个消息可以在业务层面的设置唯一标识码 keys �
 
 为了支持高并发和水平扩展，需要对 Topic 进行分区，在 RocketMQ 中这被称为队列，一个 Topic 可能有多个队列，并且可能分布在不同的 Broker 上。
 
-![MessageQueue](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/MessageQueue.png)
+![MessageQueue](../../../../_assets/ade8e2ca2a19e98014a01dbd.webp)
 
 一般来说一条消息，如果没有重复发送（比如因为服务端没有响应而进行重试），则只会存在在 Topic 的其中一个队列中，消息在队列中按照先进先出的原则存储，每条消息会有自己的位点，每个队列会统计当前消息的总条数，这个称为最大位点 MaxOffset；队列的起始位置对应的位置叫做起始位点 MinOffset。队列可以提升消息发送和消费的并发度。
 

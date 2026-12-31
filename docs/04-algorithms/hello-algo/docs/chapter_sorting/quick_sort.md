@@ -9,31 +9,31 @@
 3. 循环执行步骤 `2.` ，直到 `i` 和 `j` 相遇时停止，最后将基准数交换至两个子数组的分界线。
 
 === "<1>"
-    ![哨兵划分步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step1.svg)
+    ![哨兵划分步骤](../../../../_assets/0060370641bc772a77c6cbdc.svg)
 
 === "<2>"
-    ![pivot_division_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step2.svg)
+    ![pivot_division_step2](../../../../_assets/8835d08dfff006eb43c85706.svg)
 
 === "<3>"
-    ![pivot_division_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step3.svg)
+    ![pivot_division_step3](../../../../_assets/efc47ca201cb64c94eb2d453.svg)
 
 === "<4>"
-    ![pivot_division_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step4.svg)
+    ![pivot_division_step4](../../../../_assets/65871cc72697dc8da3a0be2a.svg)
 
 === "<5>"
-    ![pivot_division_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step5.svg)
+    ![pivot_division_step5](../../../../_assets/98cfe8541479ad59cdcde42f.svg)
 
 === "<6>"
-    ![pivot_division_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step6.svg)
+    ![pivot_division_step6](../../../../_assets/7708c12ec8168c4381438ee4.svg)
 
 === "<7>"
-    ![pivot_division_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step7.svg)
+    ![pivot_division_step7](../../../../_assets/5263d7d47b72d5905d873dba.svg)
 
 === "<8>"
-    ![pivot_division_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step8.svg)
+    ![pivot_division_step8](../../../../_assets/2adf3b381cc211c4d7db7ef1.svg)
 
 === "<9>"
-    ![pivot_division_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/pivot_division_step9.svg)
+    ![pivot_division_step9](../../../../_assets/da5746bae3b3b21374cce35c.svg)
 
 哨兵划分完成后，原数组被划分成三部分：左子数组、基准数、右子数组，且满足“左子数组任意元素 $\leq$ 基准数 $\leq$ 右子数组任意元素”。因此，我们接下来只需对这两个子数组进行排序。
 
@@ -53,7 +53,7 @@
 2. 然后，对左子数组和右子数组分别递归执行“哨兵划分”。
 3. 持续递归，直至子数组长度为 1 时终止，从而完成整个数组的排序。
 
-![快速排序流程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/quick_sort.assets/quick_sort_overview.svg)
+![快速排序流程](../../../../_assets/3d29e583229e7e326c1b514c.svg)
 
 ```src
 [file]{quick_sort}-[class]{quick_sort}-[func]{quick_sort}

@@ -20,7 +20,7 @@ weight: 2
 以下是协议升级的架构图，展示了平滑升级过程中不同 Dubbo 应用的状态：
 
 
-<img alt="dubbo协议迁移到tirple协议" style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/migration/dubbo-to-triple.png"/>
+<img alt="dubbo协议迁移到tirple协议" style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/c41d04895c1fbcf693f6b4ce.webp"/>
 
 按先后顺序，升级基本步骤如下：
 1. Provider 提供者侧配置单端口双协议（dubbo、triple）发布

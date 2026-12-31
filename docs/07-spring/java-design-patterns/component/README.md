@@ -32,7 +32,7 @@ In plain words
 
 Architecture diagram
 
-![Component architecture diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/component/etc/component-architecture-diagram.png)
+![Component architecture diagram](../../../_assets/d2f3beef50be9e242d0cc344.webp)
 
 ## Programmatic Example of Component Pattern in Java
 

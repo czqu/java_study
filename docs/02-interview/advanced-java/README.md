@@ -165,7 +165,7 @@
 
 ## Stars 趋势
 
-<a href="https://github.com/doocs/advanced-java/stargazers" target="_blank"><img src="https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/images/starcharts.svg" alt="Stargazers over time" /></a>
+<a href="https://github.com/doocs/advanced-java/stargazers" target="_blank"><img src="../../_assets/e1ef3c3c3f80b06cf15e87fd.svg" alt="Stargazers over time" /></a>
 
 注：本趋势图由 [actions-starcharts](https://github.com/MaoLongLong/actions-starcharts) 自动定时刷新，作者 [@MaoLongLong](https://github.com/maolonglong)
 
@@ -202,14 +202,14 @@ Doocs 技术社区，致力于打造一个内容完整、持续成长的互联�
 <table>
   <tr>
     <td align="center" style="width: 260px;">
-      <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-doocs.png" style="width: 400px;"><br>
+      <img src="../../_assets/fd5ac67c780cb7b81b94bdf9.webp" style="width: 400px;"><br>
     </td>
     <td align="center" style="width: 260px;">
-      <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-yanglbme.png" style="width: 400px;"><br>
+      <img src="../../_assets/0b1da55feae6daef63a27463.webp" style="width: 400px;"><br>
     </td>
   </tr>
 </table>
 
 关注「**Doocs**」公众号，回复 **PDF**，即可获取本项目离线 PDF 文档（283 页精华），学习更加方便！
 
-<img src="https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/images/pdf.png" style="width: 600px;"><br>
+<img src="../../_assets/382f7c1280ce3af219a5247e.webp" style="width: 600px;"><br>

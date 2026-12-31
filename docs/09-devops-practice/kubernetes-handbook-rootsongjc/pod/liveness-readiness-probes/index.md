@@ -14,7 +14,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Kubernetes 通过探针（Probe）机制动态感知容器的健康和服务可用性，自动实现自愈和流量调度。
 
-![Kubernetes 探针生命周期流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/liveness-readiness-probes/probe-decision-flow.svg)
+![Kubernetes 探针生命周期流程](../../../../_assets/14a54328b50195537e8cbd31.svg)
 
 ### Liveness Probe（存活探针）
 
@@ -210,7 +210,7 @@ livenessProbe:
 
 ## 探针配置参数
 
-![探针参数关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/pod/liveness-readiness-probes/probe-parameters.svg)
+![探针参数关系](../../../../_assets/d4c6f0933095f792e0e36e4b.svg)
 
 ### 通用参数
 

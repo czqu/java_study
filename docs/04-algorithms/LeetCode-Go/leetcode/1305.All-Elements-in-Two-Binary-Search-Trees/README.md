@@ -10,7 +10,7 @@ Return a list containing *all the integers* from *both trees* sorted in **a
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2019/12/18/q2-e1.png](https://assets.leetcode.com/uploads/2019/12/18/q2-e1.png)
+![https://assets.leetcode.com/uploads/2019/12/18/q2-e1.png](../../../../_assets/da4aa1e982aff0f0b1312f0c.png)
 
 ```
 Input: root1 = [2,1,4], root2 = [1,0,3]
@@ -40,7 +40,7 @@ Output: [-10,0,10]
 
 **Example 5**:
 
-![https://assets.leetcode.com/uploads/2019/12/18/q2-e5-.png](https://assets.leetcode.com/uploads/2019/12/18/q2-e5-.png)
+![https://assets.leetcode.com/uploads/2019/12/18/q2-e5-.png](../../../../_assets/3612f7a01f1209e7ee2f3a05.png)
 
 ```
 Input: root1 = [1,null,8], root2 = [8,1]

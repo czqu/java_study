@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Virtual Proxy Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/virtual-proxy/etc/virtual-proxy-sequence-diagram.png)
+![Virtual Proxy Sequence Diagram](../../../_assets/853645e128fdec67995fbd8a.webp)
 
 ## Programmatic Example of Virtual Proxy Pattern in Java
 

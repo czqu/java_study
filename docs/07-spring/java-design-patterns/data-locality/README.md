@@ -33,11 +33,11 @@ In plain words
 
 Mind map
 
-![Data Locality mind map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/data-locality/etc/data-locality-mind-map.png)
+![Data Locality mind map](../../../_assets/597d80a7799165482ce22ad4.webp)
 
 Flowchart
 
-![Data Locality flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/data-locality/etc/data-locality-flowchart.png)
+![Data Locality flowchart](../../../_assets/b1876e6686295f62ef71e87b.webp)
 
 ## Programmatic Example of Data Locality Pattern in Java
 

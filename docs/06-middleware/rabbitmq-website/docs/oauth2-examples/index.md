@@ -130,7 +130,7 @@ with a valid access token. RabbitMQ validates it and identify the user and its p
 At step 2, if this is the first time the user is accessing RabbitMQ resource, UAA will prompt the user to
 authorize RabbitMQ application as shown on the screenshot below.
 
-![authorize application](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/oauth2-examples/authorize-app.png)
+![authorize application](../../../../_assets/2264b79ec68276be65ef9821.webp)
 
 UAA has previously been configured with two users:
 
@@ -148,7 +148,7 @@ Now navigating to the [local node's management UI](http://localhost:15672) and l
 This is a token issued by UAA for the `rabbit_admin` user thru the redirect flow you just saw above.
 It was signed with the symmetric key.
 
-![JWT token](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/oauth2-examples/admin-token-signed-sym-key.png)
+![JWT token](../../../../_assets/6692579b3e64f1bbf7dda26f.webp)
 
 To configure the RabbitMQ Management UI with OAuth 2.0, the following configuration entries are required
 in `rabbitmq.conf`:
@@ -281,7 +281,7 @@ Applications use the `Oauth client grant flow` to obtain a JWT token.
 
 This the token issued by UAA for the `consumer` OAuth 2.0 client.
 
-![JWT token](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/oauth2-examples/consumer-token-signed-with-sym-key.png)
+![JWT token](../../../../_assets/7a755e7b55ffcc215606199b.webp)
 
 To launch the consumer application invoke the following command:
 

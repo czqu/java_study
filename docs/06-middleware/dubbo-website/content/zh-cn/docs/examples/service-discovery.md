@@ -25,7 +25,7 @@ weight: 30
 
 这样设计的全新的服务发现模型，在架构兼容性、可伸缩性上都给 Dubbo3 带来了更大的优势。
 
-![//imgs/v3/concepts/servicediscovery_mem.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/servicediscovery_mem.png)
+![//imgs/v3/concepts/servicediscovery_mem.png](../../../../../../_assets/294cf3a8021ab6bda9754e13.webp)
 
 在架构兼容性上，Dubbo3 复用下层基础设施的服务抽象能力成为了可能；另一方面，如 Spring Cloud 等业界其它微服务解决方案也沿用这种模型，
 在打通了地址发现之后，使得用户探索用 Dubbo 连接异构的微服务体系成为了一种可能。
@@ -104,17 +104,17 @@ RPC 服务这部分信息目前都是通过线下约定或离线的管理系统�
 - 优势：部署结构清晰、地址推送量小
 - 缺点：地址订阅需要指定应用名， provider 应用变更（拆分）需消费端感知；RPC 调用无法全自动同步
 
-![//imgs/v3/concepts/spring-cloud.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/spring-cloud.png)
+![//imgs/v3/concepts/spring-cloud.png](../../../../../../_assets/eddfc07d0b5f132f595ba966.webp)
 
 #### Dubbo
 Dubbo 通过注册中心同时同步了实例地址和 RPC 方法，因此其能实现 RPC 过程的自动同步，面向 RPC 编程、面向 RPC 治理，对后端应用的拆分消费端无感知，其缺点则是地址推送数量变大，和 RPC 方法成正比。
 
-![//imgs/v3/concepts/Dubbo.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/dubbo.png)
+![//imgs/v3/concepts/Dubbo.png](../../../../../../_assets/33832072f1cca88181707d7d.webp)
 
 ### 更大规模的微服务集群 - 解决性能瓶颈
 这部分涉及到和注册中心、配置中心的交互，关于不同模型下注册中心数据的变化，为更直观的对比服务模型变更带来的推送效率提升，我们来通过一个示例看一下不同模型注册中心的对比：
 
-![img6](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/service-discovery-6.png)
+![img6](../../../../../../_assets/da844739d168cf0bed3bc636.webp)
 
 图中左边是微服务框架的一个典型工作流程，Provider 和  Consumer 通过注册中心实现自动化的地址通知。其中，Provider 实例的信息如图中表格所示：
 应用 DEMO 包含三个接口 DemoService 1、DemoService 2、DemoService 3，当前实例的 ip 地址为 10.210.134.30。
@@ -148,18 +148,18 @@ Provier 应用数量往往要超过 10 个，而具体到其要消费（订阅�
 在注册中心不再同步 RPC 服务信息后，服务自省在服务消费端和提供端之间建立了一条内置的 RPC 服务信息协商机制，这也是"服务自省"这个名字的由来。
 服务端实例会暴露一个预定义的 MetadataService RPC 服务，消费端通过调用 MetadataService 获取每个实例 RPC 方法相关的配置信息。
 
-![//imgs/v3/concepts/metadataservice-rpc.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/metadataservice-rpc.png)
+![//imgs/v3/concepts/metadataservice-rpc.png](../../../../../../_assets/5f67cb10366d179f4d8fdf3d.png)
 
 ### 服务自省的工作流程
 以下是服务自省的一个完整工作流程图，详细描述了服务注册、服务发现、MetadataService、RPC 调用间的协作流程。
 
-![img9](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/service-discovery-9.png)
+![img9](../../../../../../_assets/9154c72c43c3d7d479990c06.webp)
 
 ### 注册中心不再包含RPC信息
 应用服务发现模型强调注册中心不再包含 RPC 信息，以"应用 - 实例列表"来组织，metadata 只包含当前 instance 节点相关的信息，不涉及 RPC 服务粒度的信息。
 总体信息概括如下：实例地址、实例各种环境标、metadata service 元数据、其他少量必要属性。
 
-![//imgs/v3/concepts/application-instance.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/application-instance.png)
+![//imgs/v3/concepts/application-instance.png](../../../../../../_assets/d81da6f5e53ae536cbdac17a.webp)
 
 ### 元数据同步机制
 
@@ -172,11 +172,11 @@ MetadataService 通过标准的 Dubbo 协议暴露，根据查询条件，会将
 复用 2.7 版本中引入的元数据中心，provider 实例启动后，会尝试将内部的 RPC 服务组织成元数据的格式到元数据中心，而 consumer 则在每次收到注册中心推送更新后，主动查询元数据中心。
 注意 consumer 端查询元数据中心的时机，是等到注册中心的地址更新通知之后。也就是通过注册中心下发的数据，我们能明确的知道何时某个实例的元数据被更新了，此时才需要去查元数据中心。
 
-![//imgs/v3/concepts/metadatacenter.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/metadatacenter.png)
+![//imgs/v3/concepts/metadatacenter.png](../../../../../../_assets/c036efe7ad179cdb7aed203f.webp)
 
 ### 构建 RPC 服务到应用名的映射关系
 
 为了使整个开发流程对老的 Dubbo 用户更透明，同时避免指定 provider 对可扩展性带来的影响，我们设计了一套 RPC 服务到应用名的映射关系，
 以尝试在 consumer 端自动完成 RPC 服务到 provider 应用名的转换。
 
-![//imgs/v3/concepts/application-rpc-mapping.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/application-rpc-mapping.png)
+![//imgs/v3/concepts/application-rpc-mapping.png](../../../../../../_assets/62c9ed019cc0bbce7f8bb9b7.webp)

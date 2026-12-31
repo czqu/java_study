@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Event Queue sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/event-queue/etc/event-queue-sequence-diagram.png)
+![Event Queue sequence diagram](../../../_assets/37c96190e6f34355e455ce00.webp)
 
 ## Programmatic Example of Event Queue Pattern in Java
 

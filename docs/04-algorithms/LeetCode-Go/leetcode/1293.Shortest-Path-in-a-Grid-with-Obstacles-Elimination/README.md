@@ -13,7 +13,7 @@ Return the minimum number of steps to walk from the upper left corner (0, 0) to 
 Example 1:
 
 
-![](https://assets.leetcode.com/uploads/2021/09/30/short1-grid.jpg)
+![](../../../../_assets/b2082d6a47774b1e04144c58.webp)
  
 
 ```
@@ -26,7 +26,7 @@ The shortest path with one obstacle elimination at position (3,2) is 6. Such pat
 
 Example 2:
 
-![](https://assets.leetcode.com/uploads/2021/09/30/short2-grid.jpg)
+![](../../../../_assets/e14e30d3d865b8016d4a1a8d.webp)
 
 ```
 Input: grid = [[0,1,1],[1,1,1],[1,0,0]], k = 1

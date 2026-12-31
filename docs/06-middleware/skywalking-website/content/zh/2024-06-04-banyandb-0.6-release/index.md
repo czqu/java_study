@@ -28,7 +28,7 @@ BanyanDB 设计为一个高度可扩展的多模型数据库。BanyanDB 的架�
 
 BanyanDB 是一个多模型数据库，旨在支持包括时间序列和键值数据在内的多种数据类型。这种灵活性对于需要多样化数据处理能力的现代 APM 系统至关重要。
 
-![BanyanDB 模型](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/data_models.png)
+![BanyanDB 模型](../../../../../_assets/864dfaab93f6d153b463b625.webp)
 
 BanyanDB 模型
 
@@ -61,7 +61,7 @@ BanyanDB 的架构不仅确保了高效的数据管理和高可用性，还强�
 
 联络节点作为通信桥梁，将查询和数据路由到适当的数据节点。它们处理安全功能，如认证和 TTL 执行，并管理分布式查询执行以优化性能。它们在维护服务可用性中发挥关键作用；只要至少有一个数据节点在运行，联络节点就可以继续服务查询。在某些数据节点不可用的情况下，联络节点会将流量重定向到剩余的健康节点，这可能导致这些节点的资源使用增加。
 
-![BanyanDB 集群](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/cluster.png)
+![BanyanDB 集群](../../../../../_assets/74f65aaa9adf4b04defcfefe.webp)
 
 BanyanDB 集群
 
@@ -144,7 +144,7 @@ kubectl get pods -l release=skywalking
 
 如果一切配置正确，你应该看到以下 pod 处于`Running`或`Completed`状态。
 
-![BanyanDB 集群中的 Pods](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/pods.png)
+![BanyanDB 集群中的 Pods](../../../../../_assets/62942b94b73777af4e5d4710.webp)
 
 BanyanDB 集群中的 Pod
 
@@ -206,7 +206,7 @@ kubectl get svc
 
 下表详细列出了集群内每个组件的规格，允许轻松比较分配给每个系统的硬件资源。这提供了对 Elasticsearch 8.13.2 和我们性能测试中使用的 BanyanDB v0.6.1 部署配置的清晰而结构化的比较。
 
-![性能测试设置](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/test_setup.png)
+![性能测试设置](../../../../../_assets/0aaf2d2cd03c9bb14330443d.webp)
 
 性能测试设置
 
@@ -226,8 +226,8 @@ kubectl get svc
 
 ## CPU 和内存使用情况
 
-![CPU](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/cpu.png)
-![内存](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/memory.png)
+![CPU](../../../../../_assets/b5c10b84bf22bd6b46877559.webp)
+![内存](../../../../../_assets/feb91fbea684c0b64d31a06e.webp)
 
 | 系统               | 平均 CPU 使用率 (核心) | 平均内存使用量 (MB) |
 | ------------------ | ---------------------- | ------------------- |
@@ -242,12 +242,12 @@ kubectl get svc
 
 ## 磁盘使用、IOPS 和吞吐量
 
-![磁盘使用](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/disk_usage.png)
+![磁盘使用](../../../../../_assets/c0c9a4e1dbb5bb439c6bb59a.webp)
 
 磁盘使用
 
-![磁盘 IOPS](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/disk_iops.png)
-![磁盘吞吐量](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-06-04-banyandb-0.6-release/disk_throughput.png)
+![磁盘 IOPS](../../../../../_assets/3cede226cda27a6ec1e55c34.webp)
+![磁盘吞吐量](../../../../../_assets/27336afb619f171d3bca2f56.webp)
 
 磁盘 IOPS & 吞吐量
 

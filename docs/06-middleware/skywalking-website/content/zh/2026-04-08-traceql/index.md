@@ -212,17 +212,17 @@ export SW_RECEIVER_ZIPKIN=default
 3. 将 URL 设置为 `http://<oap-host>:3200/skywalking`。
 4. **禁用 Streaming 选项**（SkyWalking 不支持流式模式）。
 
-![禁用 Streaming](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-datasource-streaming.png)
+![禁用 Streaming](../../../../../_assets/466c51679dfd8113a2ca7439.webp)
 
 5. 保存并测试数据源。
 
-![SkyWalking 数据源](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-skywalking-datasource.png)
+![SkyWalking 数据源](../../../../../_assets/2c6e8a5ae2a4f50c0235e9a8.webp)
 
 ### 配置 Zipkin 数据源
 
 与上述步骤相同，但将 URL 设置为 `http://<oap-host>:3200/zipkin`。
 
-![Zipkin 数据源](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-zipkin-datasource.png)
+![Zipkin 数据源](../../../../../_assets/079e68a09ef2ae8a4a9ad823.webp)
 
 ## 配置链路追踪列表结果标签
 
@@ -240,11 +240,11 @@ export SW_RECEIVER_ZIPKIN=default
 
 **SkyWalking 原生追踪列表：**
 
-![SkyWalking 追踪列表](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-skywalking-trace-list.png)
+![SkyWalking 追踪列表](../../../../../_assets/a600621bd6611da2834ee87d.webp)
 
 **Zipkin 追踪列表：**
 
-![Zipkin 追踪列表](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-zipkin-trace-list.png)
+![Zipkin 追踪列表](../../../../../_assets/1863db6562747d49330cc5e6.webp)
 
 你可以根据应用程序的埋点情况自定义这些标签。例如，如果你的服务大量使用消息队列，
 可以在列表中添加 `mq.destination` 或 `messaging.system`。
@@ -259,13 +259,13 @@ export SW_RECEIVER_ZIPKIN=default
 2. 选择你为 SkyWalking 配置的 Tempo 数据源（例如 `SkyWalkingTraceQL`）。
 3. 运行一个测试查询，然后点击 **Add to dashboard** 并保存为 `SkyWalking Trace`。
 
-![SkyWalking 探索](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-skywalking-explore.png)
+![SkyWalking 探索](../../../../../_assets/0941cd58e0d42cf5261b1e2d.webp)
 
 #### 步骤 2：配置变量
 
 添加仪表板变量，以便用户可以动态过滤追踪数据（例如按服务名称过滤）：
 
-![SkyWalking 变量](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-skywalking-variables.png)
+![SkyWalking 变量](../../../../../_assets/5465a7a43c8349a738adde75.webp)
 
 #### 步骤 3：添加追踪面板
 
@@ -275,14 +275,14 @@ export SW_RECEIVER_ZIPKIN=default
 4. 根据需要添加其他查询条件（如 duration、span name、tags）。
 5. 测试并保存。
 
-![SkyWalking 面板](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-skywalking-panel.png)
+![SkyWalking 面板](../../../../../_assets/241a48ab9c178d8561d822f2.webp)
 
 #### 步骤 4：查看追踪详情
 
 点击追踪面板中的任意 trace ID，即可跳转到 Explore 页面，查看完整的追踪瀑布图，
 包含所有 span、标签和事件：
 
-![SkyWalking 追踪详情](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-skywalking-trace-detail.png)
+![SkyWalking 追踪详情](../../../../../_assets/a2b86aa9da22b0a3c6afd2b8.webp)
 
 ### Zipkin 追踪仪表板
 
@@ -291,7 +291,7 @@ Zipkin 追踪的设置与 SkyWalking 原生追踪完全相同 —— 只需使�
 
 **Zipkin 追踪详情视图：**
 
-![Zipkin 追踪详情](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2026-04-08-traceql/grafana-tempo-zipkin-trace-detail.png)
+![Zipkin 追踪详情](../../../../../_assets/44ef4fbc39d2e7e75f87253c.webp)
 
 ## 总结
 

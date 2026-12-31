@@ -47,7 +47,7 @@ Cookie-Session 机制在分布式环境下会遇到 CAP 不可兼得的问题，
 JWT（JSON Web Token）定义于[RFC 7519](https://tools.ietf.org/html/rfc7519)标准之中，是目前广泛使用的一种令牌格式，尤其经常与 OAuth2 配合应用于分布式的、涉及多方的应用系统中。介绍 JWT 的具体构成之前，我们先来直观地看一下它是什么样子的，如图 5-13 所示。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/system-security/images/jwt.png)
+![](../../../../../_assets/2aebd539b39cd22a07bf7568.png)
 图 5-13 JWT 令牌结构
 :::
 
@@ -83,7 +83,7 @@ HMAC 哈希与普通哈希算法的差别是普通的哈希算法通过 Hash 函
 
 :::center
 
-![hmac](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/system-security/images/hmac.png)
+![hmac](../../../../../_assets/5b7181bf45ef697dfc227f52.png)
 
 图 5-14 HMAC 哈希与普通哈希算法的差别
 

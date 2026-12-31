@@ -11,7 +11,7 @@ tags:
   - "Algorithms"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0373-top-4-data-sharding-algorithms-explained.png)
+![](../../../../_assets/8c7ec33e865bad485ca9cd4c.webp)
 
 We are dealing with massive amounts of data. Often we need to split data into smaller, more manageable pieces, or “shards”. Here are some of the top data sharding algorithms commonly used:
 

@@ -1,6 +1,6 @@
 # 核心组件
 
-![components](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/components%20%2811%29.png)
+![components](../../../../_assets/02819cb009c6f39943d4f876.webp)
 
 Kubernetes 主要由以下几个核心组件组成:
 
@@ -24,7 +24,7 @@ Kubernetes 多组件之间的通信原理为
 
 比如典型的创建 Pod 的流程为
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/workflow%20%281%29.png)
+![](../../../../_assets/934bcde46c017226d4cdf2b1.webp)
 
 1. 用户通过 REST API 创建一个 Pod
 2. API Server 将其写入 etcd
@@ -34,7 +34,7 @@ Kubernetes 多组件之间的通信原理为
 
 ## 端口号
 
-![ports](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/ports.png)
+![ports](../../../../_assets/cf8449ac5b595150bac051ea.webp)
 
 ### Master node\(s\)
 

@@ -32,15 +32,15 @@ docker run -p 6379:6379 --name redis \
 
 - 下载Windows版本的Redis,下载地址：https://github.com/MicrosoftArchive/redis/releases
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spring_boot_redis_01.png)
+![](../../../../_assets/f3bb1056429cbe148da8c8a1.png)
 
 - 下载完后解压到指定目录；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spring_boot_redis_02.png)
+![](../../../../_assets/e96ad8d3a9827c6397323295.png)
 
 - 在当前地址栏输入cmd后，执行redis的启动命令：redis-server.exe redis.windows.conf
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spring_boot_redis_03.png)
+![](../../../../_assets/6ddbca1689e2d4d79286abd2.png)
 
 - 将Redis注册为服务的命令：
 
@@ -167,7 +167,7 @@ public class PmsBrandServiceImpl implements PmsBrandService {
 
 - 我们可以调用获取品牌详情的接口测试下效果，此时发现Redis中存储的数据有点像乱码，并且没有设置过期时间；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spring_boot_redis_04.png)
+![](../../../../_assets/002a198becdf172f0f4bf3f8.png)
 
 ## 存储JSON格式数据
 
@@ -227,7 +227,7 @@ public class RedisConfig extends CachingConfigurerSupport {
 
 - 此时我们再次调用获取商品详情的接口进行测试，会发现Redis中已经缓存了标准的JSON格式数据，并且超时时间被设置为了1天。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/spring_boot_redis_05.png)
+![](../../../../_assets/3ec55dfcf51ac28c857e815a.png)
 
 ## 使用Redis连接池
 

@@ -18,7 +18,7 @@ Windows 基本占领了电脑时代的市场，商业上取得了很大成就，
 
 计算机是由各种外部硬件设备组成的，比如内存、cpu、硬盘等，如果每个应用都要和这些硬件设备对接通信协议，那这样太累了，所以这个中间人就由内核来负责，**让内核作为应用连接硬件设备的桥梁**，应用程序只需关心与内核交互，不用关心硬件的细节。
 
-![内核](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/内核/Kernel_Layout.png)
+![内核](../../../../_assets/9af8f44e9b4b6e793a04abd9.webp)
 
 
 内核有哪些能力呢？
@@ -43,7 +43,7 @@ Windows 基本占领了电脑时代的市场，商业上取得了很大成就，
 
 应用程序如果需要进入内核空间，就需要通过系统调用，下面来看看系统调用的过程：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/内核/systemcall.png)
+![](../../../../_assets/ca3cf95a1bce4d896601fb93.webp)
 
 内核程序执行在内核态，用户程序执行在用户态。当应用程序使用系统调用时，会产生一个中断。发生中断后，CPU 会中断当前在执行的用户程序，转而跳转到中断处理程序，也就是开始执行内核程序。内核处理完后，主动触发中断，把 CPU 执行权限交回给用户程序，回到用户态继续工作。
 
@@ -85,7 +85,7 @@ SMP 的意思是**对称多处理**，代表着每个 CPU 的地位是相等的�
 ELF 的意思是**可执行文件链接格式**，它是 Linux 操作系统中可执行文件的存储格式，你可以从下图看到它的结构：
 
 
-![ELF 文件格式](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/内核/Elf.png)
+![ELF 文件格式](../../../../_assets/969550d0d8ad1e1c46fdc665.webp)
 
 
 ELF 把文件分成了一个个分段，每一个段都有自己的作用，具体每个段的作用这里我就不详细说明了，感兴趣的同学可以去看《程序员的自我修养——链接、装载和库》这本书。
@@ -111,7 +111,7 @@ Monolithic Kernel 的意思是**宏内核**，Linux 内核架构就是宏内核�
 不过，Linux 也实现了动态加载内核模块的功能，例如大部分设备驱动是以可加载模块的形式存在的，与内核其他模块解耦，让驱动开发和驱动加载更为方便、灵活。
 
 
-![分别为宏内核、微内核、混合内核的操作系统结构](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/内核/OS-structure2.png)
+![分别为宏内核、微内核、混合内核的操作系统结构](../../../../_assets/0ae5cb25bc64f8bcd2b96fd6.webp)
 
 与宏内核相反的是**微内核**，微内核架构的内核只保留最基本的能力，比如进程调度、虚拟机内存、中断等，把一些应用放到了用户空间，比如驱动程序、文件系统等。这样服务与服务之间是隔离的，单个服务出现故障或者完全攻击，也不会导致整个操作系统挂掉，提高了操作系统的稳定性和可靠性。 
 
@@ -129,7 +129,7 @@ Monolithic Kernel 的意思是**宏内核**，Linux 内核架构就是宏内核�
 
 下图是 Windows NT 的结构图片：
 
-![Windows NT 的结构](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/内核/windowNT.png)
+![Windows NT 的结构](../../../../_assets/713ba046d8fa4cac3586c371.webp)
 
 Windows 和 Linux 一样，同样支持 MutiTask 和 SMP，但不同的是，**Window 的内核设计是混合型内核**，在上图你可以看到内核中有一个 *MicroKernel* 模块，这个就是最小版本的内核，而整个内核实现是一个完整的程序，含有非常多模块。
 
@@ -139,7 +139,7 @@ Windows 的可执行文件格式叫 PE，称为**可移植执行文件**，扩�
 
 PE 的结构你可以从下图中看到，它与 ELF 结构有一点相似。
 
-![PE 文件结构](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/操作系统/内核/pe.png)
+![PE 文件结构](../../../../_assets/3d0a8787077c357927009da0.webp)
 
 ---
 
@@ -161,4 +161,4 @@ Linux 的内核设计是采用了宏内核，Window 的内核设计则是采用�
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF***
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../../../_assets/1186afdb4071cf51ca0a3417.webp)

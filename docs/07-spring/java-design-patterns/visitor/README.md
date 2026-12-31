@@ -34,7 +34,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Visitor sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/visitor/etc/visitor-sequence-diagram.png)
+![Visitor sequence diagram](../../../_assets/5dccc68ab437a73569969c7c.webp)
 
 ## Programmatic Example of Visitor Pattern in Java
 

@@ -16,7 +16,7 @@ message commands are written to a transactional journal - which consists of roll
 
 Messages themselves are persisted in the data logs of the journal - with references to their location being held by a reference store (by default Kaha) for fast retrevial.
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/amqstore.png)
+![](../../../../../../_assets/d4150dfb64099b6736614b67.webp)
   
 References to messages are held in memory, and periodically inserted into the reference store to improve performance.  
   
@@ -60,7 +60,7 @@ Data Structure
 
 In the data directory defined for the AMQ Store there is the following directory structure:
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/amqdir.png)
+![](../../../../../../_assets/266d7a4fdb2585cd9f229155.webp)
 
 ### Top level
 

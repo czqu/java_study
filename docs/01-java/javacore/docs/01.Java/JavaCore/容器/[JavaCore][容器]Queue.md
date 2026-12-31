@@ -21,7 +21,7 @@ permalink: /pages/ff99d2e2/
 
 ## Queue 简介
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/Queue-diagrams.png)
+![](../../../../../../_assets/65f080af227a858d443d324a.png)
 
 ### Queue 接口
 

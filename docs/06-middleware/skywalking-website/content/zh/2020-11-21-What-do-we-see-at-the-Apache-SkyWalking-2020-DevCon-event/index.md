@@ -13,53 +13,53 @@ description: "2020年11月14日Apache SkyWalking 2020 DevCon 线下活动新闻�
 
 2020年11月14日Apache SkyWalking 2020 DevCon由贝壳找房和tetrate赞助，Apache SkyWalking、云原生、Apache APISIX、Apache Pulsar 和 ALC Beijing 五大社区合作，在贝壳找房一年级会议室盛大举行，本次活动主要面对Apache SkyWalking的使用者、开发者和潜在用户。线上线下共有230多人报名。经统计，实际参加活动人数超过130人，近60%的人愿意抽出自己的休息时间，来交流学习Apache SkyWalking和开源文化。不难看见，在可预见的未来，中国的开源项目很快将进入下一个维度，那必定是更广的社区人员参与，更高技术知识体现，更强的线上稳定性和及时修复能力。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/hdsk.png)
+![](../../../../../_assets/a9041052d5d59eba82345f0d.webp)
 
 ### 活动历程：
 #### 09：30-09：50 SkyWalking's 2019-2020 and beyond
 
 吴晟老师本次分享：回顾2020年度SkyWalking发布的重要的新特性，出版的《Apache SkyWalking实战》图书，社区的进展，开源爱好者如何参与SkyWalking建设，和已知社区在主导的SkyWalking2021年孵化中的新特性。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/ws.png)
+![](../../../../../_assets/608983585821875e05584214.webp)
 
 #### 09：55-10：30 贝壳全链路跟踪实践
 赵禹光老师（作者）本次分享：回顾了贝壳找房2018年至今，贝壳找房的全链路跟踪项目与SkyWalking的渊源，分享了SkyWalking在实践中遇到的问题，和解决方案。以及SkyWalking近10%的Committer都曾经或正在贝壳人店平台签中研发部，工作过的趣事。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/zyg.png)
+![](../../../../../_assets/e42ae829532fef15b10583f6.webp)
 
 #### 10：35-11：15 刘嘉鹏老师分享 SkyWalking在百度爱番番部门实践
 刘嘉鹏老师本次分享：回顾了百度爱番番部门在使用SkyWalking的发展历程&现状，CRM SAAS产品在近1年使用SkyWalking实践经验，以及如何参与SkyWalking的贡献，并成为的Apache Committer。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/ljp.png)
+![](../../../../../_assets/b4cf02e34eeb6acaae25160c.webp)
 
 #### 11：15-11：55 适兕老师分享 非计算机背景的同学如何贡献开源
 适兕是国内很有名的开源布道师，本次分享从生产、分发、消费的软件供应的角度，根据涉及到的角色，然后再反观现代大学教育体系的专业，进一步对一个开源项目和community需要的专业背景多样性进行一个阐述和探究。并以ALC Beijing为例进行一个事例性的说明，非计算机背景的同学如何贡献开源。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/js.png)
+![](../../../../../_assets/1be3c14d3b76b2b07575169f.webp)
 
 #### 13：30-14：10 如何从 Apache SkyWalking 社区学习 Apache Way
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/wm.png)
+![](../../../../../_assets/fa14547a1ce2cb31eec0656a.webp)
 
 #### 14：10-14：50 Apache SkyWalking 在小米公司的应用
 宋振东老师是小米信息技术部分布式链路追踪系统研发负责人，分别以小米公司，业务开发、架构师、SRE、Leader和QA等多个视角，回顾了SkyWalking在小米公司的应用实践。从APM的产品选型到实际落地，对其他公司准备使用SkyWalking落地，非常有借鉴意义。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/szd.png)
+![](../../../../../_assets/72d4211a73b154de61a48145.webp)
 
 #### 14：50-15：30 Istio全生命周期监控 
 高洪涛老师本次分享了SkyWalking和可观测云原生等非常前沿的知识布道，其中有，云原生在Logging、Metrics和Tracing的相关知识，Istio，K8S等方面的实践。对一些公司在前沿技术的落地，非常有借鉴意义。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/ght.png)
+![](../../../../../_assets/71b653a58d415c97f44dc280.webp)
 
 #### 15：45-16：25 针对HikariCP数据库连接池的监控
 张鑫老师本次分享了，以一个SkyWalking无法Tracing的实际线上故障的故事出发，讲述如何定位，和补充SkyWalking插件的不足，并将最后的实践贡献到社区。对大家参与开源很有帮助。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/zx.png)
+![](../../../../../_assets/c3dd67cffa8021a8b1732bc2.webp)
 
 #### 16：25-17：00 SkyWalking 与 Nginx 的优化实践
 王院生老师本次分享SkyWalking社区和APISIX社区合作，在Nginx插件的实践过程，对社区之间的如何开展合作，非常有借鉴意义，院生老师的工作&开源态度，很好的诠释Geek精神，也是我们互联网从业者需要学习恪守的。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-11-21-What-do-we-see-at-the-Apache-SkyWalking-2020-DevCon-event/wys.png)
+![](../../../../../_assets/dda3e9cb049db2d481252224.webp)
 
 ### Apache SkyWalking 2020 DevCon 讲师PPT
 [Apache SkyWalking 2020 DevCon 讲师 PPT](https://github.com/alc-beijing/alc-site/blob/master/content/images/What_do_we_see_at_the_Apache_SkyWalking_2020_DevCon_event/ppt)

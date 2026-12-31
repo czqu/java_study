@@ -53,7 +53,7 @@ To run Pulsar on bare metal, the following configuration is recommended:
 
 The following is a diagram showing the basic setup:
 
-![Basic setup of Pulsar cluster](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-basic-setup.svg)
+![Basic setup of Pulsar cluster](../../../_assets/55836f4eda1726b53d13a7f3.svg)
 
 In this diagram, connecting clients need to communicate with the Pulsar cluster using a single URL. In this case, `pulsar-cluster.acme.com` abstracts over all of the message-handling brokers. Pulsar message brokers run on machines alongside BookKeeper bookies; brokers and bookies, in turn, rely on the metadata store.
 

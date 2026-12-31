@@ -44,7 +44,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Model-View-ViewModel Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/model-view-viewmodel/etc/mvvm-architecture-diagram.png)
+![Model-View-ViewModel Architecture Diagram](../../../_assets/69dd0002b373073807fa2203.webp)
 
 
 ## Programmatic Example of Model-View-ViewModel Pattern in Java

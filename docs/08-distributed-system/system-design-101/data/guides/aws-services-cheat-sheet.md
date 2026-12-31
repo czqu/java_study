@@ -11,7 +11,7 @@ tags:
   - "Cloud Computing"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0082-aws-cloud-services-cheat-sheet.png)
+![](../../../../_assets/d863fbffc5675c925dfd9ea7.webp)
 
 AWS grew from an in-house project to the market leader in cloud services, offering so many different services that even experts can find it a lot to take in.
 

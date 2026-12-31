@@ -153,11 +153,11 @@ server {
 
 - 通过`HTTPS`访问`blog.macrozheng.com`这个域名，由于我们使用的是自己签名的SSL证书，浏览器会提示`您的连接不是私密连接`，点击继续前往可以通过HTTPS正常访问；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_01.png)
+![](../../../../_assets/20a5abbdefdddfaf2d87dba0.png)
 
 - 我们可以查看下证书的`颁发者`信息，可以发现正好是之前我们创建SSL证书签名请求文件时录入的信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_02.png)
+![](../../../../_assets/f89bf88b25d661c6fa0f6571.png)
 
 - 接下来我们需要给`api.macrozheng.com`这个域名添加HTTPS支持，通过这个域名可以使用HTTPS访问我们的SpringBoot应用，`api.crt`和`api_nopass.key`文件需要自行生成，在`/mydata/nginx/conf/conf.d/`目录下添加Nginx配置文件`api.conf`，配置文件内容如下；
 
@@ -194,11 +194,11 @@ server {
 
 - 通过`HTTPS`访问`api.macrozheng.com`这个域名，访问地址为：https://api.macrozheng.com/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_03.png)
+![](../../../../_assets/dabdd3db2a39e3d15759f3ea.png)
 
 - 任意调用一个接口测试下，比如说登录接口，可以发现已经可以通过HTTPS正常访问SpringBoot应用提供的接口。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_04.png)
+![](../../../../_assets/bbc82c52c534b59151fae99c.png)
 
 ## 使用受信任的证书
 
@@ -208,11 +208,11 @@ server {
 
 - 阿里云上可以申请的免费证书目前只有支持单个域名的DV级SSL证书。比如说你有`blog.macrozheng.com`和`api.macrozheng.com`两个二级域名需要使用HTTPS，就需要申请两个SSL证书。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_05.png)
+![](../../../../_assets/f641a88f17075aa03aa2488f.png)
 
 - 申请成功后点击下载Nginx证书即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_06.png)
+![](../../../../_assets/69de327df76c9811a5e6798b.png)
 
 - 下载完成后解压会有下面两个文件；
 
@@ -231,13 +231,13 @@ ssl_certificate_key  /usr/share/nginx/html/ssl/blog/blog.macrozheng.com.key; # �
 
 - 再次通过HTTPS访问`blog.macrozheng.com`这个域名，发现证书已经有效了，连接也是安全的了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_07.png)
+![](../../../../_assets/a77cdafb93a9be6695c5b6fe.webp)
 
 ### FreeSSL证书
 
 - 如果你有使用通配符域名的需求，可以上`FreeSSL`申请SSL证书，不过免费的有效期只有3个月，这就意味着你过3个月就要重新申请一次了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_08.png)
+![](../../../../_assets/536a8747c1812ba67fab1b76.webp)
 
 - 附上官网地址：https://freessl.cn/
 
@@ -245,7 +245,7 @@ ssl_certificate_key  /usr/share/nginx/html/ssl/blog/blog.macrozheng.com.key; # �
 
 - `acme.sh`脚本实现了`acme`协议, 可以从`letsencrypt`生成免费的证书。一般我们申请的证书有效期都是1年，过期就要重新申请了，使用`acme.sh`脚本可以实现到期自动申请，再也不用担心证书过期了！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_https_start_09.png)
+![](../../../../_assets/5b2fcd0f4cb34b278f7bd9db.png)
 
 - 附上官网地址：https://github.com/acmesh-official/acme.sh
 

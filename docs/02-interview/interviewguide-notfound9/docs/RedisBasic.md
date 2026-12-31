@@ -196,20 +196,20 @@ Redis是基于内存的操作，读取数据很快，不需要在某个线程读
 IO模型主要由阻塞式I/O模型，非阻塞式I/O模型，I/O复用模型，信息驱动式I/O模型，异步I/O模型。
 ##### 阻塞式I/O模型(也就是BIO，Blocking IO)
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/ABUIABAEGAAg0MKrwAUosJqimgYwgAU4xQI.png)
+![img](../../../_assets/9c3ea715ddb7bd4dc55d08f4.webp)
 
 用户态进程发出一个IO请求时，会调用recvfrom系统调用去获取数据，如果当前内核中数据没有准备好，那么会让出CPU时间片，一直阻塞等待，不会进行其他操作。直到内核中的数据准备好，将数据拷贝到用户空间内存，然后recvfrom返回成功的信号，此时用户态进行才解除阻塞的状态，处理收到的数据。
 
 ##### 非阻塞时I/O模型
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/ABUIABAEGAAg7MKrwAUogfiO-QUwgAU48gI.png)
+![img](../../../_assets/74920dda677a1de8172e7ac3.webp)
 
 在非阻塞式I/O模型中，当进程等待内核的数据，而当该数据未到达的时候，进程会不断询问内核，直到内核准备好数据。
 用户态进程调用recvfrom接收数据，当前并没有数据报文产生，此时recvfrom返回EWOULDBLOCK，用户态进程会一直调用recvfrom询问内核，待内核准备好数据的时候，之后用户态进程不再询问内核，待数据从内核复制到用户空间，recvfrom成功返回，用户态进程开始处理数据。
 
 ##### I/O多路复用模型
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/ABUIABAEGAAg_sKrwAUojMPt1gIwgAU4mgM.png)
+![img](../../../_assets/a42a8040b41f0f955b4749d2.webp)
 
 I/O复用指的是多个I/O连接复用一个进程。
 
@@ -234,7 +234,7 @@ epoll和select/poll最大区别是
 
 ##### 信息驱动式I/O模型
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/ABUIABAEGAAglcOrwAUoqPiNiQYwgAU4lgM.png)
+![img](../../../_assets/c8ab3452af0abee3dde7c625.webp)
 
 是非阻塞的，当需要等待数据时，用户态进程会给内核发送一个信号，告知自己需要的数据，然后就去执行其他任务了，内核准备好数据后，会给用户态发送一个信号，用户态进程收到之后，会立马调用recvfrom，等待数据从从内核空间复制到用户空间，待完成之后recvfrom返回成功指示，用户态进程才处理数据。
 
@@ -356,12 +356,12 @@ Redis 缓存穿透指的是攻击者故意大量请求一些Redis缓存中不存
 
  先更新数据库，异步删除缓存，删除缓存失败时，继续异步重试，或者将操作放到消息队列中，再进行删除操作。（如果数据库是读写分离的，那么删除缓存时需要延迟删除，否则可能会在删除缓存时，从库还没有收到更新后的数据，其他读请求就去从库读到旧数据然后设置到缓存中。）
 
-![image](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/o_update1.png)
+![image](../../../_assets/d40448eae0f46832227bc07a.webp)
 
 ##### 3.业务项目更新数据库，其他项目订阅binlog更新
 
 业务项目直接更新数据库，然后其他项目订阅binlog，接收到更新数据库操作的消息后，更新缓存，更新缓存失败时，新建异步线程去重试或者将操作发到消息队列，然后后续进行处理。但是这种方案更新mysql后还是有一定延迟，缓冲中才是新值。
 
-![image](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/o_update2-20200419221055438.png)
+![image](../../../_assets/525a4c4771ebfdba34e85523.webp)
 
 参考资料：https://www.cnblogs.com/rjzheng/p/9041659.html

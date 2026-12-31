@@ -58,7 +58,7 @@ String是通过字符数组实现的。在jdk 6 中，String类包含三个成�
 
 关于JDK 6中subString的使用不当会导致内存系列已经被官方记录在Java Bug Database中：
 
-<img src="http://www.hollischuang.com/wp-content/uploads/2016/03/leak.png" alt="leak" width="1089" height="744" class="aligncenter size-full wp-image-2660" />
+<img src="../../../../../_assets/63dc5931ab8bfa2ff18e93e7.webp" alt="leak" width="1089" height="744" class="aligncenter size-full wp-image-2660" />
 
 > 内存泄露：在计算机科学中，内存泄漏指由于疏忽或错误造成程序未能释放已经不再使用的内存。 内存泄漏并非指内存在物理上的消失，而是应用程序分配某段内存后，由于设计错误，导致在释放该段内存之前就失去了对该段内存的控制，从而造成了内存的浪费。
 

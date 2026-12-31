@@ -8,7 +8,7 @@
 
 > 自己生成的证书浏览器会有危险提示,去ssl网站上使用金钱申请则不会
 
-![ssl 命令截图](https://raw.githubusercontent.com/xkcoding/spring-boot-demo/87a142f9604c1a5365b4d24d22c2c11c26a9d5ab/demo-https/ssl.png)
+![ssl 命令截图](../../../_assets/5412d81dc621ede1e5c55e67.webp)
 
 ## 2. 添加配置
 

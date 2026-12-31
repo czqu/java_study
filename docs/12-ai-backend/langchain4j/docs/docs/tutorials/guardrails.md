@@ -30,7 +30,7 @@ Guardrails are only available when using [AI Services](ai-services.md). They are
 The guardrails on this page check the user message and the LLM response. To check what goes into a [tool](tools.md) and what comes out of it (for instance to defend against indirect prompt injection in tool results), see [Tool Guardrails](tool-guardrails.md).
 :::
 
-![Guardrails in an AI Service: input guardrails check the user message before the LLM is called, output guardrails check the response and can retry or reprompt the LLM](https://raw.githubusercontent.com/langchain4j/langchain4j/68c40fcf15f731665588ce838c5dc97bb56c7583/docs/static/img/guardrails.svg)
+![Guardrails in an AI Service: input guardrails check the user message before the LLM is called, output guardrails check the response and can retry or reprompt the LLM](../../../../../_assets/709aaf22d13e9335b78eff28.svg)
 
 The implementation was originally done in the [Quarkus LangChain4j extension](https://docs.quarkiverse.io/quarkus-langchain4j/dev/) and was backported here. 
 

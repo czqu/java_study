@@ -19,19 +19,19 @@ Type the below query in the query bar and click execute.
 <code>go\_gc\_duration\_seconds\_count</code>
 
 
-[![Counter](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/counter_example.png)](/assets/docs/tutorial/counter_example.png)
+[![Counter](../../../../_assets/b070342a819cfdd70bd373ff.webp)](/assets/docs/tutorial/counter_example.png)
 
 The rate() function in PromQL takes the history of metrics over a time frame and calculates how fast the value is increasing per second. Rate is applicable on counter values only.
 
 <code> rate(go\_gc\_duration\_seconds\_count[5m])</code>
-[![Rate Counter](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/rate_example.png)](/assets/docs/tutorial/rate_example.png)
+[![Rate Counter](../../../../_assets/f3dabe1432a4810ca08735ee.webp)](/assets/docs/tutorial/rate_example.png)
 
 ## Gauge
 
 Gauge is a number which can either go up or down. It can be used for metrics like the number of pods in a cluster, the number of events in a queue, etc.
 
 <code> go\_memstats\_heap\_alloc\_bytes</code>
-[![Gauge](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/gauge_example.png)](/assets/docs/tutorial/gauge_example.png)
+[![Gauge](../../../../_assets/4e8eb4b14a0b86fbcef46970.webp)](/assets/docs/tutorial/gauge_example.png)
 
 PromQL functions like `max_over_time`, `min_over_time` and `avg_over_time` can be used on gauge metrics
 
@@ -77,19 +77,19 @@ Let's explore a histogram metric from the Prometheus UI and apply a few function
 
 <code>prometheus\_http\_request\_duration\_seconds\_bucket{handler="/graph"}</code>
 
-[![Histogram](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/histogram_example.png)](/assets/docs/tutorial/histogram_example.png)
+[![Histogram](../../../../_assets/26e99d61cc632b97ea3ca74d.webp)](/assets/docs/tutorial/histogram_example.png)
 
 `histogram_quantile()` function can be used to calculate quantiles from a histogram
 
 <code>histogram\_quantile(0.9,prometheus\_http\_request\_duration\_seconds\_bucket{handler="/graph"})</code>
 
-[![Histogram Quantile](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/histogram_quantile_example.png)](/assets/docs/tutorial/histogram_quantile_example.png)
+[![Histogram Quantile](../../../../_assets/092142c3c129d720ba41d6cb.webp)](/assets/docs/tutorial/histogram_quantile_example.png)
 
 The graph shows that the 90th percentile is 0.09, To find the histogram_quantile over the last 5m you can use the rate() and time frame
 
 <code>histogram_quantile(0.9, rate(prometheus\_http\_request\_duration\_seconds\_bucket{handler="/graph"}[5m]))</code>
 
-[![Histogram Quantile Rate](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/tutorial/histogram_rate_example.png)](/assets/docs/tutorial/histogram_rate_example.png)
+[![Histogram Quantile Rate](../../../../_assets/2873f735bcb3ef6712817f51.webp)](/assets/docs/tutorial/histogram_rate_example.png)
 
 
 ## Summary

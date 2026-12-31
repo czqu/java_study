@@ -7,7 +7,7 @@ following image shows the layered architecture that supports the extensibility a
 use for end-user developers.
 
 .Spring Batch Layered Architecture
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/spring-batch-layers.png[Figure 1.1: Spring Batch Layered Architecture, scaledwidth="60%"]
+image::../../../../../../_assets/7a9828f14f34034b71e3afa2.webp[Figure 1.1: Spring Batch Layered Architecture, scaledwidth="60%"]
 
 This layered architecture highlights three major high-level components: Application,
 Core, and Infrastructure. The application contains all batch jobs and custom code written
@@ -249,7 +249,7 @@ necessarily mean physical partitioning of the database (although, in most cases,
 advisable). The following image illustrates the partitioning approach:
 
 .Partitioned Process
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/partitioned.png[Figure 1.2: Partitioned Process, scaledwidth="60%"]
+image::../../../../../../_assets/29c7147db17d1771dd8caa30.png[Figure 1.2: Partitioned Process, scaledwidth="60%"]
 
 The architecture should be flexible enough to allow dynamic configuration of the number
 of partitions. You should consider both automatic and user controlled configuration.

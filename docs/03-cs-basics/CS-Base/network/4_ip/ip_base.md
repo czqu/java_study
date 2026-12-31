@@ -12,7 +12,7 @@
 - 其次是主菜「IP 地址的基础知识」
 - 最后是点心「IP 协议相关技术」
 
-![IP 基础知识全家桶](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/1.jpg)
+![IP 基础知识全家桶](../../../../_assets/a5df44613d8c5e51348f493d.webp)
 
 
 > 为啥要比喻成菜？因为小林是**菜狗**（押韵不？）
@@ -25,7 +25,7 @@ IP 在 TCP/IP 参考模型中处于第三层，也就是**网络层**。
 
 网络层的主要作用是：**实现主机与主机之间的通信，也叫点对点（end to end）通信。**
 
-![IP 的作用](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/2.jpg)
+![IP 的作用](../../../../_assets/1427445152a6132642ad9c16.webp)
 
 > 网络层与数据链路层有什么关系呢？
 
@@ -41,7 +41,7 @@ IP 在 TCP/IP 参考模型中处于第三层，也就是**网络层**。
 
 整个旅游行程表就相当于网络层，充当远程定位的功能，行程的开始好比源 IP，行程的终点好比目的 IP 地址。
 
-![IP 的作用与 MAC 的作用](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/3.jpg)
+![IP 的作用与 MAC 的作用](../../../../_assets/92b019e1e611e261d51713e5.webp)
 
 如果小林只有行程表而没有车票，就无法搭乘交通工具到达目的地。相反，如果除了车票而没有行程表，恐怕也很难到达目的地。因为小林不知道该坐什么车，也不知道该在哪里换乘。
 
@@ -60,17 +60,17 @@ IP 地址（IPv4 地址）由 `32` 位正整数来表示，IP 地址在计算机
 
 而人类为了方便记忆采用了**点分十进制**的标记方式，也就是将 32 位 IP 地址以每 8 位为组，共分为 `4` 组，每组以「`.`」隔开，再将每组转换成十进制。
 
-![点分十进制](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/4.jpg)
+![点分十进制](../../../../_assets/32c50a1ceb1bbff6e4ad570c.webp)
 
 那么，IP 地址最大值也就是
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/5.jpg)
+![](../../../../_assets/38101c366b1e631cda02853d.png)
 
 也就说，最大允许 43 亿台计算机连接到网络。
 
 实际上，IP 地址并不是根据主机台数来配置的，而是以网卡。像服务器、路由器等设备都是有 2 个以上的网卡，也就是它们会有 2 个以上的 IP 地址。
 
-![每块网卡可以分配一个以上的 IP 地址](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/6.jpg)
+![每块网卡可以分配一个以上的 IP 地址](../../../../_assets/888198425b11df53220dd1ef.webp)
 
 因此，让 43 亿台计算机全部连网其实是不可能的，更何况 IP 地址是由「网络标识」和「主机标识」这两个部分组成的，所以实际能够连接到网络的计算机个数更是少了很多。
 
@@ -84,7 +84,7 @@ IP 地址（IPv4 地址）由 `32` 位正整数来表示，IP 地址在计算机
 
 IP 地址分类成了 5 种类型，分别是 A 类、B 类、C 类、D 类、E 类。
 
-![IP 地址分类](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/7.jpg)
+![IP 地址分类](../../../../_assets/2fc7ce4c840f54a32ae2740b.webp)
 
 上图中黄色部分为分类号，用以区分 IP 地址类别。
 
@@ -94,19 +94,19 @@ IP 地址分类成了 5 种类型，分别是 A 类、B 类、C 类、D 类、E 
 
 我们可以用下面这个表格，就能很清楚的知道 A、B、C 分类对应的地址范围、最大主机个数。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/8.jpg)
+![](../../../../_assets/122665632dbf171be1fbf012.webp)
 
 > A、B、C 分类地址最大主机个数是如何计算的呢？
 
 最大主机个数，就是要看主机号的位数，如 C 类地址的主机号占 8 位，那么 C 类地址的最大主机个数：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/9.jpg)
+![](../../../../_assets/8f371c37f571244f8db8eca1.png)
 
 为什么要减 2 呢？
 
 因为在 IP 地址中，有两个 IP 是特殊的，分别是主机号全为 1 和 全为 0 地址。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/10.jpg)
+![](../../../../_assets/59547ec77127749bd6ab7b2d.webp)
 
 - 主机号全为 1 指定某个网络下的所有主机，用于广播
 - 主机号全为 0 指定某个网络
@@ -136,14 +136,14 @@ IP 地址分类成了 5 种类型，分别是 A 类、B 类、C 类、D 类、E 
 - **在不同网络之间的广播叫做直接广播**。例如网络地址为 192.168.0.0/24 的主机向 192.168.1.255/24 的目标地址发送 IP 包。收到这个包的路由器，将数据转发给 192.168.1.0/24，从而使得所有 192.168.1.1~192.168.1.254 的主机都能收到这个包（由于直接广播有一定的安全问题，多数情况下会在路由器上设置为不转发。） 。
 
 
-![本地广播与直接广播](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/11.jpg)
+![本地广播与直接广播](../../../../_assets/3555bd42b85a518768572377.webp)
 
 
 > 什么是 D、E 类地址？
 
 而 D 类和 E 类地址是没有主机号的，所以不可用于主机 IP，D 类常被用于**多播**，E 类是预留的分类，暂时未使用。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/12.jpg)
+![](../../../../_assets/6e4d97b32232988f855ffdfa.webp)
 
 > 多播地址用于什么？
 
@@ -153,7 +153,7 @@ IP 地址分类成了 5 种类型，分别是 A 类、B 类、C 类、D 类、E 
 
 由于广播无法穿透路由，若想给其他网段发送同样的包，就可以使用可以穿透路由的多播。
 
-![单播、广播、多播通信](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/13.jpg)
+![单播、广播、多播通信](../../../../_assets/621c8637e1f081550c90e2d9.webp)
 
 多播使用的 D 类地址，其前四位是 `1110` 就表示是多播地址，而剩下的 28 位是多播的组编号。
 
@@ -170,7 +170,7 @@ IP 地址分类成了 5 种类型，分别是 A 类、B 类、C 类、D 类、E 
 
 其余分类判断方式参考如下图：
 
-![IP 分类判断](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/14.jpg)
+![IP 分类判断](../../../../_assets/bbef90dd88c237d9d83de006.webp)
 
 所以，这种分类地址的优点就是**简单明了、选路（基于网络地址）简单**。
 
@@ -202,13 +202,13 @@ A、B、C 类有个尴尬处境，就是**不能很好的与现实网络匹配**
 
 比如 10.100.122.2/24，这种地址表示形式就是 CIDR，/24 表示前 24 位是网络号，剩余的 8 位是主机号。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/15.jpg)
+![](../../../../_assets/c67fe7ae6ceb8680128f1cf5.webp)
 
 还有另一种划分网络号与主机号形式，那就是**子网掩码**，掩码的意思就是掩盖掉主机号，剩余的就是网络号。
 
 **将子网掩码和 IP 地址按位计算 AND，就可得到网络号。**
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/16.jpg)
+![](../../../../_assets/fe43c69dbbe290069cad2d28.webp)
 
 > 为什么要分离网络号和主机号？
 
@@ -216,7 +216,7 @@ A、B、C 类有个尴尬处境，就是**不能很好的与现实网络匹配**
 
 路由器寻址工作中，也就是通过这样的方式来找到对应的网络号的，进而把数据包转发给对应的网络内。
 
-![IP 地址的网络号](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/17.jpg)
+![IP 地址的网络号](../../../../_assets/210d46b8aa322d655106b4a5.webp)
 
 > 怎么进行子网划分？
 
@@ -224,7 +224,7 @@ A、B、C 类有个尴尬处境，就是**不能很好的与现实网络匹配**
 
 **子网划分实际上是将主机地址分为两个部分：子网网络地址和子网主机地址**。形式如下：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/18.jpg)
+![](../../../../_assets/45b89f11988fb0c3e71f24f3.webp)
 
 - 未做子网划分的 ip 地址：网络地址＋主机地址
 - 做子网划分后的 ip 地址：网络地址＋（子网网络地址＋子网主机地址）
@@ -235,21 +235,21 @@ A、B、C 类有个尴尬处境，就是**不能很好的与现实网络匹配**
 C 类地址中前 24 位是网络号，最后 8 位是主机号，根据子网掩码可知**从 8 位主机号中借用 2 位作为子网号**。
     
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/19.jpg)
+![](../../../../_assets/428288b2dd8862806188cdf4.webp)
 
 由于子网网络地址被划分成 2 位，那么子网地址就有 4 个，分别是 00、01、10、11，具体划分如下图：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/20.jpg)
+![](../../../../_assets/598fa2975de6376e7faedfe5.webp)
 
 划分后的 4 个子网如下表格：
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/21.jpg)
+![](../../../../_assets/3df603cbb2828690497c4b84.webp)
 
 ### 公有 IP 地址与私有 IP 地址
 
 在 A、B、C 分类地址，实际上有分公有 IP 地址和私有 IP 地址。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/22.jpg)
+![](../../../../_assets/df47911c06eaa4fb385bfce8.webp)
 
 平时我们办公室、家里、学校用的 IP 地址，一般都是私有 IP 地址。因为这些地址允许组织内部的 IT 人员自己管理、自己分配，而且可以重复。因此，你学校的某个私有 IP 地址和我学校的可以是一样的。
 
@@ -258,7 +258,7 @@ C 类地址中前 24 位是网络号，最后 8 位是主机号，根据子网�
 所以，公有 IP 地址是有个组织统一分配的，假设你要开一个博客网站，那么你就需要去申请购买一个公有 IP，这样全世界的人才能访问。并且公有 IP 地址基本上要在整个互联网范围内保持唯一。
 
 
-![公有 IP 地址与私有 IP 地址](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/23.jpg)
+![公有 IP 地址与私有 IP 地址](../../../../_assets/d3a77f10b83b7086bc4ab802.webp)
 
 > 公有 IP 地址由谁管理呢？
 
@@ -266,7 +266,7 @@ C 类地址中前 24 位是网络号，最后 8 位是主机号，根据子网�
 
 IANA 是 ICANN 的其中一个机构，它负责分配互联网 IP 地址，是按洲的方式层层分配。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/24.jpg)
+![](../../../../_assets/d9139b5ab158797708cca553.webp)
 
 - ARIN 北美地区
 - LACNIC 拉丁美洲和一些加勒比群岛
@@ -287,7 +287,7 @@ IP 地址的**网络地址**这一部分是用于进行路由控制。
 
 下面以下图的网络链路作为例子说明：
 
-![IP 地址与路由控制](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/25.jpg)
+![IP 地址与路由控制](../../../../_assets/43584311ed5fe7133c969e78.webp)
 
 
 1. 主机 A 要发送一个 IP 包，其源地址是 `10.1.1.30` 和目标地址是 `10.1.2.10`，由于没有在主机 A 的路由表找到与目标地址 `10.1.2.10` 的网络地址，于是包被转发到默认路由（路由器 `1` ）
@@ -315,7 +315,7 @@ IP 地址的**网络地址**这一部分是用于进行路由控制。
 
 假设发送方发送一个 4000 字节的大数据报，若要传输在以太网链路，则需要把数据报分片成 3 个小数据报进行传输，再交由接收方重组成大数据报。
 
-![分片与重组](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/26.jpg)
+![分片与重组](../../../../_assets/4be51300bbb4fabd1f44eeb0.webp)
 
 
 在分片传输中，一旦某个分片丢失，则会造成整个 IP 数据报作废，所以 TCP 引入了 `MSS` 也就是在 TCP 层进行分片不由 IP 层分片，那么对于 UDP 我们尽量不要发送一个大于 `MTU` 的数据报文。
@@ -347,12 +347,12 @@ IPv4 地址长度共 32 位，是以每 8 位作为一组，并用点分十进�
 
 IPv6 地址长度是 128 位，是以每 16 位作为一组，每组用冒号「:」隔开。
 
-![IPv6 地址表示方法](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/27.jpg)
+![IPv6 地址表示方法](../../../../_assets/bb115019646fbde6a792ef3d.webp)
 
 
 如果出现连续的 0 时还可以将这些 0 省略，并用两个冒号「::」隔开。但是，一个 IP 地址中只允许出现一次两个连续的冒号。
 
-![Pv6 地址缺省表示方](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/28.jpg)
+![Pv6 地址缺省表示方](../../../../_assets/752da1660ac5063602c6f9d2.webp)
 
 > IPv6 地址的结构
 
@@ -365,7 +365,7 @@ IPv6 的地址主要有以下类型地址：
 - 任播地址，用于通信最近的节点，最近的节点是由路由协议决定
 - 没有广播地址
 
-![IPv6 地址结构](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/29.jpg)
+![IPv6 地址结构](../../../../_assets/3f45339387d2e1693e1f1ed5.webp)
 
 > IPv6 单播地址类型
 
@@ -375,14 +375,14 @@ IPv6 的地址主要有以下类型地址：
 - 在内网里单播通信，可以使用**唯一本地地址**，相当于 IPv4 的私有 IP
 - 在互联网通信，可以使用**全局单播地址**，相当于 IPv4 的公有 IP
 
-![ IPv6 中的单播通信](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/30.jpg)
+![ IPv6 中的单播通信](../../../../_assets/6c495d09cd1da969bb1d497f.webp)
 
 
 ### IPv4 首部与 IPv6 首部
 
 IPv4 首部与 IPv6 首部的差异如下图：
 
-![IPv4 首部与 IPv6 首部的差异](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/31.jpg)
+![IPv4 首部与 IPv6 首部的差异](../../../../_assets/3a5b1d01ceaf7ce56560b3c3.webp)
 
 IPv6 相比 IPv4 的首部改进：
 
@@ -426,7 +426,7 @@ DNS 中的域名都是用**句点**来分隔的，比如 `www.server.com`，这�
 - 顶级域 DNS 服务器（com）
 - 权威 DNS 服务器（server.com）
 
-![DNS 树状结构](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/32.jpg)
+![DNS 树状结构](../../../../_assets/b72aaa2d8d66fb635fa76ddd.webp)
 
 
 根域的 DNS 服务器信息保存在互联网中所有的 DNS 服务器中。这样一来，任何 DNS 服务器就都可以找到并访问根域 DNS 服务器了。
@@ -449,7 +449,7 @@ DNS 中的域名都是用**句点**来分隔的，比如 `www.server.com`，这�
 
 至此，我们完成了 DNS 的解析过程。现在总结一下，整个过程我画成了一个图。
 
-![域名解析的工作流程](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/33.jpg)
+![域名解析的工作流程](../../../../_assets/ed9e4958190a7f17acae8a87.webp)
 
 DNS 域名解析的过程蛮有意思的，整个过程就和我们日常生活中找人问路的过程类似，**只指路不带路**。
 
@@ -464,7 +464,7 @@ DNS 域名解析的过程蛮有意思的，整个过程就和我们日常生活�
 
 简单地说，ARP 是借助 **ARP 请求与 ARP 响应**两种类型的包确定 MAC 地址的。
 
-![ARP 广播](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/34.jpg)
+![ARP 广播](../../../../_assets/76682106819a053683f5ffb9.webp)
 
 - 主机会通过**广播发送 ARP 请求**，这个包中包含了想要知道的 MAC 地址的主机 IP 地址。
 - 当同个链路中的所有设备收到 ARP 请求时，会去拆开 ARP 请求包里的内容，如果 ARP 请求包中的目标 IP 地址与自己的 IP 地址一致，那么这个设备就将自己的 MAC 地址塞入 **ARP 响应包**返回给主机。
@@ -484,7 +484,7 @@ ARP 协议是已知 IP 地址求 MAC 地址，那 RARP 协议正好相反，它�
 
 最后，设备就根据从 RARP 服务器所收到的应答信息设置自己的 IP 地址。
 
-![RARP](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/35.jpg)
+![RARP](../../../../_assets/61557906037c9d86442959dd.webp)
 
 
 ### DHCP
@@ -493,7 +493,7 @@ DHCP 在生活中我们是很常见的了，我们的电脑通常都是通过 DH
 
 接下来，我们来看看我们的电脑是如何通过 4 个步骤的过程，获取到 IP 的。
 
-![DHCP 工作流程](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/36.jpg)
+![DHCP 工作流程](../../../../_assets/d3c7ed3324984b20fe2c4e4f.webp)
 
 先说明一点，DHCP 客户端进程监听的是 68 端口号，DHCP 服务端进程监听的是 67 端口号。
 
@@ -518,7 +518,7 @@ DHCP 在生活中我们是很常见的了，我们的电脑通常都是通过 DH
 
 所以，为了解决这一问题，就出现了 **DHCP 中继代理**。有了 DHCP 中继代理以后，**对不同网段的 IP 地址分配也可以由一个 DHCP 服务器统一进行管理。**
 
-![ DHCP 中继代理](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/37.jpg)
+![ DHCP 中继代理](../../../../_assets/b4de6a7f097cce8bb96ed98f.webp)
 
 - DHCP 客户端会向 DHCP 中继代理发送 DHCP 请求包，而 DHCP 中继代理在收到这个广播包以后，再以**单播**的形式发给 DHCP 服务器。
 
@@ -535,7 +535,7 @@ IPv4 的地址是非常紧缺的，在前面我们也提到可以通过无分类
 
 简单的来说 NAT 就是同个公司、家庭、教室内的主机对外部通信时，把私有 IP 地址转换成公有 IP 地址。
 
-![NAT](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/38.jpg)
+![NAT](../../../../_assets/34a46880d3cd7abd51bb5e75.webp)
 
 
 > 那不是 N 个私有 IP 地址，你就要 N 个公有 IP 地址？这怎么就缓解了 IPv4 地址耗尽的问题？这不瞎扯吗？
@@ -550,7 +550,7 @@ IPv4 的地址是非常紧缺的，在前面我们也提到可以通过无分类
 
 很抽象？来，看下面的图解就能瞬间明白了。
 
-![NAPT](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/39.jpg)
+![NAPT](../../../../_assets/bbbcb006cf57179cbd5af144.webp)
 
 
 图中有两个客户端 192.168.1.10 和 192.168.1.11 同时与服务器 183.232.231.172 进行通信，并且这两个客户端的本地端口都是 1025。
@@ -604,7 +604,7 @@ ICMP 全称是 **Internet Control Message Protocol**，也就是**互联网控�
 
 在 `IP` 通信中如果某个 `IP` 包因为某种原因未能达到目标地址，那么这个具体的原因将**由 ICMP 负责通知**。
 
-![ICMP 目标不可达消息](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/40.jpg)
+![ICMP 目标不可达消息](../../../../_assets/6ae47da9eb4a6115f45b7a43.webp)
 
 如上图例子，主机 `A` 向主机 `B` 发送了数据包，由于某种原因，途中的路由器 `2` 未能发现主机 `B` 的存在，这时，路由器 `2` 就会向主机 `A` 发送一个 `ICMP` 目标不可达数据包，说明发往主机 `B` 的包未能成功。
 
@@ -619,7 +619,7 @@ ICMP 大致可以分为两大类：
 - 一类是用于诊断的查询消息，也就是「**查询报文类型**」
 - 另一类是通知出错原因的错误消息，也就是「**差错报文类型**」
 
-![常见的 ICMP 类型](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/41.jpg)
+![常见的 ICMP 类型](../../../../_assets/c02a6c6f06434ee38806a435.webp)
 
 ### IGMP
 
@@ -627,7 +627,7 @@ ICMP 跟 IGMP 是一点关系都没有的，就好像周杰与周杰伦的区别
 
 在前面我们知道了组播地址，也就是 D 类地址，既然是组播，那就说明是只有一组的主机能收到数据包，不在一组的主机不能收到数组包，怎么管理是否是在一组呢？那么，就需要 `IGMP` 协议了。
 
-![组播模型](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/42.jpg)
+![组播模型](../../../../_assets/107ef864d7a8043f3ca768ea.webp)
 
 **IGMP 是因特网组管理协议，工作在主机（组播成员）和最后一跳路由之间**，如上图中的蓝色部分。
 
@@ -642,7 +642,7 @@ IGMP 分为了三个版本分别是，IGMPv1、IGMPv2、IGMPv3。
 
 *常规查询与响应工作机制*
 
-![ IGMP 常规查询与响应工作机制](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/43.jpg)
+![ IGMP 常规查询与响应工作机制](../../../../_assets/9b63f8649ff8bc0e654e823b.webp)
 
 
 1. 路由器会周期性发送目的地址为 `224.0.0.1`（表示同一网段内所有主机和路由器） **IGMP 常规查询报文**。
@@ -653,7 +653,7 @@ IGMP 分为了三个版本分别是，IGMPv1、IGMPv2、IGMPv3。
 
 离开组播组的情况一，网段中仍有该组播组：
 
-![ IGMPv2 离开组播组工作机制 情况 1](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/44.jpg)
+![ IGMPv2 离开组播组工作机制 情况 1](../../../../_assets/36b15c08b572025fcfa3283e.webp)
 
 
 1. 主机 1 要离开组 224.1.1.1，发送 IGMPv2 离组报文，报文的目的地址是 224.0.0.2（表示发向网段内的所有路由器）
@@ -662,7 +662,7 @@ IGMP 分为了三个版本分别是，IGMPv1、IGMPv2、IGMPv3。
 
 离开组播组的情况二，网段中没有该组播组：
 
-![ IGMPv2 离开组播组工作机制 情况 2](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/IP/45.jpg)
+![ IGMPv2 离开组播组工作机制 情况 2](../../../../_assets/6f5e0c371d49d73419a707e5.webp)
 
 1. 主机 1 要离开组播组 224.1.1.1，发送 IGMP 离组报文。
 2. 路由器收到该报文后，以 1 秒为间隔连续发送 IGMP 特定组查询报文（共计发送 2 个）。此时在该网段内，组 224.1.1.1 已经没有其他成员了，因此没有主机响应这个查询。
@@ -693,5 +693,5 @@ IGMP 分为了三个版本分别是，IGMPv1、IGMPv2、IGMPv3。
 
 哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，别忘记关注我哦！
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/12a17f0abca96a42ca0ea4d8.webp)
 

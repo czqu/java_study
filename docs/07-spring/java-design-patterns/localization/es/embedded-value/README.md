@@ -102,7 +102,7 @@ public boolean insertOrder(Order order) throws Exception {
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/embedded-value/etc/embedded-value.urm.png "Embedded value class diagram")
+![alt text](../../../../../_assets/fea7cc6a61854b08533eaa54.webp "Embedded value class diagram")
 
 ## Aplicabilidad
 

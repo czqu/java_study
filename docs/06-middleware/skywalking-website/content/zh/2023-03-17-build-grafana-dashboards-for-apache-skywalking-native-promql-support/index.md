@@ -17,7 +17,7 @@ Apache SkyWalking 作为分布式系统的应用性能监控工具，提供了�
 
 PromQL 服务是 SkyWalking 原生 GraphQL 查询之上的查询引擎，具有由 Prometheus 表达式提供支持的附加查询阶段计算能力。它可以接受 PromQL HTTP API 请求，解析 Prometheus 表达式，并在 Prometheus 指标和 SkyWalking 指标之间进行转换。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/img_1.png#pic_left)
+![](../../../../../_assets/43adc7ff630a5aa29e1618d0.webp)
 
 PromQL 服务遵循 PromQL 的所有协议和语法，用户可以像使用 PromQL 一样使用它。由于 SkyWalking 在度量分类、格式、存储等方面与 Prometheus 有根本不同，因此 PromQL 服务不必实现完整的 PromQL 功能。[有关详细信息](https://skywalking.apache.org/docs/main/next/en/api/promql-service/#promql-service)，请参阅文档。
 
@@ -38,7 +38,7 @@ Metric 名称和属性（标签）由 SkyWalking OAP 服务器根据数据源以
 
 SkyWalking 指标流如下：
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/img_3.png#pic_left)
+![](../../../../../_assets/146b9613f88725b3efe2976a.webp)
 
 ### 流量
 
@@ -83,11 +83,11 @@ restAcceptQueueSize: ${SW_PROMQL_REST_QUEUE_SIZE:0}
 
 PromQL 通过 Prometheus 表达式匹配指标。这是一个典型的 Prometheus 指标。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/img_2.png#pic_left)
+![](../../../../../_assets/3ee6187762b21972ba2b3ba7.webp)
 
 为了匹配指标，Prometheus 表达式如下：
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/img_4.png#pic_left)
+![](../../../../../_assets/9d596d94a75361c29625a7c7.png)
 
 在 PromQL 服务中，这些保留的标签将被解析为度量名称和实体信息字段以及用于查询的其他标签。映射如下。
 
@@ -112,7 +112,7 @@ endpoint_cpm {service='agent::songs', endpoint='GET:/songs', layer='GENERAL'}
 
 在这里，我们将 [SkyWalking Showcase](https://skywalking.apache.org/docs/skywalking-showcase/next/readme/) 部署作为 Playground 来演示如何使用 PromQL 获取 SkyWalking 指标。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/img_5.png)
+![](../../../../../_assets/45cd53db73edd1ccd3efc6fc.webp)
 
 以下示例可用于通过 PromQL 服务查询服务的元数据和指标。
 
@@ -253,23 +253,23 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
 
 首先，我们需要创建一个数据源： 在数据源配置面板中，选择 `Prometheus` 并设置 URL 为 OAP 服务器地址，默认端口为 `9090`。 `SkyWalking` 如果有多个 Prometheus 数据源，请在此处设置数据源名称。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/datasource.jpg)
+![](../../../../../_assets/c98759d0f19caa8370ea3151.webp)
 
 ### 导入 Dashboard 文件 
 
 1. 创建一个名为 `SkyWalking` 的 Dashboard 文件夹。
    
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/dashboard-folder.jpg)
+    ![](../../../../../_assets/ab18ddb66abad579f75bdc70.jpg)
     
 2. 将 Dashboard 文件导入到 Grafana 中，有两种获取文件的方式：
     1. 来自 [SkyWalking Showcase](https://github.com/apache/skywalking-showcase/tree/main/deploy/platform/config/promql/dashboards)
     2. 转到 SkyWaking Demo：[在 Grafana 上预览指标](https://skywalking.apache.org/#demo)，并将其从 `General Service` Dashboard 导出。
     
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/dashboard-import.jpg)
+    ![](../../../../../_assets/847fdf24275bf49899ca2006.webp)
     
 3. 完毕！现在我们可以看到 Dashboard 正在运行，服务位于下拉列表中，指标显示在面板上。
    
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/dashboard.jpg)
+    ![](../../../../../_assets/85839bdd56f632311ec7ced4.webp)
     
 
 这是一种简单的构建方式，但是如果我们想要自定义它，我们需要知道它是如何工作的。
@@ -280,7 +280,7 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
 
 打开 `Settings-Variables` 我们可以看到如下变量：
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/dashboard-variables.jpg)
+![](../../../../../_assets/222c637b7f0a393a59533a9b.jpg)
 
 让我们看看每个变量的作用：
 
@@ -288,13 +288,13 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
    
     这是一个数据源 ty 变量，它指定了之前定义为 `SkyWalking` 的 Prometheus 数据源。
     
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/v-DS_SkyWalking.jpg)
+    ![](../../../../../_assets/847ecc9a7084238f0e2157ea.webp)
     
 2. **$layer**
    
     这是一个常量类型，因为在 'General Service' Dashboard 中，所有服务都属于 'GENERAL' 层，因此可以在每个查询中直接使用它们。注意，当您自定义其他层时，必须在 `Layer` 上面定义该值。
     
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/v-layer.jpg)
+    ![](../../../../../_assets/41e923999fc98098b503a18b.webp)
     
 3. **$service**
    
@@ -308,7 +308,7 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
     
     查询表达式将查询 HTTP API `/api/v1/series`，以获取 `$layer` 中服务元数据，并根据标签（服务）提取服务名称。
     
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/v-service.jpg)
+    ![](../../../../../_assets/421822d48d15cd354ba40712.webp)
     
 4. **$service_instance**
    
@@ -338,13 +338,13 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
    
     一个文本类型的变量，用户可以输入它来过滤 `$endpoint` 的返回值。
     
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/v-endpoint_keyword.jpg)
+    ![](../../../../../_assets/e9881d9e8c26bae28acfc3ad.webp)
     
 7.  **$endpoint_limit**
     
     自定义类型，用户可以选择它以限制返回端点的最大数量。
     
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/v-endpoint_limit.jpg)
+    ![](../../../../../_assets/956cc8b745b1782595a7ddaa.webp)
     
 
 ### Dashboard 配置 
@@ -355,7 +355,7 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
 
 选择 `Time series chart` 面板 `Service Apdex` 并单击 `edit。`
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/panel-common-value.jpg)
+![](../../../../../_assets/ac40ff4bf3539777ac1fc7ea.webp)
 
 1. 查询表达式
    
@@ -372,7 +372,7 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
 
 选择 `Time series chart` 面板 `Service Response Time Percentile` 并单击 `edit`。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/panel-labeled-value.jpg)
+![](../../../../../_assets/7f0e41a08652f3e2fc9c76c3.webp)
 
 1. 查询表达式
    
@@ -390,7 +390,7 @@ SkyWalking Showcase 提供了 `General Service` 和 `Service Mesh` 层等 Dashbo
 
 选择 `Time series chart` 面板 `Service Response Time Percentile` 并单击 `edit`。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-03-17-build-grafana-dashboards-for-apache-skywalking-native-promql-support/panel-sort-metric.jpg)
+![](../../../../../_assets/0d17c9e6c6cd7c92a212efd4.webp)
 
 1. 查询表达式
    

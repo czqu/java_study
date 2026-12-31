@@ -26,7 +26,7 @@ A Service is a logic group of instances which have the same functions or codes.
 A Service Instance is usually an OS level process, such as a JVM process. The relationships between services and instances are mutable, depending on the configuration, codes and network status. The dependency could change over time.
 
 <p align="center">
-<img src="https://skywalking.apache.org/papers/STAM/dapper-span.png"/>
+<img src="../../../../../_assets/47f695b34fea8f354b626ef2.webp"/>
 <br/>
 Figure 1, Generated spans in traditional Dapper based tracing system.
 </p>
@@ -73,7 +73,7 @@ For analysis of the client-side span (exit span), there could three possibilitie
 3.	If multiple alias names of `peer network address <-> Service Instance Name` could be found, then keep generating traffic for `current service name -> peer network address` and `current service instance name -> peer network address`.
 
 <p align="center">
-<img src="https://skywalking.apache.org/papers/STAM/STAM-topo-in-apache-skywalking.png"/>
+<img src="../../../../../_assets/0afbda40e459c70a2335c93c.webp"/>
 <br/>
 Figure 2, Apache SkyWalking uses STAM to detect and visualize the topology of distributed systems.
 </p>
@@ -87,7 +87,7 @@ New services could be added into the whole topology by the developer team random
 In this case, a new service and network address (could be IP, port or both) are used. The peer network address <-> service mapping does not exist, the traffic of client service -> peer network address will be generated and persistent in the storage first. After mapping is generated, further traffic of client-service to server-service could be identified, generated and aggregated in the analysis platform. For filling the gap of a few traffic before the mapping generated, we require doing peer network address <-> service mapping translation again in query stage, to merge client service->peer network address and client-service to server-service. In production, the amount of VM for the whole SkyWalking analysis platform deployment is less than 100, syncing among them will finish less than 10 seconds, in most cases it only takes 3-5 seconds. And in the query stage, the data has been aggregated in minutes or seconds at least. The query merge performance is not related to how much traffic happens before the mapping generated, only affected by sync duration, in here, only 3 seconds. Due to that, in minute level aggregation topology, it only adds 1 or 2 relationship records in the whole topology relationship dataset. Considering an over 100 services topology having over 500 relationship records per minute, the payload increase for this query merge is very limited and affordable. This feature is significant in a large and high load distributed system, as we don’t need to concern its scaling capability. And in some fork versions, they choose to update the existing client service->peer network address to client-service to server-service after detecting the new mapping for peer generated, in order to remove the extra load at query stage permanently.
 
 <p align="center">
-<img src="https://skywalking.apache.org/papers/STAM/STAM-span-analysis.png"/>
+<img src="../../../../../_assets/c7af10ab7ef111e1278e1e20.webp"/>
 <br/>
 Figure 3, Span analysis by using the new topology analysis method
 </p>
@@ -101,7 +101,7 @@ The STAM works well even if the client or server side has no instrumentation. It
 If the client side hasn’t instrumented, the server-side span wouldn’t get any reference through RPC context, so, it would simply use peer to generate traffic, as shown in Figure 4.
 
 <p align="center">
-<img src="https://skywalking.apache.org/papers/STAM/STAM-no-client-instrumentation.png"/>
+<img src="../../../../../_assets/e0cf1c979511012c3fadcf63.webp"/>
 <br/>
 Figure 4, STAM traffic generation when no client-side instrumentation
 </p>
@@ -109,7 +109,7 @@ Figure 4, STAM traffic generation when no client-side instrumentation
 As shown in Figure 5, in the other case, with no server-side instrumentation, the client span analysis doesn’t need to process this case. The STAM analysis core just simply keeps generating client service->peer network address traffic. As there is no mapping for peer network address generated, there is no merging.
 
 <p align="center">
-<img src="https://skywalking.apache.org/papers/STAM/STAM-no-server-instrumentation.png"/>
+<img src="../../../../../_assets/dcfc6a2987e643eee8403427.webp"/>
 <br/>
 Figure 5, STAM traffic generation when no server-side instrumentation
 </p>
@@ -121,7 +121,7 @@ Besides the cases we evaluated in (2) Uninstrumented Nodes, there is one complex
 In this case, the proxy address would be used at the client side and propagate through RPC context as peer network address, and the proxy forwards this to different upstream services. Then STAM could detect this case and generate the proxy as a conjectural node. In the STAM, more than one alias names for this network address should be generated. After those two are detected and synchronized to the analysis node, the analysis core knows there is at least one uninstrumented service standing between client and servers. So, it will generate the relationships of `client service->peer network address`, `peer->server service B` and `peer network address ->server service C`, as shown in Figure 6.
 
 <p align="center">
-<img src="https://skywalking.apache.org/papers/STAM/STAM-uninstrumentation-proxy.png"/>
+<img src="../../../../../_assets/d4376865a6c476e2e98f09d8.webp"/>
 <br/>
 Figure 6, STAM traffic generation when the proxy uninstrumentation
 </p>

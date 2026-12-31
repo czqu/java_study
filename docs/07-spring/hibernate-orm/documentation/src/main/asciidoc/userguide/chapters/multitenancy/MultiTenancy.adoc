@@ -13,7 +13,7 @@ See <<bootstrap>> for factory creation and <<database>> for general connection a
 [[multitenacy-separate-database]]
 ==== Separate databases
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/userguide/images/multitenancy/multitenacy_database.png[align="center"]
+image::../../../../../../../../../_assets/ce9dd8e558f8eaacf0bd21e3.webp[align="center"]
 
 Each tenant has a separate database.
 A common arrangement uses a datasource or pool per tenant and a <<multitenacy-hibernate-MultiTenantConnectionProvider,tenant-aware provider>> to select the appropriate source.
@@ -22,7 +22,7 @@ The application controls provisioning and the lifecycle of those sources.
 [[multitenacy-separate-schema]]
 ==== Separate schemas
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/userguide/images/multitenancy/multitenacy_schema.png[align="center"]
+image::../../../../../../../../../_assets/a66b45e3fd80f3cd6e9e24bb.webp[align="center"]
 
 Each tenant has a separate schema in a shared database.
 Use separate connection sources or a shared source with <<multitenancy-schema-mapper,schema selection>>.
@@ -32,7 +32,7 @@ Driver support for schema operations matters.
 [[multitenacy-discriminator]]
 ==== Shared tables
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/userguide/images/multitenancy/multitenacy_discriminator.png[align="center"]
+image::../../../../../../../../../_assets/8e2fac8a5d00a85e85b51977.webp[align="center"]
 
 Tenants share tables, with a discriminator identifying the tenant that owns each partitioned row.
 Hibernate handles tenant discrimination for supported mapped operations using <<multitenacy-hibernate-TenantId,`@TenantId`>>.

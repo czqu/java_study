@@ -31,7 +31,7 @@ In plain words
 
 Architecture diagram
 
-![Presentation Model Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/presentation-model/etc/presentation-model-architecture-diagram.png)
+![Presentation Model Architecture Diagram](../../../_assets/6f570e856c4f198bfca7fed3.webp)
 
 ## Programmatic Example of Presentation Model Pattern in Java
 

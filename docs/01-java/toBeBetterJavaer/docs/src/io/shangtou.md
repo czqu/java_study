@@ -14,7 +14,7 @@ head:
 
 “老王，Java IO 也太上头了吧？”新兵蛋子小二向头顶很凉快的老王抱怨道，“你瞧，我就按照传输方式对 IO 进行了一个简单的分类，就能搞出来这么多的玩意！”
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/shangtou-01.png)
+![](../../../../../_assets/83d7f8177259274c6baf4985.webp)
 
 好久没搞过 IO 了，老王看到这幅思维导图也是吃了一惊。想想也是，他当初学习 Java IO 的时候头也大，乌央乌央的一片，全是类，估计是所有 Java 包里面类最多的，一会是 Input 一会是 Output，一会是 Reader 一会是 Writer，真不知道 Java 的设计者是怎么想的。
 
@@ -48,7 +48,7 @@ Java 中是通过流处理IO 的，那么什么是流？
 
 通常来说，一个字母或者一个字符占用一个字节，一个汉字占用两个字节。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/shangtou-02.png)
+![](../../../../../_assets/85760e59175433859eabf175.webp)
 
 具体还要看字符编码，比如说在 UTF-8 编码下，一个英文字母（不分大小写）为一个字节，一个中文汉字为三个字节；在 Unicode 编码中，一个英文字母为一个字节，一个中文汉字为两个字节。
 
@@ -179,7 +179,7 @@ try (FileReader fr = new FileReader("input.txt");
 
 文件操作算是 IO 中最典型的操作了，也是最频繁的操作。那其实你可以换个角度来思考，比如说按照 IO 的操作对象来思考，IO 就可以分类为：文件、数组、管道、基本数据类型、缓冲、打印、对象序列化/反序列化，以及转换等。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/shangtou-03.png)
+![](../../../../../_assets/0b7c99d551b8a9f710b7fa2b.webp)
 
 
 #### **1）文件**
@@ -490,7 +490,7 @@ CPU 很快，它比内存快 100 倍，比磁盘快百万倍。那也就意味�
 
 为了减少程序和硬盘的交互，提升程序的效率，就引入了缓冲流，也就是类名前缀带有 Buffer 的那些，比如说 BufferedInputStream、BufferedOutputStream、BufferedReader、BufferedWriter。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/io/shangtou-04.png)
+![](../../../../../_assets/74471346a684a967a94f89f1.webp)
 
 
 缓冲流在内存中设置了一个缓冲区，只有缓冲区存储了足够多的带操作的数据后，才会和内存或者硬盘进行交互。简单来说，就是一次多读/写点，少读/写几次，这样程序的性能就会提高。
@@ -699,7 +699,7 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)
 
 
 

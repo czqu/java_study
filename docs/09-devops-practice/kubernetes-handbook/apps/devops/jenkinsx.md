@@ -83,7 +83,7 @@ jx import --url https://github.com/jenkins-x/spring-boot-web-example.git
 jx promote myapp --version 1.2.3 --env production
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/jenkinsx%20%281%29.png)
+![](../../../../_assets/c2c3a51ce655261e3404a2da.webp)
 
 ## 常用命令
 

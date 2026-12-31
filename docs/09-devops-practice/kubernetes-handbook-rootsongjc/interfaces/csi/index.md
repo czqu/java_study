@@ -55,7 +55,7 @@ CSI 驱动程序通常包含以下组件：
 
 下图展示了 CSI 架构的核心组件及其交互关系：
 
-![Kubernetes CSI 架构组件关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/csi/csi-architecture.svg)
+![Kubernetes CSI 架构组件关系](../../../../_assets/2b25da0724f5c71198645727.svg)
 
 ## CSI 持久化卷字段
 

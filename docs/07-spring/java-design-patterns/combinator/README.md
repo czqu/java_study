@@ -37,7 +37,7 @@ Wikipedia says
 
 Flowchart
 
-![Combinator flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/combinator/etc/combinator-flowchart.png)
+![Combinator flowchart](../../../_assets/d68506831a0129e0c9fbe715.webp)
 
 ## Programmatic Example of Combinator Pattern in Java
 

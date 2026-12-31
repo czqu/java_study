@@ -5,7 +5,7 @@ author: 杨过
 description: CSDN云原生系列在线峰会第4期，特邀SkyWalking创始人、Apache基金会首位中国董事、Tetrate创始工程师吴晟担任出品人，推出SkyWalking峰会。
 ---
 
-![](https://img-blog.csdnimg.cn/9dfd03251da64946becdf67f6a10ead7.png)
+![](../../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 Apache SkyWalking 是中国首个，也是目前唯一的个人开源的 Apache 顶级项目。
 
@@ -27,7 +27,7 @@ SkyWalking峰会在解读SkyWalking v9新特性的同时，还将首发解密APM
 
 16:00-16:30 SkyWalking助力云原生函数计算可观测<br>霍秉杰 青云科技 资深架构师
 
-![](https://img-blog.csdnimg.cn/f98f2935c5404d5cb718123e73908fa5.png)
+![](../../../../../_assets/57621bcfa96492803767b429.webp)
 
 
 ## 峰会视频

@@ -117,4 +117,4 @@ Totally, adjustment on vagueness in actions can be divided into two classes: Com
 
 See example when Leader processes message *CEPOCH* from one follower:
 
-![case_leader_process_cepoch](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-specifications/protocol-spec/pic/case_leader_process_cepoch.png)
+![case_leader_process_cepoch](../../../../_assets/1e462bb81b7adcc8e863d678.webp)

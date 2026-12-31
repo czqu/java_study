@@ -17,7 +17,7 @@
 
 The settings file (`settings.gradle(.kts)`) is the *entry point* of every Gradle project.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-3.png[]
+image::../../../../../_assets/20da647011dd31a2a78591fb.webp[]
 
 The primary purpose of the _settings file_ is to define the project structure, usually adding subprojects to your build.
 Therefore in:

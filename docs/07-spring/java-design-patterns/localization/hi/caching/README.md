@@ -318,7 +318,7 @@ public class App {
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/caching/etc/caching.png "Caching")
+![alt text](../../../../../_assets/0e78e02aae6b9c99c9bf18e1.webp "Caching")
 
 ## प्रयोज्यता
 

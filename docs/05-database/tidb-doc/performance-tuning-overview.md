@@ -18,7 +18,7 @@ aliases: ['/zh/tidb/v6.0/performance-tuning-overview']
 
 `ΔT` 时间内总的用户响应时间 = 平均 TPS (Transactions Per Second) x 用户平均响应时间 x `ΔT`。
 
-![用户响应时间](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/user_response_time_cn.png)
+![用户响应时间](../../_assets/19015355568b46b16b7ee319.webp)
 
 ### 数据库时间
 

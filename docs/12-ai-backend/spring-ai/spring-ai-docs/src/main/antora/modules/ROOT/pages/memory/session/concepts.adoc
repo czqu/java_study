@@ -4,7 +4,7 @@
 
 Four concepts describe how a conversation is stored and read: the session, its events, the turns they form, and the view of the log the model sees.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-core-classes.svg[The core session types, width=800, align="center"]
+image::../../../../../../../../../../../_assets/bde5f29c601fcbe8e56cabce.svg[The core session types, width=800, align="center"]
 
 [[session-concepts-session]]
 == Session
@@ -183,7 +183,7 @@ What changes over time is the *view*, the part of the log that is sent to the mo
 A compaction appends a `COMPACTION` boundary event that names, by id, the events the view starts with: the pinned events (the latest stored system message and, for a plain window, the earlier summary), the summary events that stand in for what was covered, and the preserved recent events.
 Everything appended after the boundary is in the view too; everything else before it is *covered*.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-event-lifecycle.svg[The lifecycle of an event, width=500, align="center"]
+image::../../../../../../../../../../../_assets/bce57fa5885c99f3de67f457.svg[The lifecycle of an event, width=500, align="center"]
 
 * *In the view:* part of the context window.
 * *Covered:* the newest boundary does not name it: an old turn, a stored system message superseded by a newer one, or a summary that a newer summary replaces.
@@ -203,7 +203,7 @@ Read runtime state from the log, with `eventTypes` and without the view.
 `SessionService` is the API an application and the advisors use; `DefaultSessionService` implements it on top of a `SessionRepository`.
 A session from creation to cleanup, driven by any integration, your own loop or the `ChatClient` advisors:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-lifecycle-sequence.svg[A session from creation to cleanup, width=800, align="center"]
+image::../../../../../../../../../../../_assets/339f56ee6560f51bf4d2e74d.svg[A session from creation to cleanup, width=800, align="center"]
 
 [source,java]
 ----

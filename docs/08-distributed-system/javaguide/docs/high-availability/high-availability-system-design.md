@@ -57,7 +57,7 @@ head:
 
 提高系统可用性的方法可以从 **预防**、**容错**、**恢复** 三个阶段来考虑：
 
-![高可用系统韧性三阶段](https://oss.javaguide.cn/github/javaguide/high-availability/ha-system-design-resilience-stages.png)
+![高可用系统韧性三阶段](../../../../_assets/da014b534525469fc2d0e471.webp)
 
 ### 注重代码质量，测试严格把关
 
@@ -90,7 +90,7 @@ head:
 
 限制请求速率和限制并发数有什么区别？令牌桶看的是请求到达时还有没有令牌，并发控制看的是还有多少请求正在处理。图中同时启用两种限制，最多允许两个请求在途。即使还有令牌，只要两个并发名额都已占用，新请求就得等一等或被拒绝。
 
-![对照三个请求到达时的可用令牌和在途请求数，区分速率限制与并发限制](https://oss.javaguide.cn/projects/shared/rate-limit-vs-concurrency.webp)
+![对照三个请求到达时的可用令牌和在途请求数，区分速率限制与并发限制](../../../../_assets/049e80569a2a128b397d0def.webp)
 
 常见的限流算法包括：
 

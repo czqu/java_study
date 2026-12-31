@@ -460,7 +460,7 @@ import SelfManaged from '/snippets/zh/_self_managed_only_automated.mdx';
 
        <div className="ch-image-md">
          <Frame>
-           ![配置 TLS](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/sre/configuring-ssl_01.webp)
+           ![配置 TLS](../../../../../../../_assets/e62defc223ee8d2eaaf156d5.webp)
          </Frame>
        </div>
 

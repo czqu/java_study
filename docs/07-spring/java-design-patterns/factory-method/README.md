@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Factory Method sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/factory-method/etc/factory-method-sequence-diagram.png)
+![Factory Method sequence diagram](../../../_assets/7bde0b921c072b0a57049012.webp)
 
 ## Programmatic Example of Factory Method Pattern in Java
 

@@ -8,7 +8,7 @@ weight = 2
 同样，Apache ShardingSphere 也是面向 `DataSource` 接口，对用户配置的数据源进行聚合。
 因此，将 `DataSource` 封装为 基于Seata 的 `DataSource` 后，就可以将 Seata AT 事务融入到 Apache ShardingSphere的分片生态中。
 
-![柔性事务Seata](https://shardingsphere.apache.org/document/current/img/transaction/sharding-transaciton-base-seata-at-design.png)
+![柔性事务Seata](../../../../../../../_assets/7f2c08a8544d3021a35c2017.webp)
 
 ## 引擎初始化
 

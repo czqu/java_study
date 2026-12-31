@@ -58,7 +58,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![在 TPC-H SF10 上针对 lineitem、orders、customer 和经过过滤的 nation 四张表的查询中，两种 JOIN 顺序的对比：先连接大表会产生 60.0M 行的中间结果，而先连接经过过滤的 nation 表，对于同样 2,407,146 行的最终结果，中间结果仅为 60K 行和 602K 行](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-execution/tpch-join-orders.png)
+    ![在 TPC-H SF10 上针对 lineitem、orders、customer 和经过过滤的 nation 四张表的查询中，两种 JOIN 顺序的对比：先连接大表会产生 60.0M 行的中间结果，而先连接经过过滤的 nation 表，对于同样 2,407,146 行的最终结果，中间结果仅为 60K 行和 602K 行](../../../../../../../_assets/bed007dc11a0d6594c1e5433.png)
   </Frame>
 </div>
 
@@ -72,7 +72,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![查询优化示意图：SQL 查询经过由搜索空间、成本模型和搜索策略组成的查询优化器，生成包含 HashJoin 探测输入和构建输入的物理执行计划](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-execution/query-to-physical-plan.png)
+    ![查询优化示意图：SQL 查询经过由搜索空间、成本模型和搜索策略组成的查询优化器，生成包含 HashJoin 探测输入和构建输入的物理执行计划](../../../../../../../_assets/05328aa92ebc2321145b7073.png)
   </Frame>
 </div>
 
@@ -211,7 +211,7 @@ LEFT SEMI JOIN tiny ON big.k = tiny.k;
 
 <div className="ch-image-lg">
   <Frame>
-    ![不使用与使用冲突检测器时 SEMI JOIN 执行计划的对比：不使用检测器时，先连接 big 和 mid，在与 tiny 进行 SEMI JOIN 之前产生 503,768,186 行中间结果；使用检测器时，先将 big 与 tiny 进行半连接，仅产生 1,015,092 行中间结果，约为前者的 1/496](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-execution/semi-join-reordering.png)
+    ![不使用与使用冲突检测器时 SEMI JOIN 执行计划的对比：不使用检测器时，先连接 big 和 mid，在与 tiny 进行 SEMI JOIN 之前产生 503,768,186 行中间结果；使用检测器时，先将 big 与 tiny 进行半连接，仅产生 1,015,092 行中间结果，约为前者的 1/496](../../../../../../../_assets/6f1f1feab167f97d3b4fe0fb.webp)
   </Frame>
 </div>
 

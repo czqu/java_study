@@ -33,7 +33,7 @@ Interactive queries allow you to leverage the state of your application from out
 
 The full state of your application is typically [split across many distributed instances of your application](../../architecture#streams_architecture_state), and across many state stores that are managed locally by these application instances.
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-interactive-queries-03.png)
+![](../../../../../../../_assets/15d768a11578b3eb2b4c42ff.webp)
 
 There are local and remote components to interactively querying the state of your application.
 
@@ -129,7 +129,7 @@ A Kafka Streams application typically runs on multiple instances. The state that
 
 The method `KafkaStreams#store(...)` finds an application instance's local state stores by name and type. Note that interactive queries are not supported for [versioned state stores](/{version}/streams/developer-guide/processor-api/#versioned-key-value-state-stores) at this time.
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-interactive-queries-api-01.png)
+![](../../../../../../../_assets/e35c4fcd9669cc74b2046352.webp)
 
 Every application instance can directly query any of its local state stores.
 
@@ -618,7 +618,7 @@ For example, you have a Kafka Streams application that processes user events in 
 
 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-interactive-queries-api-02.png)
+![](../../../../../../../_assets/bd5e4bdd9abc6f519441cb97.webp)
 
 Discover any running instances of the same application as well as the respective RPC endpoints they expose for interactive queries
 

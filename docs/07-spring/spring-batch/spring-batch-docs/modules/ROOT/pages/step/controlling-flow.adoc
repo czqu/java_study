@@ -29,7 +29,7 @@ The simplest flow scenario is a job where all of the steps execute sequentially,
 the following image shows:
 
 .Sequential Flow
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/sequential-flow.png[Sequential Flow, scaledwidth="60%"]
+image::../../../../../../../_assets/4f02144c5c7b54866f5cc7aa.png[Sequential Flow, scaledwidth="60%"]
 
 This can be achieved by using `next` in a `step`.
 
@@ -93,7 +93,7 @@ failure of a `step` should trigger a different `step`, rather than causing failu
 following image shows such a flow:
 
 .Conditional Flow
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/conditional-flow.png[Conditional Flow, scaledwidth="60%"]
+image::../../../../../../../_assets/852be0db20350d9eb227b729.webp[Conditional Flow, scaledwidth="60%"]
 
 
 [[nextElement]]

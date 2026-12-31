@@ -1,6 +1,6 @@
 ## 分类
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/lang/csl/images/container-1.svg)
+![](../../../../../_assets/6d3820b7a783184679841608.svg)
 
 ### 序列式容器
 

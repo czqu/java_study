@@ -65,7 +65,7 @@ See other examples in the link:{groovyDslPath}/org.gradle.api.tasks.testing.Test
 A link:https://scans.gradle.com[Build Scan] will tell you information about the JVM that executed the build when you use the `--scan` option:
 
 [caption= "Build Environment in a Build Scan",link=https://scans.gradle.com/s/sample/cpp-parallel/infrastructure]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-scan-infrastructure.png[Build Environment in a Build Scan]
+image::../../../../_assets/aabffbc95949d499be54b936.webp[Build Environment in a Build Scan]
 
 [[sec:configuring_task_using_project_properties]]
 == Configuring a task using project properties

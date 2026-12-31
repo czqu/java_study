@@ -752,7 +752,7 @@ private static Object doGetResource(Object actualKey) {
 ```
 
 执行完回到`AbstractPlatformTransactionManager#getTransaction`方法中，执行完了`Object transaction = doGetTransaction()`因为第一次进入事务，所以`connectionHolder`为空
-![TransactionSynchronizationManager#doGetResource：transaction](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/transaction.png)
+![TransactionSynchronizationManager#doGetResource：transaction](../../../../../_assets/ee796180624f5cb5f69a2cd3.webp)
 
 接下来进行事务的开启
 ### AbstractPlatformTransactionManager#startTransaction

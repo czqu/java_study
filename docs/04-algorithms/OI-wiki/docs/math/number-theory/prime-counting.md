@@ -63,7 +63,7 @@ $$
 ???+ example "示例"
     以 $x=30,a=2$ 为例（$p_a=3$），递推的一步如下图所示：
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/phi-recurrence.svg)
+    ![](../../../../../_assets/5b90baf32a159d3fbe3c530d.svg)
     
     图中绿色格子表示所有素因数都大于 $p_a=3$ 的整数（$1$ 没有素因数，也计入其中），绿色与橙色合起来则表示所有素因数都大于 $2$ 的整数．前者的个数是 $\varphi(x,a)=\varphi(30,2)=10$，后者的个数是 $\varphi(x,a-1)=\varphi(30,1)=15$．
     
@@ -214,7 +214,7 @@ $$
 ???+ example "示例"
     同样是 $x=30,a=2$ 的情形，$S(x,a)$ 的递推关系如下图所示：
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/s-recurrence.svg)
+    ![](../../../../../_assets/999d07c0853b2a93a0bd8857.svg)
     
     Eratosthenes 筛法的初始区间为 $[2,x] = [2,30]$，故格子 $1$ 画成白色，不参与计数．灰色格子是之前已经筛去的合数，橙色格子是这一轮用素数 $p_a=3$ 筛去的合数；剩下的格子中，浅紫色表示之前的素数，深紫色表示当前的素数 $3$，绿色则表示尚未被筛去的整数（可能是素数，也可能是合数，如 $25$）．于是 $S(x,a-1)=S(30,1)=15$ 是橙、紫、绿三色格子之和，$S(x,a)=S(30,2)=11$ 是紫、绿格子之和，两者的差值正是那 $4$ 个橙色格子．
     

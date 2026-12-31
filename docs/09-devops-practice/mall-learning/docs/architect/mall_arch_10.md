@@ -26,19 +26,19 @@
 
 - 点击网页右上角控制台按钮进入控制台
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_77.png)
+![](../../../../_assets/d60806134170d21346cc0b31.png)
 
 - 选择我的云产品中的对象存储OSS
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_78.png)
+![](../../../../_assets/4945e92ca6982c4ca1267aa7.png)
 
 - 点击左侧存储空间的加号新建存储空间
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_79.png)
+![](../../../../_assets/cb2397372fc0bce751f626a0.png)
 
 - 新建存储空间并设置读写权限为公共读
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_80.png)
+![](../../../../_assets/9dde6423bf5a87be0f5e073b.webp)
 
 
 #### 跨域资源共享（CORS）的设置
@@ -47,25 +47,25 @@
 
 - 选择一个存储空间，打开其基础设置
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_81.png)
+![](../../../../_assets/f9b45016f70887544df96d51.webp)
 
 - 点击跨越设置的设置按钮
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_82.png)
+![](../../../../_assets/925a8c9ebec99258b6e7fa5e.png)
 
 - 点击创建规则
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_83.png)
+![](../../../../_assets/1ec0b32b2b092679d326acc9.png)
 
 - 进行跨域规则设置
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_84.png)
+![](../../../../_assets/5cfeaa04f012acdd67da2f3d.webp)
 
 ### 服务端签名后前端直传的相关说明
 
 #### 流程示例图
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_85.png)
+![](../../../../_assets/4e9853bafb4df99a61942555.webp)
 
 #### 流程介绍
 
@@ -420,11 +420,11 @@ public class OssController {
 
 ### 测试获取上传策略的接口
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_66.png)
+![](../../../../_assets/55d29bc09e7956d314d03b29.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_67.png)
+![](../../../../_assets/305916c4f49840c152d43c71.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_68.png)
+![](../../../../_assets/08b7da451e8ae5c12e65abc4.webp)
 
 ### 启动mall-admin-web前端项目来测试上传接口
 
@@ -432,27 +432,27 @@ public class OssController {
 
 - 点击添加商品品牌的上传按钮进行测试
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_69.png)
+![](../../../../_assets/66c9fbb7c1cccbf22e2a7396.webp)
 
 - 会调用两次请求，第一次访问本地接口获取上传的策略
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_70.png)
+![](../../../../_assets/fd449e185b2c0dcb23d4c3c2.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_71.png)
+![](../../../../_assets/9f899f70be2ce1db560d546c.webp)
 
 - 第二次调用oss服务 的接口进行文件上传
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_72.png)
+![](../../../../_assets/607500f5e6760d40923cc096.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_73.png)
+![](../../../../_assets/14afac3443548c48e9db1871.webp)
 
 - 可以看到上面接口调用并没有传入回调参数callback,所以接口返回了204 no content,这次我们传入回调参数callback试试，可以发现oss服务回调了我们自己定义的回调接口，并返回了相应结果。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_74.png)
+![](../../../../_assets/3439e3af2e9b3ab3af1be14d.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_75.png)
+![](../../../../_assets/43becf750c107244381d08d4.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_76.png)
+![](../../../../_assets/5b138bc5811a07ab04b8affd.webp)
 
 ## 项目源码地址
 

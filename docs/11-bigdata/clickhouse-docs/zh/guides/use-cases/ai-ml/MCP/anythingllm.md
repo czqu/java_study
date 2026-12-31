@@ -100,7 +100,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![工具图标](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/alm_tool-icon.webp)
+        ![工具图标](../../../../../../../_assets/8dd198f34bfacd40ebdc4027.webp)
       </Frame>
     </div>
 
@@ -109,7 +109,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![MCP servers 已就绪](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/allm_mcp-servers.webp)
+        ![MCP servers 已就绪](../../../../../../../_assets/7bfae3e46107513ce8bcecfc.webp)
       </Frame>
     </div>
   </Step>
@@ -120,7 +120,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![对话](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/allm_conversation.webp)
+        ![对话](../../../../../../../_assets/7bbfe20946640a12dcf8470a.webp)
       </Frame>
     </div>
   </Step>

@@ -96,9 +96,9 @@ Docker 在容器的基础上，进行了进一步的封装，从文件系统、�
 
 下面的图片比较了 Docker 和传统虚拟化方式的不同之处。传统虚拟机技术是虚拟出一套硬件后，在其上运行一个完整操作系统，在该系统上再运行所需应用进程；而容器内的应用进程直接运行于宿主的内核，容器内没有自己的内核，而且也没有进行硬件虚拟。因此容器要比传统虚拟机更为轻便。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/virtualization.png)
+![img](../../../_assets/949fce0701bcefdb1a577993.webp)
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/docker.png)
+![img](../../../_assets/7cf15837771c7de39070cc31.png)
 
 
 
@@ -163,7 +163,7 @@ Docker 引擎是一个包含以下主要组件的客户端服务器应用程序�
 
 Docker 引擎组件的流程如下图所示：
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/620140640_31678.png)
+![img](../../../_assets/ee8cd18ee50b9b8063b6d097.webp)
 
 
 
@@ -180,7 +180,7 @@ Docker 容器通过 Docker 镜像来创建。
 | 容器   | 对象     |
 | 镜像   | 类       |
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/262150629_86976.png)
+![img](../../../_assets/2e309f07db312682888db37c.webp)
 
 | 标题                | 说明                                                         |
 | ------------------- | ------------------------------------------------------------ |
@@ -782,25 +782,25 @@ $ brew cask install docker
 
 如同 macOS 其它软件一样，安装也非常简单，双击下载的 `.dmg` 文件，然后将那只叫 [Moby](https://blog.docker.com/2013/10/call-me-moby-dock/) 的鲸鱼图标拖拽到 `Application` 文件夹即可（其间需要输入用户密码）。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-mac-dmg.png)
+![img](../../../_assets/1166968b45577db12c041bdc.webp)
 
 ### 运行
 
 从应用中找到 Docker 图标并点击运行。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-mac-apps.png)
+![img](../../../_assets/f403c5ac4679e2c6555f8f42.webp)
 
 运行之后，会在右上角菜单栏看到多了一个鲸鱼图标，这个图标表明了 Docker 的运行状态。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-mac-menubar.png)
+![img](../../../_assets/891470b5664ec04519cf807b.webp)
 
 第一次点击图标，可能会看到这个安装成功的界面，点击 “Got it!” 可以关闭这个窗口。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-mac-success.png)
+![img](../../../_assets/94a556047c77ee94f47521f5.webp)
 
 以后每次点击鲸鱼图标会弹出操作菜单。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-mac-menu.png)
+![img](../../../_assets/fd565a586c165c3875b3d2d7.webp)
 
 启动终端后，通过命令可以检查安装后的 Docker 版本。
 
@@ -821,7 +821,7 @@ $ docker run -d -p 80:80 --name webserver nginx
 
 服务运行后，可以访问 [http://localhost](http://localhost/)，如果看到了 “Welcome to nginx!”，就说明 Docker for Mac 安装成功了。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-mac-example-nginx.png)
+![img](../../../_assets/e7c4390aa231344cb6313a1b.webp)
 
 要停止 Nginx 服务器并删除执行下面的命令：
 
@@ -852,15 +852,15 @@ $ docker rm webserver
 
 在 Windows 搜索栏输入 Docker 点击 Docker for Windows 开始运行。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-win-docker-app-search.png)
+![img](../../../_assets/505b2c888e0055ca2630d44b.webp)
 
 Docker CE 启动之后会在 Windows 任务栏出现鲸鱼图标。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-win-taskbar-circle.png)
+![img](../../../_assets/fa8e36743be11a92dc7c4959.webp)
 
 等待片刻，点击 Got it 开始使用 Docker CE。
 
-![img](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/install-win-success-popup-cloud.png)
+![img](../../../_assets/acad2a383d2b177239675734.webp)
 
 ### 镜像加速
 

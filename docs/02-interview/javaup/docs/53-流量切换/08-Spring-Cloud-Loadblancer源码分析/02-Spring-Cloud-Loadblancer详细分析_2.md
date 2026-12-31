@@ -151,14 +151,14 @@ public class LoadBalancerClientConfigurationRegistrar implements ImportBeanDefin
 
 - 当`LoadBalancerClientFactory`实例化的时候，就会获取`LoadBalancerClientSpecification`的对象了
 
-![LoadBalancerClientConfigurationRegistrar：LoadBalancerClientFactory实例化1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/Spring-Cloud-Loadblancer/LoadBalancerClientFactory%E5%AE%9E%E4%BE%8B%E5%8C%961.jpg)
-![LoadBalancerClientConfigurationRegistrar：LoadBalancerClientFactory实例化2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/Spring-Cloud-Loadblancer/LoadBalancerClientFactory%E5%AE%9E%E4%BE%8B%E5%8C%962.jpg)
+![LoadBalancerClientConfigurationRegistrar：LoadBalancerClientFactory实例化1](../../../../../_assets/84f4ad615c15f0492fe07490.webp)
+![LoadBalancerClientConfigurationRegistrar：LoadBalancerClientFactory实例化2](../../../../../_assets/66f9b01ed33a5e23e894a261.webp)
 - 可以看到将`LoadBalancerAutoConfiguration`和`BlockingLoadBalancerClientAutoConfiguration`注入，包装成`LoadBalancerClientSpecification`类型
 
 ## LoadBalancerClientFactory
 
 再看一眼`LoadBalancerClientFactory`bean实例生成的过程
-![LoadBalancerClientFactory](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/Spring-Cloud-Loadblancer/LoadBalancerClientFactory.jpg)
+![LoadBalancerClientFactory](../../../../../_assets/3d82699064225184b51d37d6.webp)
 可以看到将`LoadBalancerClientSpecification`类型的`LoadBalancerAutoConfiguration`和`BlockingLoadBalancerClientAutoConfiguration`通过`setConfiguations`方法注入了进入
 
 `setConfiguations`方法是在父类`NamedContextFactory`中执行的，稍微会分析`NamedContextFactory`，这里先分析`LoadBalancerClientFactory`的结构
@@ -288,7 +288,7 @@ public class LoadBalancerClientFactory extends NamedContextFactory<LoadBalancerC
 在`LoadBalancerClientFactory`生成bean的过程中，调用完构造方法后，又执行了`clientFactory.setConfigurations(this.configurations.getIfAvailable(Collections::emptyList))`，此方法是在父类`NamedContextFactory`执行的
 
 看一下`clientFactory.setConfigurations(this.configurations.getIfAvailable(Collections::emptyList))`执行结果
-![LoadBalancerClientConfiguration：clientFactory.setConfigurations](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/Spring-Cloud-Loadblancer/clientFactory.setConfigurations.png)
+![LoadBalancerClientConfiguration：clientFactory.setConfigurations](../../../../../_assets/e5c6907b2f070c6537cddd22.webp)
 
 下面我们要分析父类`NamedContextFactory`，非常的重要
 

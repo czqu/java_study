@@ -284,28 +284,28 @@ public class CommentGenerator extends DefaultCommentGenerator {
 
 > 运行com.macro.mall.tiny.mbg.Generator的main方法，重新生成mbg中的代码，可以看到PmsBrand类中已经自动根据数据库注释添加了@ApiModelProperty注解
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_03.png)
+![](../../../../_assets/d7630b0170bb9b34ccd9bb46.webp)
 
 ### 运行项目，查看结果
 
 #### 访问Swagger-UI接口文档地址
 接口地址：http://localhost:8080/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_04.png)
+![](../../../../_assets/4ae6d6d58b61400b0c74cb67.webp)
 
 #### 对请求参数已经添加说明
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_05.png)
+![](../../../../_assets/998e8ad651cf7323069d5afc.webp)
 
 #### 对返回结果已经添加说明
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_06.png)
+![](../../../../_assets/dc73ab5c1dfff7778828bee6.webp)
 
 ### 直接在在线文档上面进行接口测试
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_07.png)
+![](../../../../_assets/0b9ab93096b9c0e7e2981245.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_08.png)
+![](../../../../_assets/ec7a037ea21242de3fb9719b.webp)
 
 ## 项目源码地址
 [https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-02](https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-02)

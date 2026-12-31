@@ -40,7 +40,7 @@ ClickHouse 旨在应对现代分析型数据管理中的五项关键挑战：
 <a id="page-1-0" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 1：ClickHouse 时间线。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_1_Figure_0.webp" alt="图 1：ClickHouse 时间线。" />
+  <img src="../../../../../_assets/86bbfa740a8216203cd856d3.webp" alt="图 1：ClickHouse 时间线。" />
 </Frame>
 
 ## 2 架构 {#2-architecture}
@@ -48,7 +48,7 @@ ClickHouse 旨在应对现代分析型数据管理中的五项关键挑战：
 <a id="page-2-0" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 2：ClickHouse 数据库引擎的高层架构。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_2_Figure_0.webp" alt="图 2：ClickHouse 数据库引擎的高层架构。" />
+  <img src="../../../../../_assets/2a92a68863efa28a9c88f1f6.webp" alt="图 2：ClickHouse 数据库引擎的高层架构。" />
 </Frame>
 
 如[图 2](#page-2-0)所示，ClickHouse 引擎分为三个主要层：查询处理层 (第 [4)](#page-6-0) 节) 、存储层 (第 [3)](#page-1-1) 节) 和集成层 (第 [5)](#page-9-0) 节) 。除此之外，还有一个访问层负责管理用户会话以及通过不同协议与应用程序进行通信。与这些层相互独立的组件包括线程、缓存、基于角色的访问控制、备份和持续监控。ClickHouse 使用 C++ 构建，为单一的静态链接二进制文件，且无外部依赖。
@@ -78,7 +78,7 @@ MergeTree* 表引擎中的每个表都组织为一组不可变的表分片。每
 <a id="page-2-1" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 3：MergeTree\* 引擎表的插入与合并。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_2_Figure_5.webp" alt="图 3：MergeTree*-engine 表的插入与合并。" />
+  <img src="../../../../../_assets/fe6437ac22a803d73f08145b.webp" alt="图 3：MergeTree*-engine 表的插入与合并。" />
 </Frame>
 
 [图 3](#page-2-1) 展示了对一个 MergeTree*-engine 表进行的四次同步插入和两次异步插入。两次合并将活动分片的数量从最初的五个减少到了两个。
@@ -102,7 +102,7 @@ MergeTree* 表引擎中的每个表都组织为一组不可变的表分片。每
 <a id="page-3-1" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 4：使用主键索引评估过滤器。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_3_Figure_7.webp" alt="图 4：使用主键索引评估过滤器。" />
+  <img src="../../../../../_assets/2c50c7ac878523e729c419ae.webp" alt="图 4：使用主键索引评估过滤器。" />
 </Frame>
 
 其次，用户可以创建**表投影**，即表的另一种版本，其中包含相同的行，但按不同的主键排序 <sup>[&#91;71&#93;](#page-13-13)</sup>。投影可以加速按不同于主表主键的列进行过滤的查询，但代价是 insert、merge 和空间占用方面会增加额外开销。默认情况下，投影只会以惰性方式从新插入主表的分片中填充，而不会从现有分片中填充，除非用户将该投影完全 materialize。查询优化器会根据估算的 I/O 成本，在读取主表还是投影之间做出选择。如果某个分片 没有对应的投影，查询执行会回退到对应的主表分片。
@@ -122,7 +122,7 @@ MergeTree* 表引擎中的每个表都组织为一组不可变的表分片。每
 <a id="page-4-1" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 5：materialized view 中的聚合合并。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_4_Figure_6.webp" alt="Figure 5: Aggregating merges in materialized views." />
+  <img src="../../../../../_assets/413582b24a7a526eb107138b.webp" alt="Figure 5: Aggregating merges in materialized views." />
 </Frame>
 
 **生存时间 (TTL) 合并**为历史数据提供老化机制。与删除合并和聚合合并不同，TTL 合并一次只处理一个分片。TTL 合并通过包含触发器和动作的规则进行定义。触发器是一个为每一行计算时间戳的表达式，该时间戳会与 TTL 合并运行时的时间进行比较。虽然这使用户能够在行粒度上控制动作，但我们发现，只需检查是否所有行都满足给定条件，并对整个分片 执行动作，就已经足够。可能的动作包括 1. 将分片 移动到另一个卷 (例如更便宜但更慢的存储) ，2. 重新压缩分片 (例如使用更重量级的编解码器) ，3. 删除分片，以及 4. roll-up，即使用分组键和聚合函数对这些行进行聚合。
@@ -166,7 +166,7 @@ ClickHouse 提供了一种更轻量的替代方案，其依据是每次插入最
 <a id="page-5-3" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 6：三节点集群中的复制。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_5_Figure_8.webp" alt="图 6：三节点集群中的复制。" />
+  <img src="../../../../../_assets/8428a6c6e72e0339c5bbfe20.webp" alt="图 6：三节点集群中的复制。" />
 </Frame>
 
 为了加快同步，存在三种优化方式：第一，新加入集群的节点不会从头重放复制日志，而是直接复制某个最新副本的状态。第二，合并操作在重放时，既可以在本地重新执行，也可以从其他节点拉取结果分片。具体行为可配置，从而能够在 CPU 开销和网络 I/O 之间取得平衡。例如，跨数据中心复制通常更倾向于本地合并，以尽量降低运营成本。第三，节点会并行重放彼此独立的复制日志条目。例如，这包括对连续插入到同一张表中的新分片 进行拉取，或对不同表执行的操作。
@@ -182,7 +182,7 @@ ClickHouse 提供了一种更轻量的替代方案，其依据是每次插入最
 <a id="page-6-1" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 7：跨 SIMD 单元、核心和节点的并行化。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_6_Figure_0.webp" alt="图 7：跨 SIMD 单元、核心和节点的并行化。" />
+  <img src="../../../../../_assets/aedc3e8e2b553543573b9b00.webp" alt="图 7：跨 SIMD 单元、核心和节点的并行化。" />
 </Frame>
 
 如[图 7](#page-6-1)所示，ClickHouse 会在数据元素、数据块和表分片这几个层面并行执行查询。借助 SIMD 指令，多个数据元素可以在算子内部同时处理。在单个节点上，查询引擎会通过多个线程同时执行算子。ClickHouse 采用与 MonetDB/X100 <sup>[&#91;11&#93;](#page-12-0)</sup> 相同的向量化模型，也就是说，算子会生成、传递并消费多行数据 (数据块) ，而不是一次处理一行，以尽量减少虚函数调用的开销。如果源表被拆分为彼此独立的表分片，多个节点就可以同时扫描这些分片。因此，所有硬件资源都能得到充分利用；通过增加节点，可以对查询处理进行横向扩展；通过增加核心，则可以进行纵向扩展。
@@ -200,7 +200,7 @@ ClickHouse 提供了一种更轻量的替代方案，其依据是每次插入最
 <a id="page-7-1" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 8：具有三条执行通道的物理算子计划。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_7_Figure_1.webp" alt="图 8：具有三条执行通道的物理算子计划。" />
+  <img src="../../../../../_assets/11616c914a390aa1d14025f5.webp" alt="图 8：具有三条执行通道的物理算子计划。" />
 </Frame>
 
 ClickHouse 采用传统方法 <sup>[&#91;31&#93;](#page-12-13)</sup>，将 SQL 查询转换为由物理计划算子组成的有向图。算子计划的输入由特殊的源算子表示，这些算子以原生格式或任一受支持的第三方格式读取数据 (见第 [5)](#page-9-0) 节)。同样，特殊的汇算子会将结果转换为所需的输出格式。物理算子计划会在查询编译时，基于可配置的最大工作线程数 (默认为核心数) 和源表大小，展开为相互独立的执行通道。执行通道会将并行算子要处理的数据拆分为互不重叠的范围。为了尽可能提高并行处理的机会，各执行通道会尽量延后合并。
@@ -253,7 +253,7 @@ ClickHouse 的查询执行引擎以及 morsel-driven parallelism <sup>[[44]](#pa
 <a id="page-8-3" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 9：包含三个哈希表分区的并行 hash join。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_8_Figure_7.webp" alt="图 9：包含三个哈希表分区的并行 hash join。" />
+  <img src="../../../../../_assets/00c0f39e26270e9c9c4bc78e.webp" alt="图 9：包含三个哈希表分区的并行 hash join。" />
 </Frame>
 
 ### <a id="page-9-1" style={{display:"block",scrollMarginTop:"80px"}} />4.5 工作负载隔离 {#4-5-workload-isolation}
@@ -277,7 +277,7 @@ ClickHouse 会在 server、user 和 query 级别跟踪内存分配的字节大�
 <a id="bonus-figure" />
 
 <Frame caption="附加图：ClickBench 的互操作选项。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_10_Figure_14.webp" alt="附加图：ClickBench 的互操作选项。" />
+  <img src="../../../../../_assets/4f2d4d15d92c1e875905aa5b.webp" alt="附加图：ClickBench 的互操作选项。" />
 </Frame>
 
 通过集成**表函数**进行临时访问。表函数可以在 SELECT 查询的 FROM 子句中调用，用于读取远程数据，以执行探索性的临时查询。或者，也可以使用 INSERT INTO TABLE FUNCTION 语句将数据写入远程存储。
@@ -329,7 +329,7 @@ ClickHouse 会在 server、user 和 query 级别跟踪内存分配的字节大�
 <a id="page-10-0" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 10：ClickBench 的相对冷运行时间和热态运行时间。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_10_Figure_0.webp" alt="图 10：ClickBench 的相对冷运行时间和热态运行时间。" />
+  <img src="../../../../../_assets/1b386c95b418d9f0162d3192.webp" alt="图 10：ClickBench 的相对冷运行时间和热态运行时间。" />
 </Frame>
 
 为了长期跟踪更多样化工作负载中 SELECT 查询的性能，我们[使用](https://clickhou.se/performance-over-years)了一组由四个基准测试组成、名为 VersionsBench 的组合基准测试 <sup>[&#91;19&#93;](#page-12-30)</sup>。每当发布新版本时，都会每月执行一次该基准测试，以评估其性能 <sup>[&#91;20&#93;](#page-12-31)</sup> 并识别可能导致性能下降的代码变更：各个基准测试包括：1. ClickBench (如上所述) ，2. 15 个 MgBench <sup>[&#91;21&#93;](#page-12-32)</sup> 查询，3. 针对一个包含 6 亿行的反规范化 Star Schema Benchmark <sup>[&#91;57&#93;](#page-13-26)</sup> 事实表的 13 个查询。4. 针对包含 34 亿行的 [NYC Taxi Rides](https://clickhou.se/nyc-taxi-rides-benchmark) 的 4 个查询 <sup>[&#91;70&#93;](#page-13-27)</sup>。
@@ -339,7 +339,7 @@ ClickHouse 会在 server、user 和 query 级别跟踪内存分配的字节大�
 <a id="page-10-5" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 11：VersionsBench 2018-2024 的相对热态运行时间。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_10_Figure_12.webp" alt="图 11：VersionsBench 2018-2024 的相对热态运行时间。" />
+  <img src="../../../../../_assets/4479632788a922c09e385b38.webp" alt="图 11：VersionsBench 2018-2024 的相对热态运行时间。" />
 </Frame>
 
 #### 6.2.2 归一化表 {#6-2-2-normalized-tables}
@@ -349,7 +349,7 @@ ClickHouse 会在 server、user 和 query 级别跟踪内存分配的字节大�
 <a id="page-10-6" style={{display:"block",scrollMarginTop:"80px"}} />
 
 <Frame caption="图 12：TPC-H 查询的热态运行时间（单位：秒）。">
-  <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/_vldb2024_10_Figure_13.webp" alt="图 12：TPC-H 查询的热态运行时间（单位：秒）。" />
+  <img src="../../../../../_assets/c53ae9cbd5be031164064145.webp" alt="图 12：TPC-H 查询的热态运行时间（单位：秒）。" />
 </Frame>
 
 ## 7 RELATED WORK {#7-related-work}

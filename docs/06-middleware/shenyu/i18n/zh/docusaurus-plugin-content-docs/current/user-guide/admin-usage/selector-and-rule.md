@@ -12,12 +12,12 @@ description: 选择器和规则管理
 
 在插件列表中展示了当前的所有插件，可以给每个插件添加选择器和规则：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/pluginHandle/selector_example.png)
+![](../../../../../../../../_assets/a46d51d3ebb29f2493346dd1.webp)
 
 
 例如，给`divide`插件添加选择器：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/pluginHandle/selector_add.png)
+![](../../../../../../../../_assets/6d7def4071f247c929580dc5.webp)
 
 * 选择器详解：
 
@@ -68,7 +68,7 @@ description: 选择器和规则管理
 
 ## 规则
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/pluginHandle/rule_handle.png)
+![](../../../../../../../../_assets/341ecbf877798f8812867918.webp)
 
 * 当流量经过选择器匹配成功之后，会进入规则来进行最终的流量匹配。
 
@@ -120,7 +120,7 @@ description: 选择器和规则管理
 
   比如一个真实的请求 `http://localhost:9195/http/order/findById?id=100` 能够同时满足上述两个条件，所以可以匹配上该条规则。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/match-strategy-and-zh.png)
+![](../../../../../../../../_assets/5eeed64bd41383146981c648.webp)
 
 
 * `or`
@@ -131,7 +131,7 @@ description: 选择器和规则管理
 
   比如一个真实的请求 `http://localhost:9195/http/order/findById?id=99` 能够满足上述第一个条件 `uri = /http/order/findById`，所以也可以匹配上该条规则。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/match-strategy-or-zh.png)
+![](../../../../../../../../_assets/36da77638e237c38b7fdd184.webp)
 
 ## 条件参数
 
@@ -166,7 +166,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，填写匹配字段的值，图中的示例是`/http/**`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-uri-zh.png)
+  ![](../../../../../../../../_assets/3b12a8c45f4b0ed0ebc9ec24.webp)
 
 * `header`
 
@@ -174,7 +174,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，需要填写字段名称和字段值，图中的示例分别是`MyHeader`和`custom-header`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-header-zh.png)
+  ![](../../../../../../../../_assets/5157a675c82821acbe52843c.webp)
 
 * `query`
 
@@ -182,7 +182,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，需要填写字段名称和字段值，图中的示例分别是`id`和`1`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-query-zh.png)
+  ![](../../../../../../../../_assets/b0aa485ef0be9df2bb5d0ce2.webp)
 
 * `ip`
 
@@ -194,7 +194,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，填写匹配字段的值，图中的示例是`192.168.236.75`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-ip-zh.png)
+  ![](../../../../../../../../_assets/da2ffb91e6fefb9d413f5d7b.webp)
 
 
 * `host`
@@ -207,7 +207,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，填写匹配字段的值，图中的示例是`localhost`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-host-zh.png)
+  ![](../../../../../../../../_assets/c51daa5ed7155fd800072e40.webp)
 
 * `post`
 
@@ -215,7 +215,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，需要填写字段名称和字段值，图中的示例分别是`contextPath`和`/http`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-post-zh.png)
+  ![](../../../../../../../../_assets/c82f1a06c62e56d4560cfd4f.webp)
 
 
 * `cookie`
@@ -224,7 +224,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，需要填写字段名称和字段值，图中的示例分别是`shenyu`和`shenyu_cookie`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-cookie-zh.png)
+  ![](../../../../../../../../_assets/b15c9c4e888c26738dff4e70.webp)
 
 * `req_method`
 
@@ -232,7 +232,7 @@ MyHeader: custom-header
 
   * 使用该匹配方式的时候，填写匹配字段的值，图中的示例是`GET`。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/parameter-data-req_method-zh.png)
+  ![](../../../../../../../../_assets/5a803388f1db60a488a98f43.webp)
 
 如果想更深入理解条件参数的获取，请阅读相关源码，包名是`org.apache.shenyu.plugin.base.condition.data`：
 
@@ -256,55 +256,55 @@ MyHeader: custom-header
 
   `match` 的方式支持模糊匹配（`/**`）。假如你的选择器条件设置如下，那么请求 `/http/order/findById` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-match-zh.png)
+  ![](../../../../../../../../_assets/8d87b8344804aaa0bf71ba93.webp)
 
 * `=`
 
   `=` 的方式表示请求的真实数据和预设的条件数据相等。假如你的选择器条件设置如下：请求`uri`等于`/http/order/findById`，那么请求 `/http/order/findById?id=1` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-equals-zh.png)
+  ![](../../../../../../../../_assets/bba254d007deca30b264bf68.webp)
 
 * `regex`
 
   `regex` 的方式表示请求的真实数据能够满足预设条件的正则表达式才能匹配成功。假如你的规则条件设置如下：请求参数中包含`id`，并且是3位数字。那么请求 `/http/order/findById?id=900` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-regex-zh.png)
+  ![](../../../../../../../../_assets/8d48ed242009401982e6886f.webp)
 
 * `contains`
 
   `contains` 的方式表示请求的真实数据包含预设的条件数据。假如你的规则条件设置如下：请求`uri`中包含`findById`。那么请求 `/http/order/findById?id=1` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-contains-zh.png)
+  ![](../../../../../../../../_assets/fae36750e58876d608f3eb17.webp)
 
 * `TimeBefore`
 
   `TimeBefore` 的方式表示请求时间在预设的条件时间之前才能匹配成功。假如你的规则条件设置如下：请求参数中包含`date`，并且`date`小于`2021-09-26 06:12:10`。那么请求 `/http/order/findById?id=100&date=2021-09-22 06:12:10` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-timebefore-zh.png)
+  ![](../../../../../../../../_assets/73bf775707181f1518c16e57.webp)
 
 * `TimeAfter`
 
   `TimeAfter` 的方式表示请求时间在预设的条件时间之后才能匹配成功。假如你的规则条件设置如下：请求参数中包含`date`，并且`date`大于`2021-09-26 06:12:10`。那么请求 `/http/order/findById?id=100&date=2021-09-29 06:12:10` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-timeafter-zh.png)
+  ![](../../../../../../../../_assets/5d180c73dc347061c9bf6a5b.webp)
 
 * `exclude`
 
   `exclude` 的方式是 `match` 方式的反选，`match` 有的功能也都有，但是是匹配过滤。假如你的选择器条件设置如下，那么请求 `/http/order/findById` 就会过滤这个。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-exclude-zh.png)
+  ![](../../../../../../../../_assets/fb5a81a81a3a1a20922ee8bc.webp)
 
 * `startsWith`
 
   `startsWith` 的方式表示请求的真实数据的前缀和预设的条件数据相等。假如你的规则条件设置如下：请求`uri`中前缀等于`/http/`。那么请求 `/http/order/findById?id=1` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-startswith-zh.png)
+  ![](../../../../../../../../_assets/128d24d506916707e26b84cf.webp)
 
 * `endsWith`
 
   `endsWith` 的方式表示请求的真实数据的后缀和预设的条件数据相等。假如你的规则条件设置如下：请求`uri`中后缀等于`Id`。那么请求 `/http/order/findById?id=1` 就可以匹配上。
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-endswith-zh.png)
+  ![](../../../../../../../../_assets/6fd20a91caae214679affbfc.webp)
 
 * `pathPattern`
 
@@ -312,7 +312,7 @@ MyHeader: custom-header
   
   但是注意：不支持将`**`写在path中间（如`/api/**/xxx`）!
 
-  ![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/selectorRule/predicate-judge-pathpattern-zh.png)
+  ![](../../../../../../../../_assets/88f0d508c7a2549eb55f35d6.webp)
 
 如果想更深入理解条件匹配策略，请阅读相关源码，包名是`org.apache.shenyu.plugin.base.condition.judge`：
 

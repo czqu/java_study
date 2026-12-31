@@ -68,7 +68,7 @@ Connected to ClickHouse server version 24.12.2.
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse Cloud 服务连接按钮](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/cloud-connect-button.webp)
+    ![ClickHouse Cloud 服务连接按钮](../../../../../../_assets/f3ec058fd2eb2bf5440e36d1.webp)
   </Frame>
 </div>
 
@@ -80,7 +80,7 @@ Connected to ClickHouse server version 24.12.2.
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse Cloud Native TCP 连接详情](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/_snippets/connection-details-native.webp)
+    ![ClickHouse Cloud Native TCP 连接详情](../../../../../../_assets/4ac025cd5c95b8bd3ee2c195.webp)
   </Frame>
 </div>
 

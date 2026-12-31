@@ -11,7 +11,7 @@ tags:
   - Architecture
 ---
 
-![](https://assets.bytebytego.com/diagrams/0174-discord-store-messages.png)
+![](../../../../_assets/e6cc56c88d16cbc5e9987e3b.webp)
 
 The diagram above shows the evolution of message storage at Discord:
 

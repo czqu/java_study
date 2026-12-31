@@ -51,7 +51,7 @@ test: no
     转到 "Members" 部分并添加服务帐户。然后，您可以为您的项目下载 kubeconfig。
     确保在您的 Shell 中设置 `export KUBECONFIG=garden-my-project.yaml`。
 
-    ![为 Gardener 下载 kubeconfig](https://raw.githubusercontent.com/gardener/dashboard/master/docs/images/01-add-service-account.png "使用服务账户下载 kubeconfig")
+    ![为 Gardener 下载 kubeconfig](../../../../../../../../_assets/7ad0f20bc1ffbbf0a2f8fa1d.webp "使用服务账户下载 kubeconfig")
 
 ### 创建 Kubernetes 集群 {#creating-a-Kubernetes-cluster}
 
@@ -65,7 +65,7 @@ $ kubectl apply --filename my-cluster.yaml
 
 更简单的替代方法是按照 Gardener 仪表板中的集群创建向导来创建集群：
 
-![创建 shoot 集群](https://raw.githubusercontent.com/gardener/dashboard/master/docs/images/dashboard-demo.gif "通过仪表板创建 shoot 集群")
+![创建 shoot 集群](../../../../../../../../_assets/5931a2f4cd69fc2f09ef63ed.webp "通过仪表板创建 shoot 集群")
 
 ### 为集群配置 `kubectl`{#configure-Kubernetes-for-your-cluster}
 

@@ -59,7 +59,7 @@ The data flow of a transaction can be split into several steps.
 
 Before introducing the transaction in Pulsar, a producer is created and then messages are sent to brokers and stored in data logs.
 
-![](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-3.png)
+![](../../../_assets/4da1af6832721db3393169b8.webp)
 
 Let's walk through the steps for _beginning a transaction_.
 
@@ -74,7 +74,7 @@ Let's walk through the steps for _beginning a transaction_.
 
 In this stage, the Pulsar client enters a transaction loop, repeating the `consume-process-produce` operation for all the messages that comprise the transaction. This is a long phase and is potentially composed of multiple produce and acknowledgment requests.
 
-![Workflow of publishing messages with a transaction in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-4.png)
+![Workflow of publishing messages with a transaction in Pulsar](../../../_assets/d02fbff1078551ee7ee05aa2.webp)
 
 Let's walk through the steps for _publishing messages with a transaction_.
 
@@ -91,7 +91,7 @@ Let's walk through the steps for _publishing messages with a transaction_.
 
 In this phase, the Pulsar client sends a request to the transaction coordinator and a new subscription is acknowledged as a part of a transaction.
 
-![Workflow of acknowledging messages with a transaction in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-5.png)
+![Workflow of acknowledging messages with a transaction in Pulsar](../../../_assets/23145c100518961a34937648.webp)
 
 Let's walk through the steps for _acknowledging messages with a transaction_.
 
@@ -112,7 +112,7 @@ At the end of a transaction, the Pulsar client decides to commit or abort the tr
 
 When the Pulsar client finishes a transaction, it issues an end transaction request.
 
-![Workflow of ending a transaction request in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-6.png)
+![Workflow of ending a transaction request in Pulsar](../../../_assets/41f0aeed1bb1d332b3dc1312.webp)
 
 Let's walk through the steps for _ending the transaction_.
 
@@ -126,7 +126,7 @@ Let's walk through the steps for _ending the transaction_.
 
 The transaction coordinator starts the process of committing or aborting messages to all the partitions involved in this transaction.
 
-![Workflow of finalizing a transaction in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-7.png)
+![Workflow of finalizing a transaction in Pulsar](../../../_assets/573e89ba75b14250e0ce998f.webp)
 
 Let's walk through the steps for _finalizing a transaction_.
 
@@ -140,7 +140,7 @@ Let's walk through the steps for _finalizing a transaction_.
 
 The transaction coordinator writes the final transaction status to the transaction log to complete the transaction.
 
-![Workflow of marking a transaction request in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-8.png)
+![Workflow of marking a transaction request in Pulsar](../../../_assets/a88bec8a07ed9fea5114f821.webp)
 
 Let's walk through the steps for _marking a transaction as COMMITTED or ABORTED_.
 

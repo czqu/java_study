@@ -25,7 +25,7 @@ $ sudo docker run -d --restart=unless-stopped -p 8080:80 -p 8443:443 rancher/ran
 使用 Rancher 的导入功能将已部署的 Kubernetes 集群纳入其管理。登陆 Rancher 主界面（首次登陆会要求设置 admin 密码和 Rancher 在集群中可访问的路径，后者尤其不能乱设，否则 Kubernetes 无法访问到 Rancher 会一直处于 Pending 等待状态）之后，点击右上角的 Add Cluster，然后有下面几个添加集群的选择：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-add-cluster.png)
+![](../../../../../_assets/f42a4cbe1ee9f5854685d1d2.webp)
 :::
 
 - 要从某台机器中新安装 Kubernetes 集群选择“From existing nodes \(Custom\)”
@@ -34,7 +34,7 @@ $ sudo docker run -d --restart=unless-stopped -p 8080:80 -p 8443:443 rancher/ran
 
 这里选择“Import an existing cluster”，然后给集群起个名字以便区分（由于 Rancher 支持多集群管理，所以集群得有个名字以示区别），之后就看见这个界面：
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-import-cluster.png)
+![](../../../../../_assets/75af4e25a0876904280b0be5.webp)
 :::
 Rancher 自动生成了加入集群的命令，这行命令其实就是部署一个运行在 Kubernetes 中的代理（Agent），在 Kubernetes 的命令行中执行以上自动生成的命令。
 
@@ -48,11 +48,11 @@ $ curl --insecure -sfL https://localhost:8443/v3/import/vgkj5tzphj9vzg6l57krdc9g
 
 执行结果类似如下所示，一堆 secret、deployment、daementset 创建成功，就代表顺利完成了：
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-import-command.png)
+![](../../../../../_assets/1199c700bc30586345b616eb.webp)
 :::
 然后回到 Rancher 网页，点击界面上的“Done”按钮。可以看到集群正处于 Pending 状态：
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-import-pendding.png)
+![](../../../../../_assets/33bfd59d609d2da06ddf5750.webp)
 :::
 如果 Agent 成功到达 Running 状态的话，这里也会很快就变成 Waiting 状态，然后再变为 Active 状态，导入工作即宣告胜利结束。
 
@@ -65,25 +65,25 @@ $ curl --insecure -sfL https://localhost:8443/v3/import/vgkj5tzphj9vzg6l57krdc9g
 也可以直接使用 Rancher 直接在裸金属服务器上创建 Kubernetes 集群，此时在添加集群中选择 From existing nodes \(Custom\)，在自定义界面中，设置要安装的集群名称、Kubernetes 版本、CNI 网络驱动、私有镜像库以及其他一些集群的参数选项。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-setup-cluster.png)
+![](../../../../../_assets/31f987d90986b0d2786bc008.webp)
 :::
 
 下一步确认该主机在 Kubernetes 中扮演的角色，每台主机可以扮演多个角色。但至少要保证每个集群都有一个 Etcd 角色、一个 Control 角色、一个 Worker 角色。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-setup-cluster2.png)
+![](../../../../../_assets/70d67bd6e6ab83d3241ae83f.webp)
 :::
 
 复制生成的命令，在要安装集群的每一台主机的 SSH 中执行。此时 Docker 会下载运行 Rancher 的 Agent 镜像，当执行成功后，Rancher 界面会有提示新主机注册成功。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-setup-success.png)
+![](../../../../../_assets/8b42ff73f101691fc57cb91b.png)
 :::
 
 点击完成，将会在集群列表中看见正在 Provisioning 的新集群，稍后将变为 Active 状态.
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/appendix/deployment-env-setup/setup-kubernetes/images/rancher-setup-success-provisioning.png)
+![](../../../../../_assets/5bff447ad7ae913dd91435fd.png)
 :::
 
 安装完成后你就可以在 Rancher 的图形界面管理 Kubernetes 集群了，如果还需要在命令行中工作，kubectl、kubeadm 等工具是没有安装的，可参考“[使用 Kubeadm 部署 Kubernetes 集群](setup-kubeadm)”的内容安装使用。

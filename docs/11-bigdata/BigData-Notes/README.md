@@ -2,7 +2,7 @@
 
 
 
-<div align="center"> <img width="444px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/bigdata-notes-icon.png"/> </div>
+<div align="center"> <img width="444px" src="../../_assets/31e8834e4ed1a801e312fc6a.png"/> </div>
 <br/>
 
 **大数据入门指南**
@@ -11,18 +11,18 @@
 
 <table>
     <tr>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hadoop.jpg"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hive.jpg"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/spark.jpg"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/storm.png"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/flink.png"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/hbase.png"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/kafka.png"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/zookeeper.jpg"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/flume.png"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop.png"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban.png"></th>
-      <th><img width="50px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/scala.jpg"></th>
+      <th><img width="50px" src="../../_assets/06abfe55d499c9cbab42f492.jpg"></th>
+      <th><img width="50px" src="../../_assets/61d61af59e8dc1fe6f738fd3.jpg"></th>
+      <th><img width="50px" src="../../_assets/9a75f23873c90a2b3950d7c3.jpg"></th>
+      <th><img width="50px" src="../../_assets/5d275321d5bf123d88381b5c.webp"></th>
+      <th><img width="50px" src="../../_assets/56e431c255f604c744c17330.png"></th>
+      <th><img width="50px" src="../../_assets/e147a0adab8723a5a047557c.webp"></th>
+      <th><img width="50px" src="../../_assets/db506b5ccc4f3d9f2397d9bb.webp"></th>
+      <th><img width="50px" src="../../_assets/a638ee8759401864062533f3.webp"></th>
+      <th><img width="50px" src="../../_assets/789faf545e6565a04288c2c1.webp"></th>
+      <th><img width="50px" src="../../_assets/4213000c767f274e3bb2a54d.png"></th>
+      <th><img width="50px" src="../../_assets/af12b20cb66248693b5c57e5.png"></th>
+      <th><img width="50px" src="../../_assets/8381e091d32594b7d172e703.jpg"></th>
     </tr>
     <tr>
       <td align="center"><a href="#一hadoop">Hadoop</a></td>
@@ -43,7 +43,7 @@
 
 <div align="center">
 	<a href = "https://github.com/heibaiying/Full-Stack-Notes"> 
-	<img width="150px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin.jpg"/> 
+	<img width="150px" src="../../_assets/a2d8394b103fff5bf6a457ac.webp"/> 
 	</a> 
 </div>
 <div align="center"> <strong> 如果需要离线阅读，可以在公众号上发送 “bigdata” 获取《大数据入门指南》离线阅读版！ </strong> </div>
@@ -207,7 +207,7 @@
 
 <div align="center">
 	<a href = "https://blog.csdn.net/m0_37809146"> 
-	<img width="200px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/blog-logo.png"/> 
+	<img width="200px" src="../../_assets/8d2e9a0aa5353e00d7723bbc.webp"/> 
 	</a> 
 </div>
 <div align="center"> <a  href = "https://blog.csdn.net/m0_37809146"> 欢迎关注我的博客：https://blog.csdn.net/m0_37809146</a> </div>

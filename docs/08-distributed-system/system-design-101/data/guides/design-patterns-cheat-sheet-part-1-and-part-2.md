@@ -11,7 +11,7 @@ tags:
   - "software design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0167-design-patterns-cheat-sheet-part-2.png)
+![](../../../../_assets/7c7d206b908515fa6aa1426f.webp)
 
 The cheat sheet briefly explains each pattern and how to use it.
 

@@ -19,7 +19,7 @@ Spring AI 通过集成 MCP 官方的 java sdk，让 Spring Boot 开发者可以�
 
 区别于此类公共服务，Spring AI Alibaba MCP 解决的是企业内部 MCP 服务的部署与访问架构问题，接下来我们通过一个 Agent 的开发示例，一起来看一下 Spring AI Alibaba MCP 的整体架构。
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/img.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/3334a0e0172db715dca11696.webp)
 
 在整个系统中，我们有一个使用 Spring AI Alibaba 开发的 MCP Server 应用，它为企业内提供机票预订的服务，该应用部署在多个实例，在实例启动过程中，Spring AI Alibaba 框架会将当前 IP 实例、工具列表等元数据注册到 Nacos，机票助手是一个基于 Spring AI Alibaba 开发的智能体应用，借助 Spring AI Alibaba 封装的分布式 MCP 能力，机票助手能够动态感知 MCP 订票系统的实例变化、工具变化，并基于内置的负载均衡策略对多个 MCP 实例节点发起调用。
 
@@ -40,7 +40,7 @@ Spring AI 通过集成 MCP 官方的 java sdk，让 Spring Boot 开发者可以�
 1. 作为 server，该应用是一个标准的 MCP server，对外发布 Agent 可以使用的 MCP Tool。
 2. 作为 client，该应用负责转发 MCP 请求到后端应用，它使用 HttpClient 或 Dubbo 消费后端的存量应用。
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/saa-mcp-proxy.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/6b1d91c451fd5ea3a5e1eccf.webp)
 
 以下是一个代码片段，展示如何在新开发的 MCP Server 应用中定义 MCP 服务并代理转发到后端微服务（rest 或 dubbo）：
 
@@ -69,14 +69,14 @@ public Order getAirQuality(@ToolParam(description = "订单号") String orderId)
 
 以下是使用 Spring AI Alibaba 开发的整体架构图：
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/img_1.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/4788afcdb29770f7118305e4.webp)
 
 ## 完整开发指南
 以下示例完整源码地址：[https://github.com/springaialibaba/spring-ai-alibaba-examples/tree/main/spring-ai-alibaba-mcp-example/starter-example](https://github.com/springaialibaba/spring-ai-alibaba-examples/tree/main/spring-ai-alibaba-mcp-example/starter-example)
 
 首先，您需要安装部署 Nacos，访问 Nacos Server 控制台，创建 MCP 服务专属的命名空间 `nacos-default-mcp`。
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/img_2.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/cb35b40b81bacb687f80f7a1.webp)
 
 注册 `nacos-default-mcp` 命名空间后，记住命名空间 ID：9ba5f1aa-b37d-493b-9057-72918a40ef35
 
@@ -149,11 +149,11 @@ logging:
 ##### 效果演示
 打开 Nacos 控制台，可以看到 MCP Server 自动注册服务与实例信息。
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/img_3.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/93793416f0fa93d7a24a8ed4.webp)
 
 打开 Nacos 控制台，可以查看 MCP Server 自动注册上来的元数据信息
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/img_4.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/56b501b17dd1b0cf85aeeb12.webp)
 
 ### 开发 Spring AI Alibaba MCP Client
 
@@ -272,11 +272,11 @@ ToolCallback[] toolCallbacks = toolCallbackProvider.getToolCallbacks();
 ##### 效果演示
 MCP Client 注入
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/img_5.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/6f69e0812f7f9d4920b02c79.webp)
 
 ToolCallbackProvider 注入
 
-![Spring AI Alibaba MCP Nacos](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-nacos/img_6.png)
+![Spring AI Alibaba MCP Nacos](../../../_assets/f085491376b80cabb3d0a500.webp)
 
 ## 总结
 Spring AI Alibaba MCP 联合 Nacos，解决了企业级 AI Agent 的应用与落地场景中 MCP 分布式部署与动态更新的关键问题，其中包括流量的负载均衡、节点变更动态感知等关键解决方案。

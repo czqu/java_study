@@ -11,7 +11,7 @@ tags:
   - Microservices
 ---
 
-![](https://assets.bytebytego.com/diagrams/0074-api-gateway-101.png)
+![](../../../../_assets/e12190a80bf6eed4b2758f71.webp)
 
 An API gateway is a server that acts as an API front-end, receiving API requests, enforcing throttling and security policies, passing requests to the back-end service, and then returning the appropriate result to the client.
 

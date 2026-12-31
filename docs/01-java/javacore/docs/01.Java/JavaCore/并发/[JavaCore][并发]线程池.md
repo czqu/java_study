@@ -49,7 +49,7 @@ Executor 框架核心 API 如下：
 - `ScheduledThreadPoolExecutor` - `ScheduledExecutorService` 接口的实现，一个可定时调度任务的线程池。
 - `Executors` - 可以通过调用 `Executors` 的静态工厂方法来创建线程池并返回一个 `ExecutorService` 对象。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/concurrent/exexctor-uml.png)
+![](../../../../../../_assets/c2f4e472cacc26942fcb880c.png)
 
 ### Executor
 
@@ -215,7 +215,7 @@ private static final int TERMINATED =  3 << COUNT_BITS;
     - `workerCount` 为 0；
     - 设置 `TIDYING` 状态成功。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/e926fa2451744708b1bcaee5b301c6ad.png)
+![](../../../../../../_assets/271dd77961455f8265b1589f.webp)
 
 ### 其他重要方法
 
@@ -321,7 +321,7 @@ public void execute(Runnable command) {
 3. 如果 `workerCount >= corePoolSize && workerCount < maximumPoolSize`，且线程池内的阻塞队列已满，则创建并启动一个线程来执行新提交的任务；
 4. 如果`workerCount >= maximumPoolSize`，并且线程池内的阻塞队列已满，则根据拒绝策略来处理该任务，默认的处理方式是直接抛异常。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/495409421cd54f0289115628bf09ec32.png)
+![](../../../../../../_assets/fe2333251710770c0e48b175.webp)
 
 在 `execute` 方法中，多次调用 `addWorker` 方法。`addWorker` 这个方法主要用来创建新的工作线程，如果返回 true 说明创建和启动工作线程成功，否则的话返回的就是 false。
 
@@ -691,13 +691,13 @@ server.tomcat.max-threads=1
 
 JDK 原生线程池 `ThreadPoolExecutor` 提供了如下几个 public 的 setter 方法，如下图所示：
 
-![图 19 JDK 线程池参数设置接口](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/55b3b306167a4c0a84b27bd86e409da7.png)
+![图 19 JDK 线程池参数设置接口](../../../../../../_assets/c5428f83eed59e2e10b342b4.webp)
 
 JDK 允许线程池使用方通过 `ThreadPoolExecutor` 的实例来动态设置线程池的核心策略。
 
 重点是基于这几个 `public` 方法，我们只需要维护 `ThreadPoolExecutor` 的实例，并且在需要修改的时候拿到实例修改其参数即可。基于以上的思路，美团实现了线程池参数的动态化、线程池参数在管理平台可配置可修改，其效果图如下图所示：
 
-![图 21 可动态修改线程池参数](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/9be2af0749aa4d9f8daa515fa612d738.png)
+![图 21 可动态修改线程池参数](../../../../../../_assets/2524e3506ed3e078bd0597d9.webp)
 
 如果我们的项目也想要实现这种效果的话，可以借助现成的开源项目：
 

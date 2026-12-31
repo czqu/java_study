@@ -15,11 +15,11 @@ aliases:
 
 下图展示了调试 Kubernetes 集群中 Pod 的完整流程，帮助你理清排查思路。先用 `kubectl get pods` 与 `kubectl describe pod` 确认 Pod 状态，再按状态走不同的排查路径。Pod 处于等待（Pending）状态时，依次检查节点、配额、污点、资源限制、PVC 与调度器事件：
 
-![调试 Pod 处于等待状态的流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/debugging-kubernetes/pod-pending-debug-path.svg)
+![调试 Pod 处于等待状态的流程](../../../../_assets/1e5c704822fa6a381953c07b.svg)
 
 Pod 已在运行但工作异常时，依次检查应用日志、Service 与 Ingress 配置、网络策略、网络追踪与外部依赖：
 
-![调试 Pod 正在运行但工作异常的流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/debugging-kubernetes/pod-running-debug-path.svg)
+![调试 Pod 正在运行但工作异常的流程](../../../../_assets/ef83889cd8db6af579fa09b7.svg)
 
 ## 基础状态检查
 

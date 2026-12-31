@@ -10,13 +10,13 @@
 
 - 搜索插件仓库，安装插件`Lombok`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_01.png)
+![](../../../../_assets/a5fa644442f53be2bb1986a1.png)
 
 - 将项目下载到本地，然后直接打开。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_02.png)
+![](../../../../_assets/b59aa688cd8a76f863d635fc.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_03.png)
+![](../../../../_assets/848541df2773e9215803ae48.png)
 
 ## Mysql
 
@@ -30,21 +30,21 @@
 
 - 下载Redis,下载地址：https://github.com/MicrosoftArchive/redis/releases
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_04.png)
+![](../../../../_assets/f3bb1056429cbe148da8c8a1.png)
 
 - 下载完后解压到指定目录；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_05.png)
+![](../../../../_assets/e96ad8d3a9827c6397323295.png)
 
 - 在当前地址栏输入cmd后，执行redis的启动命令：`redis-server.exe redis.windows.conf`
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_06.png)
+![](../../../../_assets/6ddbca1689e2d4d79286abd2.png)
 
 ## Elasticsearch
 
 - 下载Elasticsearch`7.6.2`的zip包，并解压到指定目录，下载地址：https://www.elastic.co/cn/downloads/past-releases/elasticsearch-7-6-2
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_07.png)
+![](../../../../_assets/3373da965b95945e537614d8.png)
 
 - 安装中文分词插件，在`elasticsearch-7.6.2\bin`目录下执行以下命令：
 
@@ -52,35 +52,35 @@
 elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v7.6.2/elasticsearch-analysis-ik-7.6.2.zip
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_08.png)
+![](../../../../_assets/0068e809c18c088e7f5535eb.png)
 
 - 运行bin目录下的`elasticsearch.bat`启动Elasticsearch服务。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_09.png)
+![](../../../../_assets/af02769713181982b2818408.png)
 
 ## Kibana
 
 - 下载Kibana，作为访问Elasticsearch的客户端，请下载`7.6.2`版本的zip包，并解压到指定目录，下载地址：https://www.elastic.co/cn/downloads/past-releases/kibana-7-6-2
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_10.png)
+![](../../../../_assets/2538185e40acf252b65d9077.png)
 
 - 运行bin目录下的`kibana.bat`，启动Kibana服务；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_11.png)
+![](../../../../_assets/12daf02eeb1144cb246c0e93.png)
 
 - 打开Kibana的用户界面，访问地址：http://localhost:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_12.png)
+![](../../../../_assets/3b20e13ba46264a0ed40ed58.png)
 
 ## Logstash
 
 - 下载Logstash，用于收集日志，请下载`7.6.2`版本的zip包，并解压到指定目录，下载地址：https://www.elastic.co/cn/downloads/past-releases/logstash-7-6-2
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_13.png)
+![](../../../../_assets/ef7f10aa3404d4dbffc37788.png)
 
 - 将Logstash的配置文件`logstash.conf`拷贝到安装目录的`bin`目录下，配置文件地址：https://github.com/macrozheng/mall/blob/master/document/elk/logstash.conf
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_14.png)
+![](../../../../_assets/9fe96fc8fc8089a9de93d8ae.png)
 
 - Logstash需要安装json_lines插件。
 
@@ -98,27 +98,27 @@ logstash -f logstash.conf
 
 - 下载MongoDB安装包，选择`Windows x64`版本安装，下载地址：https://www.mongodb.com/download-center/community
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_15.png)
+![](../../../../_assets/b8b86139ce4ee522cdd0f39a.png)
 
 - 运行MongoDB安装包并选择自定义安装，设置好安装路径；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_16.png)
+![](../../../../_assets/b4b5dd6c3f00272d0a8e5cf4.png)
 
 - 配置MongoDB，让MongoDB作为服务运行，并配置好数据目录和日志目录；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_17.png)
+![](../../../../_assets/b392d3718266f338ecb3ff8f.png)
 
 - 取消MongoDB Compass的安装选项（不取消安装极慢），需要可自行安装；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_18.png)
+![](../../../../_assets/f405b1927d15f45268a1a267.png)
 
 - 双击`mongo.exe`可以运行MongoDB自带客户端，操作MongoDB；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_19.png)
+![](../../../../_assets/36f57f33db8a9a64573e20ea.png)
 
 - 连接成功后会显示如下信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_20.png)
+![](../../../../_assets/d5fa931b534abf7120150d3d.png)
 
 - 如果需要移除MongoDB服务，只需使用管理员权限运行`cmd`工具，并输入如下命令。
 
@@ -128,33 +128,33 @@ sc.exe delete MongoDB
 
 - 下载客户端工具`Robo 3T`，下载地址：https://robomongo.org/download
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_21.png)
+![](../../../../_assets/4b88c13a3ffc361ac10fc7cb.webp)
 
 - 下载完成后解压，双击`robo3t.exe`即可使用；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_22.png)
+![](../../../../_assets/7a3716a82f616ba48e64067e.png)
 
 - 之后创建一个到MongoDB的连接；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_23.png)
+![](../../../../_assets/66d83253a46e8cc2c4d75e24.png)
 
 - 创建连接成功以后，就可以操作MongoDB了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_24.png)
+![](../../../../_assets/a641eef30a0c3b5ee9e0a6ba.png)
 
 ## RabbitMQ
 
 - 安装Erlang，下载地址：http://erlang.org/download/otp_win64_21.3.exe
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_25.png)
+![](../../../../_assets/ca8546a1bfc4009176e21b44.png)
 
 - 安装RabbitMQ，下载地址：https://dl.bintray.com/rabbitmq/all/rabbitmq-server/3.7.14/rabbitmq-server-3.7.14.exe
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_26.png)
+![](../../../../_assets/85303a24fbda0f86256cbb54.png)
 
 - 安装完成后，进入RabbitMQ安装目录下的sbin目录
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_27.png)
+![](../../../../_assets/032eb75c4a4caad19bc0bf92.png)
 
 - 在地址栏输入cmd并回车启动命令行，然后输入以下命令启动管理功能：
 
@@ -162,29 +162,29 @@ sc.exe delete MongoDB
 rabbitmq-plugins enable rabbitmq_management
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_28.png)
+![](../../../../_assets/5f85cade81db999461ed985b.png)
 
 - 访问地址查看是否安装成功：http://localhost:15672/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_29.png)
+![](../../../../_assets/56a54ec6bfb61bc74c7ab591.png)
 
 - 输入账号密码并登录：guest guest
 
 - 创建帐号并设置其角色为管理员：mall mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_30.png)
+![](../../../../_assets/88ce83da612a74da4c6a452b.png)
 
 - 创建一个新的虚拟host为：/mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_31.png)
+![](../../../../_assets/8220cac4d7415beb7f39cb57.png)
 
 - 点击mall用户进入用户配置页面
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_32.png)
+![](../../../../_assets/5248b5a72b9d7517559c02b3.png)
 
 - 给mall用户配置该虚拟host的权限
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_33.png)
+![](../../../../_assets/df67b8d920622fac08291285.png)
 
 - 至此，RabbitMQ的安装和配置完成。
 
@@ -200,37 +200,37 @@ rabbitmq-plugins enable rabbitmq_management
 
 - 点击网页右上角控制台按钮进入控制台；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_34.png)
+![](../../../../_assets/13c771135e1cca0837218139.png)
 
 - 选择我的云产品中的对象存储OSS；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_35.png)
+![](../../../../_assets/5d57712f41c3b961f198b154.png)
 
 - 点击左侧存储空间的加号新建存储空间；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_36.png)
+![](../../../../_assets/a28dd976e033e9579d315808.png)
 
 - 新建存储空间并设置读写权限为公共读。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_37.png)
+![](../../../../_assets/76280073d893f0e38f32c84c.png)
 
 ### 跨域资源共享（CORS）的设置
 
 - 选择一个存储空间，打开其基础设置；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_38.png)
+![](../../../../_assets/51f50bb55ee15c4749ae3d86.png)
 
 - 点击跨越设置的设置按钮；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_39.png)
+![](../../../../_assets/3aa106181ce70c08eb4f9e84.png)
 
 - 点击创建规则；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_40.png)
+![](../../../../_assets/cbd13247c3d152c275635e86.png)
 
 - 进行跨域规则设置；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_windows_deploy_41.png)
+![](../../../../_assets/65656de00d8a38f11a453e1b.png)
 
 ## mall-admin
 

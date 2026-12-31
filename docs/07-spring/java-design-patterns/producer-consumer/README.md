@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Producer-Consumer sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/producer-consumer/etc/producer-consumer-sequence-diagram.png)
+![Producer-Consumer sequence diagram](../../../_assets/99d108d681c88d7e15884ee2.webp)
 
 ## Programmatic Example of Producer-Consumer Pattern in Java
 

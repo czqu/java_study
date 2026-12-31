@@ -9,7 +9,7 @@ TiFlash 默认使用存算一体的架构进行部署，即 TiFlash 节点既是
 
 ## 架构介绍
 
-![TiFlash Write and Compute Separation Architect](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tiflash/tiflash-s3.png)
+![TiFlash Write and Compute Separation Architect](../../../_assets/3ca30ac0ca7d6a5cc44b82b4.webp)
 
 如图，在存算分离架构中，TiFlash 原有进程的不同部分的功能，被拆分到两种不同的节点中，分别是 Write Node 和 Compute Node。这两种节点可以分别部署，各自扩展，即你可以选择部署任意数量的 Write Node 或者 Compute Node。
 

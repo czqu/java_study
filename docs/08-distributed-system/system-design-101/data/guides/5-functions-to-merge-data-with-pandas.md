@@ -11,7 +11,7 @@ tags:
   - Data Manipulation
 ---
 
-![](https://assets.bytebytego.com/diagrams/0192-five-pandas.jpg)
+![](../../../../_assets/d1b55d442a758f36b0f27d98.webp)
 
 How do we quickly merge data without Microsoft Excel?
 

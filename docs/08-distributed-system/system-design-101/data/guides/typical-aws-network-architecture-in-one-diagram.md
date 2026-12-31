@@ -11,7 +11,7 @@ tags:
   - Cloud Architecture
 ---
 
-![No alternative text description for this image](https://assets.bytebytego.com/diagrams/0123-typical-aws-network-architecture.png)
+![No alternative text description for this image](../../../../_assets/a61cf14fe3ab421725c68f6f.webp)
 
 Amazon Web Services (AWS) offers a comprehensive suite of networking services designed to provide businesses with secure, scalable, and highly available network infrastructure. AWS's network architecture components enable seamless connectivity between the internet, remote workers, corporate data centers, and within the AWS ecosystem itself.
 

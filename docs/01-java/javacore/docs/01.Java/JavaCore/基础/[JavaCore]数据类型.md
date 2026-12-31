@@ -24,7 +24,7 @@ Java 中的数据类型分为两大类：
 - **值类型（基本数据类型）**：直接存储数值，存储在栈中，包括 8 种基本类型。
 - **引用类型**：存储对象的内存地址引用，包括类、接口、数组、String 等。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/04/2870d86f26494e0f884ef53d67c7f660.png)
+![](../../../../../../_assets/3392df41cedbd0038b72a23a.png)
 
 ## 数据类型分类
 

@@ -24,13 +24,13 @@ Kubebuilder 是一个用于通过自定义资源定义（CRD）构建 Kubernetes
 
 下图展示了 Kubebuilder 的系统架构及其主要组件：
 
-![Kubebuilder 系统架构：从 CLI 到集群](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/kubebuilder/kubebuilder-architecture.svg)
+![Kubebuilder 系统架构：从 CLI 到集群](../../../../_assets/07a3792f0e1727c8a19e05fd.svg)
 
 ### 插件系统机制
 
 Kubebuilder 的插件系统是其可扩展性的核心。插件实现了 CLI 命令所需的各种接口，支持核心功能和可选扩展：
 
-![Kubebuilder 插件系统：接口与实现者](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/kubebuilder/plugin-system-interfaces.svg)
+![Kubebuilder 插件系统：接口与实现者](../../../../_assets/5f578b1e6321a01c9d0bdc1d.svg)
 
 Go v4 插件实现了完整的 `plugin.Full` 接口，支持项目初始化、新建 API 资源、新建 Webhook 及编辑资源。可选插件则针对镜像部署、Helm Chart 管理等场景扩展功能。
 
@@ -38,7 +38,7 @@ Go v4 插件实现了完整的 `plugin.Full` 接口，支持项目初始化、�
 
 Kubebuilder 提供了结构化的开发流程，便于构建高质量的 Controller：
 
-![Kubebuilder 开发与部署流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/kubebuilder/dev-deploy-workflow.svg)
+![Kubebuilder 开发与部署流程](../../../../_assets/eca6492d3cbbc03944dc1642.svg)
 
 典型流程包括：
 
@@ -75,13 +75,13 @@ Kubebuilder 提供了结构化的开发流程，便于构建高质量的 Control
 
 下图展示了 Kubebuilder 的关键对象关系：
 
-![Kubebuilder 核心对象模型](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/kubebuilder/core-object-model.svg)
+![Kubebuilder 核心对象模型](../../../../_assets/77da2720ab3edd8dda77b0e2.svg)
 
 ### 控制器运行时机制
 
 Kubebuilder 项目基于 controller-runtime 库，核心组件如下：
 
-![controller-runtime 运行时组件](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/kubebuilder/controller-runtime-components.svg)
+![controller-runtime 运行时组件](../../../../_assets/074c76eef4837046ce505b0c.svg)
 
 Manager 是核心，负责：
 
@@ -116,7 +116,7 @@ Kubebuilder 项目通过 controller-runtime 默认支持如下指标，可集成
 
 Kubebuilder 提供完善的测试能力：
 
-![Kubebuilder 测试体系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/kubebuilder/testing-system.svg)
+![Kubebuilder 测试体系](../../../../_assets/3d4c691e800d89da628bd61b.svg)
 
 - 单元测试：针对函数逻辑
 - 集成测试：使用 envtest 启动 API Server
@@ -130,7 +130,7 @@ Kubebuilder 提供完善的测试能力：
 
 下图为 Kubebuilder 项目初始化流程：
 
-![Kubebuilder 项目初始化流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/kubebuilder/project-init-flow.svg)
+![Kubebuilder 项目初始化流程](../../../../_assets/612e93c7db60f55c17dc5701.svg)
 
 创建项目：
 

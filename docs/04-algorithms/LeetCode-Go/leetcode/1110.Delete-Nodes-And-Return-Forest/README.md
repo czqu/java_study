@@ -12,7 +12,7 @@ Return the roots of the trees in the remaining forest. You may return the result
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2019/07/01/screen-shot-2019-07-01-at-53836-pm.png](https://assets.leetcode.com/uploads/2019/07/01/screen-shot-2019-07-01-at-53836-pm.png)
+![https://assets.leetcode.com/uploads/2019/07/01/screen-shot-2019-07-01-at-53836-pm.png](../../../../_assets/d96c6ffc351b188ca2bc5569.webp)
 
 ```
 Input: root = [1,2,3,4,5,6,7], to_delete = [3,5]

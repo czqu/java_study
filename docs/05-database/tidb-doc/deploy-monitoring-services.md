@@ -275,7 +275,7 @@ url = https://grafana.net
 
 在顶部菜单中，点击 **New dashboard**，选择要查看的面板。
 
-![view dashboard](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/view-dashboard.png)
+![view dashboard](../../_assets/af88ed040ff4abcb708fcf55.webp)
 
 可查看以下集群组件信息：
 

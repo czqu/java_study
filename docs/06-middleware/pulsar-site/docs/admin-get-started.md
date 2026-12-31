@@ -19,7 +19,7 @@ Pulsar admin interfaces let you administer clusters: create, update, delete and 
 | **Java Library** | [Java admin API Javadoc](@pulsar:javadoc:admin@/) | You manage Pulsar from Java applications or tests. The client is the `org.apache.pulsar:pulsar-client-admin` artifact. |
 | **Go Library** | [`pulsaradmin` package](https://pkg.go.dev/github.com/apache/pulsar-client-go/pulsaradmin) of the Go client | You manage Pulsar from Go applications, for example a Kubernetes operator. |
 
-![Pulsar admin interfaces](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/admin-api-tools.svg)
+![Pulsar admin interfaces](../../../_assets/63baf4a134c93ddbc7f26e6c.svg)
 
 The REST API deserves a closer look, because it is what the other interfaces are built on and the right choice when the CLI or the Java client does not fit:
 

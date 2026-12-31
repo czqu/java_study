@@ -16,7 +16,7 @@ Elasticsearch是一个基于Lucene的搜索服务器。它提供了一个分布�
 
 - 下载Elasticsearch 6.2.2的zip包，并解压到指定目录，下载地址：https://www.elastic.co/cn/downloads/past-releases/elasticsearch-6-2-2
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_01.png)
+![](../../../../_assets/48daf958598ca28109efb6ed.webp)
 
 - 安装中文分词插件，在elasticsearch-6.2.2\bin目录下执行以下命令；
 
@@ -24,25 +24,25 @@ Elasticsearch是一个基于Lucene的搜索服务器。它提供了一个分布�
 elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v6.2.2/elasticsearch-analysis-ik-6.2.2.zip
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_02.png)
+![](../../../../_assets/3dcb5bb547887d0770cafdff.png)
 
 - 运行bin目录下的elasticsearch.bat启动Elasticsearch；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_03.png)
+![](../../../../_assets/ba3cb8e0a15dbd970b2c7d3a.webp)
 
 #### Kibana
 
 - 下载Kibana,作为访问Elasticsearch的客户端，请下载6.2.2版本的zip包，并解压到指定目录，下载地址：https://artifacts.elastic.co/downloads/kibana/kibana-6.2.2-windows-x86_64.zip
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_04.png)
+![](../../../../_assets/021b88954e3db983872c04bc.webp)
 
 - 运行bin目录下的kibana.bat，启动Kibana的用户界面
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_05.png)
+![](../../../../_assets/0d7fe0a108eeb71112e8d060.webp)
 
 - 访问[http://localhost:5601](http://localhost:5601) 即可打开Kibana的用户界面：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_06.png)
+![](../../../../_assets/362cad7b727a1d40b7e800ed.webp)
 
 ### Linux下的安装
 
@@ -88,7 +88,7 @@ docker restart elasticsearch
 
 - 访问会返回版本信息：[http://192.168.3.101:9200/](http://192.168.3.101:9200/)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_07.png)
+![](../../../../_assets/b10f5b79e396b6d67c43e3d6.png)
 
 #### Kibina
 
@@ -109,7 +109,7 @@ docker run --name kibana -p 5601:5601 \
 
 - 访问地址进行测试：[http://192.168.3.101:5601](http://192.168.3.101:5601)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_08.png)
+![](../../../../_assets/100bc368bda360ca8792d821.webp)
 
 ## 相关概念
 
@@ -489,7 +489,7 @@ POST /bank/account/_bulk
 ......省略若干条数据
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_09.png)
+![](../../../../_assets/e898467be13398c7e21ed73f.png)
 
 - 导入完成后查看索引信息，可以发现`bank`索引中已经创建了1000条文档。
 
@@ -513,7 +513,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_10.png)
+![](../../../../_assets/ef8a426a0f73a4ccf8312f21.webp)
 
 - 分页搜索，`from`表示偏移量，从0开始，`size`表示每页显示的数量；
 
@@ -526,7 +526,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_11.png)
+![](../../../../_assets/e1952ccda33351473ee1433f.png)
 
 - 搜索排序，使用`sort`表示，例如按`balance`字段降序排列；
 
@@ -538,7 +538,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_12.png)
+![](../../../../_assets/cae52bb51dbb6f3e6b14284a.webp)
 
 - 搜索并返回指定字段内容，使用`_source`表示，例如只返回`account_number`和`balance`两个字段内容：
 
@@ -550,7 +550,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_13.png)
+![](../../../../_assets/21c9a37381d5405c7777f949.webp)
 
 ### 条件搜索
 
@@ -567,7 +567,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_14.png)
+![](../../../../_assets/0ae50ccfd5bae70c9b57c9fa.webp)
 
 - 文本类型字段的条件搜索，例如搜索`address`字段中包含`mill`的文档，对比上一条搜索可以发现，对于数值类型`match`操作使用的是精确匹配，对于文本类型使用的是模糊匹配；
 
@@ -586,7 +586,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_15.png)
+![](../../../../_assets/db7f27474b8ddf511410fce1.webp)
 
 - 短语匹配搜索，使用`match_phrase`表示，例如搜索`address`字段中同时包含`mill`和`lane`的文档：
 
@@ -601,7 +601,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_16.png)
+![](../../../../_assets/be7df34b6f6880e2ad462c34.webp)
 
 ### 组合搜索
 
@@ -621,7 +621,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_16.png)
+![](../../../../_assets/be7df34b6f6880e2ad462c34.webp)
 
 - 组合搜索，`should`表示满足其中任意一个，搜索`address`字段中包含`mill`或者`lane`的文档；
 
@@ -639,7 +639,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_17.png)
+![](../../../../_assets/404d755f7b24f4c522cc1014.webp)
 
 - 组合搜索，`must_not`表示同时不满足，例如搜索`address`字段中不包含`mill`且不包含`lane`的文档；
 
@@ -657,7 +657,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_18.png)
+![](../../../../_assets/8e72522ffd4811dd4b777e34.webp)
 
 - 组合搜索，组合`must`和`must_not`，例如搜索`age`字段等于`40`且`state`字段不包含`ID`的文档；
 
@@ -677,7 +677,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_19.png)
+![](../../../../_assets/75341612d13f1af2cab21711.webp)
 
 ### 过滤搜索
 
@@ -702,7 +702,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_20.png)
+![](../../../../_assets/bd56eba49d89c62a5dc82fa4.webp)
 
 ### 搜索聚合
 
@@ -722,7 +722,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_21.png)
+![](../../../../_assets/e098599c40ec0d0f02ba414a.webp)
 
 - 嵌套聚合，例如对`state`字段进行聚合，统计出相同`state`的文档数量，再统计出`balance`的平均值；
 
@@ -747,7 +747,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_22.png)
+![](../../../../_assets/a95fb1dd07123d5b9b039856.webp)
 
 - 对聚合搜索的结果进行排序，例如按`balance`的平均值降序排列；
 
@@ -775,7 +775,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_23.png)
+![](../../../../_assets/c71242bc311b2ff4855f763d.webp)
 
 - 按字段值的范围进行分段聚合，例如分段范围为`age`字段的`[20,30]` `[30,40]` `[40,50]`，之后按`gender`统计文档个数和`balance`的平均值；
 
@@ -821,7 +821,7 @@ GET /bank/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_start_24.png)
+![](../../../../_assets/794d1d237138188610d1da78.webp)
 
 ## 参考资料
 

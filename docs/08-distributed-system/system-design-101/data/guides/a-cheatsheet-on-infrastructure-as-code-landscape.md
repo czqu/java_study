@@ -11,7 +11,7 @@ tags:
   - "DevOps"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0063-a-cheatsheet-on-infrastructure-as-code-landscape.png)
+![](../../../../_assets/203c7f1d0a6b3d00a4748c53.webp)
 
 Scalable infrastructure provisioning provides several benefits related to availability, scalability, repeatability, and cost-effectiveness.
 

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-![架构图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/controller_design_2.png)
+![架构图](../../../../../_assets/0cd6f647389f3746d3227684.webp)
 
 This document mainly introduces how to quickly build a RocketMQ cluster that supports automatic master-slave switch, as shown in the above diagram. The main addition is the Controller component, which can be deployed independently or embedded in the NameServer.
 
@@ -64,7 +64,7 @@ $ sh bin/mqadmin getSyncStateSet -a localhost:9878 -b broker-a
 
 If successful, you should see the following content：
 
-![image-20220605205259913](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/quick-start/syncstateset.png)
+![image-20220605205259913](../../../../../_assets/cf12f8f6291f81f354bc4623.png)
 
 ### Query BrokerEpoch
 
@@ -78,7 +78,7 @@ $ sh bin/mqadmin getBrokerEpoch -n localhost:9876 -b broker-a
 
 If successful, you should see the following content：
 
-![image-20220605205247476](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/quick-start/epoch.png)
+![image-20220605205247476](../../../../../_assets/67180f776a751fdefe0dffa9.png)
 
 ## Switch
 
@@ -101,7 +101,7 @@ $ sh bin/mqadmin getSyncStateSet -a localhost:9878 -b broker-a
 
 The master has switched.
 
-![image-20220605211244128](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/quick-start/changemaster.png)
+![image-20220605211244128](../../../../../_assets/fc24efe50e95e74d90b148b2.png)
 
 
 

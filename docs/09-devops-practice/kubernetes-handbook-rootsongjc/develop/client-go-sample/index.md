@@ -252,7 +252,7 @@ kubectl get pods -l app=nginx-app -w
 
 通过 Dashboard 可直观查看 Deployment 状态、Pod 状态、事件日志和滚动更新历史。
 
-![Kubernetes Dashboard 监控界面](https://assets.jimmysong.io/images/book/kubernetes-handbook/develop/client-go-sample/kubernetes-client-go-sample-update.webp)
+![Kubernetes Dashboard 监控界面](../../../../_assets/e48dfbcb241c58d8dca40d2c.webp)
 {width=1536 height=547}
 
 ## 最佳实践

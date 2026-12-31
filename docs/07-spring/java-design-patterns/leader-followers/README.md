@@ -31,7 +31,7 @@ In plain words
 
 Sequence diagram
 
-![Leader-Followers Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/leader-followers/etc/leader-followers-sequence-diagram.png)
+![Leader-Followers Sequence Diagram](../../../_assets/bc339446e4b0adf4a279b9c3.webp)
 
 ## Programmatic Example of Leader-Followers Pattern in Java
 

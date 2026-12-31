@@ -13,7 +13,7 @@ tags:
 
 Have you noticed that the largest incidents are usually caused by something very small?
 
-![](https://assets.bytebytego.com/diagrams/0316-reliciency-patterns.jpg)
+![](../../../../_assets/3bd4751a389d429287b23198.webp)
 
 A minor error starts the snowball effect that keeps building up. Suddenly, everything is down.
 

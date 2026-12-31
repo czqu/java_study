@@ -279,7 +279,7 @@ access only to a portion of the entire table. The argument declaration decides a
 co-location of data. Conceptually, tables can be processed either "per row" (i.e. with row semantics) or "per set"
 (i.e. with set semantics).
 
-{{<img alt="PTF Table Semantics" src="https://raw.githubusercontent.com/apache/flink/5d9cdeb901338b31da7b459fc92a036d02b4a945/docs/static/fig/table-streaming/ptf_table_semantics.png" width="80%">}}
+{{<img alt="PTF Table Semantics" src="../../../../../../../_assets/2098808f39b39eb81fe20ce3.webp" width="80%">}}
 
 *Note*: Accessing, in this context, means that the individual rows are streamed through the virtual processor. It is
 the responsibility of the PTF to store past events for repeated access using state.

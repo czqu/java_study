@@ -11,7 +11,7 @@ tags:
   - "Data Streaming"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0368-top-5-kafka-use-cases.png)
+![](../../../../_assets/92bae451e8065b6dcb2cdd7f.webp)
 
 Kafka was originally built for massive log processing. It retains messages until expiration and lets consumers pull messages at their own pace.
 

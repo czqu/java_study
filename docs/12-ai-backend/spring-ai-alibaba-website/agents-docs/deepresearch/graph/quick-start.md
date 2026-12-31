@@ -49,15 +49,15 @@ DeepResearch/
 
 ## 🧩 系统架构
 
-![](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/deepresearch/deepresearch-architecture-zh.gif)
+![](../../../../../_assets/0e53130774c801ae1bf113ac.webp)
 
 ## 🔍 运行示例
 
 [演示视频](https://yingziimage.oss-cn-beijing.aliyuncs.com/video/deep_research.mov)
 
-![](https://yingziimage.oss-cn-beijing.aliyuncs.com/img/image-20251001121713795.png)
+![](../../../../../_assets/1d1bc4c30b029507328ff468.webp)
 
-![](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/deepresearch/deepresearch-system.png)
+![](../../../../../_assets/f0ada3ddba6fbdb6d5d24e4b.webp)
 
 ## 🚀 快速开始
 

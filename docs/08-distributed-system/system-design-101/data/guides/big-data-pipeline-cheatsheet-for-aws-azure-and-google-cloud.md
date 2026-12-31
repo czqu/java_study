@@ -11,7 +11,7 @@ tags:
   - "Cloud Computing"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0086-big-data-pipeline-cheatsheet-for-aws-azure-and-gcp.png)
+![](../../../../_assets/4c25c1f98012295648100e60.webp)
 
 Each platform offers a comprehensive suite of services that cover the entire lifecycle:
 

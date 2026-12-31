@@ -53,7 +53,7 @@ TiDB 是一个兼容 MySQL 的数据库。[Navicat](https://www.navicat.com) 是
 
 5. 启动 Navicat Premium，点击左上角的 **Connection**，在 **Vendor Filter** 中勾选 **PingCAP**，并双击右侧面板中的 **TiDB**。
 
-    ![Navicat: add new connection](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-add-new-connection.png)
+    ![Navicat: add new connection](../../../_assets/b53b80f0c502bc584dc6329d.webp)
 
 6. 在 **New Connection (TiDB)** 对话框中，配置以下连接参数：
 
@@ -63,11 +63,11 @@ TiDB 是一个兼容 MySQL 的数据库。[Navicat](https://www.navicat.com) 是
     - **User Name**：输入从 TiDB Cloud 连接对话框中的得到的 `USERNAME` 参数。
     - **Password**：输入第 4 步中生成的密码。
 
-    ![Navicat: configure connection general panel for {{{ .starter }}}](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-connection-config-serverless-general.png)
+    ![Navicat: configure connection general panel for {{{ .starter }}}](../../../_assets/6a624a2ec6fab8e185313f66.webp)
 
 7. 点击 **SSL** 选项卡，选择 **Use SSL**，**Use authentication** 以及 **Verify server certificate against CA** 复选框。并在 **CA Certificate** 字段中填入从 TiDB Cloud 连接对话框中获取的 `CA` 文件路径。
 
-    ![Navicat: configure connection SSL panel for {{{ .starter }}}](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-connection-config-serverless-ssl.png)
+    ![Navicat: configure connection SSL panel for {{{ .starter }}}](../../../_assets/00b0efecf673396083abfcfb.webp)
 
 8. 点击 **Test Connection** 以验证与你的目标 {{{ .starter }}} 或 Essential 实例的连接。
 
@@ -128,7 +128,7 @@ TiDB 是一个兼容 MySQL 的数据库。[Navicat](https://www.navicat.com) 是
 
 5. 启动 Navicat Premium，点击左上角的 **Connection**，在 **Vendor Filter** 中勾选 **PingCAP**，并双击右侧面板中的 **TiDB**。
 
-    ![Navicat: add new connection](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-add-new-connection.png)
+    ![Navicat: add new connection](../../../_assets/b53b80f0c502bc584dc6329d.webp)
 
 6. 在 **New Connection (TiDB)** 对话框中，配置以下连接参数：
 
@@ -138,11 +138,11 @@ TiDB 是一个兼容 MySQL 的数据库。[Navicat](https://www.navicat.com) 是
     - **User Name**: 输入从 TiDB Cloud 连接对话框中的得到的 `USERNAME` 参数。
     - **Password**：输入 TiDB Cloud Dedicated 集群的密码。
 
-    ![Navicat: configure connection general panel for TiDB Cloud Dedicated](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-connection-config-dedicated-general.png)
+    ![Navicat: configure connection general panel for TiDB Cloud Dedicated](../../../_assets/9a93f0ad153ab5441dcc7699.webp)
 
 7. 点击 **SSL** 选项卡，选择 **Use SSL**，**Use authentication** 以及 **Verify server certificate against CA** 复选框。然后，在 **CA Certificate** 字段中选择第 4 步下载的 CA 文件。
 
-    ![Navicat: configure connection SSL panel for TiDB Cloud Dedicated](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-connection-config-dedicated-ssl.png)
+    ![Navicat: configure connection SSL panel for TiDB Cloud Dedicated](../../../_assets/4c7585ec4404d87473d9a59c.webp)
 
 8. 点击 **Test Connection** 以验证与 TiDB Cloud Dedicated 集群的连接。
 
@@ -153,7 +153,7 @@ TiDB 是一个兼容 MySQL 的数据库。[Navicat](https://www.navicat.com) 是
 
 1. 启动 Navicat Premium，点击左上角的 **Connection**，在 **Vendor Filter** 中勾选 **PingCAP**，并双击右侧面板中的 **TiDB**。
 
-    ![Navicat: add new connection](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-add-new-connection.png)
+    ![Navicat: add new connection](../../../_assets/b53b80f0c502bc584dc6329d.webp)
 
 2. 在 **New Connection (TiDB)** 对话框中，配置以下连接参数：
 
@@ -163,7 +163,7 @@ TiDB 是一个兼容 MySQL 的数据库。[Navicat](https://www.navicat.com) 是
     - **User Name**：输入用于连接到 TiDB 的用户名。
     - **Password**：输入用于连接到 TiDB 的密码。
 
-    ![Navicat: configure connection general panel for self-hosted TiDB](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/navicat-premium-connection-config-self-hosted-general.png)
+    ![Navicat: configure connection general panel for self-hosted TiDB](../../../_assets/d60f982880d0c3bed7d7d393.webp)
 
 3. 点击 **Test Connection** 以验证与本地部署 TiDB 集群的连接。
 

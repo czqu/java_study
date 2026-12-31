@@ -36,7 +36,7 @@ FineBI 是一款商业智能产品，提供数据处理、即时分析、多维�
 
 1. 创建 FineBI 登录账户，并使用该账户登录。
 
-    ![login page](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-1.png)
+    ![login page](../../../../../_assets/e9c2c3d8be43ccf990c2f1f0.webp)
 
 2. 选择内置数据库作为 FineBI 的信息存储库。如需使用外部数据库，可参考官方文档：[https://help.fanruan.com/finebi/doc-view-437.html](https://help.fanruan.com/finebi/doc-view-437.html)
 
@@ -44,17 +44,17 @@ FineBI 是一款商业智能产品，提供数据处理、即时分析、多维�
     建议选择内置数据库作为帆软 BI 的信息存储库。此处选择的数据库类型并非用于查询分析的目标库，而是用于存储和维护 FineBI 模型、仪表盘等元信息的数据库，FineBI 需要对其进行增删改查操作。
     :::
 
-    ![select database](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-2.png)
+    ![select database](../../../../../_assets/5d2ddcca2d540e968d87fca5.webp)
 
 ### 第二步：创建 Doris 数据连接
 
 1. 进入「管理系统」，选择「数据连接」中的「数据库连接」，点击新建数据库连接。
 
-    ![data connection](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-3.png)
+    ![data connection](../../../../../_assets/debce6c3181b5698e0b9c678.webp)
 
 2. 在数据库连接类型选择界面中选择 **MySQL**。
 
-    ![select connection](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-4.png)
+    ![select connection](../../../../../_assets/78e645122b119f7e1d35cbfa.webp)
 
 3. 填写 Doris 数据库的连接信息，参数说明如下：
 
@@ -67,29 +67,29 @@ FineBI 是一款商业智能产品，提供数据处理、即时分析、多维�
     | Coding | Doris 集群中的编码格式 |
     | Name Database | Doris 集群中的目标数据库 |
 
-    ![connection information](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-5.png)
+    ![connection information](../../../../../_assets/2b6017c5343379d02d2dd34f.webp)
 
 4. 点击「测试连接」。若连接信息填写正确，将弹出连接成功提示。
 
-    ![connection test](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-6.png)
+    ![connection test](../../../../../_assets/43a2193f5335aac5ee4e28e2.webp)
 
 ### 第三步：创建数据模型
 
 1. 在「公共数据」中点击新建数据集。添加 Doris 数据集时，选择「数据库表」。
 
-    ![new dataset](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-7.png)
+    ![new dataset](../../../../../_assets/ffd858c277a933cafcbc94d3.webp)
 
 2. 在已建立的数据库连接下，选择需要导入的表。
 
-    ![select table](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-8.png)
+    ![select table](../../../../../_assets/a3581fa52ffb958fb74513c5.webp)
 
 3. 表导入完成后，需要对每个导入的表执行刷新操作。只有刷新后才能在分析主题中对该表进行数据分析。
 
-    ![refresh table](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-9.png)
+    ![refresh table](../../../../../_assets/31003fa5002b3493920157b0.webp)
 
 4. 在分析主题中添加导入的公共数据，即可按照业务逻辑进行罗盘分析与配置。
 
-    ![data analysis](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/finebi/bi-finebi-en-10.png)
+    ![data analysis](../../../../../_assets/9d84d62771b64bce5bfa48d8.webp)
 
 ## 常见问题
 

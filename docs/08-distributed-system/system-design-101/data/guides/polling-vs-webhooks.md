@@ -11,7 +11,7 @@ tags:
   - Webhooks
 ---
 
-![](https://assets.bytebytego.com/diagrams/0057-pooling-vs-webhook.png)
+![](../../../../_assets/3381182ee93536fc7fa7f386.webp)
 
 ## Polling
 

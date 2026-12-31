@@ -59,7 +59,7 @@ docker exec -it ollama ollama pull nomic-embed-text:latest
 
 在 open-webui 中调用 deepseek-r1:8b 模型：
 
-![open-webui 调用 deepseek-r1](https://mmbiz.qpic.cn/mmbiz_png/yvBJb5IiafvnUJ5aNUE53rKqL4sUK66mBF6cloRoSnEbxEicXG9UZa3psYtdKuQJNTRJCdANg5RraU3XApyvsLibQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+![open-webui 调用 deepseek-r1](../../../_assets/0213fc2589e1b9a671e9eef4.webp)
 
 ### 2.3 部署 Elasticsearch
 
@@ -330,11 +330,11 @@ public class AIRagController {
 
 ### 5.1 从 open-webui 直接调用
 
-![open-webui 直接调用](https://mmbiz.qpic.cn/mmbiz_png/yvBJb5IiafvnUJ5aNUE53rKqL4sUK66mBDHiaLSGibMNjlSqxxecdo5X7FMOvberwibw8yRaCL4DkwlrqOE71AGelQ/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+![open-webui 直接调用](../../../_assets/fb874c9d6a1cdf0cb3bebf05.webp)
 
 ### 5.2 调用 RAG 应用接口
 
-![RAG 应用接口](https://mmbiz.qpic.cn/mmbiz_png/yvBJb5IiafvnJwibFBKFTRTztDyV2G9fed9tyWxCkc8DqtgIU9ic8ZcRPhR98dHwicIUoiabJ2pKne95zISBfsQQszg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+![RAG 应用接口](../../../_assets/e9115ef5ab2e630b9be726cf.webp)
 
 ## 6. RAG 优化
 

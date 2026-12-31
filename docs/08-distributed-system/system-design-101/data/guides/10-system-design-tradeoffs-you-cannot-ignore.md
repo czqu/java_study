@@ -11,7 +11,7 @@ tags:
   - Tradeoffs
 ---
 
-![System Design Tradeoffs](https://assets.bytebytego.com/diagrams/0026-10-system-design-trade-offs-you-cannot-ignore.png)
+![System Design Tradeoffs](../../../../_assets/a516992b93ab5dc1965cd19a.webp)
 
 If you don’t know trade-offs, you DON'T KNOW system design.
 

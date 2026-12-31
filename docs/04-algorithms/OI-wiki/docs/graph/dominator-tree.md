@@ -14,7 +14,7 @@
 
 对于从 $s$ 无法到达的结点，讨论其支配关系没有意义，因此若无特殊说明，本文默认 $s$ 能到达图上任意结点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/dominator-tree-1.svg)
+![](../../../../_assets/65adf46520dffdeda11a6815.svg)
 
 例如这张有向图中，$2$ 被 $1$ 支配，$3$ 被 $1, 2$ 支配，4 被 $1, 2, 3$ 支配，5 被 $1, 2$ 支配，etc．
 

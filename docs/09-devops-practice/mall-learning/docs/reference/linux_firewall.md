@@ -34,17 +34,17 @@ firewall-cmd --reload
 ```shell
 firewall-cmd --zone=public --add-port=8080/tcp --permanent
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_31.png)
+![](../../../../_assets/0c4f0509730c47e8f9c391b5.png)
 - 查看开放的端口：
 ```shell
 firewall-cmd --list-ports
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_32.png)
+![](../../../../_assets/db46bfbd20c509b5afad6774.png)
 - 关闭端口：
 ```shell
 firewall-cmd --zone=public --remove-port=8080/tcp --permanent
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_33.png)
+![](../../../../_assets/ef2e6631ca6855c34757eb4c.png)
 
 ## Iptables
 
@@ -53,7 +53,7 @@ firewall-cmd --zone=public --remove-port=8080/tcp --permanent
 > 由于CenterOS7.0以上版本并没有预装Iptables,我们需要自行装。
 
 - 安装前先关闭firewall防火墙
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_34.png)
+![](../../../../_assets/3c43ff7a71e78b45298d33cc.png)
 - 安装iptables:
 ```shell
 yum install iptables
@@ -69,7 +69,7 @@ yum install iptables-services
 ```shell
 systemctl start iptables.service
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_35.png)
+![](../../../../_assets/5cb20a0fa109cd952cccc75a.png)
 - 关闭防火墙：
 ```shell
 systemctl stop iptables.service
@@ -90,12 +90,12 @@ systemctl disable iptables.service
 ```shell
 iptables -L -n
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_36.png)
+![](../../../../_assets/5a3784e04d39b4806c544342.png)
 - 查看NAT表的链规则：
 ```shell
 iptables -t nat -L -n
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_37.png)
+![](../../../../_assets/40e17e181a703cccae92dfc0.png)
 - 清除防火墙所有规则：
 ```shell
 iptables -F
@@ -110,17 +110,17 @@ iptables -Z
 ```shell
 iptables -I INPUT -p tcp --dport 8080 -j ACCEPT
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_38.png)
+![](../../../../_assets/a2d198133b1fb3cb2283e3be.png)
 - 查找规则所在行号：
 ```shell
 iptables -L INPUT --line-numbers -n
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_39.png)
+![](../../../../_assets/2db36c061f497fa22abc9b7d.png)
 - 根据行号删除过滤规则（关闭8080端口）：
 ```shell
 iptables -D INPUT 1
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_40.png)
+![](../../../../_assets/6651ba15142cc7f9b196247e.png)
 
 ## 公众号
 

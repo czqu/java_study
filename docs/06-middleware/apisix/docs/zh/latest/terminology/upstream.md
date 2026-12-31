@@ -33,7 +33,7 @@ Upstream（也称之为上游）是对虚拟主机抽象，即应用层服务或
 
 上游的地址信息可以直接配置到[路由](./route.md)（或[服务](./service.md)）中。
 
-![Upstream 示例](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/upstream-example.png)
+![Upstream 示例](../../../../../../_assets/a35b74202b0fa6fb273c72d3.webp)
 
 如上图所示，当多个路由（或服务）使用该上游时，你可以单独创建上游对象，在路由中通过使用 `upstream_id` 的方式引用资源，减轻维护压力。
 

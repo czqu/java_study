@@ -36,7 +36,7 @@ head:
 
 万一在这两个操作之间突然出现错误比如银行系统崩溃或者网络故障，导致小明余额减少而小红的余额没有增加，这样就不对了。事务就是保证这两个关键操作要么都成功，要么都要失败。
 
-![事务示意图](https://oss.javaguide.cn/github/javaguide/mysql/%E4%BA%8B%E5%8A%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png)
+![事务示意图](../../../../../../_assets/4826d83147b551d1a03e6253.png)
 
 ```java
 public class OrdersService {
@@ -71,7 +71,7 @@ public class OrdersService {
 
 🌈 这里要额外补充一点：**只有保证了事务的持久性、原子性、隔离性之后，一致性才能得到保障。也就是说 A、I、D 是手段，C 是目的！** 想必大家也和我一样，被 ACID 这个概念被误导了很久! 我也是看周志明老师的公开课[《周志明的软件架构课》](https://time.geekbang.org/opencourse/intro/100064201)才搞清楚的（多看好书！！！）。
 
-![AID->C](https://oss.javaguide.cn/github/javaguide/mysql/AID->C.png)
+![AID->C](../../../../../../_assets/afe4111296c836891871f878.png)
 
 另外，DDIA 也就是 [《Designing Data-Intensive Application（数据密集型应用系统设计）》](https://book.douban.com/subject/30329536/) 的作者在他的这本书中如是说：
 
@@ -174,7 +174,7 @@ Spring 框架中，事务管理相关最重要的 3 个接口如下：
 
 **`PlatformTransactionManager` 接口的具体实现如下:**
 
-![JDBC、Hibernate 和 JPA 的事务管理器都继承了实现 PlatformTransactionManager 接口的抽象基类](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/spring-transaction/transaction-managers.svg)
+![JDBC、Hibernate 和 JPA 的事务管理器都继承了实现 PlatformTransactionManager 接口的抽象基类](../../../../../../_assets/88c1c9c376d5e96eb2ab23de.svg)
 
 `PlatformTransactionManager`接口中定义了三个方法：
 
@@ -434,7 +434,7 @@ class B {
 
 假设 A 已经开启事务，通过代理调用 B。B 正常返回后，A 回滚了。B 的写入还能保留吗？
 
-![A 经代理调用 B 后回滚，REQUIRED 和 NESTED 的写入一起回滚，REQUIRES_NEW 已独立提交的 B 写入保留](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/spring-transaction/spring-inner-commit.svg)
+![A 经代理调用 B 后回滚，REQUIRED 和 NESTED 的写入一起回滚，REQUIRES_NEW 已独立提交的 B 写入保留](../../../../../../_assets/710a6db9e81aa565dc06d2df.svg)
 
 再看 `NESTED` 的异常处理。假设 `aMethod()` 通过代理调用 `bMethod()`，两个方法都使用默认回滚规则。
 
@@ -599,7 +599,7 @@ public interface TransactionDefinition {
 
 这些规则定义了哪些异常会导致事务回滚而哪些不会。默认情况下，事务只有遇到运行期异常（`RuntimeException` 的子类）时才会回滚，`Error` 也会导致事务回滚，但是，在遇到检查型（Checked）异常时不会回滚。
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/framework/spring/images/spring-transaction/roollbackFor.png)
+![](../../../../../../_assets/14ef13201c6f3f7a221b859d.png)
 
 如果你想要回滚你定义的特定的异常类型的话，可以这样：
 
@@ -718,7 +718,7 @@ private void method1() {
 }
 ```
 
-![Spring 代理会拦截外部对 method2() 的调用，MyService 内部直接调用则绕过代理](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/spring-proxy-self-invocation.webp)
+![Spring 代理会拦截外部对 method2() 的调用，MyService 内部直接调用则绕过代理](../../../../../../_assets/bb1fac43d85ed6e04e51e662.webp)
 
 这里绕过的是 `method2()` 的事务拦截。如果调用方已经开启了事务，`method2()` 中的数据库操作仍可能参与外层事务。
 

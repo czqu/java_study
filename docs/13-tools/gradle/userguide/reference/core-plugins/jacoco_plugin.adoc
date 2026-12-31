@@ -67,7 +67,7 @@ include::sample[dir="snippets/reference/core-plugins/jacoco-quickstart/kotlin",f
 include::sample[dir="snippets/reference/core-plugins/jacoco-quickstart/groovy",files="build.gradle[tags=report-configuration]"]
 ====
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/jacocoHtmlReport.png[JaCoCo HTML report,903,277]
+image::../../../../../_assets/db80c7109e09858cccb2969c.webp[JaCoCo HTML report,903,277]
 
 [[sec:jacoco_report_violation_rules]]
 == Enforcing code coverage metrics

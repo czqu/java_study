@@ -30,7 +30,7 @@ In plain words
 
 Flowchart
 
-![Table Module flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/table-module/etc/table-module-flowchart.png)
+![Table Module flowchart](../../../_assets/5889f93b4dc51a351fde638a.webp)
 
 ## Programmatic Example of Table Module Pattern in Java
 

@@ -24,7 +24,7 @@
 
 ## 工作原理 {#how-it-works}
 
-![FlinkConnectorPrinciples-JDBC-Doris](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/flink-doris-connector.jpg)
+![FlinkConnectorPrinciples-JDBC-Doris](../../../../../../_assets/c724e1b8fadca599867ccf56.webp)
 
 - **读取**：Connector 先从 FE 获取查询计划中的 Tablet 信息，再直接从 BE 并行读取数据。数据不经过 FE，避免了 JDBC 方式在单个 FE 节点上串行读写的瓶颈。详见 [读取原理](./read.md#how-it-works)。
 - **写入**：数据先在 Flink 内存中攒批，再通过 Stream Load 批量导入 Doris。默认跟随 Flink Checkpoint 以两阶段提交写入，保证 Exactly-Once；也可以使用不依赖 Checkpoint 的攒批写入。详见 [写入模式](./write.md#write-modes)。

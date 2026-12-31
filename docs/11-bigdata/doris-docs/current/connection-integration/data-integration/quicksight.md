@@ -70,41 +70,41 @@ mysql> show variables like "version";
 
 访问 [QuickSight 控制台](https://quicksight.aws.amazon.com/)，进入数据集页面，并点击 **新建数据集**。
 
-![进入 QuickSight 数据集页面](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/Cm8EbaeoIoYDeAxGDR8cuSFhns1.png)
+![进入 QuickSight 数据集页面](../../../../../_assets/ac456efd7828ac4dd3db6e67.webp)
 
-![新建 QuickSight 数据集](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/XngnbqKxhouZHIxgVYhcyta5n3f.png)
+![新建 QuickSight 数据集](../../../../../_assets/589c2c4d2dec84fba9da161f.webp)
 
 ### 第二步：选择 MySQL 连接器
 
 搜索并选择 QuickSight 内置的官方 MySQL 连接器。
 
-![选择 QuickSight MySQL 连接器](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/Pjf5bRheroLmtKxcZ2PcFYMkn7d.png)
+![选择 QuickSight MySQL 连接器](../../../../../_assets/61e1ff4f1e71e94222cc4ff6.webp)
 
 ### 第三步：填写 Doris 连接信息
 
 按页面要求填写 Doris 连接信息。MySQL 接口端口默认为 `9030`，实际端口以 Doris FE 的 `query_port` 配置为准。
 
-![填写 Doris 连接信息](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/DlJobTycDoqhDOxdUtCcqZCxnkc.png)
+![填写 Doris 连接信息](../../../../../_assets/466e2d6ad62bc5193742de4e.webp)
 
 ### 第四步：选择 Doris 表和查询模式
 
 从列表中选择需要分析的 Doris 表。
 
-![选择 Doris 表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/LAFXbSSnwop5C7xn3kPcEcBZnmc.png)
+![选择 Doris 表](../../../../../_assets/2532f21144a3786549359306.webp)
 
 建议选择 **Directly query** 模式。
 
-![选择 Directly query 模式](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/RN4fbtJU5o89gQxePQKcOGRBnyh.png)
+![选择 Directly query 模式](../../../../../_assets/4dc88ff63dc0d90e0b62ac9c.webp)
 
 点击 **Edit/Preview data** 后，可以查看表结构、调整自定义 SQL，并在此处修改 Dataset。
 
-![预览和编辑 QuickSight Dataset](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/DoVOMbQTxBrRBpx3Bbgn2gcUXLd.png)
+![预览和编辑 QuickSight Dataset](../../../../../_assets/62a67a6b66e5836a89027ca0.webp)
 
 ### 第五步：发布 Dataset 并创建可视化
 
 完成 Dataset 配置后，可以继续发布数据集并创建新的可视化。
 
-![发布 QuickSight Dataset](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/MXgObQbdDoLBVTxBrRBcUpx3n2g.png)
+![发布 QuickSight Dataset](../../../../../_assets/8f85681b31318c133a22afa2.webp)
 
 ## 在 QuickSight 中构建可视化
 
@@ -122,19 +122,19 @@ mysql> show variables like "version";
 
 2. 点击 **创建数据集**。
 
-    ![创建 QuickSight 数据集](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/LDeebS3RdoB6hPxcYkacV88VnMd.png)
+    ![创建 QuickSight 数据集](../../../../../_assets/b8419490e5f66202e7789036.webp)
 
 3. 选择前面创建的数据源。
 
-    ![选择已创建的数据源](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/LQlLb26gZoXOurxO3AJc0xCBnqd.png)
+    ![选择已创建的数据源](../../../../../_assets/fa93f3cc91d3e3ef929cd4c8.webp)
 
 4. 选择需要的表。
 
-    ![选择需要分析的表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/W7bDb42r4ovxr3xGDU0cRxmbnsf.png)
+    ![选择需要分析的表](../../../../../_assets/9896b9436b8d72980c1a4d9f.webp)
 
 5. 选择 **Directly query** 模式。
 
-    ![为 Dataset 选择 Directly query 模式](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/Nllyb7GkJo8ToCxXSuDc4gNgnvg.png)
+    ![为 Dataset 选择 Directly query 模式](../../../../../_assets/ccc4248d41b6ee552f862334.webp)
 
 6. 点击 **Visualize** 创建数据源，并按照相同步骤为其他表创建数据源。
 
@@ -142,21 +142,21 @@ mysql> show variables like "version";
 
 1. 进入仪表盘制作工作台，点击当前 Dataset 下拉框，选择 **添加新的数据集**。
 
-    ![在分析中添加新的数据集](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/D18HbY2PWoQvMOxlJTRcOfZenEh.png)
+    ![在分析中添加新的数据集](../../../../../_assets/c50866607613fa386c5572ac.webp)
 
 2. 勾选所有需要使用的数据集，点击 **Select**，将其添加到当前仪表盘。
 
-    ![选择多个 Dataset](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/TzM6boK9No1wD0xBBeAcaJGcnDd.png)
+    ![选择多个 Dataset](../../../../../_assets/24a51d7e7f2f0acb852cb00d.webp)
 
 ### 第三步：配置 Dataset 关联关系
 
 1. 添加完成后，点击 `nation` 的操作入口，进入编辑数据集界面。
 
-    ![进入 nation 数据集编辑界面](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/Y0GpbCY0oo6xeYxfufAcPAC6n1e.png)
+    ![进入 nation 数据集编辑界面](../../../../../_assets/f10ec867c19bc815ba7d31d0.webp)
 
 2. 点击 **Add data** 添加数据源。
 
-    ![添加数据源到 Dataset](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/ZNKgbdPivoM3y7xwr8kcZbWPn8c.png)
+    ![添加数据源到 Dataset](../../../../../_assets/ada60a0663f3c9220aae9dd4.webp)
 
 3. 将三张表添加进去后，配置关联键。关联关系如下：
 
@@ -165,21 +165,21 @@ mysql> show variables like "version";
     | `customer` | `c_nationkey` | `nation` | `n_nationkey` |
     | `customer` | `c_custkey` | `orders` | `o_custkey` |
 
-    ![配置三张表的关联关系](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/HVNIbL0yDouA8axQmIocXFhFnmc.png)
+    ![配置三张表的关联关系](../../../../../_assets/0c0de72cf69f9d8b5fc696e7.webp)
 
 4. 关联完成后，点击右上角 **Save & publish** 发布。
 
-    ![发布关联后的 Dataset](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/CD9pbqFIOouYFtxUrs9cMlyAnph.png)
+    ![发布关联后的 Dataset](../../../../../_assets/5e67488b480459d317996cf9.webp)
 
 ### 第四步：配置图表并发布看板
 
 1. 回到已添加三个数据源的 **Analyses** 界面，点击 `n_name`，生成按国家名称统计订单总数的图表。
 
-    ![按国家名称统计订单总数](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/D6Yrb7Igwo5520x3WBbcZ8T9n9f.png)
+    ![按国家名称统计订单总数](../../../../../_assets/fdda07a5450f564cc047470a.webp)
 
 2. 在 **VALUE** 中选择 `o_orderkey`，在 **GROUP/COLOR** 中选择 `o_orderstatus`，即可得到按国家和订单状态统计订单数量的看板。
 
-    ![按国家和订单状态统计订单数量](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/quicksight/Sl8nbfrszok2bexesfwcsNqbngc.png)
+    ![按国家和订单状态统计订单数量](../../../../../_assets/3a43dd9bf61fc94060ae4a57.webp)
 
 3. 点击右上角 **Publish**，完成看板发布。
 

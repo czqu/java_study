@@ -57,7 +57,7 @@ Make sure that the classpath:/META-INF/app.properties file exists and that its c
 
 The file location reference is as follows.
 
-![app-id-location](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-id-location.png)
+![app-id-location](../../../../../_assets/6bec78a17462569c9fe9bc19.png)
 
 > Note: app.id is a unique id used to identify the application identity in the format string.
 
@@ -163,7 +163,7 @@ The local configuration file will be placed under the local cache path in the fo
 * AppId is the application's own appId, e.g. 100004458
 * Cluster is the cluster used by the application, generally in local mode without configuration, it is default
 * Namespace is the configuration `namespace` used by the application, usually `application`
-  ![client-local-cache](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/client-local-cache.png)
+  ![client-local-cache](../../../../../_assets/1742e7b8f3f71fdc1c31d1f5.webp)
 
 The content of the file is stored in properties format, for example, if there are two keys, one is request.timeout, and the other is batch, then the content of the file is in the following format.
 
@@ -393,7 +393,7 @@ Make sure that the `classpath:/META-INF/app.properties` file exists and that its
 
 The file location reference is as follows.
 
-![app-id-location](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-id-location.png)
+![app-id-location](../../../../../_assets/6bec78a17462569c9fe9bc19.png)
 
 > Note: apollo.label is a label used to identify the application identity in the format string.
 
@@ -683,7 +683,7 @@ apollo.client.monitor.jmx.enabled = true
 
 After starting the application, use J-console or similar tools to view the metrics. Below is an example using J-console:
 
-![showing Apollo client monitoring metrics in JMX](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-client-monitor-jmx.jpg)
+![showing Apollo client monitoring metrics in JMX](../../../../../_assets/8a3f5cc9e1d27c49857429f3.webp)
 #### 3.1.6.3 Client Export Metrics to External Monitoring Systems
 
 Users can customize the integration with monitoring systems such as Prometheus as needed. The client provides an SPI, see [7.3 Exporting Metrics to Custom Monitoring Systems](#_73-exporting-metrics-to-custom-monitoring-systems). for details.
@@ -1333,7 +1333,7 @@ eureka.client.eureka-service-url-poll-interval-seconds = 60
 eureka.instance.prefer-ip-address = true
 ```
 
-![text-mode-spring-boot-config-sample](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-spring-boot-config-sample.png )
+![text-mode-spring-boot-config-sample](../../../../../_assets/57e1be156499f240bf235ad2.webp )
 
 ## 3.3 Demo
 
@@ -1343,7 +1343,7 @@ For more use case demos, please refer to [Apollo usage scenarios and sample code
 
 # IV. Client design
 
-![client-architecture](https://github.com/apolloconfig/apollo/raw/master/doc/images/client-architecture.png)
+![client-architecture](../../../../../_assets/939cac1c7ade6c1eea6d729f.webp)
 
 The above diagram briefly describes the principle of Apollo client implementation.
 
@@ -1400,7 +1400,7 @@ Local configuration files need to be placed in the local configuration directory
 * AppId is the application's own appId, such as 100004458
 * Cluster is the cluster used by the application, generally in local mode without configuration, it is default
 * Namespace is the configuration `namespace` used by the `application`, usually `application`
-  ![client-local-cache](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/client-local-cache.png)
+  ![client-local-cache](../../../../../_assets/1742e7b8f3f71fdc1c31d1f5.webp)
 
 The content of the file is stored in properties format, for example, if there are two keys, one is request.timeout and the other is batch, then the content of the file is in the following format.
 
@@ -1432,7 +1432,7 @@ The `apollo-mockserver` has been added since version 1.1.0, so that it can well 
 
 The file name convention is `mockdata-{namespace}.properties`
 
-![image](https://user-images.githubusercontent.com/17842829/44515526-5e0e6480-a6f5-11e8-9c3c-4ff2ec737c8d.png)
+![image](../../../../../_assets/a1ad615c4908a3f7e69e2031.webp)
 
 ## 6.3 Writing test classes
 
@@ -1622,7 +1622,7 @@ apollo_client_thread_pool_completed_task_count{thread_pool_name="AbstractConfig"
 
 At the same time, you can also view the following information on the Prometheus console:
 
-![Prometheus console showing Apollo client metrics](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-client-monitor-prometheus.png)
+![Prometheus console showing Apollo client metrics](../../../../../_assets/3166e50243c740469ba7bd77.webp)
 
 ## 7.3 Exporting Metrics to Custom Monitoring Systems
 > Applicable to version 2.4.0 and above

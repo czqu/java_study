@@ -21,19 +21,19 @@
     
     -   若 $y$ 在 $\delta(s,t)$ 上：
     
-    ![y 在 s-t 上](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-diameter1.svg)
+    ![y 在 s-t 上](../../../../_assets/cb65814088d2221e51c49e47.svg)
     
     有 $\delta(y,z) > \delta(y,t) \Longrightarrow \delta(x,z) > \delta(x,t) \Longrightarrow \delta(s,z) > \delta(s,t)$，与 $\delta(s,t)$ 为树上任意两节点之间最长的简单路径矛盾．
     
     -   若 $y$ 不在 $\delta(s,t)$ 上，且 $\delta(y,z)$ 与 $\delta(s,t)$ 存在重合路径：
     
-    ![y 不在 s-t 上，y-z 与 s-t 存在重合路径](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-diameter2.svg)
+    ![y 不在 s-t 上，y-z 与 s-t 存在重合路径](../../../../_assets/208edff1b2b250c19dd5ae0b.svg)
     
     有 $\delta(y,z) > \delta(y,t) \Longrightarrow \delta(x,z) > \delta(x,t) \Longrightarrow \delta(s,z) > \delta(s,t)$，与 $\delta(s,t)$ 为树上任意两节点之间最长的简单路径矛盾．
     
     -   若 $y$ 不在 $\delta(s,t)$ 上，且 $\delta(y,z)$ 与 $\delta(s,t)$ 不存在重合路径：
     
-    ![y 不在 s-t 上，y-z 与 s-t 不存在重合路径](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-diameter3.svg)
+    ![y 不在 s-t 上，y-z 与 s-t 不存在重合路径](../../../../_assets/50a989a6fd3697e408283bba.svg)
     
     有 $\delta(y,z) > \delta(y,t) \Longrightarrow \delta(x',z) > \delta(x',t) \Longrightarrow \delta(x,z) > \delta(x,t) \Longrightarrow \delta(s,z) > \delta(s,t)$，与 $\delta(s,t)$ 为树上任意两节点之间最长的简单路径矛盾．
     
@@ -89,7 +89,7 @@
 ???+ note "证明"
     证明：使用反证法．设两条中点不重合的直径分别为 $\delta(s,t)$ 与 $\delta(s',t')$，中点分别为 $x$ 与 $x'$．显然，$\delta(s,x) = \delta(x,t) = \delta(s',x') = \delta(x',t')$．
     
-    ![无负权边的树所有直径的中点重合](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/tree-diameter4.svg)
+    ![无负权边的树所有直径的中点重合](../../../../_assets/e80f3b44c5086f8d95837410.svg)
     
     有 $\delta(s,t') = \delta(s,x) + \delta(x,x') + \delta(x',t') > \delta(s,x) + \delta(x,t) = \delta(s,t)$，与 $\delta(s,t)$ 为树上任意两节点之间最长的简单路径矛盾，故性质得证．
 

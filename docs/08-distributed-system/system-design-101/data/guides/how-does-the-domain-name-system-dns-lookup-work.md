@@ -11,7 +11,7 @@ tags:
   - "Networking"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0176-dns-look-up.png)
+![](../../../../_assets/dfaafd9073b0a72bc05c758d.webp)
 
 DNS acts as an address book. It translates human-readable domain names ([google.com](http://google.com/)) to machine-readable IP addresses ([142.251.46.238](http://142.251.46.238/)).
 

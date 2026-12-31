@@ -6,7 +6,7 @@ weight = 2
 
 ## Scenarios
 
-![shardingsphere-proxy](https://shardingsphere.apache.org/document/current/img/shardingsphere-proxy_v2.png)
+![shardingsphere-proxy](../../../../../../_assets/9a588192cebe13948dae6110.webp)
 
 ShardingSphere-Proxy is positioned as a transparent database proxy. It theoretically supports any client operation data using MySQL, PostgreSQL, openGauss and Firebird protocols, and is friendly to heterogeneous languages and operation and maintenance scenarios.
 

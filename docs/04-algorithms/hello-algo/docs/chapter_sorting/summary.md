@@ -12,7 +12,7 @@
 - 总的来说，我们希望找到一种排序算法，具有高效率、稳定、原地以及自适应性等优点。然而，正如其他数据结构和算法一样，没有一种排序算法能够同时满足所有这些条件。在实际应用中，我们需要根据数据的特性来选择合适的排序算法。
 - 下图对比了主流排序算法的效率、稳定性、就地性和自适应性等。
 
-![排序算法对比](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/summary.assets/sorting_algorithms_comparison.svg)
+![排序算法对比](../../../../_assets/e313c9396936e4a09343137e.svg)
 
 ### Q & A
 

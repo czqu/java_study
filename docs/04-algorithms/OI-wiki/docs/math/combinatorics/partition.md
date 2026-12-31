@@ -87,7 +87,7 @@ Ferrers 图：将分拆的每个部分用点组成的行表示．每行点的个
 
 例如：分拆 $12=5+4+2+1$ 的 Ferrers 图．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/combinatorics/images/ferrers.svg)
+![](../../../../../_assets/da88327a68a868bcb24fea04.svg)
 
 将一个 Ferrers 图沿着对角线翻转，得到的新 Ferrers 图称为原图的共轭，新分拆称为原分拆的共轭．显然，共轭是对称的关系．
 
@@ -204,7 +204,7 @@ $$
 
 画出每个互异分拆的 Ferrers 图．最后一行称为这个图的底，底上点的个数记为 $b$（Bottom）；连接最上面一行的最后一个点与图中某点的最长 $45$ 度角线段，称为这个图的坡，坡上点的个数记为 $s$（Slide）．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/combinatorics/images/bottom-slide.svg)
+![](../../../../../_assets/06b4a31ffee8482a00237367.svg)
 
 要想在互异偶部分拆与互异奇部分拆之间构造对应，就要定义变换，在保证互异条件不变的前提下，使得行数改变 $1$：
 

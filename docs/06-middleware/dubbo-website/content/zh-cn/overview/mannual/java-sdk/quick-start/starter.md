@@ -59,7 +59,7 @@ curl \
 ## 源码解析
 将以上准备好的示例项目导入最喜欢的 IDE 开发工具（以 IntelliJ IDEA 为例），项目结构如下：
 
-<img style="max-width:400px;height:auto;" alt="项目结构截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/quickstart/samples.jpg"/>
+<img style="max-width:400px;height:auto;" alt="项目结构截图" src="../../../../../../../../_assets/04412cb6f79dbf24e30bd0c9.webp"/>
 
 ### Maven 依赖
 打开 pom.xml，可以看到示例项目中 Dubbo 相关核心依赖如下：

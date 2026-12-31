@@ -11,7 +11,7 @@ import AddARemoteSystem from '/snippets/zh/_add_remote_ip_access_list_detail.mdx
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/ch-local-01.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/7ca943047c1c688f6a326202.webp)
   </Frame>
 </div>
 
@@ -29,7 +29,7 @@ ClickHouse 为 [MySQL](/zh/reference/engines/table-engines/integrations/mysql)�
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/ch-local-02.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/85919605e0979df52a240573.webp)
   </Frame>
 </div>
 
@@ -101,7 +101,7 @@ ClickHouse 为 [MySQL](/zh/reference/engines/table-engines/integrations/mysql)�
 
 <div className="ch-image-lg">
   <Frame>
-    ![迁移自管理 ClickHouse](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/migration/ch-local-03.webp)
+    ![迁移自管理 ClickHouse](../../../../../../_assets/849732144d6247d310a48cb0.webp)
   </Frame>
 </div>
 

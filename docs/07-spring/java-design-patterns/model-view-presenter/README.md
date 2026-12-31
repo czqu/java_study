@@ -45,7 +45,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Model-View-Presenter Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/model-view-presenter/etc/mvp-architecture-diagram.png)
+![Model-View-Presenter Architecture Diagram](../../../_assets/6f7e1aaf41622c44dda8e27a.webp)
 
 
 ## Programmatic Example of Model-View-Presenter Pattern in Java

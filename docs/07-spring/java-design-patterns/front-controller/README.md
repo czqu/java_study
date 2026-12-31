@@ -36,7 +36,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Front Controller Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/front-controller/etc/front-controller-architecture-diagram.png)
+![Front Controller Architecture Diagram](../../../_assets/9040f5bd6981de478b6645ac.webp)
 
 ## Programmatic Example of Front Controller Pattern in Java
 

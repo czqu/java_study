@@ -114,7 +114,7 @@ Doris 是一个现代化数据仓库，采用 MPP 分布式架构，结合向量
 2. **数据存储和分析引擎**：Doris 提供高性能、低成本的统一可观测性数据存储，并通过 SQL 接口提供丰富的检索和分析能力。
 3. **查询分析和可视化**：对接最常用的可视化分析工具，包括广泛使用的 Grafana 以及 ELK 生态中的 Kibana，为用户提供简单易用的检索、分析和告警界面，实现实时监控和快速响应。
 
-![doris-observability-architecture](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/observability_architecture_doris.png)
+![doris-observability-architecture](../../../../_assets/6e488cc94b5196a11b292b43.webp)
 
 ### 方案核心优势
 
@@ -166,7 +166,7 @@ Doris 是一个现代化数据仓库，采用 MPP 分布式架构，结合向量
 4. 经 OpenTelemetry Doris Exporter 写入 Doris
 5. Doris 通过 MySQL 接口对接上层分析工具（如 Grafana），提供可视化查询分析能力
 
-[![Doris OpenTelemetry Demo](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/otel_demo_doris.png)](https://youtu.be/LrR4SNyAlg8)
+[![Doris OpenTelemetry Demo](../../../../_assets/5784285abd3ffa6c8ecb4818.webp)](https://youtu.be/LrR4SNyAlg8)
 
 [点击观看](https://youtu.be/LrR4SNyAlg8)
 
@@ -176,16 +176,16 @@ Grafana 通过 MySQL Datasource 连接到 Doris，提供统一的 Log、Trace、
 
 - **Log**
 
-    ![log-visualization](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/log-visualization.png)
+    ![log-visualization](../../../../_assets/ac1edb23a6fc98b088b23716.webp)
 
 - **Trace**
 
-    ![trace-visualization](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/trace-visualization.png)
+    ![trace-visualization](../../../../_assets/ac025b1f9eec51a78da5f708.webp)
 
 - **Metrics**
 
-    ![metrics-visualization](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/metrics-visualization.png)
+    ![metrics-visualization](../../../../_assets/0661685ee7230e6f5d9b1b4c.webp)
 
 Grafana 的 Log 可视化和分析能力相对于 Kibana 较为简单，因此第三方厂商实现了类似 Kibana Discover 的检索分析能力，未来也会集成到 Grafana Doris Datasource 中，提供更好的统一 Log/Trace/Metrics 可视化分析体验。此外，后续还会通过兼容 Elasticsearch 查询协议，让原生 Kibana 直接连接 Doris；对于 ELK 用户而言，将 Elasticsearch 替换为 Doris，可以在不改变日志采集和可视化分析使用习惯的前提下，达到降本增效的效果。
 
-![studio-visualization](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/observability/studio-discover.png)
+![studio-visualization](../../../../_assets/f40d55e4a3c441f3cc88fa8d.webp)

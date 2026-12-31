@@ -73,7 +73,7 @@ sh run.sh -e canal.auto.scan=false \
 ## 运行效果
 
 
-![image.png | left | 747x332](https://cdn.nlark.com/lark/0/2018/png/5565/1533349043367-4b756659-2a9b-440f-8969-c27f21a1bfbf.png "")
+![image.png | left | 747x332](../../../_assets/407dc62222f1b8b5e56c23ed.webp "")
 
 
 看到successful之后，就代表canal-server启动成功，可以启动canal-client链接上来进行binlog订阅了

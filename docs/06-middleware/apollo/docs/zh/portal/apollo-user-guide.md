@@ -16,7 +16,7 @@
 1. 打开apollo-portal主页
 2. 点击“创建项目”
 
-![create-app-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-app-entry.png)
+![create-app-entry](../../../../../_assets/2ea106488e126b03f1341393.webp)
 
 3. 输入项目信息
     * 部门：选择应用所在的部门
@@ -24,13 +24,13 @@
     * 应用名称：应用名，仅用于界面展示
     * 应用负责人：选择的人默认会成为该项目的管理员，具备项目权限管理、集群创建、Namespace创建等权限
 
-![create-app](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-app.png)
+![create-app](../../../../../_assets/b4df72aa7e3cd939fcf7640a.webp)
 
 4. 点击提交
 
     创建成功后，会自动跳转到项目首页
 
-![app-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-created.png)
+![app-created](../../../../../_assets/7866b29e9ece9115ad059347.webp)
 
 ## 1.2 项目权限分配
 ### 1.2.1 项目管理员权限
@@ -44,11 +44,11 @@
 创建项目时填写的应用负责人默认会成为项目的管理员之一，如果还需要其他人也成为项目管理员，可以按照下面步骤操作：
 
 1. 点击页面左侧的“管理项目”
-    * ![app-permission-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-permission-entry.png)
+    * ![app-permission-entry](../../../../../_assets/1f875607d2ebf1246e2cf897.webp)
 
 2. 搜索需要添加的成员并点击添加
-    * ![app-permission-search-user](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-permission-search-user.png)
-    * ![app-permission-user-added](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/app-permission-user-added.png)
+    * ![app-permission-search-user](../../../../../_assets/11c9796a41da94dd20a06039.webp)
+    * ![app-permission-user-added](../../../../../_assets/5a18251f93c205d62c44c216.webp)
 
 ### 1.2.2 配置编辑、发布权限
 配置权限分为编辑和发布：
@@ -62,13 +62,13 @@
 项目创建完，默认没有分配配置的编辑和发布权限，需要项目管理员进行授权。
 
 1. 点击application这个namespace的授权按钮
-    * ![namespace-permission-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-entry.png)
+    * ![namespace-permission-entry](../../../../../_assets/a31e621dcc412bed90fefda6.webp)
 
 2. 分配修改权限
-    * ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+    * ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
 
 3. 分配发布权限
-    * ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+    * ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 ### 1.2.3 不同维度的权限管理
 
@@ -101,41 +101,41 @@
 #### 1.2.3.1 App下的所有指定名字的namespace
 
 1. 点击application这个namespace的授权按钮
-    * ![ns-permission-app-allns-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-allns-entry.png)
+    * ![ns-permission-app-allns-entry](../../../../../_assets/4218d3df3f8265b71f2398de.webp)
     
 2. 选择“所有环境”
-    * ![ns-permission-app-allns-select](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-allns-select.png)
+    * ![ns-permission-app-allns-select](../../../../../_assets/c39a47ff41b1021265385550.webp)
 
 3. 分配修改权限
-    * ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+    * ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
 
 4. 分配发布权限
-    * ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+    * ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 #### 1.2.3.2 App的env下所有指定名字的namespace
 
 1. 点击application这个namespace的授权按钮
-    * ![ns-permission-app-allns-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-allns-entry.png)
+    * ![ns-permission-app-allns-entry](../../../../../_assets/4218d3df3f8265b71f2398de.webp)
 
 2. 选择环境
-    * ![ns-permission-app-env-ns-select](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-env-ns-select.png)
+    * ![ns-permission-app-env-ns-select](../../../../../_assets/9c83f4addaf1424ea428a2dc.webp)
 
 3. 分配修改权限
-    * ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+    * ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
 
 4. 分配发布权限
-    * ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+    * ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 #### 1.2.3.3 App的env中cluster的所有namespace
 
 1. 点击“管理集群”进取管理集群页面
-    * ![manage-cluster-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/manage-cluster-entry.png)
+    * ![manage-cluster-entry](../../../../../_assets/ad6129da8617ef8faff57a1a.webp)
 
 2. 点击想管理的Cluster的授权按钮
-    * ![ns-permission-app-env-cluster-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-env-cluster-entry.png)
+    * ![ns-permission-app-env-cluster-entry](../../../../../_assets/e2d5b0777441c18ca97ab919.webp)
 
 3. 编辑权限
-    * ![ns-permission-app-env-cluster-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/ns-permission-app-env-cluster-edit.png)
+    * ![ns-permission-app-env-cluster-edit](../../../../../_assets/ce47d631b48c7e1a0dba393f.webp)
 
 ## 1.3 添加配置项
 编辑配置需要拥有这个Namespace的编辑权限，如果发现没有新增配置按钮，可以找项目管理员授权。
@@ -143,26 +143,26 @@
 ### 1.3.1 通过表格模式添加配置
 
 1. 点击新增配置
-    * ![create-item-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-item-entry.png)
+    * ![create-item-entry](../../../../../_assets/a2715db99a5646147a59e3a7.webp)
 
 2. 输入配置项
-    * ![create-item-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-item-detail.png)
+    * ![create-item-detail](../../../../../_assets/cb6103a6a3afb8fa7655f346.webp)
 
 3. 点击提交
-    * ![item-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/item-created.png)
+    * ![item-created](../../../../../_assets/576f6da38d3c1c9c3be57aab.webp)
 
 ### 1.3.2 通过文本模式编辑
 Apollo除了支持表格模式，逐个添加、修改配置外，还提供文本模式批量添加、修改。
 这个对于从已有的properties文件迁移尤其有用。
 
 1. 切换到文本编辑模式
-![text-mode-config-overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-config-overview.png)
+![text-mode-config-overview](../../../../../_assets/d318f35fb413d632d744b566.webp)
 
 2. 点击右侧的修改配置按钮
-![text-mode-config-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-config-entry.png)
+![text-mode-config-entry](../../../../../_assets/96ad490438bcde0aa1837a3d.webp)
 
 3. 输入配置项，并点击提交修改
-![text-mode-config-submit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/text-mode-config-submit.png)
+![text-mode-config-submit](../../../../../_assets/a7a9936d9b6b2279c9c2165a.webp)
 
 ## 1.4 发布配置
 配置只有在发布后才会真的被应用使用到，所以在编辑完配置后，需要发布配置。
@@ -170,10 +170,10 @@ Apollo除了支持表格模式，逐个添加、修改配置外，还提供文�
 发布配置需要拥有这个Namespace的发布权限，如果发现没有发布按钮，可以找项目管理员授权。
 
 1. 点击“发布按钮”
-![publish-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/hermes-portal-publish-entry.png)
+![publish-entry](../../../../../_assets/719b5107d13251be8d8651c1.webp)
 
 2. 填写发布相关信息，点击发布
-![publish-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/hermes-portal-publish-detail.png)
+![publish-detail](../../../../../_assets/0c8cc269ba9baef9fa03dcc4.webp)
 
 ## 1.5 应用读取配置
 配置发布成功后，应用就可以通过Apollo客户端读取到配置了。
@@ -198,11 +198,11 @@ Apollo中的回滚也是类似的机制，点击回滚后是将发布到客户�
 
 - properties格式配置可以直接通过对key与value进行检索
 
-![Configuration query-properties](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/zh/images/Configuration%20query-properties.png)
+![Configuration query-properties](../../../../../_assets/ca04b75e777d0b211ce9a23b.webp)
 
 - xml、json、yml、yaml、txt等格式配置，由于存储时以content-value进行存储，故可以通过key=content、value=配置项内容，进行检索
 
-![Configuration query-Non properties](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/zh/images/Configuration%20query-Non%20properties.png)
+![Configuration query-Non properties](../../../../../_assets/0f04a22fce59544eba8fb7f9.webp)
 
 # 二、公共组件接入指南
 ## 2.1 公共组件和普通应用的区别
@@ -227,26 +227,26 @@ Apollo中的回滚也是类似的机制，点击回滚后是将发布到客户�
 创建Namespace需要项目管理员权限，如果发现没有添加Namespace按钮，可以找项目管理员授权。
 
 1. 点击页面左侧的添加Namespace
-    * ![create-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace.png)
+    * ![create-namespace](../../../../../_assets/57bde260644f04d0e1431fd4.webp)
 
 2. 点击“创建新的Namespace”
-    * ![create-namespace-select-type](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace-select-type.png)
+    * ![create-namespace-select-type](../../../../../_assets/41a5465c229fc73af04b817e.webp)
 
 3. 输入公共组件的Namespace名称，需要注意的是Namespace名称全局唯一
     * Apollo会默认把部门代号添加在最前面
-    * ![create-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-namespace-detail.png)
+    * ![create-namespace-detail](../../../../../_assets/9ae4b5debacc18c7935080c0.webp)
 
 4. 点击提交后，页面会自动跳转到关联Namespace页面
     * 首先，选中所有需要有这个Namespace的环境和集群，一般建议全选
     * 其次，选中刚刚创建的namespace
     * 最后，点击提交
-    * ![link-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/link-namespace-detail.png)
+    * ![link-namespace-detail](../../../../../_assets/1914c23512e70f0394bc3518.webp)
 
 5. 关联成功后，页面会自动跳转到Namespace权限管理页面
     1. 分配修改权限
-        * ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+        * ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
     2. 分配发布权限
-        * ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+        * ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 6. 点击“返回”回到项目页面
 
@@ -257,13 +257,13 @@ Apollo中的回滚也是类似的机制，点击回滚后是将发布到客户�
 #### 2.2.2.1 通过表格模式添加配置
 
 1. 点击新增配置
-![public-namespace-edit-item-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-edit-item-entry.png)
+![public-namespace-edit-item-entry](../../../../../_assets/dd1faf1d894f71598bf3f372.webp)
 
 2. 输入配置项
-![public-namespace-edit-item](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-edit-item.png)
+![public-namespace-edit-item](../../../../../_assets/45352fb517bdb0e00f15110f.webp)
 
 3. 点击提交
-![public-namespace-item-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-item-created.png)
+![public-namespace-item-created](../../../../../_assets/d9b03b98bd81b3e9131eb071.webp)
 
 #### 2.2.2.2 通过文本模式编辑
 这部分和普通应用一致，具体步骤请参见[1.3.2 通过文本模式编辑](#_132-%E9%80%9A%E8%BF%87%E6%96%87%E6%9C%AC%E6%A8%A1%E5%BC%8F%E7%BC%96%E8%BE%91)。
@@ -275,10 +275,10 @@ Apollo中的回滚也是类似的机制，点击回滚后是将发布到客户�
 发布配置需要拥有这个Namespace的发布权限，如果发现没有发布按钮，可以找项目管理员授权。
 
 1. 点击“发布按钮”
-![public-namespace-publish-items-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-publish-items-entry.png)
+![public-namespace-publish-items-entry](../../../../../_assets/62d7ab5f8a467b06f4cfcb8e.webp)
 
 2. 填写发布相关信息，点击发布
-![public-namespace-publish-items](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/public-namespace-publish-items.png)
+![public-namespace-publish-items](../../../../../_assets/0f9055b60a536e7e37063404.webp)
 
 ### 2.2.4 应用读取配置
 
@@ -300,29 +300,29 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 1. 进入使用公共组件的应用项目首页，点击左侧的添加Namespace按钮
     * 所以，在这个例子中，我们需要进入apollo-portal的首页。
     * （添加Namespace需要项目管理员权限，如果发现没有添加Namespace按钮，可以找项目管理员授权）
-    * ![link-public-namespace-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/link-public-namespace-entry.png)
+    * ![link-public-namespace-entry](../../../../../_assets/19fe27ae366a0c0c8c2de098.webp)
 
 2. 找到hermes producer的namespace，并选择需要关联到哪些环境和集群
-![link-public-namespace](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/link-public-namespace.png)
+![link-public-namespace](../../../../../_assets/ac96494963528d1c9fb3eace.webp)
 
 3. 关联成功后，页面会自动跳转到Namespace权限管理页面
     1. 分配修改权限
-    ![namespace-permission-edit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-permission-edit.png)
+    ![namespace-permission-edit](../../../../../_assets/44f372c5c6da567c4dfe0be9.png)
     2. 分配发布权限
-    ![namespace-publish-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-publish-permission.png)
+    ![namespace-publish-permission](../../../../../_assets/1bb306b25b9fe8ad7824a33d.png)
 
 4. 点击“返回”回到项目页面
 
 ### 2.3.2 覆盖公用组件配置
 
 1. 点击新增配置
-![override-public-namespace-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-entry.png)
+![override-public-namespace-entry](../../../../../_assets/dd1faf1d894f71598bf3f372.webp)
 
 2. 输入要覆盖的配置项
-![override-public-namespace-item](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item.png)
+![override-public-namespace-item](../../../../../_assets/32c80042764c0a0d8c81f81c.webp)
 
 3. 点击提交
-![override-public-namespace-item-done](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item-done.png)
+![override-public-namespace-item-done](../../../../../_assets/94eeb57e4a82c72d52ebdd60.webp)
 
 ### 2.3.3 发布配置
 
@@ -331,10 +331,10 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 发布配置需要拥有这个Namespace的发布权限，如果发现没有发布按钮，可以找项目管理员授权。
 
 1. 点击“发布按钮”
-![override-public-namespace-item-publish-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item-publish-entry.png)
+![override-public-namespace-item-publish-entry](../../../../../_assets/316934ae5fd5cc15ac535ba0.webp)
 
 2. 填写发布相关信息，点击发布
-![override-public-namespace-item-publish](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/override-public-namespace-item-publish.png)
+![override-public-namespace-item-publish](../../../../../_assets/f86146f92ef6dab60ce423c0.webp)
 
 3. 配置发布成功后，hermes producer客户端在apollo-portal应用里面运行时读取到的sender.batchSize的值就是1000。
 
@@ -349,13 +349,13 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 创建集群需要项目管理员权限，如果发现没有添加集群按钮，可以找项目管理员授权。
 
 1. 点击页面左侧的“添加集群”按钮
-    * ![create-cluster](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-cluster.png)
+    * ![create-cluster](../../../../../_assets/1693f57593d719d171454136.webp)
 
 2. 输入集群名称，选择环境并提交
-    * ![create-cluster-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/create-cluster-detail.png)
+    * ![create-cluster-detail](../../../../../_assets/8c710ed12539dd375bf07c3b.webp)
 
 3. 切换到对应的集群，修改配置并发布即可
-    * ![config-in-cluster-created](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/cluster-created.png)
+    * ![config-in-cluster-created](../../../../../_assets/1bc9d6fc28b7a046d70ed29b.webp)
 
 4. 通过上述配置，部署在SHAJQ机房的应用就会读到SHAJQ集群下的配置
 
@@ -387,64 +387,64 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 1. 10.32.21.19
 2. 10.32.21.22
 
-![initial-instance-list](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/initial-instance-list.png)
+![initial-instance-list](../../../../../_assets/433b9618e3cedad2f2731116.webp)
 
 **灰度目标：**
 
 * 当前有一个配置timeout=2000，我们希望对10.32.21.22灰度发布timeout=3000，对10.32.21.19仍然是timeout=2000。
 
-![initial-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/initial-config.png)
+![initial-config](../../../../../_assets/ec0ac356da4b14988ad93c19.webp)
 
 ## 5.2 创建灰度
 首先点击application namespace右上角的`创建灰度`按钮。
 
-![create-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/create-gray-release.png)
+![create-gray-release](../../../../../_assets/58fac733dc208bae0a0ca99a.webp)
 
 点击确定后，灰度版本就创建成功了，页面会自动切换到`灰度版本`Tab。
 
-![initial-gray-release-tab](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/initial-gray-release-tab.png)
+![initial-gray-release-tab](../../../../../_assets/9d6f6070927b4f1cb0414eef.webp)
 
 ## 5.3 灰度配置
 点击`主版本的配置`中，timeout配置最右侧的`对此配置灰度`按钮
 
-![initial-gray-release-tab](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/edit-gray-release-config.png)
+![initial-gray-release-tab](../../../../../_assets/5b8ce2a23a7bb7cc92f7fc74.webp)
 
 在弹出框中填入要灰度的值：3000，点击提交。
 
-![submit-gray-release-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/submit-gray-release-config.png)
+![submit-gray-release-config](../../../../../_assets/8e21e97f4d51482e48a42a77.webp)
 
-![gray-release-config-submitted](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-config-submitted.png)
+![gray-release-config-submitted](../../../../../_assets/bff63ee59b53a2239387dc6e.webp)
 
 灰度配置完成后，确认灰度的配置和主版本配置
 
 点击`灰度发布`按钮
 
-![click-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/click-gray-release.png)
+![click-gray-release](../../../../../_assets/ab6811983a4c5e278a6311fd.webp)
 
 与主版本的值和灰度版本已发布的值对比，确认将要发布的灰度配置
 
-![gray-release-diff-items](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-diff-items.png)
+![gray-release-diff-items](../../../../../_assets/32babf3660849f74b516f42a.webp)
 
 ## 5.4 配置灰度规则
 切换到`灰度规则`Tab，点击`新增规则`按钮
 
-![new-gray-release-rule](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/new-gray-release-rule.png)
+![new-gray-release-rule](../../../../../_assets/8a179238225ad7bd82746731.webp)
 
 在弹出框中`灰度的IP`下拉框会默认展示当前使用配置的机器列表，选择我们要灰度的IP。
 
-![select-gray-release-ip](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/select-gray-release-ip.png)
+![select-gray-release-ip](../../../../../_assets/93168f66274129e1d4709b92.webp)
 
-![gray-release-ip-selected](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-ip-selected.png)
+![gray-release-ip-selected](../../../../../_assets/4da9bedd6137f77169ebd4e5.webp)
 
 除了IP维度以外，从2.0.0版本开始还支持通过label来标识灰度的实例列表，适用于IP不固定的场景如`Kubernetes`。
 
 手动输入想要设置的label标签，输入完成后点击点击添加按钮。
 
-![manual-input-gray-release-label](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-label.png)
+![manual-input-gray-release-label](../../../../../_assets/427a5b195d92d1f17a706112.webp)
 
-![manual-input-gray-release-label-2](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-label2.png)
+![manual-input-gray-release-label-2](../../../../../_assets/ea68b28d7e86503f5f3d1db3.webp)
 
-![gray-release-rule-saved](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-rule-saved.png)
+![gray-release-rule-saved](../../../../../_assets/6d21b8aedf26e2f09a0de23b.webp)
 
 上述规则配置后，灰度配置会对AppId为`100004458`，IP为`10.32.21.22`或者`Label`标记为`myLabel`或`appLabel`的实例生效。
 
@@ -452,9 +452,9 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 
 如果下拉框中没找到需要的IP，说明机器还没从Apollo取过配置，可以点击手动输入IP来输入，输入完后点击添加按钮
 
-![manual-input-gray-release-ip](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-ip.png)
+![manual-input-gray-release-ip](../../../../../_assets/92265e293ce7a769535589b2.webp)
 
-![manual-input-gray-release-ip-2](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/manual-input-gray-release-ip-2.png)
+![manual-input-gray-release-ip-2](../../../../../_assets/df40c5b3db03f1588f937fc7.webp)
 
 >注：对于公共Namespace的灰度规则，需要先指定要灰度的appId，然后再选择IP和Label。
 
@@ -463,19 +463,19 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 
 再次检查灰度的配置部分，如果没有问题，点击`灰度发布`。
 
-![prepare-to-do-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/prepare-to-do-gray-release.png)
+![prepare-to-do-gray-release](../../../../../_assets/2aafb62adc0b137f27c5d1cf.webp)
 
 在弹出框中可以看到主版本的值是2000，灰度版本即将发布的值是3000。填入其它信息后，点击发布。
 
-![gray-release-confirm-dialog](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-confirm-dialog.png)
+![gray-release-confirm-dialog](../../../../../_assets/7ea72c6c197cf584e3e18d08.webp)
 
 发布后，切换到`灰度实例列表`Tab，就能看到10.32.21.22已经使用了灰度发布的值。
 
-![gray-release-instance-list](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/gray-release-instance-list.png)
+![gray-release-instance-list](../../../../../_assets/69c86cd146cd0838f09e6fa3.webp)
 
 切换到`主版本`的`实例列表`，会看到主版本配置只有10.32.21.19在使用了。
 
-![master-branch-instance-list](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/master-branch-instance-list.png)
+![master-branch-instance-list](../../../../../_assets/6dc3a22cbeaf64d1e69a74c1.webp)
 
 后面可以继续配置的修改或规则的更改。配置的修改需要点击灰度发布后才会生效，规则的修改在规则点击完成后就会实时生效。
 
@@ -488,27 +488,27 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 2. 主版本的配置会自动进行一次发布
 3. 在全量发布页面，可以选择是否保留当前灰度版本，默认为不保留。
 
-![prepare-to-full-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/prepare-to-full-release.png)
+![prepare-to-full-release](../../../../../_assets/9741b8753a8910617df94367.webp)
 
-![full-release-confirm-dialog](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/full-release-confirm-dialog.png)
+![full-release-confirm-dialog](../../../../../_assets/e033e70068dbe5b95670599f.webp)
 
-![full-release-confirm-dialog-2](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/full-release-confirm-dialog-2.png)
+![full-release-confirm-dialog-2](../../../../../_assets/d20415ddb139a14a4aa396b8.webp)
 
 我选择了不保留灰度版本，所以发布完的效果就是主版本的配置更新、灰度版本删除。点击主版本的实例列表，可以看到10.32.21.22和10.32.21.19都使用了主版本最新的配置。
 
-![master-branch-instance-list-after-full-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/master-branch-instance-list-after-full-release.png)
+![master-branch-instance-list-after-full-release](../../../../../_assets/23de092ae3930c0426acd33a.webp)
 
 ## 5.7 放弃灰度
 如果灰度版本不理想或者不需要了，可以点击`放弃灰度`。
 
-![abandon-gray-release](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/abandon-gray-release.png)
+![abandon-gray-release](../../../../../_assets/58b2f3988f8f97ca537237c6.webp)
 
 ## 5.8 发布历史
 点击主版本的`发布历史`按钮，可以看到当前namespace的主版本以及灰度版本的发布历史。
 
-![view-release-history](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/view-release-history.png)
+![view-release-history](../../../../../_assets/d7239916df61d5b969b786f6.webp)
 
-![view-release-history-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/gray-release/view-release-history-detail.png)
+![view-release-history-detail](../../../../../_assets/a2a1dbc5bfeff59f10f3acd1.webp)
 
 # 六、其它功能配置
 
@@ -522,7 +522,7 @@ Apollo目前提供Java客户端，具体信息请点击[Java客户端使用文�
 
 配置方式很简单，用超级管理员账号登录后，进入`管理员工具 - 系统参数`页面新增或修改`configView.memberOnly.envs`配置项即可。
 
-![configView.memberOnly.envs](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/configure-view-permissions.png)
+![configView.memberOnly.envs](../../../../../_assets/03e726647f04ad2e23c4c67b.webp)
 
 ## 6.2 配置访问密钥
 
@@ -531,10 +531,10 @@ Apollo从1.6.0版本开始增加访问密钥机制，从而只有经过身份验
 从 3.0.0 起，若在各环境 `ApolloConfigDB.ServerConfig` 中将 `apollo.access-key.auto-provision.enabled` 设为 `true`（详见[分布式部署指南 - 该配置项说明](zh/deployment/distributed-deployment-guide?id=_3281-apolloaccess-keyauto-provisionenabled-新建应用时是否自动创建并启用-accesskey)），则在 Portal 中**新建应用**并成功同步到对应环境后，该环境会**自动创建一条已启用的访问密钥**（随机密钥、FILTER 模式），减少手工在「管理密钥」中创建与启用的步骤。未开启时仍按下列步骤手动管理密钥。
 
 1. 项目管理员打开管理密钥页面
-    ![管理密钥入口](https://user-images.githubusercontent.com/837658/94990081-f4d3cd80-05ab-11eb-9470-fed5ec6de92e.png)
+    ![管理密钥入口](../../../../../_assets/e0c69a88ae6cc593d8be807a.webp)
 
 2. 为项目的每个环境生成访问密钥，注意默认是禁用的，建议在客户端都配置完成后再开启
-    ![密钥配置页面](https://user-images.githubusercontent.com/837658/94990150-788dba00-05ac-11eb-9a12-727fdb872e42.png)
+    ![密钥配置页面](../../../../../_assets/6ed6ee21072b13bbb2bc6244.webp)
 
 3. 客户端侧[配置访问密钥](zh/client/java-sdk-user-guide#_1244-配置访问密钥)
 
@@ -549,7 +549,7 @@ Apollo从1.6.0版本开始增加访问密钥机制，从而只有经过身份验
 
 请注意，修改系统参数可能会影响搜索功能的性能，因此在修改之前应该进行充分的测试，并确保理解参数的具体作用。
 
-![System-parameterization-of-global-search-configuration-items](https://raw.githubusercontent.com/apolloconfig/apollo/a8eeeb618a0d598bfac17b8888b869b2793db19f/docs/zh/images/System-parameterization-of-global-search-configuration-items.png)
+![System-parameterization-of-global-search-configuration-items](../../../../../_assets/41b1c3978a371e0a3c5ed4f7.webp)
 
 
 ## 6.4 appld+cluster维度下命名空间数量限制功能参数设置
@@ -559,15 +559,15 @@ Apollo从1.6.0版本开始增加访问密钥机制，从而只有经过身份验
 1. 用超级管理员账号登录到Apollo配置中心的界面
 2. 进入 `管理员工具 - 系统参数 - ConfigDB 配置管理` 页面新增或修改 `namespace.num.limit.enabled` 配置项为true/false 即可开启/关闭此功能，默认关闭
 
-   ![item-num-limit-enabled](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-num-limit-enabled.png)
+   ![item-num-limit-enabled](../../../../../_assets/1a35aa3762e698442a4319b8.webp)
 
 3. 进入 `管理员工具 - 系统参数 - ConfigDB 配置管理` 页面新增或修改 `namespace.num.limit` 配置项来配置单个appld+cluster下的namespace数量上限值，默认为200
 
-   ![item-num-limit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-num-limit.png)
+   ![item-num-limit](../../../../../_assets/520de949b8d4a67aa0116d12.webp)
 
 4. 进入 `管理员工具 - 系统参数 - ConfigDB 配置管理` 页面新增或修改 `namespace.num.limit.white` 配置项来配置namespace数量上限校验的白名单，多个AppId使用英文逗号分隔
 
-   ![item-num-limit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-num-limit-white.png)
+   ![item-num-limit](../../../../../_assets/f646a49d0fa87b0a982ff88f.webp)
 
 
 
@@ -578,11 +578,11 @@ Apollo从1.6.0版本开始增加访问密钥机制，从而只有经过身份验
 1. 用超级管理员账号登录到Apollo配置中心的界面
 2. 进入`管理员工具 - 系统参数 - ConfigDB 配置管理`页面新增或修改`item.num.limit.enabled`配置项为true/false 即可开启/关闭此功能
 
-   ![item-num-limit-enabled](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/item-num-limit-enabled.png)
+   ![item-num-limit-enabled](../../../../../_assets/4d9696af3ab4fe1be071fa94.webp)
 
 3. 进入`管理员工具 - 系统参数 - ConfigDB 配置管理`页面新增或修改`item.num.limit`配置项来配置单个Namespace下的item数量上限值
 
-   ![item-num-limit](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/item-num-limit.png)
+   ![item-num-limit](../../../../../_assets/e9204417dc9dc614ed05b1d3.webp)
 
 
 

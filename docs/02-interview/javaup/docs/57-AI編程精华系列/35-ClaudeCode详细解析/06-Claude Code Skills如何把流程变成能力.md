@@ -28,7 +28,7 @@ Skill 很适合承载这种流程。平时 Claude 只需要知道项目里有“
 
 每轮都要遵守的编码规范继续放 `CLAUDE.md`；只影响路径的规则放 `.claude/rules/`；必须固定触发的动作交给 Hooks。
 
-![Claude Code扩展机制职责图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/skills-extension-roles.png)
+![Claude Code扩展机制职责图](../../../../../_assets/28f15a1dd2efb1c009541268.webp)
 
 ## 一个Skill的最小结构
 
@@ -82,7 +82,7 @@ allowed-tools: Read, Grep, Glob, Bash(git diff *)
 
 Claude Code 已经把 Custom Commands 合并到 Skills 体系。旧的 `.claude/commands/deploy.md` 仍然可以工作，新能力更适合使用 `.claude/skills/<name>/SKILL.md`，因为它能携带脚本、参考资料和更完整的 Front Matter。
 
-![ClaudeCode的Context命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84Skills%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的Context命令](../../../../../_assets/06df07ba2857ebfca9271aee.webp)
 
 ## 渐进式加载怎样节省上下文
 
@@ -94,7 +94,7 @@ Skill 的加载可以理解成三层：
 
 这套加载方式让低频长材料不必在启动时全部进入窗口。需要注意，Skill 正文一旦加载，会在本次会话后续轮次继续占用上下文。正文仍要简洁，Supporting Files 也要明确“什么时候读”。
 
-![Skill三层渐进加载图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/skills-progressive-load.png)
+![Skill三层渐进加载图](../../../../../_assets/96e4dde4fecbe2c5324a129b.webp)
 
 ## Front Matter哪些字段最实用
 

@@ -176,7 +176,7 @@ To avoid this, write generated files to the build directory.
 A Build Scan shows tasks where caching was disabled due to overlapping outputs in the timeline:
 
 [.screenshot]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-cache/overlapping-outputs-timeline.png[]
+image::../../../../../_assets/e7dc295eb79f28afe72225cc.webp[]
 
 [[reuse_of_outputs_between_different_tasks]]
 == Reuse of outputs between different tasks

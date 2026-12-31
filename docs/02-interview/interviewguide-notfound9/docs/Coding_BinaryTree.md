@@ -26,11 +26,11 @@
 
 输入某二叉树的前序遍历和中序遍历的结果，请重建出该二叉树。假设输入的前序遍历和中序遍历的结果中都不含重复的数字。例如输入前序遍历序列{1,2,4,7,3,5,6,8}和中序遍历序列{4,7,2,1,5,3,8,6}，则重建二叉树并返回。
 
-![image-20201206164927849](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20201206164927849.png)
+![image-20201206164927849](../../../_assets/75f7cd6201cd582ae2ca5408.webp)
 
 前序遍历结果和中序遍历结果：
 
-![image-20200624204944577](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20200624204944577.png)
+![image-20200624204944577](../../../_assets/75d40f6101a9b5262b8ed782.webp)
 
 前序遍历结果分布是二叉树根节点，左子树，右子树。
 
@@ -188,7 +188,7 @@ void deepTranverse(TreeNode node) {
 
 输入一个整数数组，判断该数组是不是某二叉搜索树的后序遍历的结果。如果是则输出 Yes ,否则输出 No 。假设输入的数组的任意两个数字都互不相同。
 
-![image-20201205191448743](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20201205191448743.png)
+![image-20201205191448743](../../../_assets/8f54a5a0b8b342638ee52d5e.webp)
 
 二叉搜索树的特点在于，左子树所有节点<根节点<右子树所有节点，后续遍历的遍历顺序是左子树，右子树，根节点，所以取出数组最后一个元素，也就是根节点，然后遍历序列，发现第一个比根节点大的数之后，这个是也就是临界点，后面的数肯定也需要比根节点大，否则不是后续遍历，遍历完成后。
 

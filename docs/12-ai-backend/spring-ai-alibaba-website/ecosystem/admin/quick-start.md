@@ -46,7 +46,7 @@ Spring AI Alibaba Admin is an AI Agent development and evaluation platform based
 
 ### Overall Architecture
 
-![Overall Architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/admin/arch.png)
+![Overall Architecture](../../../../_assets/a75710f0e738f7aaef31f5aa.webp)
 
 ## 🚀 Quick Start
 

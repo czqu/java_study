@@ -11,7 +11,7 @@ tags:
   - "System Design"
 ---
 
-![Message Queue Evolution](https://assets.bytebytego.com/diagrams/0271-message-queue-evolve.png)
+![Message Queue Evolution](../../../../_assets/6cfe944116519663da3149d9.webp)
 
 *   IBM MQ
 

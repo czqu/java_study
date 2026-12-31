@@ -50,10 +50,10 @@ mvn clean compile
 
 下面以Intellij Community 2016.2版本为例来说明如何在本地启动`apollo-assembly`。
 
-![ApolloApplication-Overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-Overview.png)
+![ApolloApplication-Overview](../../../../../_assets/4865381ad1498c1277f0ea53.webp)
 
 ### 2.1.1 新建运行配置
-![NewConfiguration-Application](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/NewConfiguration-Application.png)
+![NewConfiguration-Application](../../../../../_assets/1b316ca51e480d919e0ee8e8.webp)
 
 ### 2.1.2 Main class配置
 `com.ctrip.framework.apollo.assembly.ApolloApplication`
@@ -64,7 +64,7 @@ mvn clean compile
 > `com.ctrip.framework.apollo.adminservice.AdminServiceApplication`
 
 ### 2.1.3 VM options配置
-![ApolloApplication-VM-Options](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-VM-Options.png)
+![ApolloApplication-VM-Options](../../../../../_assets/16d7215aed78ae87be4787a9.webp)
 ```
 -Dapollo_profile=github,auth
 
@@ -76,7 +76,7 @@ mvn clean compile
 > ApolloConfigDB 和 ApolloPortalDB 需要替换为实际的数据库名称，
 > apollo-username 和 apollo-password 需要替换为实际的用户名和密码
 
-![ApolloApplication-Mysql-VM-Options](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-Mysql-VM-Options.png)
+![ApolloApplication-Mysql-VM-Options](../../../../../_assets/7c28a9c0d2e03b93092f5bb7.webp)
 
 ```
 -Dspring.config-datasource.url=jdbc:mysql://your-mysql-server:3306/ApolloConfigDB?useUnicode=true&characterEncoding=UTF8
@@ -101,11 +101,11 @@ mysql 数据库初始化脚本见 本项目 scripts/sql/profiles/mysql-default �
 ### 2.1.4 运行
 对新建的运行配置点击Run或Debug皆可。
 
-![ApolloApplication-Run](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-Run.png)
+![ApolloApplication-Run](../../../../../_assets/f4b5136937aae895e580fee9.webp)
 
 启动完后，打开[http://localhost:8080](http://localhost:8080)可以看到`apollo-configservice`和`apollo-adminservice`都已经启动完成并注册到Eureka。
 
-![ConfigAdminApplication-Eureka](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ConfigAdminApplication-Eureka.png)
+![ConfigAdminApplication-Eureka](../../../../../_assets/5b203e8af274f349f43fbc02.webp)
 
 > 注：除了在Eureka确认服务状态外，还可以通过健康检查接口确认服务健康状况：
 >
@@ -124,7 +124,7 @@ mysql 数据库初始化脚本见 本项目 scripts/sql/profiles/mysql-default �
 
 启动完后，打开[http://localhost:8070](http://localhost:8070)就可以看到Apollo配置中心界面了。
 
-![PortalApplication-Home](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/PortalApplication-Home.png)
+![PortalApplication-Home](../../../../../_assets/1ad5ae8973fd21e14fb77d71.webp)
 
 >注：如果启用了`auth` profile的话，默认的用户名是apollo，密码是admin
 
@@ -210,7 +210,7 @@ Portal 使用以下配置，其中 DEV Meta Server 地址用于通过运行在 8
 ### 2.2.1 配置项目AppId
 在`2.2.5 Demo应用接入`中创建Demo项目时，系统会要求填入一个全局唯一的AppId，我们需要把这个AppId配置到`apollo-demo`项目的app.properties文件中：`apollo-demo-java/api-demo/src/main/resources/META-INF/app.properties`。
 
-![apollo-demo-app-properties](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-app-properties.jpg)
+![apollo-demo-app-properties](../../../../../_assets/e46c9b2ab46ca64531635618.webp)
 
 如我们自己的demo项目使用的AppId是100004458，那么文件内容就是：
 
@@ -223,13 +223,13 @@ Portal 使用以下配置，其中 DEV Meta Server 地址用于通过运行在 8
 > 更多配置AppId的方式可以参考[1.2.1 AppId](zh/client/java-sdk-user-guide#_121-appid)
 
 ### 2.2.2 新建运行配置
-![NewConfiguration-Application](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/NewConfiguration-Application.png)
+![NewConfiguration-Application](../../../../../_assets/1b316ca51e480d919e0ee8e8.webp)
 
 ### 2.2.3 Main class配置
 `com.apolloconfig.apollo.demo.api.SimpleApolloConfigDemo`
 
 ### 2.2.4 VM options配置
-![apollo-demo-vm-options](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-vm-options.jpg)
+![apollo-demo-vm-options](../../../../../_assets/1d1fb68c7084168e79344691.webp)
 
     -Dapollo.meta=http://localhost:8080
 
@@ -239,12 +239,12 @@ Portal 使用以下配置，其中 DEV Meta Server 地址用于通过运行在 8
 
 ### 2.2.5 概览
 
-![apollo-demo-overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-overview.jpg)
+![apollo-demo-overview](../../../../../_assets/3b2bab2df2d9356c045d1eed.webp)
 
 ### 2.2.6 运行
 对新建的运行配置点击Run或Debug皆可。
 
-![apollo-demo-run](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-run.png)
+![apollo-demo-run](../../../../../_assets/d93c106de8516faeb342a743.png)
 
 启动完后，忽略前面的调试信息，可以看到如下提示：
 
@@ -270,7 +270,7 @@ Portal 使用以下配置，其中 DEV Meta Server 地址用于通过运行在 8
 ### 2.3.1 配置项目AppId
 在`2.2.5 Demo应用接入`中创建Demo项目时，系统会要求填入一个全局唯一的AppId，我们需要把这个AppId配置到`ApolloDemo`项目的APP.config文件中：`apollo.net\ApolloDemo\App.config`。
 
-![apollo-demo-app-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-net-app-config.png)
+![apollo-demo-app-config](../../../../../_assets/fe73fdf5d7079e9984fff836.webp)
 
 如我们自己的demo项目使用的AppId是100004458，那么文件内容就是：
 ```xml
@@ -284,7 +284,7 @@ Portal 使用以下配置，其中 DEV Meta Server 地址用于通过运行在 8
 ### 2.3.2 配置服务地址
 Apollo客户端针对不同的环境会从不同的服务器获取配置，所以我们需要在app.config或web.config配置服务器地址(Apollo.{ENV}.Meta)。假设DEV环境的配置服务(apollo-configservice)地址是11.22.33.44，那么我们就做如下配置：
 
-![apollo-net-server-url-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-net-server-url-config.png)
+![apollo-net-server-url-config](../../../../../_assets/c597fcd56acafeec920bf818.png)
 
 ### 2.3.3 运行
 运行`ApolloConfigDemo.cs`即可。
@@ -305,7 +305,7 @@ Apollo客户端针对不同的环境会从不同的服务器获取配置，所�
 
 # 三、开发
 ## 模块依赖图
-![模块依赖图](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/module-dependency.png)
+![模块依赖图](../../../../../_assets/235d7d929fe00e3cde9ca8d8.webp)
 
 ## 3.1 Portal 实现用户登录功能
 

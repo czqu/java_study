@@ -1,4 +1,4 @@
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/assets/logo-2021.svg" width="80%"/></div><br/>
+<div align="center"><img src="../../_assets/aed5f9c895860eb3aa630e4f.svg" width="80%"/></div><br/>
 
 |              I              |           II           |           III           |           IV           |            V            |            VI            |        VII        |         VIII         | IX |            X            |            XI            |            XII            |
 | :--------------------------: | :-------------------: | :----------------------: | :---------------------: | :--------------: | :---------------: | :----------------------: | :----------------------: | :----------------------: | :----------------------: | :----------------------: | :----------------------: |
@@ -16,7 +16,7 @@
     『技术博客』：<a href="https://www.frankfeekr.cn">www.frankfeekr.cn</a>   |  『开源贡献』：<a href="notes/开源贡献.md">⊱ 英雄招募令</a>   |   『微信订阅号』：全栈开发社区
   </p>
 </div>
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/assets/zhishixingqiu.JPG" width="40%"/></div><br/>
+<div align="center"><img src="../../_assets/d894f94df4f5e2d80041f305.webp" width="40%"/></div><br/>
 
 
 
@@ -402,7 +402,7 @@ Please make sure to read the [Contributing Guide/如何给我的仓库贡献](no
 
 ## License
 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="../../_assets/c15eb6363ffed47e29132295.png" /></a>
 
 Copyright (c) 2021-present, Frank Lam
 
@@ -429,5 +429,5 @@ Copyright (c) 2021-present, Frank Lam
         from zero to hero.
     </p>
 </div>
-<div align="center"> <img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/assets/wechat/wx-green.png" width="70%"/></div>
+<div align="center"> <img src="../../_assets/c5710489950878a33c01ad5e.png" width="70%"/></div>
 

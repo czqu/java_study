@@ -15,7 +15,7 @@ litemall = Spring Boot后端 + Vue管理员前端 + 微信小程序用户前端 
 * [GitHub](https://github.com/linlinjava/litemall)
 
 ## 项目架构
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/readme/project-structure.png)
+![](../../_assets/8fef11b7bd71337d571d3297.webp)
 
 ## 技术栈
 
@@ -23,7 +23,7 @@ litemall = Spring Boot后端 + Vue管理员前端 + 微信小程序用户前端 
 > 2. Vue
 > 3. 微信小程序
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/readme/technology-stack.png)
+![](../../_assets/b616dde298f397635821c5f8.webp)
 
 ## 功能
 

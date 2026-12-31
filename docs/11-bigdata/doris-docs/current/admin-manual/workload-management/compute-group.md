@@ -13,7 +13,7 @@
 
 **Compute Group**（3.0.2 之前版本称为"计算集群/Compute Cluster"）是存算分离架构下实现不同负载之间物理隔离的机制。一个或多个 BE 节点组成一个 Compute Group，多个 Compute Group 通过共享存储层访问同一份数据。
 
-![compute_group](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/compute_group_workload_management.png)
+![compute_group](../../../../../_assets/f1123afb78d64ca7b971f747.webp)
 
 **核心特点**：
 

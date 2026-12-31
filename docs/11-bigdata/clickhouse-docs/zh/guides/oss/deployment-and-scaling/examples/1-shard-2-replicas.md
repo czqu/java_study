@@ -26,7 +26,7 @@ import CloudTip from '/snippets/zh/_cloud_tip.mdx';
 
 <div className="ch-image-md">
   <Frame>
-    ![使用 ReplicatedMergeTree 的 1 个分片和 2 个副本的架构图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/deployment-guides/replication-sharding-examples/replication.webp)
+    ![使用 ReplicatedMergeTree 的 1 个分片和 2 个副本的架构图](../../../../../../../_assets/da6b9cc0236d15b12228aa27.webp)
   </Frame>
 </div>
 

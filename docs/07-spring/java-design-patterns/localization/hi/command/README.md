@@ -190,7 +190,7 @@ Goblin, [size=small] [visibility=invisible]
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/command/etc/command.png "Command")
+![alt text](../../../../../_assets/019218540dfcb33ec6fb844e.webp "Command")
 
 ## प्रयोज्यता
 

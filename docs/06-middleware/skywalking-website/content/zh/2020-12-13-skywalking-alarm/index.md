@@ -13,13 +13,13 @@ zh_tags:
 
 SkyWalking内置了很多默认的告警策略, 然后根据告警策略生成告警目标, 我们可以很容易的在界面上看到
 
-![image-20201213163408221](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-12-13-skywalking-alarm/image-20201213163408221.png)
+![image-20201213163408221](../../../../../_assets/80f45dc501adf38deabe9e2f.png)
 
 当我们想去让这些告警目标通知到我们时, 由于SkyWalking目前版本(8.3)已经自带了, 只需要简单配置一下即可
 
 我们先来钉钉群中创建机器人并勾选加签
 
-![image-20201213164116760](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-12-13-skywalking-alarm/image-20201213164116760.png)
+![image-20201213164116760](../../../../../_assets/ef8321181e3c45b691d99e70.png)
 
 然后再修改告警部分的配置文件, 如果你是默认的配置文件(就像我一样), 你可以直接执行以下命令, 反之你也可以手动修改configs/alarm-settings.yml文件
 
@@ -43,7 +43,7 @@ EOF
 
 最终效果如下
 
-![image-20201213164145494](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2020-12-13-skywalking-alarm/image-20201213164145494.png)
+![image-20201213164145494](../../../../../_assets/2ec322d2e13995270224e324.png)
 
 参考文档:
 

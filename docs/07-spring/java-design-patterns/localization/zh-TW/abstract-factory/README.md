@@ -33,7 +33,7 @@ Java 中的抽象工廠模式 (Abstract Factory pattern) 提供一個介面，�
 
 類別圖
 
-![Abstract Factory class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh-TW/abstract-factory/etc/abstract-factory.urm.png "Abstract Factory class diagram")
+![Abstract Factory class diagram](../../../../../_assets/fe0340decdce83859ddba5f4.webp "Abstract Factory class diagram")
 
 ## Java 中的抽象工廠程式碼範例
 

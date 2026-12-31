@@ -8,7 +8,7 @@ Apache ShardingSphere achieves the desensitization of the original data by parsi
 
 ### Overall Architecture
 
-![1](https://shardingsphere.apache.org/document/current/img/mask/1_en.png)
+![1](../../../../../../../_assets/41bfc8fab4a345f71f0871ed.webp)
 
 The desensitization module intercepts the SQL initiated by the user, analyzes and executes it through the SQL syntax parser. It then masks the query results by finding out the fields to be desensitized and the desensitization algorithm to be used according to the rules passed specified by the user, and returns to the client.
 
@@ -18,7 +18,7 @@ Before explaining the whole process in detail, we need to first understand the d
 
 Desensitization configuration is mainly divided into three parts: data source configuration, desensitization algorithm configuration, desensitization table configuration:
 
-![2](https://shardingsphere.apache.org/document/current/img/mask/2_en.png)
+![2](../../../../../../../_assets/59311855103ea1ccd0be2b85.webp)
 
 **Data source configuration**: the configuration of the data source.
 
@@ -42,5 +42,5 @@ It'll only mask the result according to the desensitization algorithm, to achiev
  
 As shown in the picture below:
 
-![3](https://shardingsphere.apache.org/document/current/img/mask/3_en.png)
+![3](../../../../../../../_assets/c05815427e30a13c190e7133.webp)
 

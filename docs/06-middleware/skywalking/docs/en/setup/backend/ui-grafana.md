@@ -21,16 +21,16 @@ change the dashboard's data source variable after importing it.
 ## Configure Data Source
 ### Prometheus Data Source
 In the data source config panel, choose the `Prometheus` and set the url to the OAP server address, the default port is `9090`.
-<img src="https://skywalking.apache.org/screenshots/9.6.0/promql/grafana-datasource.jpg"/>
+<img src="../../../../../../_assets/6abfa798201be6a86e09d055.webp"/>
 
 ### SkyWalking Data Source
 Before you start, please install the [SkyWalking data source plugin](https://github.com/apache/skywalking-grafana-plugins).
 In the data source config panel, choose the `SkyWalking` and set the url to the OAP server `graphql` service address, the default port is `12800`.
-<img src="https://skywalking.apache.org/screenshots/9.7.0/promql/grafana-skywalking-datasource.jpg"/>
+<img src="../../../../../../_assets/3578ef31265a3ad46d76f741.webp"/>
 
 ### Loki Data Source
 In the data source config panel, choose the `Loki` and set the url to the OAP server address, the default port is `3100`.
-<img src="https://skywalking.apache.org/screenshots/9.6.0/logql/grafana-loki-datasource.jpg"/>
+<img src="../../../../../../_assets/6d1e05feb4d757fd9adead00.webp"/>
 
 ### Tempo Data Source
 In the data source config panel, choose the `Tempo` and set the url to the full OAP trace API address, including the context path. The default port is `3200`, for example `http://<oap-host>:3200/skywalking` for SkyWalking native trace, `http://<oap-host>:3200/zipkin` for Zipkin trace, or `http://<oap-host>:3200/otlp` for natively stored OTLP trace.
@@ -43,13 +43,13 @@ The OTLP data source serves the spans `receiver-otel` stores with `otlpTraceStor
 ***Notice:*** OR (`||`) is not supported in TraceQL. Grafana's query builder emits `{(a || b)}` when several values of one
 filter are selected, so select one value per filter; a query with `||` is refused with `400 OR (||) is not supported`.
 The supported TraceQL subset is listed in [TraceQL Service](../../api/traceql-service.md#details-of-supported-traceql).
-<img src="https://skywalking.apache.org/screenshots/10.4.0/traceql/grafana-tempo-datasource-streaming.png"/>
+<img src="../../../../../../_assets/466c51679dfd8113a2ca7439.webp"/>
 
 #### SkyWalking Native Trace
-<img src="https://skywalking.apache.org/screenshots/10.4.0/traceql/grafana-tempo-skywalking-datasource.png"/>
+<img src="../../../../../../_assets/2c6e8a5ae2a4f50c0235e9a8.webp"/>
 
 #### Zipkin Trace
-<img src="https://skywalking.apache.org/screenshots/10.4.0/traceql/grafana-tempo-zipkin-datasource.png"/>
+<img src="../../../../../../_assets/079e68a09ef2ae8a4a9ad823.webp"/>
 
 #### OTLP Trace
 Same as the Zipkin trace, with the URL `http://<oap-host>:3200/otlp`, for example a data source named `OTLPTraceQL`.
@@ -61,9 +61,9 @@ The `/otlp` data source is enabled by `SW_TRACEQL_ENABLE_DATASOURCE_OTLP`.
 The following steps are the example of config a `General Service` dashboard:
 1. Create a dashboard named `General Service`. A [layer](../../../../oap-server/server-core/src/main/java/org/apache/skywalking/oap/server/core/analysis/Layer.java) is recommended as a dashboard.
 2. Configure variables for the dashboard:
-<img src="https://skywalking.apache.org/screenshots/9.6.0/promql/grafana-variables.jpg"/>
+<img src="../../../../../../_assets/3b572fbe810cfd12ff1d8434.jpg"/>
 After configure, you can select the service/instance/endpoint on the top of the dashboard:
-<img src="https://skywalking.apache.org/screenshots/9.6.0/promql/grafana-variables2.jpg"/>
+<img src="../../../../../../_assets/c8fdfd48c3b0df8216e95282.jpg"/>
 
 ### Add Panels
 The following contents show how to add several typical metrics panels.
@@ -80,20 +80,20 @@ General settings:
 2. Add PromQL expression, the metric scope is `Service`, so add labels `service` and `layer` for match.
 3. Set `Connect null values --> Always` and `Show points --> Always` because when the query interval > 1hour or 1day SkyWalking return 
    the hour/day step metrics values.
-<img src="https://skywalking.apache.org/screenshots/9.6.0/promql/grafana-panels.jpg"/>
+<img src="../../../../../../_assets/3074eeb5afb8e076f84db8f7.webp"/>
 #### Labeled Value Metrics
 1. For example `service_percentile` and `Time series chart`.
 2. Add PromQL expressions, the metric scope is `Service`, add labels `service` and `layer` for match.
    And it's a labeled value metric, add `labels='0,1,2,3,4'` filter the result label, and add`relabels='P50,P75,P90,P95,P99'` rename the result label.
 3. Set `Connect null values --> Always` and `Show points --> Always` because when the query interval > 1hour or 1day SkyWalking return
    the hour/day step metrics values.
-<img src="https://skywalking.apache.org/screenshots/9.6.0/promql/grafana-panels2.jpg"/>
+<img src="../../../../../../_assets/41fd7a475b3c184ebe8d08da.webp"/>
 
 #### Sort Metrics
 1. For example `service_instance_cpm` and `Bar gauge chart`.
 2. Add PromQL expressions, add labels `parent_service` and `layer` for match, add `top_n='10'` and `order='DES'` filter the result.
 3. Set the `Calculation --> Latest*`.
-<img src="https://skywalking.apache.org/screenshots/9.6.0/promql/grafana-panels3.jpg"/>
+<img src="../../../../../../_assets/88bd11cef59e2a590e69ef4c.webp"/>
 
 #### Sampled Records
 Same as the Sort Metrics.
@@ -103,26 +103,26 @@ Same as the Sort Metrics.
 ### Dashboards Settings
 For now, SkyWalking support `General Service` and `Service Mesh` topology dashboards, the layer is `GENERAL` and `MESH` respectively.
 The following configuration can reuse the above `General Service` dashboard and add a new variable `Plugin_SkyWalking` for the dashboard:
-<img src="https://skywalking.apache.org/screenshots/9.7.0/promql/grafana-variables-plugin-sw.jpg"/>
+<img src="../../../../../../_assets/aaaa60040e9d20ec53ab9cf1.webp"/>
 
 ### Add Topology Panel
 1. Chose the Node Graph chart.
 2. Set `Layer` and `Service` by the variables. If you want to show all services in this layer, set `Service` empty.
 3. Set `Node Metrics` and `Edge Metrics` which you want to show on the topology.
-<img src="https://skywalking.apache.org/screenshots/9.7.0/promql/grafana-panels-topology.jpg"/>
+<img src="../../../../../../_assets/242c12c100ed3472790c7fe0.webp"/>
 
 ## Configure Log Dashboard
 ### Dashboards Settings
 The following steps are the example of config a log dashboard:
 1. Create a dashboard named `Log`.
 2. Configure variables for the dashboard:
-<img src="https://skywalking.apache.org/screenshots/9.6.0/logql/grafana-loki-variables1.jpg"/>
+<img src="../../../../../../_assets/44c5b931653318df6652b28a.webp"/>
 3. Please make sure `service_instance` and `endpoint` variable enabled `Include All` option and set `Custom all value` to * or blank (typed by space button on the keyboard):
-<img src="https://skywalking.apache.org/screenshots/9.6.0/logql/grafana-loki-variables2.jpg"/>
+<img src="../../../../../../_assets/053f3e501830a208d509d67b.webp"/>
 4. `Tags` variable is a little different from others, for more details, please refer [Ad hoc filters](https://grafana.com/docs/grafana/latest/visualizations/dashboards/build-dashboards/filter-group-by/), which Grafana 13.1 renamed to `Filter and Group by`:
-<img src="https://skywalking.apache.org/screenshots/9.6.0/logql/grafana-loki-variables3.jpg"/>
+<img src="../../../../../../_assets/2c3fe801fe043fd1e76532d2.webp"/>
 5. After configure, you can select log query variables on the top of the dashboard:
-<img src="https://skywalking.apache.org/screenshots/9.6.0/logql/grafana-loki-variables4.jpg"/>
+<img src="../../../../../../_assets/dd15934adbf1a58099e24820.webp"/>
 
 ### Add Log Panel
 The following steps show how to add a log panel.
@@ -132,16 +132,16 @@ The following steps show how to add a log panel.
 `service_instance` & `endpoint` variable ref should use raw [variable-format-options](https://grafana.com/docs/grafana/latest/dashboards/variables/variable-syntax/#advanced-variable-format-options)
 to prevent it value be escaped.
 4. Test query and save the panel.
-<img src="https://skywalking.apache.org/screenshots/9.6.0/logql/grafana-logs-panel.jpg"/>
+<img src="../../../../../../_assets/859af8b8c6702bd0abfc4395.webp"/>
 
 ## Configure Relation Dashboards
 ### Dashboards Settings
 The following steps are the example of config a `General Relation` dashboard:
 1. Create a dashboard named `General Relation`.
 2. Configure variables for the dashboard:
-   <img src="https://skywalking.apache.org/screenshots/10.1.0/promql/grafana-relation-variables1.png"/>
+   <img src="../../../../../../_assets/567779a4401d13689a901111.webp"/>
    After configure, you can select the service/instance/endpoint and the dest service/instance/endpoint on the top of the dashboard:
-   <img src="https://skywalking.apache.org/screenshots/10.1.0/promql/grafana-relation-variables2.png"/>
+   <img src="../../../../../../_assets/8d4772d5cb5ee4771a2301a5.webp"/>
 ### Add Relation Metrics Panel
 The following contents show how to add relation metric panels.
 1. Chose the metrics and chart.
@@ -149,20 +149,20 @@ The following contents show how to add relation metric panels.
 3. Add PromQL expression, For all scopes, set `Layer`, `Dest Layer`, `Service` and `Dest Service` by the variables. For service instance relation scope, extra set `Service Instance` and `Dest Service Instance`.
 For endpoint relation scope, extra set `Endpoint` and `Dest Endpoint`.
 4. Test query and save the panel.
-<img src="https://skywalking.apache.org/screenshots/10.1.0/promql/grafana-relation-panel.png"/>
+<img src="../../../../../../_assets/ff0f812b7b782fb96c2aa85f.webp"/>
 
 ## Configure Trace Dashboard
 ### SkyWalking Native Trace
 #### Dashboards Settings
 The following steps are an example of configuring a `Trace` dashboard for SkyWalking native trace:
 1. Go to the `Explore` page, select the `Tempo` data source named `SkyWalkingTraceQL` (the name you configured). Add it to the dashboard and save it as `SkyWalking Trace`.
-<img src="https://skywalking.apache.org/screenshots/10.4.0/traceql/grafana-tempo-skywalking-explore.png"/>
+<img src="../../../../../../_assets/0941cd58e0d42cf5261b1e2d.webp"/>
 2. Configure variables for the dashboard:
 ***Notice:*** The variables (Service/Instance/Endpoint) querying leverage the Prometheus data source `SkyWalkingPromQL(DS_SW_Prometheus)`.
-<img src="https://skywalking.apache.org/screenshots/10.5.0/traceql/grafana-tempo-skywalking-variables.png"/>
+<img src="../../../../../../_assets/c11a91ed8b11a9692833f98d.webp"/>
 3. If you want the Service/Instance/Endpoint variables to support the `All` option,
 enable `Allow custom values` and set `Custom all value` to `*` so it matches the backend wildcard.
-<img src="https://skywalking.apache.org/screenshots/10.5.0/traceql/grafana-tempo-skywalking-variables-all.png"/>
+<img src="../../../../../../_assets/a27b182559944c7770a292e5.webp"/>
 
 #### Add Trace Panel
 The following steps show how to add a trace panel for SkyWalking native trace.
@@ -170,15 +170,15 @@ The following steps show how to add a trace panel for SkyWalking native trace.
 2. Set `Query type` to `Search` and set the query condition to variables, such as `Service Name` to `$Service`.
 3. Set other query conditions if needed.
 4. Test query and save the panel.
-<img src="https://skywalking.apache.org/screenshots/10.5.0/traceql/grafana-tempo-skywalking-panel.png"/>
+<img src="../../../../../../_assets/af57c80624de5615ef08d6af.webp"/>
 5. If you click the trace ID on the trace panel, it will jump to the explore page and show the trace details.
-<img src="https://skywalking.apache.org/screenshots/10.4.0/traceql/grafana-tempo-skywalking-trace-detail.png"/>
+<img src="../../../../../../_assets/a2b86aa9da22b0a3c6afd2b8.webp"/>
 
 ### Zipkin Trace
 Same as the SkyWalking native trace, but use the Zipkin Tempo data source you configured.
 The following are the variables and trace panel configuration screenshots for Zipkin trace:
-<img src="https://skywalking.apache.org/screenshots/10.5.0/traceql/grafana-tempo-zipkin-variables.png"/>
-<img src="https://skywalking.apache.org/screenshots/10.5.0/traceql/grafana-tempo-zipkin-panel.png"/>
+<img src="../../../../../../_assets/3ef99ff22de3d55be660b965.webp"/>
+<img src="../../../../../../_assets/d43bba1ee32d2ea73760372e.webp"/>
 
 ### OTLP Trace
 The following steps are an example of configuring a `Trace` dashboard for the OTLP traces stored natively, using the

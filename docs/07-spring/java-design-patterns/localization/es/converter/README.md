@@ -89,7 +89,7 @@ var user = userConverter.convertFromDto(dtoUser);
 
 ## Diagrama de Clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/converter/etc/converter.png "Converter Pattern")
+![alt text](../../../../../_assets/a9fd48b20e83469833fe0f00.png "Converter Pattern")
 
 ## Aplicabilidad
 

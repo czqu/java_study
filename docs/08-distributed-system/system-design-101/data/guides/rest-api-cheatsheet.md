@@ -11,7 +11,7 @@ tags:
   - REST
 ---
 
-![](https://assets.bytebytego.com/diagrams/0040-rest-api-cheatsheet.png)
+![](../../../../_assets/ce4dfaceec7bf61b11ba317a.webp)
 
 This guide is designed to help you understand the world of RESTful APIs in a clear and engaging way.
 

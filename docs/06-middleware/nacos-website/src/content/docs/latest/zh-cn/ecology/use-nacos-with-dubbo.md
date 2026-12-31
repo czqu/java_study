@@ -80,11 +80,11 @@ dubbo.registry.parameters.password = ${NACOS_PASSWORD}
 ```
 随后，重启您的 Dubbo 应用，Dubbo 的服务提供和消费信息在 Nacos 控制台中可以显示：
 
-![image-20181213103845976-4668726.png | left | 747x284](https://img.alicdn.com/tfs/TB1n6m7zMTqK1RjSZPhXXXfOFXa-2784-1058.png "")
+![image-20181213103845976-4668726.png | left | 747x284](../../../../../../../../_assets/0231d7500fb474107dcd51f9.webp "")
 
 如图所示，服务名前缀为 `providers:` 的信息为服务提供者的元信息，`consumers:` 则代表服务消费者的元信息。点击“**详情**”可查看服务状态详情：
 
-![image-20181213104145998-4668906.png | left | 747x437](https://img.alicdn.com/tfs/TB1vZzfzQzoK1RjSZFlXXai4VXa-2714-1588.png "")
+![image-20181213104145998-4668906.png | left | 747x437](../../../../../../../../_assets/feb7784b529c9acd2b116542.webp "")
 
 如果您正在使用 Spring XML 配置文件装配 Dubbo 注册中心的话，请参考下一节。
 
@@ -115,7 +115,7 @@ dubbo.registry.parameters.password = ${NACOS_PASSWORD}
 
 重启 Dubbo 应用后，您同样也能发现服务提供方和消费方的注册元信息呈现在 Nacos 控制台中：
 
-![image-20181213113049185-4671849.png | left | 747x274](https://img.alicdn.com/tfs/TB1zl2dzQPoK1RjSZKbXXX1IXXa-2784-1022.png "")
+![image-20181213113049185-4671849.png | left | 747x274](../../../../../../../../_assets/c92dcda5fbfb6c11694f3845.webp "")
 
 您是否觉得配置或切换 Nacos 注册中心超级 Easy 呢？如果您仍旧意犹未尽或者不甚明白的话，可参考以下完整的示例。
 
@@ -320,7 +320,7 @@ public class DemoServiceConsumerBootstrap {
 
 在本地启动两次 `DemoServiceProviderBootstrap`，注册中心将出现两个健康服务：
 
-![image-20181213123909636-4675949.png | left | 747x38](https://img.alicdn.com/tfs/TB1s9fbzMHqK1RjSZFgXXa7JXXa-2390-122.png "")
+![image-20181213123909636-4675949.png | left | 747x38](../../../../../../../../_assets/ad1a9a64a62eae34b238f0f8.png "")
 
 再运行 `DemoServiceConsumerBootstrap`，运行结果如下：
 
@@ -472,7 +472,7 @@ public class DemoServiceConsumerXmlBootstrap {
 
 同样地，先启动两个 `DemoServiceProviderXmlBootstrap` 引导类，观察 Nacos 注册中心服务提供者变化：
 
-![image-20181213125527201-4676927.png | left | 747x33](https://img.alicdn.com/tfs/TB1HCfbzMHqK1RjSZFgXXa7JXXa-2388-106.png "")
+![image-20181213125527201-4676927.png | left | 747x33](../../../../../../../../_assets/8be3e25a432f6696f610e3b9.png "")
 
 XML 配置驱动的服务版本为 `2.0.0`，因此注册服务无误。
 

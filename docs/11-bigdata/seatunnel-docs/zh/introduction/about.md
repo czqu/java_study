@@ -1,9 +1,9 @@
 # 关于 SeaTunnel
 
-<img src="https://seatunnel.apache.org/image/logo.png" alt="seatunnel logo" width="200px" height="200px" align="right" />
+<img src="../../../../_assets/4aa61a5d3bec0451a44c6420.webp" alt="seatunnel logo" width="200px" height="200px" align="right" />
 
-[![Slack](https://raw.githubusercontent.com/apache/seatunnel/e7252a27ff5174d9060369b6855605ccfe477935/docs/images/seatunnel-slack.svg)](https://s.apache.org/seatunnel-slack)
-[![Twitter Follow](https://raw.githubusercontent.com/apache/seatunnel/e7252a27ff5174d9060369b6855605ccfe477935/docs/images/ASFSeaTunnel.svg)](https://x.com/ASFSeaTunnel)
+[![Slack](../../../../_assets/1edaacec0fda9cb25228ea13.svg)](https://s.apache.org/seatunnel-slack)
+[![Twitter Follow](../../../../_assets/91677bf7c0891eaa329f4995.svg)](https://x.com/ASFSeaTunnel)
 
 SeaTunnel 是一个多模态、高性能、分布式的数据集成平台。
 它用统一的作业模型帮助团队在数据库、文件系统、数据湖、消息系统之间完成数据读取、转换与同步。
@@ -64,7 +64,7 @@ SeaTunnel 面向的是数据团队最常见、也最先要交付的几类任务�
 
 ## 用一张图理解 SeaTunnel
 
-![SeaTunnel 工作流程图](https://raw.githubusercontent.com/apache/seatunnel/e7252a27ff5174d9060369b6855605ccfe477935/docs/images/architecture_diagram.png)
+![SeaTunnel 工作流程图](../../../../_assets/a9e8c39fa5a2004b87c5bda0.webp)
 
 您可以先抓住三个最重要的理解点：
 

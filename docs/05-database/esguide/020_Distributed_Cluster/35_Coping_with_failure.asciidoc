@@ -6,7 +6,7 @@
 
 [[cluster-post-kill]]
 .关闭了一个节点后的集群
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0206.png["关闭了一个节点后的集群"]
+image::../../../_assets/8d0ed25a77542834fa4d0e71.webp["关闭了一个节点后的集群"]
 
 我们关闭的节点是一个主节点。而集群必须拥有一个主节点来保证正常工作，所以发生的第一件事情就是选举一个新的主节点： `Node 2` 。
 

@@ -11,7 +11,7 @@ tags:
   - "DevOps"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0166-deployment-strategies.png)
+![](../../../../_assets/7dbf810022db9d0e6798796c.webp)
 
 Deploying or upgrading services is risky. In this post, we explore risk mitigation strategies.
 

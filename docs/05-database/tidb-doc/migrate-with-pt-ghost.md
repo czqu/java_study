@@ -48,7 +48,7 @@ online-ddl: true                # 开启 DM 的 online DDL 支持特性。兼容
 - 同步目标表的 DML 事件，并忽略镜像表的 DML 事件；
 - 当上游通过重命名用镜像表替换目标表时，在下游目标表上应用已记录的 DDL。
 
-![dm-online-ddl](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/dm-online-ddl.png)
+![dm-online-ddl](../../_assets/ddbfa46c8302f119cf014bcc.webp)
 
 这些变化将带来一些好处：
 

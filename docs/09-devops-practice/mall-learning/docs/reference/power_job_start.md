@@ -74,7 +74,7 @@ docker run -p 7700:7700 -p 10086:10086 --name powerjob-server \
 
 - 运行成功后即可访问`powerjob-server`的Web界面，注意Linux防火墙需要开放`7700`和`10086`两个端口，访问地址：http://192.168.3.101:7700/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_01.png)
+![](../../../../_assets/58acc34d5e2a157f8f2590a7.webp)
 
 ## 在应用中初始化执行器
 
@@ -138,31 +138,31 @@ docker run -p 8080:8080 --name mall-tiny-powerjob \
 
 - 首先我们需要在调度中心注册好应用（集成执行器的），应用名称为`application.yml`中的`powerjob.worker.app-name`属性，这里使用的是`mall-tiny-powerjob:123456`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_02.png)
+![](../../../../_assets/78098eafff547cc642a537b1.webp)
 
 - 之后我们可以在首页看见一台机器信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_03.png)
+![](../../../../_assets/f4768e909645cdd865e33574.png)
 
 - 之后在`任务管理`功能中添加一个任务，这里我们用`CRON`方式设置`每20秒`执行执行器中的处理方法；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_04.png)
+![](../../../../_assets/551d8455ffb4dfd73aeee75c.png)
 
 - 在任务列表中点击`运行`开始执行任务；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_05.png)
+![](../../../../_assets/c779bc44a95e6f527d10a67f.png)
 
 - 在任务列表中点击`更多->运行记录`可以查看任务的运行日志；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_06.png)
+![](../../../../_assets/e2d520b4cc644881e580de30.png)
 
 - 点击`日志`可以查看处理器中上报的日志，`jobParams`为之前我们创建任务时设置的参数；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_07.png)
+![](../../../../_assets/9f0f12319f5a2be46eb33114.png)
 
 - 点击`详情`可以查看此次触发任务的结果，即我们在`ProcessResult`中返回的信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/power_job_start_08.png)
+![](../../../../_assets/906a8884b95e53bcc0de85c6.png)
 
 ## 参考资料
 

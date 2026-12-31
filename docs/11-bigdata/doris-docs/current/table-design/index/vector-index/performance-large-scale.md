@@ -89,11 +89,11 @@ FE 与 BE 分离部署，所有测试均使用 [VectorDBBench](https://github.co
 
 - Performance768D10M 导入期间 CPU 使用率整体较为平稳。
 
-    ![Performance768D10M import CPU](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/Performance768D-CPU-Import.png)
+    ![Performance768D10M import CPU](../../../../../../_assets/2e4587fa4f35d49d52ee70e3.webp)
 
 - Performance1536D5M 数据量较小、batch size 也更小，因此导入阶段 CPU 使用率波动更为频繁。
 
-    ![Performance1536D5M import CPU](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/Performance1536D5M-CPU-Import.png)
+    ![Performance1536D5M import CPU](../../../../../../_assets/f91c96db5bc23ea70c011dd1.webp)
 
 ### 查询性能
 
@@ -126,7 +126,7 @@ FE 与 BE 分离部署，所有测试均使用 [VectorDBBench](https://github.co
 
 冷查询阶段需要将索引加载到内存，CPU 利用率相对较低，系统主要在等待 IO；进入热查询阶段后，CPU 利用率明显提升并接近 100%。
 
-![Performance768D10M query CPU](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/Performance768D10M.png)
+![Performance768D10M query CPU](../../../../../../_assets/dcd648bbd554f51c19495812.webp)
 
 ## 分布式实测（3 × 16C64GB）
 
@@ -158,7 +158,7 @@ FE 与 BE 分离部署，所有测试均使用 [VectorDBBench](https://github.co
 
 **CPU 使用情况：** 索引构建期间 CPU 使用率整体稳定在约 50%，未长时间打满 CPU，仍保留了一定资源余量。
 
-![Performance768D100M import CPU](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/Performance-3BE-Import.jpg)
+![Performance768D100M import CPU](../../../../../../_assets/0b7b366b9492892915545779.webp)
 
 ### 查询性能
 
@@ -182,7 +182,7 @@ FE 与 BE 分离部署，所有测试均使用 [VectorDBBench](https://github.co
 
 查询阶段各节点 CPU 使用率保持在较高水平，说明查询负载较充分地利用了分布式计算资源。
 
-![Performance768D100M query CPU](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/Performance3BE.png)
+![Performance768D100M query CPU](../../../../../../_assets/b92d4e9736cdf1fbaff28e44.webp)
 
 ## 关键结论
 

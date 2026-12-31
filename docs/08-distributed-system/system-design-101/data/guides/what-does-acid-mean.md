@@ -13,7 +13,7 @@ tags:
 
 The diagram above explains what ACID means in the context of a database transaction.
 
-![](https://assets.bytebytego.com/diagrams/0407-what-does-acid-mean.png)
+![](../../../../_assets/53a2e1a8f2885df5f656cdeb.webp)
 
 ## Atomicity
 

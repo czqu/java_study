@@ -8,7 +8,7 @@ summary: TiDB 中的 SQL 优化流程包括查询文本解析、逻辑等价变�
 
 在 TiDB 中，从输入的查询文本到最终的执行计划执行结果的过程可以见下图。
 
-![SQL Optimization](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/sql-optimization.png)
+![SQL Optimization](../../_assets/ce8ecb83ff15ef815f24310b.webp)
 
 在经过了 `parser` 对原始查询文本的解析以及一些简单的合法性验证后，TiDB 首先会对查询做一些逻辑上的等价变化，详细的变化可以查询[逻辑优化](/sql-logical-optimization.md)章节。
 

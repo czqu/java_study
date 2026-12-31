@@ -33,7 +33,7 @@ Wikipedia says
 
 Architecture diagram
 
-![Hexagonal Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/hexagonal-architecture/etc/hexagonal-architecture-diagram.png)
+![Hexagonal Architecture Diagram](../../../_assets/fcafa51579bd714821017844.webp)
 
 
 ## Programmatic Example of Hexagonal Architecture Pattern in Java

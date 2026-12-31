@@ -24,8 +24,8 @@
 
 ### 常见的排序算法
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-2913012.png)
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-2921069.jpeg)
+![img](../../../_assets/54c5a8accdf329424a6d7f12.webp)
+![img](../../../_assets/ad808f89acfbc9e372cb833f.webp)
 
 ## 冒泡排序
 
@@ -193,9 +193,9 @@ int[] quickSorted(int [] array, int start,int end) {
 
 2.每次将堆顶的元素与最后一个元素交换，相当于取出最大元素，放到最后面，然后对堆进行调整，重新成为大顶堆，一直到最后。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/1024555-20161217182750011-675658660.png)
+![img](../../../_assets/cd00334825b9322c71fed0d1.webp)
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/1024555-20161217182857323-2092264199.png)
+![img](../../../_assets/9f8f78b463e963f7442ccbb6.webp)
 
 因为大顶堆都是完全二叉树，
 

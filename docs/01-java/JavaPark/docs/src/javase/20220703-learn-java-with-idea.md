@@ -27,7 +27,7 @@
 
 对于旗舰版和社区版，我从官网给出的对比从而摘选了如下图所示的区别。可以看出旗舰版无论在 **语言支持、框架支持、Build 工具、部署工具、版本控制** 等多方面都比社区版更加强大，但是最大的区别也是我们最为关心的一点：**旗舰版收费，而社区版免费**， 所以可以根据自己的需求进行选择。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/ul-vs-community.png)
+![](../../../../../_assets/6642c18885864affb8179411.webp)
 
 ### 2. 软件
 
@@ -50,7 +50,7 @@ IntelliJ IDEA 安装包[下载地址](https://www.jetbrains.com/idea/download/)�
 
 1. 下载安装包，根据自己的需求选择旗舰版或是社区版
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/ubuntu-download.png)
+![](../../../../../_assets/bdcbc3eeed1bf91bd5d4bf54.webp)
 
 2. 将下载好的安装包 `ideaIU-2020.1.1.tar.gz` 移动到平时存放软件的目录下进行解压缩
 
@@ -58,9 +58,9 @@ IntelliJ IDEA 安装包[下载地址](https://www.jetbrains.com/idea/download/)�
 tar -zxvf ideaIU-2020.1.1.tar.gz
 ```
 
-![解压](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/unzip.png)
+![解压](../../../../../_assets/7d3029eb177c9e16b9c6ea3c.png)
 
-![解压后的目录结构](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/strucrure.png)
+![解压后的目录结构](../../../../../_assets/39ba6b1a7cb3cd8a02a53c08.png)
 
 3. 进入解压后的 `bin` 目录，然后在终端启动如下命令即可：
 
@@ -68,25 +68,25 @@ tar -zxvf ideaIU-2020.1.1.tar.gz
 ./idea.sh
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/sh-idea.png)
+![](../../../../../_assets/61140d97ead9b90d9d3ff8d8.webp)
 
 4. 进入初始化启动后的设置即可。
 
 首先是 UI 主题选择，根据自己的喜好选择 Light 还是 Darcula 模式；
 
-![图片源自 IDEA 官网](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/ui.png)
+![图片源自 IDEA 官网](../../../../../_assets/f5ea9aab56f2d53fb720a780.webp)
 
 接着是否创建启动器脚本，同时选择自己的脚本保存目录
 
-![图片源自 IDEA 官网](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/shell-path.png)
+![图片源自 IDEA 官网](../../../../../_assets/152f8ad2c692cab7e806c57a.png)
 
 接着选择自己想要的插件和禁用无关插件，根据自己的需求安装即可，如果不知道怎么选择，默认即可。
 
-![图片源自 IDEA 官网](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/plugin.png)
+![图片源自 IDEA 官网](../../../../../_assets/8585237fec754c83767ad6b3.png)
 
 选择额外的插件支持，按需安装，默认不勾选，后续也可以自行安装。
 
-![图片源自 IDEA 官网](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/other-pulgin.png)
+![图片源自 IDEA 官网](../../../../../_assets/e6d85c52638ac99ec485484c.png)
 
 #### 1.2 卸载
 
@@ -102,7 +102,7 @@ Linux 下卸载只需要将对应目录（即刚才解压后的目录）删除�
 
 进入 Windows 设置，然后进入应用，然后搜索 IDEA，选择卸载即可。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/uninstall.png)
+![](../../../../../_assets/1bff2a84498553c2362d3b7f.webp)
 
 ### 3. macOS
 
@@ -110,21 +110,21 @@ Linux 下卸载只需要将对应目录（即刚才解压后的目录）删除�
 
 1.  首先去 [官网下载](https://www.jetbrains.com/idea/download/#section=mac) 对应安装包；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/macos-down.png)
+![](../../../../../_assets/65a437de5eb93183bf8e7689.png)
 
 2.  然后双击下载好的 `.dmg` 安装包，等待验证后拖拽到 `Applications` 即可；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/macos-install.png)
+![](../../../../../_assets/9fe420d244a0034d11cf6925.png)
 
 3.  安装成功，打开的主页面如下图所示；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/idea-main-ui.png)
+![](../../../../../_assets/b3bd9b7eea22b29a03497063.png)
 
 #### 3.2 卸载
 
 打开访达中的 **应用程序**，然后找到 IDEA，将其拖到 **🗑️ 废纸篓** 即可，也可以单击鼠标右键，然后 **移到废纸篓**；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/uninstall-macos.png)
+![](../../../../../_assets/5f328ded95d57ae57d7bd94c.webp)
 
 ## 四、创建 Java 项目
 
@@ -132,19 +132,19 @@ Linux 下卸载只需要将对应目录（即刚才解压后的目录）删除�
 
 1.  依次进入 `File -> New -> Project`，然后选择左侧 Java，配置项目 JDK；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/new-project.png)
+![](../../../../../_assets/50d4e9f74b082285ec251f9a.webp)
 
 2.  下一步之后，如果勾选上面的选项，就会从模板创建一个项目（一般都是 `HelloWorld`），不勾选就是一个空项目，看自己选择；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/template.png)
+![](../../../../../_assets/0edaa9a27c8a45930d4d2af8.png)
 
 3.  再接下来，就是设置项目名以及项目存储目录了；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/pro-name.png)
+![](../../../../../_assets/b58168331d4bacc0347a5189.png)
 
 4.  最后点击完成，我们的普通 Java 项目就创建成功了；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/finish-pro.png)
+![](../../../../../_assets/4921205dc632bbdc683fcd67.webp)
 
 5.  项目创建成功了，我们在项目 `src` 目录上右键新建一个 Java 类文件。注意，一般来讲，我们倾向于把类的命名方式定义为首字母大写的驼峰命名法。然后填入如下代码，一个 简单的 `HelloWorld` 就完成了；
 
@@ -164,7 +164,7 @@ public class HelloWorld {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220703-learn-java-with-idea/helloworld.png)
+![](../../../../../_assets/03f8582f99fcdc5f60bc99d6.webp)
 
 6.  最后运行我们刚才写的代码，可以看到输出了 `Hello World`，和我们在上一篇文章中通过控制台打印出的一样！
 

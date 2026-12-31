@@ -92,7 +92,7 @@ captain.row();
 ```
 
 ## Diagramme des classes
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/fr/adapter/etc/adapter.urm.png "Adapter class diagram")
+![alt text](../../../../../_assets/beb4eb0d982971520239025a.webp "Adapter class diagram")
 
 ## Application
 Utiliser le pattron de conception adapter lorsque

@@ -7,7 +7,7 @@ zh_tags:
 - Service Mesh
 ---
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/canyonhorseshoe.jpg)
+![img](../../../../../_assets/8b2ef59fdb03232354fbee1a.webp)
 
 > **如果你正在寻找在 Mixer 方案以外观察服务网格的更优解，本文正符合你的需要。**
 
@@ -27,7 +27,7 @@ Apache SkyWalking 一直通过 Istio Mixer 的适配器，支持服务网格的�
 
 从可观察性的角度来说，Envoy 一般有两种部署模式︰Sidecar 和路由模式。 Envoy 代理可以代表多项服务（见下图之 1），或者当它作为 Sidecar 时，一般是代表接收和发送请求的单项服务（下图之 2 和 3）。
 
-![Envoy 作为前端代理和 Sidecar 的部署实例](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/Screen-Shot-2020-12-02-at-2.25.17-PM.png)
+![Envoy 作为前端代理和 Sidecar 的部署实例](../../../../../_assets/4a9b743bb9aed690bc39dfab.webp)
 
 在两种模式中，ALS 发放的日志都会带有一个节点标记符。该标记符在路由模式时，以 `router~` （或 `ingress~`）开头，而在 Sidecar 代理模式时，则以 `sidecar~` 开头。
 
@@ -53,7 +53,7 @@ Apache SkyWalking 一直通过 Istio Mixer 的适配器，支持服务网格的�
 
 1. **代理传入请求**︰在此情况下，Envoy 会作为服务器端的 Sidecar，以 `inbound|portNumber|portName|Hostname[or]SidecarScopeID` 格式设定 `upstream_cluster`。
 
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/Screen-Shot-2020-12-02-at-2.37.49-PM.png)
+    ![](../../../../../_assets/8c97a964e50fb3db7418a652.webp)
 
     SkyWalking 分析器会检查 `downstream_remote_address` 是否能够找到对应的 Kubernetes 服务。
 
@@ -63,14 +63,14 @@ Apache SkyWalking 一直通过 Istio Mixer 的适配器，支持服务网格的�
 
 2. **代理传出请求**︰在此情况下，Envoy 会作为客户端的 Sidecar，以 `outbound|<port>|<subset>|<serviceFQDN>` 格式设定 `upstream_cluster`。
 
-    ![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/Screen-Shot-2020-12-02-at-2.43.16-PM.png)
+    ![](../../../../../_assets/fcb558c14c614528a2afdbd2.webp)
 
     客户端的侦测相对来说比代理传入请求容易。如果 `upstream_remote_address` 是另一个 Sidecar 或代理的话，我们只需要获得它相应的服务名称，便可生成拓扑和指标数据。否则，我们没有办法理解它，只能把它当作 UNKNOWN 服务。
 
 ### 代理角色
 当 Envoy 被部署为前端代理时，它是独立的服务，并不会像 Sidecar 一样，代表任何其他的服务。所以，我们可以建立客户端以及服务器端的指标数据。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/Screen-Shot-2020-12-02-at-2.46.56-PM.png)
+![](../../../../../_assets/8d06e935f8ac65b4d0c027c7.webp)
 
 ## 演示范例
 在本章，我们会使用典型的 bookinfo 应用，来演示 Apache SkyWalking 8.3.0+ （截至 2020 年 11 月 30 日的最新版本）如何与 Envoy ALS 合作，联手观察服务网格。
@@ -198,7 +198,7 @@ kubectl -n istio-system port-forward $POD_NAME 8080:8080
 
 现在到你的浏览器上访问 [http://localhost:8080](http://localhost:8080/)。你应该会看到 SkyWalking 的 Dashboard。 Dashboard 现在应该是空的，但稍后部署应用和生成流量后，它就会被填满。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/Screen-Shot-2020-12-02-at-3.01.03-PM.png)
+![](../../../../../_assets/e385dccfdef3a5ce66f01a83.webp)
 
 ### 部署 Bookinfo 应用
 
@@ -223,8 +223,8 @@ minikube tunnel
 
 这样做，你就成功完成设置了！再查看 SkyWalking 的 WebUI，你应该会看到 bookinfo 应用的拓扑，以及它每一个单独服务的指标数据。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/Screen-Shot-2020-12-02-at-3.05.24-PM.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/blog/2020-12-03-obs-service-mesh-with-sw-and-als/Screen-Shot-2020-12-02-at-3.11.55-PM.png)
+![](../../../../../_assets/981be1faddb0209b51da3bd5.webp)
+![](../../../../../_assets/3718e038719363f2b03c905e.webp)
 
 ### 疑难解答
 

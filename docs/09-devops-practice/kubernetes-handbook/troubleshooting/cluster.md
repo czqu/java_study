@@ -348,7 +348,7 @@ kube-proxy[2241]: E0502 15:55:13.889842    2241 conntrack.go:42] conntrack retur
 
 正常情况下，Dashboard 首页应该会显示资源使用情况的图表，如
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/dashboard-ui.png)
+![](../../../_assets/3c212656c8bad44146746ef3.webp)
 
 如果没有这些图表，则需要首先检查 Heapster 是否正在运行（因为Dashboard 需要访问 Heapster 来查询资源使用情况）：
 

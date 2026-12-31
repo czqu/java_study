@@ -51,7 +51,7 @@ The main tasks that you will use are the `visualStudio`, `cleanVisualStudio` and
 The following diagram shows the relationships between tasks added by this plugin.
 
 .Visual Studio Plugin default task graph
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/visual-studio-task-graph.png[]
+image::../../../../../_assets/ff28686fa88ec85a619e9275.png[]
 
 [[sec:visual_studio_lifecycle_tasks]]
 === Lifecycle Tasks

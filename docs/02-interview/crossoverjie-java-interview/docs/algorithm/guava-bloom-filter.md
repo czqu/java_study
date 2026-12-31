@@ -1,5 +1,5 @@
 
-![](https://i.loli.net/2019/06/26/5d1393217483718447.jpg)
+![](../../../../_assets/dd2b58e0bc85f4ba4b0f9e98.webp)
 
 # 前言
 
@@ -50,11 +50,11 @@
 
 还是在这个基础上，写入 1000W 数据试试：
 
-![](https://i.loli.net/2019/06/26/5d139321d4ee464729.jpg)
+![](../../../../_assets/5e4503fa23d8dc3308d6bc60.webp)
 
 执行后马上就内存溢出。
 
-![](https://i.loli.net/2019/06/26/5d139322c054a77994.jpg)
+![](../../../../_assets/babe56d59677ead19a833d7e.webp)
 
 可见在内存有限的情况下我们不能使用这种方式。
 
@@ -83,7 +83,7 @@
 
 听起来比较绕，但是通过一个图就比较容易理解了。
 
-![](https://i.loli.net/2019/06/26/5d1393234976c40998.jpg)
+![](../../../../_assets/678470c961b33c63e56165e5.webp)
 
 如图所示：
 
@@ -269,13 +269,13 @@ public class BloomFilters {
 
 执行结果如下：
 
-![](https://i.loli.net/2019/06/26/5d139324062c317953.jpg)
+![](../../../../_assets/48f8475fadab10b568fdcb00.webp)
 
 只花了 3 秒钟就写入了 1000W 的数据同时做出来准确的判断。
 
 ---
 
-![](https://i.loli.net/2019/06/26/5d139324c314174414.jpg)
+![](../../../../_assets/d381b50d83adc87a8804c1ee.webp)
 
 当让我把数组长度缩小到了 100W 时就出现了一个误报，`400230340` 这个数明明没在集合里，却返回了存在。
 
@@ -286,7 +286,7 @@ public class BloomFilters {
 
 # Guava 实现
 
-![](https://i.loli.net/2019/06/26/5d13932a2cbfa10136.jpg)
+![](../../../../_assets/614dd4872d1cb13eb6ce7dd3.webp)
 
 刚才的方式虽然实现了功能，也满足了大量数据。但其实观察 `GC` 日志非常频繁，同时老年代也使用了 90%，接近崩溃的边缘。
 
@@ -325,7 +325,7 @@ public class BloomFilters {
 
 也是同样写入了 1000W 的数据，执行没有问题。
 
-![](https://i.loli.net/2019/06/26/5d13932aa240376389.jpg)
+![](../../../../_assets/43b319a4a7e06bb7839239bf.webp)
 
 观察 GC 日志会发现没有一次 `fullGC`，同时老年代的使用率很低。和刚才的一对比这里明显的要好上很多，也可以写入更多的数据。
 
@@ -336,7 +336,7 @@ public class BloomFilters {
 构造方法中有两个比较重要的参数，一个是预计存放多少数据，一个是可以接受的误报率。
 我这里的测试 demo 分别是 1000W 以及 0.01。
 
-![](https://i.loli.net/2019/06/26/5d13932b7b19733775.jpg)
+![](../../../../_assets/374800a8a57f4b34266b2db3.webp)
 
 `Guava` 会通过你预计的数量以及误报率帮你计算出你应当会使用的数组大小 `numBits` 以及需要计算几次 Hash 函数 `numHashFunctions` 。
 
@@ -346,7 +346,7 @@ public class BloomFilters {
 
 真正存放数据的 `put` 函数如下：
 
-![](https://i.loli.net/2019/06/26/5d13932bf409b70520.jpg)
+![](../../../../_assets/f2c593583d5c6185865d6170.webp)
 
 - 根据 `murmur3_128` 方法的到一个 128 位长度的 `byte[]`。
 - 分别取高低 8 位的到两个 `hash` 值。
@@ -361,7 +361,7 @@ bitsChanged |= bits.set((combinedHash & Long.MAX_VALUE) % bitSize);
 
 重点是 `bits.set()` 方法。
 
-![](https://i.loli.net/2019/06/26/5d13932c8cb9133569.jpg)
+![](../../../../_assets/eaa75f958a47d8dfeb1ae859.webp)
 
 其实 set 方法是 `BitArray` 中的一个函数，`BitArray` 就是真正存放数据的底层数据结构。
 
@@ -369,7 +369,7 @@ bitsChanged |= bits.set((combinedHash & Long.MAX_VALUE) % bitSize);
 
 所以 `set()` 时候也是对这个 `data` 做处理。
 
-![](https://i.loli.net/2019/06/26/5d13932d2faa229373.jpg)
+![](../../../../_assets/621e7767947afb0d02a663a6.webp)
 
 - 在 `set` 之前先通过 `get()` 判断这个数据是否存在于集合中，如果已经存在则直接返回告知客户端写入失败。
 - 接下来就是通过位运算进行`位或赋值`。
@@ -377,7 +377,7 @@ bitsChanged |= bits.set((combinedHash & Long.MAX_VALUE) % bitSize);
 
 ### mightContain 是否存在函数
 
-![](https://i.loli.net/2019/06/26/5d13932db4fcf97015.jpg)
+![](../../../../_assets/c7cfadf4cbc5bebba49b2447.webp)
 
 前面几步的逻辑都是类似的，只是调用了刚才的 `get()` 方法判断元素是否存在而已。
 

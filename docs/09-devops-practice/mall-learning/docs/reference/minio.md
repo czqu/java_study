@@ -30,7 +30,7 @@ docker run -p 9090:9000 --name minio \
 
 - 运行成功后，访问该地址来登录并使用MinIO，默认Access Key和Secret都是`minioadmin`：http://192.168.6.132:9090
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_01.png)
+![](../../../../_assets/8a59b322d2d0d88f95d048c9.png)
 
 ## 上传文件及使用
 
@@ -38,31 +38,31 @@ docker run -p 9090:9000 --name minio \
 
 - 在存储文件之前，我们需要新建一个存储桶：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_02.png)
+![](../../../../_assets/39fe300f06c049faf97a5995.png)
 
 - 存储桶创建完成后，通过上传按钮可以上传文件，这里我们上传一张图片：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_03.png)
+![](../../../../_assets/915d76942f8a1f5f26c3e89e.png)
 
 - 图片上传完成后，我们可以通过拷贝链接按钮来获取图片访问路径，但是这只是个临时的访问路径：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_04.png)
+![](../../../../_assets/6279752523a756762c69ee39.webp)
 
 - 要想获取一个永久的访问路径，需要修改存储桶的访问策略，我们可以点击存储桶右上角的编辑策略按钮来修改访问策略；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_05.png)
+![](../../../../_assets/97b4a2d79fe34160e47ccfed.png)
 
 - 这里有三种访问策略可以选择，一种只读、一种只写、一种可读可写，这里我们选择只读即可，但是需要注意的是，访问前缀需要设置为`*.*`，否则会无法访问；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_06.png)
+![](../../../../_assets/112b665eb9b3a0de4ab378e4.webp)
 
 - 设置完成后，我们只需要通过拷贝链接中的前一串路径即可永久访问该文件；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_07.png)
+![](../../../../_assets/c06a153241089f0f1af1ecf0.webp)
 
 - 访问图片效果展示：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_08.png)
+![](../../../../_assets/3c691e1aca18d478c2906f01.webp)
 
 ## MinIO客户端的使用
 
@@ -131,7 +131,7 @@ mc ls minio
 mc ls minio/blog
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_09.png)
+![](../../../../_assets/c6636a92c93ec3741c5793a5.png)
 
 - 创建一个名为`test`的存储桶：
 
@@ -139,7 +139,7 @@ mc ls minio/blog
 mc mb minio/test
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_10.png)
+![](../../../../_assets/96a8617fbc147a00c543be27.png)
 
 - 共享`avatar.png`文件的下载路径：
 
@@ -147,7 +147,7 @@ mc mb minio/test
 mc share download minio/blog/avatar.png
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_11.png)
+![](../../../../_assets/3fc68972bae055e5819cfce1.png)
 
 - 查找`blog`存储桶中的png文件：
 
@@ -155,7 +155,7 @@ mc share download minio/blog/avatar.png
 mc find minio/blog --name "*.png"
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_12.png)
+![](../../../../_assets/6d5cfec0d336ef586fb922cc.png)
 
 - 设置`test`存储桶的访问权限为`只读`：
 
@@ -166,7 +166,7 @@ mc policy set download minio/test/
 mc policy list minio/test/
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/minio_use_13.png)
+![](../../../../_assets/2abe1bf0bd65fffcfb25a350.png)
 
 ## 参考资料
 

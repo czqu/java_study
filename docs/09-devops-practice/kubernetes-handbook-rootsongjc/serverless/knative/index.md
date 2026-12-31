@@ -26,7 +26,7 @@ Knative 具备以下主要特性：
 
 下图展示了 Knative 的整体架构及各核心组件关系。
 
-![Knative 整体架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/knative/knative-architecture.svg)
+![Knative 整体架构](../../../../_assets/5e6343fbfdbad417a9dd03b8.svg)
 
 ## Knative Serving
 
@@ -192,7 +192,7 @@ Knative Eventing 提供事件驱动架构，支持多种事件源和灵活的事
 
 下图展示了 Knative Eventing 的事件流转与核心组件。
 
-![Knative Eventing 事件流](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/knative/knative-eventing-flow.svg)
+![Knative Eventing 事件流](../../../../_assets/9e28d3c23b6f630feaacd791.svg)
 
 ### 核心组件
 

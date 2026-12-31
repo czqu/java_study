@@ -11,7 +11,7 @@ tags:
   - Routing
 ---
 
-![](https://assets.bytebytego.com/diagrams/0106-internet-traffic-routing-policies.png)
+![](../../../../_assets/54c4e273439059ecc72a77bf.webp)
 
 Internet traffic routing policies (DNS policies) play a crucial role in efficiently managing and directing network traffic. Let's discuss the different types of policies.
 

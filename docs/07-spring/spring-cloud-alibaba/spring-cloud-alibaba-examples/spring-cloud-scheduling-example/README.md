@@ -78,7 +78,7 @@ Spring Cloud Alibaba Scheduling 提供了基于 Spring Scheduling 的定时任�
 
 在IDEA环境中创建两个应用启动项，各自分别配置启动参数`--server.port={应用端口}`，启动相应的应用进程。案例工程默认采用`shedlock`，
 我们可以直接看到`job1`两个应用都会同时触发，而`job2`添加了`@SchedulerLock`注解则会同一时间点只会在一个应用进程中执行。
-![idea-server-port](https://raw.githubusercontent.com/alibaba/spring-cloud-alibaba/f244619792a44b2b3d562c903851e7ffbc79f998/spring-cloud-alibaba-examples/spring-cloud-scheduling-example/images/idea-server-port.png)
+![idea-server-port](../../../../_assets/f6342bee4686f672539c560d.webp)
 
 - ScheduleApplication-1，启动参数：`--server.port=18080`，定时任务运行日志如下：
 ```text

@@ -55,7 +55,7 @@
 
 点击 **Test connection** 进行验证，然后点击 **Save and connect**。Test connection 会显示 `Connection successful`，连接随后出现在 **Explorer** 中。
 
-![配置连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbine/dbine-connection-form.png)
+![配置连接](../../../../../_assets/65a14f5cb626522a9dcccf34.webp)
 
 ### 4. 浏览与查询
 
@@ -73,7 +73,7 @@ SELECT @@version_comment AS doris_version;
 +--------------------------------------------+
 ```
 
-![浏览并查询 Doris](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/dbine/dbine-editor.png)
+![浏览并查询 Doris](../../../../../_assets/74a5332af6a9f11dba15b846.webp)
 
 ## 已知限制
 

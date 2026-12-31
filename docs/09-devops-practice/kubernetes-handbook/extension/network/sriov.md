@@ -6,7 +6,7 @@ SR-IOV 技术是一种基于硬件的虚拟化解决方案，可提高性能和�
 
 SR-IOV主要用于虚拟化中，当然也可以用于容器。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/sriov.png)
+![](../../../../_assets/3be02d7dcff98965f58b2ef3.webp)
 
 ## SR-IOV配置
 

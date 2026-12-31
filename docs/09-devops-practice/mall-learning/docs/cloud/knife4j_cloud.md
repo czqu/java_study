@@ -201,7 +201,7 @@ public class SwaggerResourceConfig implements SwaggerResourcesProvider {
 
 - 什么是Swagger的`api-docs`访问路径？该路径会返回JSON格式数据，Swagger渲染API文档页面的所有数据就是来源于此，比如我们的用户服务会返回如下信息，访问地址：http://localhost:9201/user-service/v2/api-docs
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_cloud_01.png)
+![](../../../../_assets/8048cc9853bf791d0a70a5d9.png)
 
 - 接下来我们需要自定义Swagger各个配置的节点，简单来说就是自定义Swagger内部的各个获取数据的接口；
 
@@ -256,7 +256,7 @@ public class SwaggerHandler {
 
 - 比如说`swagger-resources`这个接口，可用于获取所有微服务的`api-docs`访问路径，获取信息如下，访问地址：http://localhost:9201/swagger-resources
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_cloud_02.png)
+![](../../../../_assets/e3d70552b4b7f44f270d0b5a.png)
 
 ## 功能演示
 
@@ -264,19 +264,19 @@ public class SwaggerHandler {
 
 - 在此之前先启动我们的Nacos注册中心，然后依次启动`micro-knife4j-user`、`micro-knife4j-order`及`micro-knife4j-gateway`服务；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_cloud_03.png)
+![](../../../../_assets/7c470f3b345acf987e83c843.png)
 
 - 从网关访问API文档，访问地址：http://localhost:9201/doc.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_cloud_04.png)
+![](../../../../_assets/750d480fd70e9cc9343ded03.png)
 
 - 我们通过左上角的切换组件即可切换到对应服务的API文档；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_cloud_05.png)
+![](../../../../_assets/f86fcedd6c18df516d8cdb0a.png)
 
 - 查看API文档，我们可以发现所有接口都已经添加了对应的访问前缀，可以正常访问。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_cloud_06.png)
+![](../../../../_assets/a56b6d403788e795ce52e153.png)
 
 ## 切换回Swagger UI
 
@@ -326,7 +326,7 @@ public class SwaggerHandler {
 
 - 重新启动所有服务，访问网关的API文档路径即可查看：http://localhost:9201/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/knife4j_cloud_07.png)
+![](../../../../_assets/40b9e6ee7cf74331329c47a7.png)
 
 ## 总结
 

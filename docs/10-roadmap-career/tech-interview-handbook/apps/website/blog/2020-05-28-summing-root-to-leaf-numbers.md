@@ -17,13 +17,13 @@ I assume that you're familiar with Python and the concept of binary trees. If yo
 
 <!--truncate-->
 
-![leetcode1](https://user-images.githubusercontent.com/29497717/82636662-b01b4b80-9c35-11ea-9ffa-e84b1e13c599.jpeg)
+![leetcode1](../../../../../_assets/582ff41befc10fcc995284cf.webp)
 
 ## The Problem
 
 Given a binary tree whose nodes contain values `0-9`, we have to find the sum of all numbers formed by root-to-leaf paths. A leaf is a node that doesn't have any child nodes. **In a binary tree, a root-to-leaf path is always unique**. Here below is the expected behavior of the solution required:
 
-![leetcode2](https://user-images.githubusercontent.com/29497717/82636816-0be5d480-9c36-11ea-8b2d-78bb36c865ee.jpeg)
+![leetcode2](../../../../../_assets/f3f24ff06b30ab0568fbec19.webp)
 
 In the tree on the left, the output is `25`. `25` is the sum of `12` and `13`, which are the two numbers formed when starting from `1` and visiting every leaf. In the tree on the right, the output is `1026` as it is the sum of the three numbers `495`, `491` and `40`.
 

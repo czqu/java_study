@@ -11,7 +11,7 @@ tags:
   - Payments
 ---
 
-![](https://assets.bytebytego.com/diagrams/0067-how-does-ach-payment-work.png)
+![](../../../../_assets/70a8a99cc20549649666a606.webp)
 
 Do you know how you get paid at work? In the US, tech companies usually run payrolls via Automatic Clearing House (**ACH**).
 

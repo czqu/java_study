@@ -36,7 +36,7 @@ MQ、ES、Redis、Dubbo，上来先问你一些**思考性的问题**、**原理
 -   第三步：consumer 调用 provider
 -   第四步：consumer 和 provider 都异步通知监控中心
 
-![dubbo-operating-principle](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/distributed-system/images/dubbo-operating-principle.png)
+![dubbo-operating-principle](../../../../_assets/8bc25821aef9f736ecaf3363.webp)
 
 ### 注册中心挂了可以继续通信吗？
 

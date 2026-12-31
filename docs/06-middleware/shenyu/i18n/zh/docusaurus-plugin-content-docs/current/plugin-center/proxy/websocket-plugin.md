@@ -35,7 +35,7 @@ description: Websocket插件
 
 ## 2.1 插件使用流程图
 
-![image-20220725162054383](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/procedure_chart_zh.png)
+![image-20220725162054383](../../../../../../../../_assets/6b22f4e78afcc920c4096042.webp)
 
 **名词解释**
 - shenyu 网关：包含 shenyu-admin 和 shenyu-bootstrap 服务。
@@ -51,7 +51,7 @@ description: Websocket插件
 
 - 在 shenyu-admin --> 基础配置 --> 插件管理 --> websocket 设置为开启。
 
-![image-20220724223435359](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/enable_websocket_zh.png)
+![image-20220724223435359](../../../../../../../../_assets/798fbcd3ef0c2b39a00e9518.webp)
 
 
 ## 2.3 配置客户端服务
@@ -62,11 +62,11 @@ description: Websocket插件
 
 1. Websocket 插件中添加选择器
 
-![image-20220725142728044](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/add_selector_zh.png)
+![image-20220725142728044](../../../../../../../../_assets/bfd5d348ba0308db4c015a94.webp)
 
 2. Websocket 插件中添加规则
 
-![image-20220725142951481](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/add_rule_zh.png)
+![image-20220725142951481](../../../../../../../../_assets/b2c9ed6fe60d6b4a7e39dc40.webp)
 
 3. 启动客户端项目（后端 websocket 服务）
 
@@ -74,7 +74,7 @@ description: Websocket插件
 
 - 测试代码见附件5.1
 
-![image-20220726222003131](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/test_result_en.png)
+![image-20220726222003131](../../../../../../../../_assets/c305e302378aa6fc500b8cab.webp)
 
 ### 2.3.2 自动配置
 
@@ -98,7 +98,7 @@ description: Websocket插件
 
 - 测试代码见附件5.1
 
-![image-20220726221945414](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/test_result_en.png)
+![image-20220726221945414](../../../../../../../../_assets/c305e302378aa6fc500b8cab.webp)
 
 ## 2.4 配置插件
 
@@ -126,13 +126,13 @@ shenyu:
 ### 2.4.2 在 shenyu-admin 配置 websocket 插件的选择器和规则信息
 
 使用自动配置的方式，在客户端启动之后会在 shenyu-admin -> 插件列表 -> Proxy -> Websocket 自动注册[选择器和规则](../../user-guide/admin-usage/selector-and-rule.md)信息。
-![image-20220725222628106](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/auto_register_zh.png)
+![image-20220725222628106](../../../../../../../../_assets/194b07356dfc8601b3ea4ef5.webp)
 
 #### 2.4.2.1 选择器的配置
 
 Websocket 选择器示例，通用选择器配置请参考[选择器和规则](../../user-guide/admin-usage/selector-and-rule.md)。
 
-![image-20220725222913298](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/config_selectors_zh.png)
+![image-20220725222913298](../../../../../../../../_assets/530dbe2fe1a696c3509cc397.webp)
 
 ##### 2.4.2.1.1 选择器处理信息配置
 
@@ -148,7 +148,7 @@ Websocket 选择器示例，通用选择器配置请参考[选择器和规则](.
 
 Websocket 规则示例，通用规则配置请参考[选择器和规则](../../user-guide/admin-usage/selector-and-rule.md)。
 
-![image-20220725223225388](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/config_rules_zh.png)
+![image-20220725223225388](../../../../../../../../_assets/a7811e3b9de92159633f3b77.webp)
 
 ##### 2.4.2.2.1 规则处理信息配置
 
@@ -174,7 +174,7 @@ Websocket 规则示例，通用规则配置请参考[选择器和规则](../../u
 
 - 在 shenyu-admin --> 基础配置 --> 插件管理 --> 关闭 websocket 插件状态
 
-![image-20220725141221131](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/close_websocket_zh.png)
+![image-20220725141221131](../../../../../../../../_assets/220a0e3be496f23abfe8b25a.webp)
 
 # 4. 常见问题
 
@@ -186,7 +186,7 @@ Websocket 规则示例，通用规则配置请参考[选择器和规则](../../u
 
 可能原因：基础配置-> 插件管理 -> websocket -> multiSelectorHandle 选项选择 multiple handle
 
-![image-20220726222250136](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/websocket/questions_multiSelectorHandle_zh.png)
+![image-20220726222250136](../../../../../../../../_assets/3bedc0dd4ff0a26fda802e05.webp)
 
 # 5. 附件
 

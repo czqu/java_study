@@ -18,7 +18,7 @@ keywords: ["后台管理", "数据监控", "对账系统", "MQ消息记录", "�
 [👉 点击这里在线体验大麦pro后台管理系统](http://damai-manage-javaup.chat/)
 
 可以选择 “周杰伦演唱会” 的节目进行线上体验查看相关数据：
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%BC%94%E5%94%B1%E4%BC%9A%E5%88%97%E8%A1%A8.png" alt="表关系" width="100%" />
+<img src="../../../../../_assets/dbaf1158757aa0aa768c7003.webp" alt="表关系" width="100%" />
 
 ## 关键数据的实际监控
 
@@ -48,14 +48,14 @@ keywords: ["后台管理", "数据监控", "对账系统", "MQ消息记录", "�
 
 - 点击 **查看记录详情** ，可以查看对应节目的座位状态(数据库、Redis)
 
-![节目列表](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E8%8A%82%E7%9B%AE%E5%88%97%E8%A1%A8.png)
+![节目列表](../../../../../_assets/ddffef35f197ff627abd295e.webp)
 
 
 ### 查看余票详情
 
 此处可以查看此节目的余票列表，每个票档下的 **价格**、**余票总数量**、**数据库中余票数量**、**Redis中余票数量**
 
-![查看余票详情：余票列表](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E4%BD%99%E7%A5%A8%E5%88%97%E8%A1%A8.png)
+![查看余票详情：余票列表](../../../../../_assets/78da76fec8e25a070d14c49e.webp)
 
 ### 查看记录详情
 
@@ -65,30 +65,30 @@ keywords: ["后台管理", "数据监控", "对账系统", "MQ消息记录", "�
 
 - 显示每笔订单下的购票人订单的对账状态，包括：**未对账**、**对账完成有问题**、**对账完成没有问题**、**对账有问题处理完毕**
 
-![记录详情](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E8%AE%B0%E5%BD%95%E8%AF%A6%E6%83%85.png)
+![记录详情](../../../../../_assets/ee13a7375e3faaf439bf2190.webp)
 
 ## 订单列表
 
 先选择好对应的节目，然后可以显示此节目下的订单列表
 
-![订单列表1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E8%AE%A2%E5%8D%95%E5%88%97%E8%A1%A81.png)
+![订单列表1](../../../../../_assets/0639bd57abf4c877a7f91265.webp)
 
 当订单列表显示时，可以点击每笔订单，会展开具体的这笔订单下的每个购票人订单的详情
 
-![订单列表2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E8%AE%A2%E5%8D%95%E5%88%97%E8%A1%A82.png)
+![订单列表2](../../../../../_assets/374d2b6789dfa11ac694ce2f.webp)
 
 ## 废弃订单列表
 
 同样也需要先选择好对应的节目，然后可以显示此节目下的废弃订单列表
 
-![废弃订单列表1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E5%BA%9F%E5%BC%83%E8%AE%A2%E5%8D%95%E5%88%97%E8%A1%A81.png)
+![废弃订单列表1](../../../../../_assets/f9a728352ef1303138b8bf72.webp)
 
 <br/>
 
 - 当发生MQ消息队列(项目中是kafka)发生延迟消费，或者对数据库进行余票扣减失败后，都会将这笔订单记录到废弃订单中
 - 在查看废弃订单中，可以查看这笔订单下的每个购票人订单的详情，方便观察具体的原因
 
-![废弃订单列表2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/%E5%BA%9F%E5%BC%83%E8%AE%A2%E5%8D%95%E5%88%97%E8%A1%A82.png)
+![废弃订单列表2](../../../../../_assets/d73cd047029454c57e7325fe.webp)
 
 ## MQ消息记录列表
 
@@ -107,7 +107,7 @@ keywords: ["后台管理", "数据监控", "对账系统", "MQ消息记录", "�
 
 同样也需要先选择好对应的节目，然后可以显示此节目下的MQ记录列表
 
-![MQ消息中间件存在的问题：：MQ消息记录列表 1](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/MQ%E6%B6%88%E6%81%AF%E8%AE%B0%E5%BD%95%E5%88%97%E8%A1%A8-1.png)
+![MQ消息中间件存在的问题：：MQ消息记录列表 1](../../../../../_assets/7a4a477d6d5a253dbb1a7773.webp)
 
 ### 未对账的MQ消息记录：
 
@@ -115,17 +115,17 @@ keywords: ["后台管理", "数据监控", "对账系统", "MQ消息记录", "�
 
 一开始的记录状态是 **未对账** ，表示这笔消息还没有进行真正的确定，不知道到底是否成功
 
-![未对账的MQ消息记录：：MQ消息记录列表 2](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/MQ%E6%B6%88%E6%81%AF%E8%AE%B0%E5%BD%95%E5%88%97%E8%A1%A8-2.png)
+![未对账的MQ消息记录：：MQ消息记录列表 2](../../../../../_assets/a41bb5b1dfa1d60d82cb625f.webp)
 
 
 ### 对账有问题的MQ消息记录：
 
 当系统自动的执行确定发生有问题后，状态会变成 **对账有问题** ，就自动通知相关人员，可以选择自动或者手动处理
 
-![对账有问题的MQ消息记录：：MQ消息记录列表 3](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/MQ%E6%B6%88%E6%81%AF%E8%AE%B0%E5%BD%95%E5%88%97%E8%A1%A8-3.png)
+![对账有问题的MQ消息记录：：MQ消息记录列表 3](../../../../../_assets/659e0d6f657a0bbc0afecbc5.webp)
 
 ### 对账完成没有问题的MQ消息记录：
 
 当系统自动的执行，或者人为的处理，确定了没有问题后，状态会变成 **对账完成没有问题** ，表示这笔消息已经成功了
 
-![对账完成没有问题的MQ消息记录：：MQ消息记录列表 4](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/damaipro/MQ%E6%B6%88%E6%81%AF%E8%AE%B0%E5%BD%95%E5%88%97%E8%A1%A8-4.png)
+![对账完成没有问题的MQ消息记录：：MQ消息记录列表 4](../../../../../_assets/9fd44065e1e00f058da7e4d3.webp)

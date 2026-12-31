@@ -11,7 +11,7 @@ tags:
   - Architecture
 ---
 
-![Image](https://assets.bytebytego.com/diagrams/0343-stack-overflow-architecture.png)
+![Image](../../../../_assets/95ba5ef6bdaa94d2e0794e5d.webp)
 
 If your answer is on-premise servers and monolith, you would likely fail the interview, but that's how it is built in reality!
 

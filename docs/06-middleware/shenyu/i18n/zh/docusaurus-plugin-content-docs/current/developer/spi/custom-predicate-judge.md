@@ -57,7 +57,7 @@ custom=xxx.xxx.xxx.CustomPredicateJudge
 
 * 在 `Apache ShenYu` 网关管理系统 --> 基础配置 --> 字典管理， 找到字典编码为 `OPERATOR`，新增一条数据，注意字典名称要为: `${spi name}`，图中的示例是 `custom`。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/custom_predicate_judge_zh.png" width="70%" height="60%" />
+<img src="../../../../../../../../_assets/ac0298ff83c6ae0d2779cabd.webp" width="70%" height="60%" />
 
 > 字典类型：`operator`；
 >
@@ -75,7 +75,7 @@ custom=xxx.xxx.xxx.CustomPredicateJudge
 
 * 在添加选择器或规则时，就可以使用自定义的条件策略：
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/custom/use_custom_predicate_judge_zh.png" width="80%" height="70%" />
+<img src="../../../../../../../../_assets/d0c2af7d5f64e6029b65a2cd.webp" width="80%" height="70%" />
 
 ## 示例
 

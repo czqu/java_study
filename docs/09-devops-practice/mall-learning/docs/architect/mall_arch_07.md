@@ -13,27 +13,27 @@
 
 1. 下载Elasticsearch6.2.2的zip包，并解压到指定目录，下载地址：[https://www.elastic.co/cn/downloads/past-releases/elasticsearch-6-2-2](https://www.elastic.co/cn/downloads/past-releases/elasticsearch-6-2-2)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_25.png)
+![](../../../../_assets/48daf958598ca28109efb6ed.webp)
 
 2. 安装中文分词插件，在elasticsearch-6.2.2\bin目录下执行以下命令：elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v6.2.2/elasticsearch-analysis-ik-6.2.2.zip
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_26.png)
+![](../../../../_assets/3dcb5bb547887d0770cafdff.png)
 
 3. 运行bin目录下的elasticsearch.bat启动Elasticsearch
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_27.png)
+![](../../../../_assets/ba3cb8e0a15dbd970b2c7d3a.webp)
 
 4. 下载Kibana,作为访问Elasticsearch的客户端，请下载6.2.2版本的zip包，并解压到指定目录，下载地址：[https://artifacts.elastic.co/downloads/kibana/kibana-6.2.2-windows-x86_64.zip](https://artifacts.elastic.co/downloads/kibana/kibana-6.2.2-windows-x86_64.zip)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_28.png)
+![](../../../../_assets/021b88954e3db983872c04bc.webp)
 
 5. 运行bin目录下的kibana.bat，启动Kibana的用户界面
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_29.png)
+![](../../../../_assets/0d7fe0a108eeb71112e8d060.webp)
 
 6. 访问[http://localhost:5601](http://localhost:5601) 即可打开Kibana的用户界面
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_30.png)
+![](../../../../_assets/362cad7b727a1d40b7e800ed.webp)
 
 ### Spring Data Elasticsearch
 > Spring Data Elasticsearch是Spring提供的一种以Spring Data风格来操作数据存储的方式，它可以避免编写大量的样板代码。
@@ -98,7 +98,7 @@ public enum FieldType {
 #### Sping Data方式的数据操作
 
 ##### 继承ElasticsearchRepository接口可以获得常用的数据操作方法
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_31.png)
+![](../../../../_assets/17948c339f831c0d1d205148.webp)
 
 ##### 可以使用衍生查询
 >在接口中直接指定查询方法名称便可查询，无需进行实现，如商品表中有商品名称、标题和关键字，直接定义以下查询，就可以对这三个字段进行全文搜索。
@@ -117,7 +117,7 @@ public enum FieldType {
 ```
 > 在idea中直接会提示对应字段
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_32.png)
+![](../../../../_assets/d55bbbcea535f9cc464e1db7.webp)
 
 ##### 使用@Query注解可以用Elasticsearch的DSL语句进行查询
 ```java
@@ -452,13 +452,13 @@ public class EsProductController {
 
 ### 将数据库中数据导入到Elasticsearch
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_33.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_34.png)
+![](../../../../_assets/8dde5d014f86de3061ee3a72.webp)
+![](../../../../_assets/3ca48f688750c022e4b84217.png)
 
 ### 进行商品搜索
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_35.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_36.png)
+![](../../../../_assets/8ebe767724b359e321f0b5c6.webp)
+![](../../../../_assets/a7628da1027142a3b0bf07c7.webp)
 
 ## 项目源码地址
 [https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-06](https://github.com/macrozheng/mall-learning/tree/master/mall-tiny-06)

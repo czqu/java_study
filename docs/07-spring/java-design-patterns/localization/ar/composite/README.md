@@ -174,7 +174,7 @@ Message from the elves:
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/composite/etc/composite.urm.png "Diagrama de clases compuestas")
+![alt text](../../../../../_assets/7ea122ddc30cf193fca68203.webp "Diagrama de clases compuestas")
 
 ## Applicabilidad
 

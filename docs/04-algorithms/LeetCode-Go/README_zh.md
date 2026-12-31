@@ -7,21 +7,21 @@
 
 
 <p align='center'>
-<img src='https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/logo.png'>
+<img src='../../_assets/e898883857fb74075c72abe6.webp'>
 </p>
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/static/wechat-qr-code.png)
+![](../../_assets/8e4115f59eecf38be69f74c7.webp)
 
 <p align='center'>
 <a href="https://github.com/halfrost/LeetCode-Go/releases/" rel="nofollow"><img alt="GitHub All Releases" src="https://img.shields.io/github/downloads/halfrost/LeetCode-Go/total?label=PDF%20downloads"></a>
 <img src="https://img.shields.io/badge/Total%20Word%20Count-679899-success">
-<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/deploy.yml" rel="nofollow"><img src="https://github.com/halfrost/LeetCode-Go/actions/workflows/deploy.yml/badge.svg?branch=master" alt="Deploy Status"></a>
-<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/test.yml" rel="nofollow"><img src="https://github.com/halfrost/LeetCode-Go/actions/workflows/test.yml/badge.svg?branch=master" alt="Go Test Status"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/deploy.yml" rel="nofollow"><img src="../../_assets/8b913830ee51f1bc7f74a698.svg" alt="Deploy Status"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/test.yml" rel="nofollow"><img src="../../_assets/cdb3b9b096ea290615eb490f.svg" alt="Go Test Status"></a>
 <a href="https://goreportcard.com/report/github.com/halfrost/LeetCode-Go" rel="nofollow"><img src="https://goreportcard.com/badge/github.com/halfrost/LeetCode-Go"></a>
 <img src="https://img.shields.io/badge/runtime%20beats-100%25-success">
 <a href="https://codecov.io/gh/halfrost/LeetCode-Go"><img src="https://codecov.io/gh/halfrost/LeetCode-Go/branch/master/graph/badge.svg" /></a>
 <img alt="Go Version" src="https://img.shields.io/github/go-mod/go-version/halfrost/LeetCode-Go?label=Go&color=26C2F0">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=halfrost.LeetCode-Go">
+<img src="../../_assets/6a5163a97bce4a62b9f194ba.svg">
 </p>
 
 <p align='center'>
@@ -40,22 +40,22 @@
 支持 Progressive Web Apps 和 Dark Mode 的题解电子书《LeetCode Cookbook》 <a href="https://books.halfrost.com/leetcode/" rel="nofollow">Online Reading</a>
 
 <p align='center'>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_Safari_0.png"></a>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_Chrome_PWA.png"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/f5e6c931c48085ead5591156.webp"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/5498ec3b302b930dc7dcdf2b.webp"></a>
 </p>
 
 离线版本的电子书《LeetCode Cookbook》PDF <a href="https://github.com/halfrost/LeetCode-Go/releases/" rel="nofollow">Download here</a>
 
 <p align='center'>
-<a href="https://github.com/halfrost/LeetCode-Go/releases/"><img src="https://img.halfrost.com/Leetcode/Cookbook.png"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/releases/"><img src="../../_assets/4bc93395e164d3a6caf8e555.webp"></a>
 </p>
 
 通过 iOS / Android 浏览器安装 PWA 版《LeetCode Cookbook》至设备桌面随时学习
 
 <p align='center'>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_PWA_iPad.png"></a>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_PWA_iPad_example1__.png"></a>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_PWA_iPad_example2__.png"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/f5233916512a0aa5685178cb.webp"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/05e591ce0b787a24d59471e5.webp"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/40a4e70b7ec330d001f607fc.webp"></a>
 </p>
 
 
@@ -63,7 +63,7 @@
 
 > 标识了 ✅ 的专题是完成所有题目了的，没有标识的是还没有做完所有题目的
 
-<a href="https://books.halfrost.com/leetcode/"><img src="https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/static/logo.png" alt="logo" height="550" align="right" /></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/208d4999f06e8b867b37a1c2.webp" alt="logo" height="550" align="right" /></a>
 
 * [Array](#array)
 * [String](#string)
@@ -2608,7 +2608,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Strin
 
 ## Two Pointers
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Two_pointers.png)
+![](../../_assets/69dd10096ebda97bc9f59cb1.png)
 
 - 双指针滑动窗口的经典写法。右指针不断往右移，移动到不能往右移动为止(具体条件根据题目而定)。当右指针到最右边以后，开始挪动左指针，释放窗口左边界。第 3 题，第 76 题，第 209 题，第 424 题，第 438 题，第 567 题，第 713 题，第 763 题，第 845 题，第 881 题，第 904 题，第 978 题，第 992 题，第 1004 题，第 1040 题，第 1052 题。
 
@@ -2637,7 +2637,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Two_P
 
 ## Linked List
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Linked_List.png)
+![](../../_assets/8a59a229da676dea34a77b69.png)
 
 
 - 巧妙的构造虚拟头结点。可以使遍历处理逻辑更加统一。
@@ -2657,7 +2657,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Linke
 
 ## Stack
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Stack.png)
+![](../../_assets/0ca5449532291c6323d527b6.png)
 
 - 括号匹配问题及类似问题。第 20 题，第 921 题，第 1021 题。
 - 栈的基本 pop 和 push 操作。第 71 题，第 150 题，第 155 题，第 224 题，第 225 题，第 232 题，第 946 题，第 1047 题。
@@ -2685,7 +2685,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Dynam
 
 ## Backtracking
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Backtracking.png)
+![](../../_assets/cc20c1e5d1d46ad5b9165507.png)
 
 - 排列问题 Permutations。第 46 题，第 47 题。第 60 题，第 526 题，第 996 题。
 - 组合问题 Combination。第 39 题，第 40 题，第 77 题，第 216 题。
@@ -2946,7 +2946,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Hash_
 
 ## Sort
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Sort.png)
+![](../../_assets/ea4b7d03db52462f702af3b4.png)
 
 - 深刻的理解多路快排。第 75 题。
 - 链表的排序，插入排序(第 147 题)和归并排序(第 148 题)
@@ -2960,7 +2960,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Sorti
 
 ## Bit Manipulation
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Bit_Manipulation.png)
+![](../../_assets/94074825ec648eebd205c5f9.png)
 
 - 异或的特性。第 136 题，第 268 题，第 389 题，第 421 题，
 
@@ -2999,7 +2999,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Bit_M
 
 ## Union Find
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Union_Find.png)
+![](../../_assets/1274e76bd93b9bf7be9da483.png)
 
 - 灵活使用并查集的思想，熟练掌握并查集的[模板](https://github.com/halfrost/LeetCode-Go/blob/master/template/UnionFind.go)，模板中有两种并查集的实现方式，一种是路径压缩 + 秩优化的版本，另外一种是计算每个集合中元素的个数 + 最大集合元素个数的版本，这两种版本都有各自使用的地方。能使用第一类并查集模板的题目有：第 128 题，第 130 题，第 547 题，第 684 题，第 721 题，第 765 题，第 778 题，第 839 题，第 924 题，第 928 题，第 947 题，第 952 题，第 959 题，第 990 题。能使用第二类并查集模板的题目有：第 803 题，第 952 题。第 803 题秩优化和统计集合个数这些地方会卡时间，如果不优化，会 TLE。
 - 并查集是一种思想，有些题需要灵活使用这种思想，而不是死套模板，如第 399 题，这一题是 stringUnionFind，利用并查集思想实现的。这里每个节点是基于字符串和 map 的，而不是单纯的用 int 节点编号实现的。
@@ -3015,7 +3015,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Union
 
 ## Sliding Window
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Sliding_Window.png)
+![](../../_assets/d82a1c3347a264d50241df12.png)
 
 - 双指针滑动窗口的经典写法。右指针不断往右移，移动到不能往右移动为止(具体条件根据题目而定)。当右指针到最右边以后，开始挪动左指针，释放窗口左边界。第 3 题，第 76 题，第 209 题，第 424 题，第 438 题，第 567 题，第 713 题，第 763 题，第 845 题，第 881 题，第 904 题，第 978 题，第 992 题，第 1004 题，第 1040 题，第 1052 题。
 
@@ -3040,7 +3040,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Slidi
 
 ## Segment Tree
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Segment_Tree.png)
+![](../../_assets/c3dddd53ebd1398e3868d5e6.png)
 
 - 线段树的经典数组实现写法。将合并两个节点 pushUp 逻辑抽象出来了，可以实现任意操作(常见的操作有：加法，取 max，min 等等)。第 218 题，第 303 题，第 307 题，第 699 题。
 - 计数线段树的经典写法。第 315 题，第 327 题，第 493 题。
@@ -3073,7 +3073,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Segme
 
 ## Binary Indexed Tree
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Binary_Indexed_Tree.png)
+![](../../_assets/da7a38105b2c1d62e712219e.png)
 
 Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Binary_Indexed_Tree/)
 
@@ -3081,7 +3081,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/zh/ChapterTwo/Binar
 ----------------------------------------------------------------------------------------
 
 <p align='center'>
-<a href="https://github.com/halfrost/LeetCode-Go/releases/tag/Special"><img src="https://img.halfrost.com/Leetcode/ACM-ICPC_Algorithm_Template.png"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/releases/tag/Special"><img src="../../_assets/37a2863f6fed25d005283934.webp"></a>
 </p>
 
 Thank you for reading here. This is bonus. You can download my [《ACM-ICPC Algorithm Template》](https://github.com/halfrost/LeetCode-Go/releases/tag/Special/)
@@ -3096,5 +3096,5 @@ The **code** in this repository (all Go solutions) is licensed under the [MIT Li
 
 Thanks for your Star！
 
-[![Star History Chart](https://api.star-history.com/chart?repos=halfrost/LeetCode-Go&type=date&legend=top-left&sealed_token=EQkNj9wWdqUge56cVafCkwjphuAeZuxwsNNiR0KstjGR4b5wfg5byc4GRkcJHWsW1L0oXyq9peCFb-COlsFW6k-WoKEZX6bA6tHyv0YGQl9qIl0GmgFo6movMRy7LzJhMwZW_zPMT0oXVZ2SQQdzSumyKiFE0lmZZy3dvlRPtTpg0pr2Uh13bYdXH_y7)](https://www.star-history.com/?type=date&repos=halfrost%2FLeetCode-Go)
+[![Star History Chart](../../_assets/0d3d6901a7f0681469cc21ee.svg)](https://www.star-history.com/?type=date&repos=halfrost%2FLeetCode-Go)
 

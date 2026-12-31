@@ -37,7 +37,7 @@
 
 下图展示了一个例子，给定网格的最小路径和为 $13$ 。
 
-![最小路径和示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_example.svg)
+![最小路径和示例数据](../../../../_assets/0001cff8a568ba0024d90726.svg)
 
 **第一步：思考每轮的决策，定义状态，从而得到 $dp$ 表**
 
@@ -47,7 +47,7 @@
 
 至此，我们就得到了下图所示的二维 $dp$ 矩阵，其尺寸与输入网格 $grid$ 相同。
 
-![状态定义与 dp 表](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_solution_state_definition.svg)
+![状态定义与 dp 表](../../../../_assets/ecbdbd490e5fda491051746a.svg)
 
 !!! note
 
@@ -65,7 +65,7 @@ $$
 dp[i, j] = \min(dp[i-1, j], dp[i, j-1]) + grid[i, j]
 $$
 
-![最优子结构与状态转移方程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_solution_state_transition.svg)
+![最优子结构与状态转移方程](../../../../_assets/25b97195d8c17ecdc046b664.svg)
 
 !!! note
 
@@ -79,7 +79,7 @@ $$
 
 如下图所示，由于每个格子是由其左方格子和上方格子转移而来，因此我们使用循环来遍历矩阵，外循环遍历各行，内循环遍历各列。
 
-![边界条件与状态转移顺序](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_solution_initial_state.svg)
+![边界条件与状态转移顺序](../../../../_assets/0b8a2ad6722f813134d1d66a.svg)
 
 !!! note
 
@@ -108,7 +108,7 @@ $$
 
 从本质上看，造成重叠子问题的原因为：**存在多条路径可以从左上角到达某一单元格**。
 
-![暴力搜索递归树](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dfs.svg)
+![暴力搜索递归树](../../../../_assets/41b83be32c3b68475b7bfc87.svg)
 
 每个状态都有向下和向右两种选择，从左上角走到右下角总共需要 $m + n - 2$ 步，所以最差时间复杂度为 $O(2^{m + n})$ ，其中 $n$ 和 $m$ 分别为网格的行数和列数。请注意，这种计算方式未考虑临近网格边界的情况，当到达网格边界时只剩下一种选择，因此实际的路径数量会少一些。
 
@@ -122,7 +122,7 @@ $$
 
 如下图所示，在引入记忆化后，所有子问题的解只需计算一次，因此时间复杂度取决于状态总数，即网格尺寸 $O(nm)$ 。
 
-![记忆化搜索递归树](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dfs_mem.svg)
+![记忆化搜索递归树](../../../../_assets/d3a591706fd758138029ae32.svg)
 
 ### 方法三：动态规划
 
@@ -137,40 +137,40 @@ $$
 数组 `dp` 大小为 $n \times m$ ，**因此空间复杂度为 $O(nm)$** 。
 
 === "<1>"
-    ![最小路径和的动态规划过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step1.svg)
+    ![最小路径和的动态规划过程](../../../../_assets/b323e27fef6b3ad709f3f1a0.svg)
 
 === "<2>"
-    ![min_path_sum_dp_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step2.svg)
+    ![min_path_sum_dp_step2](../../../../_assets/b546e32e35e4bb9a35849b1c.svg)
 
 === "<3>"
-    ![min_path_sum_dp_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step3.svg)
+    ![min_path_sum_dp_step3](../../../../_assets/82e3c485e41c58ed2b826b27.svg)
 
 === "<4>"
-    ![min_path_sum_dp_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step4.svg)
+    ![min_path_sum_dp_step4](../../../../_assets/19f98ffb4814e70f901de3fd.svg)
 
 === "<5>"
-    ![min_path_sum_dp_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step5.svg)
+    ![min_path_sum_dp_step5](../../../../_assets/ba0e67e00239c6a5643e7148.svg)
 
 === "<6>"
-    ![min_path_sum_dp_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step6.svg)
+    ![min_path_sum_dp_step6](../../../../_assets/b20cac404edce149327e6d1a.svg)
 
 === "<7>"
-    ![min_path_sum_dp_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step7.svg)
+    ![min_path_sum_dp_step7](../../../../_assets/d3e4e9dbe3a0f34ecfb9b193.svg)
 
 === "<8>"
-    ![min_path_sum_dp_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step8.svg)
+    ![min_path_sum_dp_step8](../../../../_assets/bd408dad13e0b658719f725b.svg)
 
 === "<9>"
-    ![min_path_sum_dp_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step9.svg)
+    ![min_path_sum_dp_step9](../../../../_assets/743f67eaa4fd4921c4d5b11c.svg)
 
 === "<10>"
-    ![min_path_sum_dp_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step10.svg)
+    ![min_path_sum_dp_step10](../../../../_assets/6c945e4cfdef17a35afe3c38.svg)
 
 === "<11>"
-    ![min_path_sum_dp_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step11.svg)
+    ![min_path_sum_dp_step11](../../../../_assets/8a85fd9216b3a837158baa7b.svg)
 
 === "<12>"
-    ![min_path_sum_dp_step12](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/dp_solution_pipeline.assets/min_path_sum_dp_step12.svg)
+    ![min_path_sum_dp_step12](../../../../_assets/a7a41ea271c59cee1bcdc779.svg)
 
 ### 空间优化
 

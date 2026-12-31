@@ -20,7 +20,7 @@
 
 接下来，我就跟大家分享下，我看过的书和视频，都是**从入门再到进阶的路线。**
 
-![图片](https://img-blog.csdnimg.cn/img_convert/8e4af8d45ca65fb478fedc8488a86921.png)
+![图片](../../../_assets/8207076e7ce040052e78929c.webp)
 
 ## 一、数据结构与算法
 
@@ -37,13 +37,13 @@
 
 然后视频推荐《**浙江大学的数据结构**》课程，在 B 站就能搜索到，课程是老师带大家用 C 语言来实现各种常见的数据结构。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/d92a6af0a7c93a6074d6cc23a78eec4d.png)
+![图片](../../../_assets/e752774f67a5e56cf56951cb.webp)
 
 现在大多数高级语言都会有容器，就是把一些常见的数据结构封装成了容器，然后使用起来就比较方便，但是不利于我们理解底层的数据结构是怎么变换和操作的，所以这门课还是很有意义的。
 
 如果想要实战的话，可以去 Leetcode 官方出品的免费教程 Leetbook，网站很细心的按照各个知识点循序渐进地罗列了出来。讲解知识 + 实战演练，学习起来会比看书效率高。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1cb852d316c0351440ff63009c1dac7a.png)
+![图片](../../../_assets/53f2e3dd314db39c93a3d3ec.webp)
 
 ### 算法学习
 
@@ -61,19 +61,19 @@
 
 *https://www.nowcoder.com/ta/coding-interviews*
 
-![图片](https://img-blog.csdnimg.cn/img_convert/495530b807b915eadcadbb9a059209e6.png)
+![图片](../../../_assets/09f254063c2dacece8b22a74.webp)
 
 第二个，leetcode: 
 
 *https://leetcode-cn.com/problemset/algorithms/*
 
-![图片](https://img-blog.csdnimg.cn/img_convert/fc367892c4ecd7d69921882b20b1e7db.png)
+![图片](../../../_assets/f69f21811f78fba0a27805ad.webp)
 
 第三个，近期面试中常考题：
 
 *https://www.nowcoder.com/activity/oj*
 
-![图片](https://img-blog.csdnimg.cn/img_convert/0de0efc5b97af270726392f21e4fe1f7.png)
+![图片](../../../_assets/317baee52853c466b3a97197.webp)
 
 《剑指 offer》作为大经典，是一定要刷两遍以上的，很多题都是面试时的原题，里面包含了很多笔试常用的思想方法，反复看，反复研。
 
@@ -83,7 +83,7 @@ leetcode 由于题目十分之多，刷完是不可能的。我的意见是 leet
 
 leetcode 右侧有标签分类，如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/211771c0c74b22307f82d88f5aca20aa.png)
+![图片](../../../_assets/049fbb9f2ff1e52f4ea43fb6.png)
 
 另外在巩固完弱项的情况下，建议将 leetcode 前 300 题刷熟练，据我个人面试经历，国内大厂面试出的代码题 80% 都是这个范围内的。
 
@@ -109,7 +109,7 @@ leetcode 右侧有标签分类，如下图：
 
 先极力推荐 b 站的《**计算机科学速成课**》，这个课程是国外录制的，内容真的是好，视频的动画很精美，讲课的时候不会很死板，反正就是不看后悔、相见很晚系列。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/4ea2fcc42cbfbb17f1ae882c058a9597.png)
+![图片](../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 **对于入门计算机组成，可以先看前 10 个视频**，看完这 10 个视频也就不到 2 个小时，看完前 10 个视频对计算机的工作方式就有一个基本的了解了。
 
@@ -180,7 +180,7 @@ CSAPP 的视频课程是国外老师录制的，但是在 b 站已经有好人�
 
 B 站地址：*https://www.bilibili.com/video/BV1iW411d7hd*
 
-![图片](https://img-blog.csdnimg.cn/img_convert/911ab1c94e54c316c6d7a80a31707178.png)
+![图片](../../../_assets/179faa62303efc1a2016d8c4.webp)
 
 如果你是在校生，有了一定 C 语言基础后，非常建议你就开始看这本书，有精力也可以做做 CSAPP 的 lab。**越早开始看，你的收益就越大，因为当计算机体系搭建起来后，你后面再深入每一个课程的时候，你会发现学起来会比较轻松些。**
 
@@ -214,7 +214,7 @@ B 站地址：*https://www.bilibili.com/video/BV1iW411d7hd*
 
 B 站关于操作系统课程资源很多，我在里面也看了不同老师讲的课程，觉得比较好的入门级课程是《**操作系统 - 清华大学**》，该课程由清华大学老师向勇和陈渝授课，虽然我们上不了清华大学，但是至少我们可以在网上选择听清华大学的课嘛。课程授课的顺序，就如我前面推荐的学习顺序：「内存管理 -> 进程管理 -> 文件系统管理 -> 输入输出设备管理」。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/f73da593f654cea3c11f2be2f58bb490.png)
+![图片](../../../_assets/afd5f8807994a34ff8103089.webp)
 
 《操作系统 - 清华大学》
 
@@ -222,7 +222,7 @@ B 站关于操作系统课程资源很多，我在里面也看了不同老师讲
 
 清华大学的操作系统视频课讲的比较精炼，涉及到的内容没有那么细，《**操作系统 - 哈工大**》李治军老师授课的视频课程相对就会比较细节，老师会用 Linux 内核代码的角度带你进一步理解操作系统，也会用生活小例子帮助你理解。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/423db5b8997f04b352bc84980ea82aaa.png)
+![图片](../../../_assets/9d1311880d78751e6056bd78.webp)
 
 《操作系统 - 哈工大》
 
@@ -242,7 +242,7 @@ B 站关于操作系统课程资源很多，我在里面也看了不同老师讲
 
 也就是说，计算机网络不会因为设备的不同而不同，大家都遵循这一套「规则」来相互通信，这套规则就是 TCP/IP 网络模型。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/c644838e318f6cfb144e875c999625e7.png)
+![图片](../../../_assets/7507cb02f87b53d84335651e.webp)
 
 OSI 参考模型与 TCP/IP 的关系
 
@@ -274,7 +274,7 @@ TCP/IP 网络参考模型共有 `4` 层，其中需要我们熟练掌握的是�
 
 如果你觉得书籍过于枯燥，你可以结合 B 站《**计算机网络微课堂**》视频一起学习，这个视频是湖南科技大学老师制作的，PPT 的动图是我见过做的最用心的了，一看就懂的佳作。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/a90178a6726ca49fe8a028c85e7389b2.png)
+![图片](../../../_assets/13ec36015c83408b2766f636.webp)
 
 《计算机网络微课堂》
 
@@ -290,7 +290,7 @@ TCP/IP 网络参考模型共有 `4` 层，其中需要我们熟练掌握的是�
 
 要说我看过最好的 TCP 资料，那必定是《**The TCP/IP GUIDE**》这本书了，目前只有英文版本的，而且有个专门的网址可以白嫖看这本书的内容，图片都是彩色，看起来很舒服很鲜明，小林之前写的 TCP 文章不少案例和图片都是参考这里的，这本书精华部分就是把 TCP 滑动窗口和流量控制说的超级明白，很可惜拥塞控制部分说的不多。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/1689ef2b417e6247546d553f63655f28.png)
+![图片](../../../_assets/949306cf842cd69e67951fa4.webp)
 
 《The TCP/IP GUIDE》
 
@@ -341,11 +341,11 @@ MySQL 用的最多的就是 InnoDB 引擎了，所以进一步学习 InnoDB 是�
 
 这里我推荐下**尚硅谷 Redis 视频课**，在 B 站就可以看，讲的还是挺清晰的，也把 Redis 很多重点知识也讲了，比如 Redis 基本数据结构、持久化技术、主从复制、哨兵、集群等等，一套连招下来，就基本入门了。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/ccf05f1c3190218a55eb4ba11a4fce89.png)
+![图片](../../../_assets/f2c1525295a4d0aa87f60443.webp)
 
 Redis 官网也有一整套的命令详解，遇到需要或者不会的地方可以查一下：http://doc.redisfans.com
 
-![图片](https://img-blog.csdnimg.cn/img_convert/2a4f283ca83d9433c18cfbfccc81d27c.png)
+![图片](../../../_assets/427a0baef19a27dbba013fd8.png)
 
 视频是帮助我们快速入门，但是并不能止于视频，因为一些细节的知识点视频上并没有提及，这时候我们就要回归书本。
 

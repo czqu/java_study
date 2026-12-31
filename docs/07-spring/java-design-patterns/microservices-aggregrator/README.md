@@ -38,7 +38,7 @@ Stack Overflow says
 
 Architecture diagram
 
-![Microservices Aggregator Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-aggregrator/etc/microservices-aggregator-architecture-diagram.png)
+![Microservices Aggregator Architecture Diagram](../../../_assets/091c2b340543f3175f00327a.webp)
 
 ## Programmatic Example of Microservices Aggregator Pattern in Java
 

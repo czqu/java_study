@@ -36,7 +36,7 @@ In plain words
 
 Flowchart
 
-![Throttling Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/throttling/etc/throttling-flowchart.png)
+![Throttling Pattern Flowchart](../../../_assets/9a4e70f962230306dce81b05.webp)
 
 ## Programmatic Example of Throttling Pattern in Java
 

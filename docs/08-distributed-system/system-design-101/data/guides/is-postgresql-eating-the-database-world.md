@@ -11,7 +11,7 @@ tags:
   - "Databases"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0237-is-postgresql-eating-the-database-world.png)
+![](../../../../_assets/7574a1b163400879806693a6.webp)
 
 It seems that no matter what the use case, PostgreSQL supports it. When in doubt, you can simply use PostgreSQL.
 

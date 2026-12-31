@@ -11,7 +11,7 @@ tags:
   - "Algorithms"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0059-top-8-cache-eviction-strategies.png)
+![](../../../../_assets/59945fcca4bb03b0360a0f9a.webp)
 
 ## LRU (Least Recently Used)
 

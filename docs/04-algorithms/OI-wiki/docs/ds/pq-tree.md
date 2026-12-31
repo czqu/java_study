@@ -11,7 +11,7 @@ PQ 树可以在 $O(n+\sum|S_i|)$ 时间内构建．本文中介绍的构建方�
 PQ 树有三种结点：**叶子结点**、**P 结点** 和 **Q 结点**．其中叶子结点代表排列中的一个元素，P 结点表示它的子结点可以任意排列，Q 结点表示它的儿子顺序可以反转．所有非叶子结点都是 P 结点或 Q 结点中的一种．P 结点至少有 2 个儿子，Q 结点至少有 3 个儿子．  
 由于结点的定义，PQ 树本身代表了 **所有的** 合法方案，其先序遍历就是其中之一．  
 下图是一棵 PQ 树．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-1.svg)  
+![](../../../../_assets/5c82db91facaacaec8bf3d0a.svg)  
 其先序遍历 1,2,3,4,5 代表了一个合法方案．如果 P 结点的儿子重排列为 4,2,3，我们得到了另一个合法方案 1,4,2,3,5．保持 P 结点儿子顺序不变，Q 结点的儿子顺序反转，得到了另一个合法方案 5,3,2,4,1．
 
 ## 构建
@@ -50,12 +50,12 @@ PQ 树有三种结点：**叶子结点**、**P 结点** 和 **Q 结点**．其�
 ##### P 结点
 
 如果所有儿子均为黑色，将 $u$ 标记为黑色．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-2.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-3.svg)
+![](../../../../_assets/33fa11dee491c3c08fcee2a9.svg)  
+![](../../../../_assets/7dc871754852f4e80f6ad553.svg)
 
 如果 $u$ 有黑色儿子和白色儿子，且 $u$ 是相关根，那么新建一个 P 结点 $v$ 成为它所有黑色儿子的根．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-4.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-5.svg)
+![](../../../../_assets/4e6a75ca563f896d74d74c6b.svg)  
+![](../../../../_assets/6aafb1f60d9f41e1da58faae.svg)
 
 如果 $u$ 有黑色儿子和白色儿子，且 $u$ 不是相关根，那么做以下操作：
 
@@ -65,12 +65,12 @@ PQ 树有三种结点：**叶子结点**、**P 结点** 和 **Q 结点**．其�
 -   将 $u$ 改成 Q 结点并把其儿子设为 $e$ 和 $f$，将其标记为灰色．
 
 注意到根据之前的定义，Q 结点至少有 3 个儿子，因此我们将这里的 $u$ 视为一个「伪结点」，并在后面继续处理它．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-6.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-7.svg)
+![](../../../../_assets/4e6a75ca563f896d74d74c6b.svg)  
+![](../../../../_assets/a1585147769617819dd21ec7.svg)
 
 如果 $u$ 有一个灰色儿子 $p$，且 $u$ 是相关根，那么新建一个 P 结点 $v$ 作为其所有黑色儿子的根，将 $v$ 的兄弟设为 $p$ 最后一个黑色儿子，然后把 $v$ 设为 $p$ 的最后一个儿子．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-8.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-9.svg)
+![](../../../../_assets/c659b8cf4a4877fc0d48cb29.svg)  
+![](../../../../_assets/bb97d460e71274228fd2c233.svg)
 
 如果 $u$ 有一个灰色儿子 $p$，且 $u$ 不是相关根，那么进行以下操作：
 
@@ -80,8 +80,8 @@ PQ 树有三种结点：**叶子结点**、**P 结点** 和 **Q 结点**．其�
 -   将 $e$ 的兄弟设为 $p$ 最后一个白色儿子，然后把 $e$ 设为 $p$ 的最后一个儿子．
 -   将 $f$ 的兄弟设为 $p$ 最后一个黑色儿子，然后把 $f$ 设为 $p$ 的最后一个儿子．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-10.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-11.svg)
+![](../../../../_assets/c659b8cf4a4877fc0d48cb29.svg)  
+![](../../../../_assets/a1731dcfdd8cacab6a63d167.svg)
 
 如果 $u$ 恰有两个灰色儿子 $p_1,p_2$，那么进行以下操作：
 
@@ -92,14 +92,14 @@ PQ 树有三种结点：**叶子结点**、**P 结点** 和 **Q 结点**．其�
 -   把 $p_2$ 的最后一个儿子设为 $p_2$ 的最后一个白色儿子．
 
 可以发现这样 $p_2$ 就被合并进了 $p_1$．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-12.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-13.svg)
+![](../../../../_assets/603ac47ecf3ed4b8be4179d5.svg)  
+![](../../../../_assets/470d00919aa443a2f9f4cdfa.svg)
 
 ##### Q 结点
 
 如果 $u$ 只有黑色儿子，那么将 $u$ 标记成黑色．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-14.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-15.svg)
+![](../../../../_assets/3658e2774cba6b43c2b65848.svg)  
+![](../../../../_assets/d3f23065f6bba39e1627fa34.svg)
 
 如果 $u$ 有一个灰色儿子 $p$，且所有标记相同的儿子均连续出现，那么进行如下操作：
 
@@ -108,12 +108,12 @@ PQ 树有三种结点：**叶子结点**、**P 结点** 和 **Q 结点**．其�
 -   如果 $p$ 没有一个白色兄弟或黑色兄弟，将 $u$ 的最后一个儿子设成 $p$ 的最后一个儿子．
 -   删除 $p$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-16.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-17.svg)
+![](../../../../_assets/176996486820afdb5bf5abc1.svg)  
+![](../../../../_assets/3bb4c36f40ea96ea528f1829.svg)
 
 如果 $u$ 恰有两个灰色儿子 $p_1,p_2$，且所有标记相同的儿子均连续出现，那么对 $p_1,p_2$ 都进行上一种操作即可．  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-18.svg)  
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/pq-tree-19.svg)
+![](../../../../_assets/2a7430188e25f9c9640125a8.svg)  
+![](../../../../_assets/bf8d9fd9bdacb11233564b16.svg)
 
 该构建方法是原论文中的，但是实现较为不便．
 

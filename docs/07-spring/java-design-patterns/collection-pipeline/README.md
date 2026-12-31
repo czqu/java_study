@@ -31,7 +31,7 @@ Wikipedia says
 
 Flowchart
 
-![Collection Pipeline flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/collection-pipeline/etc/collection-pipeline-flowchart.png)
+![Collection Pipeline flowchart](../../../_assets/eacff3877c27b02396ed2b33.webp)
 
 ## Programmatic Example of Collection Pipeline Pattern in Java
 

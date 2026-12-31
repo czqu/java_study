@@ -312,14 +312,14 @@ Management UI's Overview tab lists a total number of channels in all virtual hos
 user has access to:
 
 <figure>
-![mgmt-ui-global-channel-count.png](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/channels/mgmt-ui-global-channel-count.png)
+![mgmt-ui-global-channel-count.png](../../../../_assets/7e90fd6eed9be75a2f2e15f2.webp)
 </figure>
 
 To inspect the current number of channels on a connection as well as the per-connection channel limit, navigate
 to the Connections tab and enable the relevant columns if they are not displayed:
 
 <figure>
-![Per connection channel count in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/channels/mgmt-ui-per-connection-channel-max-and-count.png)
+![Per connection channel count in management UI](../../../../_assets/4b78c4f58f4c24674485b0b3.webp)
 </figure>
 
 Overview and individual node pages provide a chart of channel churn rate as of [RabbitMQ 3.7.9](/release-information).
@@ -327,7 +327,7 @@ If the rate of channel open operations is consistently higher than that of chann
 this is evidence of a channel leak in one of the applications:
 
 <figure>
-![Channel count growth in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/channels/mgmt-ui-channel-count-growth.png)
+![Channel count growth in management UI](../../../../_assets/45d33b9b2ffefb3e7d6f4e14.webp)
 </figure>
 
 To find out what connection leaks channels, inspect per-connection channel count as demonstrated in this guide.
@@ -347,14 +347,14 @@ Below is a chart that demonstrates a fairly low channel churn with a virtually i
 in the given period of time:
 
 <figure>
-![Node channel churn in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/channels/mgmt-ui-node-channel-churn.png)
+![Node channel churn in management UI](../../../../_assets/5b9cdb30fe24ea4e25702411.webp)
 </figure>
 
 While connection and disconnection rates are system-specific, rates consistently above 100/second likely indicate a suboptimal
 connection management by one or more applications and usually are worth investigating.
 
 <figure>
-![High channel churn in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/channels/mgmt-ui-high-channel-churn.png)
+![High channel churn in management UI](../../../../_assets/58f5897814ebd05f44e84d24.webp)
 </figure>
 
 Note that some clients and runtimes (notably PHP) do not use long-lived connections and high connection
@@ -366,7 +366,7 @@ To inspect channels in the management UI, navigate to the Channels tab and add o
 as needed:
 
 <figure>
-![High channel churn in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/channels/mgmt-ui-channel-list.png)
+![High channel churn in management UI](../../../../_assets/0a8640847e4cf946fa6a91a3.webp)
 </figure>
 
 ### Inspecting Channels and Their State Using CLI Tools {#inspect-using-cli-tools}

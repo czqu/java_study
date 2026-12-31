@@ -128,7 +128,7 @@ QUEUED
 
 Redis 官网相关介绍 [https://redis.io/topics/transactions](https://redis.io/topics/transactions) 如下：
 
-![Redis 事务](https://oss.javaguide.cn/github/javaguide/database/redis/redis-transactions.png)
+![Redis 事务](../../../_assets/7f91c7758d75fe49f895ddc6.webp)
 
 ### Redis 事务支持原子性吗？
 
@@ -143,7 +143,7 @@ Redis 事务在运行错误的情况下，除了执行过程中出现错误的�
 
 Redis 官网也解释了自己为啥不支持回滚。简单来说就是 Redis 开发者们觉得没必要支持回滚，这样更简单便捷并且性能更好。Redis 开发者觉得即使命令执行错误也应该在开发过程中就被发现而不是生产过程中。
 
-![Redis 为什么不支持回滚](https://oss.javaguide.cn/github/javaguide/database/redis/redis-rollback.png)
+![Redis 为什么不支持回滚](../../../_assets/89c51afa68d1c32e7f821b3a.png)
 
 **相关 issue**：
 
@@ -238,7 +238,7 @@ Redis 中有一些原生支持批量操作的命令，比如：
 
 > 这里说的是执行期间不被打断。如果某条命令在执行时出错，Redis 不会自动回滚已经执行成功的命令。
 
-![两个客户端各发两条命令。Pipeline 批量发送时两批命令可能交错执行，EXEC 执行事务队列时同一事务内的命令连续执行](https://oss.javaguide.cn/github/javaguide/database/redis/pipeline-exec-order.svg)
+![两个客户端各发两条命令。Pipeline 批量发送时两批命令可能交错执行，EXEC 执行事务队列时同一事务内的命令连续执行](../../../_assets/dc0b002a60bde1d4d6262180.svg)
 
 另外，pipeline 不适用于执行顺序有依赖关系的一批命令。就比如说，你需要将前一个命令的结果给后续的命令使用，pipeline 就没办法满足你的需求了。对于这种需求，我们可以使用 **Lua 脚本**。
 
@@ -275,7 +275,7 @@ Lua 脚本同样支持批量操作多条命令。一段 Lua 脚本可以视作�
 - String 类型的 value 超过 1MB
 - 复合类型（List、Hash、Set、Sorted Set 等）的 value 包含的元素超过 5000 个（不过，对于复合类型的 value 来说，不一定包含的元素越多，占用的内存就越多）。
 
-![bigkey 判定标准](https://oss.javaguide.cn/github/javaguide/database/redis/bigkey-criterion.png)
+![bigkey 判定标准](../../../_assets/8a46e43d54f7eb99e0c706db.png)
 
 #### bigkey 是怎么产生的？有什么危害？
 
@@ -360,7 +360,7 @@ Biggest string found '"ballcat:oauth:refresh_auth:f6cdb384-9a9d-4f2f-af01-dc3f28
 
 这里以阿里云 Redis 为例说明，它支持 bigkey 实时分析、发现，文档地址：<https://www.alibabacloud.com/help/zh/apsaradb-for-redis/latest/use-the-real-time-key-statistics-feature>。
 
-![阿里云Key分析](https://oss.javaguide.cn/github/javaguide/database/redis/aliyun-key-analysis.png)
+![阿里云Key分析](../../../_assets/9ac002be10730b7ebbca93f2.png)
 
 #### 如何处理 bigkey？
 
@@ -445,7 +445,7 @@ OK
 
 京东零售的 [hotkey](https://gitee.com/jd-platform-opensource/hotkey) 这个项目不光支持 hotkey 的发现，还支持 hotkey 的处理。
 
-![京东零售开源的 hotkey](https://oss.javaguide.cn/github/javaguide/database/redis/jd-hotkey.png)
+![京东零售开源的 hotkey](../../../_assets/1d28ac88e3751f4d5366dc6c.webp)
 
 **4、根据业务情况提前预估。**
 
@@ -463,7 +463,7 @@ OK
 
 这里以阿里云 Redis 为例说明，它支持 hotkey 实时分析、发现，文档地址：<https://www.alibabacloud.com/help/zh/apsaradb-for-redis/latest/use-the-real-time-key-statistics-feature>。
 
-![阿里云Key分析](https://oss.javaguide.cn/github/javaguide/database/redis/aliyun-key-analysis.png)
+![阿里云Key分析](../../../_assets/9ac002be10730b7ebbca93f2.png)
 
 **7、在服务端统计热点。**
 
@@ -500,7 +500,7 @@ hotkey 的常见处理以及优化办法如下（这些方法可以配合起来�
 
 这里以阿里云 Redis 为例说明，它支持通过代理查询缓存功能（Proxy Query Cache）优化热点 Key 问题。
 
-![通过阿里云的Proxy Query Cache优化热点Key问题](https://oss.javaguide.cn/github/javaguide/database/redis/aliyun-hotkey-proxy-query-cache.png)
+![通过阿里云的Proxy Query Cache优化热点Key问题](../../../_assets/2e064c51eda626262f973b13.webp)
 
 ### 慢查询命令
 
@@ -619,7 +619,7 @@ OK
 
 缓存穿透说简单点就是大量请求的 key 是不合理的，**根本不存在于缓存中，也不存在于数据库中**。这就导致这些请求直接到了数据库上，根本没有经过缓存这一层，对数据库造成了巨大的压力，可能直接就被这么多请求弄宕机了。
 
-![缓存穿透](https://oss.javaguide.cn/github/javaguide/database/redis/redis-cache-penetration.png)
+![缓存穿透](../../../_assets/4f7e8050767ed949ab8bbf3f.png)
 
 举个例子：某个黑客故意制造一些非法的 key 发起大量请求，导致大量请求落到数据库，结果数据库上也没有查到对应的数据。也就是说这些请求最终都落到了数据库上，对数据库造成了巨大的压力。
 
@@ -660,17 +660,17 @@ public Object getObjectInclNullById(Integer id) {
 
 布隆过滤器是一个非常神奇的数据结构，通过它我们可以非常方便地判断一个给定数据是否存在于海量数据中。我们可以把它看作由二进制向量（或者说位数组）和一系列随机映射函数（哈希函数）两部分组成的数据结构。相比于我们平时常用的 List、Map、Set 等数据结构，它占用空间更少并且效率更高，但是缺点是其返回的结果是概率性的，而不是非常准确的。理论情况下添加到集合中的元素越多，误报的可能性就越大。并且，存放在布隆过滤器的数据不容易删除。
 
-![Bloom Filter 的简单原理示意图](https://oss.javaguide.cn/github/javaguide/cs-basics/algorithms/bloom-filter-simple-schematic-diagram.png)
+![Bloom Filter 的简单原理示意图](../../../_assets/6a6d2a6b35f537b03c0f7962.png)
 
 Bloom Filter 会使用一个较大的 bit 数组来保存所有的数据，数组中的每个元素都只占用 1 bit ，并且每个元素只能是 0 或者 1（代表 false 或者 true），这也是 Bloom Filter 节省内存的核心所在。这样来算的话，申请一个 100w 个元素的位数组只占用 1000000Bit / 8 = 125000 Byte = 125000/1024 KB ≈ 122KB 的空间。
 
-![位数组](https://oss.javaguide.cn/github/javaguide/cs-basics/algorithms/bloom-filter-bit-table.png)
+![位数组](../../../_assets/f4e96ce105142d4b10f73f18.png)
 
 具体是这样做的：把所有可能存在的请求的值都存放在布隆过滤器中，当用户请求过来，先判断用户发来的请求的值是否存在于布隆过滤器中。不存在的话，直接返回请求参数错误信息给客户端，存在的话才会走下面的流程。
 
 加入布隆过滤器之后的缓存处理流程图如下：
 
-![加入布隆过滤器之后的缓存处理流程图](https://oss.javaguide.cn/github/javaguide/database/redis/redis-cache-penetration-bloom-filter.png)
+![加入布隆过滤器之后的缓存处理流程图](../../../_assets/f47f6c63575d5e9f894bcea8.png)
 
 更多关于布隆过滤器的详细介绍可以看看我的这篇原创：[不了解布隆过滤器？一文给你整的明明白白！](https://javaguide.cn/cs-basics/data-structure/bloom-filter.html)，强烈推荐。
 
@@ -688,7 +688,7 @@ Bloom Filter 会使用一个较大的 bit 数组来保存所有的数据，数�
 
 缓存击穿中，请求的 key 对应的是 **热点数据**，该数据 **存在于数据库中，但不存在于缓存中（通常是因为缓存中的那份数据已经过期）**。这就可能会导致瞬时大量的请求直接打到了数据库上，对数据库造成了巨大的压力，可能直接就被这么多请求弄宕机了。
 
-![缓存击穿](https://oss.javaguide.cn/github/javaguide/database/redis/redis-cache-breakdown.png)
+![缓存击穿](../../../_assets/91fa0b440b22b102144f4b5b.png)
 
 举个例子：秒杀进行过程中，缓存中的某个秒杀商品的数据突然过期，这就导致瞬时大量对该商品的请求直接落到数据库上，对数据库造成了巨大的压力。
 
@@ -714,7 +714,7 @@ Bloom Filter 会使用一个较大的 bit 数组来保存所有的数据，数�
 
 另外，缓存服务宕机也会导致缓存雪崩现象，导致所有的请求都落到了数据库上。
 
-![缓存雪崩](https://oss.javaguide.cn/github/javaguide/database/redis/redis-cache-avalanche.png)
+![缓存雪崩](../../../_assets/85492eb5bf299d4062acc81f.png)
 
 举个例子：缓存中的大量数据在同一时间过期，这个时候突然有大量的请求需要访问这些过期的数据。这就导致大量的请求直接落到数据库上，对数据库造成了巨大的压力。
 
@@ -733,7 +733,7 @@ Bloom Filter 会使用一个较大的 bit 数组来保存所有的数据，数�
 
 比如，同时写入三批缓存，统一设置 10 秒的 TTL，三批数据就会在第 10 秒一起过期。如果给 TTL 加上随机偏移，三批数据可能分别在第 10、11、12 秒过期，回源请求也就有机会错开。
 
-![三批缓存统一到期与加入随机偏移后分散到期的对比](https://oss.javaguide.cn/projects/shared/cache-expiry-batch-jitter.webp)
+![三批缓存统一到期与加入随机偏移后分散到期的对比](../../../_assets/efe30452c5d4af60ca6319af.webp)
 
 #### 缓存预热如何实现？
 
@@ -762,9 +762,9 @@ Bloom Filter 会使用一个较大的 bit 数组来保存所有的数据，数�
 
 图解如下：
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/cache-aside-write.png)
+![](../../../_assets/39bd99023002e51f7302ecdc.png)
 
-![](https://oss.javaguide.cn/github/javaguide/database/redis/cache-aside-read.png)
+![](../../../_assets/6fe3cddc2fec9bd9223dd9ae.png)
 
 这个顺序仍需处理以下问题：
 
@@ -775,7 +775,7 @@ Bloom Filter 会使用一个较大的 bit 数组来保存所有的数据，数�
 
 旧值回填可能发生在删除缓存之后。下面的读请求先从数据库查到 99 元，等商家改价并删除缓存后，才把 99 元写回去。
 
-![读请求先查到 99 元，商家改价为 89 元并删除缓存后，读请求才把 99 元写回 Redis](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/interview-preparation/images/interview-experience/cache-aside-stale-refill.svg)
+![读请求先查到 99 元，商家改价为 89 元并删除缓存后，读请求才把 99 元写回 Redis](../../../_assets/9a7d0624c472ffcbf4373e3b.svg)
 
 各类并发时序、事务提交和重试边界见 [3 种常用的缓存读写策略详解](./3-commonly-used-cache-read-and-write-strategies.md)，多级缓存的回源与通知问题见 [缓存基础](./cache-basics.md)。
 
@@ -816,7 +816,7 @@ Bloom Filter 会使用一个较大的 bit 数组来保存所有的数据，数�
 - **`ASK`**。槽还在迁移，B 上找不到这个 key。它可能已经迁到 D，也可能从未创建过。客户端在连接 D 后先发 `ASKING`，再用同一条连接重试本次命令，暂时保留原来的槽映射。
 - **`MOVED`**。槽的归属已经变了。客户端更新槽映射，后续访问这个槽时直接找 D。
 
-![8000 号槽由 B 迁往 D，ASK 只在 D 重试本次命令，MOVED 则更新槽映射](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/redis/images/redis-questions-02/redis-slot-redirects.svg)
+![8000 号槽由 B 迁往 D，ASK 只在 D 重试本次命令，MOVED 则更新槽映射](../../../_assets/a3557ba04bd887115ca3e960.svg)
 
 分片解决的是数据怎么分布，故障转移能否保留刚写入的数据还取决于复制进度。Redis 默认异步复制，如果主节点回复成功后立刻宕机，新主节点可能还没收到这笔写入。具体过程可以看[《Redis 集群详解》](./redis-cluster.md)里的购物车例子。
 

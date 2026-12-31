@@ -25,19 +25,19 @@ zh_tags:
 
 Apache SkyWalking 的监控界面由 Monitor 和 Trace 两者构成，Monitor 菜单又包括 Dashbord、Topology、Application、Service、Alarm 五个子菜单构成。本文就是围绕这些菜单分别逐一进行介绍。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfaoynmhj30e20mmaan.jpg)
+![img](../../../../../_assets/8e751cfdc22eab62bcacf715.webp)
 
 ## Monitor
 
 当用户通过 SkyWalking 登陆界面使用用户名、密码登陆以后，就会默认进入到 SkyWalking 的 Monitor 下的 Dashboard 界面
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfapc02wj316g0m2gmn.jpg)
+![img](../../../../../_assets/1116286af669770702857cb3.webp)
 
 ## Dashboard
 
 下图就是用户登陆之后都会看到的关键 Dashboard 页面，在这个页面的下方的关键指标，图中都做了详细的解释。
 
-![image-20201110220355494](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfey6mylj31mb0u0qnv.jpg)
+![image-20201110220355494](../../../../../_assets/17ab10ac531ccd8a9f21e380.webp)
 
 上图中 app 需要强调的是，52 个 app 并不代表 52 个应用，比如 paycenter 有两台 paycenter1 和 paycenter2 就算了 2 个 app，当然还有一些应用是 3 个以上的。在我们公司，paycenter1、paycenter2 这些运维都和我们跳板机管理平台上的名称设置的一样，约定大于配置，开发人员可以更加便捷的排查问题。
 
@@ -50,11 +50,11 @@ Apache SkyWalking 的监控界面由 Monitor 和 Trace 两者构成，Monitor �
 
 该页面主要支持四个跳转：
 
-一、在上图中，App 板块上的帮助选项是可以直接跳转到 Application 监控页面的。 ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfatq9rrj31340bajs1.jpg)
+一、在上图中，App 板块上的帮助选项是可以直接跳转到 Application 监控页面的。 ![img](../../../../../_assets/13fd92d36024a3f3ae9adce3.webp)
 
 二、 Service 板块上的帮助选项是可以直接跳转到 Service 监控页面的。 
 
-![image-20201110220524415](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfghp1izj30m6086t9a.jpg)
+![image-20201110220524415](../../../../../_assets/9654b9f3d6f59c5ede74b949.webp)
 
 三、 Slow Service 列表中的每一个慢服务点击以后都会进入到其专项的 Service 监控页面。
 
@@ -62,7 +62,7 @@ Apache SkyWalking 的监控界面由 Monitor 和 Trace 两者构成，Monitor �
 
 > 关于 Application 和 Service 的详细介绍我们后续会展开
 
-在 Dashboard 的页面上部分，还有一个选择功能模块： ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfauiuvnj326s0egacd.jpg)
+在 Dashboard 的页面上部分，还有一个选择功能模块： ![img](../../../../../_assets/5dcb260b7e8abab0e6aff08e.webp)
 
 左侧部分可以定期 refresh Dashboard 的数据，右侧则可以调整整体的查询区间。
 
@@ -70,43 +70,43 @@ Apache SkyWalking 的监控界面由 Monitor 和 Trace 两者构成，Monitor �
 
 点击 Monitor 菜单下的 Topology 你会看到下面这张拓扑图
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfasjfraj31rc0u0tcb.jpg)
+![img](../../../../../_assets/49bb1ae246c76e0ca4106b92.webp)
 
-当然这张图太过于夸张了，如果接入 SkyWalking 的应用并不是很多，会如下图所示： ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfas3wlaj318f0homy1.jpg)
+当然这张图太过于夸张了，如果接入 SkyWalking 的应用并不是很多，会如下图所示： ![img](../../../../../_assets/cdd237dc6d831d19c2218000.webp)
 
 左侧的三个小按钮可以调整你的视图，支持拖拽。右侧可以输入你所关心的应用名。比如我们输入一个支付和订单两个应用，左侧的拓扑图会变得更加清晰：
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfaqs4umj31mu0u0q6o.jpg)
+![img](../../../../../_assets/603e953c9f3d38660e5f2e6d.webp)
 
-另外，上图中的绿色圆圈都是可以点击的，如果你点击以后，还会出现节点信息： ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfaqefu4j30sk0my3zh.jpg)
+另外，上图中的绿色圆圈都是可以点击的，如果你点击以后，还会出现节点信息： ![img](../../../../../_assets/cd695068ba6b25d3bee61601.webp)
 
 ## Application
 
 点击 Monitor 菜单下的 Application 你会看到下面这张图，这张图里你可以看到的东西都做了注解。
 
-![image-20201110220324947](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfef76xcj31ti0u01fl.jpg)
+![image-20201110220324947](../../../../../_assets/c9d24d829ce2d9667c3eae42.webp)
 
 这张图里有一个惊喜，就是如果你点开 More Server Details，你可以看到更多的信息
 
-![image-20201110220238472](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfdluzblj31oy0u0tm2.jpg)
+![image-20201110220238472](../../../../../_assets/7a85e09bf2d6a387bf846152.webp)
 
-![image-20201110220226783](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfdetks9j316y0u0tgg.jpg)
+![image-20201110220226783](../../../../../_assets/7ca525e5b76871921919cc71.webp)
 
 是的，除了 Host、IPv4、Pid、OS 以外，你还可以看到 CPU、Heap、Non-Heap、GC（Young GC、Old GC）等详细监控信息。
 
 ## Service
 
-点击 Monitor 菜单下的 Service 你会看到下面这张图，这张图里你可以看到的同样都做了注解。 ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfaps4xnj31pk0u0jul.jpg)
+点击 Monitor 菜单下的 Service 你会看到下面这张图，这张图里你可以看到的同样都做了注解。 ![img](../../../../../_assets/c2a1f81e3ce748ac306d57b8.webp)
 
-关于 Dependency Map 这张图我们再补充一下，鼠标悬停可以看到每个阶段的执行时间，这是 Service 下的功能 ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfauwowgj31v00u0mzz.jpg)
+关于 Dependency Map 这张图我们再补充一下，鼠标悬停可以看到每个阶段的执行时间，这是 Service 下的功能 ![img](../../../../../_assets/567a85ce479c147bf1467873.webp)
 
 我们点开图中该图中 Top 20 Slow Traces 下面的被我马赛克掉的 trace 的按钮框，可以看到如下更加详细的信息： 
 
-![image-20201110220444481](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfftbd4rj31k50u04qp.jpg)
+![image-20201110220444481](../../../../../_assets/a1235e6b92a2bdb3afe4fe23.webp)
 
 这些信息可以帮助我们知道每一个方法在哪个阶段那个具体实现耗时了多久。 
 
-![image-20201110220427876](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkffi442xj32060n67go.jpg)
+![image-20201110220427876](../../../../../_assets/dac084846680731e15c2216f.webp)
 
 如上图所示，每一行基本都是可以打开的，每一行都包含了 Tags、Logs 等监控内容
 
@@ -116,45 +116,45 @@ Apache SkyWalking 的监控界面由 Monitor 和 Trace 两者构成，Monitor �
 
 告警内容中你可以看到 Applicaion、Server 和 Service 三个层面的告警内容
 
-![image-20201110220147756](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfcqi2uxj31wd0u0h00.jpg)
+![image-20201110220147756](../../../../../_assets/629ea64a7bc352f56895ec9a.webp)
 
 ## Trace
 
 Trace 是一个非常实用的功能，用户可以根据精确的 TraceId 去查找
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfavf2lgj31l00u0mys.jpg)
+![img](../../../../../_assets/7df942a96148b3d7b7e19c88.webp)
 
 也可以设定时间段去查找
 
-![image-20201110220555459](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfh13afbj31n50u0akg.jpg)
+![image-20201110220555459](../../../../../_assets/8e2fd4b796e1c77d7c17eed2.webp)
 
 我在写使用手册时候，非常巧的是，看到了上图三起异常，于是我们往下拉列表看到了具体的数据
 
-![image-20201110220614258](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfhcjpa6j32440nck39.jpg)
+![image-20201110220614258](../../../../../_assets/39e37776df9781e3c3d05923.webp)
 
-点击进去，我们可以看到具体的失败原因 ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfaw3kppj31lu0u042l.jpg)
+点击进去，我们可以看到具体的失败原因 ![img](../../../../../_assets/8005af7e504a2a5a1197be8d.webp)
 
 当然用户也可以直接将 Trace State 调整为 Error 级别进行查询
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfax9uubj31ps0u0413.jpg)
+![img](../../../../../_assets/6a3f80ea1b59202207ea1c86.webp)
 
 ## 再回顾一遍
 
 一、首先我们进入首页： 
 
-![image-20201110220641793](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfhu2nboj31ca0ms15o.jpg)
+![image-20201110220641793](../../../../../_assets/e748554c34f1b7a685b55e8f.webp)
 
 二、点击一下首页的 Slow Service 的 projectC，可以看到如下信息： 
 
-![image-20201110220700002](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfi5994yj31aq0pnk4q.jpg)
+![image-20201110220700002](../../../../../_assets/96ec1a01c77cd5f7f0c069e3.webp)
 
 三、如果点击首页的 Appliation Throughput 中的 projectD，可以看到如下信息：
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfaroz97j31bl0kwta6.jpg)
+![img](../../../../../_assets/ed9ce55c393769887b5a1025.webp)
 
 四、继续点进去右下角的这个 slow service 里的 Consumer，我们可以看到下图： 
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-12-18-apache-skywalking-5-0-userguide/0081Kckwly1gkkfawsvybj31ax0p6dl4.jpg)
+![img](../../../../../_assets/337cd5a89cdc901dce27d0ec.webp)
 
 ## 参考资料 
 

@@ -181,7 +181,7 @@ SELECT score FROM t_score ORDER BY score DESC LIMIT 1, 2;
 
 The following picture shows the pagination execution results without SQL rewriting.
 
-![Pagination without rewrite](https://shardingsphere.apache.org/document/current/img/sharding/pagination_without_rewrite_en.png)
+![Pagination without rewrite](../../../../../../../_assets/e3b049b36790df960faf2061.webp)
 
 As shown in the picture, if you want to acquire the second and the third piece of data sorted by score in both tables, and they are supposed to be `95` and `90`. 
 
@@ -191,7 +191,7 @@ When merging results, it can only merge from `90`, `80`, `85` and `75` already a
 The right way is to rewrite pagination conditions as `LIMIT 0, 3`, take out all the data from the first two pages and calculate the right data based on sorting conditions. 
 The following picture shows the execution results of pagination after SQL rewrite.
 
-![Pagination with rewrite](https://shardingsphere.apache.org/document/current/img/sharding/pagination_with_rewrite_en.png)
+![Pagination with rewrite](../../../../../../../_assets/525b014d1939cfb5c1160a63.webp)
 
 The latter the offset position is, the lower the efficiency of using `LIMIT` pagination will be. 
 There are many ways to avoid using `LIMIT` as pagination method, such as constructing a secondary index to the number of line records and line offsets or using the end ID of the last pagination data as a condition for the next query.
@@ -255,4 +255,4 @@ It only adds `ORDER BY` and ordering items and sorting orders identical with gro
 
 The overall structure of the rewrite engine is shown in the following picture.
 
-![Rewrite Engine](https://shardingsphere.apache.org/document/current/img/sharding/rewrite_architecture_en.png)
+![Rewrite Engine](../../../../../../../_assets/3f7bb7c3a7e23facd0e6bc71.webp)

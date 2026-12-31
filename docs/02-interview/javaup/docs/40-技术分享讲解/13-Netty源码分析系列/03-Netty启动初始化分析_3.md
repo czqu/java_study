@@ -266,4 +266,4 @@ private int select(long deadlineNanos) throws IOException {
 -  `runAllTasks`以此循环处理任务队列中的任务 
 
 至此完成了流程图中`Boss Group`中的部分
-![总结：流程图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/netty/%E6%B5%81%E7%A8%8B%E5%9B%BE.png)
+![总结：流程图](../../../../../_assets/0492826864031cd4f945f4e4.webp)

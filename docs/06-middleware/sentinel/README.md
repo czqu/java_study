@@ -1,12 +1,12 @@
 # Sentinel: The Sentinel of Your Microservices
 
-<img src="https://user-images.githubusercontent.com/9434884/43697219-3cb4ef3a-9975-11e8-9a9c-73f4f537442d.png" alt="Sentinel Logo" width="50%">
+<img src="../../_assets/72dc12deca7ea2e502f8e0c1.webp" alt="Sentinel Logo" width="50%">
 
-[![Sentinel CI](https://github.com/alibaba/Sentinel/actions/workflows/ci.yml/badge.svg)](https://github.com/alibaba/Sentinel/actions/workflows/ci.yml)
+[![Sentinel CI](../../_assets/5b23fd29a80370f7858d888d.svg)](https://github.com/alibaba/Sentinel/actions/workflows/ci.yml)
 [![Codecov](https://codecov.io/gh/alibaba/Sentinel/branch/master/graph/badge.svg)](https://codecov.io/gh/alibaba/Sentinel)
 [![Maven Central](https://img.shields.io/maven-central/v/com.alibaba.csp/sentinel-core.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:com.alibaba.csp%20AND%20a:sentinel-core)
 [![License](https://img.shields.io/badge/license-Apache%202-4EB1BA.svg)](https://www.apache.org/licenses/LICENSE-2.0.html)
-[![Gitter](https://badges.gitter.im/alibaba/Sentinel.svg)](https://gitter.im/alibaba/Sentinel)
+[![Gitter](../../_assets/8a295569baf1682ef6e140cf.svg)](https://gitter.im/alibaba/Sentinel)
 [![Leaderboard](https://img.shields.io/badge/Sentinel-Check%20Your%20Contribution-orange)](https://opensource.alibaba.com/contribution_leaderboard/details?projectValue=sentinel)
 
 ## Introduction
@@ -26,7 +26,7 @@ Sentinel has the following features:
 
 Features overview:
 
-![features-of-sentinel](https://raw.githubusercontent.com/alibaba/Sentinel/a3f40ba8e900c8489bd520274739f17235a7721c/doc/image/sentinel-features-overview-en.png)
+![features-of-sentinel](../../_assets/fd48310c0421ffe69a22ec79.webp)
 
 The community is also working on **the specification of traffic governance and fault-tolerance**.
 Please refer to [OpenSergo](https://opensergo.io/) for details.
@@ -48,7 +48,7 @@ It's also encouraged to add the link of your blog post, tutorial, demo or custom
 
 ## Ecosystem Landscape
 
-![ecosystem-landscape](https://raw.githubusercontent.com/alibaba/Sentinel/a3f40ba8e900c8489bd520274739f17235a7721c/doc/image/sentinel-opensource-eco-landscape-en.png)
+![ecosystem-landscape](../../_assets/db96b012efc05e9763adde44.webp)
 
 ## Quick Start
 
@@ -137,7 +137,7 @@ Samples can be found in the [sentinel-demo](https://github.com/alibaba/Sentinel/
 
 Sentinel also provides a simple dashboard application, on which you can monitor the clients and configure the rules in real time.
 
-![dashboard](https://user-images.githubusercontent.com/9434884/55449295-84866d80-55fd-11e9-94e5-d3441f4a2b63.png)
+![dashboard](../../_assets/01f618bdb52d3ed169ddae70.webp)
 
 For details please refer to [Dashboard](https://github.com/alibaba/Sentinel/wiki/Dashboard).
 
@@ -176,15 +176,15 @@ These are only part of the companies using Sentinel, for reference only.
 If you are using Sentinel, please [add your company here](https://github.com/alibaba/Sentinel/issues/18) to tell us your scenario to make Sentinel better :)
 
 ![Alibaba Group](https://docs.alibabagroup.com/assets2/images/en/global/logo_header.png)
-![AntFin](https://user-images.githubusercontent.com/9434884/90598732-30961c00-e226-11ea-8c86-0b1d7f7875c7.png)
-![Taiping Renshou](http://www.cntaiping.com/tplresource/cms/www/taiping/img/home_new/tp_logo_img.png)
-![拼多多](http://cdn.pinduoduo.com/assets/img/pdd_logo_v3.png)
-![爱奇艺](https://user-images.githubusercontent.com/9434884/90598445-a51c8b00-e225-11ea-9327-3543525f3f2a.png)
-![Shunfeng Technology](https://user-images.githubusercontent.com/9434884/48463502-2f48eb80-e817-11e8-984f-2f9b1b789e2d.png)
-![二维火](https://user-images.githubusercontent.com/9434884/49358468-bc43de00-f70d-11e8-97fe-0bf05865f29f.png)
-![Mandao](https://user-images.githubusercontent.com/9434884/48463559-6cad7900-e817-11e8-87e4-42952b074837.png)
-![文轩在线](http://static.winxuancdn.com/css/v2/images/logo.png)
+![AntFin](../../_assets/9acd0e414ba0c9e127c2e10e.webp)
+![Taiping Renshou](../../_assets/9abf7b075511fb46a02e0f0d.png)
+![拼多多](../../_assets/26c3fecf2aeea7b2c480b4eb.png)
+![爱奇艺](../../_assets/e957fb795a1d8d275f5131a5.webp)
+![Shunfeng Technology](../../_assets/4eb93d5c84153957cd5a91e6.png)
+![二维火](../../_assets/56430838b1c24ced72036d40.png)
+![Mandao](../../_assets/0079ac22e506ff6606d18ba7.png)
+![文轩在线](../../_assets/ceb503a98e64e7917a24a39d.png)
 ![客如云](https://www.keruyun.com/static/krynew/images/logo.png)
-![亲宝宝](https://stlib.qbb6.com/wclt/img/home_hd/version1/title_logo.png)
-![金汇金融](https://res.jinhui365.com/r/images/logo2.png?v=1.527)
-![闪电购](http://cdn.52shangou.com/shandianbang/official-source/3.1.1/build/images/logo.png)
+![亲宝宝](../../_assets/7ad98ff0f729f542b21d53ed.png)
+![金汇金融](../../_assets/d617d349fa8d66aa409f30b1.png)
+![闪电购](../../_assets/2df9c5e98bdb8bfecfe0804b.png)

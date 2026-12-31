@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Template Method Pattern Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/template-method/etc/template-method-sequence-diagram.png)
+![Template Method Pattern Sequence Diagram](../../../_assets/b25fcdc5bf1580f2b9037da8.webp)
 
 ## Programmatic Example of Template Method Pattern in Java
 

@@ -1,6 +1,6 @@
 ## 定义
 
-![ST 表示意图](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/st.svg)
+![ST 表示意图](../../../../_assets/b0a4cfcfb9bfd30785fc04a4.svg)
 
 ST 表（Sparse Table，稀疏表）是用于解决 **可重复贡献问题** 的数据结构．
 
@@ -37,13 +37,13 @@ ST 表基于 [倍增](../basic/binary-lifting.md) 思想，可以做到 $\Theta(
 
 根据定义式，第二维就相当于倍增的时候「跳了 $2^j-1$ 步」，依据倍增的思路，写出状态转移方程：$f(i,j)=\max(f(i,j-1),f(i+2^{j-1},j-1))$．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/st-preprocess-lift.svg)
+![](../../../../_assets/89d2a0cb781d9c06f67a32a9.svg)
 
 以上就是预处理部分．而对于查询，可以简单实现如下：
 
 对于每个询问 $[l,r]$，我们把它分成两部分：$[l,l+2^s-1]$ 与 $[r-2^s+1,r]$，其中 $s=\left\lfloor\log_2(r-l+1)\right\rfloor$．两部分的结果的最大值就是回答．
 
-![ST 表的查询过程](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/st-query.svg)
+![ST 表的查询过程](../../../../_assets/83b74c13bc76d13d6d96fe41.svg)
 
 根据上面对于「可重复贡献问题」的论证，由于最大值是「可重复贡献问题」，重叠并不会对区间最大值产生影响．又因为这两个区间完全覆盖了 $[l,r]$，可以保证答案的正确性．
 

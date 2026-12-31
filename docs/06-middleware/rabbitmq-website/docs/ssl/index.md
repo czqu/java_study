@@ -172,13 +172,13 @@ Chains of CA certificates are usually distributed together in a single file. Suc
 Here's an example of the most basic chain with one root CA and one leaf (server or client) certificate:
 
 <figure>
-![Root CA and leaf certificates](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/ssl/root_ca_and_leaf.png)
+![Root CA and leaf certificates](../../../../_assets/27742560c7b76794d0ebf9c3.png)
 </figure>
 
 A chain with intermediate certificates might look like this:
 
 <figure>
-![Root CA, intermediate and leaf certificates](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/ssl/root_intermediate_ca_and_leaf.png)
+![Root CA, intermediate and leaf certificates](../../../../_assets/965112e65315272b50c26c2f.webp)
 </figure>
 
 There are organizations that sign and issue certificate/key pairs. Most of them are widely trusted CAs and charge a fee for their services.
@@ -243,7 +243,7 @@ ls -l ./result
 The certificate chain produced by this basic tls-gen profile looks like this:
 
 <figure>
-![Root CA and leaf certificates](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/ssl/root_ca_and_leaf.png)
+![Root CA and leaf certificates](../../../../_assets/27742560c7b76794d0ebf9c3.png)
 </figure>
 
 
@@ -450,13 +450,13 @@ to as the <em>root CA</em> for the chain. Root CAs can be issued by well-known C
 Here's an example of the most basic chain with one root CA and one leaf (server or client) certificate:
 
 <figure>
-![Root CA and leaf certificates](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/ssl/root_ca_and_leaf.png)
+![Root CA and leaf certificates](../../../../_assets/27742560c7b76794d0ebf9c3.png)
 </figure>
 
 A chain with intermediate certificates might look like this:
 
 <figure>
-![Root CA, intermediate and leaf certificates](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/ssl/root_intermediate_ca_and_leaf.png)
+![Root CA, intermediate and leaf certificates](../../../../_assets/965112e65315272b50c26c2f.webp)
 </figure>
 
 During peer verification TLS connection client (or server) traverses

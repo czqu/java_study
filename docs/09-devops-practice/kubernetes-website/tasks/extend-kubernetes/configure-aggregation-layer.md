@@ -96,7 +96,7 @@ The rest of this section describes these steps in detail.
 
 The flow can be seen in the following diagram.
 
-![aggregation auth flows](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/aggregation-api-auth-flow.png)
+![aggregation auth flows](../../../../_assets/c5df8a11a77fc0596d5761da.webp)
 
 The source for the above swimlanes can be found in the source of this document.
 -->
@@ -104,7 +104,7 @@ The source for the above swimlanes can be found in the source of this document.
 
 该流程可以在下图中看到。
 
-![聚合层认证流程](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/aggregation-api-auth-flow.png)
+![聚合层认证流程](../../../../_assets/c5df8a11a77fc0596d5761da.webp)
 
 以上泳道的来源可以在本文档的源码中找到。
 

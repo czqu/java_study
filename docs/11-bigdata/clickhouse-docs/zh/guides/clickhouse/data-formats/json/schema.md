@@ -987,7 +987,7 @@ ClickHouse 会在真正的列式布局中将每个 JSON 路径存储为子列，
 
 <div className="ch-image-md">
   <Frame>
-    ![每个 JSON 路径一个列](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/data-ingestion/data-formats/json_column_per_type.webp)
+    ![每个 JSON 路径一个列](../../../../../../../_assets/09abe92f16395024ee981db0.webp)
   </Frame>
 </div>
 
@@ -997,7 +997,7 @@ ClickHouse 会在真正的列式布局中将每个 JSON 路径存储为子列，
 
 <div className="ch-image-md">
   <Frame>
-    ![JSON 偏移量](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/data-ingestion/data-formats/json_offsets.webp)
+    ![JSON 偏移量](../../../../../../../_assets/926c20bc05a548f2b9d272e3.webp)
   </Frame>
 </div>
 
@@ -1007,7 +1007,7 @@ ClickHouse 会在真正的列式布局中将每个 JSON 路径存储为子列，
 
 <div className="ch-image-md">
   <Frame>
-    ![共享 JSON 列](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/integrations/data-ingestion/data-formats/json_shared_column.webp)
+    ![共享 JSON 列](../../../../../../../_assets/466a39e9122b1ad2f510ac88.webp)
   </Frame>
 </div>
 

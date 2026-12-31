@@ -21,7 +21,7 @@ Collector 数据流仪表盘还提供了有关应监控哪些指标的有价值�
 该文件由 OpenTelemetry 演示应用使用。
 此外，它还展示了系统中的可观测性数据（链路与指标）的流动情况。
 
-![OpenTelemetry Collector 数据流概览](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/demo/collector-data-flow-dashboard/otelcol-data-flow-overview.png)
+![OpenTelemetry Collector 数据流概览](../../../../../../../_assets/d974a8752c5fa28f2814fee6.webp)
 
 ## 数据流入/流出指标 {ingress-egress-metrics}
 
@@ -29,7 +29,7 @@ Collector 数据流仪表盘还提供了有关应监控哪些指标的有价值�
 这些指标由 otelcol 进程生成，通过 8888 端口导出，随后被 Prometheus 抓取。
 相关指标的命名空间为 "otelcol"，作业名（job name）为 `otel`。
 
-![OpenTelemetry Collector 流入与流出指标](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/demo/collector-data-flow-dashboard/otelcol-data-flow-metrics.png)
+![OpenTelemetry Collector 流入与流出指标](../../../../../../../_assets/627e23283e832b73ac15ff9a.webp)
 
 标签是识别特定指标集（如 exporter、receiver 或 job）的有用工具，
 有助于在整个命名空间中区分不同的指标集。需要注意的是，只有在 memory_delimiter
@@ -75,7 +75,7 @@ Collector 数据流仪表盘还提供了有关应监控哪些指标的有价值�
 您可以通过进入 Grafana 用户界面（UI），点击左侧的浏览图标，选择
 **OpenTelemetry Collector Data Flow** 仪表盘来查看数据流仪表盘。
 
-![OpenTelemetry Collector 数据流仪表盘](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/demo/collector-data-flow-dashboard/otelcol-data-flow-dashboard.png)
+![OpenTelemetry Collector 数据流仪表盘](../../../../../../../_assets/2d3989a3565721091753de7e.webp)
 
 该仪表盘包含四个主要部分：
 
@@ -98,4 +98,4 @@ Collector 数据流仪表盘还提供了有关应监控哪些指标的有价值�
 仪表盘中包含了一些有限但有参考价值的进程指标。例如，在系统重启或类似情况下，
 您可能会看到多个 otelcol 实例在运行。这有助于分析数据流中的峰值变化。
 
-![OpenTelemetry Collector 进程指标](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/demo/collector-data-flow-dashboard/otelcol-dashboard-process-metrics.png)
+![OpenTelemetry Collector 进程指标](../../../../../../../_assets/1d3828f52511c0a8e98e00c3.webp)

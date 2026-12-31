@@ -1110,7 +1110,7 @@ An association between entity classes may be either:
 
 In this example data model, we can see the sorts of associations which are possible:
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/introduction/images/associations.png[Example data model,align="center",pdfwidth=90%]
+image::../../../../../../../_assets/084d3cde857adf4fdc379088.webp[Example data model,align="center",pdfwidth=90%]
 
 [%unbreakable]
 [TIP]

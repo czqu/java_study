@@ -4,11 +4,11 @@
 
 文件代码模板可以简单理解为：我们在项目中创建某些类型文件时，就已经在对应这些新文件中预设了代码内容。因为文字表达都带有点无力，所以下面用 Gif 动态图来演示。
 
-![文件代码模板的介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-a-file-and-code-templates-introduce-1.gif)
+![文件代码模板的介绍](../../_assets/3af7333319df3340bd588091.webp)
 
 > * 如上图 Gif 所示，IntelliJ IDEA 默认新建类自带的类注释格式一般不够友好或是规范，所以我们一般需要自己根据公司编码规范进行设置。
 
-![文件代码模板的介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-a-file-and-code-templates-introduce-2.gif)
+![文件代码模板的介绍](../../_assets/55fa31f235d64db25b8b28fe.webp)
 
 > * 如上图 Gif 所示，这是根据我自己的需求进行设置的类注释，这种注释方式会更友好。
 
@@ -18,7 +18,7 @@
 
 ## 文件代码模板的设置
 
-![文件代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-b-file-and-code-templates-settings-1.jpg)
+![文件代码模板的设置](../../_assets/b5f13c9566501b522a1488d0.webp)
 
 > * 如上图标注 1 所示，文件代码模板支持的类型基本常见的文件类型都涵盖了。
 > * 如上图标注 2 所示，这是 Java 文件模板新建的代码模板，其中 `${PACKAGE_NAME}、${NAME}` 是 IntelliJ IDEA 预设的变量。
@@ -31,28 +31,28 @@
 >> * `Copy Template` 复制一个文件代码模板。 
 >> * `Reset To Default` 对被修改的预设文件代码模板，还原到默认状态。
 
-![文件代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-b-file-and-code-templates-settings-7.gif)
+![文件代码模板的设置](../../_assets/52322f7aa54e1a68097d1802.webp)
 
 > * 如上图 Gif 演示，IntelliJ IDEA 默认是没有提供 XML 文件的创建的，所以我自己创建了一个名为：`YouMeek XML` 的文件模板，该模板后缀为：`xml`，里面的初始化内容为：`<?xml version="1.0" encoding="UTF-8"?>`。初始化的内容你可以根据自己的需求进行补充。
 
-![文件代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-b-file-and-code-templates-settings-2.jpg)
+![文件代码模板的设置](../../_assets/df42cdd02ad15c619a232e4a.webp)
 
 > * 如上图标注 1 所示，IntelliJ IDEA 还支持其他常见会新建的文件类型，基本上我们根本不用担心有不支持的文件类型，常用的基本都被涵盖了。
 
-![文件代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-b-file-and-code-templates-settings-3.jpg)
+![文件代码模板的设置](../../_assets/8ede1c8833ab5c4155e4487a.webp)
 
 > * 如上图标注 1 所示，该 `File Header` 文件就是前面 Java 文件代码模板中引入语句中 `#parse("File Header.java")` 文件。
 
-![文件代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-b-file-and-code-templates-settings-4.jpg)
+![文件代码模板的设置](../../_assets/e1ef9330c99e033b796042bd.webp)
 
 > * 如上图标注箭头所示，`${DESCRIPTION}` 是我们自己定义的变量，自定义变量格式有两种方式：`$变量名 或 ${变量名}`。
 > * 自定义的变量在创建对应的文件时候就必须输入内容，这个在本文最上面的 Gif 演示中已经有体现了。
 
-![文件代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-b-file-and-code-templates-settings-5.gif)
+![文件代码模板的设置](../../_assets/b670c2729382cf90d2addb2c.webp)
 
 > * 如上图 Gif 所示，当我们需要用到一个固定值的自定义变量的时候并且该变量多个地方被引用，我们可以通过 VTL 语法的 `#set( $变量名 = "变量值内容" );` 来设置。
 
-![文件代码模板的设置](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xviii-b-file-and-code-templates-settings-6.jpg)
+![文件代码模板的设置](../../_assets/fc7960afdf83fcc013151418.webp)
 
 > * 因为 `Code` 模块改动的人不多，所以放在最后。我们是无法新建、删除 `Code` 里面的代码模板。
 > * 如上图标注 1 所示，在我们通过快捷方式生成某个类的测试方法时候会自动调用此 `Code` 模板，所以我们可以解释该 `Code` 功能主要用在 IntelliJ IDEA 自动帮我们生成某些代码的时候引用的模板。

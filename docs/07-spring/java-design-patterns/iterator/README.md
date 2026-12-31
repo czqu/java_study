@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Iterator sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/iterator/etc/iterator-sequence-diagram.png)
+![Iterator sequence diagram](../../../_assets/87f1af04e9d4cec29ffca7de.webp)
 
 ## Programmatic Example of Iterator Pattern in Java
 

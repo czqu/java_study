@@ -17,7 +17,7 @@ The **grid happiness** is the **sum** of each person's happiness. Return *t
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/11/05/grid_happiness.png](https://assets.leetcode.com/uploads/2020/11/05/grid_happiness.png)
+![https://assets.leetcode.com/uploads/2020/11/05/grid_happiness.png](../../../../_assets/320d5580a912d19e23905030.png)
 
 ```
 Input: m = 2, n = 3, introvertsCount = 1, extrovertsCount = 2

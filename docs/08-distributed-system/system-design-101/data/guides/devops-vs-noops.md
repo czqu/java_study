@@ -13,7 +13,7 @@ tags:
 
 The diagram below compares traditional SDLC, DevOps and NoOps.
 
-![](https://assets.bytebytego.com/diagrams/0099-devops-vs-noops.png)
+![](../../../../_assets/79d709b600e0f677a90aaca8.webp)
 
 In a traditional software development, code, build, test, release and monitoring are siloed functions. Each stage works independently and hands over to the next stage.
 

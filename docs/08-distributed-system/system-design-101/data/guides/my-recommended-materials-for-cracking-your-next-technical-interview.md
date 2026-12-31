@@ -11,7 +11,7 @@ tags:
   - "system design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0353-my-recommended-materials-for-cracking-your-next-technical-interview.png)
+![](../../../../_assets/412ffe0684c576257d3f174d.webp)
 
 ## Coding
 

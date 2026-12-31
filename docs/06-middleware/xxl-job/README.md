@@ -1,5 +1,5 @@
 <p align="center" >
-    <img src="https://www.xuxueli.com/project/static/xxl-job/images/xxl-logo.jpg" width="150">
+    <img src="../../_assets/cfa668e8d967e78353d2fe39.webp" width="150">
     <h3 align="center">XXL-JOB</h3>
     <p align="center">
         XXL-JOB, a distributed task scheduling framework.
@@ -8,7 +8,7 @@
         <br>
         <br>
         <a href="https://github.com/xuxueli/xxl-job/actions">
-            <img src="https://github.com/xuxueli/xxl-job/workflows/Java%20CI/badge.svg" >
+            <img src="../../_assets/f938c5cffc2b94aa1d41877b.svg" >
         </a>
         <a href="https://central.sonatype.com/artifact/com.xuxueli/xxl-job-core">
             <img src="https://img.shields.io/maven-central/v/com.xuxueli/xxl-job-core" >
@@ -51,19 +51,19 @@ XXL-JOB 是一个开源且免费项目，其正在进行的开发完全得益于
 <tr>
     <td>
         <a href="https://www.aliyun.com/product/aliware/mse?utm_content=g_1000401794" title="" target="_blank" >
-            <img width="150px" src="http://www.xuxueli.com/page/static/images/logo_aliyun2.png" >
+            <img width="150px" src="../../_assets/b0ced3f599474494cc34c625.webp" >
             <br>
             <span style="text-decoration:underline;color: #E6BE8A;" >阿里云 提供云上托管 XXL-JOB</span>
         </a>
     </td>
     <td>
         <a href="https://www.mall4j.com/cn/?statId=10" title="" target="_blank" >
-            <img width="150px" src="http://www.xuxueli.com/page/static/images/logo_mail4j.png" >
+            <img width="150px" src="../../_assets/22356bea8241597f87814601.png" >
         </a>
     </td>
     <td>
         <a href="https://www.oudianyun.com/?source=x" title="" target="_blank" >
-            <img width="150px" src="http://www.xuxueli.com/page/static/images/logo_ody.png" >
+            <img width="150px" src="../../_assets/b25168c0f0d8795c6a6b595f.webp" >
         </a>
     </td>
 </tr>

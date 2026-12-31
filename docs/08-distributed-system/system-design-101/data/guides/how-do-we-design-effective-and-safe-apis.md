@@ -11,7 +11,7 @@ tags:
   - Software Engineering
 ---
 
-![](https://assets.bytebytego.com/diagrams/0180-effective-apis.jpeg)
+![](../../../../_assets/5032baef84adef8c53504b67.webp)
 
 The diagram above shows typical API designs with a shopping cart example.
 

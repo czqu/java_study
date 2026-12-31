@@ -4,15 +4,15 @@
 
 那么这个 server 如何部署呢？最直观的方式就是作为独立的 token server 进程启动，独立部署：
 
-![image](https://user-images.githubusercontent.com/9434884/50463606-c3d26c00-09c7-11e9-8373-1c27e2408f8b.png)
+![image](../../../_assets/ea91af704f737ca563c54632.webp)
 
 另一种就是嵌入模式（Embedded），即作为内置的 token server 与服务在同一进程中启动，无需单独部署：
 
-![image](https://user-images.githubusercontent.com/9434884/50463600-b7e6aa00-09c7-11e9-9580-6919f0d0a8a4.png)
+![image](../../../_assets/a17891fc934b765e2f562d93.webp)
 
 另外集群流控还可以解决流量不均匀导致总体限流效果不佳的问题。假设集群中有 10 台机器，我们给每台机器设置单机限流阈值为 10 QPS，理想情况下整个集群的限流阈值就为 100 QPS。不过实际情况下流量到每台机器可能会**不均匀**，会导致总量没有到的情况下某些机器就开始限流：
 
-![cluster-flow-control-lb-not-avg](https://user-images.githubusercontent.com/9434884/53381767-c859d780-39ac-11e9-9275-e52f9db42a1e.png)
+![cluster-flow-control-lb-not-avg](../../../_assets/721ec662977e17d2168b1c48.webp)
 
 因此仅靠单机维度去限制的话会无法精确地限制总体流量。而集群流控可以精确地控制整个集群的调用总量，结合单机限流兜底，可以更好地发挥流量控制的效果。
 
@@ -44,7 +44,7 @@ Sentinel 提供 API 来对 client / server 进行配置以及指定模式，但�
 
 集群规则配置需要借助动态规则源。以集群流控规则为例，对于客户端，我们可以用之前的方式向 `FlowRuleManager` 注册动态规则源。而对于 Token Server，我们需要向集群规则管理器 `ClusterFlowRuleManager` 注册规则源。我们推荐的方式是在应用端注册动态规则源，然后在 Sentinel 控制台直接推送规则到配置中心，即 push 模式：
 
-![Remote push rules to config center](https://user-images.githubusercontent.com/9434884/53381986-a0b73f00-39ad-11e9-90cf-b49158ae4b6f.png)
+![Remote push rules to config center](../../../_assets/db2e95577ee798f67f7a23d2.webp)
 
 ### Token Server / Client 的分配
 
@@ -55,7 +55,7 @@ Sentinel 提供 API 来对 client / server 进行配置以及指定模式，但�
 [{"clientSet":["112.12.88.66@8729","112.12.88.67@8727"],"ip":"112.12.88.68","machineId":"112.12.88.68@8728","port":11111}]
 ```
 
-![image](https://user-images.githubusercontent.com/9434884/53382092-fdb2f500-39ad-11e9-89ed-f9c2c21e8086.png)
+![image](../../../_assets/42d7cfd4248b49b6a4e44972.webp)
 
 然后像 Token Client / Token Server 通信配置、集群流控模式等配置源都可以监听这个分配映射表对应的数据源，来解析自己的身份和相关通信配置。当分配映射表变更时每台机器对应的身份和配置也会实时变更，实时生效。Sentinel 1.4.1 改进了 Sentinel 控制台集群流控的管理页面，可以直接以应用维度来分配 Token Server。可以参考本文后面的指引来使用。
 
@@ -90,7 +90,7 @@ Sentinel 提供 API 来对 client / server 进行配置以及指定模式，但�
 
 要想使用集群流控功能，我们需要在应用端配置动态规则源，并通过 Sentinel 控制台实时进行推送。流程如下所示：
 
-![Remote push rules to config center](https://user-images.githubusercontent.com/9434884/53381986-a0b73f00-39ad-11e9-90cf-b49158ae4b6f.png)
+![Remote push rules to config center](../../../_assets/db2e95577ee798f67f7a23d2.webp)
 
 以流控规则为例，假设我们使用 ZooKeeper 作为配置中心，则可以向客户端 `FlowRuleManager` 注册 ZooKeeper 动态规则源：
 
@@ -125,31 +125,31 @@ private DynamicRulePublisher<List<FlowRuleEntity>> rulePublisher;
 
 Sentinel 控制台提供应用维度推送的页面（`/v2/flow`）。在上述配置完成后，我们可以在此页面向配置中心推送规则：
 
-![flow-rule-v2](https://user-images.githubusercontent.com/9434884/49981148-77336d80-ff91-11e8-88af-343cd2fe3f8a.png)
+![flow-rule-v2](../../../_assets/c1c9f19934f76ff9beef7481.webp)
 
 （4）控制台分配 Token Server
 
 当上面的步骤都完成后，我们就可以在 Sentinel 控制台的“集群流控” Token Server 列表页面管理分配 token server 了。假设我们启动了三个应用实例，我们选择一个实例为 token server，其它两个为 token client：
 
-![image](https://user-images.githubusercontent.com/9434884/53382122-1d4a1d80-39ae-11e9-8637-1a90f200f1b0.png)
+![image](../../../_assets/7371e822e19686bda093b82a.webp)
 
 页面上机器的显示方式为 `ip@commandPort`，其中 `commandPort` 为应用端暴露给 Sentinel 控制台的端口。选择好以后，点击 保存 按钮，刷新页面即可以看到 token server 分配成功：
 
-![image](https://user-images.githubusercontent.com/9434884/53382130-2a670c80-39ae-11e9-9f28-f2cfd308c65b.png)
+![image](../../../_assets/c061a97f4173d9b3479616a3.webp)
 
 并且我们可以在页面查看 token server 的连接情况：
 
-![image](https://user-images.githubusercontent.com/9434884/53382150-39e65580-39ae-11e9-9bf3-46360794ef5e.png)
+![image](../../../_assets/1202927a591bf3db7fda350c.webp)
 
 （5）配置规则，观察效果
 
 接下来我们配置一条集群限流规则，限制 `com.alibaba.csp.sentinel.demo.cluster.app.service.DemoService:sayHello(java.lang.String)` 资源的集群总 QPS 为 10，选中“是否集群”选项，阈值模式选择**总体阈值**：
 
-![image](https://user-images.githubusercontent.com/9434884/53382174-4ff41600-39ae-11e9-840d-4898a0b10c59.png)
+![image](../../../_assets/58c014c7b957fc3f36bd3ff7.webp)
 
 模拟流量同时请求这三台机器，过一段时间后观察效果。可以在监控页面看到对应资源的集群维度的总 QPS 稳定在 10：
 
-![monitoring-10qps](https://user-images.githubusercontent.com/9434884/53382178-52ef0680-39ae-11e9-8de3-b7254e55cb03.png)
+![monitoring-10qps](../../../_assets/c1cd733783c91f711521c9ef.webp)
 ## 总结
 
 集群流控能够精确地控制整个集群的 QPS，结合单机限流兜底，可以更好地发挥流量控制的效果。还有更多的场景等待大家发掘，比如：

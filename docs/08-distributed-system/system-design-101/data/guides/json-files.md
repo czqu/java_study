@@ -11,7 +11,7 @@ tags:
   - "Visualization"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0242-json-crack.png)
+![](../../../../_assets/2b1394563832d8101c70b761.webp)
 
 If you use JSON files, you'll probably like this tool 👇
 

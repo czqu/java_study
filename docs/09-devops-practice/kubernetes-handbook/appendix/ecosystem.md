@@ -2,18 +2,18 @@
 
 ## 云原生全景
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/CloudNativeLandscape.png)
+![](../../../_assets/e270f018788adc3b332dc40e.webp)
 
 图片来源：[https://landscape.cncf.io/](https://landscape.cncf.io/)。
 
 ## 云原生地图
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/CNCF_TrailMap_latest.png)
+![](../../../_assets/32b6730acd24e70083537b2d.webp)
 
 图片来源：[https://github.com/cncf/landscape](https://github.com/cncf/landscape)。
 
 ## Serverless
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/CloudNativeLandscape_Serverless_latest.png)
+![](../../../_assets/4116172200e8fe33b87b7330.webp)
 
 图片来源：[https://s.cncf.io](https://landscape.cncf.io/serverless)。

@@ -11,7 +11,7 @@ tags:
   - "Apache Avro"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0080-avro.png)
+![](../../../../_assets/d5bf9b9c1d4a6ca3ec04fe50.webp)
 
 How do we ensure when performing data migration? The diagram above shows how Apache Avro manages the schema evolution during data migration.
 

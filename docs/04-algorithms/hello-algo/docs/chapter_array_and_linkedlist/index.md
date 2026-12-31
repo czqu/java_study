@@ -1,6 +1,6 @@
 # 数组与链表
 
-![数组与链表](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_array_and_linkedlist.jpg)
+![数组与链表](../../../../_assets/b3e92d89c12619b9447475c9.webp)
 
 !!! abstract
 

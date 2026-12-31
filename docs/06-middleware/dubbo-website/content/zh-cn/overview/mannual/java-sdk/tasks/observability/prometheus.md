@@ -49,4 +49,4 @@ kubectl -n dubbo-demo get deployments
 
 **1. 在 “Expression” 一览，输入 `dubbo_consumer_qps_total`，返回以下结果**
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/observability/prometheus.png)
+![img](../../../../../../../../../_assets/2299b8bd5f51dc892d779c36.webp)

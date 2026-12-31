@@ -36,7 +36,7 @@ Wikipedia says
 
 Flowchart
 
-![Composite flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/composite/etc/composite-flowchart.png)
+![Composite flowchart](../../../_assets/9566ab0b1ccf5409ffe9a3ab.webp)
 
 ## Programmatic Example of Composite Pattern in Java
 

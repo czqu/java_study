@@ -29,7 +29,7 @@ In a Pulsar cluster, [brokers](./reference-terminology.md#broker) are responsibl
 
 [Topics](./reference-terminology.md#topic) are the basic units for clients to publish and consume messages. Related topics are logically grouped into a namespace. To efficiently manage metadata and keep track of all of them moving through the system, Pulsar uses a strategy of grouping topics by partitioning on a namespace to create topic bundles.
 
-![Relationships of topics and namespaces](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-load-balancing-1.png)
+![Relationships of topics and namespaces](../../../_assets/cc265ca71176fb2f1261d48a.webp)
 
 ## Bundles
 
@@ -43,7 +43,7 @@ The broker load balancer component is like a "traffic cop" sitting between clien
 
 When properly balanced, the brokers can handle increased traffic and ensure that the system can scale seamlessly to accommodate growing workloads. Load balancing helps prevent bottlenecks and ensures that the resources of the cluster are utilized optimally, leading to better throughput and reduced message processing latency.
 
-![Concept of broker load balancer](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-load-balancing-2.png)
+![Concept of broker load balancer](../../../_assets/c7afe3dd9d6a87dd7f48499d.webp)
 
 ## Topic bundling
 
@@ -71,7 +71,7 @@ When a topic is created or looked up for pub/sub sessions, brokers map the topic
 
 Here "topic" means either a **non-partitioned topic** or **one partition of a partitioned topic**. For partitioned topics, Pulsar internally considers partitions as separate topics, hence different partitions can be assigned to different bundles and brokers.
 
-![Workflow of topic bundling](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-load-balancing-3.png)
+![Workflow of topic bundling](../../../_assets/5f377db79d63de34e8e4540f.webp)
 
 ## Bundle assignment
 
@@ -93,7 +93,7 @@ When a client starts using new topics (bundles) that are not assigned to any bro
 
 If a broker owning a bundle crashes, the bundle (topic) is reassigned to another available broker.
 
-![Workflow of dynamic bundle assignment](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-load-balancing-4.png)
+![Workflow of dynamic bundle assignment](../../../_assets/5345b2a45f97f5404b2308f6.webp)
 
 To discover the current bundle-broker ownership for a given topic, Pulsar uses a server-side discovery mechanism that redirects clients to the owner brokers' URLs. This discovery logic requires:
 
@@ -209,7 +209,7 @@ range_equally_divide splits a bundle into two parts with the same hash range siz
 
 For example, if the target bundle to split is (0x00000000, 0x80000000), then the bundle split boundary is [0x40000000].
 
-![concept of range_equally_divide](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-load-balancing-5.png)
+![concept of range_equally_divide](../../../_assets/45492a7134d8c83b166d2bca.webp)
 
 #### topic_count_equally_divide
 
@@ -228,7 +228,7 @@ hash(topic6) = 0x75000000
 
 That is, the target bundle to split is [0x00000000, 0x80000000), and the bundle split boundary is [0x50000000].
 
-![concept of topic_count_equally_divide](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/broker-load-balancing-6.png)
+![concept of topic_count_equally_divide](../../../_assets/764daa7c31bc8a6bad751075.webp)
 
 For implementation details, see [PR-6241: support evenly distribute topics count when splitting bundles](https://github.com/apache/pulsar/pull/6241).
 
@@ -508,7 +508,7 @@ AvgShedder|Unload bundles to keep the range of broker resource usage within the 
 
 OverloadShedder strategy sheds bundles on brokers if a broker's maximum resource usage exceeds the configured threshold (`loadBalancerBrokerOverloadedThresholdPercentage`).
 
-![Concept of OverloadShedder](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/shedding-strategy-overloadshedder.svg)
+![Concept of OverloadShedder](../../../_assets/072344dca6e230d8750c71cd.svg)
 
 If a broker is overloaded and has at least two bundles assigned. At the same time, if that broker has at least one bundle that has not been unloaded, then this (these) bundle(s) will be unloaded. Bundles with higher message throughput will be unloaded before those with lower message throughput.
 
@@ -518,7 +518,7 @@ The determination of when a broker is overloaded is based on the threshold of CP
 
 ThresholdShedder strategy sheds the bundles if a **broker's average usage** is greater than the **cluster average usage** plus **configured threshold**.
 
-![Concept of ThresholdShedder](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/shedding-strategy-thresholdshedder.svg)
+![Concept of ThresholdShedder](../../../_assets/4e8add83b9543651377b85f9.svg)
 
 ##### Workflow
 
@@ -551,7 +551,7 @@ then only broker1's certain bundles get unloaded, because the broker1's resource
 
 UniformLoadShedder strategy distributes load uniformly across all brokers. It checks the load difference between the broker with the **highest** load and the broker with the **lowest** load. If the difference is higher than configured thresholds, either **message rate** (controlled by)`loadBalancerMsgRateDifferenceShedderThreshold` or **throughput** (controlled by `loadBalancerMsgThroughputMultiplierDifferenceShedderThreshold`), then it finds out bundles that can be unloaded to distribute traffic evenly across all brokers.
 
-![Concept of UniformLoadShedder](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/shedding-strategy-uniformLoadshedder.svg)
+![Concept of UniformLoadShedder](../../../_assets/11ac6f26e00277a295d5438f.svg)
 
 For implementation details, see [PR-12902: add uniform load shedder strategy to distribute traffic uniformly across brokers](https://github.com/apache/pulsar/pull/12902).
 

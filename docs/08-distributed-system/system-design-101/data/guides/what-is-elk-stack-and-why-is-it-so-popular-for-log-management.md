@@ -11,7 +11,7 @@ tags:
   - "Log Management"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0183-elk.jpg)
+![](../../../../_assets/e02dde606c2771cde74766a7.webp)
 
 The ELK Stack is composed of three open-source products. ELK stands for Elasticsearch, Logstash, and Kibana.
 

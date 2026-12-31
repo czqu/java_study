@@ -17,11 +17,11 @@
 
      两段式事务
      
-     ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/liangduanshi.JPG)
+     ![整体流程](../../../_assets/f6dda9e952daee9068d02a69.webp)
 
      三段式事务
      
-     ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/tcc.JPG)
+     ![整体流程](../../../_assets/7fb5d94a474ba4a3e355591e.webp)
 
 
      TCC的优点：
@@ -41,7 +41,7 @@
    
    效果图：
    
-   ![效果图](https://raw.githubusercontent.com/qiurunze123/imageall/master/tcc.gif)
+   ![效果图](../../../_assets/249396f8f6e745fb3ff1fa22.webp)
 
 
 

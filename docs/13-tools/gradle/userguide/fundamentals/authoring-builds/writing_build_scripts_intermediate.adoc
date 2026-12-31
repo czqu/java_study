@@ -17,7 +17,7 @@
 
 The initialization phase in the Gradle Build lifecycle finds the settings file.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-11.png[]
+image::../../../../../_assets/1eb0487320abc1b085bda011.webp[]
 
 When Gradle evaluates the settings file, it creates a single link:{javadocPath}/org/gradle/api/initialization/Settings.html[`Settings`] instance.
 
@@ -33,8 +33,8 @@ The build script is either a `\*.gradle` file in Groovy or a `*.gradle.kts` file
 
 As a build script executes, it configures either a link:{javadocPath}/org/gradle/api/initialization/Settings.html[`Settings`] object or link:{javadocPath}/org/gradle/api/Project.html[`Project`] object and its children.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/author-gradle-3.png[Build,500,63,align="left"]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/author-gradle-4.png[Build,500,63,align="left"]
+image::../../../../../_assets/fa3d99b9f993af4b12c12d2b.webp[Build,500,63,align="left"]
+image::../../../../../_assets/a169788b3c1617f97f5d5e19.webp[Build,500,63,align="left"]
 
 TIP: There is a third type of build script that also configures a link:{javadocPath}/org/gradle/api/invocation/Gradle.html[`Gradle`] object, but it is not covered in the intermediate concepts.
 

@@ -137,11 +137,11 @@
 
 ## 我的公众号
 
-<img src="https://blog.didispace.com/css/images/weixin.jpg" style="width:150px;height:150px;" />
+<img src="../../../_assets/a9a5686ac79ea54bf0598488.webp" style="width:150px;height:150px;" />
 
 ## 推荐我的书
 
-![Spring Boot微服务实战](https://git.oschina.net/uploads/images/2017/0416/233656_dd3bce94_437188.png)
+![Spring Boot微服务实战](../../../_assets/c7727ed2da718f8d567a019b.webp)
 
 ## 特别赞助商
 
@@ -150,29 +150,29 @@
         <tr>
           <td align="center" valign="middle">
              <a href="https://start.aliyun.com/" target="_blank">
-               <img width="300" src="https://github.com/dyc87112/SpringBoot-Learning/blob/master/images/github/001.jpg?raw=true">
+               <img width="300" src="../../../_assets/5d3d00196fa105d2308f901e.webp">
              </a>
           </td>
           <td align="center" valign="middle">
             <a href="http://gk.link/a/103EK" target="_blank">
-              <img width="300" src="https://github.com/dyc87112/SpringBoot-Learning/blob/master/images/github/002.jpg?raw=true">
+              <img width="300" src="../../../_assets/20204a15b66f020377939eff.webp">
             </a>
           </td>  
           <td align="center" valign="middle">
              <a href="https://openwrite.cn/?from=didi-springcloud" target="_blank">
-               <img width="300" src="https://github.com/dyc87112/SpringBoot-Learning/blob/master/images/github/003.jpg?raw=true">
+               <img width="300" src="../../../_assets/25c08af6ca6ccf4859fbaea3.webp">
              </a>
           </td>          
         </tr>
         <tr>
           <td align="center" valign="middle">
             <a href="https://www.aliyun.com/minisite/goods?userCode=wxfqkr0o&share_source=copy_link" target="_blank">
-              <img width="300" src="https://github.com/dyc87112/SpringBoot-Learning/blob/master/images/github/004.jpg?raw=true">
+              <img width="300" src="../../../_assets/3ee485c87be98111165394c9.webp">
             </a>
           </td>  
           <td align="center" valign="middle">
             <a href="https://curl.qcloud.com/M5wV9Ylj" target="_blank">
-              <img width="300" src="https://github.com/dyc87112/SpringBoot-Learning/blob/master/images/github/005.jpg?raw=true">
+              <img width="300" src="../../../_assets/6a4c9826491d1122d86478df.webp">
             </a>
           </td> 
           <td align="center" valign="middle">

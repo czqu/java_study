@@ -39,7 +39,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Promise sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/promise/etc/promise-sequence-diagram.png)
+![Promise sequence diagram](../../../_assets/67bedfd687cd6a662d9ac05f.webp)
 
 ## Programmatic Example of Promise Pattern in Java
 

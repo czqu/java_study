@@ -57,7 +57,7 @@ TiDB 是一个兼容 MySQL 的数据库。[MySQL Workbench](https://www.mysql.co
 
 5. 启动 MySQL Workbench，并点击 **MySQL Connections** 标题旁边的 **+**。
 
-    ![MySQL Workbench: add new connection](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-add-new-connection.png)
+    ![MySQL Workbench: add new connection](../../../_assets/da91b76e482c7dd5d795abfe.webp)
 
 6. 在 **Setup New Connection** 对话框中，配置以下连接参数：
 
@@ -67,11 +67,11 @@ TiDB 是一个兼容 MySQL 的数据库。[MySQL Workbench](https://www.mysql.co
     - **Username**：输入从 TiDB Cloud 连接对话框中的得到的 `USERNAME` 参数。
     - **Password**：点击 **Store in Keychain ...**  或 **Store in Vault**，输入第 4 步中生成的密码，然后点击 **OK** 保存密码。
 
-        ![MySQL Workbench: store the password of {{{ .starter }}} in keychain](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-store-password-in-keychain.png)
+        ![MySQL Workbench: store the password of {{{ .starter }}} in keychain](../../../_assets/9afe284676da5b43f9308a3d.webp)
 
     下图显示了连接参数的示例：
 
-    ![MySQL Workbench: configure connection settings for {{{ .starter }}}](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-connection-config-serverless-parameters.png)
+    ![MySQL Workbench: configure connection settings for {{{ .starter }}}](../../../_assets/465fac2d88df86fef4e7815c.webp)
 
 7. 点击 **Test Connection** 以验证与你目标 {{{ .starter }}} 或 Essential 实例的连接。
 
@@ -128,7 +128,7 @@ TiDB 是一个兼容 MySQL 的数据库。[MySQL Workbench](https://www.mysql.co
 
 4. 启动 MySQL Workbench，并点击 **MySQL Connections** 标题旁边的 **+**。
 
-    ![MySQL Workbench: add new connection](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-add-new-connection.png)
+    ![MySQL Workbench: add new connection](../../../_assets/da91b76e482c7dd5d795abfe.webp)
 
 5. 在 **Setup New Connection** 对话框中，配置以下连接参数：
 
@@ -138,11 +138,11 @@ TiDB 是一个兼容 MySQL 的数据库。[MySQL Workbench](https://www.mysql.co
     - **Username**：输入从 TiDB Cloud 连接对话框中的得到的 `USERNAME` 参数。
     - **Password**：点击 **Store in Keychain ...**，输入 TiDB Cloud Dedicated 集群的密码，然后点击 **OK** 保存密码。
 
-        ![MySQL Workbench: store the password of TiDB Cloud Dedicated in keychain](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-store-dedicated-password-in-keychain.png)
+        ![MySQL Workbench: store the password of TiDB Cloud Dedicated in keychain](../../../_assets/26a6a4d33e0924c3340c4983.webp)
 
     下图显示了连接参数的示例：
 
-    ![MySQL Workbench: configure connection settings for TiDB Cloud Dedicated](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-connection-config-dedicated-parameters.png)
+    ![MySQL Workbench: configure connection settings for TiDB Cloud Dedicated](../../../_assets/490d86e56c608a02f2ad8af4.webp)
 
 6. 点击 **Test Connection** 以验证与 TiDB Cloud Dedicated 集群的连接。
 
@@ -153,7 +153,7 @@ TiDB 是一个兼容 MySQL 的数据库。[MySQL Workbench](https://www.mysql.co
 
 1. 启动 MySQL Workbench，并点击 **MySQL Connections** 标题旁边的 **+**。
 
-    ![MySQL Workbench: add new connection](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-add-new-connection.png)
+    ![MySQL Workbench: add new connection](../../../_assets/da91b76e482c7dd5d795abfe.webp)
 
 2. 在 **Setup New Connection** 对话框中，配置以下连接参数：
 
@@ -163,11 +163,11 @@ TiDB 是一个兼容 MySQL 的数据库。[MySQL Workbench](https://www.mysql.co
     - **Username**：输入用于连接到 TiDB 的用户名。
     - **Password**：点击 **Store in Keychain ...**，输入用于连接 TiDB Self-Managed 集群的密码，然后点击 **OK** 保存密码。
 
-        ![MySQL Workbench: store the password of TiDB Self-Managed in keychain](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-store-self-hosted-password-in-keychain.png)
+        ![MySQL Workbench: store the password of TiDB Self-Managed in keychain](../../../_assets/0ebd6137cb13131def14c1b8.webp)
 
     下图显示了连接参数的示例：
 
-    ![MySQL Workbench: configure connection settings for TiDB Self-Managed](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-connection-config-self-hosted-parameters.png)
+    ![MySQL Workbench: configure connection settings for TiDB Self-Managed](../../../_assets/87e672295ac0ae835530e78a.webp)
 
 3. 点击 **Test Connection** 以验证与本地部署 TiDB 集群的连接。
 
@@ -185,7 +185,7 @@ TiDB 是一个兼容 MySQL 的数据库。[MySQL Workbench](https://www.mysql.co
 1. 启动 MySQL Workbench 并打开 **Workbench Preferences** 页面。
 2. 在 **SQL Editor** > **MySQL Session** 部分，调整 **DBMS connection read timeout interval (in seconds)** 的设置。该字段控制了 MySQL Workbench 在断开与服务器的连接之前查询可以执行的最长时间（以秒为单位）。
 
-    ![MySQL Workbench: adjust timeout option in SQL Editor settings](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/mysql-workbench-adjust-sqleditor-read-timeout.jpg)
+    ![MySQL Workbench: adjust timeout option in SQL Editor settings](../../../_assets/3628e3c02b5f77f49ce0f872.webp)
 
 更多信息，可以参考 [MySQL Workbench 常见问题](https://dev.mysql.com/doc/workbench/en/workbench-faq.html)。
 

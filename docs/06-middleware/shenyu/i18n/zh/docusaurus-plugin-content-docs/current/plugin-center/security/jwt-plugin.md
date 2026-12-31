@@ -32,7 +32,7 @@ description: JWT插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -55,7 +55,7 @@ description: JWT插件
 * 在ShenYu-Admin配置jwt插件的私钥，该私钥必须大于256位 。
 * `secretKey` : 该私钥为使用jwt时生成token，并且他是必须的。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/jwt/jwt-plugin-config-zh.jpg)
+![](../../../../../../../../_assets/69f4f74b1bdc0ec36d28fca1.webp)
 
 ### 2.4.2 Selector config
 
@@ -63,7 +63,7 @@ description: JWT插件
 
 ### 2.4.3 Rule Config
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/jwt/jwt-plugin-rule-handle-zh.jpg)
+![](../../../../../../../../_assets/0a39e63693d781ea66e347e2.webp)
 
 * convert是jwt的转化
 * jwtVal: jwt 请求体的名称
@@ -77,15 +77,15 @@ description: JWT插件
 
 #### 2.5.1.1 配置jwt插件
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/jwt/jwt-plugin-config-zh.jpg)
+![](../../../../../../../../_assets/69f4f74b1bdc0ec36d28fca1.webp)
 
 #### 2.5.1.2 配置选择器
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/jwt/jwt-plugin-selector-config-zh.jpg)
+![](../../../../../../../../_assets/c749b9e346bbed1fb6a1c614.webp)
 
 #### 2.5.1.3 配置规则
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/jwt/jwt-plugin-rule-handle-zh.jpg)
+![](../../../../../../../../_assets/0a39e63693d781ea66e347e2.webp)
 
 #### 2.5.1.4 在网页中生成jwt token
 
@@ -94,7 +94,7 @@ description: JWT插件
 * 在 `https://jwt.io/` 的页面配置jwt参数体。
 * 在 `https://jwt.io/` 的页面配置jwt签名参数。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/jwt/jwt-web.jpg)
+![](../../../../../../../../_assets/589382a5dda7bbb057937db6.webp)
 
 #### 2.5.1.5 使用Java代码生成jwt token
 
@@ -153,4 +153,4 @@ public final class JwtPluginTest {
 
 * 在 `shenyu-admin` 基础配置 --> 插件管理 --> `jwt` ，设置为关闭。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/jwt/jwt-plugin-close_zh.jpg)
+![](../../../../../../../../_assets/f0cd8801bfd3499dfcda0fb4.webp)

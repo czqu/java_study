@@ -11,7 +11,7 @@ tags:
   - optimization
 ---
 
-![](https://assets.bytebytego.com/diagrams/0001-how-to-improve-api-performance.png)
+![](../../../../_assets/74ee33387257a7a7e92285e6.webp)
 
 ## 1. Result Pagination:
 

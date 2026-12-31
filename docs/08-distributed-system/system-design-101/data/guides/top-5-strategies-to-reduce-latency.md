@@ -11,7 +11,7 @@ tags:
   - "Optimization"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0375-top-5-strategies-to-reduce-latency.png)
+![](../../../../_assets/f1253c5b684fd7b6da96565b.webp)
 
 10 years ago, Amazon found that every 100ms of latency cost them 1% in sales. That’s a staggering $5.7 billion in today’s terms.
 

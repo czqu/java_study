@@ -13,7 +13,7 @@ tags:
 
 Garbage collection is an automatic memory management feature used in programming languages to reclaim memory no longer used by the program.
 
-![No alternative text description for this image](https://assets.bytebytego.com/diagrams/0200-garbage-collection-101.png)
+![No alternative text description for this image](../../../../_assets/38cfee29da7fc726bdc4ab63.webp)
 
 ## Java
 

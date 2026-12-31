@@ -54,7 +54,7 @@ Peer 读是存算分离架构下 File Cache 的未命中处理策略：本 BE �
 <!-- 知识类型: 原理说明 -->
 <!-- 适用场景: 性能分析 / 行为预期 -->
 
-![Peer 读流程：本地 File Cache 未命中后，Peer 读与对象存储读竞速，先返回者胜出并写入本地缓存](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/compute-storage-decoupled/peer-cache-read-flow.jpg)
+![Peer 读流程：本地 File Cache 未命中后，Peer 读与对象存储读竞速，先返回者胜出并写入本地缓存](../../../../../_assets/969443b6ea23f864f2ab343f.webp)
 
 ### 读取流程
 

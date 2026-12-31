@@ -21,7 +21,7 @@ See the replacement UIs below.
 
 Dekaf is a recommended web-based UI for Apache Pulsar. It is licensed under the Apache License 2.0.
 
-![Dekaf UI](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/administration-dekaf-ui.png)
+![Dekaf UI](../../../_assets/7a42174b64ae308d532bfe1c.webp)
 
 - 🏠 [GitHub repo](https://github.com/visortelle/dekaf)
 - 📚 [Quick-start](https://github.com/visortelle/dekaf?tab=readme-ov-file#quick-start)

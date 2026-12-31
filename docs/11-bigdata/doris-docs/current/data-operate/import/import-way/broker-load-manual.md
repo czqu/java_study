@@ -58,7 +58,7 @@ Broker Load 适用于以下典型场景：
 2. 每个 BE 负责导入一部分数据：从 Broker 拉取数据 → 进行数据转换 → 写入 Doris 系统。
 3. 所有 BE 完成导入后，由 FE 最终判定导入是否成功。
 
-![Broker Load 基本原理](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/broker-load.png)
+![Broker Load 基本原理](../../../../../../_assets/274b41bbd58e922d92841268.webp)
 
 BE 通过 Broker 进程读取远程存储系统的数据。引入 Broker 的主要目的是：
 

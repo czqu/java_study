@@ -11,7 +11,7 @@ tags:
   - SRE
 ---
 
-![](https://assets.bytebytego.com/diagrams/0171-dev-ops-books.jpg)
+![](../../../../_assets/e868250c093d902d2048e891.webp)
 
 ## DevOps Books
 

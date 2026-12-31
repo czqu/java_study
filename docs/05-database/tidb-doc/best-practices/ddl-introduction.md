@@ -42,7 +42,7 @@ TiDB 通过 etcd 的选举功能从多个 TiDB 节点中选举出一个节点来
 
 DDL Owner 的简单示意图如下：
 
-![DDL Owner](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ddl-owner.png)
+![DDL Owner](../../../_assets/eb5127d5412c66e9459c0716.webp)
 
 你可以通过 `ADMIN SHOW DDL` 语句查看当前 DDL owner：
 

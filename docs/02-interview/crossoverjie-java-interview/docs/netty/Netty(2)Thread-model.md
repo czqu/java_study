@@ -1,4 +1,4 @@
-![](https://i.loli.net/2019/07/19/5d313935e4ef253589.jpg)
+![](../../../../_assets/168cb06afbcc26a6ccb5f7cd.webp)
 
 ## 前言
 
@@ -49,7 +49,7 @@ while((request = in.readLine()) != null){
 
 ### 单线程
 
-![](https://i.loli.net/2019/07/19/5d3139369e57d74023.jpg)
+![](../../../../_assets/ff81b84c4b955bd74a938dda.webp)
 
 从图中可以看出：
 
@@ -60,7 +60,7 @@ while((request = in.readLine()) != null){
 
 ### 多线程
 
-![](https://i.loli.net/2019/07/19/5d313937667e941981.jpg)
+![](../../../../_assets/fa9bf22597fda6684de42665.webp)
 
 因此产生了多线程模型。
 
@@ -76,7 +76,7 @@ while((request = in.readLine()) != null){
 
 ### 主从多线程
 
-![](https://i.loli.net/2019/07/19/5d313937f2dbd55910.jpg)
+![](../../../../_assets/a6aa196a95952f00b30b6618.webp)
 
 该模型将客户端连接那一块的线程也改为多线程，称为主线程。
 

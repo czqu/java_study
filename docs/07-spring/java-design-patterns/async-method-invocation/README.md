@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Async Method Invocation sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/async-method-invocation/etc/async-method-invocation-sequence-diagram.png "Async Method Invocation sequence diagram")
+![Async Method Invocation sequence diagram](../../../_assets/aa806ab09166476227423c6b.webp "Async Method Invocation sequence diagram")
 
 ## Programmatic Example of Async Method Invocation Pattern in Java
 

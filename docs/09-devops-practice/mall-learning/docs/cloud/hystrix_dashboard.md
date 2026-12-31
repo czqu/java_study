@@ -68,17 +68,17 @@ public class HystrixDashboardApplication {
 
 > 这次我们需要启动如下服务：eureka-server、user-service、hystrix-service、hystrix-dashboard，启动后注册中心显示如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_09.png)
+![](../../../../_assets/68163d4f1d5058bc8d321d70.webp)
 
 ### Hystrix实例监控演示
 
 - 访问Hystrix Dashboard：[http://localhost:8501/hystrix](http://localhost:8501/hystrix)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_10.png)
+![](../../../../_assets/984bd90f5c0b9388dcc1dbf5.png)
 
 - 填写好信息后点击监控按钮，这里我们需要注意的是，由于我们本地不支持https，所以我们的地址需要填入的是http，否则会无法获取监控信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_11.png)
+![](../../../../_assets/9fd641316951facc0268e70c.png)
 
 - 还有一点值得注意的是，被监控的hystrix-service服务需要开启Actuator的hystrix.stream端点，配置信息如下：
 
@@ -92,7 +92,7 @@ management:
 
 - 调用几次hystrix-service的接口：[http://localhost:8401/user/testCommand/1](http://localhost:8401/user/testCommand/1)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_12.png)
+![](../../../../_assets/d061fd25a36d788408d1bfa4.webp)
 
 - 可以发现曾经我们在@HystrixCommand中添加的commandKey和threadPoolKey属性都显示在上面了，并且有7次调用都成功了。
 
@@ -101,7 +101,7 @@ management:
 
 > 图表解读如下，需要注意的是，小球代表该实例健康状态及流量情况，颜色越显眼，表示实例越不健康，小球越大，表示实例流量越大。曲线表示Hystrix实例的实时流量变化。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_13.png)
+![](../../../../_assets/dbdaf79d43e3aa466668f3be.webp)
 
 ## Hystrix 集群实例监控
 
@@ -167,7 +167,7 @@ public class TurbineServiceApplication {
 
 > 使用application-replica1.yml配置再启动一个hystrix-service服务，启动turbine-service服务，此时注册中心显示如下。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_14.png)
+![](../../../../_assets/1e5b9a2a7e29cf26a7f5125f.webp)
 
 ### Hystrix集群监控演示
 
@@ -175,11 +175,11 @@ public class TurbineServiceApplication {
 
 - 添加集群监控地址，需要注意的是我们需要添加的是turbine-service的监控端点地址：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_15.png)
+![](../../../../_assets/330ea287b0daab6da1a2bbac.png)
 
 - 调用几次hystrix-service的接口：[http://localhost:8401/user/testCommand/1](http://localhost:8401/user/testCommand/1)以及[http://localhost:8402/user/testCommand/1](http://localhost:8402/user/testCommand/1)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_16.png)
+![](../../../../_assets/0652ee22f9519a148c3604a9.webp)
 
 - 可以看到我们的Hystrix实例数量变成了两个。
 

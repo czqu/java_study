@@ -9,7 +9,7 @@ default_lang_commit: b13d5dd3a9f288ab64d2af98c0b4ec1694499ef3 # patched
 drifted_from_default: true
 ---
 
-![集成 Jaeger、OTLP 和 Prometheus 的 OpenTelemetry Collector 示意图](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/otel-collector.svg)
+![集成 Jaeger、OTLP 和 Prometheus 的 OpenTelemetry Collector 示意图](../../../../../../_assets/15508d96c31bfc0a86071eba.svg)
 
 ## 简介 {#introduction}
 

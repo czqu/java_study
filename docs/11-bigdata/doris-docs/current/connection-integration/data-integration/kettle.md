@@ -76,13 +76,13 @@ cp -r doris-stream-loader ${KETTLE_HOME}/plugins/
 
 在 Kettle 的批量加载中找到 Doris Stream Loader，并构建作业。
 
-![在 Kettle 中创建 Doris Stream Loader 作业](https://raw.githubusercontent.com/apache/doris/refs/heads/master/extension/kettle/images/create_zh.png)
+![在 Kettle 中创建 Doris Stream Loader 作业](../../../../../_assets/e7043b3e5dd4af883ed02acb.webp)
 
 ### 运行作业
 
 点击开始运行作业，即可完成数据同步。
 
-![在 Kettle 中运行 Doris Stream Loader 作业](https://raw.githubusercontent.com/apache/doris/refs/heads/master/extension/kettle/images/running_zh.png)
+![在 Kettle 中运行 Doris Stream Loader 作业](../../../../../_assets/09d7efe536a9fd2745c9a02d.webp)
 
 ## 参数说明
 

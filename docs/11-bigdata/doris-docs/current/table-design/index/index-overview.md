@@ -38,7 +38,7 @@ Apache Doris 针对不同查询场景提供四类索引：**点查索引**、**�
 
 **加速原理**：通过索引直接定位到满足 WHERE 条件的行，并读取这些行，避免逐行扫描。
 
-![Point Query Index](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/point-query-index.jpg)
+![Point Query Index](../../../../../_assets/f020d1a5e35b9d16b54eaa66.webp)
 
 Apache Doris 提供两种点查索引：
 
@@ -55,7 +55,7 @@ BITMAP 索引已被倒排索引取代。
 
 **加速原理**：通过索引判断哪些数据块**不**满足 WHERE 条件，跳过这些数据块，只读取可能满足条件的数据块，再做一次逐行过滤得到最终结果。
 
-![Skip Index](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/skip-index.jpg)
+![Skip Index](../../../../../_assets/6e9b2a3ae856f56671f01e02.webp)
 
 Apache Doris 提供三种跳数索引：
 
@@ -69,7 +69,7 @@ Apache Doris 提供三种跳数索引：
 
 **加速原理**：将文本通过分词器切分成词项（Term），对每个词项构建到对应行号的倒排表。查询时先对检索词做同样的分词，再从倒排表中取出包含这些词的行号集合，并按 AND/OR/NOT 等关系合并，最终直接读取这些行，避免对原文逐行扫描和正则匹配。
 
-![Full-Text Search](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/full-text-search.jpg)
+![Full-Text Search](../../../../../_assets/035a9e67347017d146739e0e.webp)
 
 详细用法见[倒排索引](./inverted-index/overview.md)。Apache Doris 倒排索引支持：
 
@@ -85,7 +85,7 @@ Apache Doris 提供三种跳数索引：
 
 **加速原理**：传统方式需要将查询向量与每条数据计算一次距离，代价随数据量线性增长。向量索引（ANN，Approximate Nearest Neighbor）通过预先在向量集合上构建图（如 HNSW）或聚类（如 IVF）结构，把搜索空间限制在少量候选向量上，从而以可控的精度损失换取数量级的查询提速。
 
-![Vector Search](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/table-design/vector-search.jpg)
+![Vector Search](../../../../../_assets/310dba3eb2eede39a1919566.webp)
 
 详细用法见[向量索引](./vector-index/overview.md)。Apache Doris 自 4.0 版本起支持 ANN 索引，主要能力包括：
 

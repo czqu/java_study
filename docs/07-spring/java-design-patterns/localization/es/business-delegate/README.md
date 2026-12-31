@@ -146,7 +146,7 @@ Aquí está la salida de la consola.
 
 ## Diagrama de clases
 
-![Diagrama de clases](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/business-delegate/etc/business-delegate.urm.png "Business Delegate")
+![Diagrama de clases](../../../../../_assets/c770e4add0aac3a2c3fc6c37.webp "Business Delegate")
 
 ## Patrones relacionados
 

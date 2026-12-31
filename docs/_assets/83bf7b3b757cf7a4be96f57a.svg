@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238.25" height="28" role="img">
+    <g shape-rendering="crispEdges">
+        <rect width="125.25" height="28" fill="#555"/>
+        <rect x="125.25" width="113" height="28" fill="#6F8A61"/>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif"
+       text-rendering="geometricPrecision" font-size="100">
+        <path fill="#C74634"
+              d="M19,23.5c-5.5,0-9.9-4.4-9.9-9.9c0-5.5,4.4-9.9,9.9-9.9h11.6c5.5,0,9.9,4.4,9.9,9.9c0,5.5-4.4,9.9-9.9,9.9H9.9
+                 M30.3,20.0c3.6,0,6.4-2.9,6.4-6.4c0-3.6-2.9-6.4-6.4-6.4h-11c-3.6,0-6.4,2.9-6.4,6.4s2.9,6.4,6.4,6.4H21.2" />
+        <text transform="scale(.1)" x="800" y="175" textLength="600" fill="#fff">TEST PILOT</text>
+        <text transform="scale(.1)" x="1817.5" y="175" textLength="495" fill="#fff" font-weight="bold">99.99%</text>
+    </g>
+   </svg>

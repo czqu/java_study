@@ -11,7 +11,7 @@
 * 如果以ProcessingTime基准来定义时间窗口将形成ProcessingTimeWindow，以operator的systemTime为准。
 
 
-![54544878430fd9d3047b60740a0161f8](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Flink/9-Flink%E4%B8%AD%E7%9A%84Time.resources/895DEF14-E8B4-4A1C-9D96-66D88517DDA6.png)
+![54544878430fd9d3047b60740a0161f8](../../../_assets/6ffa6a6a95919e9919c41741.webp)
 
 
 ### 时间详解

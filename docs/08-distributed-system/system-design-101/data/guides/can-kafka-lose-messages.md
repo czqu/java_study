@@ -15,7 +15,7 @@ Error handling is one of the most important aspects of building reliable systems
 
 Today, we will discuss an important topic: Can Kafka lose messages?
 
-![](https://assets.bytebytego.com/diagrams/0130-can-kafka-lose-messages.png)
+![](../../../../_assets/ffe24e0289421d68d1c1570a.webp)
 
 A common belief among many developers is that Kafka, by its very design, guarantees no message loss. However, understanding the nuances of Kafka's architecture and configuration is essential to truly grasp how and when it might lose messages, and more importantly, how to prevent such scenarios.
 

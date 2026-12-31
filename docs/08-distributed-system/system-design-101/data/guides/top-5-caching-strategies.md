@@ -11,7 +11,7 @@ tags:
   - "Data Synchronization"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0374-top-5-caching-strategies.png)
+![](../../../../_assets/4432553bc930f9667bf6c2b4.webp)
 
 When we introduce a cache into the architecture, synchronization between the cache and the database becomes inevitable.
 

@@ -12,7 +12,7 @@ $$
 
 首先，用一个简单的例子说明数论分块的思路．假设要计算如图所示的双曲线下的整点个数：
 
-![双曲线下整点](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/sqrt-decomposition.svg)
+![双曲线下整点](../../../../../_assets/b2f7757ecd50425ce435aaef.svg)
 
 这相当于在计算和式：
 
@@ -195,7 +195,7 @@ $$
 
 也就是说，对于所有一维分块的右端点取最小值，作为多维分块的右端点．可以借助下图理解：
 
-![多维数论分块图解](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/n-dimension-sqrt-decomposition.svg)
+![多维数论分块图解](../../../../../_assets/d3f14eef5eca585a014b995b.svg)
 
 较为常见的是二维形式，此时可将前述伪代码中 $r \gets \left\lfloor \dfrac{n}{\lfloor n/l \rfloor}\right\rfloor$ 替换成
 

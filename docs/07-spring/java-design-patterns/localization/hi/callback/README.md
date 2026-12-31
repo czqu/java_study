@@ -71,7 +71,7 @@ public final class SimpleTask extends Task {
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/callback/etc/callback.png "Callback")
+![alt text](../../../../../_assets/a632b2a46a92c3b922c144d8.webp "Callback")
 
 ## प्रयोज्यता
 

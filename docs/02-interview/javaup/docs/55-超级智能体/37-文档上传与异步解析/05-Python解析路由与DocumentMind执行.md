@@ -18,7 +18,7 @@ Python 收到的请求包含文件名、MIME、Java 文件类型和 Base64 内�
 | 本地轻量解析 | TXT、MD、HTML | `native_text` | 文本解码、CommonMark/GFM、HTML 块提取 |
 | 云文档解析 | PDF、DOCX、XLSX、PNG、JPG、JPEG、BMP、GIF | `aliyun_docmind` | OCR、版面、阅读顺序、表格、图片、Markdown |
 
-![Python 按文件类型路由到 NativeTextParser 或 AliyunDocMindParser 的解析流程图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/nexus-agent-pro/%E8%AE%B2%E8%A7%A3/37-%E6%96%87%E6%A1%A3%E4%B8%8A%E4%BC%A0%E4%B8%8E%E5%BC%82%E6%AD%A5%E8%A7%A3%E6%9E%90/05-Python%E8%A7%A3%E6%9E%90%E8%B7%AF%E7%94%B1%E4%B8%8EDocumentMind%E6%89%A7%E8%A1%8C.drawio.png)
+![Python 按文件类型路由到 NativeTextParser 或 AliyunDocMindParser 的解析流程图](../../../../../_assets/bff5b56a13410f51d5e459ac.webp)
 
 ## parse_document 先恢复原始输入
 

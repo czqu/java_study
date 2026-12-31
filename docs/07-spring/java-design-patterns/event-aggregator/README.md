@@ -38,7 +38,7 @@ In Plain Words
 
 Sequence diagram
 
-![Event Aggregator sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/event-aggregator/etc/event-aggregator-sequence-diagram.png)
+![Event Aggregator sequence diagram](../../../_assets/6b56c47a0f5d0b4bae6c46e6.webp)
 
 ## Programmatic Example of Event Aggregator Pattern in Java
 

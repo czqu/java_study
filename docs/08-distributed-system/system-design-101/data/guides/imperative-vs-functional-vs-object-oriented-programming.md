@@ -11,7 +11,7 @@ tags:
   - Software Design
 ---
 
-![](https://assets.bytebytego.com/diagrams/0035-imperative-vs-functional-vs-oop.png)
+![](../../../../_assets/3d1dad31307afb97bf857b8b.webp)
 
 In software development, different programming paradigms offer unique ways to structure code. Three main paradigms are Imperative, Functional, and Object-oriented programming, each with distinct approaches to problem-solving.
 

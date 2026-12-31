@@ -12,19 +12,19 @@ author: 310552025atNYCU, accelsao, Chrogeek, Enter-tainer, iamtwz, mcendu, Shen-
 
 -   **极大匹配**（maximal matching）：无法继续增加匹配边的匹配．极大匹配不一定是最大匹配．
 
-    ![maximal matching](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/graph-match-1.svg)
+    ![maximal matching](../../../../../_assets/41fc25b2db2ed35600771966.svg)
 
 -   **最大匹配**（maximum matching or maximum cardinality matching）：匹配边数最多的匹配．最大匹配可能有不止一个，但最大匹配的边数是确定的，而且不可能超过图中顶点数的一半．
 
-    ![maximum cardinality matching](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/graph-match-2.svg)
+    ![maximum cardinality matching](../../../../../_assets/ef0f78beeb76ad75b2ccf209.svg)
 
 -   **最大权匹配**（maximum weight matching）：加权图中，边权和最大的匹配．
 
-    ![maximum weight matching](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/graph-match-3.svg)
+    ![maximum weight matching](../../../../../_assets/7f08ea0f0a64595d6cac45e0.svg)
 
 -   **最大权最大匹配**（maximum weight maximum cardinality matching）：匹配数最多的前提下，边权和最大的匹配．即所有最大匹配中，边权和最大的匹配．
 
-    ![maximum weight maximum cardinality matching](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/graph-match-4.svg)
+    ![maximum weight maximum cardinality matching](../../../../../_assets/68447ac7352ce658df9aa0c5.svg)
 
 -   **完美匹配**（perfect matching）：每个顶点都是匹配点的匹配．完美匹配一定是最大匹配．顶点数为偶数的完全图，必然存在完美匹配．
 
@@ -47,7 +47,7 @@ author: 310552025atNYCU, accelsao, Chrogeek, Enter-tainer, iamtwz, mcendu, Shen-
 
 下图展示了在一次增广操作后，匹配数量由 $2$ 增加为 $3$ 的过程．
 
-![augment-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/augment-1.svg)
+![augment-1](../../../../../_assets/15e2fbfe07aca01f033ca2ac.svg)
 
 ### Berge 引理
 
@@ -72,7 +72,7 @@ Berge 引理说明，利用增广路改进匹配的方法是充分的．也就�
     
     假设不然．也就是说，假设 $v$ 是已经枚举过的未匹配点，在某一轮沿着自 $u$ 至 $w$ 的增广路 $P$ 增广后，新增了之前不存在的以 $v$ 为起点的增广路 $P'$．那么，路径 $P'$ 必然与 $P$ 有公共边；否则，沿着 $P$ 增广不会引起 $P'$ 中的边的匹配状态改变，$P'$ 也就不是因为此次增广而新增的增广路．
     
-    ![augment-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/augment-2.svg)
+    ![augment-2](../../../../../_assets/0890261bfabff520591690aa.svg)
     
     （图中黑色表示非匹配边，红色和蓝色表示不同的匹配状态）
     
@@ -86,7 +86,7 @@ Berge 引理说明，利用增广路改进匹配的方法是充分的．也就�
 
 下图展示了自未匹配点 $1$ 开始进行 BFS 可能得到的一个交错树．（图中，红边为匹配边，黑边为非匹配边；深色顶点为匹配点，浅色顶点为未匹配点．）
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/alternating-tree.svg)
+![](../../../../../_assets/d59f9c59b7c2ea426a4893af.svg)
 
 ## 完美匹配的存在性
 
@@ -128,7 +128,7 @@ Tutte 定理提供了判断一般图中是否存在完美匹配的充要条件�
     
     关键是要证明 $G-U$ 的每一个连通分量都是一个完全图．假设不然．不妨设顶点 $x,y,z$ 属于这样的一个连通分量，且 $(x,y)\in E$，$(y,z)\in E$，$(x,z)\notin E$．而且，因为 $y\notin U$，必然存在 $w\in V\setminus U$ 使得 $(y,w)\notin E$．由于 $G$ 的极大性，图 $G+(x,z)$ 和图 $G+(y,w)$ 中分别存在完美匹配 $M_1$ 和 $M_2$．考察它们的对称差 $M_1\oplus M_2$．因为图 $(V,M_1\oplus M_2)$ 中所有顶点的度数要么是 $0$ 要么是 $2$，所以 $M_1\oplus M_2$ 实际上是若干个偶环的不交并，且每个偶环都是 $M_1$ 和 $M_2$ 中的匹配边交错组成的．不妨设 $(x,z)\in M_1$ 且 $(y,w)\in M_2$，否则 $M_1$ 或 $M_2$ 已经是 $G$ 的完美匹配；因此，这两条边都出现在 $M_1\oplus M_2$ 中．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/tutte-proof.svg)
+    ![](../../../../../_assets/67c2a1110a25679479d73eb9.svg)
     
     如图所示，可以分两种情形：
     
@@ -193,7 +193,7 @@ Tutte 定理提供了判断一般图中是否存在完美匹配的充要条件�
 
 首先，最大权匹配问题可以归约为最大权最大匹配问题．为此，先将图 $G$ 的所有负权边的权重设为 $0$；然后，通过连接若干权重为 $0$ 的边，将图扩充为完全图 $G'$．注意到，边权非负的完全图中，最大权最大匹配和最大权匹配是一致的．所以，只需要计算 $G'$ 的最大权最大匹配 $M'$，再删去 $M'$ 中的所有零权边，得到的边集 $M$ 就是图 $G$ 的最大权匹配．[^other-approach]
 
-![graph-match](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/graph-match-5.svg)
+![graph-match](../../../../../_assets/f5cafff6c6b5322dd264b0a1.svg)
 
 反过来，最大权最大匹配问题也可以归约为最大权匹配问题．只需要对图 $G$ 所有边的边权都加一个足够大的正数 $K$，就可以保证得到的图 $G'$ 的最大权匹配也一定是最大匹配，故而必然是最大权最大匹配．这是因为计算图 $G'$ 的最大权匹配相当于在图 $G$ 的所有匹配中最大化
 
@@ -207,7 +207,7 @@ $$
 K = \sum_{e\in E}|w(e)| + 1.
 $$
 
-![graph-match](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/graph-match-6.svg)
+![graph-match](../../../../../_assets/bb28000586d0acbc1d4c4e70.svg)
 
 ### 最小（权）边覆盖
 
@@ -217,7 +217,7 @@ $$
 
 对于无权图，最小边覆盖问题几乎就是最大匹配问题．对于图 $G$ 的任何最大匹配 $M$，只要为每个未匹配点都加入一条相连的边，就可以得到一个最小边覆盖 $C$．它们的大小满足简单的数量关系：$|M|+|C|=|V|$．下图是一些最小边覆盖的例子：
 
-![graph-match](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/graph-matching/images/graph-match-7.svg)
+![graph-match](../../../../../_assets/386250c4ea1f850aa51ff9d7.svg)
 
 对于加权图，最小权边覆盖问题可以归约为一个 **最小权完美匹配** 问题．首先，将图 $G=(V,E)$ 拷贝一份得到 $\tilde G=(\tilde V,\tilde E)$，边权与原图一致；然后，将每个顶点 $v\in V$ 都与它的拷贝 $\tilde v\in\tilde V$ 连接起来，边权为图 $G$ 中与 $v$ 关联的边的权值最小值．这样得到的图记作 $G'=(V',E')$．如果图 $G$ 是二分图或稀疏图，那么图 $G'$ 同样分别是二分图或稀疏图．而且，图 $G$ 的最小权边覆盖问题，就归约为图 $G'$ 的最小权完美匹配问题[^edge-cover]：对于图 $G'$ 的最小权完美匹配 $M'$，只要保留 $E$ 中的边，再将所有匹配到的 $(v,\tilde v)$ 替换成图 $G$ 中与 $v$ 关联的权值最小的边，就得到图 $G$ 的最小权边覆盖．
 

@@ -1,4 +1,4 @@
-[![where-is-my-offer](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/extra-page/images/where-is-my-offer.png)](https://doocs.github.io/advanced-java/#/offer)
+[![where-is-my-offer](../../../../_assets/e40683f9ab51477faabf52d4.webp)](https://doocs.github.io/advanced-java/#/offer)
 
 <p align="center"><iframe frameborder="no" border="0" marginwidth="0" marginheight="0" width=330 height=86 src="//music.163.com/outchain/player?type=2&id=1321616516&auto=1&height=66"></iframe></p>
 
@@ -122,4 +122,4 @@ HR
 
 ```
 
-[![get-up-and-study](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/extra-page/images/get-up-and-study.png)](https://doocs.github.io/advanced-java)
+[![get-up-and-study](../../../../_assets/4816e342f8d10820e3eb0283.webp)](https://doocs.github.io/advanced-java)

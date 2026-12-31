@@ -19,7 +19,7 @@ comment: false
 收集了一些不错的简历模板，已经下载好了~
 
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211290932798.png" style="zoom:100%;" /></div>
+<div align="center"><img src="../../../../../../../_assets/92519cbc0f41a34707618be0.webp" style="zoom:100%;" /></div>
 
 ## 获取方式
 
@@ -27,7 +27,7 @@ comment: false
 
 扫描下方二维码，后台回复 “**计算机基础**” 即可获取。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202301191549506.jpg" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/c2376c8c316be6318907d51c.webp" style="width: 300px; height: 300px;" /></div>
 
 
 

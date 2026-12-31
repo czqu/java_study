@@ -130,7 +130,7 @@ public class BindingResultAspect {
 
 - 此时我们访问添加品牌的接口，不传入`name`字段，就会返回`名称不能为空`的错误信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_validator_01.png)
+![](../../../../_assets/d3a89c2385c96dd4158df377.webp)
 
 - 使用切面的话，由于每个校验方法中都需要注入`BindingResult`对象，这样会导致很多重复工作，其实当校验失败时，SpringBoot默认会抛出`MethodArgumentNotValidException`或`BindException`异常，我们只要全局处理该异常依然可以得到校验失败信息。
 
@@ -258,7 +258,7 @@ public class PmsBrandParam {
 
 - 最后我们测试下该注解，调用接口是传入`showStatus=3`，会返回`显示状态不正确`的错误信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_validator_02.png)
+![](../../../../_assets/9311a185e031f1106a9b4e65.webp)
 
 ### 优缺点
 
@@ -478,7 +478,7 @@ public class UmsMemberCouponServiceImpl implements UmsMemberCouponService {
 
 - 这里我们输入一个没有的优惠券ID来测试下该功能，会返回`优惠券不存在`的错误信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springboot_validator_03.png)
+![](../../../../_assets/6d6c82bf83af7dd4254251b0.webp)
 
 ### 优缺点
 

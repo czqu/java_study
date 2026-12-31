@@ -88,7 +88,7 @@
 
 在 Pull Request 页面下方可以找到测试页面，点击 netlify/oi-wiki/deploy-preview 一项的 Details 链接（如下图），可以进入自动构建的，由您变更后的页面供您预览．
 
-![deploy\_preview](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/intro/images/deploy_preview.png)
+![deploy\_preview](../../../../_assets/a6100fb857ecfbcb0d8e2721.webp)
 
 ### 对于目录和引用的变更
 

@@ -10,7 +10,7 @@ Dubbo 在框架中定义了非常多的扩展点，因此，**当你发现官方
 
 具体可参见本文下方的 `Dubbo SPI 扩展定义汇总`
 
-<img src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/extension-use.png" style="max-width:600px;height:auto;">
+<img src="../../../../../../../../../_assets/2258eddaeaedc65a38fbeeaa.webp" style="max-width:600px;height:auto;">
 
 ## 扩展点汇总
 

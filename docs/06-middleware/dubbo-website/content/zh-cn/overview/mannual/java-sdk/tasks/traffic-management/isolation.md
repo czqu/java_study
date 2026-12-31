@@ -38,7 +38,7 @@ RpcContext.getClientAttachment().setAttachment("dubbo.force.tag", "true");
 
 我们决定为商城系统建立一套完整的线上灰度验证环境，灰度环境和线上环境共享一套物理集群，需要我们通过 Dubbo 标签路由从逻辑上完全隔离出一套环境，做到灰度流量和线上流量互不干扰。
 
-![gray1](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gray/gray1.png)
+![gray1](../../../../../../../../../_assets/8e69be210a084f16aac94b47.webp)
 
 ### 为商城搭建一套完全隔离的灰度环境
 首先，为 User、Detail、Comment、Order 几个应用都部署灰度环境实例，我们为这部分实例都带有 `env=gray` 的环境标。部署可以通过以下命令快速完成
@@ -83,17 +83,17 @@ DUBBO_ENV_KEYS = "DUBBO_TAG1, DUBBO_TAG2"
 2. 在左侧导航栏选择【资源详情】>【应用】，分别进入 `shop-user`、`shop-detail`、`shop-comment`、`shop-order` 的【场景配置】>【灰度隔离】；
 3. 点击「添加灰度环境」，将 `env=gray` 的实例划入 `gray` 灰度环境并保存（详见 [应用 - 灰度隔离](/zh-cn/overview/mannual/admin/tutorial/application/#灰度隔离)）。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 灰度隔离环境设置截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/application/application-traffic-gray.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="Admin 灰度隔离环境设置截图" src="../../../../../../../../../_assets/16950862688ab8ea2eb965f8.webp"/>
 
 以上规则为每个应用隔离出了一套独立的灰度环境，所有带有 `env=gray` 的标签都属于灰度环境。等待一小会确保规则下发完成，接下来就可以验证灰度流量在隔离环境中运行。
 
 为了模拟灰度流量，我们为商城示例首页设置了一个 `Login To Gray` 的入口来模拟从灰度环境进入商城的流量，在真实环境中这可以通过在入口网关根据某些规则识别流量并自动打标实现。
 
-![gray2](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gray/gray2.png)
+![gray2](../../../../../../../../../_assets/2d15ea1af56d984727428cbe.webp)
 
 通过 `Login To Gray` 登录后，之后所有请求 Detail、Comment、Order、User 服务的流量都会自动带有 `dubbo.tag=gray` 的标识，Dubbo 标签路由组件会识别这个标识，并将流量路由到刚才圈定的灰度环境（即所有 `env=gray` 的实例）。系统运行效果如下：
 
-![Admin 灰度隔离环境设置截图](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gray/gray3.png)
+![Admin 灰度隔离环境设置截图](../../../../../../../../../_assets/81a852059398d41d75a9f4f1.webp)
 
 #### 规则详解
 

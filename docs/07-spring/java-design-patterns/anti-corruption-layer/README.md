@@ -46,7 +46,7 @@ In plain words
 
 Sequence diagram
 
-![Anti-Corruption Layer sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/anti-corruption-layer/etc/anti-corruption-layer-sequence-diagram.png "Anti-Corruption Layer sequence diagram")
+![Anti-Corruption Layer sequence diagram](../../../_assets/9b615bbb41a7e16cd46caf37.webp "Anti-Corruption Layer sequence diagram")
 
 ## Programmatic Example of Anti-Corruption Layer Pattern in Java
 

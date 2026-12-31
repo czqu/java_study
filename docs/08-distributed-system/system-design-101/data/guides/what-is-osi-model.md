@@ -11,7 +11,7 @@ tags:
   - "OSI Model"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0295-osi-model.jpeg)
+![](../../../../_assets/4aa021ee9570b6b4796b949e.webp)
 
 How is data sent over the network? Why do we need so many layers in the OSI model?
 

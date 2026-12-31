@@ -39,19 +39,19 @@ litemall数据库由三个sql文件组成，在litemall-db文件夹下面的sql�
 
 ### 1.1 用户相关
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/database/user.png)
+![](../../../_assets/56c8f87a6c4d05b429b9662a.webp)
 
 ### 1.2 商品相关
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/database/goods.png)
+![](../../../_assets/c6914501aa7031c3de5ef83d.webp)
 
 ### 1.3 订单相关
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/database/order.png)
+![](../../../_assets/550dce5aab204753a47aa559.webp)
 
 ### 1.4 其他
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/database/others.png)
+![](../../../_assets/0aa480ca9be9b1c17c7950cb.webp)
 
 ## 2 数据表设计
 
@@ -185,7 +185,7 @@ litemall_region表保存了行政区域信息，包括省级、市级、县级�
 
 #### 2.4.1 订单状态
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/database/order-status.png)
+![](../../../_assets/baefccb142010ad868aa902f.webp)
 
 订单分成几种基本的状态：
 

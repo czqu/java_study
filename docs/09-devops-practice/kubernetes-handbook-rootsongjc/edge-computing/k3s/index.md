@@ -22,7 +22,7 @@ K3s 采用 server-agent 架构，server 节点运行 Kubernetes 控制面组件�
 
 下图展示了 K3s 的典型集群架构，帮助理解其在边缘场景下的部署方式：
 
-![K3s 集群架构示意图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/k3s/k3s-cluster-architecture.svg)
+![K3s 集群架构示意图](../../../../_assets/969be0b456f80c3114011ca2.svg)
 
 K3s 的所有必要组件被打包为单个二进制文件，一个小于 100MB 的可执行文件即可启动一个 Kubernetes 集群，大幅降低部署复杂度和依赖。只需在一台节点上运行 `k3s server`，即可启动控制平面和轻量数据存储（默认 SQLite，也可选 etcd 或外部数据库），其它设备通过 `k3s agent` 加入集群。
 
@@ -30,19 +30,19 @@ K3s 的所有必要组件被打包为单个二进制文件，一个小于 100MB 
 
 K3s 的源码结构和组件交互流程如下图所示，有助于理解其轻量化实现原理：
 
-![K3s 系统源码与组件流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/k3s/k3s-source-structure.svg)
+![K3s 系统源码与组件流程](../../../../_assets/099f679c9be70ba68a1828c8.svg)
 
 ## 组件交互与运行机制
 
 下图展示了 K3s 各核心组件的交互流程，涵盖控制面、Agent、内嵌控制器和辅助服务：
 
-![K3s 组件交互流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/k3s/k3s-component-interaction.svg)
+![K3s 组件交互流程](../../../../_assets/2d91529d420de68fe25cffd2.svg)
 
 ## 二进制架构与配置流程
 
 K3s 采用多功能二进制架构，单一可执行文件可根据调用方式充当不同组件。配置系统会合并命令行参数、环境变量和配置文件，生成 server 和 agent 的运行配置。
 
-![K3s 配置流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/k3s/k3s-config-flow.svg)
+![K3s 配置流程](../../../../_assets/6d02c78fd2e61ed961376d24.svg)
 
 ## 主要改进与组件特性
 

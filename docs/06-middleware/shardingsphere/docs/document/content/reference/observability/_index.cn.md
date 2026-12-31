@@ -10,7 +10,7 @@ ShardingSphere-Agent 模块为 ShardingSphere 提供了可观察性的框架，�
 
 Metrics、Tracing 和 Logging 等功能均通过插件的方式集成在 Agent 中，如图：
 
-![Overview](https://shardingsphere.apache.org/document/current/img/apm/overview_v3.png)
+![Overview](../../../../../../../_assets/25ca7a45625b2cc2b67597e4.webp)
 
 - Metrics 插件用于收集和展示整个集群的统计指标。Apache ShardingSphere 默认提供了对 Prometheus 的支持。
 - Tracing 插件用于获取 SQL 解析与 SQL 执行的链路跟踪信息。Apache ShardingSphere 默认提供了通过 OTLP 导出 tracing 数据的支持，也支持用户通过插件化的方式开发自定义的 Tracing 组件。

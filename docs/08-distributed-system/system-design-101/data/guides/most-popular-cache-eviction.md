@@ -11,7 +11,7 @@ tags:
   - "Algorithms"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0281-most-popular-cache-eviction.png)
+![](../../../../_assets/52d213d56a791a27e9df7511.webp)
 
 What are the most popular Cache Eviction strategies? And how do they work?
 

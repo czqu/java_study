@@ -1,6 +1,6 @@
 JMockit是基于JavaSE5中的java.lang.instrument包开发，内部使用ASM库来动态修改java的字节码，使得java这种静态语言可以想动态脚本语言一样动态设置被Mock对象私有属性，模拟静态、私有方法行为等等，对于手机开发，嵌入式开发等要求代码尽量简洁的情况下，或者对于被测试代码不想做任何修改的前提下，使用JMockit可以轻松搞定很多测试场景。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2015/09/20140104100723093.jpg" alt="20140104100723093" width="885" height="1010" class="alignleft size-full wp-image-571" />][1]
+[<img src="../../../../../_assets/3d5a01c66ab37560e2de9898.webp" alt="20140104100723093" width="885" height="1010" class="alignleft size-full wp-image-571" />][1]
 
 通过如下方式在maven中添加JMockit的相关依赖：
 
@@ -22,7 +22,7 @@ JMockit有两种Mock方式：基于行为的Mock方式和基于状态的Mock方�
 
 引用单元测试中mock的使用及mock神器jmockit实践中JMockit API和工具如下：
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2015/09/20140104102342843.jpg" alt="20140104102342843" width="913" height="472" class="alignleft size-full wp-image-572" />][2]
+[<img src="../../../../../_assets/25299bfbdffefbf831952cd5.webp" alt="20140104102342843" width="913" height="472" class="alignleft size-full wp-image-572" />][2]
 
 ### (1).基于行为的Mock方式：
 
@@ -243,5 +243,5 @@ JMockit上面的基于行为Mock方式和传统的EasyMock和PowerMock流程基�
 
 原文链接: http://blog.csdn.net/chjttony/article/details/17838693
 
- [1]: http://www.hollischuang.com/wp-content/uploads/2015/09/20140104100723093.jpg
- [2]: http://www.hollischuang.com/wp-content/uploads/2015/09/20140104102342843.jpg
+ [1]: ../../../../../_assets/3d5a01c66ab37560e2de9898.webp
+ [2]: ../../../../../_assets/25299bfbdffefbf831952cd5.webp

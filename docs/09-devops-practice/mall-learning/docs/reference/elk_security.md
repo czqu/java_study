@@ -24,7 +24,7 @@ xpack.security.transport.ssl.enabled: true
 
 - 在`bin`目录下使用如下命令`elasticsearch-setup-passwords interactive`修改预置账号的密码，期间需要设置多个账号密码，我都设置成了`123456`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_security_01.png)
+![](../../../../_assets/55f7d254efc3c400fd33d72e.png)
 
 - 期间设置了好几个账号，我们先来了解下这些账号都有啥作用吧；
 
@@ -48,11 +48,11 @@ elasticsearch.password: "123456"
 
 - 当Kibana启动完成后，我们访问的时就需要登录认证了，使用超级管理员账号`elastic:123456`可以进行登录，访问地址：http://localhost:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_security_02.png)
+![](../../../../_assets/9ebbfe415930b357a17c2e31.webp)
 
 - 登录成功后，在我们的`Management`选项中可以找到安全相关的配置，在此我们可以对用户、角色、权限进行设置。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_security_03.png)
+![](../../../../_assets/aa980009550c4ad3714a9959.png)
 
 ## SpringBoot安全访问
 
@@ -62,11 +62,11 @@ elasticsearch.password: "123456"
 
 - 首先在Kibana中创建一个应用访问专用的角色`app_user`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_security_04.png)
+![](../../../../_assets/0f413047e21fdcd80ed31cff.webp)
 
 - 创建一个用户并配置好该角色，账号密码为`app:123456`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_security_05.png)
+![](../../../../_assets/12055fa0418c22e234288f39.webp)
 
 - 修改SpringBoot应用的配置文件`application.yml`，配置好账号密码即可正常访问了！
 
@@ -150,7 +150,7 @@ logstash -f logstash.conf
 
 - 接下来在Kibana中就可以查看到应用输出的日志了！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elk_security_06.png)
+![](../../../../_assets/7f77829c49ed171149304f3d.webp)
 
 ## 项目源码地址
 

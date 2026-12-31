@@ -17,7 +17,7 @@ Spring Boot 使用的各种示例，以最简单、最实用为标准，此开�
 
 推荐程序员都关注的一个漫画公众号
 
-![](http://www.ityouknow.com/assets/images/cartoon.jpg)
+![](../../../_assets/b6398f611038c351ef971751.webp)
 
 关注后，回复：**java** 获取超过 10万 人领取的 Java 知识体系/面试必看资料。
 

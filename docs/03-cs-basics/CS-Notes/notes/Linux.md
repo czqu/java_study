@@ -170,7 +170,7 @@ CentOS Linux 已于 2024 年 6 月停止维护，原来用 CentOS 的服务器�
 
 ### VIM 三个模式
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-vim-modes.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/54af3157e0e29bf17ea24ae2.webp" width="760px"/> </div><br>
 
 
 
@@ -260,7 +260,7 @@ GPT 没有扩展分区概念，都是主分区。每个分区项占 128 bytes，
 
 按 512 bytes 的区块计算，MBR 用 32 位记录区块号，最多寻址 2<sup>32</sup> × 512 B = 2 TiB（约 2.2 TB）；GPT 用 64 位，最多 2<sup>64</sup> × 512 B = 8 ZiB。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/gpt-layout.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/67320042d2b02715c513bb14.webp" width="760px"/> </div><br>
 
 ### 开机检测程序
 
@@ -274,7 +274,7 @@ BIOS 是开机的时候计算机执行的第一个程序，这个程序知道可
 
 下图中，第一扇区的主要开机记录（MBR）中的开机管理程序提供了两个选单：M1、M2，M1 指向了 Windows 操作系统，而 M2 指向其它分区的启动扇区，里面包含了另外一个开机管理程序，提供了一个指向 Linux 的选单。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/mbr-multiboot.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/9de5e47476a8e64ae1c2c0f1.webp" width="760px"/> </div><br>
 
 安装多重引导，最好先安装 Windows 再安装 Linux。因为安装 Windows 时会覆盖掉主要开机记录（MBR），而 Linux 可以选择将开机管理程序安装在主要开机记录（MBR）或者其它分区的启动扇区，并且可以设置开机管理程序的选单。
 
@@ -302,17 +302,17 @@ UEFI 不执行 MBR 中的代码，而是从 EFI 系统分区（EFI System Partit
 - superblock：记录文件系统的整体信息，包括 inode 和 block 的总量、使用量、剩余量，以及文件系统的格式与相关信息等；
 - block bitmap、inode bitmap：分别记录 block、inode 是否已被使用的位图，分配时只需扫描位图。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/ext-layout.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/22b64f3f84a627541d6c7ec3.webp" width="760px"/> </div><br>
 
 ### 文件读取
 
 对于 Ext2 文件系统，当要读取一个文件的内容时，先在 inode 中查找文件内容所在的所有 block，然后把所有 block 的内容读出来。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-ext2-blocks.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/6bec6c145233cb9df3a9c51e.webp" width="760px"/> </div><br>
 
 而对于 FAT 文件系统，它没有 inode，每个 block 的下一个 block 编号记录在文件分配表（File Allocation Table, FAT）中，读取时从目录项中的起始编号开始，沿着这条链依次找到所有 block。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-fat-chain.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/4168b8f5bd700633e74a0f2a.webp" width="760px"/> </div><br>
 
 ### 磁盘碎片
 
@@ -349,7 +349,7 @@ inode 具有以下特点：
 
 inode 中记录了文件内容所在的 block 编号，但一个大文件需要几十万个 block，inode 的大小有限，放不下这么多编号。因此 ext2/ext3 的 inode 只放 12 个直接引用，再加一级、二级、三级间接引用：间接引用指向的 block 不存文件内容，而是存放更多的 block 编号。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/inode-pointers.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/354cde95635e123582185184.webp" width="760px"/> </div><br>
 
 ext4 默认改用区段（extent）记录位置：一条记录只写起始 block 和连续的长度，block 为 4 KB 时一条最多覆盖 128 MB，连续存放的大文件只需要很少几条记录。
 
@@ -377,7 +377,7 @@ ext3/ext4 文件系统引入了日志（journal）：修改元数据之前，先
 - /usr (unix software resource)：所有系统默认软件都会安装到这个目录；
 - /var (variable)：存放系统或程序运行过程中的数据文件。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-fhs.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/5ec063bddf883ac94f5548b9.webp" width="760px"/> </div><br>
 
 ## 五、文件
 
@@ -544,7 +544,7 @@ $ chmod a+w .bashrc
 
 ### 链接
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-links.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/607842d8475733eb65b48fce.webp" width="760px"/> </div><br>
 
 
 ```text
@@ -672,7 +672,7 @@ example: find . -name "shadow*"
 
 +4、4 和 -4 指示的时间范围如下：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-find-mtime.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/441745fab85a396e3ac5f3e8.webp" width="760px"/> </div><br>
 
 ② 与文件拥有者和所属群组有关的选项：
 
@@ -865,7 +865,7 @@ $ find /home -name .bashrc > list 2>&1
 
 Bash 从左到右处理重定向，所以 2\>&1 要写在 \> list 之后。写成 2\>&1 \> list 时，2 号复制的是 1 号原来指向的终端，错误信息仍然显示在屏幕上：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-redirect-order.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/0d71197e6e8736d6766e965d.webp" width="760px"/> </div><br>
 
 ## 八、管道指令
 
@@ -1211,7 +1211,7 @@ SIGTERM 可以被进程捕获，进程收到后可以先保存数据、关闭连
 | T | stopped by job control signal <br> 停止，进程被作业控制信号暂停；被调试器追踪而停止时显示为小写的 t。|
 <br>
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-process-states.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/2b881fe1f2abfc12174d976e.webp" width="760px"/> </div><br>
 
 ### SIGCHLD
 
@@ -1221,7 +1221,7 @@ wait() 只在子进程终止时返回；waitpid() 加上 WUNTRACED、WCONTINUED 
 
 在子进程退出时，它的进程描述符不会立即释放，这是为了让父进程得到子进程信息，父进程通过 wait() 和 waitpid() 来获得一个已经退出的子进程的信息。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-sigchld.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/95c1f5283806ea3be4b8a7a8.webp" width="760px"/> </div><br>
 
 ### wait()
 
@@ -1352,7 +1352,7 @@ ss 是 netstat 的替代，速度更快，-l 只看监听的套接字，-n 不�
 
 上面 / 的类型是 overlay，这是容器由镜像层合并出的根目录（见 [Docker - 镜像与容器](Docker.md#六镜像与容器)）。磁盘满时先用 df -h 找到满的分区，再用 du -sh * 逐级查找大目录。如果 df 显示已满而 du 统计不到这么多，通常是大文件已被删除但仍被进程打开（例如删掉了正在写的日志），空间要等进程关闭文件后才释放，用 lsof +L1 可以找到这些文件和进程。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/linux-deleted-open.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/342d66ce5ac4fe697aa8e519.webp" width="760px"/> </div><br>
 
 ### 日志分析
 

@@ -20,7 +20,7 @@ The island doesn't have "lakes" (water inside that isn't connected to the water 
     
     Explanation: The perimeter is the 16 yellow stripes in the image below:
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/10/12/island.png)
+![](../../../../_assets/d34abbed0141c59667dc3230.png)
 
 
 ## 题目大意

@@ -25,7 +25,7 @@ comment: false
 
 其实维持这个网站的费用比大多数人想要多很多，《阿秀的学习笔记》网站自**2022.06**月以来用户访问量就一直逐步攀升，从下图中可以看出阿里云oss对象存储花费正在逐步攀升ing
 
-![逐步攀升](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202211060159033.png)
+![逐步攀升](../../../../../_assets/2b462bdad461be7fee849d15.webp)
 
 趁着双十一活动，我也是直接充值了2K到阿里云账户，购买oss包年套餐，要不这费用一直涨下去，光是oss存储就够阿秀喝一壶的了。。。
 
@@ -34,7 +34,7 @@ oss目前是网站费用的大头，相比之下每年租用阿里云服务器�
 
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202211060203347.png" style="zoom:50%;" />
+  <img src="../../../../../_assets/db99a886ee1d32aa5a2444a9.webp" style="zoom:50%;" />
 </div>
 
 
@@ -70,7 +70,7 @@ oss目前是网站费用的大头，相比之下每年租用阿里云服务器�
 
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202205141646236.png" style="zoom: 150%;" />
+  <img src="../../../../../_assets/a37f70fd384163075925bfbf.webp" style="zoom: 150%;" />
 </div>
 
 
@@ -78,7 +78,7 @@ oss目前是网站费用的大头，相比之下每年租用阿里云服务器�
 
 2、进行勘误，填写描述信息并提交request
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202205141648473.png" style="zoom:67%;" />
+<img src="../../../../../_assets/42077ff2a21f7742db2b6843.webp" style="zoom:67%;" />
 
 
 
@@ -117,7 +117,7 @@ oss目前是网站费用的大头，相比之下每年租用阿里云服务器�
   <p>
     个人微信：<strong>coderxiuxiu</strong>，或者扫描下方二维码即可添加
   </p>
-    <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202403161950192.png" style="zoom:50%;" />
+    <img src="../../../../../_assets/bac304150f9ad8ad6a38ec6f.webp" style="zoom:50%;" />
 </div>
 
 备注
@@ -142,7 +142,7 @@ oss目前是网站费用的大头，相比之下每年租用阿里云服务器�
 
 
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/08-other/picture/202205202303985.png" style="zoom:40%;" /></div>
+<div align="center"><img src="../../../../../_assets/bf6dc19d65c51c8e7076c2d6.webp" style="zoom:40%;" /></div>
 
 
 

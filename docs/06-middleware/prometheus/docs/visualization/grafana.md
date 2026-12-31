@@ -13,7 +13,7 @@ Note: The Grafana data source for Prometheus is included since Grafana 2.5.0 (20
 
 The following shows an example Grafana dashboard which queries Prometheus for data:
 
-[![Grafana screenshot](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/grafana_prometheus.png)](/assets/docs/grafana_prometheus.png)
+[![Grafana screenshot](../../../../_assets/974542379ff96428bc376da5.webp)](/assets/docs/grafana_prometheus.png)
 
 ## Installing
 
@@ -40,7 +40,7 @@ To create a Prometheus data source in Grafana:
 
 The following shows an example data source configuration:
 
-[![Data source configuration](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/grafana_configuring_datasource.png)](/assets/docs/grafana_configuring_datasource.png)
+[![Data source configuration](../../../../_assets/77b730a6e94869af4ec0d6ac.webp)](/assets/docs/grafana_configuring_datasource.png)
 
 ### Creating a Prometheus graph
 
@@ -57,7 +57,7 @@ Follow the standard way of adding a new Grafana graph. Then:
 5. Tune other graph settings until you have a working graph.
 
 The following shows an example Prometheus graph configuration:
-[![Prometheus graph creation](https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/docs/grafana_qps_graph.png)](/assets/docs/grafana_qps_graph.png)
+[![Prometheus graph creation](../../../../_assets/5e1944c9a671c2d25a2321ae.webp)](/assets/docs/grafana_qps_graph.png)
 
 In Grafana 7.2 and later, the `$__rate_interval` variable is
 [recommended](https://grafana.com/docs/grafana/latest/datasources/prometheus/#using-__rate_interval)

@@ -121,7 +121,7 @@ public class ApiGateway {
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/api-gateway/etc/api-gateway.png "API Gateway")
+![alt text](../../../../../_assets/fe73287dfb0098af8a45796b.png "API Gateway")
 
 ## 适用性
 

@@ -11,7 +11,7 @@ tags:
   - Cloud Computing
 ---
 
-![](https://assets.bytebytego.com/diagrams/0280-most-important-aws-services.png)
+![](../../../../_assets/ffd407abcb70c4fbfb21396d.webp)
 
 Since its inception in 2006, AWS has rapidly evolved from simple offerings like S3 and EC2 to an expansive, versatile cloud ecosystem.
 

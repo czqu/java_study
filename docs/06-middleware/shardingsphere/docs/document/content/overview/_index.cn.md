@@ -76,7 +76,7 @@ ShardingSphere-Proxy 定位为透明化的数据库代理端，通过实现数�
 
 ShardingSphere 采用 Database Plus 设计哲学，该理念致力于构建数据库上层的标准和生态，在生态中补充数据库所缺失的能力。
 
-![Design](https://shardingsphere.apache.org/document/current/img/design_cn.png)
+![Design](../../../../../../_assets/172aa0466ce1021109766cac.webp)
 
 ### 连接：打造数据库上层标准
 
@@ -88,7 +88,7 @@ ShardingSphere 采用 Database Plus 设计哲学，该理念致力于构建数�
 
 ### 可插拔：构建数据库功能生态
 
-![ShardingSphere Architecture](https://shardingsphere.apache.org/document/current/img/overview_cn.png)
+![ShardingSphere Architecture](../../../../../../_assets/08a15acd0308723e78b3aec4.png)
 
 Apache ShardingSphere 的可插拔架构划分为 3 层，它们是：L1 内核层、L2 功能层、L3 生态层。
 
@@ -122,7 +122,7 @@ ShardingSphere-JDBC 定位为轻量级 Java 框架，在 Java 的 JDBC 层提供
 - 支持任何第三方的数据库连接池，如：DBCP, C3P0, BoneCP, HikariCP 等；
 - 支持任意实现 JDBC 规范的数据库，目前支持 MySQL，PostgreSQL，Oracle，SQLServer 以及任何可使用 JDBC 访问的数据库。
 
-![ShardingSphere-JDBC Architecture](https://shardingsphere.apache.org/document/current/img/shardingsphere-jdbc_v3.png)
+![ShardingSphere-JDBC Architecture](../../../../../../_assets/dc53f33f6e7328d66a1ea383.webp)
 
 |       | ShardingSphere-JDBC | ShardingSphere-Proxy |
 |-------|---------------------|----------------------|
@@ -142,7 +142,7 @@ ShardingSphere-Proxy 定位为透明化的数据库代理端，通过实现数�
 - 兼容 MariaDB 等基于 MySQL 协议的数据库，以及 openGauss 等基于 PostgreSQL 协议的数据库；
 - 适用于任何兼容 MySQL/PostgreSQL 协议的的客户端，如：MySQL Command Client, MySQL Workbench, Navicat 等。
 
-![ShardingSphere-Proxy Architecture](https://shardingsphere.apache.org/document/current/img/shardingsphere-proxy_v2.png)
+![ShardingSphere-Proxy Architecture](../../../../../../_assets/9a588192cebe13948dae6110.webp)
 
 |       | ShardingSphere-JDBC | ShardingSphere-Proxy |
 |-------|---------------------|----------------------|
@@ -161,7 +161,7 @@ ShardingSphere-Proxy 提供静态入口以及异构语言的支持，独立于�
 Apache ShardingSphere 是多接入端共同组成的生态圈。
 通过混合使用 ShardingSphere-JDBC 和 ShardingSphere-Proxy，并采用同一注册中心统一配置分片策略，能够灵活的搭建适用于各种场景的应用系统，使得架构师更加自由地调整适合于当前业务的最佳系统架构。
 
-![ShardingSphere Hybrid Architecture](https://shardingsphere.apache.org/document/current/img/shardingsphere-hybrid-architecture_v2.png)
+![ShardingSphere Hybrid Architecture](../../../../../../_assets/c335b3abfb4d3fd443b65a5c.webp)
 
 ## 运行模式
 
@@ -183,7 +183,7 @@ Apache ShardingSphere 提供了两种运行模式，分别是单机模式和集�
 
 ## 线路规划
 
-![Roadmap](https://shardingsphere.apache.org/document/current/img/roadmap_cn.png)
+![Roadmap](../../../../../../_assets/a18dd89710a124b3e8296fe4.png)
 
 ## 如何参与
 

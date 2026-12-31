@@ -300,7 +300,7 @@ public class DefaultCircuitBreaker implements CircuitBreaker {
 
 ## क्लास डायग्राम
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/circuit-breaker/etc/circuit-breaker.urm.png "Circuit Breaker class diagram")
+![alt text](../../../../../_assets/153d25ce786e37e8a7ffdf84.webp "Circuit Breaker class diagram")
 
 ## प्रयोज्यता
 

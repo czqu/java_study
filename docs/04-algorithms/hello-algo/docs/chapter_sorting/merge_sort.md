@@ -5,7 +5,7 @@
 1. **划分阶段**：通过递归不断地将数组从中点处分开，将长数组的排序问题转换为短数组的排序问题。
 2. **合并阶段**：当子数组长度为 1 时终止划分，开始合并，持续地将左右两个较短的有序数组合并为一个较长的有序数组，直至结束。
 
-![归并排序的划分与合并阶段](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_overview.svg)
+![归并排序的划分与合并阶段](../../../../_assets/2f63d1de42d44ff7bcc05361.svg)
 
 ## 算法流程
 
@@ -17,34 +17,34 @@
 “合并阶段”从底至顶地将左子数组和右子数组合并为一个有序数组。需要注意的是，从长度为 1 的子数组开始合并，合并阶段中的每个子数组都是有序的。
 
 === "<1>"
-    ![归并排序步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step1.svg)
+    ![归并排序步骤](../../../../_assets/4cba0be2c271708d440c6e4f.svg)
 
 === "<2>"
-    ![merge_sort_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step2.svg)
+    ![merge_sort_step2](../../../../_assets/aa72676946e32084b77673eb.svg)
 
 === "<3>"
-    ![merge_sort_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step3.svg)
+    ![merge_sort_step3](../../../../_assets/36f23af88dd483f647548c02.svg)
 
 === "<4>"
-    ![merge_sort_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step4.svg)
+    ![merge_sort_step4](../../../../_assets/3dd1a8ed4f1c4d22e4d56eb4.svg)
 
 === "<5>"
-    ![merge_sort_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step5.svg)
+    ![merge_sort_step5](../../../../_assets/185696a2896fd9ae486eecd6.svg)
 
 === "<6>"
-    ![merge_sort_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step6.svg)
+    ![merge_sort_step6](../../../../_assets/35a51f3940b0ba25f8031aaa.svg)
 
 === "<7>"
-    ![merge_sort_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step7.svg)
+    ![merge_sort_step7](../../../../_assets/876257e3257ecb18183fc374.svg)
 
 === "<8>"
-    ![merge_sort_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step8.svg)
+    ![merge_sort_step8](../../../../_assets/0258812285cee067f956407e.svg)
 
 === "<9>"
-    ![merge_sort_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step9.svg)
+    ![merge_sort_step9](../../../../_assets/e8c685153c3bc996b2cc2099.svg)
 
 === "<10>"
-    ![merge_sort_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/merge_sort.assets/merge_sort_step10.svg)
+    ![merge_sort_step10](../../../../_assets/756370e78b60137337c83870.svg)
 
 观察发现，归并排序与二叉树后序遍历的递归顺序是一致的。
 

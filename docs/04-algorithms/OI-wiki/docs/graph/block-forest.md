@@ -44,7 +44,7 @@ author: GitPinkRabbit, Early0v0, Backl1ght, mcendu, ksyx, iamtwz, Xeonacid, kenl
 
 下面的图显示了一张图对应的点双和圆方树形态．[^ref2]
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/block-forest1.svg)![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/block-forest2.svg)![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/block-forest3.svg)
+![](../../../../_assets/74a7b51d51ee18a12ded4be7.svg)![](../../../../_assets/f660858d5020711c98263bd2.svg)![](../../../../_assets/cbaf1f866463f3792c308885.svg)
 
 圆方树的点数小于 $2n$，这是因为割点的数量小于 $n$，所以请注意各种数组大小要开两倍．
 
@@ -68,7 +68,7 @@ author: GitPinkRabbit, Early0v0, Backl1ght, mcendu, ksyx, iamtwz, Xeonacid, kenl
 `low[u]` 存储的是节点 $u$ 的 DFS 树中的子树中的某个点 $v$ 通过 **最多一次返祖边或向父亲的树边** 能访问到的点的 **最小** DFS 序．  
 如果没有听说过 Tarjan 算法可能会有点难理解，让我们举个例子吧：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/block-forest4.svg)
+![](../../../../_assets/8120a6041286058aba50e32e.svg)
 
 （可以发现这张图其实和上面图片中的图等价）  
 这里树边从上至下用直线画出，返祖边从下至上用曲线画出．节点的编号便是它的 DFS 序．
@@ -132,7 +132,7 @@ author: GitPinkRabbit, Early0v0, Backl1ght, mcendu, ksyx, iamtwz, Xeonacid, kenl
 
 这个例子对应的图（包含了重边和孤立点的情况）：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/block-forest5.svg)
+![](../../../../_assets/b861d48e63141920533ec30a.svg)
 
 ## 例题
 

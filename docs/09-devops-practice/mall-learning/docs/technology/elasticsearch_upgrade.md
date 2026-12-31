@@ -23,11 +23,11 @@
 
 - 然后在项目的`External Libraries`中搜索`elasticsearch`，可以发现`elasticsearch-7.6.2.jar`这个依赖；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_upgrade_01.png)
+![](../../../../_assets/06b63793a5dce56599481102.png)
 
 - 然后打开其中的`MANIFEST.MF`文件，通过jar包中的`X-Compile-Elasticsearch-Version`属性，我们可以找到兼容的Elasticsearch版本号为`7.6.2`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_upgrade_02.png)
+![](../../../../_assets/97b43709d651ac32de1dbaea.png)
 
 - 之前还有试过两个版本`6.2.2`版本和`7.4.0`版本，发现与SpringBoot 2.3.0 都有兼容性问题，所以选择合适的版本很重要！
 
@@ -39,7 +39,7 @@
 
 - 在`application.yml`中，原来我们用来配置Elasticsearch访问路径和集群名称的配置已经不建议使用了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_upgrade_03.png)
+![](../../../../_assets/ad70d34530b6391fcde7fb0c.png)
 
 - 取而代之的是直接配置Elasticsearch的rest访问地址；
 
@@ -52,11 +52,11 @@ spring:
 
 - 其实最大的问题还是ElasticsearchTemplate已经过时了，不建议使用了，之前复杂的数据操作用到了它；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_upgrade_04.png)
+![](../../../../_assets/91bd8141ed0b7746a6489c2f.png)
 
 - 推荐使用的是ElasticsearchRestTemplate，这大概就是修改`application.yml`中那两个配置的原因了，修改为使用ElasticsearchRestTemplate后，我们可以发现原来ElasticsearchTemplate的`query()`方法已经没有了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_upgrade_05.png)
+![](../../../../_assets/4dca3039fa719e7e6fd0d799.png)
 
 - 可以使用ElasticsearchRestTemplate的`search()`方法来代替，原来的复杂查询将有以下改进；
 
@@ -98,11 +98,11 @@ java.lang.ClassCastException: org.elasticsearch.search.aggregations.bucket.neste
 
 - 我们对该问题进行修复，主要就是原来的`Terms`对象都被改为了`ParsedTerms`相关对象，比如说StringTerms被改为了ParsedStringTerms对象，具体对比如下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_upgrade_06.png)
+![](../../../../_assets/54d04fcb17e80e04bd212bb0.png)
 
 - 我们还发现原来使用的ElasticsearchRepository的`search()`方法也过时了，不建议使用了，我们以前用它做了一些复杂查询；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elasticsearch_upgrade_07.png)
+![](../../../../_assets/29b068ca8cf38140e3a758d4.png)
 
 - 我们可以改用ElasticsearchRestTemplate的`search()`方法来实现，具体实现对比如下；
 

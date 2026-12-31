@@ -107,7 +107,7 @@ costs more memory. However, the approximation is virtually equivalent for an
 application using Redis. This figure compares
 the LRU approximation used by Redis with true LRU.
 
-![LRU comparison](https://raw.githubusercontent.com/redis/redis-doc/1044224477fceacc5af56a636b0a7495d19e533c/docs/reference/eviction/lru_comparison.png)
+![LRU comparison](../../../../../_assets/39db2d651eee5ce77666d9ad.webp)
 
 The test to generate the above graphs filled a Redis server with a given number of keys. The keys were accessed from the first to the last. The first keys are the best candidates for eviction using an LRU algorithm. Later more 50% of keys are added, in order to force half of the old keys to be evicted.
 

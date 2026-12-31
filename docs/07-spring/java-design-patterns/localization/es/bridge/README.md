@@ -195,7 +195,7 @@ The item's glow fades.
 
 ## Diagrama de Clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/bridge/etc/bridge.urm.png "Bridge diagrama de clases")
+![alt text](../../../../../_assets/1e709c164259919f9177883f.webp "Bridge diagrama de clases")
 
 ## Aplicabilidad
 

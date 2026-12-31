@@ -25,7 +25,7 @@ Pulsar IO connectors come in two types:
 
 This diagram illustrates the relationship between source, Pulsar, and sink:
 
-![Pulsar IO diagram](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/pulsar-io.png "Pulsar IO connectors (sources and sinks)")
+![Pulsar IO diagram](../../../_assets/a1421ac2af151cfe58927bef.webp "Pulsar IO connectors (sources and sinks)")
 
 
 ### Source

@@ -15,7 +15,7 @@ tag:
 避免昂贵资源的重新获取。资源保留其身份，保留在某些快速访问的存储中，并被重新使用以避免再次获取它们。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/dirty-flag/etc/dirty-flag.png "Dirty Flag")
+![alt text](../../../../../_assets/746f1b901b1204de6c54e5d8.png "Dirty Flag")
 
 ## 适用性
 在以下情况下使用脏标志模式

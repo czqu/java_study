@@ -11,7 +11,7 @@ tags:
   - "Mobile Payments"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0002-apple-pay.jpg)
+![](../../../../_assets/e6337a88c670a9c3c67b65eb.webp)
 
 The diagram above shows the differences. Both approaches are very secure, but the implementations are different. To understand the difference, we break down the process into two flows.
 

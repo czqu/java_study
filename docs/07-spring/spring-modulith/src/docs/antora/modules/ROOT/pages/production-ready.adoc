@@ -189,7 +189,7 @@ This will cause all Spring components that are part of the application module's 
 A sample invocation trace can be seen below:
 
 .A sample module invocation trace
-image::https://raw.githubusercontent.com/spring-projects/spring-modulith/9115f1d89ff292f97c2d5db7f771d3611af9834b/src/docs/antora/modules/ROOT/assets/images/observability.png[]
+image::../../../../../../../../_assets/fc44e3cdb957e85c06611f9b.webp[]
 
 In this particular case, triggering the payment changes the state of the order which then causes an order completion event being triggered.
 This gets picked up asynchronously by the engine that triggers another state change on the order, works for a couple of seconds and triggers the final state change on the order in turn.

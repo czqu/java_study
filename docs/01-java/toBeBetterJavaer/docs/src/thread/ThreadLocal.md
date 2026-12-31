@@ -223,7 +223,7 @@ Entry 继承了弱引用 `WeakReference<ThreadLocal<?>>`，它的 value 字段�
 
 这里我们可以用一张图来理解下 Thread、ThreadLocal、ThreadLocalMap、Entry 之间的关系：
 
-![ThreadLocal各引用间的关系](https://cdn.paicoding.com/tobebetterjavaer/images/thread/ThreadLocal-01.png)
+![ThreadLocal各引用间的关系](../../../../../_assets/84a09a7e32db077b8bebb49b.webp)
 
 上图中的实线表示强引用，虚线表示弱引用。每个线程都可以通过 ThreadLocals 获取到 ThreadLocalMap，而 ThreadLocalMap 实际上就是一个以 ThreadLocal 实例为 key，任意对象为 value 的 Entry 数组。
 
@@ -243,7 +243,7 @@ Entry 继承了弱引用 `WeakReference<ThreadLocal<?>>`，它的 value 字段�
 
 哈希表是基于数组的，每个数组元素被称为一个“桶”（Bucket），桶中存储了键值对（Key-Value Pair），键是通过哈希函数生成的，理想的哈希函数可以均匀分布键，从而最大限度地减少冲突。
 
-![](https://cdn.paicoding.com/stutymore/ThreadLocal-20230822202300.png)
+![](../../../../../_assets/5821ca1beb5f605d649f538f.webp)
 
 理想的哈希函数可以均匀分布键，从而最大限度地减少冲突。当两个或多个键的哈希值相同（即映射到同一个桶）时，称之为哈希冲突。常见的解决策略有拉链法和开放地址法。
 
@@ -251,7 +251,7 @@ Entry 继承了弱引用 `WeakReference<ThreadLocal<?>>`，它的 value 字段�
 
 在讲 [HashMap](https://javabetter.cn/collection/hashmap.html) 的时候，我们详细讲过拉链法，相信大家都还有印象，我们这里简单回顾一下：当某项关键字通过哈希后落到哈希表中的某个位置，把该条数据添加到链表中，其他同样映射到这个位置的数据项也只需要添加到链表中。下面是示意图：
 
-![](https://cdn.paicoding.com/stutymore/ThreadLocal-20230822202707.png)
+![](../../../../../_assets/86d793b084d838d3d1cb052c.webp)
 
 #### 开放地址法
 
@@ -261,7 +261,7 @@ Entry 继承了弱引用 `WeakReference<ThreadLocal<?>>`，它的 value 字段�
 
 例如我们将数88经过哈希函数后得到的数组下标是16，但是在数组下标为16的地方已经存在元素，那么就找17，17还存在元素就找18，一直往下找，直到找到空白地方存放元素。我们来看下面这张图：
 
-![](https://cdn.paicoding.com/stutymore/ThreadLocal-20230822203134.png)
+![](../../../../../_assets/90b0ac8c2fdce0db638435a6.webp)
 
 我们向哈希表中添加一个元素钱多多，钱多多经过哈希函数后得到的数组下标为0，但是在0的位置已经有张三了，所以下标往前移，直到下标4才为空，所以就将元素钱多多添加到数组下标为4的地方。
 
@@ -271,7 +271,7 @@ Entry 继承了弱引用 `WeakReference<ThreadLocal<?>>`，它的 value 字段�
 
 二次探测是防止聚集产生的一种尝试，思想是探测相隔较远的单元，而不是和原始位置相邻的单元。在线性探测中，如果哈希函数得到的原始下标是x，线性探测就是x+1,x+2,x+3......，以此类推，而在二次探测中，探测过程是x+1,x+4,x+9,x+16,x+25......,以此类推，到原始距离的步数平方，为了方便理解，我们来看下面这张图。
 
-![](https://cdn.paicoding.com/stutymore/ThreadLocal-20230822203306.png)
+![](../../../../../_assets/d72350fe84b18ee28d31199d.webp)
 
 在线性探测中我们找到钱多多的存储位置需要经过4步。在二次探测中，每次是原始距离步数的平方，所以我们只需要两次就找到钱多多的存储位置。
 
@@ -290,7 +290,7 @@ Entry 继承了弱引用 `WeakReference<ThreadLocal<?>>`，它的 value 字段�
 
 示意图如下：
 
-![](https://cdn.paicoding.com/stutymore/ThreadLocal-20230822203619.png)
+![](../../../../../_assets/e7fe16fa8e91060bbd84aa55.webp)
 
 **ThreadLocalMap 是使用开放地址法来处理哈希冲突的**，和 HashMap 不同，之所以采用不同的方式主要是因为：
 
@@ -383,11 +383,11 @@ ThreadLocal 的 hashCode 是通过 `nextHashCode()` 方法获取的，该方法�
 
 在向ThreadLocalMap添加新条目时，可以检查是否有“脏”Entry（键为null的Entry），并用新的条目替换它。这就是源码中的replaceStaleEntry方法所做的事情。
 
-![](https://cdn.paicoding.com/stutymore/ThreadLocal-20230822211802.png)
+![](../../../../../_assets/ca058085bfdc51fbe48d9fca.webp)
 
 在某些操作过程中（例如添加、获取等），可以增加额外的清理操作来扫描并移除“脏”Entry。这可以通过遍历哈希表，并删除那些键为null的条目来实现。源码中的cleanSomeSlots方法就是这样一个例子。
 
-![](https://cdn.paicoding.com/stutymore/ThreadLocal-20230822212010.png)
+![](../../../../../_assets/66d02ca5c4dcf4a5f4e9f5e1.webp)
 
 #### 05、如何进行扩容？
 
@@ -627,4 +627,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 [加入二哥的编程星球](https://javabetter.cn/thread/)，在星球的第二个置顶帖「[知识图谱](https://javabetter.cn/thread/)」里就可以获取 PDF 版本。
 
-![二哥的并发编程进阶之路获取方式](https://cdn.paicoding.com/stutymore/mianshi-20240723112714.png)
+![二哥的并发编程进阶之路获取方式](../../../../../_assets/ac84250d8215109331d86952.webp)

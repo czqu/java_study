@@ -105,7 +105,7 @@ Service Mesh 在业界得到了广泛的传播与认可，并被认为是下一�
 
 为了解决 Sidecar 引入的相关成本问题，Dubbo 引入了另一种变相的 Mesh 架构 - Proxyless Mesh，顾名思义，Proxyless Mesh 就是指没有 Sidecar 的部署，转而由 Dubbo SDK 直接与控制面交互，其架构图如下
 
-![//imgs/v3/concepts/proxyless-mesh.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/proxyless-mesh.png)
+![//imgs/v3/concepts/proxyless-mesh.png](../../../../../_assets/efffd4f1cf252fe050f630ca.webp)
 
 > 在 Istio Proxyless Mesh 架构中，agent 是必须的，agent 主要来负责初始化和与控制面的通信。但是在 Dubbo Proxyless Mesh 架构中不是必须的，Dubbo SDK 可以直接与控制面进行交互。
 

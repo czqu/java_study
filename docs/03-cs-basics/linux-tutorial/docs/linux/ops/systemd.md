@@ -47,7 +47,7 @@ Systemd 的优点是功能强大，使用方便，缺点是体系庞大，非常
 simple, keep stupid"
 的[Unix 哲学](http://www.ruanyifeng.com/blog/2009/06/unix_philosophy.html)。
 
-![img](http://www.ruanyifeng.com/blogimg/asset/2016/bg2016030703.png)
+![img](../../../../../_assets/5d2b35ae8d8f7c2edf4408a3.png)
 
 （上图为 Systemd 架构图）
 

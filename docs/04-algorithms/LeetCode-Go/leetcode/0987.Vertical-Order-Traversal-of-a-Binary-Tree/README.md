@@ -13,7 +13,7 @@ Return *the **vertical order traversal** of the binary tree*.
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/01/29/vtree1.jpg](https://assets.leetcode.com/uploads/2021/01/29/vtree1.jpg)
+![https://assets.leetcode.com/uploads/2021/01/29/vtree1.jpg](../../../../_assets/7f72395e425ce1af2d0bf344.webp)
 
 ```
 Input: root = [3,9,20,null,null,15,7]
@@ -27,7 +27,7 @@ Column 2: Only node 7 is in this column.
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2021/01/29/vtree2.jpg](https://assets.leetcode.com/uploads/2021/01/29/vtree2.jpg)
+![https://assets.leetcode.com/uploads/2021/01/29/vtree2.jpg](../../../../_assets/29e270cfbd612eca1e8baa41.webp)
 
 ```
 Input: root = [1,2,3,4,5,6,7]
@@ -45,7 +45,7 @@ Column 2: Only node 7 is in this column.
 
 **Example 3:**
 
-![https://assets.leetcode.com/uploads/2021/01/29/vtree3.jpg](https://assets.leetcode.com/uploads/2021/01/29/vtree3.jpg)
+![https://assets.leetcode.com/uploads/2021/01/29/vtree3.jpg](../../../../_assets/09fab6699f12dfa7732be8aa.webp)
 
 ```
 Input: root = [1,2,3,4,6,5,7]

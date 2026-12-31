@@ -11,7 +11,7 @@ architecture design was discussed, using the following diagram as a
 guide:
 
 .Batch Stereotypes
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/spring-batch-reference-model.png[Figure 2.1: Batch Stereotypes, scaledwidth="60%"]
+image::../../../../../../_assets/779bfa7c19bdc6cb5ec869e5.webp[Figure 2.1: Batch Stereotypes, scaledwidth="60%"]
 
 While the `Job` object may seem like a simple
 container for steps, you must be aware of many configuration options.

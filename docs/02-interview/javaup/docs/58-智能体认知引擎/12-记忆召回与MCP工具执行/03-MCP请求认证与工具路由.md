@@ -14,6 +14,6 @@ import VipInline from '@site/src/components/VipInline';
 
 MCP 列表里还有 `memory_capture`、`memory_feedback`、`memory_export`、`memory_import`，它们分别进入记忆写入、反馈和导入导出链路。本目录主要讲召回和只读工具，所以这里只说明它们参与同一套路由与 scope 校验，具体业务留给对应章节。
 
-![MCP HTTP 到工具调用](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/agent-up-memory/%E8%AE%B2%E8%A7%A3/12-%E8%AE%B0%E5%BF%86%E5%8F%AC%E5%9B%9E%E4%B8%8EMCP%E5%B7%A5%E5%85%B7%E6%89%A7%E8%A1%8C/03-A-mcp-call-chain.drawio.png)
+![MCP HTTP 到工具调用](../../../../../_assets/82854cf7ca96c16ddca81f91.webp)
 
 <VipInline />

@@ -274,7 +274,7 @@
 
 在阿里巴巴Java开发手册中，对于POJO中如何选择变量的类型也有着一些规定：
 
-<img src="http://www.hollischuang.com/wp-content/uploads/2018/12/640.jpeg" alt="" width="1080" height="445" class="aligncenter size-full wp-image-3558" />
+<img src="../../../../../_assets/fc96e9cd501bfc56b2823c97.webp" alt="" width="1080" height="445" class="aligncenter size-full wp-image-3558" />
 
 这里建议我们使用包装类型，原因是什么呢？
 
@@ -299,12 +299,12 @@
 
 本文围绕布尔类型的变量定义的类型和命名展开了介绍，最终我们可以得出结论，在定义一个布尔类型的变量，尤其是一个给外部提供的接口返回值时，要使用success来命名，阿里巴巴Java开发手册建议使用封装类来定义POJO和RPC返回值中的变量。但是这不意味着可以随意的使用null，我们还是要尽量避免出现对null的处理的。
 
- [1]: http://www.hollischuang.com/wp-content/uploads/2018/12/15449439364854.jpg
+ [1]: ../../../../../_assets/224774422aa016c87251185f.webp
  [2]: https://download.oracle.com/otndocs/jcp/7224-javabeans-1.01-fr-spec-oth-JSpec/
- [3]: http://www.hollischuang.com/wp-content/uploads/2018/12/15449455942045.jpg
+ [3]: ../../../../../_assets/edba2717069978387a67563e.webp
  [4]: http://www.hollischuang.com/archives/1150
- [5]: http://www.hollischuang.com/wp-content/uploads/2018/12/15449492627754.jpg
+ [5]: ../../../../../_assets/af203c0282ae1756acb624ee.webp
  [6]: http://www.hollischuang.com/archives/2700
  [7]: http://www.hollischuang.com/archives/883
  [8]: http://www.hollischuang.com/archives/74
- [9]: http://www.hollischuang.com/wp-content/uploads/2018/12/15449430847727.jpg
+ [9]: ../../../../../_assets/17af8c610d732ea28d6bde92.webp

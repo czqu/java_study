@@ -11,7 +11,7 @@ tags:
   - "Data Persistence"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0214-how-redis-presists-data.png)
+![](../../../../_assets/a8db228350b67a137803b59a.webp)
 
 Redis is an in-memory database. If the server goes down, the data will be lost.
 

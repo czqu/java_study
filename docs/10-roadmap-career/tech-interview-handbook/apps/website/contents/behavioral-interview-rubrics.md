@@ -128,7 +128,7 @@ Example Responses:
 
 After the interview, the interviewer will compile their feedback and give a hire/no-hire recommendation as well as the candidate’s seniority. The hire/no-hire decision is given as a spectrum, ranging from low confidence to high confidence. This is illustrated below:
 
-![The spectrum of the no-hire to hire interviewing decision overlayed on the interviewer's confidence](https://raw.githubusercontent.com/yangshun/tech-interview-handbook/8c005d83f117e1341b30c9bdd377e3d8a80bf086/apps/website/static/img/interview-hire-spectrum.jpg)
+![The spectrum of the no-hire to hire interviewing decision overlayed on the interviewer's confidence](../../../../../_assets/7e92c00f47b9d5ef177c3434.webp)
 
 The recommendation is compiled from the signals the interviewer collected on the eight focus areas. Typically, this looks like the following:
 

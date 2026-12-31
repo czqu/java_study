@@ -92,7 +92,7 @@ Compaction 的目标是提升查询性能，因此优先选择 Compaction Score 
 
 ## 4. Compaction 流程
 
-![compaction_workflow](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/compaction_workflow.png)
+![compaction_workflow](../../../../../_assets/8c75fe3f7bb1133a5f44f7f5.webp)
 
 Compaction 的执行流程采用 生产者-消费者模型：
 1. Tablet 扫描与任务生成

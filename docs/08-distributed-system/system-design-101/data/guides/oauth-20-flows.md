@@ -11,7 +11,7 @@ tags:
   - "Authorization"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0112-oauth-flows.png)
+![](../../../../_assets/d778dcb2b064de68e254f5f3.webp)
 
 ## Authorization Code Flow
 

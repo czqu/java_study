@@ -28,13 +28,13 @@
 
 只有在前端路由中配置了的菜单，在管理后台添加后才会显示，否则没有效果。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_question_01.png)
+![](../../../../_assets/b676532496811c747e500b58.png)
 
 ### 前端路由中修改了菜单名称，为什么还是原来的名称？
 
 菜单名称、图标、是否隐藏都是由管理后台配置的，当管理后台配置好后，前端修改是无效的。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_question_02.png)
+![](../../../../_assets/56ab03c27d5f7fc9c3a7ec3f.png)
 
 ### mall-swarm项目中的权限管理功能是如何实现的？
 
@@ -71,17 +71,17 @@ secure:
 
 还有一点需要注意的是由于`/mall-admin/admin/info`接口配置已经不在白名单中了，所以需要登录的用户需要配置该接口的相应资源，否则会无法登录。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_question_03.png)
+![](../../../../_assets/4180e966d4ba769c673630b4.png)
 
 ### mall-swarm项目如何访问需要登录认证的接口？
 
 由于项目中存在两套不同的用户体系，后台用户和前台用户，认证中心对多用户体系也有所支持。如何访问需要登录的接口，先调用认证中心接口获取token，不同体系下的用户需要传入不同的`client_id`和`client_secret`，后台用户为`admin-app:123456`，前台用户为`portal-app:123456`。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_question_04.png)
+![](../../../../_assets/2123d5354f653e19a1c1dbf2.png)
 
 然后将token添加到请求头中，即可访问需要权限的接口了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_permission_question_05.png)
+![](../../../../_assets/1f8d535423a0c4df567b1351.png)
 
 当然对原来的登录接口也做了兼容处理，分别会从内部调用认证中心获取Token，依然可以使用。
 

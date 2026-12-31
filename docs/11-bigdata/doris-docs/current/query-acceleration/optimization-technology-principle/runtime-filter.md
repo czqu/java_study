@@ -48,7 +48,7 @@ where c_nation = "china"
 
 执行计划主体是一个 Join：
 
-![Join Runtime Filter](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/join-runtime-filter-1.jpg)
+![Join Runtime Filter](../../../../../_assets/155010f4ff9691d65e7ce48d.webp)
 
 在没有 JRF 的情况下，Scan 节点会扫描 orders 表全部 1 亿行，Join 节点对其做 Hash Probe 后生成结果。
 
@@ -68,7 +68,7 @@ where c_nation = "china" and o_custkey in (c001, c003)
 
 优化后的执行计划：
 
-![join-runtime-filter-2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/join-runtime-filter-2.jpg)
+![join-runtime-filter-2](../../../../../_assets/1726aa91c1d5da0470b75f97.webp)
 
 参与 Join 的 orders 行数从 1 亿降至 40 万，查询速度大幅提升。
 
@@ -87,7 +87,7 @@ where c_nation = "china" and o_custkey in (c001, c003)
 
 生成 Global JRF 的流程：
 
-![Global JRF](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/global-JRF.jpg)
+![Global JRF](../../../../../_assets/f97bff6e7c9ef54526ba8fa0.webp)
 
 ### Filter 类型
 

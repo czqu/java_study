@@ -10,7 +10,7 @@ weight: 1
 
 
 
-![image](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-service-governance.jpg)
+![image](../../../../../../../_assets/231d399e27e35235341d5d9a.webp)
 
 在大规模服务化之前，应用可能只是通过 RMI 或 Hessian 等工具，简单的暴露和引用远程服务，通过配置服务的URL地址进行调用，通过 F5 等硬件进行负载均衡。
 

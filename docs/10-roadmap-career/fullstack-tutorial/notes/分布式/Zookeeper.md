@@ -33,7 +33,7 @@
 假如要保证分布式系统的高数据一致性，则服务端之间一定要在同步后才能开放给客户端进行新的读写操作。即通过加锁同步操作使其可以被看成是一个原子的操作，而在锁定期间，服务端是无法提供服务的，这样服务端是无法做到高可用的，也就违背了Availability。
 假如要保证分布式系统的高可用性，则服务端必须无时无刻给客户端提供服务。而服务端间数据同步的操作由于受到网络等因素的影响，无法实时的进行同步数据，假如服务器A上的数据进行了修改而尚未同步到服务器B上，所以此时服务器B所提供的数据就不是最新的，因而违反了Consistency 。
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/%E5%88%86%E5%B8%83%E5%BC%8F/assets/CAP.jpg" width=""/></div>
+<div align="center"><img src="../../../../_assets/4fe95d9e982d510236368dfc.jpg" width=""/></div>
 
 ## Zookeeper概述
 

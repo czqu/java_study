@@ -1,4 +1,4 @@
-<div class="cover-main"><img width="180px" src="https://raw.githubusercontent.com/hollischuang/toBeTopJavaer/4173f8a806c130d2ae6c71b678a06bb63c9213bb/docs/icon/icon.JPG">
+<div class="cover-main"><img width="180px" src="../../../_assets/49fd3e8288c819948501ab4b.webp">
 
 <h1 id="toBeTopJavaer">
 <a><span>To Be Top Javaer  -  Java工程师成神之路</span></a></h1>

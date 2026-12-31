@@ -57,7 +57,7 @@ enumIvoryTower2=com.iluwatar.singleton.EnumIvoryTower@1221555852
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/singleton/etc/singleton.urm.png "Singleton pattern class diagram")
+![alt text](../../../../../_assets/9d13c98dc1ca75dbc0bb31a3.webp "Singleton pattern class diagram")
 
 ## 适用性
 

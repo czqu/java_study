@@ -9,7 +9,7 @@
 CAP 定理（Consistency、Availability、Partition Tolerance Theorem），也称为 Brewer 定理，起源于在 2000 年 7 月，是加州大学伯克利分校的 Eric Brewer 教授于“ACM 分布式计算原理研讨会（PODC）”上提出的一个猜想。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/transaction/images/cap.png)
+![](../../../../../_assets/2c95c0058b4e548c60976d8d.webp)
 图 3-5 [CAP 理论原稿](https://people.eecs.berkeley.edu/~brewer/cs262b-2004/PODC-keynote.pdf)（那时候还只是猜想）
 :::
 

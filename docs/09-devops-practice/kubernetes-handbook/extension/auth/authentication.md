@@ -93,7 +93,7 @@ ServiceAccount 是 Kubernetes 自动生成的，并会自动挂载到容器的 `
 
 OpenID 提供了 OAuth2 的认证机制，是很多云服务商（如 GCE、Azure 等）的首选认证方法。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/oidc%20%282%29.png)
+![](../../../../_assets/7164bfb4942bbfe0dfa8b986.webp)
 
 使用 OpenID 认证，API Server 需要配置
 

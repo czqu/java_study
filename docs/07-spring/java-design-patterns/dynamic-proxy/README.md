@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Dynamic Proxy sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/dynamic-proxy/etc/dynamic-proxy-sequence-diagram.png)
+![Dynamic Proxy sequence diagram](../../../_assets/69e0b27c609e7a3a47cb7941.webp)
 
 ## Programmatic Example of Dynamic Proxy Pattern in Java
 

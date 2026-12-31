@@ -16,7 +16,7 @@ Streaming data from such a scraper enables Global View use cases by allowing you
 The Agent mode optimizes Prometheus for the remote write use case. It disables querying, alerting, and local storage and replaces it with a customized TSDB WAL. Everything else stays the same: scraping logic, service discovery, and related configuration. It can be used as a drop-in replacement for Prometheus if you want to just forward your data to a remote Prometheus server or any other Remote-Write-compliant project. 
 
 In essence, it looks like this:
-![Prometheus Agent Remote Write](https://raw.githubusercontent.com/prometheus/prometheus/cd2d6af3ef6ac7f206541a03581df807ad6aff1f/docs/images/prometheus_agent.png)
+![Prometheus Agent Remote Write](../../../../_assets/1e61a6b0f1c6960e9d873ae0.webp)
 
 ### Benefits of agent mode
 

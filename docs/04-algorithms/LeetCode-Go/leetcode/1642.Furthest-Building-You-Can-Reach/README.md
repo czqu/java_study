@@ -16,7 +16,7 @@ While moving from building `i` to building `i+1` (**0-indexed**),
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/10/27/q4.gif](https://assets.leetcode.com/uploads/2020/10/27/q4.gif)
+![https://assets.leetcode.com/uploads/2020/10/27/q4.gif](../../../../_assets/8be0181846b85cfb22951682.webp)
 
 ```
 Input: heights = [4,2,7,6,9,14,12], bricks = 5, ladders = 1

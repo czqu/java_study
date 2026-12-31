@@ -58,7 +58,7 @@ Doris 提供两套 Grafana Dashboard 模板，按集群的存储模式选择对�
 
 Doris 使用 [Prometheus](https://prometheus.io/) 和 [Grafana](https://grafana.com/) 进行监控数据的采集与展示。
 
-![组件](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/dashboard_overview.png)
+![组件](../../../../../_assets/20b28afbf061dfc3a7a56cbd.webp)
 
 | 组件             | 角色                                                                                                                       |
 | ---------------- | -------------------------------------------------------------------------------------------------------------------------- |
@@ -70,7 +70,7 @@ Doris 使用 [Prometheus](https://prometheus.io/) 和 [Grafana](https://grafana.
 
 ### 数据流示意
 
-![监控架构](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/monitor_arch.png)
+![监控架构](../../../../../_assets/b2a5f7d19bcd9acce9495cd4.webp)
 
 1. **Prometheus（黄色部分）**：Prometheus Server 是 Prometheus 的主进程，通过 Pull 的方式访问 Doris 节点的监控接口，然后将时序数据存入时序数据库 TSDB 中（TSDB 包含在 Prometheus 进程中，无需单独部署）。Prometheus 也支持通过搭建 [Push Gateway](https://github.com/prometheus/pushgateway) 的方式，允许被监控系统将监控数据通过 Push 的方式推到 Push Gateway，再由 Prometheus Server 通过 Pull 的方式从 Push Gateway 中获取数据。
 2. **Alertmanager**：[Alertmanager](https://github.com/prometheus/alertmanager) 为 Prometheus 报警组件，需单独部署（暂不提供方案，可参照官方文档自行搭建）。通过 Alertmanager，用户可以配置报警策略，接收邮件、短信等报警。
@@ -324,7 +324,7 @@ Dashboard 的内容可能会随版本升级不断变化，本文档不保证为�
 
 ### 顶栏
 
-![顶栏](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/dashboard_navibar.png)
+![顶栏](../../../../../_assets/ccfe479a3345adda9822e4ca.webp)
 
 | 元素           | 说明                                                                                                       |
 | -------------- | ---------------------------------------------------------------------------------------------------------- |
@@ -338,7 +338,7 @@ Dashboard 的内容可能会随版本升级不断变化，本文档不保证为�
 
 ### Row
 
-![Row](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/dashboard_row.png)
+![Row](../../../../../_assets/1906b9b4f2592b6e92e274d4.png)
 
 在 Grafana 中，Row 是一组图表的集合（如上图中的 Overview 与 Cluster Overview）。点击 Row 可对其进行折叠。当前 Dashboard 包含以下 Row（持续更新中）：
 
@@ -353,7 +353,7 @@ Dashboard 的内容可能会随版本升级不断变化，本文档不保证为�
 
 ### 图表
 
-![图表](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/dashboard_panel.png)
+![图表](../../../../../_assets/635b3cd31e8c794e11a43ea9.webp)
 
 一个典型的图表通常包含以下要素：
 

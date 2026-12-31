@@ -144,11 +144,11 @@ For an explanation of what it means for a configuration to be declarable, resolv
 
 Main source sets:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/java-library-ignore-deprecated-main.png[]
+image::../../../../../_assets/4a6459104f8da53de54f7d74.png[]
 
 Test source sets:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/java-library-ignore-deprecated-test.png[]
+image::../../../../../_assets/7dc1c7b691db8433089e732d.png[]
 
 The tables below give the full reference for each configuration shown above.
 

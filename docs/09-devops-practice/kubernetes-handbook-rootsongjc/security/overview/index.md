@@ -15,7 +15,7 @@ Kubernetes 通过多层安全机制保护集群、资源与通信安全。本文
 
 Kubernetes 安全体系由多层机制协同实现，每层针对不同安全目标提供防护能力。
 
-![Kubernetes 安全架构分层](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/security/overview/security-layers.svg)
+![Kubernetes 安全架构分层](../../../../_assets/a1f5a966a662f9fe74ea2f4e.svg)
 
 ## 认证（Authentication）
 
@@ -51,7 +51,7 @@ Kubernetes 支持多种认证方式，可同时启用：
 
 下图展示了认证到数据持久化的完整流程：
 
-![Kubernetes 认证与访问控制流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/security/overview/access-control-sequence.svg)
+![Kubernetes 认证与访问控制流程](../../../../_assets/6796c29c6c3643f0eadb6c9f.svg)
 
 ## 鉴权（Authorization）
 
@@ -78,7 +78,7 @@ RBAC 是主流鉴权方式，核心对象包括：
 - **RoleBinding**：将 Role 绑定到用户/组/服务账号（命名空间内）
 - **ClusterRoleBinding**：将 ClusterRole 绑定到用户/组/服务账号（全局）
 
-![RBAC 组件关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/security/overview/rbac-object-model.svg)
+![RBAC 组件关系](../../../../_assets/e1cca1a19f92aa328708133c.svg)
 
 #### RBAC 配置示例
 
@@ -122,7 +122,7 @@ RBAC 是主流鉴权方式，核心对象包括：
 
 准入控制器在认证与鉴权后、对象持久化前拦截请求，可校验或修改资源。
 
-![API 请求准入控制流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/security/overview/admission-control-flow.svg)
+![API 请求准入控制流程](../../../../_assets/954bad50d0110f3c09d8d0bb.svg)
 
 ### 准入控制器类型
 
@@ -193,7 +193,7 @@ resources:
 
 KMS 提供信封加密，数据密钥（DEK）由主密钥（KEK）加密，主密钥存储于外部 KMS。
 
-![KMS 信封加密流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/security/overview/kms-envelope-encryption.svg)
+![KMS 信封加密流程](../../../../_assets/ab11c0de53b1d1d03f4864b1.svg)
 
 ## 证书管理
 
@@ -203,7 +203,7 @@ Kubernetes 广泛使用 X.509 证书进行认证。CSR API 支持自动化证书
 
 CSR 资源用于请求指定签名者签发证书，流程如下：
 
-![证书签名请求流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/security/overview/csr-signing-sequence.svg)
+![证书签名请求流程](../../../../_assets/bfe262cc290917b2189a6499.svg)
 
 ### 内置签名者
 
@@ -237,7 +237,7 @@ RBAC 可结合命名空间实现细粒度权限控制，A 命名空间的 RoleBi
 
 Node authorizer 专为 kubelet 设计，仅授权其访问本节点及相关资源。
 
-![节点鉴权流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/security/overview/node-authorization.svg)
+![节点鉴权流程](../../../../_assets/6fbe67975017243b32eb62b6.svg)
 
 ### kubelet 认证与授权
 

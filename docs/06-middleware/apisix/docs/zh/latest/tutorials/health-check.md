@@ -224,7 +224,7 @@ curl -i http://127.0.0.1:9090/v1/healthcheck
 
 ### 状态转换图
 
-![image](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/health_check_node_state_diagram.png)
+![image](../../../../../../_assets/3dd86d6003e0ed56d7f5ae6e.webp)
 
 请注意，所有节点在没有初始探测的情况下都以`healthy`状态启动，计数器仅在状态更改时重置和更新。因此，当节点处于`healthy`状态且所有后续检查都成功时，`success`计数器不会更新，保持为零。
 

@@ -105,11 +105,11 @@ Apollo 配置中心支持对接多套环境，并使用统一的 Portal 页面�
 
 2. 在 **环境配置** 页面，修改 `Apollo-config-Dev` 的配置文件 `/apollo-configservice/config/application-github.properties` ，将 config 和 admin 的服务地址修改成为预期的值。
 
-![apollo-10](https://static.goodrain.com/wechat/apollo/apollo-10.png)
+![apollo-10](../../../../../_assets/dfe39fca3e77d5ba1c1cb7ac.webp)
 
 3. 分别进入`Apollo-config-Dev` `Apollo-portal-2.0.1` 的插件页面，为其出口网络治理插件修改配置，Rainbond 内置的微服务框架，通过设定的域名（Domains）来定义下游服务的访问地址。以 `Apollo-portal-2.0.1` 为例，需要配置到 `Apollo-config-Dev` `Apollo-admin-Dev` 的访问域名。
 
-![apollo-7](https://static.goodrain.com/wechat/apollo/apollo-7.png)
+![apollo-7](../../../../../_assets/3d6cdd48a66c17666d834437.webp)
 
 配置完成后点击 **更新配置**, `Apollo-portal-2.0.1` 就可以通过 apollo-config-dev 这个域名访问到 `Apollo-config-Dev`。
 
@@ -123,8 +123,8 @@ Apollo 配置中心支持对接多套环境，并使用统一的 Portal 页面�
 
 修改配置文件 `/apollo-portal/config/apollo-env.properties` ，写入 `dev` 环境的 meta 地址。
 
-![apollo-9](https://static.goodrain.com/wechat/apollo/apollo-9.png)
+![apollo-9](../../../../../_assets/59740dd11dfe9c88d5dac62d.webp)
 
 更新 `Apollo-portal-2.0.1` 组件，使所有配置生效。查看系统信息，验证环境加入完成。
 
-![apollo-11](https://static.goodrain.com/wechat/apollo/apollo-11.png)
+![apollo-11](../../../../../_assets/29e4b53843c808eea5fe0113.webp)

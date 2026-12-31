@@ -67,7 +67,7 @@ FreightPolicy local = order -> 600 + Math.max(0, order.distanceInKm() - 3) * 200
 
 你可能算出来是 6 元，产品经理却说是 8 元。差的这 2 元，就看加急费参不参加折扣。
 
-![基础运费 8 元，先加 4 元再打五折收 6 元，先打五折再加 4 元收 8 元](https://oss.javaguide.cn/github/javaguide/system-design/freight-decorator-order.webp)
+![基础运费 8 元，先加 4 元再打五折收 6 元，先打五折再加 4 元收 8 元](../../../../_assets/b62a80334ffcb2428ec9ce66.webp)
 
 加急服务和会员折扣可以叠加到原有计费规则上。可以用**装饰器模式**，接收一个运费策略，在它算出的金额上加价或打折，返回的仍然是一个运费策略。
 
@@ -96,8 +96,8 @@ static FreightPolicy halfPrice(FreightPolicy base) {
 
 在公众号「JavaGuide」后台回复 **PDF** 即可获取手册。
 
-![《设计模式》PDF 手册内容概览](https://oss.javaguide.cn/github/javaguide/system-design/design-pattern-pdf.png)
+![《设计模式》PDF 手册内容概览](../../../../_assets/8cd33d73d523fdc72842da58.webp)
 
-![JavaGuide 官方公众号](https://oss.javaguide.cn/github/javaguide/gongzhonghaoxuanchuan.png)
+![JavaGuide 官方公众号](../../../../_assets/5e0bb106ad3f8fc2932ca1b9.png)
 
 <!-- @include: @article-footer.snippet.md -->

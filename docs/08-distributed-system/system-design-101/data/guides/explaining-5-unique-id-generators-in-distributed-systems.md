@@ -11,7 +11,7 @@ tags:
   - Unique IDs
 ---
 
-![](https://assets.bytebytego.com/diagrams/0006-explaining-5-unique-id-generators-in-distributed-systems.png)
+![](../../../../_assets/5e39e893d4d6464d7e43821f.webp)
 
 The diagram below shows how they work. Each generator has its pros and cons.
 

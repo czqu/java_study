@@ -11,7 +11,7 @@ tags:
   - Software Delivery
 ---
 
-![](https://assets.bytebytego.com/diagrams/0335-ship-to-prod-tools.png)
+![](../../../../_assets/fffc1e01d15713d41e68defc.webp)
 
 The approach generally depends on the size of the company. There is no one-size-fits-all solution, but we try to provide a general overview.
 

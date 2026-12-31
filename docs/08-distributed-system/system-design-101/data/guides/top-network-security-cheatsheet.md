@@ -13,7 +13,7 @@ tags:
 
 The diagram below shows some possible network attacks in 7 OSI model layers.
 
-![](https://assets.bytebytego.com/diagrams/0049-top-network-security-cheatsheet.png)
+![](../../../../_assets/497613793f679b87fca71ea2.webp)
 
 ## Application Layer
 

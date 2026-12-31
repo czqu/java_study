@@ -27,7 +27,7 @@ This way, you can publish it to a private or public Maven repository, and then a
 
 First, let's review the three components of a plugin:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/plugin-1.png[]
+image::../../../../../_assets/a0ba27c18c91dd987c4c7996.webp[]
 
 [cols="1,1,2", options="header"]
 |===

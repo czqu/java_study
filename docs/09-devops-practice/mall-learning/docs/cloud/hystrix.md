@@ -91,15 +91,15 @@ public CommonResult getDefaultUser(@PathVariable Long id) {
 
 - 启动eureka-server、user-service、hystrix-service服务；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_01.png)
+![](../../../../_assets/2aa865f8c654802d17628783.webp)
 
 - 调用接口进行测试：[http://localhost:8401/user/testFallback/1](http://localhost:8401/user/testFallback/1)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_02.png)
+![](../../../../_assets/16ec899ddf8cc05aed69b671.png)
 
 - 关闭user-service服务重新测试该接口，发现已经发生了服务降级：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_03.png)
+![](../../../../_assets/f01dd5ef8d9ffc335a5d563e.png)
 
 
 ## @HystrixCommand详解
@@ -166,11 +166,11 @@ public CommonResult getDefaultUser2(@PathVariable Long id, Throwable e) {
 
 - 调用接口进行测试：[http://localhost:8401/user/tesException/1](http://localhost:8401/user/tesException/1)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_04.png)
+![](../../../../_assets/6443d2eac6dfb0ff0dd39f31.png)
 
 - 调用接口进行测试：[http://localhost:8401/user/tesException/1](http://localhost:8401/user/tesException/2)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_05.png)
+![](../../../../_assets/c60369a019b5f1228a083a54.webp)
 
 
 ## Hystrix的请求缓存
@@ -217,7 +217,7 @@ public String getCacheKey(Long id) {
 
 - 调用接口测试[http://localhost:8401/user/testCache/1](http://localhost:8401/user/testCache/1),这个接口中调用了三次getUserCache方法，但是只打印了一次日志，说明有两次走的是缓存：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_06.png)
+![](../../../../_assets/67fd1385ffd6f64b0775d84a.png)
 
 ### 测试移除缓存
 
@@ -246,7 +246,7 @@ public CommonResult removeCache(Long id) {
 
 - 调用接口测试[http://localhost:8401/user/testRemoveCache/1](http://localhost:8401/user/testRemoveCache/1)，可以发现有两次查询都走的是接口：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_07.png)
+![](../../../../_assets/feab92cf4b5800bd9b8289b7.webp)
 
 ### 缓存使用过程中的问题
 
@@ -337,7 +337,7 @@ public List<User> getUserByIds(List<Long> ids) {
 
 - 访问接口测试[http://localhost:8401/user/testCollapser](http://localhost:8401/user/testCollapser)，由于我们设置了100毫秒进行一次请求合并，前两次被合并，最后一次自己单独合并了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_hystrix_08.png)
+![](../../../../_assets/14beea0c6bbc4d4e99852289.png)
 
 ## Hystrix的常用配置
 

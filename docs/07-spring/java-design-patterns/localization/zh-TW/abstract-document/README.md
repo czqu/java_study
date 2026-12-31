@@ -164,7 +164,7 @@ public class Car extends AbstractDocument implements HasModel, HasPrice, HasPart
 
 ## 類別圖
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh-TW/abstract-document/etc/abstract-document.png "Abstract Document Traits and Domain")
+![alt text](../../../../../_assets/9f6a2e8d78ce215817ba5f9b.webp "Abstract Document Traits and Domain")
 
 ## 適用性
 

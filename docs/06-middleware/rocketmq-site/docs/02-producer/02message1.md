@@ -54,7 +54,7 @@ Apache RocketMQ可用于以三种方式发送消息：**同步、异步和单向
 同步发送是最常用的方式，是指消息发送方发出一条消息后，会在收到服务端同步响应之后才发下一条消息的通讯方式，可靠的同步传输被广泛应用于各种场景，如重要的通知消息、短消息通知等。
 
 
-![同步发送](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E5%90%8C%E6%AD%A5%E5%8F%91%E9%80%81.png)
+![同步发送](../../../../_assets/b71de9ea13325eea9f0658b4.webp)
 
 同步发送的整个代码流程如下：
 1. **首先会创建一个producer**。普通消息可以创建 DefaultMQProducer，创建时需要填写生产组的名称，生产者组是指同一类Producer的集合，这类Producer发送同一类消息且发送逻辑一致。
@@ -93,7 +93,7 @@ public class SyncProducer {
 
 ### 3.2 异步发送
 
-![同步发送](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E5%BC%82%E6%AD%A5%E5%8F%91%E9%80%81.png)
+![同步发送](../../../../_assets/35d252270eb1bd0fa72d5018.webp)
 
 
 异步发送是指发送方发出一条消息后，不等服务端返回响应，接着发送下一条消息的通讯方式。
@@ -157,7 +157,7 @@ public class AsyncProducer {
 
 ### 3.3 单向模式发送
 
-![同步发送](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/Oneway%E5%8F%91%E9%80%81.png)
+![同步发送](../../../../_assets/4cba3d68277fbc686cb84363.webp)
 
 
 发送方只负责发送消息，不等待服务端返回响应且没有回调函数触发，即只发送请求不等待应答。此方式发送消息的过程耗时非常短，一般在微秒级别。适用于某些耗时非常短，但对可靠性要求并不高的场景，例如日志收集。

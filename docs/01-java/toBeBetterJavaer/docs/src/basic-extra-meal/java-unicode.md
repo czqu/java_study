@@ -15,7 +15,7 @@ head:
 
 就在昨天，我在[二哥的编程星球](https://javabetter.cn/zhishixingqiu/)里看到这样一张截图，有球友反馈说支付宝的理财页面出现了中文乱码，估计不少小伙伴和我一样，都惊呆了😮！阿里这种大厂还能出现这种低级错误？
 
-![](https://cdn.paicoding.com/stutymore/java-unicode-20230408135521.png)
+![](../../../../../_assets/1b2420a7471542984cfd55c6.webp)
 
 难道昨天的人力都投入到“通义千问”的突然发布上了？
 
@@ -29,7 +29,7 @@ GPT4：中文乱码是指在计算机系统或软件中，由于字符编码不�
 
 比如说，历史上著名的“锟斤拷”同学，就是中文乱码的绝佳代言人。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/core-points/ten-06.png)
+![](../../../../../_assets/6892c5bf1bdea5c4dea03a89.webp)
 
 ### 什么是字符编码
 
@@ -41,7 +41,7 @@ GPT4：字符编码（Character Encoding）是一种规则或约定，它将字�
 
 为了让计算机能够识别和处理各种字符，需要使用字符编码来对字符进行编码和解码。常见的字符编码包括 ASCII、UTF-8、UTF-16、GBK、GB2312 等。
 
-![](https://cdn.paicoding.com/studymore/char-byte-20230322174312.png)
+![](../../../../../_assets/e3a08cd55eb1f1cbde95ec87.webp)
 
 #### **1）ASCII**
 
@@ -49,7 +49,7 @@ ASCII 码由电报码发展而来，第一版标准发布于 1963 年，最后�
 
 ASCII 码的局限在于只能显示 26 个基本拉丁字母、阿拉伯数字和英式标点符号，因此只能用于显示现代美国英语，对于其他一些语言则无能无力，比如在法语中，字母上方有注音符号，它就无法用 ASCII 码表示。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/core-points/ten-01.png)
+![](../../../../../_assets/c0a54cf6361af8202fdba76b.webp)
 
 PS：拉丁字母（也称为罗马字母）是多数欧洲语言采用的字母系统，是世界上最通行的字母文字系统，是罗马文明的成果之一。
 
@@ -57,15 +57,15 @@ PS：拉丁字母（也称为罗马字母）是多数欧洲语言采用的字母
 
 在我的印象中，可能说拉丁字母多少有些陌生，说英语字母可能就有直观的印象了。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/core-points/ten-02.png)
+![](../../../../../_assets/913e027f823ed4699a173a47.webp)
 
 阿拉伯数字，我们都很熟悉了。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/core-points/ten-03.png)
+![](../../../../../_assets/af08d4d0cc4b8c2d79cbdeb2.png)
 
 但是，阿拉伯数字并非起源于阿拉伯，而是起源于古印度。学过历史的你应该有一些印象，阿拉伯分布于西亚和北非，以阿拉伯语为主要语言，以伊斯兰教为主要信仰。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/core-points/ten-04.png)
+![](../../../../../_assets/4489e91e7b54a717f5e30bd8.webp)
 
 处在这样的地理位置，做起东亚和欧洲的一些生意就很有优势，于是阿拉伯数字就由阿拉伯人传到了欧洲，因此得名。
 
@@ -75,7 +75,7 @@ PS：拉丁字母（也称为罗马字母）是多数欧洲语言采用的字母
 
 在很多人的印象中，古文是没有标点符号的，但管锡华博士研究指出，**中国早在先秦时代就有标点符号了**，后来融合了一些英文标点符号后，逐渐形成了现在的中文标点符号。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/core-points/ten-05.png)
+![](../../../../../_assets/35869ee793ac880ff00e3218.webp)
 
 
 #### **2）Unicode**
@@ -99,7 +99,7 @@ PS：拉丁字母（也称为罗马字母）是多数欧洲语言采用的字母
 
 Unicode 至今仍在不断增修，每个新版本都会加入更多新的字符。目前最新的版本为 2020 年 3 月公布的 13.0，收录了 13 万个字符。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/core-points/ten-07.png)
+![](../../../../../_assets/bef3df27f8c1a713fef04f80.webp)
 
 Unicode 是一个很大的集合，现在的规模可以容纳 100 多万个符号。每个符号的编码都不一样，比如，`U+0639`表示阿拉伯字母 `Ain`，`U+0041` 表示英语的大写字母 `A`，`U+4E25` 表示汉字`严`。
 
@@ -259,4 +259,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

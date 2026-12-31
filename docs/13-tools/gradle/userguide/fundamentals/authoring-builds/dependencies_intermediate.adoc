@@ -17,7 +17,7 @@
 
 Gradle provides a rich and flexible model for declaring dependencies, managing versions, and resolving conflicts across builds.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-13.png[]
+image::../../../../../_assets/d9494efa82e3ea794a47ad16.webp[]
 
 [[sec:declare_dependencies]]
 == Declare Dependencies

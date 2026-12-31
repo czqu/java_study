@@ -10,7 +10,7 @@
 2. **借助 `counter` 统计 `nums` 中各数字的出现次数**，其中 `counter[num]` 对应数字 `num` 的出现次数。统计方法很简单，只需遍历 `nums`（设当前数字为 `num`），每轮将 `counter[num]` 增加 $1$ 即可。
 3. **由于 `counter` 的各个索引天然有序，因此相当于所有数字已经排序好了**。接下来，我们遍历 `counter` ，根据各数字出现次数从小到大的顺序填入 `nums` 即可。
 
-![计数排序流程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_overview.svg)
+![计数排序流程](../../../../_assets/df2d8400e4e25f281aa1d3ac.svg)
 
 代码如下所示：
 
@@ -40,28 +40,28 @@ $$
 遍历完成后，数组 `res` 中就是排序好的结果，最后使用 `res` 覆盖原数组 `nums` 即可。下图展示了完整的计数排序流程。
 
 === "<1>"
-    ![计数排序步骤](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step1.svg)
+    ![计数排序步骤](../../../../_assets/ecca69cd442f524b746c5e8c.svg)
 
 === "<2>"
-    ![counting_sort_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step2.svg)
+    ![counting_sort_step2](../../../../_assets/74da5f6be63b34d951a399d9.svg)
 
 === "<3>"
-    ![counting_sort_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step3.svg)
+    ![counting_sort_step3](../../../../_assets/041312c645c31ff41e9c1094.svg)
 
 === "<4>"
-    ![counting_sort_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step4.svg)
+    ![counting_sort_step4](../../../../_assets/2f58263d84e07de09095dcd1.svg)
 
 === "<5>"
-    ![counting_sort_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step5.svg)
+    ![counting_sort_step5](../../../../_assets/422c1dd125e17add16101b5d.svg)
 
 === "<6>"
-    ![counting_sort_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step6.svg)
+    ![counting_sort_step6](../../../../_assets/f3b2dd71d7d25d52a9bf3a7e.svg)
 
 === "<7>"
-    ![counting_sort_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step7.svg)
+    ![counting_sort_step7](../../../../_assets/32ac1465a946e13f9f86c7f3.svg)
 
 === "<8>"
-    ![counting_sort_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/counting_sort.assets/counting_sort_step8.svg)
+    ![counting_sort_step8](../../../../_assets/1d4f7b09a639d42ddcee88a0.svg)
 
 计数排序的实现代码如下所示：
 

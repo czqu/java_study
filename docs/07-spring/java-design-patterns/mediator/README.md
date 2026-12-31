@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Mediator sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/mediator/etc/mediator-sequence-diagram.png)
+![Mediator sequence diagram](../../../_assets/e4197da134289ac43dc9e596.webp)
 
 ## Programmatic Example of Mediator Pattern in Java
 

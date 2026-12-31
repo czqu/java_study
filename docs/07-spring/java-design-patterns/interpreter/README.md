@@ -34,7 +34,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Interpreter sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/interpreter/etc/interpreter-sequence-diagram.png)
+![Interpreter sequence diagram](../../../_assets/8e584f3908d67ad0c6d5a961.webp)
 
 ## Programmatic Example of Interpreter Pattern in Java
 

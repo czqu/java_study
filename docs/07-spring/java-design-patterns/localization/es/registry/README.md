@@ -73,7 +73,7 @@ public final class CustomerRegistry {
 
 ## Diagrama de Clases
 
-![Registry](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/registry/etc/registry.png "Registry pattern diagrama de clases")
+![Registry](../../../../../_assets/f79d31a2450182c3ee2ce0c7.webp "Registry pattern diagrama de clases")
 
 ## Aplicabilidad
 

@@ -42,7 +42,7 @@ They add the format instructions of `.entity(...)` to the prompt, or the schema 
 
 The following chain uses session memory, retrieval and schema validation:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-advisor-chain.svg[The advisor chain of a ChatClient call,860,opts=inline]
+image::../../../../../../../../../../_assets/7028dd4f7f66519ec8f50bf1.svg[The advisor chain of a ChatClient call,860,opts=inline]
 
 A chain is used up as it runs: each advisor takes the next one from it.
 `ChatClient` therefore builds a new chain for every call.
@@ -183,7 +183,7 @@ See xref:observability/index.adoc#_chat_client_advisors[Observability].
 
 The advisor interfaces are in the `org.springframework.ai.chat.client.advisor.api` package:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-advisor-api.svg[The Advisor API,860,opts=inline]
+image::../../../../../../../../../../_assets/568bce2e56d653ed059961a6.svg[The Advisor API,860,opts=inline]
 
 * `CallAdvisor` advises `call()`, and `StreamAdvisor` advises `stream()`.
 An advisor that should work for both implements both.

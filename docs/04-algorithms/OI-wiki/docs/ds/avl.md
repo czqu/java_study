@@ -50,7 +50,7 @@ AVL 树，是一种平衡的二叉搜索树．由于各种算法教材上对 AVL
 
 插入或删除节点可能会破坏 AVL 树的性质 2．因此，需要沿插入/删除的节点到根的路径维护树．如果某个节点不再满足性质 2，由于只插入/删除了一个节点，对树高的影响不超过 1，因此该节点的平衡因子绝对值至多为 2．由于对称性，我们在此只讨论左子树的高度比右子树大 2 的情况，即下图中 $h(B)-h(E)=2$．此时，还需要根据 $h(A)$ 和 $h(C)$ 的大小关系分两种情况讨论．注意，由于我们自底向上维护平衡，节点 D 的所有后代仍满足性质 2．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/avl1.svg)
+![](../../../../_assets/02c66de5e010f637139963d7.svg)
 
 #### 情况一：A 点树高不小于 C 点树高
 
@@ -66,7 +66,7 @@ $$
 
 其中 $h(C)\geq x$ 是由于节点 B 满足性质 2，因此 $h(C)$ 和 $h(A)$ 的差不会超过 1．此时对节点 D 右旋一次（旋转操作与其它类型的平衡二叉搜索树相同），如下图所示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/avl2.svg)
+![](../../../../_assets/546f40c7cc87e3ec11bbd58d.svg)
 
 显然节点 A、C、E 的高度不发生变化，并且有
 
@@ -94,7 +94,7 @@ $$
 
 此时先对节点 B 左旋一次，再对节点 D 右旋一次，如下图所示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/avl3.svg)
+![](../../../../_assets/28b88cd7aa71cad616c2ba20.svg)
 
 显然节点 A、E 的高度不发生变化，并且 B 的新右儿子和 D 的新左儿子分别为 C 原来的左右儿子，则有
 

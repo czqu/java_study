@@ -17,11 +17,11 @@
 
 The **recommended way to execute any Gradle build** is with the Gradle Wrapper.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-2.png[]
+image::../../../../../_assets/156e8da8575fd387a20ac73e.webp[]
 
 The wrapper script invokes a declared version of Gradle, downloading it beforehand if necessary.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/wrapper-workflow.png[]
+image::../../../../../_assets/03c57facfbfe8fb744da6e53.webp[]
 
 It is available as a `gradlew` or `gradlew.bat` file in the project root directory:
 

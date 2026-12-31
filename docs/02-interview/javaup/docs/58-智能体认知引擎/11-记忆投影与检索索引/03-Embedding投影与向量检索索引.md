@@ -21,6 +21,6 @@ import VipInline from '@site/src/components/VipInline';
 5. 检查候选水位、文档数和 embedding space，最后切换 active generation。
 6. 查询侧使用 `QUERY` space 生成查询向量，确认它和文档 space 兼容，再进入 HNSW 查询。
 
-![Embedding 投影的快照、追平与激活](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/agent-up-memory/%E8%AE%B2%E8%A7%A3/11-%E8%AE%B0%E5%BF%86%E6%8A%95%E5%BD%B1%E4%B8%8E%E6%A3%80%E7%B4%A2%E7%B4%A2%E5%BC%95/03-A-embedding-lifecycle.drawio.png)
+![Embedding 投影的快照、追平与激活](../../../../../_assets/0726d62569de08a651fd1112.webp)
 
 <VipInline />

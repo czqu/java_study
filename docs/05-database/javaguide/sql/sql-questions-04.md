@@ -48,7 +48,7 @@ ORDER BY score DESC, student_id;
 
 假设有 4 名同学，分数分别是 95、90、90、80。两个 90 分并列第 2 名后，80 分排第几？
 
-![两个 90 分的行号分别是 2 和 3，排名都为 2，80 分的 RANK 是 4，DENSE_RANK 是 3](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/sql/images/sql-questions-04/window-function-ties.svg)
+![两个 90 分的行号分别是 2 和 3，排名都为 2，80 分的 RANK 是 4，DENSE_RANK 是 3](../../../_assets/d6cd611797abc9c96fc01dfd.svg)
 
 80 分前面有 3 个人，所以 `RANK()` 给出第 4 名。比 80 分高的分数只有 95 和 90 两种，所以 `DENSE_RANK()` 给出第 3 名。
 
@@ -637,7 +637,7 @@ ORDER BY
 
 转换函数为：
 
-![](https://oss.javaguide.cn/github/javaguide/database/sql/29A377601170AB822322431FCDF7EDFE.png)
+![](../../../_assets/b31c5f93e5b578d084880a6c.png)
 
 请你将用户作答高难度试卷的得分在每份试卷作答记录内执行 min-max 归一化后缩放到[0,100]区间，并输出用户 ID、试卷 ID、归一化后分数平均值；最后按照试卷 ID 升序、归一化分数降序输出。（注：得分区间默认为[0,100]，如果某个试卷作答记录中只有一个得分，那么无需使用公式，归一化并缩放后分数仍为原分数）。
 

@@ -25,7 +25,7 @@ KubeEdge 采用云 - 边双组件架构，分别在云端和边缘节点运行�
 
 下图展示了 KubeEdge 的核心组件及其交互关系，帮助理解整体架构设计。
 
-![KubeEdge 架构：云端 CloudCore 与边缘端 EdgeCore 及其云边通道](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/kubeedge/kubeedge-architecture.svg)
+![KubeEdge 架构：云端 CloudCore 与边缘端 EdgeCore 及其云边通道](../../../../_assets/4c0753d3835f40d780132bd1.svg)
 
 ## 主要优势
 
@@ -47,7 +47,7 @@ KubeEdge 采用云 - 边双组件架构，分别在云端和边缘节点运行�
 
 云端的 CloudCore 组件包含多个子模块，协同实现云边通信、资源同步和设备管理。下图展示了 CloudCore 内部模块的结构关系。
 
-![CloudCore 内部模块注册关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/kubeedge/cloudcore-modules.svg)
+![CloudCore 内部模块注册关系](../../../../_assets/5cbcca104d4b6393ebaea72a.svg)
 
 - **CloudHub**：WebSocket 服务器，负责云边消息转发、连接管理和消息缓存。
 - **EdgeController**：扩展控制器，管理边缘节点和 Pod 元数据，同步资源到边缘，处理状态上报。
@@ -59,7 +59,7 @@ KubeEdge 采用云 - 边双组件架构，分别在云端和边缘节点运行�
 
 EdgeCore 作为边缘主代理，集成了多个模块，负责本地容器编排、设备管理和云边通信。下图展示了 EdgeCore 内部模块的结构关系。
 
-![EdgeCore 内部模块组成](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/kubeedge/edgecore-modules.svg)
+![EdgeCore 内部模块组成](../../../../_assets/58f5f0cce59ee7d4e287b717.svg)
 
 - **EdgeHub**：WebSocket 客户端，负责与 CloudHub 通信，同步云端资源变更、上报边缘状态。
 - **Edged**：轻量级 kubelet，管理本地容器应用，适配边缘环境。
@@ -72,7 +72,7 @@ EdgeCore 作为边缘主代理，集成了多个模块，负责本地容器编�
 
 KubeEdge 云边及内部模块间通信基于 Beehive 消息框架，支持可靠消息投递和多种同步模式。下图展示了消息系统的整体结构。
 
-![KubeEdge 消息框架：云边模块经 Beehive 收发消息](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/kubeedge/beehive-message-framework.svg)
+![KubeEdge 消息框架：云边模块经 Beehive 收发消息](../../../../_assets/cf9fcf093efc5c7ab2535a1e.svg)
 
 KubeEdge 支持 ACK/NO-ACK 两种消息确认模式，保障消息可靠送达。消息包含头部（ID、时间戳、版本）、路由（源、目标、操作、资源）和内容体。
 
@@ -80,13 +80,13 @@ KubeEdge 支持 ACK/NO-ACK 两种消息确认模式，保障消息可靠送达�
 
 下图展示了云到边、边到云的资源同步与状态上报流程，帮助理解其数据流转机制。
 
-![资源同步流程：云到边下发与边到云状态上报](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/kubeedge/resource-sync-sequence.svg)
+![资源同步流程：云到边下发与边到云状态上报](../../../../_assets/8e03eec332e0acd24d52172d.svg)
 
 ## 设备管理框架
 
 KubeEdge 提供原生的设备管理能力，支持通过 CRD（Custom Resource Definition，自定义资源定义）声明设备及模型，边缘侧通过 DeviceTwin、EventBus 与物理设备通信。下图展示了设备管理的整体流程。
 
-![设备管理框架：CRD、DeviceTwin、EventBus 与 Mapper](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/kubeedge/device-management-framework.svg)
+![设备管理框架：CRD、DeviceTwin、EventBus 与 Mapper](../../../../_assets/aefa18aaafb3bbfc38706378.svg)
 
 - 云端通过 Device CRD/DeviceModel CRD 定义设备
 - 边缘 DeviceTwin 维护设备状态，EventBus 通过 MQTT 与设备通信
@@ -96,7 +96,7 @@ KubeEdge 提供原生的设备管理能力，支持通过 CRD（Custom Resource 
 
 KubeEdge 提供 keadm 命令行工具，简化集群部署与节点管理。下图展示了 keadm 的主要功能模块。
 
-![keadm 命令结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/edge-computing/kubeedge/keadm-commands.svg)
+![keadm 命令结构](../../../../_assets/8c2e04f012d32216ed16ea49.svg)
 
 ## 兼容性与安全
 

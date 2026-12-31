@@ -27,32 +27,32 @@ MyBatisX プラグインへの貢献も大歓迎です。ソースコードは�
 
 MybatisX は、XML マッピングファイルと Java インターフェース間の便利なジャンプ機能を提供し、開発者が両者を素早く切り替えて開発効率を向上させることを可能にします。
 
-![XML ジャンプの例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-jump.gif)
+![XML ジャンプの例](../../../../../../../_assets/b8ecb92104a607273a129d14.gif)
 
 ### コード生成
 
 MybatisX を使用すると、データベースのテーブル構造に基づいて、対応する Java エンティティクラス、Mapper インターフェース、および XML マッピングファイルを簡単に生成できます。
 
-![コード生成の例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-generate.gif)
+![コード生成の例](../../../../../../../_assets/8cd93f4551160eb5450f3557.webp)
 
 ### テンプレートのリセット
 
 MybatisX では、コード生成テンプレートをリセットして、デフォルト設定に戻したり、カスタムテンプレート内容に設定したりすることができます。
 
-![テンプレートリセットの例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-reset-template.gif)
+![テンプレートリセットの例](../../../../../../../_assets/0cd7e0a038086068d983aaba.webp)
 
 ### JPA スタイルのヒント
 
 MybatisX は JPA スタイルのコードヒントをサポートしており、追加、検索、変更、削除操作の自動コード生成を含みます。
 
 - 追加操作の生成
-  ![追加生成の例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-insert.gif)
+  ![追加生成の例](../../../../../../../_assets/7d60d9c705defb6d1a2b6d2b.gif)
 - 検索操作の生成
-  ![検索生成の例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-select.gif)
+  ![検索生成の例](../../../../../../../_assets/09a00911c9f95606dd8ec028.webp)
 - 変更操作の生成
-  ![変更生成の例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-update.gif)
+  ![変更生成の例](../../../../../../../_assets/fce5263217f51537d4e74bca.gif)
 - 削除操作の生成
-  ![削除生成の例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-tip-delete.gif)
+  ![削除生成の例](../../../../../../../_assets/5f65c91c48f743270ba74e52.gif)
 
 ## よくある質問
 
@@ -85,7 +85,7 @@ MybatisX は柔軟なテンプレート設定オプションを提供してお�
 
 テンプレートをデフォルト設定にリセットする必要がある場合は、MybatisX ディレクトリを右クリックし、`デフォルトの拡張機能を復元` を選択します。
 
-![コード生成テンプレート設定の例](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/mybatisx-template-setting.webp)
+![コード生成テンプレート設定の例](../../../../../../../_assets/0d772a95ed9cb79641068edd.webp)
 
 ### カスタムテンプレート内容
 

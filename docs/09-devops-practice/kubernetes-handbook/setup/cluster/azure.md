@@ -68,7 +68,7 @@ az aks upgrade --name myK8sCluster --resource-group group1 --kubernetes-version 
 
 下图动态展示了一个部署 v1.7.7 版本集群并升级到 v1.8.1 的过程：
 
-![](https://feisky.xyz/images/aks-examples.gif)
+![](../../../../_assets/84bdd95abcca9893947f814c.webp)
 
 ### 使用 Helm
 
@@ -274,7 +274,7 @@ az acr repository list --name <acrName> --output table
 
 Azure 容器实例（ACI）提供了在 Azure 中运行容器的最简捷方式，它不需要用户配置任何虚拟机或其它高级服务。ACI 适用于快速突发式增长和资源调整的业务，但其本身的功能相对比较简单。 [Virtual Kubelet](https://github.com/virtual-kubelet/virtual-kubelet) 可以将 ACI 作为 Kubernetes 集群的一个无限 Node 使用，这样就无需考虑 Node 数量的问题，ACI 会根据运行容器自动管理集群资源。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/virtual-kubelet%20%284%29.png)
+![](../../../../_assets/16df411b5243e51815b1926d.webp)
 
 可以使用 Helm 来部署 Virtual Kubelet：
 

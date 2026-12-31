@@ -107,7 +107,7 @@ kubectl get pods -l '!environment'
 
 下图展示了 Label Selector 如何通过不同的选择器筛选出目标对象：
 
-![Label Selector 选择关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cluster/label/label-selector-filtering.svg)
+![Label Selector 选择关系](../../../../_assets/3f9bda9008425e49f4a6b246.svg)
 
 ## Label 在 API 对象中的用法
 
@@ -191,7 +191,7 @@ spec:
 
 下图展示了 Service、Pod、Deployment 等对象之间通过 Label 进行关联和选择的关系：
 
-![Kubernetes 资源与 Label 关联](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cluster/label/resources-linked-by-labels.svg)
+![Kubernetes 资源与 Label 关联](../../../../_assets/237c5aaeb5c4a12f6b61d8ea.svg)
 
 ## 实际应用示例
 
@@ -199,7 +199,7 @@ spec:
 
 下图展示了 Label 在服务发现中的作用：
 
-![Service 通过 Label 跨节点选中 Pod](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cluster/label/service-selects-pods-by-label.svg)
+![Service 通过 Label 跨节点选中 Pod](../../../../_assets/7f36eb31aae4a433f9c9273c.svg)
 
 ## 注意事项
 

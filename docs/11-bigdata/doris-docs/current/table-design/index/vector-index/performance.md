@@ -54,7 +54,7 @@ FE 与 BE 混合部署 **不是推荐的生产环境部署方式**，生产环�
 
 ## 测试结果
 
-![performance](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/vector-search/ann-index-performance-0.jpg)
+![performance](../../../../../../_assets/4fa9d70039612f4bd1a718e3.webp)
 
 在 Performance768D1M 数据集上，Apache Doris 在保持 **97% 以上召回率** 的同时，QPS 可达到 **989.1**，导入性能也明显优于同类系统。
 

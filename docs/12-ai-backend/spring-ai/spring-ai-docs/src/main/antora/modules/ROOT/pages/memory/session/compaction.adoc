@@ -31,9 +31,9 @@ sessionService.compact(sessionId, request -> true, strategy);
 
 With `ChatClient`, the xref:memory/session/chat-client.adoc[`SessionTurnAdvisor`] calls `compact` once the call has returned, so an application rarely calls it itself.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-compaction-classes.svg[The compaction types, width=900, align="center"]
+image::../../../../../../../../../../../_assets/a732f77678ec8898b888318b.svg[The compaction types, width=900, align="center"]
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-compaction-sequence.svg[A compaction pass, end to end, width=800, align="center"]
+image::../../../../../../../../../../../_assets/6e4f0f947642e8c867693e53.svg[A compaction pass, end to end, width=800, align="center"]
 
 == Triggers
 
@@ -92,7 +92,7 @@ WindowCompactionStrategy.builder()
 
 Whatever the window, a pass does the same thing:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/session/session-compaction-activity.svg[How the window strategy chooses the cut, width=420, align="center"]
+image::../../../../../../../../../../../_assets/b6064b908299fb38d47e26cf.svg[How the window strategy chooses the cut, width=420, align="center"]
 
 . The latest stored system message is pinned at the front of the view and never summarized.
 Every earlier stored system message is superseded and leaves the view with a pass that cuts, wherever it sits, even inside the kept window.

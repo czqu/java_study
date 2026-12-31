@@ -1,6 +1,6 @@
 # Netty 4.x User Guide《Netty 4.x 用户指南》/《Netty 原理解析与开发实战》
 
-![](https://raw.githubusercontent.com/waylau/netty-4-user-guide/320fc7115364626c22be2d602855fa461af7c5d9/images/netty_logo.jpg)
+![](../../_assets/4fe86560540ab082b0629463.jpg)
 
 Chinese translation of [Netty 4.x User Guide](http://netty.io/wiki/user-guide-for-4.x.html) . You can also see the demos of the guide [here](https://github.com/waylau/netty-4-user-guide-demos). There is a GitBook version of the book: <http://waylau.gitbooks.io/netty-4-user-guide/> or <https://waylau.com/netty-4-user-guide/>
 Let's [READ](SUMMARY.md)!
@@ -30,7 +30,7 @@ Let's [READ](SUMMARY.md)!
 - 当当：<http://product.dangdang.com/29180429.html>
 - 京东：<https://item.jd.com/13072504.html>
 
-![](https://raw.githubusercontent.com/waylau/netty-4-user-guide/320fc7115364626c22be2d602855fa461af7c5d9/images/netty.jpg)
+![](../../_assets/19683cd020bbd0b0b444bb54.webp)
 
 ### Issue 意见、建议
 
@@ -46,4 +46,4 @@ Let's [READ](SUMMARY.md)!
 
 ### Support Me 请老卫喝一杯
 
-![开源捐赠](https://waylau.com/images/showmethemoney-sm.jpg)
+![开源捐赠](../../_assets/028b76d38c629dd90448051b.webp)

@@ -14,7 +14,7 @@ description:  OAuth 2插件
 
 * 在 `shenyu-admin` 基础配置 --> 插件管理 --> `oauth2` ，设置为开启。如果用户不想使用此功能，请在 `admin` 后台停用此插件。
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/oauth2/oauth2_open_zh.jpg" width="80%" height="80%" />
+  <img src="../../../../../../../../_assets/7a25fb04dfc84bb019dc5802.webp" width="80%" height="80%" />
 
 ## 插件使用
 

@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Guarded Suspension sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/guarded-suspension/etc/guarded-suspension-sequence-diagram.png)
+![Guarded Suspension sequence diagram](../../../_assets/e0f925e24ab3c2f5955b5ff5.webp)
 
 ## Programmatic Example of Guarded Suspension Pattern in Java
 

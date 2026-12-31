@@ -144,7 +144,7 @@ public void print(List<String> list)  { }
 public void print(List<Integer> list) { }
 ```
 
-![泛型擦除的问题](https://oss.javaguide.cn/github/javaguide/java/basis/generics-runtime-erasure.png)
+![泛型擦除的问题](../../../../../_assets/5c99daf9247705f3f030191b.webp)
 
 原因也很简单，泛型擦除之后，`List<String>` 与 `List<Integer>` 在编译以后都变成了 `List`。
 
@@ -308,7 +308,7 @@ List<? super Employee>
 
 **PECS 原则（Producer Extends, Consumer Super）** 把提供元素的源列表看作生产者，用 `extends`，把接收元素的目标列表看作消费者，用 `super`。以 `Collections.copy(List<? super T> dest, List<? extends T> src)` 为例，假设 `T` 是 `Number`。
 
-![以 Number 为 T，从 Integer 列表读出 7，再写入 Object 列表](https://oss.javaguide.cn/github/javaguide/java/basis/pecs-producer-consumer.webp)
+![以 Number 为 T，从 Integer 列表读出 7，再写入 Object 列表](../../../../../_assets/5521e9967192757e0e293a97.webp)
 
 源列表可以是 `List<Integer>`，读出的 7 可以当作 `Number`。目标列表可以是 `List<Object>`，能接收这个值。`Collections.copy` 会覆盖已有元素，所以目标列表要支持 `set`，且 `size()` 不能小于源列表的 `size()`。例如，`new ArrayList<Object>(10)` 的初始大小为 0，直接复制这个元素会抛出 `IndexOutOfBoundsException`。
 

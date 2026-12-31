@@ -6,7 +6,7 @@
 
 - [Github 疯传！阿里大佬「LeetCode刷题手册」开放下载了！史上最强悍！](http://mp.weixin.qq.com/s?__biz=MzIwODI1OTk1Nw==&mid=502841057&idx=1&sn=97576b1a66502b75a6770265515b4a57&chksm=0f09c0fb387e49ed543d3fec9b3ff6ae9da6efbcf8ff52e07c15a05de9d2b90dcee1152a1b28#rd)
 
-<img src="https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/Java-eight-part-logo-2021-04-28-23-07-56.png" alt="Java八股文">
+<img src="../../_assets/ed4e53c523534564b311a09a.webp" alt="Java八股文">
 
 <div align="center">
     <a href="http://coderleixiaoshuai.gitee.io/java-eight-part/" target="_blank"> <img src="https://img.shields.io/badge/GitPages-%E5%9C%A8%E7%BA%BF%E9%98%85%E8%AF%BB-ef8b00"></a>
@@ -173,7 +173,7 @@
 **Github 上所有的文章我都会首发在微信公众号『爱笑的架构师』，大家可以关注一下。定时推送技术干货~**
 
 <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/smileArchitect/assets@main/202012/20201205221844.png"></img>
+    <img src="../../_assets/3aa481fd8294b076dfaa0552.webp"></img>
 </div>
 
 # :iphone: 联系我
@@ -184,5 +184,5 @@
 个人微信二维码如下，添加时一定要备注一下来意。
 
 <div align="center">
-    <img src="https://cdn.jsdelivr.net/gh/smileArchitect/assets@main/202012/20201205222851.png"></img>
+    <img src="../../_assets/30aaeadd32e54656175e43a0.webp"></img>
 </div>

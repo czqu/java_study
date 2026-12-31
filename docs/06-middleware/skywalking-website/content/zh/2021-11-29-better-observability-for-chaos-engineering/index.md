@@ -43,15 +43,15 @@ zh_tags:
 
 ### 通过 JMeter 对 `localhost:8079` 进行压测，添加5个线程持续进行加压。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2021-11-29-better-observability-for-chaos-engineering/1.jpg)
+![img](../../../../../_assets/7b48029ea4b14935dbaa3cd9.webp)
 
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2021-11-29-better-observability-for-chaos-engineering/2.jpg)
+![img](../../../../../_assets/3e7669bdd0b2500b7c355e26.webp)
 
 
 通过 SkyWalking Dashboard 可以看到，目前访问成功率为100%，服务负载大约在5300 CPM (Calls Per Minute）。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2021-11-29-better-observability-for-chaos-engineering/3.jpg)
+![img](../../../../../_assets/30ac0e185b2469f48316f921.webp)
 
 
 
@@ -59,7 +59,7 @@ zh_tags:
 
 做好了这些准备工便可以使用 Chaos Dashboard 进行压力场景模拟，并在实验进程中观察服务性能的变化。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2021-11-29-better-observability-for-chaos-engineering/4.jpg)
+![img](../../../../../_assets/69ebdc1d20a452f0942a33f1.webp)
 
 
 以下使用不同 Stress Chaos 配置，观测对应服务性能变化：
@@ -70,17 +70,17 @@ zh_tags:
 
   混沌实验开始和结束的时间点标记可以通过右侧开关显示在在图表中，将鼠标移至短线出可以看到是实验的 Applied 或 Recovered。可以看到两个绿色短线之间的时间段里，服务处理调用的的性能降低，为4929 CPM，在实验结束后，性能恢复正常。
 
-  ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2021-11-29-better-observability-for-chaos-engineering/5.jpg)
+  ![img](../../../../../_assets/64e5811f9a62208e11189c89.webp)
 
 
 * CPU load 增加到50%，发现服务负载进一步降低至4307 CPM。
 
-  ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2021-11-29-better-observability-for-chaos-engineering/6.jpg)
+  ![img](../../../../../_assets/b9117beca4e143724b4b49cf.webp)
 
 
 * 极端情况下 CPU 负载达到100%，服务负载降至无混沌实验时的40% 。
 
-  ![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2021-11-29-better-observability-for-chaos-engineering/7.jpg)
+  ![img](../../../../../_assets/fd79a8747d1a694b7ee6dd76.webp)
 
 
 因为 Linux 系统下的进程调度并不会让某个进程一直占据 CPU，所以即使实在 CPU 满载的极端情况下，该部署的 Spring Boot Demo 仍可以处理40%的访问请求。

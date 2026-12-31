@@ -19,7 +19,7 @@
 
 <!-- /TOC -->
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210504215632-2021-05-04-21-56-33.png" alt="20210504215632-2021-05-04-21-56-33">
+<img src="../../../../_assets/ee489ff271fb10e0b783b6a1.webp" alt="20210504215632-2021-05-04-21-56-33">
 
 在实际生产环境中有时会遇到缓存穿透、缓存击穿、缓存雪崩等异常场景，为了避免异常带来巨大损失，我们需要了解每种异常发生的原因以及解决方案，帮助提升系统可靠性和高可用。
 
@@ -59,7 +59,7 @@
 
 举个例子：下图是一个布隆过滤器，共有18个比特位，3个哈希函数。集合中三个元素x，y，z通过三个哈希函数散列到不同的比特位，并将比特位置为1。当查询元素w时，通过三个哈希函数计算，发现有一个比特位的值为0，可以肯定认为该元素不在集合中。
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025213820.png" width="500"/> </div><br>
+<div align="center">  <img src="../../../../_assets/d0f2588301e17b7e5d67115c.webp" width="500"/> </div><br>
 
 **布隆过滤器优缺点**
 
@@ -102,7 +102,7 @@
 
 这种思路比较简单，就是让一个线程回写缓存，其他线程等待回写缓存线程执行完，重新读缓存即可。
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025213939.png" width="500"/> </div><br>
+<div align="center">  <img src="../../../../_assets/3c3bbdf32eeaa6ba221c3837.webp" width="500"/> </div><br>
 
 同一时间只有一个线程读数据库然后回写缓存，其他线程都处于阻塞状态。如果是高并发场景，大量线程阻塞势必会降低吞吐量。这种情况如何解决？大家可以在留言区讨论。
 
@@ -115,7 +115,7 @@
 * 物理不过期，针对热点key不设置过期时间
 * 逻辑过期，把过期时间存在key对应的value里，如果发现要过期了，通过一个后台的异步线程进行缓存的构建
 
-<div align="center">  <img src="https://cdn.jsdelivr.net/gh/SmileLionCoder/assets@main/202010/20201025213959.png" width="500"/> </div><br>
+<div align="center">  <img src="../../../../_assets/697cd3eeb3c1d6166d4c6628.webp" width="500"/> </div><br>
 
 从实战看这种方法对于性能非常友好，唯一不足的就是构建缓存时候，其余线程(非构建缓存的线程)可能访问的是老数据，对于不追求严格强一致性的系统是可以接受的。
 

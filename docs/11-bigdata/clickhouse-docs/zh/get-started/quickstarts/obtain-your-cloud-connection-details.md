@@ -51,9 +51,9 @@ import ConnectionDetailsCLI from '/snippets/zh/quickstarts/_connection_details_c
       <Step title="查找连接信息" id="find-your-connection-details">
         点击你的服务以打开详情页，然后点击左侧边栏中的 **Connect** 按钮：
 
-        <img className="block dark:hidden w-2/3 mx-auto" src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/get-started/quickstarts/connect-light.webp" alt="ClickHouse Cloud 控制台中的 Connect 按钮（浅色模式）" />
+        <img className="block dark:hidden w-2/3 mx-auto" src="../../../../../_assets/f4f709801bf8d226f9b9cbb0.webp" alt="ClickHouse Cloud 控制台中的 Connect 按钮（浅色模式）" />
 
-        <img className="hidden dark:block w-2/3 mx-auto" src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/get-started/quickstarts/connect-dark.webp" alt="ClickHouse Cloud 控制台中的 Connect 按钮（深色模式）" />
+        <img className="hidden dark:block w-2/3 mx-auto" src="../../../../../_assets/b13b45e8d4b8e09be4c985de.webp" alt="ClickHouse Cloud 控制台中的 Connect 按钮（深色模式）" />
 
         第一次点击此按钮时，你会看到一个显示凭据的对话框：
 

@@ -930,13 +930,13 @@ public class OrderController {
 
 ## 小结
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/注解简介.svg)
+![](../../../../../../_assets/efa37d50d06acf14871da910.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/元注解.svg)
+![](../../../../../../_assets/b9736c384795b75b1333c62e.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/内置注解.svg)
+![](../../../../../../_assets/839ae2f7bb8cfd561444d31c.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/自定义注解.svg)
+![](../../../../../../_assets/b1f6456bb80e4271f777310c.svg)
 
 ## 参考资料
 

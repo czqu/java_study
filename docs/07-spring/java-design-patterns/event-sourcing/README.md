@@ -43,7 +43,7 @@ In plain words
 
 Architecture diagram
 
-![Event Sourcing Architecture Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/event-sourcing/etc/event-sourcing-architecture-diagram.png)
+![Event Sourcing Architecture Diagram](../../../_assets/df0ad3ce5448b6f82e1d6cfa.webp)
 
 ## Programmatic Example of Event Sourcing Pattern in Java
 

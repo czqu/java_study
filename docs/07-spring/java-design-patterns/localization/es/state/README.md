@@ -145,7 +145,7 @@ Salida del programa:
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/state/etc/state_urm.png "State")
+![alt text](../../../../../_assets/b512cb92580847bfa49cf110.webp "State")
 
 ## Aplicabilidad
 

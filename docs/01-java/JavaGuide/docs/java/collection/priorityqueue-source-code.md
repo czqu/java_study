@@ -31,7 +31,7 @@ System.out.println(queue);        // [4, 7, 5, 9, 8, 6]
 
 打开源码，找到成员变量 `Object[] queue`。把数组里的元素从上往下、从左往右一层层排开，就能看出它和普通队列的区别了。
 
-![数组下标 1 和 2 上的 7 和 4，分别是小顶堆根节点 2 的左右孩子](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/priorityqueue-source-code/priorityqueue-array-heap.svg)
+![数组下标 1 和 2 上的 7 和 4，分别是小顶堆根节点 2 的左右孩子](../../../../../_assets/7f7904356e1984be11bd5885.svg)
 
 这里用的是整数的自然顺序，底层维护了一个**小顶堆**。每个父节点都小于或等于自己的孩子。沿着任意一个节点往上走，遇到的数只会更小或相等，所以根节点一定最小。
 
@@ -66,7 +66,7 @@ int parent = (k - 1) >>> 1;
 
 所以，**先从两个孩子里挑出较小的那个，再跟 5 比**。4 比 5 小，先把 4 提到根节点。接下来只剩一个孩子 6，5 比 6 小，可以填进去了。这就是**下沉**。
 
-![插入和取走 2 时，4 和 5 沿着堆的右支移动，7 一直留在下标 1](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/priorityqueue-source-code/priorityqueue-sift-paths.svg)
+![插入和取走 2 时，4 和 5 沿着堆的右支移动，7 一直留在下标 1](../../../../../_assets/252c97339d709d3baa884fd1.svg)
 
 对照这三行数组，从上到下看一遍。两次调整都经过了下标 0、2、6，排在下标 1 的 7 连位置都没挪过。
 
@@ -93,7 +93,7 @@ while (!copy.isEmpty()) {
 
 我在[《Java 必读源码系列》](../../zhuanlan/source-code-reading.md)的优先队列专题里，还从数组开始手写了一个优先队列。读完上面的代码，可以先自己实现入队和出队，用开头这组数字跑一遍，再对照专栏里的实现，看看只有一个孩子时的边界条件有没有处理好。
 
-![PriorityQueue 源码分析](https://oss.javaguide.cn/xingqiu/image-20230727084055593.png)
+![PriorityQueue 源码分析](../../../../../_assets/9f1b581b7a31cf982896a8e9.webp)
 
 <!-- @include: @original-column.snippet.md -->
 

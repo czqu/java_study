@@ -73,19 +73,19 @@ MCP 协议在实际的应用场景上非常广泛，列举一些比较常见的�
 
 重启Claude之后，可以看到已经加载了MCP对应的工具：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/1.png)
+![spring-ai-alibaba-mcp](../../../_assets/d13a6b4c7e32babae0f70a29.webp)
 
 点开之后可以看到具体的工具内容：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/2.png)
+![spring-ai-alibaba-mcp](../../../_assets/1a982ebfa22bf63a03f9755b.webp)
 
 此时我们就可以享受 Github 服务提供的操作仓库的能力：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/3.png)
+![spring-ai-alibaba-mcp](../../../_assets/6128f1e266da60be9602d3ac.webp)
 
 从图上可以看到，通过创建仓库test-mcp这样的提示词，Claude 的大模型自行判断需要使用 mcp 中提供的create_repository能力，从而完成了仓库的创建，接下来我们打开 Github 也确实发现了这个已经创建的仓库。
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/4.png)
+![spring-ai-alibaba-mcp](../../../_assets/9e5520d80b2cecf80bbdc638.webp)
 
 通过这种方式，大模型就可以利用MCP接入各式各样的能力，完成各种更为复杂的工作。
 
@@ -98,7 +98,7 @@ MCP 主要分为MCP服务和MCP客户端：
 
 整体架构如下：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/5.png)
+![spring-ai-alibaba-mcp](../../../_assets/dc672945ee4f5f8531317abe.webp)
 
 整体的工作流程是这样的：AI 应用中集成MCP客户端，通过MCP协议向MCP服务端发起请求，MCP 服务端可以连接本地/远程的数据源，或者通过 API 访问其他服务，从而完成数据的获取，返回给 AI 应用去使用。
 
@@ -108,7 +108,7 @@ MCP 主要分为MCP服务和MCP客户端：
 
 Spring AI MCP 为模型上下文协议提供 Java 和 Spring 框架集成。它使 Spring AI 应用程序能够通过标准化的接口与不同的数据源和工具进行交互，支持同步和异步通信模式。整体架构如下：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/6.png)
+![spring-ai-alibaba-mcp](../../../_assets/2795d65f49f6e75d37dca82f.webp)
 
 Spring AI MCP 采用模块化架构，包括以下组件：
 
@@ -405,15 +405,15 @@ mvn spring-boot:run
 
 重启 Claude 之后看到，我们编写的两个 Tool 已经被加载进来了：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/7.png)
+![spring-ai-alibaba-mcp](../../../_assets/283f68d94fdbc9cf6f364f62.webp)
 
 输入提示词，查询今天北京的空气质量：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/8.png)
+![spring-ai-alibaba-mcp](../../../_assets/bedf188a0c254f2964814eee.webp)
 
 Claude 触发了我们自己编写的天气服务，展示了完整的数据：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/9.png)
+![spring-ai-alibaba-mcp](../../../_assets/397638b04b6b0e39e33bf876.webp)
 
 上面使用了 stdio 的方式在 Claude Desktop 中使用我们自己编写的 MCP 服务，但是很可惜 Claude Desktop 不支持直接通过 SSE 模式访问，必须使用 mcp-proxy 作为中介，所以这里我们不再演示 Claude Desktop 接入 SSE 模式的 MCP 服务。
 
@@ -633,11 +633,11 @@ Caused by: java.lang.IllegalStateException: Multiple tools with the same name (s
 
 `SseWebFluxTransportAutoConfiguration`的加载：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/10.png)
+![spring-ai-alibaba-mcp](../../../_assets/f851cca6ae46895386dcacc2.webp)
 
 `SseHttpClientTransportAutoConfiguration`的加载：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/11.png)
+![spring-ai-alibaba-mcp](../../../_assets/094235579bf69102da37d1bd.webp)
 
 两个自动配置类加载之后，就会向提供 SSE 服务的 MCP 服务申请 Tool，这样就导致同样的 Tool 被申请了两次，自然就会重复了。解决方案也非常简单，在启动类上排除`SseHttpClientTransportAutoConfiguration`实现就可以了。
 
@@ -657,13 +657,13 @@ mvn spring-boot:run
 
 这一次就输出了正确的结果：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/12.png)
+![spring-ai-alibaba-mcp](../../../_assets/e9bacf136c4e7d0b34a71878.webp)
 
 # 4、在 Spring AI Alibaba 的 Open Manus 中体验 MCP
 
 Spring AI Alibaba 中提供了 Open Manus 的实现，整体架构如下：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/13.jpeg)
+![spring-ai-alibaba-mcp](../../../_assets/f6b90ab9aba9fc92da603831.webp)
 
 在执行阶段，会调用各种 Tool 来完成任务，如果我们能使用 MCP 增加 Tool 的能力，那势必能 Open Manus 如虎添翼，接下来我们就来看一下 Open Manus 中是如何去使用 MCP 的。
 
@@ -685,7 +685,7 @@ Spring AI Alibaba 中提供了 Open Manus 的实现，整体架构如下：
 
 在`application.yml`中已经配置了 MCP 服务器，设置客户端请求服务端的超时时间为 1 分钟：
 
-![spring-ai-alibaba-mcp](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp/14.png)
+![spring-ai-alibaba-mcp](../../../_assets/5d1850dfa1bf092a6ff4334b.webp)
 
 添加`mcp-servers-config.json`，在 json 中配置了百度地图。百度地图核心 API 现已全面兼容 MCP 协议，是国内首家兼容 MCP 协议的地图服务商。百度地图已经完成了 8 个核心 API 接口和 MCP 协议的对接， 涵盖逆地理编码、地点检索、路线规划等。
 

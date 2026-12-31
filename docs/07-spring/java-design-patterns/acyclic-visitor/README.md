@@ -31,7 +31,7 @@ In plain words
 
 Sequence diagram
 
-![Acyclic Visitor sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/acyclic-visitor/etc/acyclic-visitor-sequence-diagram.png "Acyclic Visitor sequence diagram")
+![Acyclic Visitor sequence diagram](../../../_assets/1541722638d6cc44c9160e3c.webp "Acyclic Visitor sequence diagram")
 
 
 ## Programmatic Example of Acyclic Visitor in Java

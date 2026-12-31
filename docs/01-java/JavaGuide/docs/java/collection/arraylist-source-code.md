@@ -29,7 +29,7 @@ public class ArrayList<E> extends AbstractList<E>
 - `Cloneable`：表明它支持通过 `clone()` 方法进行拷贝，`ArrayList#clone()` 返回的是浅拷贝。
 - `Serializable` : 表明它可以进行序列化操作，也就是可以将对象转换为字节流进行持久化存储或网络传输，非常方便。
 
-![ArrayList 类图](https://oss.javaguide.cn/github/javaguide/java/collection/arraylist-class-diagram.png)
+![ArrayList 类图](../../../../../_assets/529e623d7d05e2ffc25472d9.webp)
 
 ### ArrayList 和 Vector 的区别?（了解即可）
 
@@ -740,7 +740,7 @@ private void grow(int minCapacity) {
 - 当 `add` 第 11 个元素进入 `grow` 方法时，`newCapacity` 为 15，比 `minCapacity`（为 11）大，第一个 if 判断不成立。新容量没有大于数组最大 size，不会进入 `hugeCapacity` 方法。数组容量扩为 15，add 方法中 return true,size 增为 11。
 - 以此类推······
 
-![无参构造后逐个追加，第 10 个元素填满数组，第 11 次追加时先复制 10 个引用，再写入新元素，容量变为 15](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/collection/images/arraylist-source-code/arraylist-size-capacity.svg)
+![无参构造后逐个追加，第 10 个元素填满数组，第 11 次追加时先复制 10 个引用，再写入新元素，容量变为 15](../../../../../_assets/c3d32b37445dfc2c93c060c3.svg)
 
 **这里补充一点比较重要，但是容易被忽视掉的知识点：**
 

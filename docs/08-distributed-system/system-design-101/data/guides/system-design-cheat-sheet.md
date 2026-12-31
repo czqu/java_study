@@ -11,7 +11,7 @@ tags:
   - "Scalability"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0351-system-design-cheat-sheet.png)
+![](../../../../_assets/26e54bb44d9316abd1322a2f.webp)
 
 We are often asked to design for high availability, high scalability, and high throughput. What do they mean exactly?
 

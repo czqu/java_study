@@ -404,7 +404,7 @@ This functionality is inspired by one of LinkedIn's oldest and most successful p
 
 Here is a high-level picture that shows the logical structure of a Kafka log with the offset for each message. 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/log_cleaner_anatomy.png)
+![](../../../../../../_assets/8de13c6ae55355c90ea88abf.webp)
 
 The head of the log is identical to a traditional Kafka log. It has dense, sequential offsets and retains all messages. Log compaction adds an option for handling the tail of the log. The picture above shows a log with a compacted tail. Note that the messages in the tail of the log retain the original offset assigned when they were first written--that never changes. Note also that all offsets remain valid positions in the log, even if the message with that offset has been compacted away; in this case this position is indistinguishable from the next highest offset that does appear in the log. For example, in the picture above the offsets 36, 37, and 38 are all equivalent positions and a read beginning at any of these offsets would return a message set beginning with 38. 
 
@@ -412,7 +412,7 @@ Compaction also allows for deletes. A message with a key and a null payload will
 
 The compaction is done in the background by periodically recopying log segments. Cleaning does not block reads and can be throttled to use no more than a configurable amount of I/O throughput to avoid impacting producers and consumers. The actual process of compacting a log segment looks something like this: 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/log_compaction.png)
+![](../../../../../../_assets/f0ae6eb819751159a285532b.webp)
 
 ### What guarantees does log compaction provide? 
 

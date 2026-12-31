@@ -24,7 +24,7 @@ OpenTelemetry 提供的应用遥测数据对于诊断分布式系统中的问题
 启动演示后，应该会有一个[演示仪表板文件夹](http://localhost:8080/grafana/dashboards)，其中包含两个仪表板。
 一个用于监控 OpenTelemetry Collector，另一个包含多个查询和图表，用于分析每个服务的延迟和请求率。
 
-![Grafana 仪表板](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/demo/feature-flags/recommendation-cache/grafana-dashboard.png)
+![Grafana 仪表板](../../../../../../../../_assets/eceb9a1ea79f18a4631d6249.webp)
 
 该仪表板将包含多个图表，但有几个应该会引起注意：
 
@@ -41,7 +41,7 @@ OpenTelemetry 提供的应用遥测数据对于诊断分布式系统中的问题
 
 我们知道我们的应用程序也在发送链路数据，所以让我们考虑另一种确定问题存在的方法。
 
-![Jaeger](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/demo/feature-flags/recommendation-cache/jaeger.png)
+![Jaeger](../../../../../../../../_assets/579351716ee6f5e90846f9f0.webp)
 
 Jaeger 允许我们搜索链路并显示整个请求的端到端延迟，并可以查看整体请求的每个部分。
 也许我们注意到前端请求的尾部延迟增加。
@@ -50,7 +50,7 @@ Jaeger 允许我们搜索和过滤链路，只包含那些包含对推荐服务�
 通过按延迟排序，我们可以快速找到耗时较长的特定链路。
 点击右侧面板中的链路，我们可以查看瀑布图。
 
-![Jaeger 瀑布图](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/demo/feature-flags/recommendation-cache/jaeger-waterfall.png)
+![Jaeger 瀑布图](../../../../../../../../_assets/beb4db0c30d10b1b711166ef.webp)
 
 我们可以看到推荐服务需要很长时间才能完成工作，查看详细信息可以让我们更好地了解发生了什么。
 

@@ -1,4 +1,4 @@
-![full stack developer tutorial](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/master/assets/1537592021705.png)
+![full stack developer tutorial](../../../_assets/208527cfbb1d554c036ae69e.webp)
 
 
 <div align="center">  
@@ -325,28 +325,28 @@
 　　感谢以下伙伴们对于本仓库的贡献，如想加入本开源项目，请联系笔者。
 
 　　<a href="https://github.com/RThymer">
- <img src="https://avatars3.githubusercontent.com/u/37107266?s=460&v=4" width="50px">
+ <img src="../../../_assets/4315c0750a6cff6334090ff4.webp" width="50px">
 </a> 
 <a href="https://github.com/liuenci">
-<img src="https://avatars3.githubusercontent.com/u/32006433?s=460&v=4" width="50px">
+<img src="../../../_assets/c8e10652eafbfc639072767b.png" width="50px">
 </a>
 <a href="https://github.com/mazyi">
-<img src="https://avatars1.githubusercontent.com/u/24809310?s=460&v=4" width="50px">
+<img src="../../../_assets/9e1def8e57aed3b9be611b65.jpg" width="50px">
 </a> 
 <a href="https://github.com/si9ma">
-<img src="https://avatars2.githubusercontent.com/u/6824119?s=460&v=4" width="50px">
+<img src="../../../_assets/09cc53f6566082f329a30412.webp" width="50px">
 </a> 
 <a href="https://github.com/FrankLLC">
-<img src="https://avatars0.githubusercontent.com/u/42835340?s=460&v=4" width="50px">
+<img src="../../../_assets/cf9138dddb56a762af3700ca.png" width="50px">
 </a> 
 <a href="https://github.com/wyn-lin">
-<img src="https://avatars1.githubusercontent.com/u/32236252?s=400&v=4" width="50px">
+<img src="../../../_assets/11782cca2013de411bcf489b.png" width="50px">
 </a> 
 <a href="https://github.com/LimitSY">
-<img src="https://avatars2.githubusercontent.com/u/5361364?s=460&v=4" width="50px">
+<img src="../../../_assets/2e6c57e27cea016b0c648b77.png" width="50px">
 </a> 
 <a href="https://github.com/librarysong">
-<img src="https://avatars0.githubusercontent.com/u/22957350?s=460&v=4" width="50px">
+<img src="../../../_assets/18401b2cb5ffb08011ce2c6f.jpg" width="50px">
 </a> 
 
 
@@ -355,7 +355,7 @@
 
 　　本作品采用 [知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议](https://creativecommons.org/licenses/by-nc-sa/4.0/) 进行许可。使用者可以对本创作进行转载、节选、混编、二次创作，但不得运用于商业目的，且使用时须进行署名，采用本创作的内容必须同样采用本协议进行授权。
 
-　　<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
+　　<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="知识共享许可协议" style="border-width:0" src="../../../_assets/c15eb6363ffed47e29132295.png" /></a>
 
 
 
@@ -374,5 +374,5 @@
         from zero to hero.
     </p>
 </div>
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/master/assets/wechat-fullstack.png" width="620"/></div><br/>
+<div align="center"><img src="../../../_assets/9c89cb4944eaf9418073ef71.webp" width="620"/></div><br/>
 

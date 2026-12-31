@@ -11,7 +11,7 @@ tags:
   - DevOps
 ---
 
-![No alternative text description for this image](https://assets.bytebytego.com/diagrams/0109-kubernetes-tools-ecosystem.png)
+![No alternative text description for this image](../../../../_assets/0b2c47a952817bdf85404276.webp)
 
 Kubernetes, the leading container orchestration platform, boasts a vast ecosystem of tools and components that collectively empower organizations to efficiently deploy, manage, and scale containerized applications.
 

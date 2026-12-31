@@ -11,7 +11,7 @@ tags:
   - "Persistence"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0085-big-keys.png)
+![](../../../../_assets/0f887c437d1327b9eea6ac8f.webp)
 
 We call a key that contains a large size of data a big key. For example, the size of the key is 5 MB.
 

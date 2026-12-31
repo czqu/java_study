@@ -176,7 +176,7 @@ facade.endDay();
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/facade/etc/facade.urm.png "Facade pattern class diagram")
+![alt text](../../../../../_assets/9b515eab24ad17c5e51378b9.webp "Facade pattern class diagram")
 
 ## 适用性
 使用外观模式当

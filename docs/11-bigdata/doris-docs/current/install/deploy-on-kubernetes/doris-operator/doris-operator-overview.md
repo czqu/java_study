@@ -31,7 +31,7 @@ Doris Operator 将这些操作收敛到统一的 Doris 自定义资源中，让�
 
 Doris Operator 通过 CRD 扩展 Kubernetes API。用户通过 `kubectl`、Helm 或其他发布工具提交 Doris 集群资源后，Operator 会监听资源变化，并把它转换为 `StatefulSet`、`Service`、`PersistentVolumeClaim` 等 Kubernetes 原生资源。
 
-![How Doris Operator works](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-operator/mermaid/01-overview-how-doris-operator-works.jpg)
+![How Doris Operator works](../../../../../../_assets/2291d164d40ff345adc1ef29.webp)
 
 在这个模型中，用户维护的是期望状态，Operator 持续把实际状态收敛到目标状态。
 
@@ -39,7 +39,7 @@ Doris Operator 通过 CRD 扩展 Kubernetes API。用户通过 `kubectl`、Helm 
 
 Doris Operator 的架构可以分为控制面和数据面。控制面包含 Doris Operator、Reconciler、Webhook 和状态聚合逻辑，负责监听 Doris 自定义资源并推进实际状态向期望状态收敛；数据面包含 `StatefulSet`、`Service`、PVC、HPA 和 Doris Pods 等 Kubernetes 原生资源，负责承载实际运行的 Doris 组件。
 
-![Doris Operator 架构分层](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/doris-operator/mermaid/02-architecture-layers.jpg)
+![Doris Operator 架构分层](../../../../../../_assets/08ea7b17221ed33ef4f32699.webp)
 
 用户通过 `kubectl`、Helm 或其他发布工具提交 Doris 自定义资源后，Kubernetes API Server 保存期望状态，Doris Operator 负责监听资源变化并执行 Reconcile，最终创建或更新底层 Kubernetes 资源。这种分层方式降低了用户直接操作大量底层资源的复杂度，也让 Doris 部署更容易与标准 Kubernetes 平台兼容。
 

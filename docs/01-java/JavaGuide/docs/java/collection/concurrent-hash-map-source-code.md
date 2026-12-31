@@ -18,7 +18,7 @@ head:
 
 ### 1. 存储结构
 
-![Java 7 ConcurrentHashMap 存储结构](https://oss.javaguide.cn/github/javaguide/java/collection/java7_concurrenthashmap.png)
+![Java 7 ConcurrentHashMap 存储结构](../../../../../_assets/4d51d5ecb2d3011b840f023a.png)
 
 Java 7 中 `ConcurrentHashMap` 的存储结构如上图，`ConcurrentHashMap` 由很多个 `Segment` 组合，而每一个 `Segment` 是一个类似于 `HashMap` 的结构，所以每一个 `HashMap` 的内部可以进行扩容。但是 `Segment` 的个数一旦**初始化就不能改变**，默认 `Segment` 的个数是 16 个，因此默认最多可以有 16 个分段同时执行更新操作。
 
@@ -422,7 +422,7 @@ public V get(Object key) {
 
 ### 1. 存储结构
 
-![未扩容时，空桶用 CAS 安装首节点，非空桶锁住桶头并复核，再更新链表或由 TreeBin 操作红黑树](https://oss.javaguide.cn/github/javaguide/java/collection/concurrent-map-write-bins.svg)
+![未扩容时，空桶用 CAS 安装首节点，非空桶锁住桶头并复核，再更新链表或由 TreeBin 操作红黑树](../../../../../_assets/0480248a67bb385bdb7131ae.svg)
 
 JDK 8 的 `ConcurrentHashMap` 用 `Node` 数组组织各个桶，非空桶可以用链表或红黑树存放节点。插入新键时，如果桶内已有至少 8 个链表节点，就会尝试树化。此时若数组长度小于 64，优先尝试扩容。
 

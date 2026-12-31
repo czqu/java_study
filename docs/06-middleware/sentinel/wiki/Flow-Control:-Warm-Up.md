@@ -8,7 +8,7 @@ The count of remaining tokens in the bucket is used to measure the system utilit
 
 Base on Guava’s theory, there is a linear equation we can write this in the form `y = m * x + b` where y (a.k.a y(x)), or qps(q)), is our expected QPS given a saturated period (e.g. 3 minutes in), m is the rate of change from our cold (minimum) rate to our stable (maximum) rate, x (or q) is the occupied token.
 
-![warm-up](https://user-images.githubusercontent.com/9434884/68292392-b5b0aa00-00c6-11ea-86e1-ecacff8aab51.png)
+![warm-up](../../../_assets/85f9583900fcab49637fb11d.webp)
 
 ## Demo
 

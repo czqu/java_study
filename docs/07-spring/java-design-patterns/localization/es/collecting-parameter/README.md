@@ -165,7 +165,7 @@ que es lo que esperábamos.
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/collecting-parameter/etc/collecting-parameter.urm.png "Collecting Parameter")
+![alt text](../../../../../_assets/bfe57461192b180fb5700d15.webp "Collecting Parameter")
 
 ## Aplicabilidad
 

@@ -108,29 +108,29 @@ logging:
 
 - 访问如下地址打开Spring Boot Admin的主页：http://localhost:9301
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_01.png)
+![](../../../../_assets/a3d147fe26cac7050410d177.png)
 
 - 点击wallboard按钮，选择admin-client查看监控信息；
 
 - 监控信息概览；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_02.png)
+![](../../../../_assets/5b9a49322d215aabeee131ff.png)
 
 - 度量指标信息，比如JVM、Tomcat及进程信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_03.png)
+![](../../../../_assets/c9011b69b600c01dcd972ada.png)
 
 - 环境变量信息，比如系统属性、系统环境变量以及应用配置信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_04.png)
+![](../../../../_assets/cc92ab1c12eae2e84e761cb3.png)
 
 - 查看所有创建的Bean信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_05.png)
+![](../../../../_assets/fc4d9f010b319065b8d7f6ee.png)
 
 - 查看应用中的所有配置信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_06.png)
+![](../../../../_assets/9bba4d2785a86e00871aecf2.png)
 
 - 查看日志信息，需要添加以下配置才能开启；
 
@@ -139,19 +139,19 @@ logging:
   file: admin-client.log #添加开启admin的日志监控
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_07.png)
+![](../../../../_assets/893e00cfcd1eab222e2effca.png)
 
 - 查看JVM信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_08.png)
+![](../../../../_assets/7c469805ec56c058f0c08913.png)
 
 - 查看可以访问的Web端点；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_09.png)
+![](../../../../_assets/5313b6be190288c915f8a571.png)
 
 - 查看HTTP跟踪信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_10.png)
+![](../../../../_assets/75f8645084760e623b60c062.png)
 
 ## 结合注册中心使用
 
@@ -256,11 +256,11 @@ public class AdminClientApplication {
 
 - 查看注册中心发现服务均已注册：http://localhost:8001/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_11.png)
+![](../../../../_assets/0d932c91329ad50276bafdf2.webp)
 
 - 查看Spring Boot Admin 主页发现可以看到服务信息：http://localhost:9301
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_12.png)
+![](../../../../_assets/b2367cebd9afd234479a15d5.webp)
 
 ## 添加登录认证
 
@@ -374,7 +374,7 @@ public class AdminSecurityServerApplication {
 
 - 启动eureka-server，admin-security-server，访问Spring Boot Admin 主页发现需要登录才能访问：http://localhost:9301
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_admin_13.png)
+![](../../../../_assets/d1d626db84cd2a4bfc4e7350.webp)
 
 ## 使用到的模块
 

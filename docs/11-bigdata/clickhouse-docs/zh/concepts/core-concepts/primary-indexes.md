@@ -30,7 +30,7 @@ ClickHouse 中的稀疏主索引有助于高效识别可能包含与查询在表
 
 <div className="ch-image-lg">
   <Frame>
-    ![](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/primary-index-light_01.webp)
+    ![](../../../../../_assets/e332d5c6a508c39c81c0e04d.webp)
   </Frame>
 </div>
 
@@ -44,7 +44,7 @@ ClickHouse 中的稀疏主索引有助于高效识别可能包含与查询在表
 
 <div className="ch-image-lg">
   <Frame>
-    ![](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/primary-index-light_02.webp)
+    ![](../../../../../_assets/13f416911d1d04cca7506819.webp)
   </Frame>
 </div>
 
@@ -60,7 +60,7 @@ ClickHouse 中的稀疏主索引有助于高效识别可能包含与查询在表
 
 <div className="ch-image-lg">
   <Frame>
-    ![](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/primary-index-light_03.webp)
+    ![](../../../../../_assets/139f33aef9767b37d6353725.webp)
   </Frame>
 </div>
 

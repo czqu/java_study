@@ -12,33 +12,33 @@
 
 用户登录shenyu-admin后台，选择【基础配置-命名空间管理】
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-manager.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/4cb3b68e8ccaf54d78d685fd.webp" width="80%" height="50%" />
 
 命名空间管理模块下点击添加数据即可新增命名空间，只需填写【名字】和【描述】系统会自动生成namespaceId
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-add.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/e17838263f8345636827971a.webp" width="80%" height="50%" />
 
 创建成功后会自动生成唯一namespaceId
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-Id.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/fc32bc3a1b81a238082458d4.webp" width="80%" height="50%" />
 
 ### 2.下游服务配置命名空间（shenyu-client）
 
 得到namespaceId以后，我们可以在下游服务（已经引入shenyu-client），配置文件中配置单个或多个namespaceId（多个namespaceId之间应使用 “;” 隔开）
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-shenyu-client.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/01ba080d3e57898aa119d7ad.webp" width="80%" height="50%" />
 
 ### 3.管理命名空间下的数据
 
 在Shenyu-client的数据注册到Shenyu-admin指定的命名空间下后。在后台管理端中，支持命名空间隔离的网关数据，用户可以通过右上角按钮切换到不同命名空间下进行操作
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-divide.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/5d9331db09352d76a84b0cc9.webp" width="80%" height="50%" />
 
 ### 4.网关配置命名空间（bootstrap）
 
 注意：一个网关只能绑定唯一namespaceId
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-bootstrap.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/70991712f1c81ae9b12a0ce3.webp" width="80%" height="50%" />
 
 
 ## 3.插件管理
@@ -48,23 +48,23 @@
 新的命名空间下插件组默认为空，如果要为命名空间新增插件，则需要先在插件模板中选中生成到具体命名空间下。
 
 选择【插件元数据管理】-【生成】-【选择目标命名空间】
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-generate-plugin.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/bedb782aa29aea08ee801420.webp" width="80%" height="50%" />
 
 ### 2.切换命名空间
 
 通过右上角的组件，切换命名空间
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-change.png" width="80%" height="50%" />、
+<img src="../../../../../../../../_assets/656b716398ee298350e20cd2.webp" width="80%" height="50%" />、
 
 即可管理当前命名空间下的插件状态
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-new-plugin.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/e3866ce4ef36edb6e2545a07.webp" width="80%" height="50%" />
 
 ### 3.其他网关数据管理
 
 右上角有显示命名空间切换组件的页面，都支持命名空间隔离，通过组件切换命名空间，即可对特定命名空间下的网关数据进行管理
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/namespace/namespace-other-data.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/e2fcfefdc6e0f5f199b2a3e1.webp" width="80%" height="50%" />
 
 ## 4.重要改动说明
 

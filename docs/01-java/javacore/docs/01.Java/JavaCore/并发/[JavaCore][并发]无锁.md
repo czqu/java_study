@@ -907,7 +907,7 @@ public class ThreadLocalDemo {
 - `key` 是 `ThreadLocal` 对象
 - `value` 是传递进来的对象（变量副本）
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/55b36b7961db43a0bedecd97cc01a945.png)
+![](../../../../../../_assets/0372e51f3cb6f0a6844b9a05.webp)
 
 `ThreadLocal` 关键源码如下：
 
@@ -1008,7 +1008,7 @@ server.tomcat.max-threads=1
 
 当访问 id = 1 时，符合预期
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/07/bef40273f82c4db59a5418f3442da4aa.png)
+![](../../../../../../_assets/29d593dc859b3750b4727003.webp)
 
 当访问 id = 2 时，before 的应答不是 null，而是 1，不符合预期。
 

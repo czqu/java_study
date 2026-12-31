@@ -11,7 +11,7 @@ tags:
   - "Maps"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0207-google-maps.png)
+![](../../../../_assets/3f09384035d8d45d4c310f30.webp)
 
 Google started project **Google Maps** in 2005. As of March 2021, Google Maps had one billion daily active users, 99% coverage of the world.
 

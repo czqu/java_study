@@ -98,7 +98,7 @@ private DemoService demoService2;
 ```
 
 同样启动 Dubbo 服务后，可在注册中心看到相同服务名不同分组的引用者，以 Nacos 作为注册中心为例，显示如下内容：
-![image-service-group-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/service-group-2.png)
+![image-service-group-2.png](../../../../../../../../../_assets/2cca13fc5a992a079584c1c1.webp)
 
 #### 服务提供端( xml 配置)
 
@@ -123,7 +123,7 @@ private DemoService demoService2;
 
 启动 Dubbo 服务，可在注册中心看到相同服务名不同分组的服务，以 Nacos 作为注册中心为例，显示如下内容：
 
-![image-service-group-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/service-group-1.png)
+![image-service-group-1.png](../../../../../../../../../_assets/3835ed02db0d1071aacbf703.webp)
 
 #### 服务消费端( xml 配置)
 
@@ -152,7 +152,7 @@ private DemoService demoService2;
 
 同样启动 Dubbo 服务后，可在注册中心看到相同服务名不同分组的引用者，以 Nacos 作为注册中心为例，显示如下内容：
 
-![image-service-group-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/service-group-2.png)
+![image-service-group-2.png](../../../../../../../../../_assets/2cca13fc5a992a079584c1c1.webp)
 
 #### 服务提供端( API 配置)
 
@@ -174,7 +174,7 @@ service.setGroup("demo2");
 
 启动 Dubbo 服务，可在注册中心看到相同服务名不同分组的服务，以 Nacos 作为注册中心为例，显示如下内容：
 
-![image-service-group-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/service-group-1.png)
+![image-service-group-1.png](../../../../../../../../../_assets/3835ed02db0d1071aacbf703.webp)
 
 #### 服务消费端( API 配置)
 
@@ -200,7 +200,7 @@ reference3.setGroup("*");
 
 ```
 同样启动 Dubbo 服务后，可在注册中心看到相同服务名不同分组的引用者，以 Nacos 作为注册中心为例，显示如下内容：
-![image-service-group-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/service-group-2.png)
+![image-service-group-2.png](../../../../../../../../../_assets/2cca13fc5a992a079584c1c1.webp)
 
 
 > 总是 **只调** 一个可用组的实现

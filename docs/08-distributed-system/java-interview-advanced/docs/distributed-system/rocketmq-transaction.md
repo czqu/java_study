@@ -4,7 +4,7 @@
 seata，github上，都会提供sample，跟dubbo，官方的同学是定义为double，spring cloud，seata都提供了sample，知道如何把分布式事务框架整合到框架里去了
 
 
-![核心交易链路](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/rocketmq-transaction.png)
+![核心交易链路](../../../../_assets/0a410efc9b8c0e114a64ac35.webp)
 核心交易链路，分布式事务框架
 
 

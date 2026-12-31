@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Bridge sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/bridge/etc/bridge-sequence-diagram.png)
+![Bridge sequence diagram](../../../_assets/34b9c347d19d20fa47536afc.webp)
 
 ## Programmatic Example of Bridge Pattern in Java
 

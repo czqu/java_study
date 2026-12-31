@@ -295,19 +295,19 @@ public class DataSourceConfig {
 
 - 代码生成器支持两种模式，一种生成单表的代码，比如只生成`pms_brand`表代码可以先输入`pms`，后输入`pms_brand`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_plus_start_01.png)
+![](../../../../_assets/f18fa23c7df1a5c4c0cc2008.webp)
 
 - 生成单表代码结构一览；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_plus_start_02.png)
+![](../../../../_assets/9c7ecfc4718d785e76fd1305.png)
 
 - 另一种直接生成整个模块的代码，需要带通配符`*`，比如生成`ums`模块代码可以先输入`ums`，后输入`ums_*`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_plus_start_03.png)
+![](../../../../_assets/8b178ca43ae31f72cd041f58.png)
 
 - 生成整个模块代码结构一览。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_plus_start_04.png)
+![](../../../../_assets/eb6e10084ea90b28a5a6365d.png)
 
 ## 自定义生成模板
 
@@ -315,7 +315,7 @@ public class DataSourceConfig {
 
 - 首先我们可以从 MyBatis-Plus Generator依赖包的源码中找到默认模板，拷贝到项目的`resources/templates`目录下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_plus_start_05.png)
+![](../../../../_assets/9ac212436da384fbd30e5c51.png)
 
 - 在`MyBatisPlusGenerator`类中对`TemplateConfig`进行配置，配置好各个模板的路径；
 
@@ -451,7 +451,7 @@ public interface PmsBrandMapper extends BaseMapper<PmsBrand> {
 
 - 我们来看下`BaseMapper`中的方法，是不是基本可以满足我们的日常所需了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_plus_start_06.png)
+![](../../../../_assets/d3925ac99215146cb3253e57.png)
 
 - 我们之前生成的`PmsBrandService`接口由于继承了`IService`接口，也拥有了各种CRUD方法；
 
@@ -471,7 +471,7 @@ public interface PmsBrandService extends IService<PmsBrand> {
 
 - 可以看下比`BaseMapper`中的更加丰富；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mybatis_plus_start_07.png)
+![](../../../../_assets/f60862d7f04a1a905aef1827.png)
 
 - 有了这些`IService`和`BaseMapper`中提供的这些方法，我们单表查询就几乎不用手写SQL实现了，使用MyBatis-Plus实现以前`PmsBrandController`的方法更轻松了！
 

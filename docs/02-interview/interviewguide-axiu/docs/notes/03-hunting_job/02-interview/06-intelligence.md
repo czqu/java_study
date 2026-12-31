@@ -84,7 +84,7 @@ comment: false
 
 **1、25匹马5条跑道找最快的3匹马，需要跑几次？** 
 
- ![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/06-intelligence.assets/202205220037552.png)
+ ![](../../../../../../_assets/d2a781e4aabe81fc86c5674c.webp)
 
 
 
@@ -113,12 +113,12 @@ comment: false
  第一步
  全部马分为8组，每组8匹，每组各跑一次，然后淘汰掉每组的后四名，如下图（需要比赛8场） 
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/06-intelligence.assets/202205220037654.png)
+![](../../../../../../_assets/c5919e3d8d529b030d4ee4bb.webp)
 
  第二步
  取每组第一名进行一次比赛，然后淘汰最后四名所在组的所有马，如下图（需要比赛1场） 
 
- ![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/06-intelligence.assets/202205220037469.png)
+ ![](../../../../../../_assets/0282e990a9a1046104137470.webp)
 
 
 
@@ -134,7 +134,7 @@ comment: false
 
 而其他可能跑得最快的三匹马只可能是下图中的黄域了（A2,A3,A4,B1,B2,B3,C1,C2,D1，共9匹马） 
 
- ![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/06-intelligence.assets/202205220037703.png)
+ ![](../../../../../../_assets/b7b0f21c5eb1ae715c2b3198.webp)
 
 
 
@@ -473,7 +473,7 @@ A、2         B、3         C、4            D、6
 
 **勘误**：
 
-时针和分针重合的时候，秒针根本就不在重合的地方，而是在其他地方，以下是数学推导：![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/03-hunting_job/02-interview/06-intelligence.assets/202305051050008.png)
+时针和分针重合的时候，秒针根本就不在重合的地方，而是在其他地方，以下是数学推导：![](../../../../../../_assets/58a942e9d7e0e3e148f6e990.webp)
 
 
 

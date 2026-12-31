@@ -25,7 +25,7 @@ server implements this interface and runs a gRPC server to handle client calls.
 On the client side, the client has a stub (referred to as just a client in some
 languages) that provides the same methods as the server.
 
-![Concept Diagram](https://raw.githubusercontent.com/grpc/grpc.io/e27153c2c6dc2fcb3e6e5711a5cbec6f26ace805/static/img/landing-2.svg)
+![Concept Diagram](../../../../../../_assets/12a3552cc1f9c0f0c155d46e.svg)
 
 gRPC clients and servers can run and talk to each other in a variety of
 environments - from servers inside Google to your own desktop - and can be

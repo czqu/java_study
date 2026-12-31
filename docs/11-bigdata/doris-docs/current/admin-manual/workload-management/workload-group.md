@@ -12,7 +12,7 @@
 
 Workload Group 是 Doris 进程内的逻辑资源隔离机制。它对 BE 进程内的 CPU、内存、IO 资源进行细粒度划分，使不同业务负载互不干扰。
 
-![workload_group](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/workload_group_arch.png)
+![workload_group](../../../../../_assets/615957a6b0884651964fef54.webp)
 
 目前支持以下三类资源隔离能力：
 
@@ -397,7 +397,7 @@ ALTER WORKLOAD GROUP g2 PROPERTIES (
 
 1. 使用 jmeter 发起 3 并发查询，将 BE 进程 CPU 使用率压到较高水平（top 命令显示 CPU 使用率为 7600%，即约 76 个核心）：
 
-    ![use workload group cpu](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/workload-management/use_wg_cpu_1.png)
+    ![use workload group cpu](../../../../../_assets/f367f321bddfa1fef7a7dd35.webp)
 
 2. 将 Workload Group 的 CPU 硬限修改为 10%：
 
@@ -407,7 +407,7 @@ ALTER WORKLOAD GROUP g2 PROPERTIES (
 
 3. 重新压测，进程仅能使用约 9～10 个核心，占总核数的 10%：
 
-    ![use workload group cpu](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/workload-management/use_wg_cpu_2.png)
+    ![use workload group cpu](../../../../../_assets/f848576fe5b7a6e6b4d187c4.webp)
 
 4. 通过系统表确认 CPU 使用率已控制在 10% 左右：
 
@@ -489,7 +489,7 @@ OLAP 系统执行 ETL 或大型 Adhoc 查询时，多线程并行扫描多个磁
 
 4. 使用 pidstat 命令查看进程 IO（第一列为进程 ID，第二列为读 IO 吞吐，单位 KB/s），不限制时最大吞吐约为 2 GB/s：
 
-    ![use workload group io](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/workload-management/use_wg_io_1.png)
+    ![use workload group io](../../../../../_assets/1ce5350b7f21bcbf4690f1a1.webp)
 
 **开启 IO 硬限后**
 
@@ -539,7 +539,7 @@ OLAP 系统执行 ETL 或大型 Adhoc 查询时，多线程并行扫描多个磁
 
 4. 使用 pidstat 工具查看进程最大 IO 吞吐约为 131 MB/s：
 
-    ![use workload group io](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/workload-management/use_wg_io_2.png)
+    ![use workload group io](../../../../../_assets/9823d1bc98dcc409ce12579f.webp)
 
 :::tip 注意事项
 
@@ -613,7 +613,7 @@ DESC FUNCTION s3 (
 
 3. 使用 `sar -n DEV 1 3600` 查看机器网络带宽（第一列为每秒接收字节数，单位 KB/s），机器级最大网络带宽约为 1033 MB/s：
 
-    ![use workload group rio](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/workload-management/use_wg_rio_1.png)
+    ![use workload group rio](../../../../../_assets/ec658cd63b3823cfcba2be71.webp)
 
 **限制远程读 IO 后**
 
@@ -667,7 +667,7 @@ DESC FUNCTION s3 (
 
 4. 使用 `sar -n DEV 1 3600` 查看网卡接收流量（第一列为每秒接收数据量），最大值变为约 207 MB/s，IO 限制已生效（sar 命令显示的是机器级别流量，通常比 Doris 统计值大）：
 
-    ![use workload group rio](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/workload-management/use_wg_rio_2.png)
+    ![use workload group rio](../../../../../_assets/85fb3cc372ef1158235b3269.webp)
 
 ## 常见问题
 

@@ -19,9 +19,9 @@ export const featuredQuickstarts = [
 
 <div className="relative overflow-hidden">
   <div className="absolute top-0 left-0 right-0 opacity-80 pointer-events-none">
-    <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/background-light.svg" className="block dark:hidden pointer-events-none w-full h-auto" alt="装饰性背景图。" noZoom />
+    <img src="../../../../../_assets/31ceb6bbd608f1a37350c748.svg" className="block dark:hidden pointer-events-none w-full h-auto" alt="装饰性背景图。" noZoom />
 
-    <img src="https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/background-dark.svg" className="hidden dark:block pointer-events-none w-full h-auto" alt="装饰性背景图。" noZoom />
+    <img src="../../../../../_assets/55ab9d6f54cfbf19b2b3b8bf.svg" className="hidden dark:block pointer-events-none w-full h-auto" alt="装饰性背景图。" noZoom />
   </div>
 
   {/* 渲染 QuickStartsGrid 组件 */}

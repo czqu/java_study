@@ -43,7 +43,7 @@ Java 中常用的存储容器就是数组和容器，二者有以下区别：
 
 ### 容器框架
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/container/java-container-structure.png)
+![](../../../../../../_assets/4466798f3dde5b32760640c8.webp)
 
 Java 容器框架主要分为 `Collection` 和 `Map` 两种。其中，`Collection` 又分为 `List`、`Set` 以及 `Queue`。
 
@@ -147,7 +147,7 @@ public interface Iterable<T> {
 
 **迭代器模式** - **提供一种方法顺序访问一个聚合对象中各个元素，而又无须暴露该对象的内部表示**。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/oop/design-patterns/iterator-pattern.png)
+![](../../../../../../_assets/55e4a412ad9eed66b782f35c.png)
 
 示例：迭代器遍历
 

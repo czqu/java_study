@@ -14,7 +14,7 @@ A：爬山算法的优势在于当正解的写法你并不了解（常见于毒�
 
 但是对于多数需要求解的函数，爬山算法很容易进入一个局部最优解，如下图（最优解为 $\color{green}{\Uparrow}$，而爬山算法可能找到的最优解为 $\color{red}{\Downarrow}$）．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/hill-climbing.svg)
+![](../../../../_assets/d512aca3c3c32b7a78f19888.svg)
 
 ## 具体实现
 

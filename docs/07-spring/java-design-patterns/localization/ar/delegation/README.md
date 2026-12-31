@@ -104,7 +104,7 @@ Epson Printer : hello world
 
 ## مخطط الفئات
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/delegation/etc/delegation.png "Delegate")
+![alt text](../../../../../_assets/691e5aa7389810d4e7f8dfe5.webp "Delegate")
 
 ## القابلية للتطبيق
 

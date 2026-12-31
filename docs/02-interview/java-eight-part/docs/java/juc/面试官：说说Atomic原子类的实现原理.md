@@ -31,7 +31,7 @@
 
 `Java`从`JDK1.5`开始提供`java.util.concurrent.atomic`包，这里包含了多个原子操作类。原子操作类提供了一个简单、高效、安全的方式去更新一个变量。
 
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210602205949-2021-06-02-20-59-50.png" alt="20210602205949-2021-06-02-20-59-50" height="300">
+<img src="../../../../../_assets/fb4a21c350b20bae4f68b82d.webp" alt="20210602205949-2021-06-02-20-59-50" height="300">
 
 Atomic 包下的原子操作类有很多，可以大致分为四种类型：
 
@@ -184,7 +184,7 @@ public final class Unsafe {
 compareAndSwapInt方法的思路是拿到对象 o 和 offset 后会再去取对象实际的值，如果当前值与之前取的期望值是一致的就认为 value 没有被修改过，直接将 value 的值更新为 x，这样就完成了一次 CAS 操作，CAS 操作是通过操作系统保证原子性的。
 
 如果当前值与期望值不一致，说明 value 值被修改过，那么就会重试 CAS 操作直到成功。
-<img src="https://cdn.jsdelivr.net/gh/CoderLeixiaoshuai/assets/202102/20210602232044-2021-06-02-23-20-44.png" alt="20210602232044-2021-06-02-23-20-44">
+<img src="../../../../../_assets/04b8f6ef4edd041ecc4221e0.webp" alt="20210602232044-2021-06-02-23-20-44">
 
 AtomicInteger类中还有很多其他的方法，如：
 

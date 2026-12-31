@@ -1,6 +1,6 @@
 本页面介绍和队列有关的数据结构及其应用．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/queue.svg)
+![](../../../../_assets/70a01f66f2ed982e651c425e.svg)
 
 ## 引入
 

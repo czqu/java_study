@@ -17,16 +17,16 @@
 
 ## Mac 下安装过程
 
-![Mac 下安装过程](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/v-a-mac-install-1.jpg)
+![Mac 下安装过程](../../_assets/48fdd6f42a8779f6de3112be.webp)
 > * 运行下载到 `ideaIU-14.1.4.dmg`，效果如上图所示。
 > * 根据提示把左侧的 IntelliJ IDEA 图标拖动到右侧目录图
 
-![Mac 下安装过程](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/v-a-mac-install-2.jpg)
+![Mac 下安装过程](../../_assets/57bc66a7d7cc0a73000e0494.webp)
 > * 拖动完成之后即可在 `应用程序` 中看到 IntelliJ IDEA 的启动图标，点击运行即可。
 
 ## Mac 修改运行 JDK 版本
 
-![Mac 下安装过程](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/v-a-mac-install-3.jpg)
+![Mac 下安装过程](../../_assets/6dd20ff1e2d60fd0f93f178f.webp)
 
 - **目前的最新 IntelliJ IDEA 版本已经默认都是使用它自己带的 JDK 环境，所以这个已经不需要再设置了。**
 

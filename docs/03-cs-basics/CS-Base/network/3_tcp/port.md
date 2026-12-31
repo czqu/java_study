@@ -4,7 +4,7 @@
 
 之前有读者在字节面试的时候，被问到：**TCP 和 UDP 可以同时监听相同的端口吗？**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/提问.png)
+![](../../../../_assets/5daa4ae69b29fa16239afecf.webp)
 
 关于端口的知识点，还是挺多可以讲的，比如还可以牵扯到这几个问题：
 
@@ -27,11 +27,11 @@ TCP 和 UDP 服务端网络相似的一个地方，就是会调用 bind 绑定�
 
 TCP 网络编程如下，服务端执行 listen() 系统调用就是监听端口的动作。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/tcp网络编程.png)
+![](../../../../_assets/e82218f5e4582d539e8281da.webp)
 
 UDP 网络编程如下，服务端是没有监听这个动作的，只有执行  bind()  系统调用来绑定端口的动作。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/udp网络编程.png)
+![](../../../../_assets/fdd4f68cacfc184c5d13b388.webp)
 
 > TCP 和 UDP 可以同时绑定相同的端口吗？
 
@@ -45,7 +45,7 @@ UDP 网络编程如下，服务端是没有监听这个动作的，只有执行 
 
 当主机收到数据包后，可以在 IP 包头的「协议号」字段知道该数据包是 TCP/UDP，所以可以根据这个信息确定送给哪个模块（TCP/UDP）处理，送给 TCP/UDP 模块的报文根据「端口号」确定送给哪个应用程序处理。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/tcp和udp模块.jpeg)
+![](../../../../_assets/ddf627d8dda38e6eee835236.webp)
 
 因此，TCP/UDP 各自的端口号也相互独立，如 TCP 有一个 80 号端口，UDP 也可以有一个 80 号端口，二者并不冲突。
 
@@ -53,11 +53,11 @@ UDP 网络编程如下，服务端是没有监听这个动作的，只有执行 
 
 我简单写了 TCP 和 UDP 服务端的程序，它们都绑定同一个端口号 8888。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/tcp和udp服务端程序.png)
+![](../../../../_assets/7c6b5ef9b6736e631a08c71f.webp)
 
 运行这两个程序后，通过 netstat 命令可以看到，TCP 和 UDP 是可以同时绑定同一个端口号的。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/1.png)
+![](../../../../_assets/a19d95f361d889e10707bc0f.webp)
 
 ## 多个 TCP 服务进程可以绑定同一个端口吗？
 
@@ -65,17 +65,17 @@ UDP 网络编程如下，服务端是没有监听这个动作的，只有执行 
 
 运行第一个  TCP 服务进程之后，netstat 命令可以查看，8888 端口已经被一个 TCP 服务进程绑定并监听了，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/2.png)
+![](../../../../_assets/96eae2cd98f3908393220a00.webp)
 
 接着，运行第二个 TCP 服务进程的时候，就报错了“Address already in use”，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/3.png)
+![](../../../../_assets/6a7521030c2e6d60bb832c8c.webp)
 
 我上面的测试案例是两个 TCP 服务进程同时绑定地址和端口是：0.0.0.0 地址和 8888 端口，所以才出现的错误。
 
 如果两个 TCP 服务进程绑定的 IP 地址不同，而端口相同的话，也是可以绑定成功的，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/4.png)
+![](../../../../_assets/520d9dd5f92c542c0b08ad20.webp)
 
 所以，默认情况下，针对「多个 TCP 服务进程可以绑定同一个端口吗？」这个问题的答案是：**如果两个 TCP 服务进程同时绑定的 IP 地址和端口都相同，那么执行 bind() 时候就会出错，错误是“Address already in use”**。
 
@@ -99,7 +99,7 @@ TCP 服务进程需要绑定一个 IP 地址和一个端口，然后就监听在
 
 当我们重启 TCP 服务进程的时候，意味着通过服务器端发起了关闭连接操作，于是就会经过四次挥手，而对于主动关闭方，会在 TIME_WAIT 这个状态里停留一段时间，这个时间大约为 2MSL。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/四次挥手.png)
+![](../../../../_assets/cbcd625f2871e7e90dd361e9.webp)
 
 **当 TCP 服务进程重启时，服务端会出现 TIME_WAIT 状态的连接，TIME_WAIT 状态的连接使用的 IP+PORT 仍然被认为是一个有效的 IP+PORT 组合，相同机器上不能够在该 IP+PORT 组合上进行绑定，那么执行 bind() 函数的时候，就会返回了 Address already in use 的错误**。
 
@@ -118,7 +118,7 @@ setsockopt(listenfd, SOL_SOCKET, SO_REUSEADDR, &on, sizeof(on));
 
 举个例子，服务端有个监听 0.0.0.0 地址和 8888 端口的 TCP 服务进程。‍
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/5.png)
+![](../../../../_assets/96eae2cd98f3908393220a00.webp)
 
 有个客户端（IP 地址：192.168.1.100）已经和服务端（IP 地址：172.19.11.200）建立了 TCP 连接，那么在 TCP 服务进程重启时，服务端会与客户端经历四次挥手，服务端的 TCP 连接会短暂处于 TIME_WAIT 状态：
 
@@ -143,7 +143,7 @@ setsockopt(listenfd, SOL_SOCKET, SO_REUSEADDR, &on, sizeof(on));
 
 客户端在执行 connect 函数的时候，会在内核里随机选择一个端口，然后向服务端发起 SYN 报文，然后与服务端进行三次握手。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/tcp编程.png)
+![](../../../../_assets/981f3426bb0c7678ba384f01.webp)
 
 所以，客户端的端口选择的发生在 connect 函数，内核在选择端口的时候，会从 `net.ipv4.ip_local_port_range` 这个内核参数指定的范围来选取一个端口作为客户端端口。
 
@@ -165,7 +165,7 @@ tcp  192.168.110.182.64992   117.147.199.51.443     ESTABLISHED
 
 比如下面这张图，有 2 个 TCP 连接，左边是客户端，右边是服务端，客户端使用了相同的端口 50004 与两个服务端建立了 TCP 连接。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/6.jpeg)
+![](../../../../_assets/00602b68d7cdc4337b802bcf.webp)
 
 仔细看，上面这两条 TCP 连接的四元组信息中的「目的 IP 地址」是不同的，一个是 180.101.49.12，另外一个是 180.101.49.11。
 
@@ -223,7 +223,7 @@ bind 函数虽然常用于服务端网络编程中，但是它也是用于客户
 
 至此，我们已经把客户端在执行 connect 函数时，内核选择端口的情况大致说了一遍，为了让大家更明白客户端端口的选择过程，我画了一流程图。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/port/端口选择.jpg)
+![](../../../../_assets/fcadd8ac6b67603411d535ed.webp)
 
 ## **总结**
 
@@ -279,4 +279,4 @@ TCP 连接是由四元组（源 IP 地址，源端口，目的 IP 地址，目�
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

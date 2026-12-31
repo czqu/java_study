@@ -1,4 +1,4 @@
-![互联网 Java 秒杀系统设计与架构](https://raw.githubusercontent.com/qiurunze123/imageall/master/miaoshashejitu.png)
+![互联网 Java 秒杀系统设计与架构](../../../_assets/b349587e3e2ee82046eea89f.webp)
 
 > 邮箱 : [QiuRunZe_key@163.com](QiuRunZe_key@163.com)
 
@@ -28,15 +28,15 @@
 
 > 软件环境 : 请选择稳定版 
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/miaosha.png)
+![整体流程](../../../_assets/40ab25a5799b8d8d909ecd54.webp)
 
 > 未来设计图 : 未来设计
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/miaoshafuture.png)
+![整体流程](../../../_assets/8bf3a85f0b06f0c52dd48ff0.webp)
 
 > 软件环境 : mysql 数据库表设计
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/miaoshasql.png)
+![整体流程](../../../_assets/2dd05a36459260919aa4212a.png)
 
 >1.需注意 因为秒杀，大促，打折等活动进行频繁，所以需要单独建立秒杀_....表来管理否则会经常进行回归
 

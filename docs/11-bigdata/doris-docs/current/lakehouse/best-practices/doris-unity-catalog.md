@@ -22,35 +22,35 @@
 
 在 Unity Catalog 中，[External Location](https://docs.databricks.com/aws/en/sql/language-manual/sql-ref-external-locations) 是一个用于将云对象存储中的路径与存储凭据（Storage Credential）关联的安全对象。External Location 支持外部访问，Unity Catalog 可以通过 Credential Vending 功能为外部系统发放短期凭证，允许外部系统访问这些路径。
 
-![unity1](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/unity/unity-1.png)
+![unity1](../../../../../_assets/fe6005c6de4e3ae6c723fd22.webp)
 
 本文使用 AWS Quickstart 在 AWS S3 中创建 External Location。
 
-![unity2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/unity/unity-2.png)
+![unity2](../../../../../_assets/403fa20388169c7708f1dbbd.webp)
 
 创建完成后，可以看到 External Catalog，以及对应的 Credential：
 
-![unity3](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/unity/unity-3.png)
+![unity3](../../../../../_assets/3874596f5848285b6d76ffd3.webp)
 
 ### 创建 Catalog
 
 点击界面中的创建 Catalog 选项。
 
-![unity4](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/unity/unity-4.png)
+![unity4](../../../../../_assets/89ac61f06a8c4a5033809d80.webp)
 
 填写 Catalog 的名称。取消 `Use default storage` 的勾选，并选择刚才创建的 External Location。
 
-![unity5](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/unity/unity-5.png)
+![unity5](../../../../../_assets/0100997c7219b31547d84fba.webp)
 
 ### 开启 External Use Schema 权限
 
 点击刚才创建的 `Catalog` → `Permissions` → `Grant`：
 
-![unity6](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/unity/unity-6.png)
+![unity6](../../../../../_assets/3a9dcd73bb432e7496277331.webp)
 
 选择 `All account users`，并勾选 `EXTERNAL USE SCHEMA` 选项。
 
-![unity7](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/integrations/lakehouse/unity/unity-7.png)
+![unity7](../../../../../_assets/840e4aaf1e91805661a67f81.webp)
 
 ### 创建 Iceberg 表并写入数据
 

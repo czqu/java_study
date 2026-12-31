@@ -1,5 +1,5 @@
-![Build project](https://github.com/netty/netty/workflows/Build%20project/badge.svg)
-[![LFX Health Score](https://insights.linuxfoundation.org/api/badge/health-score?project=netty)](https://insights.linuxfoundation.org/project/netty)
+![Build project](../../_assets/be18f7402617a77436da7eb6.svg)
+[![LFX Health Score](../../_assets/b61cccee85456a693b031f1a.svg)](https://insights.linuxfoundation.org/project/netty)
 
 # Netty Project
 

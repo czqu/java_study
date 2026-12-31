@@ -18,17 +18,17 @@
 
 首先我们需要打开Navicat的数据库设计功能，该功能在工具栏中的`模型`按钮下，直接打开即可。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_01.png)
+![](../../../../_assets/9c5758deafda2b7e49ffd057.png)
 
 ### 新建表
 
 - 通过工具栏中的`表`按钮新建一张表；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_02.png)
+![](../../../../_assets/1e49be2a5b3efeee6bf6355c.png)
 
 - 新建完成后通过双击`设计表`的界面，然后添加对应字段，这里新建了一张`ums_admin`表；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_03.png)
+![](../../../../_assets/fd8146c7b09c3485ca03367b.png)
 
 ### 建立外键关系
 
@@ -36,27 +36,27 @@
 
 - 我们再新建两张表`ums_role`和`ums_admin_role_relation`用于演示建立多对多关系，并通过工具栏的`外键`按钮建立外键；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_04.png)
+![](../../../../_assets/d7bcce65ed56865b240caf56.png)
 
 - 点击`外键`按钮后直接点击需要建立外键的字段，这里点击的是`admin_id`，之后你会发现多了一个`小连线`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_05.png)
+![](../../../../_assets/1cfc9cb242b3b14c6a2ef35c.png)
 
 - 双击这个`小连线`进行外键的编辑操作，修改参考表为`ums_admin`，参考字段为`id`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_06.png)
+![](../../../../_assets/f32bca7df3588f18fac8e36c.png)
 
 - 编辑完成后就会出现表示外键关系的连线了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_07.png)
+![](../../../../_assets/e12bc14ea192396393726199.png)
 
 - 之后可以把整个`mall`项目权限管理模块的表都建立起来练习下，下面是建立完成后的效果；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_08.png)
+![](../../../../_assets/4e70d95c95f947190261658b.png)
 
 - 如何你觉得排版不好的话，可以点击下工具栏的`自动调整版面功能`，是不是个很贴心的功能呢！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_09.png)
+![](../../../../_assets/47794e09efe7303f9ceb5892.png)
 
 ### 导出SQL
 
@@ -64,11 +64,11 @@
 
 - 导出SQL功能在工具菜单下面；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_10.png)
+![](../../../../_assets/9667dd7a843ca4ad1139df4a.png)
 
 - 导出时需要在`高级`中去除外键的生成，点击确定就可以成功导出SQL语句了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_11.png)
+![](../../../../_assets/dd93c6ccb001bef4505c02af.png)
 
 ## 逆向工程
 
@@ -80,15 +80,15 @@
 
 - 然后通过逆向工程从数据库中去生成数据库设计图，该功能在工具目录下面；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_12.png)
+![](../../../../_assets/0314451da08d95c11aee36ec.png)
 
 - 之后选择需要导入的数据库`pd-test`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_14.png)
+![](../../../../_assets/88510c61370302a48c1337a3.png)
 
 - 导入成功后就可以看到完整、有关系的数据库设计图了，大家可以按自己的喜好修改表的位置。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/navicat_designer_13.png)
+![](../../../../_assets/63b0a86a0cbf797614df0b7d.png)
 
 ## 总结
 

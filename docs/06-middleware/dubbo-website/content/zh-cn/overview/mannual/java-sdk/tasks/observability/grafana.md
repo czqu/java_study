@@ -66,11 +66,11 @@ $ kubectl port-forward service/grafana 3000:3000
 
 1. 提供者流量视图
 
-![grafana-dashboard-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/advantages/grafana-dashboard-1.png)
+![grafana-dashboard-1.png](../../../../../../../../../_assets/94dd33d5c75a3264b8dcb0f2.webp)
 
 2. 消费者流量视图
 
-![grafana-dashboard-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/advantages/grafana-dashboard-1.png)
+![grafana-dashboard-1.png](../../../../../../../../../_assets/94dd33d5c75a3264b8dcb0f2.webp)
 
 3. 注册中心视图
 
@@ -82,7 +82,7 @@ TBD
 
 ### JVM 实例视图
 
-![grafana-dashboard-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/advantages/grafana-dashboard-2.png)
+![grafana-dashboard-2.png](../../../../../../../../../_assets/e831baed7d529ba0c6c74ab8.webp)
 
 ### 关于 Dubbo 官方提供的 Grafana Dashboard
 

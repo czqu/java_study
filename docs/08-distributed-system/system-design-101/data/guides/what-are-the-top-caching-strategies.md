@@ -11,7 +11,7 @@ tags:
   - "performance"
 ---
 
-![caching strategy](https://assets.bytebytego.com/diagrams/0129-caching-strategy.jpg)
+![caching strategy](../../../../_assets/19d02ffc6374c161ea5f7e44.webp)
 
 Read data from the system:
 

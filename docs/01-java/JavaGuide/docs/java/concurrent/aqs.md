@@ -16,7 +16,7 @@ head:
 
 AQS 的全称为 `AbstractQueuedSynchronizer`，翻译过来的意思就是抽象队列同步器。这个类在 `java.util.concurrent.locks` 包下面。
 
-![](https://oss.javaguide.cn/github/javaguide/AQS.png)
+![](../../../../../_assets/f66358c08fac3cd7572860db.png)
 
 AQS 就是一个抽象类，主要用来构建锁和同步器。
 
@@ -85,7 +85,7 @@ AQS 核心思想是，如果被请求的共享资源空闲，则将当前请求�
 
 **CLH 锁** 对自旋锁进行了改进，是基于单链表的自旋锁。在多线程场景下，会将请求获取锁的线程组织成一个单向队列，每个等待的线程会通过自旋访问前一个线程节点的状态，前一个节点释放锁之后，当前节点才可以获取锁。**CLH 锁** 的队列结构如下图所示。
 
-![CLH 锁中，C 入队后成为队尾，C 自旋读取 B 的状态。A 释放锁时，直接观察到这个变化的是 B](https://oss.javaguide.cn/github/javaguide/java/concurrent/clh-predecessor-spin.svg)
+![CLH 锁中，C 入队后成为队尾，C 自旋读取 B 的状态。A 释放锁时，直接观察到这个变化的是 B](../../../../../_assets/b442b59eae6d7df23ba181c3.svg)
 
 AQS 中使用的 **等待队列** 是 CLH 锁队列的变体（接下来简称为 CLH 变体队列）。
 
@@ -98,13 +98,13 @@ AQS 将每条请求共享资源的线程封装成一个 CLH 变体队列的一�
 
 AQS 中的 CLH 变体队列结构如下图所示：
 
-![JDK 8 的 AQS 同步队列用 prev 指向前驱，用 next 指向后继。示例中 B 和 C 均已挂起，前驱节点的 SIGNAL 表示释放时需要唤醒后继](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/aqs/aqs-node-links.svg)
+![JDK 8 的 AQS 同步队列用 prev 指向前驱，用 next 指向后继。示例中 B 和 C 均已挂起，前驱节点的 SIGNAL 表示释放时需要唤醒后继](../../../../../_assets/61da0966bbde946fc4e660d7.svg)
 
 关于 AQS 核心数据结构-CLH 锁的详细解读，强烈推荐阅读 [Java AQS 核心数据结构-CLH 锁 - Qunar 技术沙龙](https://mp.weixin.qq.com/s/jEx-4XhNGOFdCo4Nou5tqg) 这篇文章。
 
 AQS(`AbstractQueuedSynchronizer`)的核心原理图：
 
-![以 JDK 8 的 ReentrantLock 为例，A 释放锁后唤醒 B。B 重新尝试获取，成功后才更新头节点，C 继续等待](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-retry-after-wakeup.svg)
+![以 JDK 8 的 ReentrantLock 为例，A 释放锁后唤醒 B。B 重新尝试获取，成功后才更新头节点，C 继续等待](../../../../../_assets/a9488328b479ed61791728ee.svg)
 
 AQS 使用 **int 成员变量 `state` 表示同步状态**，通过内置的 **FIFO 线程等待/等待队列** 来完成获取资源线程的排队工作。
 
@@ -134,7 +134,7 @@ protected final boolean compareAndSetState(int expect, int update) {
 
 以 [ReentrantLock](./reentrantlock.md) 为例，`state` 表示同一线程对这把锁的持有次数，初始值为 0。线程 A 第一次加锁成功后，`state` 变为 1。A 再次调用 `lock()` 就是重入，`state` 增加到 2。此时线程 B 调用 `lock()`，获取失败后进入同步队列等待。
 
-![线程 A 重入后 state 为 2，连续两次解锁才降到 0，随后线程 B 成功获取锁](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/aqs/lock-hold-count.svg)
+![线程 A 重入后 state 为 2，连续两次解锁才降到 0，随后线程 B 成功获取锁](../../../../../_assets/ab04a3f39ad41c996b55e690.svg)
 
 A 第一次调用 `unlock()` 后，`state` 仍为 1，B 还拿不到锁。第二次调用后，`state` 降为 0，A 才完全释放锁。图中 B 被唤醒后重新尝试获取锁，成功后 `state` 回到 1，此时持有者是 B。
 
@@ -424,7 +424,7 @@ private Node enq(final Node node) {
 
 **初始化后的队列如下图所示：**
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/clh-queue-structure-init.png)
+![](../../../../../_assets/297dd3e87c570afbad2f5c95.png)
 
 #### `acquireQueued()` 分析
 
@@ -688,7 +688,7 @@ private Node addWaiter(Node mode) {
 
 在极端情况下，可能会出现 `head` 节点的下一个节点状态为 `CANCELLED`，此时新入队的节点仅更新了 `node.prev` 指针，还未更新 `pred.next` 指针，如下图：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-addWaiter.png)
+![](../../../../../_assets/00753041141cf443501fb129.png)
 
 这样如果从 `head` 指针向后遍历，无法找到新入队的节点，因此需要从 `tail` 指针向前遍历找到新入队的节点。
 
@@ -702,25 +702,25 @@ private Node addWaiter(Node mode) {
 
 此时，假设线程 `T1` 先获取到锁，线程 `T2` 排队等待获取锁。在线程 `T2` 进入队列之前，需要对 AQS 内部队列进行初始化。`head` 节点在初始化后状态为 `0`。AQS 内部初始化后的队列如下图：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-acquire-and-release-process.png)
+![](../../../../../_assets/9480d5a331bc9e9ad10ecba4.png)
 
 此时，线程 `T2` 尝试获取锁。由于线程 `T1` 持有锁，因此线程 `T2` 会进入队列中等待获取锁。同时会将前继节点（`head` 节点）的状态由 `0` 更新为 `SIGNAL`，表示需要对 `head` 节点的后继节点进行唤醒。此时，AQS 内部队列如下图所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-acquire-and-release-process-2.png)
+![](../../../../../_assets/4bae01308676d4d352fd9dd8.png)
 
 此时，线程 `T3` 尝试获取锁。由于线程 `T1` 持有锁，因此线程 `T3` 会进入队列中等待获取锁。同时会将前继节点（线程 `T2` 节点）的状态由 `0` 更新为 `SIGNAL`，表示线程 `T2` 节点需要对后继节点进行唤醒。此时，AQS 内部队列如下图所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-acquire-and-release-process-3.png)
+![](../../../../../_assets/231b5eca28fade0f23909e8b.png)
 
 此时，假设线程 `T1` 释放锁，会唤醒后继节点 `T2`。线程 `T2` 被唤醒后获取到锁，并且会从等待队列中退出。
 
 这里线程 `T2` 节点退出等待队列并不是直接从队列移除，而是令线程 `T2` 节点成为新的 `head` 节点，以此来退出资源获取的等待。此时 AQS 内部队列如下所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-acquire-and-release-process-4.png)
+![](../../../../../_assets/40763c6c21dc6e217f4b9f23.png)
 
 此时，假设线程 `T2` 释放锁，会唤醒后继节点 `T3`。线程 `T3` 获取到锁之后，同样也退出等待队列，即将线程 `T3` 节点变为 `head` 节点来退出资源获取的等待。此时 AQS 内部队列如下所示：
 
-![](https://oss.javaguide.cn/github/javaguide/java/concurrent/aqs-acquire-and-release-process-5.png)
+![](../../../../../_assets/e1d8cad8df0783b94c575e82.png)
 
 ### AQS 资源获取源码分析（共享模式）
 
@@ -1069,7 +1069,7 @@ AQS 的内部类 `ConditionObject` 实现了 `Condition` 接口，其核心方�
 
 以 JDK 8 的 `ReentrantLock` 为例，线程 A 加了两次锁。线程 B 调用 `signal()` 后仍持有锁，A 还要等 B 解锁，再重新获得锁。
 
-![signal() 将 A 的节点从条件队列移到同步队列，B 仍然持锁，A 重新获得锁并恢复原持有次数后 await() 才正常返回](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/aqs/condition-signal-transfer.svg)
+![signal() 将 A 的节点从条件队列移到同步队列，B 仍然持锁，A 重新获得锁并恢复原持有次数后 await() 才正常返回](../../../../../_assets/bfd76459b461f38988fc0323.svg)
 
 下面的代码示例展示了 `Condition` 的典型用法——实现一个简单的有界阻塞队列：
 

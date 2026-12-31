@@ -43,7 +43,7 @@ Import as maven project and run `Application.java`.
 
 After the agent starts, open in your browser: **http://localhost:8080/chatui/index.html**
 
-![Architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/deepresearch/agent-chat-ui.jpg)
+![Architecture](../../../../../_assets/e3dec4f64af0e091f6fe3570.webp)
 
 
 Now you can ask the agent complex research questions like:
@@ -54,7 +54,7 @@ Now you can ask the agent complex research questions like:
 
 DeepResearch implements an agentic architecture that goes beyond simple tool-calling loops. It combines planning, context management, and subagent collaboration to tackle complex research tasks that require multiple steps and deep investigation.
 
-![Architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/deepresearch/architecture.png)
+![Architecture](../../../../../_assets/a2b25b9f02a942f31a157d45.webp)
 
 ### Core Capabilities
 

@@ -12,7 +12,7 @@
 
 现在假设我们有一根线，从下往上开始扫描：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/scanning.svg)
+![](../../../../_assets/82697a7edaae276eb8ad551a.svg)
 
 如图所示，把整个矩形分成如图各个颜色不同的小矩形，小矩形的高是扫过的距离，然而矩形的水平宽一直在变化．
 

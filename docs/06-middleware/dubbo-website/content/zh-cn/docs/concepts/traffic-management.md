@@ -17,7 +17,7 @@ weight: 3
 
 流量管理的本质是将请求根据制定好的路由规则分发到应用服务上，如下图所示：
 
-![What is traffic control](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/what-is-traffic-control.png)
+![What is traffic control](../../../../../../_assets/c7420525699c29403398ba9a.webp)
 
 其中：
 + 路由规则可以有多个，不同的路由规则之间存在优先级。如：Router(1) -> Router(2) -> …… -> Router(n)

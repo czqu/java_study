@@ -10,11 +10,11 @@ author: Anguei, sshwy, Xeonacid, Ir1d, MonkeyOliver, hsfzLZH1
 
 如果原图是这样：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/node.svg)
+![](../../../../_assets/ce2c8db564be90256c3d0ac1.svg)
 
 拆点之后的图是这个样子：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/node-split.svg)
+![](../../../../_assets/6bbcaa96357b576c77a62d8e.svg)
 
 ## 分层图最短路
 

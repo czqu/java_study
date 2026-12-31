@@ -14,7 +14,7 @@
 
 我在我的电脑上做了个小实验，我用 ssh 终端连接了我的云服务器，然后我通过断开 wifi 的方式来模拟拔掉网线的场景，此时查看 TCP 连接的状态没有发生变化，还是处于 ESTABLISHED 状态。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/fff358407ee92aeea1e17386191a5d18.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 通过上面这个实验结果，我们知道了，拔掉网线这个动作并不会影响 TCP 连接的状态。
 
@@ -43,7 +43,7 @@
 
 在 Linux 系统中，提供了一个叫 tcp_retries2 配置项，默认值是 15，如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/f92c00c7e9cd01e89326e943232e5f04.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 这个内核参数是控制，在 TCP 连接建立的情况下，超时重传的最大次数。
 
@@ -69,7 +69,7 @@ Linux 2.6+ 使用 1000 毫秒的 HZ，因此`TCP_RTO_MIN`约为 200 毫秒，`TC
 
 如果`tcp_retries`设置为`15`，且  RTT 比较小，那么 RTO 初始值就约等于下限 200ms，这意味着**它需要 924.6 秒**才能将断开的 TCP 连接通知给上层（即应用程序），每一轮的 RTO 增长关系如下表格：
 
-![](https://img-blog.csdnimg.cn/img_convert/10fa6882db83aee68f246c04fcb7d760.png)
+![](../../../../_assets/62968ac1ce08fb5d7d818ad0.webp)
 
 ## 拔掉网线后，没有数据传输
 
@@ -104,7 +104,7 @@ net.ipv4.tcp_keepalive_probes=9
 
 也就是说在 Linux 系统中，最少需要经过 2 小时 11 分 15 秒才可以发现一个「死亡」连接。
 
-![](https://img-blog.csdnimg.cn/img_convert/46906e588260607680db43a68fe00278.png)
+![](../../../../_assets/5289291765acd2c00da2fb00.webp)
 
 注意，应用程序若想使用 TCP 保活机制需要通过 socket 接口设置 `SO_KEEPALIVE` 选项才能够生效，如果没有设置，那么就无法使用 TCP 保活机制。
 
@@ -118,7 +118,7 @@ TCP keepalive  是 **TCP 层（内核态）** 实现的，它是给所有基于 
 
 比如，web 服务软件一般都会提供 `keepalive_timeout` 参数，用来指定 HTTP 长连接的超时时间。如果设置了 HTTP 长连接的超时时间是 60 秒，web 服务软件就会**启动一个定时器**，如果客户端在完后一个 HTTP 请求后，在 60 秒内都没有再发起新的请求，**定时器的时间一到，就会触发回调函数来释放该连接。**
 
-![图片](https://img-blog.csdnimg.cn/img_convert/c881f163091a4c6427d68b7144c3a980.png)
+![图片](../../../../_assets/5ee6e175e8c8e4d4e1800fb1.webp)
 
 ## 总结
 
@@ -150,4 +150,4 @@ TCP keepalive  是 **TCP 层（内核态）** 实现的，它是给所有基于 
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)

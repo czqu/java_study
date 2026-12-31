@@ -12,7 +12,7 @@
 
 ### 异常类层次结构
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/interview/assets/20240203-java-advanced/akwEee.webp)
+![](../../../../../_assets/011d5bbe1942c6e9a91dc061.webp)
 
 从结构图可以看出，所有异常均继承自 `Throwable` 类，它有两个重要的子类：`Exception` 和 `Error` ，各自又包含大量子类。
 
@@ -90,7 +90,7 @@ Java IO 共涉及 40 多个类，均从如下 4 个抽象类中派生而来：
 3. `Reader`：所有输入流的基类，**字符输入流**
 4. `Writer`：所有输出流的基类，**字符输出流**
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/interview/assets/20240203-java-advanced/aE9fSO.webp)
+![](../../../../../_assets/0247f41f89db1c5b0fa999ae.webp)
 
 ### 字节流 vs 字符流
 
@@ -556,7 +556,7 @@ public static < E > void printArray( E[] inputArray )
 | `TERMINATED`                 | 终止状态，表示线程执行完毕                                   |
 
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/interview/assets/20240203-java-advanced/aENcM8.webp)
+![](../../../../../_assets/c8a735182281d170fc607d23.webp)
 
 上图源自《Java 并发编程艺术》，可以看出一个线程的状态变迁过程：
 
@@ -687,7 +687,7 @@ public static void main(String[] args) throws ExecutionException, InterruptedExc
 
 ### 反射的基本运用
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/interview/assets/20240203-java-advanced/aVTv3n.webp)
+![](../../../../../_assets/72db99b34126f9c89b756f15.webp)
 
 ### 如何利用反射创建对象
 

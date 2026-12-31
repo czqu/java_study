@@ -24,7 +24,7 @@ Volcano 通过自定义资源（CRD）和可插拔调度插件，补齐了这些
 
 Volcano 控制平面由多个组件构成，负责批量任务调度、资源分配与生命周期管理。下图展示了主要架构组件及其交互关系。
 
-![Volcano 架构总览](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/volcano/volcano-architecture.svg)
+![Volcano 架构总览](../../../../_assets/ced7f57ebabeaf5a4ebb5680.svg)
 
 {{< table title="Volcano 核心组件职责" >}}
 
@@ -41,7 +41,7 @@ Volcano 控制平面由多个组件构成，负责批量任务调度、资源分
 
 Volcano 通过自定义资源扩展了 Kubernetes 的原生对象模型。下图展示了各 CRD 之间的关系。
 
-![Volcano CRD 模型](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/volcano/volcano-crd-model.svg)
+![Volcano CRD 模型](../../../../_assets/d82378c860d7dac9f476c5a9.svg)
 
 {{< table title="Volcano CRD 功能说明" >}}
 
@@ -59,7 +59,7 @@ Volcano 通过自定义资源扩展了 Kubernetes 的原生对象模型。下图
 
 Volcano 的调度流程分为多个阶段，确保批量任务高效分配和资源利用。下图展示了调度循环的主要流程。
 
-![Volcano 调度流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/volcano/volcano-scheduling-flow.svg)
+![Volcano 调度流程](../../../../_assets/91c28564be37315598719cd5.svg)
 
 调度循环（Scheduling Cycle）包括：
 
@@ -73,7 +73,7 @@ Volcano 的调度流程分为多个阶段，确保批量任务高效分配和资
 
 Volcano 的插件系统高度可扩展，支持在调度周期多个阶段注入自定义逻辑。下图展示了插件分类及其与核心框架的关系。
 
-![Volcano 插件体系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/volcano/volcano-plugin-system.svg)
+![Volcano 插件体系](../../../../_assets/84df8a5b1249728506be501c.svg)
 
 {{< table title="常见内置插件功能" >}}
 

@@ -16,7 +16,7 @@ produces the result as a message B (B = f(A)), then exactly-once processing
 guarantee means that A can only be marked as consumed if and only if B is
 successfully produced, and vice versa.
 
-![Transaction in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/txn-1.png)
+![Transaction in Pulsar](../../../_assets/cf583d030d271fb78f0753ac.webp)
 
 The Pulsar transactions API strengthens the message delivery semantics and the processing guarantees for stream processing. It enables stream processing applications to consume, process, and produce messages in one atomic operation. That means, a batch of messages in a transaction can be received from, produced to and acknowledged by many topic partitions. All the operations involved in a transaction succeed or fail as one single unit.
 

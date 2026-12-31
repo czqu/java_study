@@ -32,17 +32,17 @@ JDBC（Java Database Connectivity），即 Java 数据库连接。是 Java 语�
 
 1.  首先依次打开 `File -> Project Structure -> Modules -> Dependencies`；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/pro-structure.png)
+![](../../../../../_assets/32bb63a779caa9f978e8f9ff.png)
 
 2.  然后点击 `+` 号，选择 `1 JARs or Directories`，找到你下载好的 jar 包导入；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/module.png)
+![](../../../../../_assets/eab508e3b0fa6cc162254b73.png)
 
 3.  导入成功，点击 `OK` 即可；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/dependency.png)
+![](../../../../../_assets/c86028f0da350cfbb58575ab.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/import.png)
+![](../../../../../_assets/a4b14a530ad85d63c33571cf.webp)
 
 ### 初始化并建立连接
 
@@ -71,9 +71,9 @@ INSERT INTO students (id, name, gender, grade, score) VALUES (201,'小黄', 1, 2
 INSERT INTO students (id, name, gender, grade, score) VALUES (301,'小绿', 1, 3, 99);
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/create-tb.png)
+![](../../../../../_assets/b770871b87792a03a1471447.png)
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/tb-data.png)
+![](../../../../../_assets/c4d67617920c8c6531f34b82.png)
 
 创建好数据库及表之后，我们就可以进行初始化和连接工作了，这里的步骤主要分为如下几步：
 
@@ -132,7 +132,7 @@ public class InitJDBC {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/connection.png)
+![](../../../../../_assets/8c0debd27174cbdeb428e35c.png)
 
 对于上述关闭 `Connection` 和 `Statement` 的方式，可能略显繁琐，为了进一步简化，可以使用 `try-with-source` 的方式自动关闭，简化后的代码如下；
 
@@ -245,7 +245,7 @@ public class QueryTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/qry.png)
+![](../../../../../_assets/b587e44b69235391d5a9f0e8.png)
 
 ### 增加数据
 
@@ -302,7 +302,7 @@ public class InsertTest {
 
 新增数据后，接着查询数据，得到如下结果，可以看到我们新插入的数据成功加入到了数据库中！
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/add-qry.png)
+![](../../../../../_assets/44512ef231550b6cca273568.png)
 
 ### 删除数据
 
@@ -348,7 +348,7 @@ public class DeleteTest {
 
 删除数据后，接着查询数据，得到如下结果，可以看到 `id = 101` 的数据列已经被删除了，说明我们删除数据成功了！
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/del-qry.png)
+![](../../../../../_assets/1dbc2233d23e420f34e1951d.png)
 
 ### 修改数据
 
@@ -395,7 +395,7 @@ public class UpdateTest {
 
 修改数据后，接着查询数据，得到如下结果，可以看到 `id = 201` 对应的数据列中，`name` 从小黄变成了村雨遥，说明数据更新成功。
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/update-qry.png)
+![](../../../../../_assets/40020106d31c59da119dc161.png)
 
 ### 注意
 
@@ -778,7 +778,7 @@ public class AffairTest {
 
 首先需要导包，先去下载 C3P0 对象的 jar 包，下载地址：https://sourceforge.net/projects/c3p0/，然后将其中的如下两个包导入；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/c3p0.png)
+![](../../../../../_assets/57708ff7c2d445ff13fce800.png)
 
 2.  定义配置文件
 
@@ -842,7 +842,7 @@ public class C3POTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/link.png)
+![](../../../../../_assets/89bcfbc8fe6fa61faf7b8459.png)
 
 #### Druid
 
@@ -903,7 +903,7 @@ public class DruidTest {
 }
 ```
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220717-jdbc-introduction/druid.png)
+![](../../../../../_assets/017e963691ec54de2ffbda5a.png)
 
 ## 总结
 

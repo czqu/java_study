@@ -15,7 +15,7 @@ MCP defines features that the client offers, features that the server offers, an
 The following diagram shows each feature with the Spring AI annotation or API that implements it.
 Select a feature to go to its description.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/mcp-capabilities.svg[MCP client and server features in Spring AI,820,opts=inline]
+image::../../../../../../../../../../../_assets/63750efe89b7e7a8d1cf9831.svg[MCP client and server features in Spring AI,820,opts=inline]
 
 Features marked with an asterisk are available on legacy connections only; see <<protocol-support,Protocol Support>>.
 

@@ -476,7 +476,7 @@ materialized view 的查询通常会更复杂 (这并不少见，否则用户也
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse 中的反规范化](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-modeling/null_table_mv.webp)
+    ![ClickHouse 中的反规范化](../../../../../../_assets/10e458dbb4dccc2a9b1f4bb4.webp)
   </Frame>
 </div>
 

@@ -15,7 +15,7 @@ Proxy-server creates a connection with a destination host defined into SNI and f
 Figure 1: shows the layer-4 routing network activity diagram between client and application server via proxy-server (eg: ATS). In the figure, the client initiates TLS connection with the proxy-server by passing hostname of application-server in the SNI header. The proxy server examines SNI header, parses hostname of the target application server and creates an outbound connection with that application server host. Once, proxy server successfully completes TLS handshake with the application-server, the proxy creates a TLS tunnel between the client and the application server host to begin further data transactions. Many known proxy server solutions such as [ATS](https://docs.trafficserver.apache.org/en/latest/admin-guide/layer-4-routing.en.html), [Fabio](https://fabiolb.net/feature/tcp-sni-proxy/), [Envoy](https://www.envoyproxy.io/docs/envoy/latest/configuration/listeners/listener_filters/tls_inspector#config-listener-filters-tls-inspector), [Nginx](https://nginx.org/en/docs/stream/ngx_stream_ssl_preread_module.html), [HaProxy](https://stuff-things.net/2016/11/30/haproxy-sni) support SNI routing to create TLS tunnel between client and server host.
 
 
-![image](https://user-images.githubusercontent.com/2898254/76898266-9b47c380-6852-11ea-8969-55783cda5ed0.png)
+![image](../../../_assets/5b786cb1e392fd3cc9626a03.webp)
                                                         [Figure 1: Layer 4 routing]
 
 ## Pulsar and Proxy with SNI routing
@@ -28,7 +28,7 @@ In lookup phase, a client does a lookup with the broker-service URL / VIP to con
 Figure 2 shows SNI routing for both the phases and how proxy-server creates a TCP tunnel between client and broker. In SNI Routing, pulsar-client always tries to create a connection with proxy-server and pass the target broker/service URL as part of the SNI header. 
  
 
-![image](https://user-images.githubusercontent.com/2898254/76898221-879c5d00-6852-11ea-97ed-155e78f7dead.png)
+![image](../../../_assets/47c81bf1277147e9d1d1bea6.webp)
                                                         [Figure 2: Pulsar-client and broker connection using SNI Routing]
 
 **Lookup phase**
@@ -64,7 +64,7 @@ We can also use proxy-server in geo-replication to create a proxy between two br
 ## Example
 This section shows SNI-routing using ATS-proxy server. This section shows how to configure ATS proxy-server and pulsar-client to create TCP tunnel between client and broker.
 
-![image](https://user-images.githubusercontent.com/2898254/78093926-21eabd80-7388-11ea-8982-4a4d644a2b39.png)
+![image](../../../_assets/906df545350f65981f55bdb5.webp)
                                                         [Figure 3: Pulsar SNI Routing with ATS proxy server]
 
 In this example, Pulsar broker cluster is behind the ATS proxy. Pulsar brokers can’t be accessed by any host except ATS proxy. So, if client wants to connect to pulsar-cluster then client can use ATS-proxy server to create a TCP tunnel with brokers. Pulsar client can use SNI-routing proxy protocol to connect to ATS-proxy and asks ATS-proxy to create TCP tunnel with a target broker.

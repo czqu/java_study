@@ -36,7 +36,7 @@ In plain words
 
 Flowchart
 
-![Retry flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/retry/etc/retry-flowchart.png)
+![Retry flowchart](../../../_assets/358486dfcc5efe4f9a3360a2.webp)
 
 ## Programmatic Example of Retry Pattern in Java
 

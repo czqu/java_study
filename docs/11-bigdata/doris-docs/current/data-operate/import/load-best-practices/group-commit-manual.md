@@ -728,8 +728,8 @@ Too many group commit async WALs for table <table_name>
 
 需要设置的 Jmeter 参数如下图所示：
 
-![jmeter1](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/group-commit/jmeter1.jpg)
-![jmeter2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/group-commit/jmeter2.jpg)
+![jmeter1](../../../../../../_assets/113eba009773000d66437934.webp)
+![jmeter2](../../../../../../_assets/f6dd14ca89796b776331165c.webp)
 
 1. 设置测试前的 init 语句，`set group_commit=async_mode` 以及 `set enable_nereids_planner=false`。
 2. 开启 JDBC 的 PreparedStatement，完整的 URL 为：

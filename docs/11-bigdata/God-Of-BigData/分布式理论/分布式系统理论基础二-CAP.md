@@ -17,7 +17,7 @@ It is impossible for a web service to provide the three following guarantees : C
  
 C、A、P三者最多只能满足其中两个，和FLP定理一样，CAP定理也指示了一个不可达的结果(impossibility result)。
 
-![91ac5357657dbc883f5b40725f7b4140](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/%E5%88%86%E5%B8%83%E5%BC%8F%E7%90%86%E8%AE%BA/%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F%E7%90%86%E8%AE%BA%E5%9F%BA%E7%A1%80%E4%BA%8C-CAP.resources/F2B0C729-3117-4256-BBED-AC3105092464.png)
+![91ac5357657dbc883f5b40725f7b4140](../../../_assets/07aabe03d7fed94248678410.webp)
 
 ## CAP的工程启示
 CAP理论提出7、8年后，NoSql圈将CAP理论当作对抗传统关系型数据库的依据、阐明自己放宽对数据一致性(consistency)要求的正确性[6]，随后引起了大范围关于CAP理论的讨论。

@@ -14,7 +14,7 @@ Dubbo Rust提供的是一种 Client-Based 的服务发现机制，依赖第三�
 
 以下是 Dubbo Rust服务发现机制的基本工作原理图： 
 
-![service-discovery](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/rust/dubbo-rust-service-discovery.png)
+![service-discovery](../../../../../../../_assets/5596a4f9002a317daa4f0eeb.webp)
 
 服务发现包含提供者、消费者和注册中心三个参与角色，其中，Dubbo 提供者实例注册 URL 地址到注册中心，注册中心负责对数据进行聚合，Dubbo 消费者从注册中心读取地址列表并订阅变更，每当地址列表发生变化，注册中心将最新的列表通知到所有订阅的消费者实例。
 

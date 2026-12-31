@@ -11,7 +11,7 @@ tags:
   - Web
 ---
 
-![](https://assets.bytebytego.com/diagrams/0401-url-uri-urn.png)
+![](../../../../_assets/351ecca77f90a6a656373f1d.webp)
 
 The diagram above shows a comparison of URL, URI, and URN.
 

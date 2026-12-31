@@ -14,7 +14,7 @@ C/C++ Compile Run 是一个专注于 C/C++ 单文件编译与运行的插件．�
 
 打开 VS Code，点击左侧边栏的「扩展」图标（或按下<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd>），在搜索框中输入 `C++`，找到 C/C++ Compile Run，点击「安装/Install」即可．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-14.png)
+![](../../../../../_assets/a79936a5f6f1d95e9c242f86.webp)
 
 安装完成后，无需额外配置，插件会根据环境变量自动适配已配置好的 MinGW 编译器．
 
@@ -34,14 +34,14 @@ Code Runner 是一个可以一键运行代码的扩展，在工程上一般用�
 
 安装时，在扩展商店搜索 Code Runner 并点击 Install；或者前往 [Marketplace](https://marketplace.visualstudio.com/items?itemName=formulahendry.code-runner) 并点击 Install，浏览器会自动打开 VS Code 并进行安装．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-1.jpg)
+![](../../../../../_assets/d1aa08e4736586fad210ece0.webp)
 
 安装完成后，打开需要运行的文件，点击右上角的小三角图标即可运行代码；按下快捷键<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>N</kbd>（在 macOS 下是<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>N</kbd>）也可以得到同样的效果．
 
 ???+ warning "Warning"
     如果安装了 VS Code 与 Code Runner 后，代码仍然无法运行，很有可能是因为系统尚未安装 C/C++ 的运行环境，参考 [Hello, World! 页面](../../lang/helloworld.md) 以安装．
     
-    记得勾选设置中的 Run In Terminal 选项，如图：![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-7.png)
+    记得勾选设置中的 Run In Terminal 选项，如图：![](../../../../../_assets/40060bc4fa0448e70a454361.png)
 
 ## 使用 C/C++ 扩展编译并调试/智能补全代码
 
@@ -49,7 +49,7 @@ Code Runner 是一个可以一键运行代码的扩展，在工程上一般用�
 
 在 VS Code 中打开扩展商店，在搜索栏中输入 `C++` 或者 `@category:"programming languages"`，然后找到 C/C++，点击 Install 安装扩展．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-2.png)
+![](../../../../../_assets/1509f1bc1dcf871d453e5dec.webp)
 
 ???+ warning "Warning"
     在配置前，请确保系统已经安装了 G++ 或 Clang，并已添加到了环境变量 `PATH` 中．请使用 CMD 或者 PowerShell，而不是 Git Bash 作为集成终端．
@@ -70,7 +70,7 @@ Code Runner 是一个可以一键运行代码的扩展，在工程上一般用�
 
 如果需要采用 LLDB，需要安装另外一款扩展[^ref1]——[CodeLLDB](https://github.com/vadimcn/vscode-lldb/)．从该项目的 Release 页面下载 .vsix 文件后[^ref2]，从 VS Code 的扩展页面安装．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-9.png)
+![](../../../../../_assets/30fa9e609dd57bddfca08a81.webp)
 
 先按照上文 GDB 的配置过程操作一遍，然后删除 `.vscode/launch.json`，按下<kbd>F5</kbd>，选择 `LLDB`，再把 `launch.json` 中的 `${workspaceFolder}/<executable file>` 更改为 `${fileDirname}/${fileBasenameNoExtension}` 即可．
 
@@ -82,11 +82,11 @@ Code Runner 是一个可以一键运行代码的扩展，在工程上一般用�
 
 使用 VS Code 打开一份代码，将鼠标悬停在行数左侧的空白区域，并单击出现的红点即可为该行代码设置断点．再次单击可取消设置断点．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-5.apng)
+![](../../../../../_assets/5848a2779a036038320f39e9.png)
 
 按下<kbd>F5</kbd>进入调试模式，编辑器上方会出现一个调试工具栏，四个蓝色按钮从左至右分别代表 GDB 中的 `continue`,`next`,`step` 和 `until`：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-6.png)
+![](../../../../../_assets/f2f8f447a6cf3d8dba9be8d9.png)
 
 如果编辑器未自动跳转，点击左侧工具栏中的「调试」图标进入调试窗口，即可在左侧看到变量的值．
 
@@ -105,7 +105,7 @@ Code Runner 是一个可以一键运行代码的扩展，在工程上一般用�
 
 如果你使用 Clang 编译器，在「IntelliSense 模式」中选择 `clang-x64` 而非默认的 `msvc-x64`；如果你使用 G++ 编译器，选择 `gcc-x64` 以使用自动补全等功能．否则会得到「IntelliSense 模式 msvc-x64 与编译器路径不兼容．」的错误．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-4.png)
+![](../../../../../_assets/cff2c039e5c56b10691ca21a.webp)
 
 ## 配置 clangd
 
@@ -130,7 +130,7 @@ VS Code 的 C/C++ 扩展也有自动补全等功能，但在提示信息的易�
 
 打开 VS Code 扩展商店，在搜索栏中输入 `clangd` 找到 clangd 扩展并安装
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-8.png)
+![](../../../../../_assets/82db3024928f9aa76adfcf44.webp)
 
 如果下方弹出 clangd 要求关闭 Intellisense 的对话框，点击 "Disable Intellisense"，重新加载工作区，就可以享受 clangd 的自动补全等功能了．
 
@@ -140,7 +140,7 @@ VS Code 的 C/C++ 扩展也有自动补全等功能，但在提示信息的易�
 
 在新打开的编辑器中点击「选择语言」，即可打开对应的语法高亮，如图：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-11.apng)
+![](../../../../../_assets/60251d25058d3909fbfa70d5.png)
 
 ### 快捷键
 
@@ -171,11 +171,11 @@ VS Code 的 C/C++ 扩展也有自动补全等功能，但在提示信息的易�
 
 按住<kbd>Alt</kbd>并单击即可在编辑器中添加光标，多数编辑操作都可同时进行；按住鼠标中键并在编辑器中拖动也可添加多行光标，如图：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-12.gif)
+![](../../../../../_assets/f5e941b1e7b28724ce8f6a30.webp)
 
 按<kbd>Ctrl</kbd>+<kbd>F2</kbd>可在编辑器中同时更改所有匹配项，也可以在右键菜单中找到 Change All Occurrences，如图：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/vscode-13.gif)
+![](../../../../../_assets/a2ee409cb36f2ffb997ea50b.webp)
 
 注意此时在右上角会有一个工具栏，可在其中设置查找匹配项时是否开启大小写匹配、全字匹配等．
 

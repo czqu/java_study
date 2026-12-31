@@ -21,7 +21,7 @@ permalink: /pages/e67da890/
 
 Java 异常处理基于“抛出-捕获”模型：当异常发生时，方法可以抛出异常对象；调用方可以选择捕获并处理，或继续向上抛出。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2019/03/404fe3f8b5784e55bb446b2636d93c03.png)
+![](../../../../../../_assets/31ba0ded4f1273b4871e1c69.webp)
 
 ## 典型应用场景
 
@@ -201,7 +201,7 @@ Exception in thread "main" java.lang.ArithmeticException: / by zero
 
 ## 自定义异常
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2019/03/876a3997d0794582b272f50fb6029ac6.png)
+![](../../../../../../_assets/c248f809e5d26603ac89f4b4.webp)
 
 **自定义一个异常类，只需要继承 `Exception` 或 `RuntimeException` 即可。**
 

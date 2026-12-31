@@ -69,7 +69,7 @@ app.name=rocketmq-eventbridge
 sh bin/eventbridge.sh start 
 ```
 log默认目录为～/rocketmq-eventbridge/rocketmq-eventbridge.log,可以修改上述log.path和app.name进行修改。可以通过日志来观察服务是否正常启动：
-![img.png](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/07eventbridge/Started.png)
+![img.png](../../../../_assets/28865d0f2ea7b23294e8caef.webp)
 
 * 测试 EventBridge
 

@@ -2,7 +2,7 @@
 
 ## 首次打开 
 
-![首次打开](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/ix-interface-introduce-1.jpg)
+![首次打开](../../_assets/5204ef38ef49b0cf8916c9b1.webp)
 
 > * **重点说明：** IntelliJ IDEA 是没有类似 Eclipse 的工作空间的概念（`Workspaces` ），最大单元就是 `Project`。如果你同时观察多个项目的情况，IntelliJ IDEA 提供的解决方案是打开多个项目实例，你可以理解为开多个项目窗口。 
 > * 命令 `Create New Project` 创建一个新项目。
@@ -13,21 +13,21 @@
 
 ## 新建 HTML 项目
 
-![新建 HTML 项目](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/ix-interface-introduce-2.jpg)
+![新建 HTML 项目](../../_assets/2d52b569a5e96ed5fcc2b920.webp)
 
-![新建 HTML 项目](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/ix-interface-introduce-3.jpg)
+![新建 HTML 项目](../../_assets/65b7bf9e45232b882e7d2d21.webp)
 
 ## 界面介绍
 
-![界面介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/ix-interface-introduce-4.jpg)
+![界面介绍](../../_assets/e328a845c4ffb0b0c55d3224.webp)
 
 > * 对于首次创建或打开的新项目，IntelliJ IDEA 都会创建项目索引，如上图标注 1 所示。大型项目在创建索引过程中可能必须会卡顿，所以 **强烈建议** 创建索引过程最好不要动项目。
 > * 每次进入项目中，IntelliJ IDEA 会根据当前项目情况进行问题反馈，或是升级更新提示等。使用方式如上图标注 2 所示。
 
-![界面介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/ix-interface-introduce-5.jpg)
+![界面介绍](../../_assets/e66fcc2327acb4b1a64e2f3a.webp)
 
 > * 如上图，IntelliJ IDEA 默认界面是隐藏掉 `Toolbar` 和 `Tool Buttons`，我个人习惯看到这两个，所以一般都会进行开启。
 
-![界面介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/ix-interface-introduce-6.jpg)
+![界面介绍](../../_assets/8d1eec884d74569c16e67ece.webp)
 
 > * 如上图标注 1 所示为开启 `Toolbar` 和 `Tool Buttons` 效果。

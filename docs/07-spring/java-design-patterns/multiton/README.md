@@ -34,7 +34,7 @@ Wikipedia says
 
 Flowchart
 
-![Multiton flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/multiton/etc/multiton-flowchart.png)
+![Multiton flowchart](../../../_assets/58393bbb5a089fdcac5a3dbe.webp)
 
 ## Programmatic Example of Multiton Pattern in Java
 

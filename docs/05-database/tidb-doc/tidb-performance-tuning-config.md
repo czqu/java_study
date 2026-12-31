@@ -234,7 +234,7 @@ snap-io-max-bytes-per-sec = "300MiB"
 
 在多连接和复杂查询场景下，若使用会话级计划缓存，为达到类似命中率需消耗更多内存，因此实例级计划缓存更高效。
 
-![Instance plan cache: Queries Using Plan Cache OPS](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/instance-plan-cache.png)
+![Instance plan cache: Queries Using Plan Cache OPS](../../_assets/2fc80bff447bb45d8c7fe0ea.webp)
 
 #### 测试负载
 
@@ -283,7 +283,7 @@ sysbench oltp_read_only run --mysql-host={host} --mysql-port={port} --mysql-user
 
 压缩开销的大幅降低有助于整体吞吐量的提升，这一提升体现在关键参数配置的优化效果中。
 
-![Titan RocksDB compaction](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/titan-rocksdb-compactions.png)
+![Titan RocksDB compaction](../../_assets/6ae8218e72b2149a16fabf58.webp)
 
 #### 测试负载
 

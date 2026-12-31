@@ -132,7 +132,7 @@ We illustrate this for the simple text document workflow.  The figure below is f
 
 <p style="text-align: center;">
   <img
-    src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/ml-Pipeline.png"
+    src="../../_assets/5b681c1d8dba63dd814b20c5.webp"
     title="ML Pipeline Example"
     alt="ML Pipeline Example"
     width="80%"
@@ -156,7 +156,7 @@ This `PipelineModel` is used at *test time*; the figure below illustrates this u
 
 <p style="text-align: center;">
   <img
-    src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/ml-PipelineModel.png"
+    src="../../_assets/217803329693e9f47543bc1f.webp"
     title="ML PipelineModel Example"
     alt="ML PipelineModel Example"
     width="80%"

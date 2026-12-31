@@ -103,19 +103,19 @@ export ADMIN_KEY=your-secure-api-key
 
 首次访问 Dashboard 时，设置模态框将会弹出：
 
-![Apache APISIX Dashboard - Need Admin Key](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/dashboard-need-admin-key.png)
+![Apache APISIX Dashboard - Need Admin Key](../../../../../_assets/042ece9b0efcc1affa01b913.webp)
 
-如果跳过了设置模态框，也可以点击导航栏右侧的按钮 <img src="https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/dashboard-settings-btn-icon.png" alt="Apache APISIX Dashboard - Settings btn icon" width="25px" /> 再次打开。
+如果跳过了设置模态框，也可以点击导航栏右侧的按钮 <img src="../../../../../_assets/dd4fec56dc8121b3eb893cb5.png" alt="Apache APISIX Dashboard - Settings btn icon" width="25px" /> 再次打开。
 
-![Apache APISIX Dashboard - Reopen Settings Modal](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/dashboard-reopen-settings-modal.png)
+![Apache APISIX Dashboard - Reopen Settings Modal](../../../../../_assets/614163dcbdd805a7e34e9341.webp)
 
 接下来，填入上一小节中配置的 Admin API Key，然后点击 `Confirm`。如配置错误，设置模态框保持打开，并在输入框下方显示 `The Admin API rejected the Admin Key.`：
 
-![Apache APISIX Dashboard - Admin Key is wrong](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/dashboard-admin-key-is-wrong.png)
+![Apache APISIX Dashboard - Admin Key is wrong](../../../../../_assets/13a8b108f74f0d28df7fb932.webp)
 
 如配置正确，设置模态框将自动关闭，即可正常使用 Dashboard：
 
-![Apache APISIX Dashboard - Admin Key is correct](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/dashboard-admin-key-is-correct.png)
+![Apache APISIX Dashboard - Admin Key is correct](../../../../../_assets/9c6a61ba392af642faf2ca22.webp)
 
 ## FAQ
 

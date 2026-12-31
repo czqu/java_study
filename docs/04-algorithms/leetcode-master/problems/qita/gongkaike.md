@@ -9,13 +9,13 @@
 
 目录就在视频播放的右边，完全按照代码随想录的顺序讲解，配合 《代码随想录》或者代码随想录网站一起学习，味道更佳！
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230303172430.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/e75d89bb92a8d22639b5f313.webp' width=500 alt=''> </img></div>
 
 从在22年的5月份开始决定把《代码随想录》上的算法题都由我亲自讲解一波。
 
 当时录了第一期算法视频 「二分查找」：
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230404181703.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/6303274e5b7b2da82aabb4af.webp' width=500 alt=''> </img></div>
 
 别看现在这期视频有10w的播放量，因为都是后序录友们自己找到我的视频来看的，一年后才到10w播放。
 
@@ -25,31 +25,31 @@
 
 我的视频播放量虽然低，但只要看过视频的录友，评论都很高。随便找了几个最新的评论：
 
-![](https://file1.kamacoder.com/i/algo/20221121094718.png)
+![](../../../../_assets/2cda0d70b9fbe84fe5a27586.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230222100337.png)
+![](../../../../_assets/2c9ab586adf2cf58b227b6c8.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230222113111.png)
+![](../../../../_assets/713f4106dcd052e38a088f1f.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230222163023.png)
+![](../../../../_assets/cf21d5e4c4c4807d8e55a904.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230223235500.png)
+![](../../../../_assets/29ccb1a707a21ab49418c59c.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230323211739.png)
+![](../../../../_assets/b799439507b71cdc6225dbe4.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230324150536.png)
+![](../../../../_assets/036ada00a1b021854bb4b81f.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230325215454.png)
+![](../../../../_assets/d97d7beb1f34be43798294d2.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230327100147.png)
+![](../../../../_assets/4524f91c988733fcafc10709.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230329101702.png)
+![](../../../../_assets/a69fe9b1515a3de5b5d1835b.webp)
 
-![](https://file1.kamacoder.com/i/algo/20230404202808.png)
+![](../../../../_assets/b38569a9eb7e52be641964c6.webp)
 
 当初也是看到大家的评论，我才下决心继续更下去，从 去年5月份，每周坚持更新四期算法视频，雷打不动，一直坚持到现在。
 
-![](https://file1.kamacoder.com/i/algo/20230303170120.png)
+![](../../../../_assets/38c89fd14897eeef00f818fd.webp)
 
 一晃 ，大半年过去了，足足更新了 140期算法视频，已经覆盖了 [《代码随想录》纸质版](./publish.md)上全部题目的讲解。
 
@@ -81,9 +81,9 @@
 
 但大家上油管的话，会发现 海外经典算法视频的up ，都是一个小白板直接开讲。
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20220815104735.png' width=500 alt=''> </img></div>
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20220815105050.png' width=500 alt=''> </img></div>
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20220815110945.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/aee365e350dfddf19020dd55.webp' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/8405a73cb2e82e3a9e97307a.webp' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/953968dd8c02f1d2e4082f8c.webp' width=500 alt=''> </img></div>
 
 这种讲课方式 容易走两个极端，**一种就是非常好，成为经典系列，一种就是被喷讲的像垃圾一样**。
 
@@ -125,7 +125,7 @@
 
 这是我的github提交记录：（https://github.com/youngyangyang04）
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230303175841.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/fe8d57177140d38f1a7e22b5.webp' width=500 alt=''> </img></div>
 
 每天或多或少多要优化一点点。 **每天的量可能不多，但每天都在优化**！
 
@@ -136,13 +136,13 @@
 
 再回头说说目前算法公开课， 其实直到现在 我新发的视频播放也就两三千的播放量。
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230303171204.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/73f63abbd83d73be87c2968e.webp' width=500 alt=''> </img></div>
 
 （大家现在去B站上去看，可能已经上万播放量，但新发的时候 播放量一直都很惨淡）
 
 但为什么发视频就两三千播放量，就可以在B站聚集10w录友。
 
-<div align="center"><img src='https://file1.kamacoder.com/i/algo/20230404205029.png' width=500 alt=''> </img></div>
+<div align="center"><img src='../../../../_assets/d9e704cc2abc52d0b265b6ca.webp' width=500 alt=''> </img></div>
 
 对于B站十万粉的号主来说，好像都得有几个百万播放的爆款视频。
 

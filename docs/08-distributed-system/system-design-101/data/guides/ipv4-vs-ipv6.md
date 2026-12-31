@@ -11,7 +11,7 @@ tags:
   - "Protocols"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0236-ipv4-vs-ipv6.png)
+![](../../../../_assets/1a2b1ca4763c8fe5a07b020a.webp)
 
 The transition from Internet Protocol version 4 (IPv4) to Internet Protocol version 6 (IPv6) is primarily driven by the need for more internet addresses, alongside the desire to streamline certain aspects of network management.
 

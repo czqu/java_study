@@ -58,7 +58,7 @@ instrumentation. Let’s dig deeper into how profiling works:
 We consider a method invocation with the same stack depth and signature (method, line number etc), the same operation.
 We derive span timestamps from the thread dumps the same operation is in. Let’s put this visually:
 
-![span timespaces](https://skywalking.apache.org/blog/2020-04-13-apache-skywalking-profiling/skywalking-blindspot-1.png)
+![span timespaces](../../../../../_assets/396465d5eb35d76bef28d351.png)
 
 Above, represents 10 successive thread dumps. If this method is in dumps 4-8, we assume it started before dump 4 and
 finished after dump 8. We can’t tell exactly when the method started and stopped. but the timestamps of thread dumps are
@@ -102,14 +102,14 @@ from the avg response time. However, this is not the same as understanding the c
 cause, add a profile condition to this endpoint: duration greater than 500ms. This means faster executions will not add
 profiling load.
 
-![profiled segment](https://skywalking.apache.org/blog/2020-04-13-apache-skywalking-profiling/skywalking-blindspot-2.png)
+![profiled segment](../../../../../_assets/4d4dcb013b7bc6348e1cd38d.webp)
 
 This is a typical profiled trace segment (part of the whole distributed trace) shown on the SkyWalking UI. We now notice
 the “service/processWithThreadPool” span is slow as we expected, but why? This method is the one we added the faulty
 code to. As the UI shows that method, we know the profiler is working. Now, let’s see what the profile analysis result
 say.
 
-![profile analysis](https://skywalking.apache.org/blog/2020-04-13-apache-skywalking-profiling/skywalking-blindspot-3.png)
+![profile analysis](../../../../../_assets/48b55fc6e49120f11105c610.webp)
 
 This is the profile analysis stack view. We see the stack element names, duration (include/exclude the children) and
 slowest methods have been highlighted. It shows clearly, “sun.misc.Unsafe.park” costs the most time. If we look for the

@@ -54,7 +54,7 @@ public @interface SPI {
 
 Dubbo 加载扩展的整个流程如下：
 
-![//imgs/v3/concepts/extension-load.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/concepts/extension-load.png)
+![//imgs/v3/concepts/extension-load.png](../../../../../../../../../_assets/7fd74092b24dda9ada48822f.webp)
 
 主要步骤为 4 个：
 * 读取并解析配置文件

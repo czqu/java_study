@@ -19,21 +19,21 @@
 
 - 在系统设置->插件管理中选择安装插件；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_01.png)
+![](../../../../_assets/7445ea4d5c18a4341b1ce840.png)
 
 - 搜索`NodeJS`插件并进行安装；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_02.png)
+![](../../../../_assets/aaaf023fdf27734d974e534c.png)
 
 ### 配置NodeJS插件
 
 - 在系统设置->全局工具配置中进行插件配置；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_03.png)
+![](../../../../_assets/4db2943343f63c56c9f8e732.png)
 
 - 选择`新增NodeJS`，配置好版本号以后，点击保存即可完成设置；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_04.png)
+![](../../../../_assets/3dffc85f29749e3734003ec2.png)
 
 ### 创建任务
 
@@ -41,23 +41,23 @@
 
 - 任务执行流程如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_11.png)
+![](../../../../_assets/16ffe9c339d0b11f3bf42c14.webp)
 
 - 构建一个自由风格的软件项目：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_05.png)
+![](../../../../_assets/3bba4e1630854613618cc80a.png)
 
 - 在源码管理中添加Git代码仓库相关配置，这里我使用的Gitee上面的代码，地址为：https://gitee.com/macrozheng/mall-admin-web
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_06.png)
+![](../../../../_assets/57a8375bdcab816facfa908f.png)
 
 - 在构建环境中把我们的`node`环境添加进去：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_07.png)
+![](../../../../_assets/6c38908711c88d4e62df00f2.png)
 
 - 添加一个`执行shell`的构建，用于将我们的前端代码进行编译打包：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_08.png)
+![](../../../../_assets/c2e947e09f8295ea7bd5e035.png)
 
 - 构建脚本如下：
 
@@ -76,7 +76,7 @@ npm run build
 
 - 添加一个`使用ssh执行远程脚本`的构建，用于将我们打包后的代码发布到Nginx中去：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_09.png)
+![](../../../../_assets/65ac20dfecda1ca3a6b3ae9d.png)
 
 - 远程执行脚本如下：
 
@@ -93,7 +93,7 @@ echo '----start nginx----'
 
 - 点击保存后，直接在任务列表中点击运行即可完成自动化部署：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jenkins_vue_10.png)
+![](../../../../_assets/ca62f3c863abbe4893123db7.png)
 
 ## 遇到的坑
 

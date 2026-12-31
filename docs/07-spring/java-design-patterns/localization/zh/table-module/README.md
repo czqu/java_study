@@ -115,7 +115,7 @@ deleteSchema(dataSource);
 
 ## 类图
 
-![](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/table-module/etc/table-module.urm.png "table module")
+![](../../../../../_assets/5eb4f63ca88e0f858c3ce784.webp "table module")
 
 ## 应用
 使用表模块模式当：

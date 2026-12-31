@@ -10,7 +10,7 @@ tags:
   - GraphQL
   - API
 ---
-![](https://assets.bytebytego.com/diagrams/0208-graphql-adoption-patterns.png)
+![](../../../../_assets/3a7daef4ac3ec0542d2b4b14.webp)
 
 Typically, teams begin their GraphQL journey with a basic architecture where a client application queries a single GraphQL server.
 

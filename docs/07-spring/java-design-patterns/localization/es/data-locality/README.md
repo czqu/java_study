@@ -14,7 +14,7 @@ Acelera el acceso a la memoria organizando los datos para aprovechar la caché d
 Las CPU modernas disponen de cachés para acelerar el acceso a la memoria. Éstas pueden acceder mucho más rápido a la memoria adyacente a la memoria a la que se ha accedido recientemente. Aprovéchate de ello para mejorar el rendimiento aumentando la localidad de los datos, manteniéndolos en memoria contigua en el orden en que los procesas.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/data-locality/etc/data-locality.urm.png "Data Locality pattern class diagram")
+![alt text](../../../../../_assets/7d6ca97506f72c160a82c534.webp "Data Locality pattern class diagram")
 
 ## Aplicabilidad
 

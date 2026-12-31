@@ -163,7 +163,7 @@ curl -i http://127.0.0.1:9080/index.html
 
 发出请求后，你就可以在 Loggly 仪表盘上查看相关日志：
 
-![Loggly Dashboard](https://raw.githubusercontent.com/apache/apisix/c5e1235d8894a6bc9ec7e89bfcf51f5227ff2e43/docs/assets/images/plugin/loggly-dashboard.png)
+![Loggly Dashboard](../../../../../../_assets/77d4cd901389c2258a788b85.webp)
 
 ## 删除插件
 

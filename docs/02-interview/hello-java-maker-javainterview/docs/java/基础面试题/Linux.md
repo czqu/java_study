@@ -6,7 +6,7 @@
 
 *   Linux是一套免费使用和自由传播的类似Unix操作系统，一般的WEB项目都是部署都是放在Linux操作系统上面。 Linux是一个基于POSIX和Unix的多用户、多任务、支持多线程和多CPU的操作系统。它能运行主要的Unix工具软件、应用程序和网络协议。它支持32位和64位硬件。Linux继承了Unix以网络为核心的设计思想，是一个性能稳定的多用户网络操作系统。
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744a2d148acc2~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    ![在这里插入图片描述](../../../../../_assets/ee37ad131607328a5b45cdd3.webp)
 
 ### Windows和Linux的区别
 
@@ -45,7 +45,7 @@
 
 *   从大的方面讲，Linux 体系结构可以分为两块：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744a2d1cc127a~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/181abef5500929cfb8929959.webp)
 
 *   用户空间(User Space) ：用户空间又包括用户的应用程序(User Applications)、C 库(C Library) 。
 *   内核空间(Kernel Space) ：内核空间又包括系统调用接口(System Call Interface)、内核(Kernel)、平台架构相关的代码(Architecture-Dependent Kernel Code) 。
@@ -161,14 +161,14 @@
 
 *   Linux 支持 5 种文件类型，如下图所示：
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744a2d70c1faf~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+    ![在这里插入图片描述](../../../../../_assets/2731a319e5a9b6e5c07d6bba.webp)
 
 ### Linux 的目录结构是怎样的？
 
 > 这个问题，一般不会问。更多是实际使用时，需要知道。
 
 *   Linux 文件系统的结构层次鲜明，就像一棵倒立的树，最顶层是其根目录：
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/14/171744a2d6e0c867~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)**常见目录说明**：
+    ![在这里插入图片描述](../../../../../_assets/60d7c58f00e019d4a4ffd2df.webp)**常见目录说明**：
 
 > | 目录 | 介绍 |
 > | --- | --- |

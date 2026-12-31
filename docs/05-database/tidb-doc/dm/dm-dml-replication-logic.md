@@ -27,7 +27,7 @@ Sync 单元对 DML 的处理步骤如下：
 4. 将 DML 执行到下游。
 5. 定期保存 binlog position 或 GTID 到 checkpoint 中。
 
-![DML 处理逻辑](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/dm-dml-replication-logic.png)
+![DML 处理逻辑](../../../_assets/54a4006e24831ebd22143494.webp)
 
 ## DML 优化逻辑
 

@@ -76,7 +76,7 @@ dubbo.application.qos.port=33333
 
 默认所有的配置都存储在 `/dubbo/config` 节点，具体节点结构图如下：
 
-![zk-configcenter.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zk-configcenter.jpg)
+![zk-configcenter.jpg](../../../../../../../_assets/ca382933ac2a0786aff82730.webp)
 
 - namespace，用于不同配置的环境隔离。
 - config，Dubbo约定的固定节点，不可更改，所有配置和服务治理规则都存储在此节点下。
@@ -95,14 +95,14 @@ Apollo中的一个核心概念是命名空间 - namespace（和上面zookeeper�
 
 默认情况下，Dubbo会从名叫`dubbo`（由于 Apollo 不支持特殊后缀 `.properties` ）的命名空间中读取全局配置（`<dubbo:config-center namespace="your namespace">`）
 
-![apollo-configcenter-dubbo.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-dubbo.png)
+![apollo-configcenter-dubbo.png](../../../../../../../_assets/e844d3a447359bba03d1a2d0.webp)
 
 由于 Apollo 也默认将会在 `dubbo` namespace 中存储服务治理规则（如路由规则），建议通过单独配置 `group` 将服务治理和配置文件托管分离开，以 XML 配置方式为例：
 ```xml
 <dubbo namespace="governance" group ="dubbo"/>
 ```
 这里，服务治理规则将存储在 governance namespace，而配置文件将存储在 dubbo namespace，如下图所示：
-![apollo-configcenter-governance-dubbo.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-governance-dubbo.png)
+![apollo-configcenter-governance-dubbo.png](../../../../../../../_assets/46227574ca028d5f389f242e.webp)
 
 > 关于文件配置托管，相当于是把 `dubbo.properties` 配置文件的内容存储在了 Apollo 中，应用通过关联共享的 `dubbo` namespace 继承公共配置,
 >  应用也可以按照 Apollo 的做法来覆盖个别配置项。
@@ -131,7 +131,7 @@ configCenter.setExternalConfig(dubboConfigurations);
 
 默认节点结构：
 
-![zk-configcenter-governance](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/zk-configcenter-governance.jpg)
+![zk-configcenter-governance](../../../../../../../_assets/4e83a9a28e3e9ed3bdd5c3fb.webp)
 
 - namespace，用于不同配置的环境隔离。
 - config，Dubbo 约定的固定节点，不可更改，所有配置和服务治理规则都存储在此节点下。
@@ -144,7 +144,7 @@ configCenter.setExternalConfig(dubboConfigurations);
 
 所有的服务治理规则都是全局性的，默认从公共命名空间 `dubbo` 读取和订阅：
 
-![apollo-configcenter-governance.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/apollo-configcenter-governance.jpg)
+![apollo-configcenter-governance.jpg](../../../../../../../_assets/e3126660a2c5e4c90d6f3342.webp)
 
 不同的规则以不同的 key 后缀区分：
 

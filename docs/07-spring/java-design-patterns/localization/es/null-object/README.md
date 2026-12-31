@@ -161,7 +161,7 @@ Salida del programa:
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/null-object/etc/null-object.png "Null Object")
+![alt text](../../../../../_assets/5cb526397e87ed8829daaa09.png "Null Object")
 
 ## Aplicabilidad
 

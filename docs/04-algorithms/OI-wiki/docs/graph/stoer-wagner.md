@@ -72,7 +72,7 @@ $w(A, i) = \sum_{j \in A} d(i, j)$
 
 定义一个点 $v$ 被激活，当且仅当 $v$ 在加入 $A$ 中时，发现在 $A$ 此时最后一个点 $u$ 早于 $v$ 加入集合，并且在图 $G'' = (V', E'\setminus C)$ 中，$u$ 与 $v$ 不在同一连通块．
 
-![Stoer-Wagner1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/stoer-wagner-1.svg)
+![Stoer-Wagner1](../../../../_assets/1c301d708826052d3b3c0809.svg)
 
 如图，蓝色区域和黄色区域为两个不同的连通块，方括号中的数字为加入 $A$ 的顺序．灰色节点为活跃节点，白色节点则不是活跃节点．
 

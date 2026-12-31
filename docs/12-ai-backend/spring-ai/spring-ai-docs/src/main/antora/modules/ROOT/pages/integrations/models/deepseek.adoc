@@ -329,7 +329,7 @@ The reasoning effort can also be set with the `reasoningEffortHigh()` and `reaso
 In each round of the conversation, the model outputs the CoT (`reasoning_content`) and the final answer (`content`).
 In the next round of the conversation, the CoT from previous rounds is not concatenated into the context, as illustrated in the following diagram:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/deepseek_r1_multiround_example.png[Multimodal Test Image, align="center"]
+image::../../../../../../../../../../../_assets/28eaf5557ffbcee577697f6b.webp[Multimodal Test Image, align="center"]
 
 Spring AI sends the reasoning of earlier assistant messages back as `reasoning_content`, which the API ignores when the request carries no tools.
 

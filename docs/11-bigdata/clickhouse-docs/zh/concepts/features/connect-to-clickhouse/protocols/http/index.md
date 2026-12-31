@@ -51,7 +51,7 @@ http://localhost:8123/play
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse 网页用户界面截图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/play.webp)
+    ![ClickHouse 网页用户界面截图](../../../../../../../../_assets/ffb92f523e34119c2920e70d.webp)
   </Frame>
 </div>
 

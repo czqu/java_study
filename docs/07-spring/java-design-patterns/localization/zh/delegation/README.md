@@ -14,7 +14,7 @@ tag:
 它是一种让对象将某种行为向外部表达，但实际上将实现该行为的责任委托给关联对象的技术。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/delegation/etc/delegation.png "Delegate")
+![alt text](../../../../../_assets/691e5aa7389810d4e7f8dfe5.webp "Delegate")
 
 ## 适用性
 使用委托模式以实现以下目的

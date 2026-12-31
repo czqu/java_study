@@ -55,7 +55,7 @@ sequenceDiagram
     IB-->>Caller: response without waiting for payment
 ```
 
-![Bulkhead class diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-bulkhead/etc/microservices-bulkhead.urm.png)
+![Bulkhead class diagram](../../../_assets/7c2812d89c7e0829502d7d3b.png)
 
 ## Programmatic Example of Bulkhead Pattern in Java
 

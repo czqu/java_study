@@ -115,7 +115,7 @@ Producers and consumers can publish messages to and consume messages from any cl
 
 The only subscription-related state that can be synchronized across clusters is the mark-delete position of a [replicated subscription](#replicated-subscriptions). When a replicated subscription is enabled, its state is kept in synchronization, so a consumer can restart consuming messages from the failure point in a different cluster. Because replicated subscriptions are designed for failover and not for active-active consumption, process messages in a single cluster at a time.
 
-![Geo-replication example with a full-mesh pattern](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/geo-replication.png)
+![Geo-replication example with a full-mesh pattern](../../../_assets/7c3c83f2e6eefd486561652f.webp)
 
 In the aforementioned example, the **T1** topic is replicated among three clusters, **Cluster-A**, **Cluster-B**, and **Cluster-C**.
 

@@ -59,7 +59,7 @@ public final class SimpleTask extends Task {
 
 ## 클래스 다이어그램
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ko/callback/etc/callback.png "callback")
+![alt text](../../../../../_assets/a632b2a46a92c3b922c144d8.webp "callback")
 
 ## 적용
 

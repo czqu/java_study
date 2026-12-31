@@ -4860,15 +4860,15 @@ public:
         }
         ListNode* last = reverseList(head->next);
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+        ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
         */
         head->next->next = head;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+        ![](../../../_assets/7ce7e157101b609763908dad.webp)
         */
         head->next = nullptr;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+        ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
         */
         return last;
     }
@@ -4911,15 +4911,15 @@ class Solution {
         }
         ListNode last = reverseList(head.next);
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+        ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
         */
         head.next.next = head;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+        ![](../../../_assets/7ce7e157101b609763908dad.webp)
         */
         head.next = null;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+        ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
         */
         return last;
     }
@@ -5238,7 +5238,7 @@ public:
             // 排除不合法的选择
             if (used[i]) {
                 /**<extend up -200>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/backtracking/6.jpg)
+                ![](../../../_assets/a7e1e7b115fdf265dfbf6d6a.webp)
                 */
                 // nums[i] 已经在 track 中，跳过
                 continue;
@@ -5324,7 +5324,7 @@ class Solution {
             // 排除不合法的选择
             if (used[i]) {
                 /**<extend up -200>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/backtracking/6.jpg)
+                ![](../../../_assets/a7e1e7b115fdf265dfbf6d6a.webp)
                 */
                 // nums[i] 已经在 track 中，跳过
                 continue;
@@ -12921,7 +12921,7 @@ class Solution {
             // 计算子问题的结果
             int subProblem = dp(coins, amount - coin);
             /**<extend up -200> 
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E8%BF%9B%E9%98%B6/5.jpg)
+            ![](../../../_assets/f04e39f541a3cc6920339b3b.webp)
             */
             // 子问题无解则跳过
             if (subProblem == -1) continue;
@@ -13009,7 +13009,7 @@ class Solution {
             // 计算子问题的结果
             int subProblem = dp(coins, amount - coin);
             /**<extend up -200> 
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E8%BF%9B%E9%98%B6/5.jpg)
+            ![](../../../_assets/f04e39f541a3cc6920339b3b.webp)
             */
             // 子问题无解则跳过
             if (subProblem == -1) continue;
@@ -20287,15 +20287,15 @@ public:
                     dp[i][j] = min(
                         dp[i - 1][j] + 1,
                         /**<extend up -300>
-                        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/delete.gif)
+                        ![](../../../_assets/2ad2eac5fc74c0579199a228.webp)
                         */
                         dp[i][j - 1] + 1,
                         /**<extend up -300>
-                        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/insert.gif)
+                        ![](../../../_assets/84275a56cd7f702dd7205409.webp)
                         */
                         dp[i - 1][j - 1] + 1
                         /**<extend up -300>
-                        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/replace.gif)
+                        ![](../../../_assets/77ded0199110142a50d7d65e.webp)
                         */
                     );
             }
@@ -20334,15 +20334,15 @@ func minDistance(s1 string, s2 string) int {
                 dp[i][j] = min(
                     dp[i-1][j]+1,
                     /**<extend up -300>
-                    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/delete.gif)
+                    ![](../../../_assets/2ad2eac5fc74c0579199a228.webp)
                     */
                     dp[i][j-1]+1,
                     /**<extend up -300>
-                    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/insert.gif)
+                    ![](../../../_assets/84275a56cd7f702dd7205409.webp)
                     */
                     dp[i-1][j-1]+1,
                     /**<extend up -300>
-                    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/replace.gif)
+                    ![](../../../_assets/77ded0199110142a50d7d65e.webp)
                     */
                 )
             }
@@ -20385,15 +20385,15 @@ class Solution {
                     dp[i][j] = min(
                         dp[i - 1][j] + 1,
                         /**<extend up -300>
-                        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/delete.gif)
+                        ![](../../../_assets/2ad2eac5fc74c0579199a228.webp)
                         */
                         dp[i][j - 1] + 1,
                         /**<extend up -300>
-                        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/insert.gif)
+                        ![](../../../_assets/84275a56cd7f702dd7205409.webp)
                         */
                         dp[i - 1][j - 1] + 1
                         /**<extend up -300>
-                        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/replace.gif)
+                        ![](../../../_assets/77ded0199110142a50d7d65e.webp)
                         */
                     );
         // 储存着整个 s1 和 s2 的最小编辑距离
@@ -20425,15 +20425,15 @@ var minDistance = function(s1, s2) {
                 dp[i][j] = Math.min(
                     dp[i - 1][j] + 1,
                     /**<extend up -300>
-                    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/delete.gif)
+                    ![](../../../_assets/2ad2eac5fc74c0579199a228.webp)
                     */
                     dp[i][j - 1] + 1,
                     /**<extend up -300>
-                    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/insert.gif)
+                    ![](../../../_assets/84275a56cd7f702dd7205409.webp)
                     */
                     dp[i - 1][j - 1] + 1
                     /**<extend up -300>
-                    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/editDistance/replace.gif)
+                    ![](../../../_assets/77ded0199110142a50d7d65e.webp)
                     */
                 );
     // 储存着整个 s1 和 s2 的最小编辑距离
@@ -22701,15 +22701,15 @@ class Solution {
         }
         ListNode last = reverseList(head.next);
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+        ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
         */
         head.next.next = head;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+        ![](../../../_assets/7ce7e157101b609763908dad.webp)
         */
         head.next = null;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+        ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
         */
         return last;
     }
@@ -22728,15 +22728,15 @@ var reverseList = function(head) {
   }
   var last = reverseList(head.next);
   /**<extend up -200>
-  ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+  ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
   */
   head.next.next = head;
   /**<extend up -200>
-  ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+  ![](../../../_assets/7ce7e157101b609763908dad.webp)
   */
   head.next = null;
   /**<extend up -200>
-  ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+  ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
   */
   return last;
 };
@@ -24145,7 +24145,7 @@ public:
         // 检查出界情况
         if (left >= nums.size() || nums[left] != target) {
             /* <extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+            ![](../../../_assets/07a5eb6e9741046018a39404.webp)
             */
             return -1;
         }
@@ -24168,7 +24168,7 @@ public:
         // 这里改为检查 right 越界的情况，见下图
         if (right < 0 || nums[right] != target) {
             /* <extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+            ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
             */
             return -1;
         }
@@ -24202,7 +24202,7 @@ func leftBound(nums []int, target int) int {
     // 检查出界情况
     if left >= len(nums) || nums[left] != target {
         /**<extend up -300>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+        ![](../../../_assets/07a5eb6e9741046018a39404.webp)
         */
         return -1
     }
@@ -24225,7 +24225,7 @@ func rightBound(nums []int, target int) int {
     // 这里改为检查 right 越界的情况，见下图
     if right < 0 || nums[right] != target {
         /**<extend up -300>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+        ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
         */
         return -1
     }
@@ -24259,7 +24259,7 @@ class Solution {
         // 检查出界情况
         if (left >= nums.length || nums[left] != target) {
             /**<extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+            ![](../../../_assets/07a5eb6e9741046018a39404.webp)
             */
             return -1;
         }
@@ -24282,7 +24282,7 @@ class Solution {
         // 这里改为检查 right 越界的情况，见下图
         if (right < 0 || nums[right] != target) {
             /**<extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+            ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
             */
             return -1;
         }
@@ -24317,7 +24317,7 @@ var left_bound = function(nums, target) {
   // 检查出界情况
   if (left >= nums.length || nums[left] !== target) {
     /**<extend up -300>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+    ![](../../../_assets/07a5eb6e9741046018a39404.webp)
     */
     return -1;
   }
@@ -24340,7 +24340,7 @@ var right_bound = function(nums, target) {
   // 这里改为检查 right 越界的情况，见下图
   if (right < 0 || nums[right] !== target) {
     /**<extend up -300>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+    ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
     */
     return -1;
   }
@@ -24372,7 +24372,7 @@ class Solution:
         if left >= len(nums) or nums[left] != target:
             """
             <extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+            ![](../../../_assets/07a5eb6e9741046018a39404.webp)
             """f
             return -1
         return left
@@ -24392,7 +24392,7 @@ class Solution:
         if right < 0 or nums[right] != target:
             '''
             <extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+            ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
             '''
             return -1
         return right
@@ -27201,7 +27201,7 @@ public:
             // 计算子问题的结果
             int subProblem = dp(coins, amount - coin);
             /**<extend up -200> 
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E8%BF%9B%E9%98%B6/5.jpg)
+            ![](../../../_assets/f04e39f541a3cc6920339b3b.webp)
             */
             // 子问题无解则跳过
             if (subProblem == -1) continue;
@@ -27243,7 +27243,7 @@ func dp(coins []int, amount int, memo []int) int {
         // 计算子问题的结果
         subProblem := dp(coins, amount-coin, memo)
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E8%BF%9B%E9%98%B6/5.jpg)
+        ![](../../../_assets/f04e39f541a3cc6920339b3b.webp)
         */
         // 子问题无解则跳过
         if subProblem == -1 {
@@ -27293,7 +27293,7 @@ class Solution {
             // 计算子问题的结果
             int subProblem = dp(coins, amount - coin);
             /**<extend up -200> 
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E8%BF%9B%E9%98%B6/5.jpg)
+            ![](../../../_assets/f04e39f541a3cc6920339b3b.webp)
             */
             // 子问题无解则跳过
             if (subProblem == -1) continue;
@@ -27325,7 +27325,7 @@ var coinChange = function(coins, amount) {
             // 计算子问题的结果
             let subProblem = dp(coins, amount - coin);
             /**<extend up -200> 
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%E8%AF%A6%E8%A7%A3%E8%BF%9B%E9%98%B6/5.jpg)
+            ![](../../../_assets/f04e39f541a3cc6920339b3b.webp)
             */
             // 子问题无解则跳过
             if (subProblem == -1) continue;
@@ -29712,7 +29712,7 @@ class Solution {
             // 将小于 n 的元素全部删除
             while (!q.empty() && q.back() < n) {
                  /**<extend down -300>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/3.png)
+                ![](../../../_assets/f203f22598ad71a87791d644.png)
                 */
                 q.pop_back();
             }
@@ -29743,7 +29743,7 @@ public:
                 window.push(nums[i]);
             } else {
                 /**<extend up -150>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/1.png)
+                ![](../../../_assets/ea7dbaf3d05298fde130f168.png)
                 */
                 // 窗口向前滑动，加入新数字
                 window.push(nums[i]);
@@ -29814,7 +29814,7 @@ class Solution {
             // 将小于 n 的元素全部删除
             while (!q.isEmpty() && q.getLast() < n) {
                  /**<extend down -300>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/3.png)
+                ![](../../../_assets/f203f22598ad71a87791d644.png)
                 */
                 q.pollLast();
             }
@@ -29844,7 +29844,7 @@ class Solution {
                 window.push(nums[i]);
             } else {
                 /**<extend up -150>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/1.png)
+                ![](../../../_assets/ea7dbaf3d05298fde130f168.png)
                 */
                 // 窗口向前滑动，加入新数字
                 window.push(nums[i]);
@@ -29876,7 +29876,7 @@ var Solution = function() {
             // 将小于 n 的元素全部删除
             while (this.q.length > 0 && this.q[this.q.length - 1] < n) {
                  /**<extend down -300>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/3.png)
+                ![](../../../_assets/f203f22598ad71a87791d644.png)
                 */
                 this.q.pop();
             }
@@ -29904,7 +29904,7 @@ var Solution = function() {
                 window.push(nums[i]);
             } else {
                 /**<extend up -150>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/1.png)
+                ![](../../../_assets/ea7dbaf3d05298fde130f168.png)
                 */
                 // 窗口向前滑动，加入新数字
                 window.push(nums[i]);
@@ -29932,7 +29932,7 @@ class Solution:
             while self.q and self.q[-1] < n:
                 '''
                 <extend down -300>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/3.png)
+                ![](../../../_assets/f203f22598ad71a87791d644.png)
                 '''
                 self.q.pop()
             # 然后将 n 加入尾部
@@ -29957,7 +29957,7 @@ class Solution:
             else:
                 '''
                 <extend up -150>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/1.png)
+                ![](../../../_assets/ea7dbaf3d05298fde130f168.png)
                 '''
                 # 窗口向前滑动，加入新数字
                 window.push(nums[i])
@@ -44067,7 +44067,7 @@ class Solution {
             // 排除不合法选择
             if (!isValid(board, row, col)) {
                 /**<extend up -200>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/backtracking/7.jpg)
+                ![](../../../_assets/fc858531455db3a6d7d33a78.webp)
                 */
                 continue;
             }
@@ -44205,7 +44205,7 @@ class Solution {
             // 排除不合法选择
             if (!isValid(board, row, col)) {
                 /**<extend up -200>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/backtracking/7.jpg)
+                ![](../../../_assets/fc858531455db3a6d7d33a78.webp)
                 */
                 continue;
             }
@@ -48039,12 +48039,12 @@ class Solution {
         reverse(cakes, 0, n - 1);
         res.add(n);
         /**<extend up -150>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/pancakeSort/3.jpg)
+        ![](../../../_assets/38a09e5f82a7310dbcaedcbc.webp)
         */
         // 递归调用
         sort(cakes, n - 1);
         /**<extend up -150>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/pancakeSort/4.jpg)
+        ![](../../../_assets/100785f3a77ebdfbf3ef0492.webp)
         */
     }
 
@@ -50691,7 +50691,7 @@ public:
             // 排除不合法的选择
             if (used[i]) {
                 /**<extend up -200>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/backtracking/6.jpg)
+                ![](../../../_assets/a7e1e7b115fdf265dfbf6d6a.webp)
                 */
                 // nums[i] 已经在 track 中，跳过
                 continue;
@@ -50774,7 +50774,7 @@ class Solution {
             // 排除不合法的选择
             if (used[i]) {
                 /**<extend up -200>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/backtracking/6.jpg)
+                ![](../../../_assets/a7e1e7b115fdf265dfbf6d6a.webp)
                 */
                 // nums[i] 已经在 track 中，跳过
                 continue;
@@ -55240,15 +55240,15 @@ public:
         }
         ListNode* last = reverseList(head->next);
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+        ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
         */
         head->next->next = head;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+        ![](../../../_assets/7ce7e157101b609763908dad.webp)
         */
         head->next = NULL;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+        ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
         */
         return last;
     }
@@ -55263,15 +55263,15 @@ func reverseList(head *ListNode) *ListNode {
     }
     last := reverseList(head.Next)
     /* <extend up - 200>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+    ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
     */
     head.Next.Next = head
     /* <extend up - 200>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+    ![](../../../_assets/7ce7e157101b609763908dad.webp)
     */
     head.Next = nil
     /* <extend up - 200>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+    ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
     */
     return last
 }
@@ -55286,15 +55286,15 @@ class Solution {
         }
         ListNode last = reverseList(head.next);
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+        ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
         */
         head.next.next = head;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+        ![](../../../_assets/7ce7e157101b609763908dad.webp)
         */
         head.next = null;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+        ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
         */
         return last;
     }
@@ -55320,15 +55320,15 @@ var reverseList = function(head) {
     }
     var last = reverseList(head.next);
     /**<extend up -200>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+    ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
     */
     head.next.next = head;
     /**<extend up -200>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+    ![](../../../_assets/7ce7e157101b609763908dad.webp)
     */
     head.next = null;
     /**<extend up -200>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+    ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
     */
     return last;
 };
@@ -55343,17 +55343,17 @@ class Solution:
         last = self.reverseList(head.next)
         """
         <extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/3.jpg)
+        ![](../../../_assets/75da8508d9d7943e4b5d5723.webp)
         """
         head.next.next = head
         """
         <extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/4.jpg)
+        ![](../../../_assets/7ce7e157101b609763908dad.webp)
         """
         head.next = None
         """
         <extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/5.jpg)
+        ![](../../../_assets/277298b64134e4c6f20a8edd.webp)
         """
         return last
 ```
@@ -55393,7 +55393,7 @@ private:
         head->next = successor;
         return last;
         /**<extend up -90>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/7.jpg)
+        ![](../../../_assets/cf1deb00edd57243af674183.webp)
         */
     }
 };
@@ -55468,7 +55468,7 @@ class Solution {
         head.next = successor;
         return last;
         /**<extend up -90>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/7.jpg)
+        ![](../../../_assets/cf1deb00edd57243af674183.webp)
         */
     }
 }
@@ -55491,7 +55491,7 @@ var reverseBetween = function(head, m, n) {
         head.next = successor;
         return last;
         /**<extend up -90>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/7.jpg)
+        ![](../../../_assets/cf1deb00edd57243af674183.webp)
         */
     };
     // base case
@@ -55531,7 +55531,7 @@ class Solution:
         return last
         """
         <extend up -90>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8F%8D%E8%BD%AC%E9%93%BE%E8%A1%A8/7.jpg)
+        ![](../../../_assets/cf1deb00edd57243af674183.webp)
         """
 ```
 
@@ -55595,7 +55595,7 @@ func reverseKGroup(head *ListNode, k int) *ListNode {
     // 递归将后续链表的区间也翻转，然后再将它链接到新的区间内
     a.Next = reverseKGroup(b, k)
     /** <extend up -90>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/6.jpg)
+    ![](../../../_assets/d688fce4cd6ce9d482cc78d0.webp)
     */
 
     return newHead
@@ -55636,7 +55636,7 @@ class Solution {
         // 递归反转后续链表并连接起来
         a.next = reverseKGroup(b, k);
         /**<extend up -90>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/6.jpg)
+        ![](../../../_assets/d688fce4cd6ce9d482cc78d0.webp)
         */
         return newHead;
     }
@@ -55644,7 +55644,7 @@ class Solution {
     /* 反转区间 [a, b) 的元素，注意是左闭右开 */
     ListNode reverse(ListNode a, ListNode b) {
         /**<extend up -300>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/8.gif)
+        ![](../../../_assets/b35c9e652a13276b080b0590.webp)
         */
         ListNode pre, cur, nxt;
         pre = null;
@@ -55684,7 +55684,7 @@ var reverseKGroup = function(head, k) {
     // 递归反转后续链表并连接起来
     a.next = reverseKGroup(b, k);
     /** <extend up -90>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/6.jpg)
+    ![](../../../_assets/d688fce4cd6ce9d482cc78d0.webp)
     */
     return newHead;
 };
@@ -55692,7 +55692,7 @@ var reverseKGroup = function(head, k) {
 /* 反转区间 [a, b) 的元素，注意是左闭右开 */
 var reverse = function(a, b) {
     /** <extend up -300>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/8.gif)
+    ![](../../../_assets/b35c9e652a13276b080b0590.webp)
     */
     let pre = null, cur = a, nxt = a;
     // while 终止的条件改一下就行了
@@ -55726,7 +55726,7 @@ class Solution:
         a.next = self.reverseKGroup(b, k)
         """
         <extend up -90>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/6.jpg)
+        ![](../../../_assets/d688fce4cd6ce9d482cc78d0.webp)
         """
         return newHead
 
@@ -55734,7 +55734,7 @@ class Solution:
     def reverse(self, a: ListNode, b: ListNode) -> ListNode:
         """
         <extend up -300>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/8.gif)
+        ![](../../../_assets/b35c9e652a13276b080b0590.webp)
         """
         pre, cur, nxt = None, a, a
         # while 终止的条件改一下就行了
@@ -60646,7 +60646,7 @@ class Solution {
             // 将小于 n 的元素全部删除
             while (!q.isEmpty() && q.getLast() < n) {
                  /**<extend down -300>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/3.png)
+                ![](../../../_assets/f203f22598ad71a87791d644.png)
                 */
                 q.pollLast();
             }
@@ -60676,7 +60676,7 @@ class Solution {
                 window.push(nums[i]);
             } else {
                 /**<extend up -150>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/1.png)
+                ![](../../../_assets/ea7dbaf3d05298fde130f168.png)
                 */
                 // 窗口向前滑动，加入新数字
                 window.push(nums[i]);
@@ -60711,7 +60711,7 @@ var maxSlidingWindow = function(nums, k) {
             // 将小于 n 的元素全部删除
             while (this.q.length !== 0 && this.q[this.q.length - 1] < n) {
                 /**<extend down -300>
-                ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/3.png)
+                ![](../../../_assets/f203f22598ad71a87791d644.png)
                 */
                 this.q.pop()
             }
@@ -60742,7 +60742,7 @@ var maxSlidingWindow = function(nums, k) {
             window.push(nums[i])
         } else {
             /**<extend up -150>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/1.png)
+            ![](../../../_assets/ea7dbaf3d05298fde130f168.png)
             */
             // 窗口向前滑动，加入新数字
             window.push(nums[i])
@@ -60769,7 +60769,7 @@ class Solution:
             # remove all elements smaller than n from the tail of the queue
             while self.q and self.q[-1] < n:
                 # extend down -300
-                # ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E5%8D%95%E8%B0%83%E9%98%9F%E5%88%97/3.png)
+                # ![](../../../_assets/f203f22598ad71a87791d644.png)
                 self.q.pop()
             # then insert n at the tail
             self.q.append(n)
@@ -62746,7 +62746,7 @@ public:
         // 将首行和末行的 O 与 dummy 连通
         for (int j = 0; j < n; j++) {
             /**<extend up -150>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/unionfind%E5%BA%94%E7%94%A8/3.jpg)
+            ![](../../../_assets/ae893b48e30364d5678747a6.webp)
             */
             if (board[0][j] == 'O')
                 uf.union(j, dummy);
@@ -62964,7 +62964,7 @@ class Solution {
         // 将首行和末行的 O 与 dummy 连通
         for (int j = 0; j < n; j++) {
             /**<extend up -150>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/unionfind%E5%BA%94%E7%94%A8/3.jpg)
+            ![](../../../_assets/ae893b48e30364d5678747a6.webp)
             */
             if (board[0][j] == 'O')
                 uf.union(j, dummy);
@@ -63077,7 +63077,7 @@ var solve = function(board) {
     const d = [[1, 0], [0, 1], [0, -1], [-1, 0]];
     for (let j = 0; j < n; j++) {
         /**<extend up -150>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/unionfind%E5%BA%94%E7%94%A8/3.jpg)
+        ![](../../../_assets/ae893b48e30364d5678747a6.webp)
         */
         if (board[0][j] == 'O')
             uf.union(j, dummy);
@@ -63275,7 +63275,7 @@ public:
         // 现在整个链表都成功翻转了，返回新的头结点
         return second;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/7.jpg)
+        ![](../../../_assets/3318fc25b4bbc9a163216ea6.webp)
         */
     }
 };
@@ -63320,7 +63320,7 @@ class Solution {
         // 现在整个链表都成功翻转了，返回新的头结点
         return second;
         /**<extend up -200>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/7.jpg)
+        ![](../../../_assets/3318fc25b4bbc9a163216ea6.webp)
         */
     }
 }
@@ -63346,7 +63346,7 @@ var swapPairs = function(head) {
     // 现在整个链表都成功翻转了，返回新的头结点
     return second;
     /**<extend up -200>
-    ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/7.jpg)
+    ![](../../../_assets/3318fc25b4bbc9a163216ea6.webp)
     */
 };
 ```
@@ -63381,7 +63381,7 @@ class Solution:
         """
         原链表为：head → 1 → 2 → 3 → 4 → null，
         要求链表为：head → 2 → 1 → 4 → 3 → null。
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/kgroup/7.jpg)
+        ![](../../../_assets/3318fc25b4bbc9a163216ea6.webp)
         """
 ```
 
@@ -64743,7 +64743,7 @@ public:
             res += min(l_max[i], r_max[i]) - height[i];
         }
         /**<extend up -300>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E6%8E%A5%E9%9B%A8%E6%B0%B4/1.jpg)
+        ![](../../../_assets/8c30d9b84de145a1f02bc1e7.webp)
         */
         return res;
     }
@@ -64776,7 +64776,7 @@ func trap(height []int) int {
     for i := 1; i < n - 1; i++ {
         res += min(l_max[i], r_max[i]) - height[i]
         /**<extend up -300>
-        ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E6%8E%A5%E9%9B%A8%E6%B0%B4/1.jpg)
+        ![](../../../_assets/8c30d9b84de145a1f02bc1e7.webp)
         */
     } 
     return res;
@@ -64822,7 +64822,7 @@ class Solution {
         for (int i = 1; i < n - 1; i++)
             res += Math.min(l_max[i], r_max[i]) - height[i];
             /**<extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E6%8E%A5%E9%9B%A8%E6%B0%B4/1.jpg)
+            ![](../../../_assets/8c30d9b84de145a1f02bc1e7.webp)
             */
         return res;
     }
@@ -64856,7 +64856,7 @@ var trap = function(height) {
     res += Math.min(l_max[i], r_max[i]) - height[i];
   }
   /**<extend up -300>
-  ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E6%8E%A5%E9%9B%A8%E6%B0%B4/1.jpg)
+  ![](../../../_assets/8c30d9b84de145a1f02bc1e7.webp)
   */
   return res;
 };
@@ -64887,7 +64887,7 @@ class Solution:
             res += min(l_max[i], r_max[i]) - height[i]
             """
             extend up -300
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E6%8E%A5%E9%9B%A8%E6%B0%B4/1.jpg)
+            ![](../../../_assets/8c30d9b84de145a1f02bc1e7.webp)
             """
         return res
 ```
@@ -69961,7 +69961,7 @@ public:
         // 检查出界情况
         if (left >= nums.size() || nums[left] != target) {
             /**<extend up -300>
-             ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+             ![](../../../_assets/07a5eb6e9741046018a39404.webp)
              */
             return -1;
         }
@@ -69984,7 +69984,7 @@ public:
         // 这里改为检查 right 越界的情况，见下图
         if (right < 0 || nums[right] != target) {
             /**<extend up -300>
-             ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+             ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
              */
             return -1;
         }
@@ -70092,7 +70092,7 @@ class Solution {
         // 检查出界情况
         if (left >= nums.length || nums[left] != target) {
             /**<extend up -300>
-             ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+             ![](../../../_assets/07a5eb6e9741046018a39404.webp)
              */
             return -1;
         }
@@ -70115,7 +70115,7 @@ class Solution {
         // 这里改为检查 right 越界的情况，见下图
         if (right < 0 || nums[right] != target) {
             /**<extend up -300>
-             ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+             ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
              */
             return -1;
         }
@@ -70152,7 +70152,7 @@ var search = function(nums, target) {
     // 检查出界情况
     if (left >= nums.length || nums[left] !== target) {
       /**<extend up -300>
-       ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+       ![](../../../_assets/07a5eb6e9741046018a39404.webp)
        */
       return -1;
     }
@@ -70176,7 +70176,7 @@ var search = function(nums, target) {
     // 这里改为检查 right 越界的情况，见下图
     if (right < 0 || nums[right] !== target) {
       /**<extend up -300>
-       ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+       ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
        */
       return -1;
     }
@@ -70222,7 +70222,7 @@ class Solution:
         if left >= len(nums) or nums[left] != target:
             """
             <extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/2.jpg)
+            ![](../../../_assets/07a5eb6e9741046018a39404.webp)
             """
             return -1
         return left
@@ -70242,7 +70242,7 @@ class Solution:
         if right < 0 or nums[right] != target:
             """
             <extend up -300>
-            ![](https://raw.githubusercontent.com/labuladong/fucking-algorithm/5e4d13259282bc150a13dc7b1545a149aa904c9d/pictures/%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/4.jpg)
+            ![](../../../_assets/5e0c2d0c0e21552d50b00f37.webp)
             """
             return -1
         return right

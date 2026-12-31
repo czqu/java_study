@@ -12,7 +12,7 @@ weight: 1
 
 随着互联网的发展，网站应用的规模不断扩大，常规的垂直应用架构已无法应对，分布式服务架构以及流动计算架构势在必行，亟需一个治理系统确保架构有条不紊的演进。
 
-![image](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-architecture-roadmap.jpg)  
+![image](../../../../../../../_assets/554807087cea8224485c72df.webp)  
 
 ### 单一应用架构
 

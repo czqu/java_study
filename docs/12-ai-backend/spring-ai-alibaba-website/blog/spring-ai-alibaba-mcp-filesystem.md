@@ -16,7 +16,7 @@ category: article
 ## Spring AI MCP
 Spring AI MCP 为模型上下文协议提供 Java 和 Spring 框架集成。它使 Spring AI 应用程序能够通过标准化的接口与不同的数据源和工具进行交互，支持同步和异步通信模式。
 
-![spring-ai-mcp-architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-filesystem/spring-ai-mcp-architecture.png)
+![spring-ai-mcp-architecture](../../../_assets/b75dfb21a3f19085b29951cc.webp)
 
 Spring AI MCP 采用模块化架构，包括以下组件：
 

@@ -27,7 +27,7 @@ CAS（Compare-and-Swap）是一种乐观锁的实现方式，全称为“比较�
 
 如果不好理解，我们来举个生活中的例子：一个人进入厕所后首先把门锁上（获取锁），然后开始上厕所，这个时候有其他人来了就只能在外面等（阻塞），就算再急也没用。上完厕所完事后把门打开（解锁），其他人就可以进入了。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/thread/cas-973e8804-c713-43f6-9a63-4b9f2be54f10.png)
+![](../../../../../_assets/c5d5757e872a2e062059df3c.webp)
 
 `CAS` 是乐观锁，线程执行的时候不会加锁，它会假设此时没有冲突，然后完成某项操作；如果因为冲突失败了就重试，直到成功为止。
 
@@ -103,7 +103,7 @@ Linux 的 X86 下主要是通过`cmpxchgl`这个指令在 CPU 上完成 CAS 操�
 
 JDK 提供了一些用于原子操作的类，在`java.util.concurrent.atomic`包下面。在 JDK 8 中，有以下这些类：
 
-![](https://cdn.paicoding.com/stutymore/cas-20230731195315.png)
+![](../../../../../_assets/5af501ed9f25979634b2d00c.webp)
 
 从名字就可以看出来这些类大概的用途（[原子类后面会细讲，戳链接直达](https://javabetter.cn/thread/atomic.html)）：
 
@@ -269,4 +269,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 [加入二哥的编程星球](https://javabetter.cn/thread/)，在星球的第二个置顶帖「[知识图谱](https://javabetter.cn/thread/)」里就可以获取 PDF 版本。
 
-![二哥的并发编程进阶之路获取方式](https://cdn.paicoding.com/stutymore/mianshi-20240723112714.png)
+![二哥的并发编程进阶之路获取方式](../../../../../_assets/ac84250d8215109331d86952.webp)

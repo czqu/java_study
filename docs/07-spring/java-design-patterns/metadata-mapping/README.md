@@ -31,7 +31,7 @@ Wikipedia says
 
 Flowchart
 
-![Metadata Mapping flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/metadata-mapping/etc/metadata-mapping-flowchart.png)
+![Metadata Mapping flowchart](../../../_assets/b77f3a51f1ce6a0f686ce003.webp)
 
 ## Programmatic Example of Metadata Mapping Pattern in Java
 

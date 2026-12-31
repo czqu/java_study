@@ -117,7 +117,7 @@ The `getMedia()` list is an unmodifiable view; add media through the builder.
 Various implementations of the `Message` interface correspond to different categories of messages that an AI model can process.
 The Models distinguish between message categories based on conversational roles. 
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-message-api.svg[The Message API,900,opts=inline]
+image::../../../../../../../../../../_assets/0de199a5453cc8843c1a0dd5.svg[The Message API,900,opts=inline]
 
 These roles are effectively mapped by the `MessageType`, as discussed below.
 

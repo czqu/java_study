@@ -88,22 +88,22 @@
     4.流程完成后,删除对应的子节点并释放锁  （Watch机制）
     对应分布式开源包Curator
     
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/zk.png)
+   ![整体流程](../../../_assets/db1de62865d9d1e4d53550b1.webp)
    
    **Redis分布式锁方案**
    
      Redis 中有许多的命令都可以实现分布式锁,但是比较常用的是SETNX这个命令来实现
      有多种方案代码：
      1.获取锁,释放锁 代码在redismanager 里面 （简单版）
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/redislock1.png)
+   ![整体流程](../../../_assets/dd47ae7fb78256b9af7c2e67.webp)
    
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/redislock2.png)
+   ![整体流程](../../../_assets/bf9e03e6130465aee9865f51.webp)
    
     closeOrder也有 不过是另一种！比较复杂！！
     加入时间对比如果当前时间已经大与释放锁的时间
     说明已经可以释放这个锁重新在获取锁,setget方法可以把之前的锁去掉在重新获取,旧值在于之前的
     值比较,如果无变化说明这个期间没有人获取或者操作这个redis锁,则可以重新获取
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/redislock3.png)
+   ![整体流程](../../../_assets/dc14ffb4519fc2c4a102f293.webp)
 
     redis有成熟的框架redission
    
@@ -164,4 +164,4 @@
        
    **Redis（2.6以后）--lua分布式锁**
     
-   ![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/lualock.png)
+   ![整体流程](../../../_assets/c196169bdb0f0a05fbde89d9.webp)

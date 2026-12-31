@@ -11,7 +11,7 @@ tags:
   - "Risk Management"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0345-stop-loss.jpg)
+![](../../../../_assets/cca5b7faa5fa2e6869166ba5.webp)
 
 A stop-loss order allows us to set a price called the ‘stop-loss price’ of a stock or a share. This is a value the investor chooses, at which they will sell it to minimize their loss on the investment.
 

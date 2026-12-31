@@ -13,7 +13,7 @@ lastmod: 2025-10-27T13:31:10.437Z
 
 Kubernetes 采用分层架构设计，从底层基础设施到上层应用形成完整的技术栈。
 
-![Kubernetes 分层架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/architecture/perspective/kubernetes-layered-architecture.svg)
+![Kubernetes 分层架构](../../../../_assets/b8621cec7118dd77cea90020.svg)
 
 * 核心层：Kubernetes 最核心的功能，对外提供 API 构建高层的应用，对内提供插件式应用执行环境
 * 应用层：部署（无状态应用、有状态应用、批处理任务、集群应用等）和路由（服务发现、DNS 解析等）

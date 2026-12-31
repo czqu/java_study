@@ -13,7 +13,7 @@ Explanation:
 The five points are show in the figure below. The red triangle is the largest.
 ```
 
-![https://s3-lc-upload.s3.amazonaws.com/uploads/2018/04/04/1027.png](https://s3-lc-upload.s3.amazonaws.com/uploads/2018/04/04/1027.png)
+![https://s3-lc-upload.s3.amazonaws.com/uploads/2018/04/04/1027.png](../../../../_assets/e9d47bf7ca691c9ab7729a57.png)
 
 **Notes**:
 

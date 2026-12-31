@@ -180,7 +180,7 @@ public class IdNotFoundException extends RuntimeException {
 ```
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/identity-map/etc/IdentityMap.png "Identity Map Pattern")
+![alt text](../../../../../_assets/ae44f1aaf6831a763a135685.webp "Identity Map Pattern")
 
 ## Aplicabilidad
 

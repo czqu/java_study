@@ -88,7 +88,7 @@ public ServiceInfo subscribe(String serviceName, String groupName, String cluste
 3. 不能获取到，基于grpc协议直接从服务端查询，然后更新到缓存中
 4. 能获取到，直接获取缓存中的服务
 5. 将获取到的服务返回
-![订阅模式](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/%E8%AE%A2%E9%98%85%E6%A8%A1%E5%BC%8F.png)
+![订阅模式](../../../../../_assets/15a1ce7344ebac1ac537c718.webp)
 
 ## serviceInfoUpdateService.scheduleUpdateIfAbsent(serviceName, groupName, clusters)定时任务
 
@@ -182,7 +182,7 @@ public void run() {
 - 计算下次要执行的时间
 - 循环执行
 - 默认间隔时间为6秒，当发生异常时会延长，但不会超过1分钟
-![总结：：定时任务](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1.png)
+![总结：：定时任务](../../../../../_assets/08ae21c8e9aa17f478e4f666.webp)
 
 ## serviceInfoHolder.processServiceInfo(serviceObj)更新缓存
 
@@ -220,7 +220,7 @@ public ServiceInfo processServiceInfo(ServiceInfo serviceInfo) {
 }
 ```
 
-![serviceInfoHolder.processServiceInfo](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/nacos/serviceInfoHolder.processServiceInfo.png)
+![serviceInfoHolder.processServiceInfo](../../../../../_assets/0cb311b7ad2f246a4c9810c0.webp)
 ### 事件发布机制 NotifyCenter.publishEvent(new InstancesChangeEvent(...))
 
 这部分的讲解在`nacos服务端服务注册原理_4`中。

@@ -181,7 +181,7 @@ the result of filtered query is [But we loved with a love that was more than lov
 
 
 ## क्लास डायग्राम
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/combinator/etc/combinator.urm.png "Combinator class diagram")
+![alt text](../../../../../_assets/ffc93a8433c71504802dcf86.png "Combinator class diagram")
 
 ## प्रयोज्यता
 कॉम्बिनेटर पैटर्न का उपयोग तब करें जब:

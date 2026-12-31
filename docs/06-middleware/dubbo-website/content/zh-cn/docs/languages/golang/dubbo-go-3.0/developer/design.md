@@ -9,8 +9,8 @@ description: dubbo-go的详细架构设计
 
 源文件：[dubbo-go-arch.pptx](/dubbo-go/resource/dubbo-go-arch.pptx)
 
-![dubbo-go-module](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/3.0//module.jpg)
+![dubbo-go-module](../../../../../../../../../_assets/eaf995196bdff0600410c1df.webp)
 
-![dubbo-go-arch](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/3.0/dubbo-go3.0-arch.jpg)
+![dubbo-go-arch](../../../../../../../../../_assets/4c8b6161fdc99442777590c1.webp)
 
-![triple-go-arch](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/3.0//triple-go-arch.jpg)
+![triple-go-arch](../../../../../../../../../_assets/1e9aa4a28db1ee43e44c8516.webp)

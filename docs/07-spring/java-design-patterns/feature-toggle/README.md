@@ -36,7 +36,7 @@ Wikipedia says
 
 Flowchart
 
-![Feature Toggle flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/feature-toggle/etc/feature-toggle-flowchart.png)
+![Feature Toggle flowchart](../../../_assets/ca2b668ca8f9086435b9b3bd.webp)
 
 ## Programmatic Example of Feature Toggle Pattern in Java
 

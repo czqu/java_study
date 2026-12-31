@@ -19,7 +19,7 @@ Dubbo-go 是 Apache Dubbo 的 go 语言实现，它完全遵循 Apache Dubbo 设
 
 ## 概念与架构
 以下是 dubbo-go 的整体架构图：
-![dubbo-go architecture](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/architecture/arc.png)
+![dubbo-go architecture](../../../../../../../_assets/ab7dc6f7c3420e815c060cd6.webp)
 
 dubbo-go 总体上遵循 `框架内核+插件` 的的设计理念，左侧的 `框架内核` 定义了 dubbo-go 作为微服务框架的一些核心概念，右侧的 `插件` 部分则提供了核心概念扩展实现。
 
@@ -43,7 +43,7 @@ dubbo-go 总体上遵循 `框架内核+插件` 的的设计理念，左侧的 `�
 
 下图是从内核源码视角，给出的框架核心组件以及组件之间的关联关系：
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs3-v2/golang-sdk/concept/more/app_and_interface/dubbogo-concept.png)
+![img](../../../../../../../_assets/dca2b77c26c974eeb6a643ea.webp)
 
 ### RPC
 #### Triple
@@ -52,7 +52,7 @@ dubbo-go 总体上遵循 `框架内核+插件` 的的设计理念，左侧的 `�
 * **接收浏览器等标准 http 工具发起的请求**
 * **与标准的 gRPC 体系互通**
 
-![dubbo多语言实现](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/architecture/language.png)
+![dubbo多语言实现](../../../../../../../_assets/6f671503ad106ae8aed17109.webp)
 
 请参考以下链接了解更多 dubbo-go 跨语言或跨产品的互通细节：
 * [与 Dubbo 其他多语言体系互通 - 基于 triple+protobuf](../tutorial/interoperability/dubbo-java/)
@@ -72,13 +72,13 @@ dubbo-go 总体上遵循 `框架内核+插件` 的的设计理念，左侧的 `�
 #### Filter
 如下图所示，filter 是一个类似 AOP 的请求拦截机制，每一次 RPC 请求都会被 filter 拦截
 
-![dubbo多语言实现](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/architecture/filter.png)
+![dubbo多语言实现](../../../../../../../_assets/c1d70c65714342b36d68da62.webp)
 
 我们可以在 filter 实现中完成比如请求拦截、记录、预处理、后处理的事情。dubbo-go 的一些核心能力，比如超时时间、访问日志(ccesslog)、metrtics 等都是基于内置 filter 实现的。
 
 #### Streaming
 
-![dubbo多语言实现](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/golang/architecture/streaming.png)
+![dubbo多语言实现](../../../../../../../_assets/1f2628b83aac1495f0a45e5b.webp)
 
 * Server streaming RPC：一次 server-streaming RPC 请求与 unary RPC 非常类似，不同之处在于，对于单次 client 请求 server 会返回一系列的流式响应。
 
@@ -90,7 +90,7 @@ dubbo-go 总体上遵循 `框架内核+插件` 的的设计理念，左侧的 `�
 dubbo-go 提供了完善的服务治理能力，包括地址发现、可观测、全链路追踪、流量管控等。你可以使用 dubbo-go 开发与管理微服务集群并实现与 Apache Dubbo 其他语言体系的互通。
 
 #### 地址发现
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/architecture.png)
+![img](../../../../../../../_assets/b849c193392e5100116551bd.webp)
 
 Dubbo-go 支持的注册中心类型如下，具体配置方式请参考使用教程 [地址发现](../tutorial/service-discovery/)：
 

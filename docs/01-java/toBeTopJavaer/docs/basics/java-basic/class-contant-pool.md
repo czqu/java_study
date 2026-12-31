@@ -123,8 +123,8 @@ Java代码在进行`Javac`编译的时候，并不像C和C++那样有“连接�
 
  [1]: http://www.hollischuang.com/archives/58
  [2]: http://www.hollischuang.com/archives/2322
- [3]: http://www.hollischuang.com/wp-content/uploads/2018/10/15401179593014.jpg
+ [3]: ../../../../../_assets/b473839b2b4c6ddfbe0c4c59.webp
  [4]: http://www.hollischuang.com/archives/491
- [5]: http://www.hollischuang.com/wp-content/uploads/2018/10/15401192359009.jpg
- [6]: http://www.hollischuang.com/wp-content/uploads/2018/10/15401195127619.jpg
+ [5]: ../../../../../_assets/51d9ac5fd874c426b9f37b7b.webp
+ [6]: ../../../../../_assets/6fe49c325de45a131e20a2d0.webp
  [7]: https://blog.csdn.net/luanlouis/article/details/39960815

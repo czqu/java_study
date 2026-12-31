@@ -36,7 +36,7 @@ In plain words
 
 Sequence diagram
 
-![Session Facade sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/session-facade/etc/session-facade-sequence-diagram.png)
+![Session Facade sequence diagram](../../../_assets/8a1cf8a8771b550db60a27c0.webp)
 
 ## Programmatic Example of Session Facade Pattern in Java
 

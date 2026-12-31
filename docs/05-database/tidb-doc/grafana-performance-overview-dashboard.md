@@ -158,7 +158,7 @@ Connection Idle Duration 指空闲连接的持续时间。
 
 ### 图例
 
-![performance overview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/grafana_performance_overview.png)
+![performance overview](../../_assets/1ebdb66dc4429ce9cd87035a.webp)
 
 ## TiFlash
 

@@ -15,7 +15,7 @@ Kubernetes 社区通过 SIG（特别兴趣小组）和工作组的分布式治�
 
 Kubernetes 社区采用多层次治理结构，确保决策分布、协作透明和社区包容。
 
-![Kubernetes 社区组织架构：治理层、协调层、执行层与支持层](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/sigs-and-working-group/community-governance-structure.svg)
+![Kubernetes 社区组织架构：治理层、协调层、执行层与支持层](../../../../_assets/3b3867f701b0b98fb3740995.svg)
 
 ### 治理原则
 
@@ -30,7 +30,7 @@ Kubernetes 社区治理遵循以下原则，保障开放与可持续发展：
 
 社区采用多元化沟通渠道，支持同步与异步协作。
 
-![Kubernetes 社区沟通方式：同步沟通、异步沟通与协作工具](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/sigs-and-working-group/community-communication-channels.svg)
+![Kubernetes 社区沟通方式：同步沟通、异步沟通与协作工具](../../../../_assets/7a7b1f656a791634541e6a02.svg)
 
 - **会议平台**：主要使用 Zoom/Google Meet，支持实时字幕和录制。
 - **即时通讯**：Slack 为主，Discord 为补充，支持语音频道。
@@ -42,7 +42,7 @@ Kubernetes 社区治理遵循以下原则，保障开放与可持续发展：
 
 Kubernetes 社区 SIG 覆盖核心基础设施、应用、网络、云平台、开发工具、运维、社区等多个领域。
 
-![Kubernetes 主要 SIG 一览：按八个领域分组](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/sigs-and-working-group/main-sig-groups.svg)
+![Kubernetes 主要 SIG 一览：按八个领域分组](../../../../_assets/5017a99423340389335ebd75.svg)
 
 **核心基础设施**
 
@@ -180,7 +180,7 @@ Kubernetes 社区 SIG 覆盖核心基础设施、应用、网络、云平台、�
 
 工作组（WG）是跨 SIG 的临时性组织，专注于特定短期目标和新兴技术领域。
 
-![Kubernetes 工作组结构：基础设施专项、新兴技术、开发工具与社区运营](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/sigs-and-working-group/working-group-structure.svg)
+![Kubernetes 工作组结构：基础设施专项、新兴技术、开发工具与社区运营](../../../../_assets/d2d77d439afdd83ace35897d.svg)
 
 ### 活跃工作组详情
 
@@ -223,7 +223,7 @@ Kubernetes 社区 SIG 覆盖核心基础设施、应用、网络、云平台、�
 
 想要参与 Kubernetes 社区，可以按照以下流程逐步深入：
 
-![Kubernetes 参与路径：从发现兴趣到成为 Approver/Maintainer 的十步](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/sigs-and-working-group/participation-path.svg)
+![Kubernetes 参与路径：从发现兴趣到成为 Approver/Maintainer 的十步](../../../../_assets/9a3dccdb47c8ec54b6f6dee1.svg)
 
 ### 参与步骤
 

@@ -5,7 +5,7 @@ description: 使用不同的数据同步策略
 
 2.7.2 的 Admin 与 Bootstrap 随包提供 WebSocket（默认）、HTTP 长轮询、ZooKeeper、Nacos 和 etcd 同步。Apollo 是已弃用的主仓库可选组件。Consul 和 Polaris 已外置。切换前请核对[版本和回滚步骤](../../deployment/plugin-ownership-migration.md)。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/data-sync-config-dir-zh.png" width="60%" height="50%" />
+<img src="../../../../../../../../_assets/132482f8383c67dabf26342d.webp" width="60%" height="50%" />
 
 
 数据同步原理请参考设计文档中的  [数据同步原理](../../design/data-sync)  。
@@ -25,7 +25,7 @@ description: 使用不同的数据同步策略
     </dependency>
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-websocket-pom.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/cda6b869317de4bb2d0b1fde.webp" width="80%" height="70%" />
 
 然后在 `yml` 文件中进行如下配置:
 
@@ -38,7 +38,7 @@ shenyu:
       allowOrigin: ws://localhost:9195
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-websocket-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/d324b4e8eefd7fdd1ac07ac8.webp" width="80%" height="70%" />
 
 * `shenyu-admin 配置`
 
@@ -51,7 +51,7 @@ shenyu:
       enabled: true
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-websocket-admin-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/16d002c67bf8e5a7e6c40960.webp" width="80%" height="70%" />
 
 当建立连接以后会全量获取一次数据，以后的数据都是增量的更新与新增，性能好。而且也支持断线重连 （默认`30`秒）。推荐使用此方式进行数据同步，也是`Apache ShenYu`默认的数据同步策略。
 
@@ -72,7 +72,7 @@ shenyu:
         </dependency>
  ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-zk-pom.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/faa8425046e69b83de9bb529.webp" width="80%" height="70%" />
 
 
 然后在 `yml` 文件中进行如下配置:
@@ -87,7 +87,7 @@ shenyu:
       connectionTimeout: 2000
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-zk-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/f2497f62167ffaca0c849898.webp" width="80%" height="70%" />
 
 
 * `shenyu-admin` 配置
@@ -104,7 +104,7 @@ shenyu:
       connectionTimeout: 2000
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-admin-zk-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/f882aabf9b72cc283a68f17a.webp" width="80%" height="70%" />
 
 
 使用`zookeeper`同步机制也是非常好的，时效性也高，但是要处理`zookeeper`环境不稳定，集群脑裂等问题。
@@ -126,7 +126,7 @@ shenyu:
         </dependency>
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-http-pom.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/0e6aed0be5cdb32545e69931.webp" width="80%" height="70%" />
 
 
 然后在 `yml` 文件中进行如下配置:
@@ -139,7 +139,7 @@ shenyu:
       # url: 配置成你的 shenyu-admin 的 ip 与端口地址，多个admin集群环境请使用（,）分隔。
 ```
 
-   <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-http-yml.png" width="80%" height="70%" />
+   <img src="../../../../../../../../_assets/fd9b9eddf83436c0076b5bf0.webp" width="80%" height="70%" />
 
 
 * `shenyu-admin` 配置
@@ -153,7 +153,7 @@ shenyu:
       enabled: true
 ```
 
-   <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-admin-http-yml.png" width="80%" height="70%" />
+   <img src="../../../../../../../../_assets/5dd58a7e439b40efe7673645.webp" width="80%" height="70%" />
 
 
 使用`Http长轮询`进行数据同步，会让网关很轻量，但时效性略低。它是根据分组`key`来拉取，如果数据量过大，过多，会有一定的影响。原因是一个组下面的一个小地方更改，都会拉取整个组的数据。
@@ -174,7 +174,7 @@ shenyu:
         </dependency>
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-nacos-pom.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/afb8c210f1ea47abaa33e4eb.webp" width="80%" height="70%" />
 
 
 然后在 `yml` 文件中进行如下配置:
@@ -197,7 +197,7 @@ shenyu:
       # 其他参数配置，请参考 naocs官网。
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-nacos-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/d82b28ada95727a28eaa5e09.webp" width="80%" height="70%" />
 
 
 * `shenyu-admin` 配置
@@ -222,7 +222,7 @@ shenyu:
       # 其他参数配置，请参考 naocs官网。
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-admin-nacos-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/ff03eb49167db143f19809ba.webp" width="80%" height="70%" />
 
 
 ### Etcd 同步配置
@@ -250,7 +250,7 @@ shenyu:
         </dependency>
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-etcd-pom.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/acbcd04503ed74238b737e0d.webp" width="80%" height="70%" />
 
 
 然后在 `yml` 文件中进行如下配置:
@@ -263,7 +263,7 @@ shenyu:
       # url: 配置成你的 etcd，集群环境请使用（,）分隔。
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-etcd-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/0491420aa6f44899adcc3321.webp" width="80%" height="70%" />
 
 
 * `shenyu-admin` 配置
@@ -278,7 +278,7 @@ shenyu:
       # url: 配置成你的 etcd，集群环境请使用（,）分隔。
 ```
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/dataSync/shenyu-data-sync-admin-etcd-yml.png" width="80%" height="70%" />
+  <img src="../../../../../../../../_assets/d48e634a8ebc8eac640fffe0.webp" width="80%" height="70%" />
 
 ### Consul 同步配置
 

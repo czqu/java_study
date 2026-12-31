@@ -36,7 +36,7 @@
 
 拆分为了多个子系统之后，各个系统之间如何通过Spring Cloud服务框架来进行调用，Dubbo框架来进行调用
 
-![Dubbo核心架构原理](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/dubbo-framework-principle.png)
+![Dubbo核心架构原理](../../../../_assets/8b3a53594e55859e2bd72e7f.webp)
 提供接口
 
 服务注册中心：

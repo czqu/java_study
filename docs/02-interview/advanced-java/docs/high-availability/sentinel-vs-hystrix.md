@@ -73,10 +73,10 @@ Sentinel 支持多样化的流量整形策略，在 QPS 过高的时候可以自
 
 -   **直接拒绝模式**：即超出的请求直接拒绝。
 -   **慢启动预热模式**：当流量激增的时候，控制流量通过的速率，让通过的流量缓慢增加，在一定时间内逐渐增加到阈值上限，给冷系统一个预热的时间，避免冷系统被压垮。
-    ![Slow-Start-Preheating-Mode](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-availability/images/Slow-Start-Preheating-Mode.jpg)
+    ![Slow-Start-Preheating-Mode](../../../../_assets/234d0d82da8649be224a2dbc.webp)
 
 -   **匀速器模式**：利用 Leaky Bucket 算法实现的匀速模式，严格控制了请求通过的时间间隔，同时堆积的请求将会排队，超过超时时长的请求直接被拒绝。Sentinel 还支持基于调用关系的限流，包括基于调用方限流、基于调用链入口限流、关联流量限流等，依托于 Sentinel 强大的调用链路统计信息，可以提供精准的不同维度的限流。
-    ![Homogenizer-mode](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-availability/images/Homogenizer-mode.jpg)
+    ![Homogenizer-mode](../../../../_assets/920e1aa7c15c317d5a3e6401.webp)
 
 目前 Sentinel 对异步调用链路的支持还不是很好，后续版本会着重改善支持异步调用。
 
@@ -84,7 +84,7 @@ Sentinel 支持多样化的流量整形策略，在 QPS 过高的时候可以自
 
 Sentinel 对系统的维度提供保护，负载保护算法借鉴了 TCP BBR 的思想。当系统负载较高的时候，如果仍持续让请求进入，可能会导致系统崩溃，无法响应。在集群环境下，网络负载均衡会把本应这台机器承载的流量转发到其它的机器上去。如果这个时候其它的机器也处在一个边缘状态的时候，这个增加的流量就会导致这台机器也崩溃，最后导致整个集群不可用。针对这个情况，Sentinel 提供了对应的保护机制，让系统的入口流量和系统的负载达到一个平衡，保证系统在能力范围之内处理最多的请求。
 
-![BRP](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-availability/images/BRP.jpg)
+![BRP](../../../../_assets/b638643ceddf4ce7f5f0e829.jpg)
 
 ### 4. 实时监控和控制面板
 
@@ -92,7 +92,7 @@ Sentinel 提供 HTTP API 用于获取实时的监控信息，如调用链路统�
 
 Sentinel 控制台（Dashboard）提供了机器发现、配置规则、查看实时监控、查看调用链路信息等功能，使得用户可以非常方便地去查看监控和进行配置。
 
-![Sentinel-Dashboard](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-availability/images/Sentinel-Dashboard.jpg)
+![Sentinel-Dashboard](../../../../_assets/bae6efa4b42db11ef3bf24f6.webp)
 
 ### 5. 生态
 

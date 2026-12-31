@@ -16,7 +16,7 @@ head:
 
 我简单画了一张图来帮助不太清楚读写分离的小伙伴理解。
 
-![读写分离示意图](https://oss.javaguide.cn/github/javaguide/high-performance/read-and-write-separation-and-library-subtable/read-and-write-separation.png)
+![读写分离示意图](../../../../_assets/c3077b3b69e0b616efda3a31.png)
 
 一般情况下，我们都会选择一主多从，也就是一台主数据库负责写，其他的从数据库负责读。主库和从库之间会进行数据同步，以保证从库中数据的准确性。这样的架构实现起来比较简单，并且也符合系统的写少读多的特点。
 
@@ -32,7 +32,7 @@ head:
 
 **1. 代理方式**
 
-![代理方式实现读写分离](https://oss.javaguide.cn/github/javaguide/high-performance/read-and-write-separation-and-library-subtable/read-and-write-separation-proxy.png)
+![代理方式实现读写分离](../../../../_assets/fea190a86782a74d119501fe.png)
 
 我们可以在应用和数据库之间加一个代理层。应用程序所有的数据请求都交给代理层处理，代理层负责分离读写请求，将它们路由到对应的数据库中。
 
@@ -58,7 +58,7 @@ MySQL binlog（binary log，即二进制日志文件）主要记录了 MySQL 数
 
 从库发起请求，主库向从库发送日志事件（参考 [《MySQL Master-Slave Replication on the Same Machine》](https://www.toptal.com/mysql/mysql-master-slave-replication-tutorial)）。
 
-![从库请求主库的 binlog 事件，主库的 dump 线程发送事件。从库接收线程写入 relay log，再由回放线程应用到本地](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/images/read-and-write-separation-and-library-subtable/mysql-replica-events.svg)
+![从库请求主库的 binlog 事件，主库的 dump 线程发送事件。从库接收线程写入 relay log，再由回放线程应用到本地](../../../../_assets/6498126ed8de533ec4d78846.svg)
 
 1. 主库将数据库中数据的变化写入到 binlog。
 2. 从库连接主库，请求 binlog 中的更新事件。
@@ -117,7 +117,7 @@ try (HintManager hintManager = HintManager.getInstance()) {
 
 以支付成功后查询订单为例。从库收到日志时，订单状态可能还没变。要等从库执行完这笔事务，再发起新的快照读，才能看到这次更新。
 
-![从库收到日志但尚未应用时，主库的订单已支付，从库仍显示未支付，等目标 GTID 执行成功后再查才能看到这次更新](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/images/read-and-write-separation-and-library-subtable/replica-read-window.svg)
+![从库收到日志但尚未应用时，主库的订单已支付，从库仍显示未支付，等目标 GTID 执行成功后再查才能看到这次更新](../../../../_assets/09d7116f1b3f782f03be6a10.svg)
 
 #### 总结
 
@@ -187,13 +187,13 @@ MySQL 主从同步延时是指从库的数据落后于主库的数据，这种�
 
 举个例子：说你将数据库中的用户表、订单表和商品表分别单独拆分为用户数据库、订单数据库和商品数据库。
 
-![垂直分库](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/images/read-and-write-separation-and-library-subtable/vertical-slicing-database.png)
+![垂直分库](../../../../_assets/543ff4204336e6de3cc095e8.png)
 
 **水平分库** 是把同一个表按一定规则拆分到不同的数据库中，每个库可以位于不同的服务器上，这样就实现了水平扩展，解决了单表的存储和性能瓶颈的问题。
 
 举个例子：订单表数据量太大，你对订单表进行了水平切分（水平分表），然后将切分后的 2 张订单表分别放在两个不同的数据库。
 
-![水平分库](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/images/read-and-write-separation-and-library-subtable/horizontal-slicing-database.png)
+![水平分库](../../../../_assets/53fbc43af5e70aee14404725.png)
 
 实际项目中，水平分库通常和水平分表一起出现：先把同一张逻辑表按行拆成多个实际表，再把这些实际表分布到不同数据库实例上。
 
@@ -211,7 +211,7 @@ MySQL 主从同步延时是指从库的数据落后于主库的数据，这种�
 
 水平拆分只能解决单表数据量大的问题，为了提升性能，我们通常会选择将拆分后的多张表放在不同的数据库中。也就是说，水平分表通常和水平分库同时出现。
 
-![分表](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/images/read-and-write-separation-and-library-subtable/two-forms-of-sub-table.png)
+![分表](../../../../_assets/3475ce44ea91202e2a4699a2.png)
 
 ### 什么情况下需要分库分表？
 
@@ -296,7 +296,7 @@ table_index = slot % table_count
 
 换成前面提到的逻辑分片方案，假设共有 512 个逻辑分片，分片 `037` 当前映射到物理库 `DB 2`。如果 `hash(buyer_id) = 549`，那么 `549 % 512 = 37`。生成订单号 `A-037-826` 时把分片号写在中间三位。以后即使只有订单号，也能提取 `037`，再查映射找到 `DB 2`。
 
-![买家 ID 的哈希值对 512 取模，或从订单号提取 buyer_route，都得到逻辑分片 037，再查映射定位到物理库 DB 2](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/high-performance/images/read-and-write-separation-and-library-subtable/order-buyer-shard-routing.svg)
+![买家 ID 的哈希值对 512 取模，或从订单号提取 buyer_route，都得到逻辑分片 037，再查映射定位到物理库 DB 2](../../../../_assets/b528f9c027239e6e6ffc785e.svg)
 
 商家维度也要单独处理。B2C 场景下，商家和买家通常是多对多关系，不能靠把买家路由写进订单 ID 来解决商家查询。商家后台如果是低频查询，可以限制时间范围并交给 Elasticsearch、ClickHouse 或宽表；如果是高频核心链路，通常要建一张按 `seller_id` 分片的商家订单索引表，或者冗余一份商家订单读模型。
 
@@ -332,7 +332,7 @@ ShardingSphere 适合“仍然使用传统关系型数据库，但希望通过�
 
 ShardingSphere 提供的功能如下：
 
-![ShardingSphere 提供的功能](https://oss.javaguide.cn/github/javaguide/high-performance/shardingsphere-features.png)
+![ShardingSphere 提供的功能](../../../../_assets/ba2dc2a2129341e522fc6b66.png)
 
 实际选型时，主要看团队更适合哪种接入方式：
 

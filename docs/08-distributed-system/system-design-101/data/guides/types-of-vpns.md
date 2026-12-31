@@ -11,6 +11,6 @@ tags:
   - Security
 ---
 
-![](https://assets.bytebytego.com/diagrams/0404-vpns.png)
+![](../../../../_assets/ad7b086279a913018ecf12c9.webp)
 
 Think you know how VPNs work? Think again! 😳 It's so complex.

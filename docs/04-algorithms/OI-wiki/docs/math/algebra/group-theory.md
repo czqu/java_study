@@ -16,7 +16,7 @@ author: jifbt, billchenchina, Enter-tainer, Great-designer, iamtwz, ImpleLee, is
 ???+ example "例子：正三角形的空间对称群 $D_6$"
     如图所示，对于给定正三角形，共计有六种不同的操作可以使得它与自身重合．
     
-    ![正三角形的空间对称群 D\_6](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/triangle_d6.svg)
+    ![正三角形的空间对称群 D\_6](../../../../../_assets/abdadec864e530dc84881838.svg)
     
     这里，使用 $r$ 表示顺时针旋转，使用 $s$ 表示沿顶点 $1$ 到三角形中心的连线翻转，操作自右向左复合，即 $sr$ 表示先旋转（$r$）再翻转（$s$）．两个操作不同，当且仅当某个三角形的顶点在两个操作之后所处位置不同．
     
@@ -264,7 +264,7 @@ $$
 
 利用自然映射的概念，群的同态基本定理其实是在说如下的 **交换图**（commutative diagram）成立．
 
-![同态基本定理的交换图](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/homomorphism.svg)
+![同态基本定理的交换图](../../../../../_assets/8cd46d446cc66fb922bc7469.svg)
 
 这里，所有箭头都是群同态，且 $N=\ker\varphi$ 是同态 $\varphi$ 的核，$\varphi(G)$ 是同态 $\varphi$ 的像．这些映射依次是，$\pi:g\mapsto gN$ 为群 $G$ 到商群 $G/N$ 的自然映射（满同态），$\Phi:gN\mapsto\varphi(g)$ 是同构映射，$\iota$ 则是嵌入映射（单同态）．交换图意味着，图中从 $G$ 出发到 $H$ 结束的两条不同路径上的映射的复合得到的结果是一致的，即 $\varphi=\iota\circ\Phi\circ\pi$．交换图清晰地说明，同态 $\varphi$ 损失的信息就反映在 $\pi$ 和 $\iota$ 中．
 

@@ -41,7 +41,7 @@ head:
 
 但我现在的功力还达不到第三层，不过师父说我有这个潜力，练成神功是早晚的事。但可悲的是，我爹一直嫌弃我。
 
-![Josh Bloch是 Java 集合框架的作者](https://cdn.paicoding.com/stutymore/linkedlist-20240723082544.png)
+![Josh Bloch是 Java 集合框架的作者](../../../../../_assets/a3b9a84a3bac8dac24fc7bb5.webp)
 
 ### 01、LinkedList的内功心法
 
@@ -81,7 +81,7 @@ private static class Node<E> {
 
 我画幅图给你们展示下吧。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/collection/linkedlist-01.png)
+![](../../../../../_assets/75df7d0b0fc2e21ef13752e3.webp)
 
 - 对于第一个节点来说，prev 为 null；
 - 对于最后一个节点来说，next 为 null；
@@ -150,7 +150,7 @@ void linkLast(E e) {
 
 此时还不能称之为链表，因为前后节点都是断裂的。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/collection/linkedlist-02.png)
+![](../../../../../_assets/dd47080e7aa7ce3a3bb29a77.png)
 
 - 添加第二个元素的时候，first 和 last 都指向的是第一个节点。
 - 然后新建一个节点 newNode，它的 prev 指向的是第一个节点，next 为 null。
@@ -158,7 +158,7 @@ void linkLast(E e) {
 
 此时的链表还不完整。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/collection/linkedlist-03.png)
+![](../../../../../_assets/5696a6c6e68bb3bf5db2515e.png)
 
 - 添加第三个元素的时候，first 指向的是第一个节点，last 指向的是最后一个节点。
 - 然后新建一个节点 newNode，它的 prev 指向的是第二个节点，next 为 null。
@@ -166,7 +166,7 @@ void linkLast(E e) {
 
 此时的链表已经完整了。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/collection/linkedlist-04.png)
+![](../../../../../_assets/8b137112c65882985368cd57.png)
 
 我这个增的招式，还可以演化成另外两个版本：
 
@@ -505,4 +505,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

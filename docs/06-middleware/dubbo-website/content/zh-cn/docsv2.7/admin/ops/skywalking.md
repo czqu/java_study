@@ -126,38 +126,38 @@ curl http://localhost:8080/sayHello/test
 
 ### 首页
 
-![/admin-guide/images/skywalking-dashboard.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-dashboard.png)
+![/admin-guide/images/skywalking-dashboard.png](../../../../../../../_assets/0969d2299638f73c1f661769.webp)
 
 ### 拓扑图
 
-![/admin-guide/images/skywalking-topology.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-topology.png)
+![/admin-guide/images/skywalking-topology.png](../../../../../../../_assets/25a5dee3ca6a92a35388eb64.webp)
 
 ### 应用视图
 
-![/admin-guide/images/skywalking-application.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-application.png)
+![/admin-guide/images/skywalking-application.png](../../../../../../../_assets/906ea5b209d523498ef854f4.webp)
 
 JVM 信息
 
-![/admin-guide/images/skywalking-application_instance.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-application_instance.png)
+![/admin-guide/images/skywalking-application_instance.png](../../../../../../../_assets/f007d5b9937ff943134324ac.webp)
 
 ###  服务视图
 
 服务消费端：
 
-![/admin-guide/images/skywalking-service-consumer.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-service-consumer.png)
+![/admin-guide/images/skywalking-service-consumer.png](../../../../../../../_assets/433384c11f91070ed610d665.webp)
 
 服务提供端：
 
-![/admin-guide/images/skywalking-service-provider.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-service-provider.png)
+![/admin-guide/images/skywalking-service-provider.png](../../../../../../../_assets/1f1392bdc8c7636517229268.webp)
 
 ### Trace视图
 
-![/admin-guide/images/skywalking-trace.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-trace.png)
+![/admin-guide/images/skywalking-trace.png](../../../../../../../_assets/bdce99c0ddc91e35bc481a16.webp)
 
 Span 信息：
 
-![/admin-guide/images/skywalking-span-Info.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-span-Info.png)
+![/admin-guide/images/skywalking-span-Info.png](../../../../../../../_assets/833456dfcc7faf05b173a4bb.webp)
 
 ### 告警视图
 
-![/admin-guide/images/skywalking-alarm.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/skywalking-alarm.png)
+![/admin-guide/images/skywalking-alarm.png](../../../../../../../_assets/5bb4300478ea53ecf030fe99.webp)

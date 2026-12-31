@@ -11,7 +11,7 @@ tags:
   - Data Structures
 ---
 
-![](https://assets.bytebytego.com/diagrams/0088-blocking-noblocking-queue.jpeg)
+![](../../../../_assets/fa2eb3c9da5253d4dc815e5d.webp)
 
 How do we implement a **non-blocking** queue? What are the differences between blocking and non-blocking algorithms?
 

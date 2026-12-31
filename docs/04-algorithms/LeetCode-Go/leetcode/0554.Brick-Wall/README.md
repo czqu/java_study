@@ -10,7 +10,7 @@ Given the 2D array `wall` that contains the information about the wall, return
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/04/24/cutwall-grid.jpg](https://assets.leetcode.com/uploads/2021/04/24/cutwall-grid.jpg)
+![https://assets.leetcode.com/uploads/2021/04/24/cutwall-grid.jpg](../../../../_assets/0eba157b79c9e14cb2430dbd.webp)
 
 ```
 Input: wall = [[1,2,2,1],[3,1,2],[1,3,2],[2,4],[3,1,2],[1,3,1,1]]

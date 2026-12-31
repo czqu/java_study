@@ -126,7 +126,7 @@ Clubbed troll power: 20.
 
 ## クラス図
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ja/decorator/etc/decorator.urm.png "Decorator pattern class diagram")
+![alt text](../../../../../_assets/a76154de68f967ae8cf9c265.webp "Decorator pattern class diagram")
 
 ## 適用可能性
 

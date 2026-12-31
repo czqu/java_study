@@ -25,7 +25,7 @@ DNS 也许是全世界最大、使用最频繁的信息查询系统，如果没�
 DNS 系统多级分流的设计使得 DNS 系统能够经受住全球网络流量不间断的冲击，但也并非全无缺点。典型的问题是响应速度，当极端情况（各级服务器均无缓存）下的域名解析可能导致每个域名都必须递归多次才能查询到结果，显著影响传输的响应速度，譬如图 4-1 所示高达 310 毫秒的 DNS 查询。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/diversion-system/images/dns-lag.png)
+![](../../../../../_assets/9da3386f2ce0c2dee93d6f61.webp)
 图 4-1 首次 DNS 请求耗时（图片来自网络）
 :::
 

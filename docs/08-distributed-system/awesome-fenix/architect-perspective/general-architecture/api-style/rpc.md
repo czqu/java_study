@@ -83,7 +83,7 @@ Remote procedure call is the synchronous language-level transfer of control betw
 
 远程服务调用是指位于互不重合的内存地址空间中的两个程序，在语言层面上，以同步的方式使用带宽有限的信道来传输程序控制信息。
 
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/api-style/images/rpc.png)
+![](../../../../../_assets/0a3dd869649279ff7cbe25dd.webp)
 
 :::right
 

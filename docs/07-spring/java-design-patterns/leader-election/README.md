@@ -37,7 +37,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Leader Election Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/leader-election/etc/leader-election-sequence-diagram.png)
+![Leader Election Sequence Diagram](../../../_assets/f29d1b8218c8c989b208d5ff.webp)
 
 ## Programmatic Example of Leader Election Pattern in Java
 

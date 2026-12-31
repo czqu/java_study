@@ -1,4 +1,4 @@
-![Datax-logo](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/DataX-logo.jpg)
+![Datax-logo](../../_assets/2f8b0593d8e5f28bc12a2822.jpg)
 
 # DataX
 
@@ -138,7 +138,7 @@ This software is free to use under the Apache License [Apache license](license.t
 
 # 开源版DataX企业用户
 
-![DataX企业用户](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/datax-enterprise-users.jpg)
+![DataX企业用户](../../_assets/941a15db3fe137ca7f3807e5.webp)
 
 
 用户咨询支持：

@@ -25,7 +25,7 @@ Claude Code 面试很少停在“用过哪些命令”。面试官听到 `/compa
 
 工具只是基础。真正让任务连续推进的还有上下文组织、权限决策、会话状态、规则加载、压缩、子任务调度和工具结果反馈。缺少这些运行时能力，模型拿到一堆函数后仍然很难稳定完成长任务。
 
-![Claude Code运行时能力分层图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/runtime-layers-interview.png)
+![Claude Code运行时能力分层图](../../../../../_assets/4cfdb78014a1c0b45e5474c7.webp)
 
 ## 第二问：Agent Loop每一轮发生了什么
 
@@ -71,7 +71,7 @@ Claude Code 面试很少停在“用过哪些命令”。面试官听到 `/compa
 5. 长任务接近窗口压力时主动 `/compact`，给出保留重点；
 6. 用 `/context` 查看当前上下文组成，找出占用最大的来源。
 
-![ClaudeCode的Context命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84Context%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的Context命令](../../../../../_assets/c6a7157b28f1f00cd7a0cd9f.webp)
 
 ## 第四问：`/compact`会不会把关键信息弄丢
 
@@ -128,7 +128,7 @@ Claude Code 面试很少停在“用过哪些命令”。面试官听到 `/compa
 
 Memory 里的信息也可能过期。例如原来项目使用 Maven，半年后迁到 Gradle，旧命令就会误导。重要规则还要回到仓库文件、构建脚本或官方资料核对。
 
-![规则与记忆的生命周期图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/rules-memory-lifecycle.png)
+![规则与记忆的生命周期图](../../../../../_assets/cfe0b55978b6747041811a4d.webp)
 
 ## 第六问：为什么已经有`CLAUDE.md`还需要Skills
 
@@ -239,7 +239,7 @@ MCP Server 的数量要按当前工作流控制。每个 Server 会带来工具�
 
 MCP 工具返回成功只代表调用完成。监控查询可能时间范围选错，工单更新也可能写错对象，关键结果仍要做业务层验证。
 
-![Claude Code通过MCP连接工程系统](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/mcp-ecosystem.png)
+![Claude Code通过MCP连接工程系统](../../../../../_assets/1efac4f80ebed49fcfb946f8.webp)
 
 ## 第十一问：你怎么判断一次Claude Code任务做得好不好
 
@@ -348,7 +348,7 @@ tenant_id + subscription_id + billing_period
   → 本地保存两条成功记录
 ```
 
-![重复扣款并发时序图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/duplicate-charge-sequence.png)
+![重复扣款并发时序图](../../../../../_assets/8fc62014664438b65a0717e3.webp)
 
 ### 修复要同时覆盖本地和外部副作用
 
@@ -471,7 +471,7 @@ void shouldChargeOnceWhenSchedulerAndRetryConsumerRace() throws Exception {
 6. 准备回滚方案，避免回滚代码后无法识别新状态；
 7. 重复扣款的退款名单由支付与财务审核。
 
-![重复扣款修复后的状态机与恢复流程](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/charge-recovery-state.png)
+![重复扣款修复后的状态机与恢复流程](../../../../../_assets/f56c0b37590ed24b2d52068c.webp)
 
 ## 遇到追问时先别急着只说术语
 

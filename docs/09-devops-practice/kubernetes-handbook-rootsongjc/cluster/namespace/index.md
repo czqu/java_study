@@ -12,7 +12,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Namespace（命名空间）是 Kubernetes 中的一个抽象概念，用于在同一个物理集群中创建多个虚拟的集群环境。它为资源对象提供作用域，使得不同 Namespace 中的资源可以使用相同的名称而不会冲突，实现逻辑分组和隔离。
 
-![Namespace 资源隔离与作用域](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cluster/namespace/namespace-scope.svg)
+![Namespace 资源隔离与作用域](../../../../_assets/30a3ad5238f96cce6fd0793f.svg)
 
 ## 使用场景
 
@@ -107,7 +107,7 @@ Kubernetes 集群默认包含以下 Namespace：
 
 下图展示了 Namespace 的创建、资源隔离与删除流程：
 
-![Namespace 生命周期与资源隔离](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cluster/namespace/namespace-lifecycle-sequence.svg)
+![Namespace 生命周期与资源隔离](../../../../_assets/b625bdc0f70b3db9053cebad.svg)
 
 ## 资源配额与限制
 
@@ -116,7 +116,7 @@ Kubernetes 集群默认包含以下 Namespace：
 - **ResourceQuota**：限制 Namespace 内所有资源对象的总量（如 Pod 数量、CPU/内存总量、PVC 数量等）。
 - **LimitRange**：为单个 Pod 或容器设置默认和最大/最小的资源 request/limit。
 
-![Namespace 资源配额与限制](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cluster/namespace/namespace-quota-limitrange.svg)
+![Namespace 资源配额与限制](../../../../_assets/5b3ce854b38ca817578bcaf4.svg)
 
 ### ResourceQuota 示例
 

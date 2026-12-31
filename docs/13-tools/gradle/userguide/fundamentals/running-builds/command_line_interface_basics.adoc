@@ -17,7 +17,7 @@
 
 The command-line interface is the primary **method of interacting with Gradle** outside the IDE.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-2.png[]
+image::../../../../../_assets/156e8da8575fd387a20ac73e.webp[]
 
 The Gradle CLI is the primary way to interact with a Gradle build from the terminal.
 You can use it to run tasks, inspect the build, manage dependencies, and control logging, all through flexible and powerful command-line options.

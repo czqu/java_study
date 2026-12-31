@@ -2,7 +2,7 @@
 
 Node 是 Pod 真正运行的主机，可以是物理机，也可以是虚拟机。为了管理 Pod，每个 Node 节点上至少要运行 container runtime（比如 `docker` 或者 `rkt`）、`kubelet` 和 `kube-proxy` 服务。
 
-![node](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/node%20%284%29.png)
+![node](../../../../_assets/35a554aa8b0d564acf81116b.webp)
 
 ## Node 管理
 

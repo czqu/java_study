@@ -76,7 +76,7 @@ Lettuce对Redis封装与Redisson <a href="#Redisson">`Redisson`</a> 类似，目
 
 ### 设计插件
 
-![Lettuce时序图](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-21-agent-plugin-practice/0081Kckwly1gkl4eg1vz5j30vp0gbgn0.jpg)
+![Lettuce时序图](../../../../../_assets/9f801c96382268fdd8a2d970.webp)
 理解插件实现过程，找到最佳InterceptPoint位置是实现插件融入SkyWalking的核心所在。
 
 ### 代码实现

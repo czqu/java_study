@@ -151,7 +151,7 @@ public static <T> UnmodifiableIterator<T> filter(
 - 组合模式，能将多个过滤器包含在其中。
 - 它还具有“回退”到更多（不止一个）不同谓词之一的功能。如果主的Predicate产生的过滤服务器太少，它将一个接一个地尝试fallback的Predicate，直到过滤服务器的数量超过一定数量的阈值或百分比阈值。
 
-![CompositePredicate](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/ribbon/CompositePredicate.png)
+![CompositePredicate](../../../../../_assets/a0f6805b162a3da872f578b7.webp)
 **参数说明**
 
 - `delegate` primary首选的Predicate断言器。注意：它可能是一个，也可能是多个断言器组成的一个chain

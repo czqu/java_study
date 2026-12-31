@@ -16,7 +16,7 @@ head:
 
 ## RPC 是什么?
 
-![RPC 概览](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/rpc-overview.png)
+![RPC 概览](../../../../../_assets/ac13563b340bddc69658a8d4.webp)
 
 **RPC（Remote Procedure Call）** 即远程过程调用，通过名字我们就能看出 RPC 关注的是远程调用而非本地调用。
 
@@ -40,7 +40,7 @@ head:
 
 具体原理图如下，后面我会串起来将整个 RPC 的过程给大家说一下。
 
-![RPC 原理图](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/rpc-principle.png)
+![RPC 原理图](../../../../../_assets/07821f0437d95e45bb9bb746.webp)
 
 1. 服务消费端（client）以本地调用的方式调用远程服务；
 1. 客户端 Stub（client stub） 接收到调用后负责将方法、参数等组装成能够进行网络传输的消息体（序列化）：`RpcRequest`；
@@ -62,14 +62,14 @@ head:
 
 ### Dubbo
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/image-20220716111053081.png)
+![](../../../../../_assets/a002943ca02dd700e8e5b740.webp)
 
 Apache Dubbo 是一款微服务框架，为大规模微服务实践提供高性能 RPC 通信、流量治理、可观测性等解决方案，
 涵盖 Java、Golang 等多种语言 SDK 实现。
 
 Dubbo 提供了从服务定义、服务发现、服务通信到流量管控等几乎所有的服务治理能力，支持 Triple 协议（基于 HTTP/2 之上定义的下一代 RPC 通信协议）、应用级服务发现、Dubbo Mesh （Dubbo3 赋予了很多云原生友好的新特性）等特性。
 
-![Dubbo3](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/image-20220716111545343.png)
+![Dubbo3](../../../../../_assets/afaed5792ad3634d4ec7a457.png)
 
 Dubbo 是由阿里开源，后来加入了 Apache 。正是由于 Dubbo 的出现，才使得越来越多的公司开始使用以及接受分布式架构。
 
@@ -91,13 +91,13 @@ Motan 是新浪微博开源的一款 RPC 框架，据说在新浪微博正支撑
 
 ### gRPC
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/2843b10d-0c2f-4b7e-9c3e-ea4466792a8b.png)
+![](../../../../../_assets/87214b0522171e56bdff046e.webp)
 
 gRPC 是 Google 开源的一个高性能、通用的开源 RPC 框架。其由主要面向移动应用开发并基于 HTTP/2 协议标准而设计（支持双向流、消息头压缩等功能，更加节省带宽），基于 ProtoBuf 序列化协议开发，并且支持众多开发语言。
 
 **何谓 ProtoBuf？** [ProtoBuf（ Protocol Buffer）](https://github.com/protocolbuffers/protobuf) 是一种更加灵活、高效的数据格式，可用于通讯协议、数据存储等领域，基本支持所有主流编程语言且与平台无关。不过，通过 ProtoBuf 定义接口和数据类型还挺繁琐的，这是一个小问题。
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/image-20220716104304033.png)
+![](../../../../../_assets/5465db799d6e8e84c363e920.png)
 
 不得不说，gRPC 的通信层的设计还是非常优秀的，[Dubbo-go 3.0](https://dubbogo.github.io/) 的通信层改进主要借鉴了 gRPC。
 
@@ -123,11 +123,11 @@ Dubbo 不论是从功能完善程度、生态系统还是社区活跃度来说�
 
 下图展示了 Dubbo 的生态系统。
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/eee98ff2-8e06-4628-a42b-d30ffcd2831e.png)
+![](../../../../../_assets/52d2401349d3e3a768d041bd.webp)
 
 Dubbo 也是 Spring Cloud Alibaba 里面的一个组件。
 
-![](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/0d195dae-72bc-4956-8451-3eaf6dd11cbd.png)
+![](../../../../../_assets/fad4beecb14bed8aa2aad3c5.webp)
 
 但是，Dubbo 和 Motan 主要是给 Java 语言使用。虽然，Dubbo 和 Motan 目前也能兼容部分语言，但是不太推荐。如果需要跨多种语言调用的话，可以考虑使用 gRPC。
 
@@ -137,7 +137,7 @@ Dubbo 也是 Spring Cloud Alibaba 里面的一个组件。
 
 我把 [guide-rpc-framework](https://github.com/Snailclimb/guide-rpc-framework) 的代码开源了。可以先让两个 Java 进程通过 Socket 完成一次远程调用，再换成 Netty，跟着请求走一遍代理、编码、网络传输和服务端调用的过程。
 
-![手写 Java RPC 框架的调用流程](https://oss.javaguide.cn/github/javaguide/distributed-system/rpc/guide-rpc-framework-architecture.webp)
+![手写 Java RPC 框架的调用流程](../../../../../_assets/9925e547ac1987ce10ed9ada.webp)
 
 假设调用方执行了 `orderService.getOrder(1001L)`，订单服务跑在另一台机器上。要让这行代码拿到远程查询结果，至少得解决三个问题。
 
@@ -151,7 +151,7 @@ Dubbo 也是 Spring Cloud Alibaba 里面的一个组件。
 
 如果 A 超时，客户端还要清理它的记录。即使旧响应迟到了，也不能把结果交给另一个请求。要是 A 调用的是创建订单接口，超时后更不能直接断定订单没创建成功，重试要另外考虑[业务幂等性](../../high-availability/idempotency.md)。
 
-![客户端发送前登记请求 ID，B 先返回只完成 B 的 Future，A 超时清理后丢弃迟到的 A 响应](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/rpc/images/rpc-intro/rpc-response-by-request-id.svg)
+![客户端发送前登记请求 ID，B 先返回只完成 B 的 Future，A 超时清理后丢弃迟到的 A 响应](../../../../../_assets/50dbc701f87d3a3e173d8469.svg)
 
 ## 既然有了 HTTP 协议，为什么还要有 RPC ？
 

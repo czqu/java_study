@@ -47,7 +47,7 @@ execute method of `Job`, ultimately returning the `JobExecution` to the caller, 
 the following image shows:
 
 .Job Launcher Sequence
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/job-launcher-sequence-sync.png[Job Launcher Sequence, scaledwidth="50%"]
+image::../../../../../../../_assets/8be8770528ea2e6614969c79.webp[Job Launcher Sequence, scaledwidth="50%"]
 
 The sequence is straightforward and works well when launched from a scheduler. However,
 issues arise when trying to launch from an HTTP request. In this scenario, the launching
@@ -57,7 +57,7 @@ amount of time needed by long running processes (such as batch jobs). The follow
 an example sequence:
 
 .Asynchronous Job Launcher Sequence
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/job-launcher-sequence-async.png[Async Job Launcher Sequence, scaledwidth="50%"]
+image::../../../../../../../_assets/61f05ce21e2242082a4d979f.webp[Async Job Launcher Sequence, scaledwidth="50%"]
 
 You can configure the `TaskExecutorJobOperator` to allow for this scenario by configuring a
 `TaskExecutor`.

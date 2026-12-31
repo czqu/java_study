@@ -11,7 +11,7 @@ tags:
   - "performance"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0198-frontend-performance-cheatsheet.png)
+![](../../../../_assets/b28e6a1acc3f812c74d02bae.webp)
 
 Check out these 8 tips to boost frontend performance:
 

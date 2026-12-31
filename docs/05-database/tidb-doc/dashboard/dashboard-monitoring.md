@@ -11,11 +11,11 @@ summary: 介绍如何通过 TiDB Dashboard 监控页面查看 Performance Overvi
 
 登录 Dashboard 后点击左侧导航的 **Monitoring** （监控）可以进入此功能页面：
 
-![Monitoring page](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-monitoring.png)
+![Monitoring page](../../../_assets/479aa4fc62301fc7efe55180.webp)
 
 如果你使用 TiUP 部署 TiDB，你也可以在 Grafana 上查看 Performance Overview 面板。监控架构参见 [TiDB 监控框架概述](/tidb-monitoring-framework.md)。
 
-![performance overview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/performance/grafana_performance_overview.png)
+![performance overview](../../../_assets/1ebdb66dc4429ce9cd87035a.webp)
 
 ## 面板监控指标详解
 

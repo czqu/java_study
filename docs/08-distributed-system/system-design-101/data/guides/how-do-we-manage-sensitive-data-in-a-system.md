@@ -11,7 +11,7 @@ tags:
   - data management
 ---
 
-![](https://assets.bytebytego.com/diagrams/0058-cheatsheet-for-managing-sensitive-data.png)
+![](../../../../_assets/c36b2eafd79b0c9b02509cfa.webp)
 
 The cheat sheet below shows a list of guidelines.
 

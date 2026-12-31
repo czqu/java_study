@@ -16,7 +16,7 @@ head:
 
 MySQL 日志 主要包括错误日志、查询日志、慢查询日志、事务日志、二进制日志几大类。其中，比较重要的还要属二进制日志 binlog（归档日志）和事务日志 redo log（重做日志）和 undo log（回滚日志）。
 
-![](https://oss.javaguide.cn/github/javaguide/01.png)
+![](../../../_assets/2a2323029939a01366df8b7f.png)
 
 今天就来聊聊 redo log（重做日志）、binlog（归档日志）、两阶段提交、undo log（回滚日志）。
 
@@ -26,7 +26,7 @@ redo log（重做日志）是 InnoDB 存储引擎独有的，它让 MySQL 拥有
 
 比如 MySQL 实例挂了或宕机了，重启时，InnoDB 存储引擎会使用 redo log 恢复数据，保证数据的持久性与完整性。
 
-![](https://oss.javaguide.cn/github/javaguide/02.png)
+![](../../../_assets/bd8fcea32e1b246904e751c5.png)
 
 MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一页的数据加载出来，加载出来的数据叫数据页，会放入到 `Buffer Pool` 中。
 
@@ -36,7 +36,7 @@ MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一�
 
 然后会把“在某个数据页上做了什么修改”记录到重做日志缓存（`redo log buffer`）里，接着刷盘到 redo log 文件里。
 
-![](https://oss.javaguide.cn/github/javaguide/03.png)
+![](../../../_assets/acb95ef7b0bfcc21ebeb9147.png)
 
 > 图片笔误提示：第 4 步 “清空 redo log buffe 刷盘到 redo 日志中”这句话中的 buffe 应该是 buffer。
 
@@ -71,7 +71,7 @@ MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一�
 
 另外，InnoDB 存储引擎有一个后台线程，每隔`1` 秒，就会把 `redo log buffer` 中的内容写到文件系统缓存（`page cache`），然后调用 `fsync` 刷盘。
 
-![](https://oss.javaguide.cn/github/javaguide/04.png)
+![](../../../_assets/c17aa4f24b45d72ff99fa221.png)
 
 也就是说，一个没有提交事务的 redo log 记录，也可能会刷盘。
 
@@ -79,7 +79,7 @@ MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一�
 
 因为在事务执行过程 redo log 记录是会写入`redo log buffer` 中，这些 redo log 记录会被后台线程刷盘。
 
-![](https://oss.javaguide.cn/github/javaguide/05.png)
+![](../../../_assets/a350adce1b11a56eb1f3bf51.png)
 
 除了后台线程每秒`1`次的轮询操作，还有一种情况，当 `redo log buffer` 占用的空间即将达到 `innodb_log_buffer_size` 一半的时候，后台线程会主动刷盘。
 
@@ -87,13 +87,13 @@ MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一�
 
 #### innodb_flush_log_at_trx_commit=0
 
-![](https://oss.javaguide.cn/github/javaguide/06.png)
+![](../../../_assets/3e9b960b8b678464cda5bfa3.png)
 
 为`0`时，如果 MySQL 挂了或宕机可能会有`1`秒数据的丢失。
 
 #### innodb_flush_log_at_trx_commit=1
 
-![](https://oss.javaguide.cn/github/javaguide/07.png)
+![](../../../_assets/f25db914b1b290a6853b8e20.png)
 
 为`1`时， 只要事务提交成功，redo log 记录就一定在硬盘里，不会有任何数据丢失。
 
@@ -101,7 +101,7 @@ MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一�
 
 #### innodb_flush_log_at_trx_commit=2
 
-![](https://oss.javaguide.cn/github/javaguide/09.png)
+![](../../../_assets/fbc2644e0e2ecef597650d3f.png)
 
 为`2`时， 只要事务提交成功，`redo log buffer`中的内容只写入文件系统缓存（`page cache`）。
 
@@ -115,7 +115,7 @@ MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一�
 
 它采用的是环形数组形式，从头开始写，写到末尾又回到头循环写，如下图所示。
 
-![](https://oss.javaguide.cn/github/javaguide/10.png)
+![](../../../_assets/f29fd263f6cf5e4ce70f2bbd.png)
 
 在这个**日志文件组**中还有两个重要的属性，分别是 `write pos、checkpoint`
 
@@ -126,11 +126,11 @@ MySQL 中数据是以页为单位，你查询一条记录，会从硬盘把一�
 
 沿写入方向，从 `write pos` 到 `checkpoint` 的空闲区可以写入新日志。
 
-![沿顺时针方向，从 write pos 到 checkpoint 是可复用空间，从 checkpoint 到 write pos 的日志仍需保留](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-logs/redo-ring-free-space.svg)
+![沿顺时针方向，从 write pos 到 checkpoint 是可复用空间，从 checkpoint 到 write pos 的日志仍需保留](../../../_assets/e3f29d741b2bc156937e44e3.svg)
 
 如果 `write pos` 追上 `checkpoint`，说明可用空间已经耗尽。此时需要等待相关脏页落盘、检查点向前推进，才能继续写入。
 
-![脏页落盘后 checkpoint 向前推进，原检查点与新检查点之间的日志区间可以复用，write pos 才能继续写入](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-logs/redo-checkpoint-advance.svg)
+![脏页落盘后 checkpoint 向前推进，原检查点与新检查点之间的日志区间可以复用，write pos 才能继续写入](../../../_assets/200c0c4edbd4b28e2aa9a48b.svg)
 
 注意从 MySQL 8.0.30 开始，日志文件组有了些许变化：
 
@@ -167,7 +167,7 @@ MySQL830 mysql:8.0.32
 
 我们再看下日志文件组的文件数是多少：
 
-![](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/redo-log.png)
+![](../../../_assets/cb4967d76229423041840524.webp)
 
 可以看到刚好是 32 个，并且每个日志文件的大小是 `671088640 / 32 = 20971520`
 
@@ -212,7 +212,7 @@ redo log 它是物理日志，记录内容是“在某个数据页上做了什�
 
 可以说 MySQL 数据库的**数据备份、主备、主主、主从**都离不开 binlog，需要依靠 binlog 来同步数据，保证数据一致性。
 
-![](https://oss.javaguide.cn/github/javaguide/01-20220305234724956.png)
+![](../../../_assets/d5caac855e385b264df674cd.png)
 
 binlog 会记录所有涉及更新数据的逻辑操作，并且是顺序写。
 
@@ -226,13 +226,13 @@ binlog 日志有三种格式，可以通过`binlog_format`参数指定。
 
 指定`statement`，记录的内容是`SQL`语句原文，比如执行一条`update T set update_time=now() where id=1`，记录的内容如下。
 
-![](https://oss.javaguide.cn/github/javaguide/02-20220305234738688.png)
+![](../../../_assets/a98866f912cf41a3e84db9a6.png)
 
 同步数据时，会执行记录的`SQL`语句，但是有个问题，`update_time=now()`这里会获取当前系统时间，直接执行会导致与原库的数据不一致。
 
 为了解决这种问题，我们需要指定为`row`，记录的内容不再是简单的`SQL`语句了，还包含操作的具体数据，记录内容如下。
 
-![](https://oss.javaguide.cn/github/javaguide/03-20220305234742460.png)
+![](../../../_assets/2cfdcc63a2db4dd59484737a.png)
 
 `row`格式记录的内容看不到详细信息，要通过`mysqlbinlog`工具解析出来。
 
@@ -256,7 +256,7 @@ binlog 的写入时机也非常简单，事务执行过程中，先把日志写�
 
 binlog 日志刷盘流程如下
 
-![](https://oss.javaguide.cn/github/javaguide/04-20220305234747840.png)
+![](../../../_assets/ff1d9eed9f489e1bbacfc41b.png)
 
 - **上图的 write，是指把日志写入到文件系统的 page cache，并没有把数据持久化到磁盘，所以速度比较快**
 - **上图的 fsync，才是将数据持久化到磁盘的操作**
@@ -265,7 +265,7 @@ binlog 日志刷盘流程如下
 
 为`0`的时候，表示每次提交事务都只`write`，由系统自行判断什么时候执行`fsync`。
 
-![](https://oss.javaguide.cn/github/javaguide/05-20220305234754405.png)
+![](../../../_assets/700e0c53c172b2d4de2d27a4.png)
 
 虽然性能得到提升，但是机器宕机，`page cache`里面的 binlog 会丢失。
 
@@ -273,7 +273,7 @@ binlog 日志刷盘流程如下
 
 最后还有一种折中方式，可以设置为`N(N>1)`，表示每次提交事务都`write`，但累积`N`个事务后才`fsync`。
 
-![](https://oss.javaguide.cn/github/javaguide/06-20220305234801592.png)
+![](../../../_assets/505c6884e7d75189ff6c70d6.png)
 
 在出现 IO 瓶颈的场景里，将`sync_binlog`设置成一个比较大的值，可以提升性能。
 
@@ -289,7 +289,7 @@ binlog（归档日志）保证了 MySQL 集群架构的数据一致性。
 
 在执行更新语句过程，会记录 redo log 与 binlog 两块日志，以基本的事务为单位，redo log 在事务执行过程中可以不断写入，而 binlog 只有在提交事务时才写入，所以 redo log 与 binlog 的写入时机不一样。
 
-![](https://oss.javaguide.cn/github/javaguide/01-20220305234816065.png)
+![](../../../_assets/f5cdcc7c13d809a600d12292.webp)
 
 回到正题，redo log 与 binlog 两份日志之间的逻辑不一致，会出现什么问题？
 
@@ -297,25 +297,25 @@ binlog（归档日志）保证了 MySQL 集群架构的数据一致性。
 
 假设执行过程中写完 redo log 日志后，binlog 日志写期间发生了异常，会出现什么情况呢？
 
-![](https://oss.javaguide.cn/github/javaguide/02-20220305234828662.png)
+![](../../../_assets/b095ee81a13625d13f6abdca.webp)
 
 由于 binlog 没写完就异常，这时候 binlog 里面没有对应的修改记录。因此，之后用 binlog 日志恢复数据时，就会少这一次更新，恢复出来的这一行`c`值是`0`，而原库因为 redo log 日志恢复，这一行`c`值是`1`，最终数据不一致。
 
-![](https://oss.javaguide.cn/github/javaguide/03-20220305235104445.png)
+![](../../../_assets/c7a861b9b6b5033fd94a1894.webp)
 
 为了解决两份日志之间的逻辑一致问题，InnoDB 存储引擎使用**两阶段提交**方案。
 
 原理很简单，将 redo log 的写入拆成了两个步骤`prepare`和`commit`，这就是**两阶段提交**。
 
-![](https://oss.javaguide.cn/github/javaguide/04-20220305234956774.png)
+![](../../../_assets/c21704dfbc3dea5448e019bb.webp)
 
 如果写 binlog 时宕机，恢复时发现事务仍处于 `prepare` 阶段，且在 binlog 中找不到对应的完整事务记录，MySQL 就会回滚该事务。
 
-![事务 42 在崩溃后仍处于 prepare 状态，binlog 中找不到完整的对应事务记录，恢复时回滚](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-logs/recover-rollback.svg)
+![事务 42 在崩溃后仍处于 prepare 状态，binlog 中找不到完整的对应事务记录，恢复时回滚](../../../_assets/00031ecb0adea04f0100f746.svg)
 
 如果 binlog 已经写完整，redo log 还没记下 `commit` 就宕机，恢复时也会回滚吗？
 
-![事务 42 在崩溃后仍处于 prepare 状态，binlog 中有完整的对应事务记录，恢复时提交](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/mysql/images/mysql-logs/recover-commit.svg)
+![事务 42 在崩溃后仍处于 prepare 状态，binlog 中有完整的对应事务记录，恢复时提交](../../../_assets/a8cac878082e5b2dc6cc1756.svg)
 
 这种情况下会提交事务。虽然 redo log 仍处于 `prepare` 阶段，但恢复时可以通过 XID 在 binlog 中找到对应的完整事务记录。
 

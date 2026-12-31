@@ -341,18 +341,18 @@ public class UserRibbonController {
 - 启动user-service于8201端口；
 - 启动另一个user-service于8202端口，可以通过修改IDEA中的SpringBoot的启动配置实现：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_ribbon_01.png)
+![](../../../../_assets/1669215e18ce1c75d9ce923a.webp)
 - 此时运行中的服务如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_ribbon_02.png)
+![](../../../../_assets/0c214d9cc0c40a796a7c146b.webp)
 - 调用接口进行测试：[http://localhost:8301/user/1](http://localhost:8301/user/1)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_ribbon_05.png)
+![](../../../../_assets/c076ce6bee2eda4c98fdded8.png)
 - 可以发现运行在8201和8202的user-service控制台交替打印如下信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_ribbon_03.png)
+![](../../../../_assets/9129d62f057848019d7952aa.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_ribbon_04.png)
+![](../../../../_assets/0c364d022403c7b667989921.webp)
 
 ## Ribbon的常用配置
 

@@ -141,7 +141,7 @@ is long running, the most important concern is to launch the
 job asynchronously:
 
 .Asynchronous Job Launcher Sequence From Web Container
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/launch-from-request.png[Async Job Launcher Sequence from web container, scaledwidth="60%"]
+image::../../../../../../../_assets/4ac5993bd480989294fa47de.webp[Async Job Launcher Sequence from web container, scaledwidth="60%"]
 
 The controller in this case is a Spring MVC controller. See the
 Spring Framework Reference Guide for more about https://docs.spring.io/spring/docs/current/spring-framework-reference/web.html#mvc[Spring MVC].

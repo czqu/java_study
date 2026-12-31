@@ -17,7 +17,7 @@ Elastic APM是基于Elastic Stack构建的应用性能监控（APM）系统。�
 
 Elastic APM 包括四大组件: APM Agent, APM Server, Elasticsearch, Kibana。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_01.png)
+![](../../../../_assets/9434dce58ddd5fe7757a12a3.png)
 
 - APM Agent：以应用程序库的形式提供，负责收集应用运行时的性能监控数据和错误数据，短时间缓存后发送APM Server。
 - APM Server：一个独立的组件，负责接收APM Agent中发送的性能监控数据。验证并处理完数据后，会转存储到Elasticsearch中，之后就可以在Kibana APM 应用中查看性能监控数据了。
@@ -45,11 +45,11 @@ Elastic APM Agent 从其检测的应用程序中捕获不同类型的信息。�
 
 - 下载APM Server的安装包，下载地址：https://www.elastic.co/cn/downloads/past-releases/apm-server-7-6-2
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_02.png)
+![](../../../../_assets/57e58d95fa885721e99ee40b.png)
 
 - 下载完成后解压到指定目录；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_03.png)
+![](../../../../_assets/4275012d62e2cf43f49e5716.png)
 
 - 修改配置文件`apm-server.yml`，修改下Elasticsearch的连接地址即可；
 
@@ -66,7 +66,7 @@ apm-sever -e
 
 - 在Kibana中检测APM Server是否启动成功，访问地址：http://localhost:5601/app/kibana#/home/tutorial/apm
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_04.png)
+![](../../../../_assets/e4dfc29693b0b895f4f8a72f.png)
 
 ### SpringBoot集成APM Agent
 
@@ -110,25 +110,25 @@ server_urls=http://localhost:8200
 
 - 在Kibana中检测APM Agent是否启动成功，访问地址：http://localhost:5601/app/kibana#/home/tutorial/apm
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_05.png)
+![](../../../../_assets/34660b8105cc170232c2bfa2.png)
 
 ### 查看性能监控信息
 
 - 打开监控面板以后，可以发现我们的`mall-tiny-apm`服务已经存在了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_06.png)
+![](../../../../_assets/b89b193b625a7a2f6efd79e6.png)
 
 - 多次调用应用接口，即可查看到应用性能信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_07.png)
+![](../../../../_assets/196c0228de554ba1e4c4d946.png)
 
 - 打开某个`Transaction`查看详情，我们可以看到连SQL执行耗时信息都给我们统计好了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_08.png)
+![](../../../../_assets/2e6fcb0836e1c2b55e5c3628.png)
 
 - 不仅如此，打开执行查询的`Span`查看详情，连SQL语句都给我们收集好了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_09.png)
+![](../../../../_assets/cf674e9daa1f24f6f90ddc1f.webp)
 
 - 在项目中添加一个有远程调用接口，看看能不能收集到请求调用链路；
 
@@ -160,19 +160,19 @@ public class PmsBrandController {
 
 - 发现完全可以，Elastic APM完全可以取代Sleuth+Zipkin来做微服务的请求链路跟踪了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_10.png)
+![](../../../../_assets/d95d28d91565e362aa2454e0.png)
 
 - 使用我们之前`springcloud-learning`中的微服务调用案例，也是可以进行请求链路跟踪的；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_13.png)
+![](../../../../_assets/27fe9efa6a882026d14b80bc.png)
 
 - 接下来我们人为制造一个异常，在方法中添加`int i=1/0;`即可，查看下收集到的异常信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_11.png)
+![](../../../../_assets/d5659a1a4f144ec4b5db1b7b.png)
 
 - 再来看下应用主机的度量信息，非常全面，CPU、内存、JVM信息都有了，以后性能调优的时候可以看看！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/elastic_apm_start_12.png)
+![](../../../../_assets/87bfb8c8680225c7db8da3b1.webp)
 
 ## 总结
 

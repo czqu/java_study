@@ -42,7 +42,7 @@ As your build logic is evolving and changing it is also important to make sure t
 A Build Scan provides a detailed performance breakdown which show you how effectively your build is using the build cache:
 
 [.screenshot]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-cache/performance-task-execution.png[]
+image::../../../../../_assets/d8002dbc24ed0b48d94776ff.webp[]
 
 Fully cached builds occur in situations when developers check out the latest from version control and then build, for example to generate the latest sources they need in their IDE.
 The purpose of running most builds though is to process some new changes.
@@ -89,7 +89,7 @@ When using the https://develocity.ai/product/build-cache/[Develocity build cache
 A rise in the hit rate there probably indicates better usage by developers:
 
 [.screenshot]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-cache/cache-admin-hit-rate.png[build cache hit rate]
+image::../../../../../_assets/d3984abfc0cf3964cf8fd478.webp[build cache hit rate]
 
 [[analyzing_performance_in_build_scan]]
 == Analyzing performance in Build Scan
@@ -97,7 +97,7 @@ image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71
 A Build Scan provides a summary of all cache operations for a build via the _"Build cache"_ section of the _"Performance"_ page.
 
 [.screenshot]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-cache/build-cache-performance.png[build cache performance]
+image::../../../../../_assets/411908cd11522d5a0287d7d4.webp[build cache performance]
 
 This page details which tasks were able to be avoided by cache hits, and which missed.
 It also indicates the hits and misses for the local and remote caches individually.

@@ -11,7 +11,7 @@ tags:
   - "architecture"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0173-diagrams-as-code-twitter.jpeg)
+![](../../../../_assets/736bc6856cf1f4c8a61473f2.webp)
 
 Would it be nice if the code we wrote automatically turned into architecture diagrams?
 

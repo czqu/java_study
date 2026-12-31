@@ -105,11 +105,11 @@ resource allocation decisions.
 <!--
 The flow can be seen in the following diagram.
 
-![topology_manager_flow](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/topology-manager-flow.png)
+![topology_manager_flow](../../../../_assets/1fe9e84d8d2403601e75a168.webp)
 -->
 该流程可见于下图：
 
-![topology_manager_flow](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/topology-manager-flow.png)
+![topology_manager_flow](../../../../_assets/1fe9e84d8d2403601e75a168.webp)
 
 <!--
 ## Windows Support

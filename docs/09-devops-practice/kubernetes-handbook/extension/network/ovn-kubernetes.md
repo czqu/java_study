@@ -7,7 +7,7 @@
 
 ## Overlay模式
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/ovn_kubernetes.png)
+![](../../../../_assets/d5ef612f5c949ea894d437c9.webp)
 
 ### 配置master
 

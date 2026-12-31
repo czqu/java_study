@@ -86,7 +86,7 @@ The `config`, `node`, `secret`, `service`, and `stack` commands appear in the `d
 
 Figure A-1 shows how common commands create and transfer images and change the state of containers.
 
-![build, pull, and load produce images, create and run make containers from them, start, stop, kill, pause, and unpause change container state, and rm removes containers](https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/en/appendix/_images/cmd_logic.svg)
+![build, pull, and load produce images, create and run make containers from them, start, stop, kill, pause, and unpause change container state, and rm removes containers](../../../../../_assets/41928f36a6899a33bdd575fa.svg)
 
 Figure A-1. How Docker commands relate to images, container states, and registries
 

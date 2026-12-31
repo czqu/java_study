@@ -16,27 +16,27 @@ MongoDB是一个基于分布式文件存储的数据库。由C++语言编写，�
 
 - 下载MongoDB安装包，选择`Windows x64`版本安装，下载地址：https://www.mongodb.com/download-center/community
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_01.png)
+![](../../../../_assets/6e687b32c9fdc055a0beaaa5.png)
 
 - 运行MongoDB安装包并选择自定义安装，设置好安装路径；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_02.png)
+![](../../../../_assets/b39e6d188c8699b0464a0318.png)
 
 - 配置MongoDB，让MongoDB作为服务运行，并配置好数据目录和日志目录；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_03.png)
+![](../../../../_assets/144367df003939d822e18445.png)
 
 - 取消MongoDB Compass的安装选项（不取消安装极慢），需要可自行安装；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_04.png)
+![](../../../../_assets/6a6abaa197d6fe80873fc640.png)
 
 - 双击`mongo.exe`可以运行MongoDB自带客户端，操作MongoDB；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_05.png)
+![](../../../../_assets/efda9a7e60e802c50a19e53c.png)
 
 - 连接成功后会显示如下信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_06.png)
+![](../../../../_assets/fdeaece616f57c44b719484b.png)
 
 - 如果需要移除MongoDB服务，只需使用管理员权限运行`cmd`工具，并输入如下命令。
 
@@ -92,7 +92,7 @@ db.auth("mongoadmin","secret")
 
 - 整个账号创建过程可以参考下图。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_11.png)
+![](../../../../_assets/c536c2b9f2e7bb3d51958b33.png)
 
 ### 客户端工具
 
@@ -100,19 +100,19 @@ db.auth("mongoadmin","secret")
 
 - 首先下载客户端工具，下载地址：https://robomongo.org/download
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_07.png)
+![](../../../../_assets/d6059a36465cf8c794bd4046.webp)
 
 - 下载完成后解压，双击`robo3t.exe`即可使用；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_08.png)
+![](../../../../_assets/e77cbe3e9d1207c07ac40a42.png)
 
 - 之后创建一个到MongoDB的连接；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_09.png)
+![](../../../../_assets/6963170e44a5086e1b992b5d.png)
 
 - 创建连接成功以后，就可以操作MongoDB了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mongodb_start_10.png)
+![](../../../../_assets/53833b5b740de4eebdcb9d2f.png)
 
 ## 相关概念
 

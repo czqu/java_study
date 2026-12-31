@@ -5,7 +5,7 @@ sidebar:
   hidden: true
 ---
 
-<img align="center" src="https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/springboot.webp"/>
+<img align="center" src="../../../../../../_assets/e9ec064929a94b3bf80bd2b5.webp"/>
 
 ### 产品介绍
 

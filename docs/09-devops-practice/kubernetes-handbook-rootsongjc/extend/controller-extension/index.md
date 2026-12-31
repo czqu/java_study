@@ -22,7 +22,7 @@ Kubernetes 是一个声明式系统。用户只需定义期望状态（Desired S
 
 控制器遵循经典的 **控制循环（Control Loop）** 模式，也称为 **Reconcile Loop**。其基本流程如下：
 
-![控制循环机制](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/controller-extension/control-loop-sequence.svg)
+![控制循环机制](../../../../_assets/66dddaa6f8289512c91c5c1d.svg)
 
 控制器持续监听资源对象的变更事件，通过不断地 **Reconcile（调谐）** 操作，使系统最终达到期望状态。
 
@@ -42,7 +42,7 @@ Kubernetes 是一个声明式系统。用户只需定义期望状态（Desired S
 
 {{< /table >}}
 
-![Informer 与工作队列](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/controller-extension/informer-work-queue.svg)
+![Informer 与工作队列](../../../../_assets/68755039a1d54cfb9e8128e1.svg)
 
 这种设计使控制器具有高性能与可伸缩性，同时避免了频繁访问 API Server。
 
@@ -96,7 +96,7 @@ Operator 主要特征如下：
 - 控制整个生命周期（创建、扩缩容、备份、升级）
 - 通常由 Go 语言实现
 
-![Operator 模式架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/controller-extension/operator-pattern.svg)
+![Operator 模式架构](../../../../_assets/71590963632326c168841f14.svg)
 
 示例：`Database Operator` 通过 CRD 管理 MySQL 集群的创建、备份、恢复和伸缩。
 

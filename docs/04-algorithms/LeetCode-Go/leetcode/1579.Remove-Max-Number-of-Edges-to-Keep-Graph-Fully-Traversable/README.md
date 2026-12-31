@@ -15,7 +15,7 @@ Return *the maximum number of edges you can remove, or return* `-1` *if it's 
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/08/19/ex1.png](https://assets.leetcode.com/uploads/2020/08/19/ex1.png)
+![https://assets.leetcode.com/uploads/2020/08/19/ex1.png](../../../../_assets/99424cc69f65850f29ffd009.png)
 
 ```
 Input: n = 4, edges = [[3,1,2],[3,2,3],[1,1,3],[1,2,4],[1,1,2],[2,3,4]]
@@ -25,7 +25,7 @@ Explanation: If we remove the 2 edges [1,1,2] and [1,1,3]. The graph will still 
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/08/19/ex2.png](https://assets.leetcode.com/uploads/2020/08/19/ex2.png)
+![https://assets.leetcode.com/uploads/2020/08/19/ex2.png](../../../../_assets/638efa186a26ceb329d0b57d.png)
 
 ```
 Input: n = 4, edges = [[3,1,2],[3,2,3],[1,1,4],[2,1,4]]
@@ -35,7 +35,7 @@ Explanation: Notice that removing any edge will not make the graph fully travers
 
 **Example 3:**
 
-![https://assets.leetcode.com/uploads/2020/08/19/ex3.png](https://assets.leetcode.com/uploads/2020/08/19/ex3.png)
+![https://assets.leetcode.com/uploads/2020/08/19/ex3.png](../../../../_assets/5ff65615a22f12cf2e432a0d.png)
 
 ```
 Input: n = 4, edges = [[3,2,3],[1,1,2],[2,3,4]]

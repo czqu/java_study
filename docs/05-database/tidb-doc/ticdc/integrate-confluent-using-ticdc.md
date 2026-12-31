@@ -152,7 +152,7 @@ Confluent 是一个兼容 Apache Kafka 的数据流平台，能够访问、存�
 
 2. 观察 Confluent 中数据传输情况。
 
-    ![Confluent topics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/confluent-topics.png)
+    ![Confluent topics](../../../_assets/c82ccd0bf8bc916b034ef2ef.webp)
 
     在 Confluent 集群控制面板中，可以观察到相应的 Topic 已经被自动创建，并有数据正在写入。至此，TiDB 数据库中的增量数据就被成功输出到了 Confluent Cloud。
 
@@ -174,19 +174,19 @@ Snowflake 是一种云原生数据仓库。借助 Confluent 的能力，你只�
 
 2. 在 Confluent 集群控制面板中，选择 **Data integration** > **Connectors** > **Snowflake Sink**，进入如下页面：
 
-    ![Add snowflake sink connector](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/add-snowflake-sink-connector.png)
+    ![Add snowflake sink connector](../../../_assets/73e3cc8f95729523be2e4c79.webp)
 
 3. 选择需要同步到 Snowflake 的 Topic 后，进入下一页面：
 
-    ![Credentials](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/credentials.png)
+    ![Credentials](../../../_assets/fba95aef790144c7a91eaf2e.webp)
 
 4. 填写 Snowflake 连接认证信息，其中 Database name 和 Schema name 填写在上一步创建的 Database 和 Schema 名，随后进入下一页面：
 
-    ![Configuration](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/configuration.png)
+    ![Configuration](../../../_assets/801d962614b4c82402db34b2.webp)
 
 5. 在 **Configuration** 页面中，`record value format` 和 `record key format` 都选择 `AVRO`，点击 **Continue**，直到 Connector 创建完成。等待 Connector 状态变为 `RUNNING`，这个过程可能持续数分钟。
 
-    ![Data preview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/data-preview.png)
+    ![Data preview](../../../_assets/67ffebc03da525929b1cc4b5.webp)
 
 6. 在 Snowflake 控制面板中，选择 **Data** > **Database** > **TPCC** > **TiCDC**，可以观察到 TiDB 中的增量数据实时同步到了 Snowflake，如上图。但 Snowflake 中的表结构和 TiDB 中的表结构不同，数据也以“追加”的方式插入 Snowflake 表。在大多数业务场景中，都希望 Snowflake 中的表数据是 TiDB 表的一个副本，而不是存储 TiDB 表的变更日志。该问题将在下一章节解决。
 
@@ -329,7 +329,7 @@ ksqlDB 是一种面向流式数据处理的数据库。你可以直接在 Conflu
     SELECT * FROM ORDERS EMIT CHANGES;
     ```
 
-    ![Select from orders](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/select-from-orders.png)
+    ![Select from orders](../../../_assets/6784c644177eeecf7dd0dbaf.webp)
 
 可以观察到 TiDB 中的增量数据实时同步到了 ksqlDB，如上图。至此，就完成了 TiDB 与 ksqlDB 的数据集成。
 
@@ -360,11 +360,11 @@ SQL Server 是 Microsoft 推出的关系型数据库软件。借助 Confluent �
 
 2. 在 Confluent 集群控制面板中，选择 **Data integration** > **Connectors** > **Microsoft SQL Server Sink**，进入如下页面：
 
-    ![Topic selection](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/topic-selection.png)
+    ![Topic selection](../../../_assets/1fa5253d5c79b44b336469fa.webp)
 
 3. 选择需要同步到 SQL Server 的 Topic 后，进入下一页面：
 
-    ![Authentication](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/authentication.png)
+    ![Authentication](../../../_assets/69e8b43f76271668aba7ef2d.webp)
 
 4. 在填写 SQL Server 的连接和认证信息后，进入下一页面。
 
@@ -382,6 +382,6 @@ SQL Server 是 Microsoft 推出的关系型数据库软件。借助 Confluent �
 
 6. 配置完成后，选择 **Continue**，等待 Connector 状态变为 **RUNNING**，这个过程可能持续数分钟。
 
-    ![Results](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/integrate/results.png)
+    ![Results](../../../_assets/72265ac8b164c2ee879a9f84.webp)
 
 7. 连接 SQL Server。观察 TiDB 中的增量数据实时同步到了 SQL Server，如上图。至此，就完成了 TiDB 与 SQL Server 的数据集成。

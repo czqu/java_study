@@ -63,7 +63,7 @@ Kubernetes 的插件化架构设计带来了如下优势：
 
 下图展示了 Kubernetes 通过 CRI、CNI、CSI 三大接口将计算、网络、存储资源有机结合，形成完整的分布式应用运行平台：
 
-![Kubernetes 核心接口协作关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/interfaces/overview/core-interfaces-collaboration.svg)
+![Kubernetes 核心接口协作关系](../../../../_assets/ecb424f21745e9bb3f6191bf.svg)
 
 ## 总结
 

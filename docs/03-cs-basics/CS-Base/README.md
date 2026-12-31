@@ -1,6 +1,6 @@
 # 小林 x 图解计算机基础
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost4@main/网站封面.png)
+![](../../_assets/d5e291bd69fc614039599a3b.webp)
 
 👉 **点击**：[图解计算机基础在线阅读](https://xiaolincoding.com/)
 
@@ -175,6 +175,6 @@
 
 最新的图解文章都在公众号首发，强烈推荐关注！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost3@main/其他/公众号介绍.png)
+![](../../_assets/1186afdb4071cf51ca0a3417.webp)
 
  

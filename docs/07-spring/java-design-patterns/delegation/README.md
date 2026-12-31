@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Delegation sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/delegation/etc/delegation-sequence-diagram.png)
+![Delegation sequence diagram](../../../_assets/b839cbad2923f482bf1314ea.webp)
 
 ## Programmatic Example of Delegation Pattern in Java
 

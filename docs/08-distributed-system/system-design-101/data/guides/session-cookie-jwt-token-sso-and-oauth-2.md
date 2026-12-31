@@ -11,7 +11,7 @@ tags:
   - "Authorization"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0152-cookies-session-jwt.png)
+![](../../../../_assets/3a3e630402ef9dc1b1ffd183.webp)
 
 When you login to a website, your identity needs to be managed. Here is how different solutions work:
 

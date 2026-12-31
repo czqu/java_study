@@ -37,7 +37,7 @@ permalink: /pages/6ca01ab7/
 | 功能性   | Java 11 之后，OracleJDK 和 OpenJDK 的功能基本一致 |                                                        |
 | 协议     | GPL v2                                            | BCL/OTN                                                |
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/04/d1f144f5b1bd4d46a526fb4f2a889e26.png)
+![](../../../../../../_assets/ee1054a713ab16ae081a545d.webp)
 
 ### 【简单】Java SE 和 Java EE 有什么区别？⭐
 
@@ -68,7 +68,7 @@ JRE = JVM + Java 类库 + Java 运行库
 JVM = 类加载系统 + 运行时内存区域 + 执行引擎
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/04/1713e34f9ed8477a8faf3feeb2d00335.png)
+![](../../../../../../_assets/dc31354732451ce7b9b3ca93.webp)
 
 ::: tip 扩展
 
@@ -1215,7 +1215,7 @@ public class VariableLengthArgument {
 
 ## Java 异常
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/04/211503dd66164d2d94ba14bd5ed56c26.webp)
+![](../../../../../../_assets/40f20e43fa2c0ed08205b2ab.webp)
 
 ### 【简单】Exception 和 Error 有什么区别？⭐⭐⭐
 

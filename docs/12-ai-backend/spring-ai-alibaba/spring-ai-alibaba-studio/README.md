@@ -6,7 +6,7 @@ Agent Chat UI provides a visualized way for developers to chat with any Spring A
 
 The Chatbot example starts a ReactAgent backend and serves the embedded Chat UI. [Run the Chatbot](../examples/chatbot/README.md)
 
-<img src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/docs/imgs/agent-chat-ui.jpg" alt="Agent Chat UI" style="max-width: 740px; height: 508px" />
+<img src="../../../_assets/e3dec4f64af0e091f6fe3570.webp" alt="Agent Chat UI" style="max-width: 740px; height: 508px" />
 
 ### Embedded mode
 

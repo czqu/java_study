@@ -32,7 +32,7 @@ $$
 
 那么，三维空间中两点的欧氏距离公式呢？我们来观察下图．
 
-![dis-3-dimensional](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/distance-0.svg)
+![dis-3-dimensional](../../../../_assets/08a3698e7b9645fcfa43ca9c.svg)
 
 我们很容易发现，在 $\triangle ADC$ 中，$\angle ADC = 90^\circ$；在 $\triangle ACB$ 中，$\angle ACB = 90^\circ$．
 
@@ -83,13 +83,13 @@ $$
 
 观察下图：
 
-![manhattan-dis-diff](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/distance-1.svg)
+![manhattan-dis-diff](../../../../_assets/218787ebfc2feff70033b684.svg)
 
 在 $A,B$ 间，黄线、橙线都表示曼哈顿距离，而红线、蓝线表示等价的曼哈顿距离，绿线表示欧氏距离．
 
 同样的例子，在下图中 $A,B$ 的坐标分别为 $A(25,20),B(10,10)$．
 
-![manhattan-dis](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/distance-2.svg)
+![manhattan-dis](../../../../_assets/673fa7cc8311bc1a91dc960f.svg)
 
 通过公式，我们很容易得到 $A,B$ 两点间的曼哈顿距离：
 
@@ -164,7 +164,7 @@ $$
 
 仍然是这个例子，下图中 $A,B$ 的坐标分别为 $A(25,20),B(10,10)$．
 
-![Chebyshev-dis](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/distance-2.svg)
+![Chebyshev-dis](../../../../_assets/673fa7cc8311bc1a91dc960f.svg)
 
 $$
 d(A,B) = \max(|20 - 10|, |25 - 10|) = \max(10, 15) = 15
@@ -191,7 +191,7 @@ $$
 
 将这 $4$ 个函数画到平面直角坐标系上，得到一个边长为 $\sqrt{2}$ 的正方形，如下图所示：
 
-![dis-diff-square-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/distance-3.svg)
+![dis-diff-square-1](../../../../_assets/3d6d506813d1230e0fe67de7.svg)
 
 正方形边界上所有的点到原点的曼哈顿距离都是 $1$．
 
@@ -212,7 +212,7 @@ $$
 
 画到平面直角坐标系上，可以得到一个边长为 $2$ 的正方形，如下图所示：
 
-![dis-diff-square-2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/distance-4.svg)
+![dis-diff-square-2](../../../../_assets/e8a42c2def6ba7f6104ec218.svg)
 
 正方形边界上所有的点到原点的切比雪夫距离都是 $1$．
 

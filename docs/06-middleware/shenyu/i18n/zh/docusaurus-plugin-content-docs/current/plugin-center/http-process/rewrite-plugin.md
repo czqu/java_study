@@ -32,7 +32,7 @@ description: rewrite插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/rewrite/rewrite_use_zh.png)
+![](../../../../../../../../_assets/6118b575c0c308404a8896d0.webp)
 
 ## 2.2 导入pom
 
@@ -49,7 +49,7 @@ description: rewrite插件
 ## 2.3 启用插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `rewrite` 设置为开启。
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/rewrite/rewrite_open.png)
+![](../../../../../../../../_assets/87973c13c401c6e4a1dc841a.webp)
 
 ## 2.4 配置插件
 
@@ -64,7 +64,7 @@ description: rewrite插件
 
 ### 2.4.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/rewrite/rewrite_rule_config.png)
+![](../../../../../../../../_assets/866e551d3abd04c32b22d11d.webp)
 
 * 参数解释:
   * `regex` : 匹配uri中要重写部分的正则表达式。
@@ -90,7 +90,7 @@ description: rewrite插件
 
 #### 2.5.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/rewrite/rewrite_example_rule.png)
+![](../../../../../../../../_assets/e0201ec197bfba0875fbff27.webp)
 
 请求 `/http/hello` 将被重写成`/hi`。
 
@@ -98,7 +98,7 @@ description: rewrite插件
 
 使用工具（如Postman）发起请求：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/rewrite/rewrite_example_result.png)
+![](../../../../../../../../_assets/4b603fa0949d640cf6b29c79.webp)
 
 # 3. 如何禁用插件
 

@@ -71,7 +71,7 @@ AI客服回答得头头是道："首先打开打印机前盖，取出旧墨盒�
 为什么会这样？因为模型的本质是预测概率最高的下一个词，它并不真正"理解"什么是事实。当遇到不确定的问题时，它会基于语言规律生成一个"看起来像答案"的内容。
 
 **比如我问：阿星不是程序员在抖音发布的讲解Mysql索引是什么时候？**
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/rag/AI%E5%AF%B9%E8%AF%9D%E4%BA%A7%E7%94%9F%E5%B9%BB%E8%A7%89.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/42b1aef29726d70927c85d7d.webp" alt="讲解" width="100%" />
 
 其实我就只讲过Mysql的分页查询，根本没讲过索引。模型却能编出一大段关于索引的内容来。🤣
 

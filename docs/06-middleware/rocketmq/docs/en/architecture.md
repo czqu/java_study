@@ -1,7 +1,7 @@
 # Architecture design
 
 ## Technology Architecture
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/rocketmq_architecture_1.png)
+![](../../../../_assets/30920edd4e2216a3edf8e4ed.webp)
 
 The RocketMQ architecture is divided into four parts, as shown in the figure above:
 
@@ -19,12 +19,12 @@ The RocketMQ architecture is divided into four parts, as shown in the figure abo
 4. HA Service: Highly available service that provides data synchronization between Master Broker and Slave Broker.
 5. Index Service: The message delivered to the Broker is indexed according to a specific Message key to provide a quick query of the message.
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/rocketmq_architecture_2.png)
+![](../../../../_assets/50f71a79dcbe8e579c7b2c4a.webp)
 
 ## Deployment architecture
 
 
-![](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/rocketmq_architecture_3.png)
+![](../../../../_assets/c389b30a90ba22e026187c45.webp)
 
 
 ### RocketMQ Network deployment features

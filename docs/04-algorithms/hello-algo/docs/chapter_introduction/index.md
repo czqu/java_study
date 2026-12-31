@@ -1,6 +1,6 @@
 # 初识算法
 
-![初识算法](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_introduction.jpg)
+![初识算法](../../../../_assets/74dd9c9d297842df290f880c.webp)
 
 !!! abstract
 

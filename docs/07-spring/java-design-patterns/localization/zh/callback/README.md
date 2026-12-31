@@ -67,7 +67,7 @@ public final class SimpleTask extends Task {
     task.executeWith(() -> LOGGER.info("I'm done now."));
 ```
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/callback/etc/callback.png "Callback")
+![alt text](../../../../../_assets/a632b2a46a92c3b922c144d8.webp "Callback")
 
 ## 适用性
 使用回调模式当

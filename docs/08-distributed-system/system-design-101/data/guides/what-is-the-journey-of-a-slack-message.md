@@ -11,7 +11,7 @@ tags:
   - Messaging
 ---
 
-![](https://assets.bytebytego.com/diagrams/0338-slack-message-journey.jpg)
+![](../../../../_assets/4e0d7ed637c352c9eecd288a.webp)
 
 In a recent technical article, Slack explains how its real-time messaging framework works. Here is my short summary:
 

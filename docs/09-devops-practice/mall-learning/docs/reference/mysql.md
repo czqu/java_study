@@ -20,7 +20,7 @@ create database test
 ```sql
 show databases
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_41.png)
+![](../../../../_assets/f37d4d3af61d81b9c9c582d6.png)
 - 选择数据库并使用：
 ```sql
 use test
@@ -43,17 +43,17 @@ create table emp(ename varchar(10),hiredate date,sal decimal(10,2),deptno int(2)
 ```sql
 create table dept(deptno int(2),deptname varchar(10))
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_42.png)
+![](../../../../_assets/940b3b71b5313f4cf43734c9.png)
 - 查看表的定义：
 ```sql
 desc emp
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_43.png)
+![](../../../../_assets/1ede5291f3bd89a6a98a65fc.png)
 - 查看表定义（详细）：
 ```sql
 show create table emp \G
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_44.png)
+![](../../../../_assets/79ca28304b43ed9ac81125aa.png)
 - 删除表：
 ```sql
 drop table emp
@@ -156,12 +156,12 @@ grant select,insert on test.* to 'test'@'localhost' identified by '123'
 ```sql
 show grants for 'test'@'localhost'
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_45.png)
+![](../../../../_assets/072633dbcdfce384ca9aebec.png)
 - 收回操作权限：
 ```sql
 revoke insert on test.* from 'test'@'localhost'
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_46.png)
+![](../../../../_assets/9c6f36a55dfb0ca9b3fa76b7.png)
 - 授予所有数据库的所有权限：
 ```sql
 grant all privileges on *.* to 'test'@'localhost'
@@ -200,19 +200,19 @@ set password for 'test'@'localhost' = password('123')
 ```sql
 show variables like 'character%'
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_47.png)
+![](../../../../_assets/495dee0a78bceef317653ec6.png)
 - 创建数据库时指定字符集：
 ```sql
 create database test2 character set utf8
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_48.png)
+![](../../../../_assets/a08408d77d62470f694384f2.png)
 
 ### 时区相关
 - 查看当前时区（UTC为世界统一时间，中国为UTC+8）：
 ```sql
 show variables like "%time_zone%"
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_49.png)
+![](../../../../_assets/3441424ec678ab3986baf431.png)
 - 修改mysql全局时区为北京时间，即我们所在的东8区：
 ```sql
 set global time_zone = '+8:00';
@@ -221,7 +221,7 @@ set global time_zone = '+8:00';
 ```sql
 set time_zone = '+8:00'
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/refer_screen_50.png)
+![](../../../../_assets/f4888b63c3793b9cdf599331.png)
 - 立即生效：
 ```sql
 flush privileges

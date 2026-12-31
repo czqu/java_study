@@ -37,7 +37,7 @@
 
 ### 一条MySQL更新语句的执行过程是什么样的？
 
-![MySQL更新语句执行过程](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/updateprocess.png)
+![MySQL更新语句执行过程](../../../_assets/6dff4fbf71371f83392ca98a.webp)
 
 #### 1.连接验证及解析
 
@@ -373,7 +373,7 @@ innodb_autoinc_lock_mode为2
 
 意向锁之间是兼容的，IS锁和IX是兼容，因为可能我们对第一行数据加S锁，那么会申请IS锁，对第二行数据加X锁，此时跟第一行的数据的S锁不冲突，所以也会先申请IX锁，由此可见，IS锁和IX之间不冲突，IS锁，IX锁与行级别的S，行级别的X之间也不冲突。
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-1751368.png)
+![图片](../../../_assets/8e69398dfc8eb70c8dae13cc.png)
 
 意向锁只是跟表级别的S，X锁可能会冲突，
 
@@ -451,7 +451,7 @@ SELECT * FROM table WHERE num = 10 for UPDATE;
 
 #### B树是什么？
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/a8773912b31bb05136157756082ed7b24aede072.jpeg)
+![img](../../../_assets/0e5de78d99743faa479eb737.webp)
 
 平衡二叉树就是每个节点左右子树的高度差小于等于1，B树其实是一个平衡多路查找树，假设是M阶的，
 
@@ -473,7 +473,7 @@ https://blog.csdn.net/chai471793/article/details/99563704
 
 B+树是为磁盘存储专门设计的一M阶多路平衡查找树(阶数可以理解为每个节点最多的孩子节点的个数，二叉树就是2阶)，所有记录节点都是按照从小到大顺序存放在最后一层的叶子节点上，由各叶子节点的指针相连接。可以认为一个叶子节点就是一个内存页(默认情况下，一个内存页大小为16K)，每个内存页里面存储多个数据行，内存页直接通过指针连接，形成一个**双向链表**，所以叶子节点在**逻辑上是连续的**，在**物理上不是连续存储的**，就是每个叶子节点可以存储在不同地址上，通过指针相互连接。每个非叶子节点(也就是索引节点)也是一个内存页，里面存储了很多索引节点的值，但是B+树索引节点只存索引值，不存数据行的数据，这样可以让每个索引内存页存储更多的索引值，这样可以使得B+树的层数更少（这也是B+树比B树更优的地方）。B+树在数据库的中实现一般是只有2到4层，机械磁盘一般1秒可以进行100次IO，也意味着每次在B+树中的查询操作可以在20ms到40ms之间完成。
 
-![image-20210128192759236](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20210128192759236.png)
+![image-20210128192759236](../../../_assets/e9b4dd4054a5327a1cfbd2cc.webp)
 
 
 
@@ -545,7 +545,7 @@ union默认是会去除重复的数据的，会对结果集做去重处理，uni
 
 所以union效率慢一些，如果能确定结果不会重复或者需要不去重的结果，那么应该使用union all，效率会高一些。
 
-![](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/16bd188f482703e1.png)
+![](../../../_assets/ad6023c55f4094d6952cdb39.webp)
 
 ### 不设置MySQL主键会怎么样？
 
@@ -567,13 +567,13 @@ innodb的索引是聚集索引，就是所有数据都存在聚集索引的的�
 
 聚集索引是依据B+树来实现的，索引节点(也就是非叶子节点)只存储索引值，叶子节点才会存具体的数据行，每个索引节点都是一个内存页(由于只存索引值，相比B树，B+树的每个索引节点的内存页可以存储更多的索引值)，每个叶子节点也都是一个内存页，内存页里面数据行按主键id从小到大的顺序存储，然后叶子节点之间是通过指针连接的，形成一个双向链表。所以聚集索引的叶子节点在逻辑上是存储在一起的，在物理上是并不是连续的，而是通过双向链表连接的。假设说叶子节点在物理上的存储也是连续，那么如果中间的叶子节点中大量插入数据行，导致叶子节点的内存页容量不够时，需要后面的叶子节点全部后移，这样维护成本会很高。如果叶子节点只是通过双向链表进行连接，当中间的叶子节点容量不够时，可以新增一个内存页，插入在其中，作为一个叶子节点，只需要修改双向链表中的指针即可。
 
-![image-20210128200446778](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20210128200446778.png)
+![image-20210128200446778](../../../_assets/1073bfa9b1232babb32bed97.webp)
 
 聚集索引示意图二：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/3190591-11cabdfdce46f976.JPG)
+![img](../../../_assets/38fd80f59b9efada8a64d172.webp)
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/6734122-55c8aed7986edbcb.png)
+![img](../../../_assets/f3a34cfd5080f56d9d3693fb.webp)
 
 1.对于**聚集索引表**来说（左图），表数据是和主键一起存储的，主键索引的叶结点存储行数据(包含了主键值)，其他列，事务ID，回滚指针，二级索引的叶结点存储行的主键值。使用的是B+树作为索引的存储结构，非叶子节点都是索引关键字，但非叶子节点中的关键字中不存储对应记录的具体内容或内容地址。叶子节点上的数据是主键与具体记录(数据内容)。
 
@@ -866,9 +866,9 @@ https://blog.csdn.net/uiuan00/article/details/102716457
 
 
 
-![img](https://pic1.zhimg.com/80/v2-1b0c3f31bd398c39b9e0930059b0ca24_1440w.jpg)
+![img](../../../_assets/97018249334e34966f7e698b.jpg)
 
-![MySQL主从复制原理及配置实现](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/1460000008942623.jpeg)
+![MySQL主从复制原理及配置实现](../../../_assets/501ded2a88fb1bfa84c4602d.webp)
 
 复制模式
 
@@ -910,7 +910,7 @@ MySQL 5.7.7 之前，binlog 的默认格式都是 STATEMENT。
 
 在 5.7.7 及更高版本中，binlog 的默认格式才是 ROW。
 
-![](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/v2-d9ac9c5493d1d772f5bf57ede089f0d5_1440w.jpg)
+![](../../../_assets/35c3575b22d74f24b753c68d.webp)
 
 #### 死锁
 
@@ -950,7 +950,7 @@ MySQL 5.7.7 之前，binlog 的默认格式都是 STATEMENT。
 
 可将每个资源编号，当一个进程占有编号为i的资源时，那么它下一次申请资源只能申请编号>i的资源。这样资源之间就不会形成环。但是也会造成资源利用率的降低，例如有些进程一开始申请了资源2，哪怕不存在进程竞争，它后续如果需要资源1也申请不到。如下图所示：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/2018051322430635.png)
+![img](../../../_assets/f899e4b4f7acc807cbdc84d0.png)
 
 **二、避免死锁 ----- 在使用前进行判断，只允许不会产生死锁的进程申请资源**
 
@@ -1383,7 +1383,7 @@ MySQL 5.5以后，有一个`performance_schema`的配置，默认为不开启，
 
 例如图中就是我们test数据库中有一个activity表有一个index索引没有使用到。
 
-![image-20210204164409753](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20210204164409753.png)
+![image-20210204164409753](../../../_assets/6e3f6ae7ddb98d1ed242aff8.webp)
 
 这个界面的数据来源也是来自于`performance_schema`这个数据库，里面总共有52个性能统计结果表，其中有一个table_io_waits_summary_by_index_usage表，里面统计了索引使用情况，里面有统计索引在查询，插入，更新，删除语句中使用到的次数。
 
@@ -1403,7 +1403,7 @@ FROM
 
 这个是查询结果，可以看到idx_ipport这个索引在查询语句中用到了1次。
 
-![image-20210204170229799](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/image-20210204170229799.png)
+![image-20210204170229799](../../../_assets/a9033fc5e8d2ae0b2c89467b.webp)
 
 table_io_waits_summary_by_index_usage这个表里面还有更详细的统计数据，具体可以看看下面这个链接，里面有介绍
 

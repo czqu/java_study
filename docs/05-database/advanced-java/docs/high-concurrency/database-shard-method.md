@@ -26,7 +26,7 @@
 
 但是这个方案比较 low，谁都能干，我们来看看高大上一点的方案。
 
-![database-shard-method-1](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-concurrency/images/database-shard-method-1.png)
+![database-shard-method-1](../../../../_assets/09ddbf130d698c48d37b040e.png)
 
 ### 双写迁移方案
 
@@ -40,4 +40,4 @@
 
 接着当数据完全一致了，就 ok 了，基于仅仅使用分库分表的最新代码，重新部署一次，不就仅仅基于分库分表在操作了么，还没有几个小时的停机时间，很稳。所以现在基本玩儿数据迁移之类的，都是这么干的。
 
-![database-shard-method-2](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/high-concurrency/images/database-shard-method-2.png)
+![database-shard-method-2](../../../../_assets/6a60f9a4d19bc2f19d325b9b.webp)

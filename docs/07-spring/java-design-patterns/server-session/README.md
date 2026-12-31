@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Server Session sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/server-session/etc/server-session-sequence-diagram.png)
+![Server Session sequence diagram](../../../_assets/418be8502e70790f620781f7.webp)
 
 ## Programmatic Example of Server Session Pattern in Java
 

@@ -11,7 +11,7 @@
 
 假设我们是一家新开的书店，为了招揽顾客，我们推出会员服务，我们把店里的会员分为三种，分别是初级会员、中级会员和高级会员。针对不同级别的会员我们给予不同的优惠。初级会员买书我们不打折、中级会员买书我们打九折、高级会员买书我们打八折。
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2016/09/bookstore-300x300.jpg" alt="bookstore" width="300" height="300" class="alignright size-medium wp-image-1694" />][3] 我们希望用户在付款的时候，只要刷一下书的条形码，会员再刷一下他的会员卡，收银台的工组人员就能直接知道应该向顾客收取多少钱。
+[<img src="../../../../../_assets/b20cbbd63d2d5c0d3bdd43c9.webp" alt="bookstore" width="300" height="300" class="alignright size-medium wp-image-1694" />][3] 我们希望用户在付款的时候，只要刷一下书的条形码，会员再刷一下他的会员卡，收银台的工组人员就能直接知道应该向顾客收取多少钱。
 
 在不使用模式的情况下，我们可以在结算的方法中使用`if/else`语句来区别出不同的会员来计算价格。
 
@@ -33,7 +33,7 @@
 > 
 > ConcreteStrategy: 具体策略类
 
-[<img src="http://www.hollischuang.com/wp-content/uploads/2016/09/Strategy.jpg" alt="strategy" width="764" height="329" class="aligncenter size-full wp-image-1692" />][4]
+[<img src="../../../../../_assets/a35087f611083cecea439d10.webp" alt="strategy" width="764" height="329" class="aligncenter size-full wp-image-1692" />][4]
 
 我们运用策略模式来实现一下书店的收银台系统。我们可以把会员抽象成一个策略类，不同的会员类型是具体的策略类。不同策略类里面实现了计算价格这一算法。然后通过组合的方式把会员集成到收银台中。
 
@@ -196,7 +196,7 @@
 
  [1]: http://www.hollischuang.com/archives/category/%E7%BB%BC%E5%90%88%E5%BA%94%E7%94%A8/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F
  [2]: http://s.click.taobao.com/DxA2xSx
- [3]: http://www.hollischuang.com/wp-content/uploads/2016/09/bookstore.jpg
- [4]: http://www.hollischuang.com/wp-content/uploads/2016/09/Strategy.jpg
+ [3]: ../../../../../_assets/dc4eeec8d0a588fd44d8dd26.webp
+ [4]: ../../../../../_assets/a35087f611083cecea439d10.webp
  [5]: http://www.cnblogs.com/java-my-life/archive/2012/05/10/2491891.html
  [6]: https://github.com/hollischuang/DesignPattern

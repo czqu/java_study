@@ -49,11 +49,11 @@ Keycloak 提供了一个易于使用的 Web UI，帮助管理员管理所有资�
 
 在浏览器中导航到 `http://localhost:8080` 以访问 Keycloak 网页，然后单击 __管理控制台__：
 
-![web-ui](https://static.api7.ai/uploads/2023/03/30/ItcwYPIx_web-ui.png)
+![web-ui](../../../../../../_assets/95cdd919b9b70b58a0eb3bde.webp)
 
 输入管理员用户名 `quickstart-admin` 和密码 `quickstart-admin-pass` 并登录：
 
-![admin-signin](https://static.api7.ai/uploads/2023/03/30/6W3pjzE1_admin-signin.png)
+![admin-signin](../../../../../../_assets/ef9c06497e58b8e0ed9e7e9b.webp)
 
 您需要在以下步骤中保持登录状态来配置 Keycloak。
 
@@ -63,11 +63,11 @@ Keycloak 中的 realm 是管理用户、凭证和角色等资源的工作区。�
 
 在左侧菜单中，将鼠标悬停在 **Master** 上，然后在下拉菜单中选择 __Add realm__：
 
-![create-realm](https://static.api7.ai/uploads/2023/03/30/S1Xvqliv_create-realm.png)
+![create-realm](../../../../../../_assets/a0032b27fad904f75e6d9c30.webp)
 
 输入 realm 名称 `quickstart-realm`，然后单击 `__Create__` 进行创建：
 
-![add-realm](https://static.api7.ai/uploads/2023/03/30/jwb7QU8k_add-realm.png)
+![add-realm](../../../../../../_assets/806192373d2aad9040d9be37.webp)
 
 ### 创建 Client
 
@@ -75,29 +75,29 @@ Keycloak 中的 client 是请求 Keycloak 对用户进行身份验证的实体�
 
 单击 __Clients__ > __Create__，打开 __Add Client__ 页面：
 
-![create-client](https://static.api7.ai/uploads/2023/03/30/qLom0axN_create-client.png)
+![create-client](../../../../../../_assets/a72e07aae5db1d7155ee049e.webp)
 
 输入 __Client ID__ 为 `apisix-quickstart-client`，然后选择 __Client Protocol__ 为 `openid-connect` 并 __Save__:
 
-![add-client](https://static.api7.ai/uploads/2023/03/30/X5on2r7x_add-client.png)
+![add-client](../../../../../../_assets/6d9c1ae41f234bacc71ff92d.webp)
 
 Client `apisix-quickstart-client` 已创建。重定向到详细信息页面后，选择 `confidential` 作为 __Access Type__:
 
-![config-client](https://static.api7.ai/uploads/2023/03/30/v70c8y9F_config-client.png)
+![config-client](../../../../../../_assets/656d4fb6074ac472ebf5660a.webp)
 
 当用户在 SSO 期间登录成功时，Keycloak 会携带状态和代码将客户端重定向到 __Valid Redirect URIs__ 中的地址。为简化操作，输入通配符 `*` 以将任何 URI 视为有效：
 
-![client-redirect](https://static.api7.ai/uploads/2023/03/30/xLxcyVkn_client-redirect.png)
+![client-redirect](../../../../../../_assets/869f34204010363823a8200c.png)
 
 如果您正在 [使用 PKCE authorization code grant](#implement-authorization-code-grant)，请在客户端的高级设置中配置 PKCE 质询方法：
 
 <div style={{textAlign: 'center'}}>
-<img src="https://static.api7.ai/uploads/2024/11/04/xvnCNb20_pkce-keycloak-revised.jpeg" alt="PKCE keycloak configuration" style={{width: '70%'}} />
+<img src="../../../../../../_assets/397498dc1cf30410103549f6.webp" alt="PKCE keycloak configuration" style={{width: '70%'}} />
 </div>
 
 如果您正在实施 [client credentials grant](#implement-client-credentials-grant)，请为 client 启用服务帐户：
 
-![enable-service-account](https://static.api7.ai/uploads/2023/12/29/h1uNtghd_sa.png)
+![enable-service-account](../../../../../../_assets/e65fa79d7327250a66f334bf.png)
 
 选择 __Save__ 以应用自定义配置。
 
@@ -109,15 +109,15 @@ Keycloak 中的用户是能够登录系统的实体。他们可以拥有与自�
 
 点击 __Users__ > __Add user__ 打开 __Add user__ 页面：
 
-![create-user](https://static.api7.ai/uploads/2023/03/30/onQEp23L_create-user.png)
+![create-user](../../../../../../_assets/4be2fa873639e7cfda762ac6.webp)
 
 点击 __Users__ > __Add user__ 打开 __Add user__ 页面：
 
-![add-user](https://static.api7.ai/uploads/2023/03/30/EKhuhgML_add-user.png)
+![add-user](../../../../../../_assets/cd915fa533b3f9ed87ec15ed.webp)
 
 点击 __Credentials__，然后将 __Password__ 设置为 `quickstart-user-pass`。将 __Temporary__ 切换为 `OFF` 以关闭限制，这样您第一次登录时就无需更改密码：
 
-![user-pass](https://static.api7.ai/uploads/2023/03/30/rQKEAEnh_user-pass.png)
+![user-pass](../../../../../../_assets/a8753ed14c1b28dcd559fb2d.webp)
 
 ## 获取 OIDC 配置
 
@@ -133,7 +133,7 @@ Keycloak 中的用户是能够登录系统的实体。他们可以拥有与自�
 
 单击 __Realm Settings__，然后右键单击 __OpenID Endpoints Configuration__ 并复制链接。
 
-![get-discovery](https://static.api7.ai/uploads/2023/03/30/526lbJbg_get-discovery.png)
+![get-discovery](../../../../../../_assets/cf8150cb291c17a34785309e.webp)
 
 该链接应与以下内容相同：
 
@@ -152,9 +152,9 @@ export OIDC_DISCOVERY=http://${KEYCLOAK_IP}:8080/realms/quickstart-realm/.well-k
 
 单击 __Clients__ > `apisix-quickstart-client` > __Credentials__，并从 __Secret__ 复制客户端密钥：
 
-![client-ID](https://static.api7.ai/uploads/2023/03/30/MwYmU20v_client-id.png)
+![client-ID](../../../../../../_assets/5788407811ff220006e96cda.webp)
 
-![client-secret](https://static.api7.ai/uploads/2023/03/30/f9iOG8aN_client-secret.png)
+![client-secret](../../../../../../_assets/6cb0d6b3557ec6feff9faf18.webp)
 
 将 OIDC 客户端 ID 和密钥保存到环境变量：
 
@@ -230,7 +230,7 @@ curl -i "http://127.0.0.1:9180/apisix/admin/routes" -X PUT -d '
 
 在浏览器中导航至 `http://127.0.0.1:9080/anything/test`。请求将重定向到登录页面：
 
-![test-sign-on](https://static.api7.ai/uploads/2023/03/30/i38u1x9a_validate-sign.png)
+![test-sign-on](../../../../../../_assets/6ec711335405d38bfd906ff1.webp)
 
 使用正确的用户名 `quickstart-user` 和密码 `quickstart-user-pass` 登录。如果成功，请求将被转发到 `httpbin.org`，您应该会看到类似以下内容的响应：
 
@@ -255,7 +255,7 @@ curl -i "http://127.0.0.1:9180/apisix/admin/routes" -X PUT -d '
 
 使用错误的凭证登录。您应该会看到身份验证失败：
 
-![test-sign-failed](https://static.api7.ai/uploads/2023/03/31/YOuSYX1r_validate-sign-failed.png)
+![test-sign-failed](../../../../../../_assets/53a157154c1aed948d558bdc.webp)
 
 ## 实现 Client Credential Grant
 

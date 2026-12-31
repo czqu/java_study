@@ -252,7 +252,7 @@ Materialized Views 允许你将计算成本从查询时转移到写入时。Clic
 
 <div className="ch-image-md">
   <Frame>
-    ![Materialized view](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-10.webp)
+    ![Materialized view](../../../../../../../_assets/989cec39fbf423284abb3dae.webp)
   </Frame>
 </div>
 
@@ -411,7 +411,7 @@ FROM otel_logs
 
 <div className="ch-image-md">
   <Frame>
-    ![Otel MV](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-11.webp)
+    ![Otel MV](../../../../../../../_assets/693ab081399d495718d8b601.webp)
   </Frame>
 </div>
 
@@ -645,7 +645,7 @@ LIMIT 5
 
 <div className="ch-image-md">
   <Frame>
-    ![可观测性与字典](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-12.webp)
+    ![可观测性与字典](../../../../../../../_assets/0557e5706c96c4d81ae31a00.webp)
   </Frame>
 </div>
 
@@ -1477,7 +1477,7 @@ ClickHouse 投影允许你为一张表指定多个 `ORDER BY` 子句。
 
 <div className="ch-image-md">
   <Frame>
-    ![可观测性与投影](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-13.webp)
+    ![可观测性与投影](../../../../../../../_assets/c982c2b43a39516182fc977e.webp)
   </Frame>
 </div>
 

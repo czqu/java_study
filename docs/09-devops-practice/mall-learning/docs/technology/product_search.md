@@ -20,7 +20,7 @@ GET /pms/_analyze
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_01.png)
+![](../../../../_assets/8170d4aa8e7084e05173d17e.png)
 
 - 使用中文分词器以后，可以将中文文本按语境进行分隔，可以满足我们的需求。
 
@@ -32,7 +32,7 @@ GET /pms/_analyze
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_02.png)
+![](../../../../_assets/14f2b9566851f99ca0dcb09f.png)
 
 ### 在SpringBoot中使用
 
@@ -82,7 +82,7 @@ POST /pms/product/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_03.png)
+![](../../../../_assets/c91faee09d295ee21b1f39c2.png)
 
 - 在SpringBoot中实现，使用Elasticsearch Repositories的衍生查询来搜索；
 
@@ -103,7 +103,7 @@ public class EsProductServiceImpl implements EsProductService {
 
 - 衍生查询其实原理很简单，就是将一定规则方法名称的方法转化为Elasticsearch的Query DSL语句，看完下面这张表你就懂了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_04.png)
+![](../../../../_assets/3ad5b63660eadedb5151bcea.png)
 
 ## 综合商品搜索
 
@@ -111,7 +111,7 @@ public class EsProductServiceImpl implements EsProductService {
 
 - 首先来说下我们的需求，按输入的关键字搜索商品名称、副标题和关键词，可以按品牌和分类进行筛选，可以有5种排序方式，默认按相关度进行排序，看下接口文档有助于理解；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_05.png)
+![](../../../../_assets/4f5d3259760e82424a2d32aa.png)
 
 - 这里我们有一点特殊的需求，比如商品名称匹配关键字的的商品我们认为与搜索条件更匹配，其次是副标题和关键字，这时就需要用到`function_score`查询了；
 
@@ -189,7 +189,7 @@ POST /pms/product/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_06.png)
+![](../../../../_assets/ecca0e08816af3f85bfbefc9.png)
 
 - 在SpringBoot中实现，使用Elasticsearch Repositories的search方法来实现，但需要自定义查询条件QueryBuilder；
 
@@ -266,7 +266,7 @@ public class EsProductServiceImpl implements EsProductService {
 
 - 首先来说下我们的需求，可以根据指定商品的ID来查找相关商品，看下接口文档有助于理解；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_07.png)
+![](../../../../_assets/a92ce6b8fe9880bb4e89090c.png)
 
 - 这里我们的实现原理是这样的：首先根据ID获取指定商品信息，然后以指定商品的名称、品牌和分类来搜索商品，并且要过滤掉当前商品，调整搜索条件中的权重以获取最好的匹配度；
 
@@ -344,7 +344,7 @@ POST /pms/product/_search
 }
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_08.png)
+![](../../../../_assets/21aef257414bab57480fc9fd.png)
 
 - 在SpringBoot中实现，使用Elasticsearch Repositories的search方法来实现，但需要自定义查询条件QueryBuilder；
 
@@ -404,7 +404,7 @@ public class EsProductServiceImpl implements EsProductService {
 
 - 首先来说下我们的需求，可以根据搜索关键字获取到与关键字匹配商品相关的分类、品牌以及属性，下面这张图有助于理解；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_09.png)
+![](../../../../_assets/8ff7f4827e49ce83e31157d9.webp)
 
 - 这里我们可以使用Elasticsearch的聚合来实现，搜索出相关商品，聚合出商品的品牌、商品的分类以及商品的属性，只要出现次数最多的前十个即可；
 
@@ -479,11 +479,11 @@ POST /pms/product/_search
 
 - 比如我们搜索`小米`这个关键字的时候，聚合出了下面的分类和品牌信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_10.png)
+![](../../../../_assets/22aa0550c30bcb3fbf1a0a44.png)
 
 - 聚合出了`屏幕尺寸`为`5.0`和`5.8`的筛选属性信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/product_search_11.png)
+![](../../../../_assets/a45bddb3825ee7a860f006dc.png)
 
 - 在SpringBoot中实现，聚合操作比较复杂，已经超出了Elasticsearch Repositories的使用范围，需要直接使用ElasticsearchTemplate来实现；
 

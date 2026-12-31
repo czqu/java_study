@@ -9,7 +9,7 @@ Linux 目前提供的八种名称空间里，网络名称空间无疑是隔离�
 如果抛开虚拟化，只谈网络的话，那首先应该了解的知识笔者认为是 Linux 系统的网络通信模型，即信息是如何从程序中发出，通过网络传输，再被另一个程序接收到的。整体上看，Linux 系统的通信过程无论按理论上的 OSI 七层模型，还是以实际上的 TCP/IP 四层模型来解构，都明显地呈现出“逐层调用，逐层封装”的特点，这种逐层处理的方式与栈结构，譬如程序执行时的方法栈很类似，因此它通常被称为“[Linux 网络协议栈](https://en.wikipedia.org/wiki/Protocol_stack)”，简称“网络栈”，有时也称“协议栈”。图 12-1 体现了 Linux 网络通信过程与 OSI 或者 TCP/IP 模型的对应关系，也展示了网络栈中的数据流动的路径。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/msg.png)
+![](../../../../_assets/33506ba9e0c50ed258de7867.png)
 图 12-1 Linux 系统下的网络通信模型
 :::
 
@@ -36,7 +36,7 @@ Linux 目前提供的八种名称空间里，网络名称空间无疑是隔离�
 - POSTROUTING：从本机网卡出去的数据包，无论是本机的程序所发出的，还是由本机转发给其他机器的，都会触发此钩子，一般用于源网络地址转换（Source NAT，SNAT）。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/netfilter.png)
+![](../../../../_assets/fa3727656beab1cd7810771b.png)
 图 12-2 应用收、发数据包所经过的 Netfilter 钩子
 :::
 
@@ -97,7 +97,7 @@ iptables 不仅仅是 Linux 系统自带的一个网络工具，它在容器间�
 tun 和 tap 是两个相对独立的虚拟网络设备，其中 tap 模拟了以太网设备，操作二层数据包（以太帧），tun 则模拟了网络层设备，操作三层数据包（IP 报文）。使用 tun/tap 设备的目的是实现把来自协议栈的数据包先交由某个打开了`/dev/net/tun`字符设备的用户进程处理后，再把数据包重新发回到链路中。你可以通俗地将它理解为这块虚拟化网卡驱动一端连接着网络协议栈，另一端连接着用户态程序，而普通的网卡驱动则是一端连接则网络协议栈，另一端连接着物理网卡。只要协议栈中的数据包能被用户态程序截获并加工处理，程序员就有足够的舞台空间去玩出各种花样，譬如数据压缩、流量加密、透明代理等功能都能够以此为基础来实现，以最典型的 VPN 应用程序为例，程序发送给 tun 设备的数据包，会经过如图 12-3 所示的顺序流进 VPN 程序：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/tun.png)
+![](../../../../_assets/4425f6d4e6643a4fe563b0aa.png)
 图 12-3 VPN 中数据流动示意图
 :::
 
@@ -118,7 +118,7 @@ veth 是另一种主流的虚拟网卡方案，在 Linux Kernel 2.6 版本，Lin
 veth 实际上不是一个设备，而是一对设备，因而也常被称作 veth pair。要使用 veth，必须在两个独立的网络名称空间中进行才有意义，因为 veth pair 是一端连着协议栈，另一端彼此相连的，在 veth 设备的其中一端输入数据，这些数据就会从设备的另外一端原样不变地流出，它工作时数据流动如图 12-4 所示：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/veth.png)
+![](../../../../_assets/0e821bc65910b5803fbcce34.png)
 图 12-4 veth pair 工作示意图
 :::
 
@@ -154,7 +154,7 @@ Linux Bridge 是在 Linux Kernel 2.2 版本开始提供的二层转发工具，�
 - 外部网络：外部网络中有一台服务器，地址为 122.246.6.183
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/bridge.png)
+![](../../../../_assets/2a0440b40c131b9c9472bceb.png)
 图 12-5 Linux Bridge 构建单 IP 容器网络
 :::
 
@@ -207,7 +207,7 @@ QinQ 是 2011 年推出的规范，但是直到现在都并没有特别普及，
 为了统一解决以上两个问题，IETF 定义了 VXLAN 规范，这是[三层虚拟化网络](https://datatracker.ietf.org/wg/nvo3/about/)（Network Virtualization over Layer 3，NVO3）的标准技术规范之一，是一种典型的 Overlay 网络。VXLAN 采用 L2 over L4 （MAC in UDP）的报文封装模式，把原本在二层传输的以太帧放到四层 UDP 协议的报文体内，同时加入了自己定义的 VXLAN Header。在 VXLAN Header 里直接就有 24 Bits 的 VLAN ID，同样可以存储 1677 万个不同的取值，VXLAN 让二层网络得以在三层范围内进行扩展，不再受数据中心间传输的限制。VXLAN 的整个报文结构如图 12-6 所示：
 
 :::center
-![.](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/vxlan.jpg)
+![.](../../../../_assets/4ae462784ca981873cae87c1.webp)
 VXLAN 报文结构<br/>（图片来源：[Orchestrating EVPN VXLAN Services with Cisco NSO](https://www.ciscolive.com/c/dam/r/ciscolive/emea/docs/2019/pdf/DEVWKS-1445.pdf)）
 :::
 
@@ -228,7 +228,7 @@ VXLAN 带来了很高的灵活性、扩展性和可管理性，同一套物理�
 前文中提到过，两个 VLAN 之间是完全二层隔离的，不存在重合的广播域，因此要通信就只能通过三层设备，最简单的三层通信就是靠单臂路由了。笔者以图 12-7 所示的网络拓扑结构来举个具体例子，介绍单臂路由是如何工作的：
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/vlan-router.png)
+![](../../../../_assets/ea36a6a7b003a2af6a8dadbd.png)
 图 12-7 VLAN 单臂路由原理
 :::
 
@@ -237,7 +237,7 @@ VXLAN 带来了很高的灵活性、扩展性和可管理性，同一套物理�
 MACVLAN 借用了 VLAN 子接口的思路，并且在这个基础上更进一步，不仅允许对同一个网卡设置多个 IP 地址，还允许对同一张网卡上设置多个 MAC 地址，这也是 MACVLAN 名字的由来。原本 MAC 地址是网卡接口的“身份证”，应该是严格的一对一关系，而 MACVLAN 打破这层关系，方法是在物理设备之上、网络栈之下生成多个虚拟的 Device，每个 Device 都有一个 MAC 地址，新增 Device 的操作本质上相当于在系统内核中注册了一个收发特定数据包的回调函数，每个回调函数都能对一个 MAC 地址的数据包进行响应，当物理设备收到数据包时，会先根据 MAC 地址进行一次判断，确定交给哪个 Device 来处理，如图 12-8 所示。以交换机一侧的视角来看，这个端口后面仿佛是另一台已经连接了多个设备的交换机一样。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/immutable-infrastructure/network/images/macvlan.png)
+![](../../../../_assets/dff2ee4a766f58260420fe66.png)
 图 12-8 MACVLAN 原理
 :::
 

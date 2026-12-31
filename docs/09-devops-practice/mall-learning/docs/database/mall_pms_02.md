@@ -135,36 +135,36 @@ create table pms_member_price
 ### 管理端展现
 
 #### 填写商品信息
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_22.png)
+![](../../../../_assets/d49bedf7fe4337134b2cec86.webp)
 
 #### 填写商品促销
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_17.png)
+![](../../../../_assets/a4c18c27c6950f331bae79f3.webp)
 ##### 特惠促销
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_18.png)
+![](../../../../_assets/651d22a3164fd939de2a0dc1.webp)
 ##### 会员价格
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_19.png)
+![](../../../../_assets/1bb2228a5904ad7c3338951e.png)
 ##### 阶梯价格
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_20.png)
+![](../../../../_assets/c611dc2a35d7a1f03be71a4f.png)
 ##### 满减价格
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_21.png)
+![](../../../../_assets/940d892a9e3a24deb2f332b9.png)
 
 #### 填写商品属性
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_23.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_24.png)
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_25.png)
+![](../../../../_assets/bdf07c51591cc4cb7ffee190.webp)
+![](../../../../_assets/4705b55abac89947b6ac6934.webp)
+![](../../../../_assets/82a4e1a04f183dda43ae8770.webp)
 
 #### 选择商品关联
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_26.png)
+![](../../../../_assets/1d38e04cbc6e7213e2b78944.webp)
 
 ### 移动端展现
 
 #### 商品介绍
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_27.png)
+![](../../../../_assets/92dfdda3ade1526c9d581093.webp)
 #### 图文详情
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_28.png)
+![](../../../../_assets/cc516b560931966bc8376719.webp)
 #### 相关专题
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_29.png)
+![](../../../../_assets/b9a279fbd707e140cdae8a78.webp)
 
 ## 商品评价及回复
 
@@ -212,13 +212,13 @@ create table pms_comment_replay
 ### 移动端展现
 
 #### 商品评价列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_30.png)
+![](../../../../_assets/c77f07b690046be1cf1ddb93.webp)
 
 #### 商品评价详情
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_31.png)
+![](../../../../_assets/3dbee8e3d2cc27c08cac4f8d.webp)
 
 #### 商品回复列表
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/database_screen_32.png)
+![](../../../../_assets/db68bf5a7bf0915d4b3e0155.webp)
 
 
 ## 商品审核及操作记录

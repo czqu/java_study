@@ -13,7 +13,7 @@ Large message payloads can cause memory usage spikes that lead to performance de
 
 For example, when you configure the dispatch rate limit to 10 messages per second, then the number of messages that can be delivered to the client per second is up to 10.
 
-![Rate-limit dispatch throttling in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/throttling-dispatch.svg 'message throttling')
+![Rate-limit dispatch throttling in Pulsar](../../../_assets/776b0161a9efdd5a43c4024b.svg 'message throttling')
 
 ### Why use message dispatch throttling?
 
@@ -163,6 +163,6 @@ Message dispatch throttling may cause messages over-delivered per unit of time d
 
    When over-delivery happens, and the delivered message count exceeds the quota in the current period, then the quota for the next period will be reduced accordingly. For example, if the rate limit is set to `10/s`, and `11` messages have been delivered to the client in the first period, then only up to `9` messages can be delivered to the client in the next period; if 30 messages have been delivered in the last period, the count of messages to deliver in the next two periods is `0`.
 
-   ![Over-delivery occurred within a throttling period in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/throttling-limitation.svg)
+   ![Over-delivery occurred within a throttling period in Pulsar](../../../_assets/911d8f9991023cce35d47808.svg)
 
    :::

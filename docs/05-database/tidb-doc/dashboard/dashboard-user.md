@@ -43,7 +43,7 @@ TiDB Dashboard 与 TiDB 使用相同的用户权限体系和登录验证方式�
 
 如果登录 TiDB Dashboard 时指定的 SQL 用户未满足上述权限需求，则登录将失败，如下图所示：
 
-![insufficient-privileges](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dashboard/dashboard-user-insufficient-privileges.png)
+![insufficient-privileges](../../../_assets/47509c2b879cc9b9ac4f136d.webp)
 
 ## 示例：创建一个最小权限 SQL 用户用于登录 TiDB Dashboard
 

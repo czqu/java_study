@@ -1,4 +1,6 @@
 # 06 · 中间件（Middleware）
+> **图片说明（2027-01-01 更新）**：本目录文档引用的图片现已全部下载、压缩并集中存放在仓库根目录的 `docs/_assets/`，正文中的图片链接已改写为本地相对路径（离线可看图）。本文件及 `SOURCES.md` 中早先关于“图片外链 / 未落盘 / 需联网看图”的描述属于历史记录，不再适用；详情见根目录 `README.md`。
+
 
 本目录收录开源项目中**中间件**相关的文字资料，覆盖：消息队列（RocketMQ / Kafka / RabbitMQ / Pulsar / ActiveMQ）、RPC（Dubbo / gRPC）、注册中心与配置中心（Nacos / Apollo / ZooKeeper）、网络框架（Netty）、分布式事务（Seata / Hmily）、可观测性（SkyWalking / Prometheus / OpenTelemetry）、服务网格（Istio）、分库分表与数据网关（ShardingSphere）、缓存源码笔记（Redis）、流量治理与限流熔断（Sentinel）、分布式任务调度（XXL-JOB / PowerJob）、数据库 CDC 与增量订阅（Canal）、API 网关与微服务网关（APISIX / ShenYu）、Nginx 等。
 

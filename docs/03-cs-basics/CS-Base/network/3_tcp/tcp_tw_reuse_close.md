@@ -4,9 +4,9 @@
 
 上周有个读者在面试微信的时候，**被问到既然打开 net.ipv4.tcp_tw_reuse 参数可以快速复用处于 TIME_WAIT 状态的 TCP 连接，那为什么 Linux 默认是关闭状态呢？**
 
-![图片](https://img-blog.csdnimg.cn/img_convert/23f1aea82a0b7c37f1031524600626f1.png)
+![图片](../../../../_assets/db9d0693bde154e8d1fa5476.webp)
 
-![图片](https://img-blog.csdnimg.cn/img_convert/076e60b984028bf3ad762eb2bd7ed0f3.png)
+![图片](../../../../_assets/ae7c2120c18dae34f225888a.webp)
 
 好家伙，真的问好细节！
 
@@ -20,13 +20,13 @@
 
 是解决部分问题，但是不能完全解决，接下来，我跟大家聊聊这个问题。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/d17df1a39a750c33948062ecfc9a8d32.png)
+![图片](../../../../_assets/5135e3b1d8063fe4322da075.webp)
 
 ## 什么是 TIME_WAIT 状态？
 
 TCP 四次挥手过程，如下图：
 
-![图片](https://img-blog.csdnimg.cn/img_convert/e973a17cb5b1092085ca1bbcd7083559.png)图片
+![图片](../../../../_assets/4e0ca7715ccf4b1656c44fc8.webp)图片
 
 - 客户端打算关闭连接，此时会发送一个 TCP 首部 `FIN` 标志位被置为 `1`的报文，也即 `FIN` 报文，之后客户端进入 `FIN_WAIT_1` 状态。
 - 服务端收到该报文后，就向客户端发送 `ACK` 应答报文，接着服务端进入 `CLOSED_WAIT` 状态。
@@ -66,13 +66,13 @@ MSL 与 TTL 的区别：MSL 的单位是时间，而 TTL 是经过路由跳数�
 
 给大家抓了一个包，下图中的 Seq 就是序列号，其中红色框住的分别是客户端和服务端各自生成的初始序列号。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/b70ee2f17636deeb3930010b6dcdabb7.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 通过前面我们知道，**序列号和初始化序列号并不是无限递增的，会发生回绕为初始值的情况，这意味着无法根据序列号来判断新老数据**。
 
 假设 TIME-WAIT 没有等待时间或时间过短，被延迟的数据包抵达后会发生什么呢？
 
-![图片](https://img-blog.csdnimg.cn/img_convert/f1ba45cdb7d772ccd12dc604dee26c91.png)
+![图片](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 
 
@@ -87,13 +87,13 @@ MSL 与 TTL 的区别：MSL 的单位是时间，而 TTL 是经过路由跳数�
 
 假设客户端没有 TIME_WAIT 状态，而是在发完最后一次回 ACK 报文就直接进入 CLOSED 状态，如果该  ACK 报文丢失了，服务端则重传的 FIN 报文，而这时客户端已经进入到关闭状态了，在收到服务端重传的 FIN 报文后，就会回 RST 报文。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/8016c9f9b875649a5ab8bdd245c34729.png)
+![图片](../../../../_assets/22c03d2c2379ad0699b8f7e3.webp)
 
 服务端收到这个 RST 并将其解释为一个错误（Connection reset by peer），这对于一个可靠的协议来说不是一个优雅的终止方式。
 
 为了防止这种情况出现，客户端必须等待足够长的时间，确保服务端能够收到 ACK，如果服务端没有收到 ACK，那么就会触发 TCP 重传机制，服务端会重新发送一个 FIN，这样一去一来刚好两个 MSL 的时间。
 
-![TIME-WAIT 时间正常，确保了连接正常关闭](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4/网络/TIME-WAIT连接正常关闭.drawio.png)
+![TIME-WAIT 时间正常，确保了连接正常关闭](../../../../_assets/c97d44af490955f5016c6161.webp)
 
 客户端在收到服务端重传的 FIN 报文时，TIME_WAIT 状态的等待时间，会重置回 2MSL。
 
@@ -126,7 +126,7 @@ MSL 与 TTL 的区别：MSL 的单位是时间，而 TTL 是经过路由跳数�
 
 试看下面的示例，假设 TCP 的发送窗口是 1 GB，并且使用了时间戳选项，发送方会为每个 TCP 报文分配时间戳数值，我们假设每个报文时间加 1，然后使用这个连接传输一个 6GB 大小的数据流。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/bf004909d9e44c3bc740737ced6731a0.png)
+![图片](../../../../_assets/0f83206b87be1016fc1e3e03.webp)
 
 32 位的序列号在时刻 D 和 E 之间回绕。假设在时刻 B 有一个报文丢失并被重传，又假设这个报文段在网络上绕了远路并在时刻 F 重新出现。如果 TCP 无法识别这个绕回的报文，那么数据完整性就会遭到破坏。
 
@@ -169,7 +169,7 @@ static bool tcp_validate_incoming(struct sock *sk, struct sk_buff *skb, const st
 
 假设有这样的场景，如下图：
 
-![](https://img-blog.csdnimg.cn/img_convert/0df2003d41ec0ef23844975a85cfb722.png)
+![](../../../../_assets/3090e716b1c51f15e636c7d6.webp)
 
 过程如下：
 
@@ -194,13 +194,13 @@ RFC 1323 提到说收历史的 RST 报文是极不可能，之所以有这样的
 
 一个 HTTP 请求其实很快的，比如我下面这个抓包，只需要 0.2 秒就完成了，远小于 MSL，所以延迟的 RST 报文存活是有可能的。
 
-![图片](https://img-blog.csdnimg.cn/img_convert/2ac40ca1757888b7154a2baa8bbb9885.png)
+![图片](../../../../_assets/20cdb18087f50ea3f08b2440.webp)
 
 ### 第二个问题
 
 开启 tcp_tw_reuse 来快速复用 TIME_WAIT 状态的连接，如果第四次挥手的 ACK 报文丢失了，服务端会触发超时重传，重传第三次挥手报文，处于 syn_sent 状态的客户端收到服务端重传第三次挥手报文，则会回 RST 给服务端。如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/network/tcp/tcp_tw_reuse第二个问题.drawio.png)
+![](../../../../_assets/a5e48fe54e5eeea181b1500f.webp)
 
 这时候有同学就问了，如果 TIME_WAIT 状态被快速复用后，刚好第四次挥手的 ACK 报文丢失了，那客户端复用 TIME_WAIT 状态后发送的 SYN 报文被处于 last_ack 状态的服务端收到了会发生什么呢？
 
@@ -223,4 +223,4 @@ tcp_tw_reuse 的作用是让客户端快速复用处于 TIME_WAIT 状态的端�
 
 最新的图解文章都在公众号首发，别忘记关注哦！！如果你想加入百人技术交流群，扫码下方二维码回复「加群」。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

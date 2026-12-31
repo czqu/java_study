@@ -124,7 +124,7 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 
 - AI视频介绍
 
-[![](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/jeecg_aivideo.png)](https://www.bilibili.com/video/BV1zmd7YFE4w)
+[![](../../../_assets/56bc071b6d2eb17241dca9c0.webp)](https://www.bilibili.com/video/BV1zmd7YFE4w)
 
 
 为什么选择JeecgBoot?
@@ -283,7 +283,7 @@ JeecgBoot平台提供了一套完善的AI应用管理系统模块，是一套类
 
 
 #### 微服务架构图
-![微服务架构图](https://jeecgos.oss-cn-beijing.aliyuncs.com/files/jeecgboot_springcloud2022.png "在这里输入图片标题")
+![微服务架构图](../../../_assets/183da8c1b7dca8c7037f09ef.webp "在这里输入图片标题")
 
 
 

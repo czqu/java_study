@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/doocs/leetcode"><img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/leetcode%40main/images/doocs-leetcode.png" alt="LeetCode-GitHub-Doocs"></a>
+  <a href="https://github.com/doocs/leetcode"><img src="../../_assets/0d8f539dccd91585839a4542.webp" alt="LeetCode-GitHub-Doocs"></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@ This project contains solutions for problems from LeetCode, "Coding Interviews (
 
 <table>
 <tr>
-<td width="180"><a href="https://apinebula.ai/ref/lMbidCQZ"><img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/leetcode%40main/images/sponsor-apinebula.png" alt="APINEBULA" width="150"></a></td>
+<td width="180"><a href="https://apinebula.ai/ref/lMbidCQZ"><img src="../../_assets/4d3c8bd7ff842df7805ab42a.webp" alt="APINEBULA" width="150"></a></td>
 <td>Thanks to APINEBULA for sponsoring this project! APINEBULA, an enterprise-grade AI aggregation platform under Galaxy Video Bureau, leverages extensive platform resources to provide developers, teams, and enterprises with stable, cost-effective access to large language model APIs. The platform integrates leading, full-powered models like Claude, GPT, and Gemini, allowing you to connect to the world's top AI models through a single API, with prices starting as low as 10% of the original cost. Designed for AI programming, Agent development, and business system integration, APINEBULA supports enterprise-grade high concurrency, formal contracts, corporate bank transfers, and invoicing services. Register via <a href="https://apinebula.ai/ref/lMbidCQZ">this link</a> and enter the "leetcode" promo code when topping up to get 10% off!</td>
 </tr>
 </table>
@@ -191,22 +191,22 @@ I'm looking for long-term contributors/partners to this repo! Send me [PRs](http
 1. See [`CONTRIBUTING.md`](/CONTRIBUTING.md), the org [CONTRIBUTING](https://github.com/doocs/.github/blob/main/CONTRIBUTING.md), or [GitHub Help](https://help.github.com/en) for more details.
 
 <div align="center">
-  <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/leetcode%40main/images/pr-en.svg" width="320px"/>
+  <img src="../../_assets/a53505a745e6464e6fe002e3.svg" width="320px"/>
 </div>
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=149001365&machine=basicLinux32gb&location=EastUs)
+[![Open in GitHub Codespaces](../../_assets/420ddeb50c67e8a211b122a8.svg)](https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=149001365&machine=basicLinux32gb&location=EastUs)
 
 ## Stargazers over time
 
 <p align="center">
-  <a href="https://github.com/doocs/leetcode/stargazers" target="_blank"><img src="https://raw.githubusercontent.com/doocs/leetcode/48529ea4cfe7a273fba2bf43747157e0fff9522e/images/starcharts.svg" alt="Stargazers over time" /></a>
+  <a href="https://github.com/doocs/leetcode/stargazers" target="_blank"><img src="../../_assets/95dc55a5d1579f363029b901.svg" alt="Stargazers over time" /></a>
 </p>
 
 ## Our Top Contributors
 
 This project exists thanks to all the people who contribute.
 
-<a href="https://github.com/doocs/leetcode/graphs/contributors" target="_blank"><img src="https://contrib.rocks/image?repo=doocs/leetcode&max=500" /></a>
+<a href="https://github.com/doocs/leetcode/graphs/contributors" target="_blank"><img src="../../_assets/517d12a82bde363db6d87715.svg" /></a>
 
 ## Copyright
 
@@ -221,7 +221,7 @@ If you find this project helpful, consider supporting us by buying us a coffee â
 
 We welcome everyone to add @yanglbme's personal WeChat (WeChat ID: YLB0109), with the note "leetcode". In the future, we will create algorithm and technology related discussion groups, where we can learn and share experiences together, and make progress together.
 
-| <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-yanglbme-en.png" width="260px" align="left"/> |
+| <img src="../../_assets/2ed2d3c520f24b745b34847d.webp" width="260px" align="left"/> |
 | --------------------------------------------------------------------------------------------------------------------------------- |
 
 ## License

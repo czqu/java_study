@@ -34,7 +34,7 @@ affinityAware:
 操作步骤：
 
 1. 在左侧一级菜单“流量管控”中选择“亲和路由”，点击新增规则；
-   <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="affinity-rule-list" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/affinity-rule/list.png"/>
+   <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="affinity-rule-list" src="../../../../../../../../_assets/b1e73643ba0fd5cb342fdca1.webp"/>
 2. 在 YAML 编辑器中按需修改 `scope`（`application` 或 `service`）、`key` 以及 `affinityAware`（`key`、`ratio`）配置；
-   <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="affinity-rule-editor" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/affinity-rule/editor.png"/>
+   <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="affinity-rule-editor" src="../../../../../../../../_assets/a981d7d2677c131a028c0046.webp"/>
 3. 保存后，规则会下发到配置中心并在列表中展示，可在列表中继续编辑或删除该规则。

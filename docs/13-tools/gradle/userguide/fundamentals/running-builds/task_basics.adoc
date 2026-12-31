@@ -17,7 +17,7 @@
 
 A task represents some *independent unit of work* that a build performs, such as compiling classes, creating a JAR, generating Javadoc, or publishing archives to a repository.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-5.png[]
+image::../../../../../_assets/06fcaa8f66e379654d56fbd7.webp[]
 
 Tasks are the building blocks of every Gradle build.
 

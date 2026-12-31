@@ -199,7 +199,7 @@ See <<sec:isolating_the_failing_phase>> to check whether the failure comes from 
 
 In a <<build_scans.adoc#build_scans,Build Scan>>, you can see a dependency tree and see which resolved dependency versions differed from what was requested by clicking the _Dependencies_ view and using the search functionality, specifying the resolution reason.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/troubleshooting-dependency-management-build-scan.png[]
+image::../../../../_assets/b663d500d26d49eceadf7aa9.webp[]
 
 The actual link:https://scans.gradle.com/s/sample/troubleshooting-userguide/dependencies?expandAll&filters=WzFd&toggled=W1swXSxbMF0sWzAsMF0sWzAsMV1d[Build Scan] with these filters applied is available to explore.
 
@@ -229,7 +229,7 @@ Using the Kotlin DSL, you can debug the build scripts themselves.
 
 The following video demonstrates how to debug an example build using IntelliJ IDEA.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/remote-debug-gradle.gif[]
+image::../../../../_assets/df5b0b731f20e75f90415b11.webp[]
 
 === Adding and changing logging
 
@@ -244,7 +244,7 @@ NOTE: The <<gradle_daemon.adoc#gradle_daemon,Gradle Daemon>> writes additional l
 `--info` logs explain why a task was executed, though a <<build_scans.adoc#build_scans,Build Scan>> does this in a searchable, visual way by going to the _Timeline_ view and clicking on the task you want to inspect.
 
 .Debugging incremental build with Build Scan
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/troubleshooting-task-execution-build-scan.png[]
+image::../../../../_assets/92a760487af657006bfb3304.webp[]
 
 You can learn what the task outcomes mean from <<more_about_tasks.adoc#sec:task_outcomes,this listing>>.
 
@@ -262,14 +262,14 @@ From the main menu, go to `View` > `Tool Windows` > `Gradle`.
 Then click the _Sync All Gradle Projects_ button on the tool window's toolbar.
 
 .Refreshing a Gradle project in IntelliJ IDEA
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/troubleshooting-refresh-intellij.png[]
+image::../../../../_assets/497c707a919470f549302b14.png[]
 
 === Refreshing Eclipse (using Buildship)
 
 If you're using link:https://projects.eclipse.org/projects/tools.buildship[Buildship] for the Eclipse IDE, you can re-synchronize your Gradle build by opening the "Gradle Tasks" view and clicking the "Refresh" icon, or by executing the `Gradle` > `Refresh Gradle Project` command from the context menu while editing a Gradle script.
 
 .Refreshing a Gradle project in Eclipse Buildship
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/troubleshooting-refresh-eclipse.png[]
+image::../../../../_assets/c971126c0b6f92153046c3fe.webp[]
 
 [[network_connection]]
 == Troubleshooting daemon connection issues

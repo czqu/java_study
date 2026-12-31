@@ -11,7 +11,7 @@ tags:
   - "Browsers"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0393-type-a-url-into-your-browser.png)
+![](../../../../_assets/b75be18817ba7b6471ad3a48.webp)
 
 The diagram above illustrates the steps.
 

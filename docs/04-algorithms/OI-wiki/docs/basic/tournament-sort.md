@@ -12,13 +12,13 @@
 
 以 **最小锦标赛排序树** 为例：
 
-![tournament-sort1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/tournament-sort1.svg)
+![tournament-sort1](../../../../_assets/c4b7cb47ca80b5cafb6aaa49.svg)
 
 待排序元素是叶子节点显示的元素．红色边表示每轮比较中较小元素的胜出路径．完成一次「锦标赛」即可选出这组元素的最小值．
 
 每轮比较 $n$ 个元素后可得到 $\left\lceil\dfrac{n}{2}\right\rceil$ 个「优胜者」，每一对中较小的元素进入下一轮比较．如果无法凑齐一对元素，则该元素直接进入下一轮比较．
 
-![tournament-sort2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/tournament-sort2.svg)
+![tournament-sort2](../../../../_assets/e47154549e61cb8d2c4a9710.svg)
 
 完成一次「锦标赛」后需要将选出的元素去除．直接将其设置为 $\infty$（这个操作类似 [堆排序](./heap-sort.md)），然后再次举行「锦标赛」选出次小的元素．
 

@@ -2,7 +2,7 @@
 
 ## 主题修改 
 
-![主题修改](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-a-theme-setting-1.jpg)
+![主题修改](../../_assets/70672df6c0993fa7648a5f7e.webp)
 
 > * 上图标注 1 所示为 IntelliJ IDEA 修改主题的地方，可以通过打开左上角的File -> Setting。在 Windows 系统上 IntelliJ IDEA 默认提供的主题有四套：`Darcula`、`IntelliJ`、`Windows`、`Alloy. IDEA Theme`。除了 `Darcula` 是黑色主题，其他三套都是以白色为背景的。
 > * 其他操作系统上不一定会也有四套主题的，主题的选择上大家根据自己喜好即可。改变主题需要重启 IntelliJ IDEA 方可看到效果。
@@ -11,7 +11,7 @@
 
 ### 主题字体修改
 
-![主题字体修改](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-b-font-setting-1.jpg)
+![主题字体修改](../../_assets/1e6b2ecf18c4d8f698e06e53.webp)
 
 > * 如上图标注 1 所示，IntelliJ IDEA 主题字体的修改要先勾选 `Override default fonts by` 。默认 IntelliJ IDEA 是不推荐修改的，但是由于字体是有分包含中文和不包含中文之分的，一般使用英文的国家是不需要额外担心乱码问题的，而我们需要。
 > * 字体的审美上每个人不一样，但是如上一段说的，这里的字体修改是需要知道一个前提的，那就是你选择的那个字体必须含有中文，比如微软雅黑和宋体这类是包含中文的，而 `Courier New` 和 `Monaco` 这类只是单纯的英文字体。
@@ -21,7 +21,7 @@
 
 ### 代码编辑字体修改
 
-![代码编辑字体修改](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-b-font-setting-2.jpg)
+![代码编辑字体修改](../../_assets/2b970189e15e8d2e23b115cd.webp)
 
 > * 如上图标注 1 所示，默认 IntelliJ IDEA 是不能直接在默认的代码模板上修改字体的，需要先 `Save As` 一份出来，然后才可以修改。这种设计在 IntelliJ IDEA 其他很多设置也是如此的，所以如果你还看到类似有 `Copy`、`Save As` 这类选项的按钮就要想到是此设计思想。
 > * 如上图标注 2 所示，勾选的 `Show only monospaced fonts` 表示筛选显示系统上的等宽字体。由于 Windows 系统上等宽字体并不多，勾选此选项出现的下拉字体可选择就很少。取消勾选之后，就可以显示系统上所有已安装的字体。
@@ -31,7 +31,7 @@
 
 ### 控制台输出字体修改
 
-![控制台输出字体修改](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-b-font-setting-3.jpg)
+![控制台输出字体修改](../../_assets/a7f31f6c4c1c2849b7b72dc9.webp)
 
 > * 如上图为控制台输出内容字体修改，有很多 IntelliJ IDEA 新人在做输出的时候出现乱码原因就是因为没有在这里进行设置。
 > * *控制台输出字体* 修改的原理跟 *代码编辑字体修改* 是一样的，所以这里不进行讲解。
@@ -40,7 +40,7 @@
 
 ### 编辑区主题介绍
 
-![编辑区主题介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-c-code-theme-setting-1.jpg)
+![编辑区主题介绍](../../_assets/81c9789efe75b29f9a474231.webp)
 
 > * 编辑区主题，也就是代码书写区的主题修改。基本上大家在 `General` 上都有对此进行小修小改，我下面也主要介绍下我个人在 `General` 上常修改的一些地方，其他特性的颜色修改我一般默认，但是修改方法原理一样。
 > * 如上图红圈下拉所示，展示的是我当前电脑可以选择的编辑区主题。
@@ -52,7 +52,7 @@
 
 ### 编辑区主题细节修改
 
-![编辑区主题细节修改](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-c-code-theme-setting-2.jpg)
+![编辑区主题细节修改](../../_assets/381a614c98170da9e431faef.webp)
 
 > * 上图标注 1 为可修改的通用细节内容
 > * 上图标注 2 为可修改属性，其中并不是每个细节都可以修改所有属性的。比如细节：`Default text` 是可以勾选 `Bold`，而 `Caret row` 则是无法勾选 `Bold`，因为只有文本才有加粗的属性需求。
@@ -67,14 +67,14 @@
 
 ## 文件编码修改
 
-![文件编码修改](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-d-encoding-setting-1.jpg)
+![文件编码修改](../../_assets/b715388472a8700ef9d216f4.webp)
 
 > * 上图标注 1 所示，IDE 的编码默认是 `UTF-8`，`Project Encoding` 虽然默认是 `GBK`，但是一般我都建议修改为 `UTF-8`。
 > * 上图标注 2 所示，IntelliJ IDEA 可以对 `Properties` 文件进行专门的编码设置，一般也建议改为 `UTF-8`，其中有一个重点就是属性 `Transparent native-to-ascii conversion`，
 > * 上图标注 3 所示，对于 `Properties` 文件，重要属性 `Transparent native-to-ascii conversion` 主要用于转换 `ascii`，一般都要勾选，不然 `Properties` 文件中的注释显示的都不会是中文。
 > * 上图标注 4 所示，IntelliJ IDEA 除了支持对整个 Project 设置编码之外，还支持对目录、文件进行编码设置。如果你要对目录进行编码设置的话，可能会出现需要 `Convert` 编码的弹出操作选择，**强烈建议** 在转换之前做好文件备份，不然可能出现转换过程变成乱码，无法还原。
 
-![文件编码修改](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-d-encoding-setting-2.gif)
+![文件编码修改](../../_assets/cb4e8fe6c5eaaca61cf7b624.webp)
 
 > * 如上图演示，对单独文件的编码修改还可以点击右下角的编码设置区。如果代码内容中包含中文，则会弹出演示中的操作选择。
 >
@@ -93,7 +93,7 @@
 
 ## Tomcat 控制台输出乱码
 
-![Tomcat 控制台输出乱码](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/x-e-encoding-setting-1.jpg)
+![Tomcat 控制台输出乱码](../../_assets/c9cee34a014a0a5845dd14a1.webp)
 
 - 如果你的 Tomcat 控制台输出乱码，并且你已经保证了本文上面的控制台字体设置你设置的字体包含中文，那你还可以尝试下在 Tomcat 的 VM 参数上加上：`-Dfile.encoding=UTF-8`
 - 如果你是 Mac 系统，很有可能是需要的。

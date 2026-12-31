@@ -18,11 +18,11 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 k9s 遵循清晰的架构模式，将 UI 展示、Kubernetes 资源访问和应用逻辑分离。下图展示了主要架构组件及其交互关系。
 
-![k9s 架构总览：CLI、核心组件与资源管理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/k9s/k9s-architecture-overview.svg)
+![k9s 架构总览：CLI、核心组件与资源管理](../../../../_assets/b1d3583b62abd9342ac27f44.svg)
 
 应用启动流程如下：
 
-![k9s 应用启动流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/k9s/k9s-startup-sequence.svg)
+![k9s 应用启动流程](../../../../_assets/ee615b0aa5bb6ce1a524366d.svg)
 
 ## 核心组件解析
 
@@ -32,25 +32,25 @@ k9s 通过模块化设计实现高效的资源管理和用户交互，以下为�
 
 命令系统解释用户输入并将其转换为操作，支持导航、过滤和 Kubernetes 操作。
 
-![k9s 命令系统：从输入到执行](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/k9s/k9s-command-system.svg)
+![k9s 命令系统：从输入到执行](../../../../_assets/5ca81fc19a5e33601b96a4fc.svg)
 
 ### 配置系统
 
 k9s 使用分层配置系统，结合全局默认值、用户偏好和上下文特定设置。
 
-![k9s 配置系统：文件与参数到分层配置](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/k9s/k9s-config-system.svg)
+![k9s 配置系统：文件与参数到分层配置](../../../../_assets/6700040ffdf37fd439cddac8.svg)
 
 ### 资源视图系统
 
 k9s 通过统一的 `ResourceViewer` 接口表示不同的 Kubernetes 资源，Browser 是主要实现，用于显示表格数据。
 
-![k9s 资源视图类图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/k9s/k9s-resource-view-class.svg)
+![k9s 资源视图类图](../../../../_assets/5f1fca8a6553065907801a4b.svg)
 
 ### 数据访问层
 
 k9s 使用 DAO 模式抽象 Kubernetes 资源检索和操作。
 
-![k9s 数据访问层：Factory、Accessor 与 DAO](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/k9s/k9s-data-access-layer.svg)
+![k9s 数据访问层：Factory、Accessor 与 DAO](../../../../_assets/f36bc478be5216377ec2b75c.svg)
 
 ### 核心组件总览
 
@@ -279,7 +279,7 @@ aliases:
 
 k9s 通过配置文件、别名、热键和皮肤实现高度定制。
 
-![k9s 配置与定制：配置文件如何进入 App、命令与 UI](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/k9s/k9s-config-customization.svg)
+![k9s 配置与定制：配置文件如何进入 App、命令与 UI](../../../../_assets/daf02bf67a8099f18a2869ac.svg)
 
 ## 实用场景
 

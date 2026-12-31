@@ -17,7 +17,7 @@ Dubbo 缺省协议采用单一长连接和 NIO 异步通讯，适合于小数据
 
 反之，Dubbo 缺省协议不适合传送大数据量的服务，比如传文件，传视频等，除非请求量很低。
 
-![dubbo-protocol.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-protocol.jpg)
+![dubbo-protocol.jpg](../../../../../../../_assets/12c4b3307b2d8e34781626f3.webp)
 
 * Transporter: mina, netty, grizzy
 * Serialization: dubbo, hessian2, java, json

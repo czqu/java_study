@@ -11,7 +11,7 @@ tags:
   - Scalability
 ---
 
-![](https://assets.bytebytego.com/diagrams/0425-yt-massive-upload.png)
+![](../../../../_assets/fc0e8496c1e4849d12acc340.webp)
 
 YouTube handles 500+ hours of video content uploads every minute on average. How does it manage this?
 

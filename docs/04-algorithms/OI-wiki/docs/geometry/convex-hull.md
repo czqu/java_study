@@ -16,7 +16,7 @@
 
 凸包用最小的周长围住了给定的所有点．如果一个凹多边形围住了所有的点，它的周长一定不是最小，如下图．根据三角不等式，凸多边形在周长上一定是最优的．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/ch.svg)
+![](../../../../_assets/1f13dc7ac67c57ed3eaeb898.svg)
 
 ### Andrew 算法求凸包
 
@@ -38,7 +38,7 @@
 
 通常情况下不需要保留位于凸包边上的点，因此上面一段中 $\overrightarrow{S_2S_1}\times \overrightarrow{S_1P}<0$ 这个条件中的「$<$」可以视情况改为 $\le$，同时后面一个条件应改为 $>$．
 
-![Andrew](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/andrew.svg)
+![Andrew](../../../../_assets/51eb20c32c2819cff9819aff.svg)
 
 #### 实现
 
@@ -69,15 +69,15 @@ $$
 
 首先找到所有点中，纵坐标最小的一个点 $P$．根据凸包的定义我们知道，这个点一定在凸包上．然后将所有点按相对于点 $P$ 的极角排序．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/ch1.svg)
+![](../../../../_assets/f0f21c18175ff746b9203cb8.svg)
 
 和 Andrew 算法类似地，我们考虑从点 $P$ 出发，在凸包上逆时针走，那么我们经过的所有节点一定都是「左拐」的．形式化地说，对于凸包逆时针方向上任意连续经过的三个点 $P_1, P_2, P_3$，一定满足 $\overrightarrow{P_1 P_2} \times \overrightarrow{P_2 P_3} \ge 0$．
 
 新建一个栈用于存储凸包的信息，先将 $P$ 压入栈中，然后按照极角序依次尝试加入每一个点．如果进栈的点 $P_0$ 和栈顶的两个点 $P_1, P_2$（其中 $P_1$ 为栈顶）行进的方向「右拐」了，那么就弹出栈顶的 $P_1$，不断重复上述过程直至进栈的点与栈顶的两个点满足条件，或者栈中仅剩下一个元素，再将 $P_0$ 压入栈中．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/ch2.svg)
+![](../../../../_assets/d426318cb8346f725bc9900e.svg)
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/ch3.svg)
+![](../../../../_assets/0d59f0cbc82382ffcd50d0be.svg)
 
 ???+ note "代码实现"
     ```cpp
@@ -94,15 +94,15 @@ $$
 
 例如：对于点集 $P=\{(0,0),(-3,3),(2,1)\}$ 和点集 $Q=\{(0,0),(-1,3),(1,4),(2,2)\}$，
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/convex-hull1.svg)
+![](../../../../_assets/5bc424aa88647deedc83750a.svg)
 
 将 $P$ 沿 $Q$ 的每个向量平移：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/convex-hull2.svg)
+![](../../../../_assets/a2f65af6f858ccc4f9e49202.svg)
 
 不难发现新图形也是一个 **凸包**：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/geometry/images/convex-hull3.svg)
+![](../../../../_assets/15a742efc32442ca2baec68a.svg)
 
 ### 性质
 

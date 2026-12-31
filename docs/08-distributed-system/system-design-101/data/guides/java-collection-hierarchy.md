@@ -11,7 +11,7 @@ tags:
   - "Data Structures"
 ---
 
-![Java Collection Hierarchy](https://assets.bytebytego.com/diagrams/0240-java-collection.png)
+![Java Collection Hierarchy](../../../../_assets/72e28dc55fd7721871ea4d39.webp)
 
 Are you familiar with the Java Collection Framework?
 

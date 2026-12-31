@@ -1,5 +1,5 @@
 <div align="center">
-    <img alt="logo" src="https://raw.githubusercontent.com/xuchengsheng/spring-reading/9911cbb4df107d3a1d87214b137af9871e21525f/image/banner.png" style="height: 80px">
+    <img alt="logo" src="../../_assets/cc2e31b30f11d2ef93135c2b.webp" style="height: 80px">
 </div>
 <div align="center">
     <h2>深入Spring，从源码开始！</h2>
@@ -15,7 +15,7 @@
     <img src="https://visitor-badge.lithub.cc/badge?page_id=github.com/xuchengsheng&left_text=Visitors" alt="Visitor Badge"/>
     <img src="https://img.shields.io/badge/WeChat-spring_reading-%2307C160?logo=wechat" alt="Wechat Badge"/>
     <a href="https://blog.csdn.net/duzhuang2399"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fblog.csdn.net%2Fduzhuang2399&query=%2F%2F*%5B%40id%3D%22userSkin%22%5D%2Fdiv%5B1%5D%2Fdiv%5B2%5D%2Fdiv%5B1%5D%2Fdiv%2Fdiv%5B2%5D%2Fdiv%5B1%5D%2Fdiv%5B1%5D%2Fdiv%5B2%5D%2Fspan&logo=C&logoColor=red&label=CSDN&color=red&cacheSeconds=3600" alt="CSDN Badge"></a>
-        <a href="https://hellogithub.com/repository/f43b683fa175499ca3af4e9b1684e88b" target="_blank"><img src="https://api.hellogithub.com/v1/widgets/recommend.svg?rid=f43b683fa175499ca3af4e9b1684e88b&claim_uid=AVv4KeNnZs2Ig3a&theme=small" alt="Featured｜HelloGitHub"/></a>
+        <a href="https://hellogithub.com/repository/f43b683fa175499ca3af4e9b1684e88b" target="_blank"><img src="../../_assets/854ab1315b68248f3a6a945e.svg" alt="Featured｜HelloGitHub"/></a>
 </p>
 <p align="center">
     ⚡ <a href="#技术">技术</a>
@@ -261,7 +261,7 @@
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=xuchengsheng/spring-reading&type=Date&theme=dark" />
    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=xuchengsheng/spring-reading&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=xuchengsheng/spring-reading&type=Date" />
+   <img alt="Star History Chart" src="../../_assets/d8592f0d646ad0a682c30272.svg" />
  </picture>
 
 ## 🎉Stargazers
@@ -276,9 +276,9 @@
 
 作者晚上还要写博客✍️,平时还需要工作💼,如果帮到了你可以请作者吃个盒饭🥡
 <div>
-<img alt="logo" src="https://raw.githubusercontent.com/xuchengsheng/spring-reading/9911cbb4df107d3a1d87214b137af9871e21525f/image/WeChatPay.png" style="width: 260px;height: 280px">
+<img alt="logo" src="../../_assets/e2c2f3a56ef3c44ea85249bb.webp" style="width: 260px;height: 280px">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img alt="logo" src="https://raw.githubusercontent.com/xuchengsheng/spring-reading/9911cbb4df107d3a1d87214b137af9871e21525f/image/Alipay.png" style="width: 260px;height: 280px">
+<img alt="logo" src="../../_assets/6db889f2d8b148be3e887c51.webp" style="width: 260px;height: 280px">
 </div>
 
 ## 👥**关注公众号**
@@ -286,5 +286,5 @@
 关注后，回复关键字 **“加群”**，即可加入我们的技术交流群，与更多开发者一起交流学习。
 
 <div>
-<img alt="logo" src="https://raw.githubusercontent.com/xuchengsheng/spring-reading/9911cbb4df107d3a1d87214b137af9871e21525f/image/wechat-mp.png" style="height: 220px">
+<img alt="logo" src="../../_assets/a6e394606beb123557c7a08e.webp" style="height: 220px">
 </div>

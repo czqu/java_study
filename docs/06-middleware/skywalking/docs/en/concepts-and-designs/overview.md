@@ -52,7 +52,7 @@ services are detected by k8s monitoring and Istio mesh, this hierarchy relations
 ## Architecture
 SkyWalking is logically split into four parts: Probes, Platform backend, Storage and UI.
 
-<img src="https://skywalking.apache.org/images/home/architecture_2160x720.png?t=20220617"/>
+<img src="../../../../../_assets/f246e606002ffcec05e4429e.webp"/>
 
 - **Probe**s collect telemetry data, including metrics, traces, logs and events in various formats(SkyWalking, Zipkin, OpenTelemetry, Prometheus, Zabbix, etc.)
 - **Platform backend** supports data aggregation, analysis and streaming process covers traces, metrics, logs and events. Work as Aggregator Role, Receiver Role or both.

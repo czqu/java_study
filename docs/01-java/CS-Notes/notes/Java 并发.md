@@ -273,7 +273,7 @@ public static void main(String[] args) {
 
 例如核心线程数为 2、最大线程数为 4、队列容量为 2，依次提交 7 个各执行 1 秒的任务：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/thread-pool.png" width="700px"/> </div><br>
+<div align="center"> <img src="../../../_assets/4554886c715a3ed9cfeb5d2d.webp" width="700px"/> </div><br>
 
 ```java
 ThreadPoolExecutor pool = new ThreadPoolExecutor(2, 4, 60, TimeUnit.SECONDS,
@@ -1101,7 +1101,7 @@ for (int i = 0; i < 3; i++) {
 
 与操作系统的[进程状态](计算机操作系统%20-%20进程管理.md#进程状态的切换)对照：RUNNABLE 包含了就绪和运行；平台线程处于 BLOCKED、WAITING、TIMED_WAITING 时，在操作系统层面通常都是阻塞，区别只在等待的原因。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-thread-states.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/486a42b711cd8bb56d9e6407.webp" width="760px"/> </div><br>
 
 ### 新建（NEW）
 
@@ -1199,13 +1199,13 @@ t1.join(); t2.join();
 
 等待队列是一个带哑头节点的双向链表，下图是 t1 先入队、t2 后入队时的三步（JDK 21 实测，见[附录 A15](#a15-aqs-等待队列的获取顺序)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-aqs-queue.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/e816e4b04a9dcab31d56ef97.webp" width="760px"/> </div><br>
 
 用双向链表是因为 next 用于释放时找到要唤醒的后继，prev 用于判断前驱是不是头节点、取消时跳过已取消的前驱。这是 JDK 14 改写 AQS 之后的实现。JDK 8 的资料中常见的 waitStatus（在前驱节点上记 SIGNAL，表示后继需要唤醒）和释放时从 tail 向前查找后继，在 JDK 21 中改为节点自己的 WAITING 状态位和 signalNext(head)：释放时直接唤醒 head 的后继，已取消的节点由 cleanQueue() 摘除。
 
 ReentrantLock 的每个 Condition 还有自己的条件队列：await() 释放锁并进入条件队列，signal() 把节点移到等待队列，被移过去的线程要重新获得锁才能从 await() 返回（JDK 21 实测，见[附录 A15](#a15-aqs-等待队列的获取顺序)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-aqs-condition.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/ea09b467033c449e63a7986d.webp" width="760px"/> </div><br>
 
 公平锁与非公平锁的区别在于获取锁之前是否先看队列，等待队列本身是先进先出的。下面是公平锁加锁的代码（JDK 21 源码，有简化）：
 
@@ -1242,7 +1242,7 @@ CountDownLatch、Semaphore 等也基于 AQS，只是对 state 的解释不同：
 
 计数器就是 AQS 的 state，计数大于 0 时每次调用 countDown() 方法会让计数器的值减 1（归零后再次调用没有效果），减到 0 的时候，那些因为调用 await() 方法而在等待的线程就会被唤醒。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-countdownlatch.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f317abbcc20e5abd0e569505.webp" width="760px"/> </div><br>
 
 ```java
 public class CountdownLatchExample {
@@ -1300,7 +1300,7 @@ public CyclicBarrier(int parties) {
 }
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-cyclicbarrier.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/361d2ca1f6baaf682adf6031.webp" width="760px"/> </div><br>
 
 ```java
 public class CyclicBarrierExample {
@@ -1583,7 +1583,7 @@ public class ForkJoinPool extends AbstractExecutorService
 
 ForkJoinPool 实现了工作窃取算法来提高 CPU 的利用率。每个线程都维护了一个双端队列，用来存储需要执行的任务。工作窃取算法允许空闲的线程从其它线程的双端队列中窃取一个任务来执行。默认模式下，线程从自己队列的一端按 LIFO 取最新放入的任务，窃取者从另一端按 FIFO 取最早放入的任务，以减少竞争（asyncMode 为 true 时本地也采用 FIFO）。例如下图中，Thread2 从 Thread1 的队列中窃取最早的 Task1，Thread1 自己取出 Task3 执行。但是如果队列中只有一个任务或多个窃取者同时窃取时仍会发生竞争。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-work-stealing.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/849f577869ebe8eaa860aa62.webp" width="760px"/> </div><br>
 
 ## 九、线程不安全示例
 
@@ -1642,7 +1642,7 @@ Java 内存模型（Java Memory Model, JMM）规定了一个线程对共享变�
 
 加入高速缓存带来了一个新的问题：缓存一致性。如果多个缓存共享同一块主内存区域，那么多个缓存的数据可能会不一致，需要一些协议来解决这个问题。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-cpu-cache.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/05f0ac9b9e41efa8f373af41.webp" width="760px"/> </div><br>
 
 早期 Java 内存模型（JDK 5 之前）用类似的结构抽象描述线程之间的可见性：所有的变量都存储在主内存中，每个线程还有自己的工作内存，保存了该线程使用的变量的主内存副本拷贝。这里的变量指实例字段、静态字段和数组元素，不包括局部变量，局部变量不会在线程之间共享。
 
@@ -1650,13 +1650,13 @@ Java 内存模型（Java Memory Model, JMM）规定了一个线程对共享变�
 
 在该抽象模型中，线程只能直接操作工作内存中的变量，不同线程之间的变量值传递需要通过主内存来完成。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-jmm.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/cee826fb69585044e8d84006.webp" width="760px"/> </div><br>
 
 ### 内存间交互操作
 
 Java 内存模型定义了 8 个操作来完成主内存和工作内存的交互操作。这种描述来自 JDK 5 之前的规范，现在的规范改用下文的先行发生（happens-before）关系来定义，但它仍然便于理解变量在主内存和工作内存之间的传递。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-jmm-ops.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/3225ef83703b55c3c1414b3f.webp" width="760px"/> </div><br>
 
 - read：把一个变量的值从主内存传输到工作内存中；
 - load：在 read 之后执行，把 read 得到的值放入工作内存的变量副本中；
@@ -1681,11 +1681,11 @@ Java 内存模型定义了 8 个操作来完成主内存和工作内存的交互
 
 下图演示了两个线程同时对 cnt 进行操作，load、assign、store 这一系列操作整体上看不具备原子性，那么在 T1 修改 cnt 并且还没有将修改后的值写入主内存，T2 依然可以读入旧值。这两个线程虽然执行了两次自增运算，但是主内存中 cnt 的值最后为 1 而不是 2。因此对 int 类型读写操作满足原子性只是说明 load、assign、store 这些单个操作具备原子性。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-cnt-race.png" width="780px"/> </div><br>
+<div align="center"> <img src="../../../_assets/41f174b248626cc88de6e283.webp" width="780px"/> </div><br>
 
 AtomicInteger 的 incrementAndGet() 能保证自增操作的原子性，实现见 [AtomicInteger](#2-atomicinteger)。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-atomic-cas.png" width="780px"/> </div><br>
+<div align="center"> <img src="../../../_assets/bcc6cac1a712c4058c8f8316.webp" width="780px"/> </div><br>
 
 使用 AtomicInteger 重写之前线程不安全的代码之后得到以下线程安全实现，main() 与[线程不安全示例](#九线程不安全示例)相同，只把 example 换成 AtomicExample：
 
@@ -1770,31 +1770,31 @@ JDK 5（JSR-133）起，Java 内存模型用先行发生（happens-before）关�
 
 在一个线程内，在程序前面的操作先行发生于后面的操作。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-hb-program-order.png" width="340px"/> </div><br>
+<div align="center"> <img src="../../../_assets/b70b347593bfc89e28fff21f.webp" width="340px"/> </div><br>
 
 #### 2. 管程锁定规则
 
 一个 unlock 操作先行发生于后面对同一个锁的 lock 操作。管程（monitor）在这里指 synchronized 的对象锁，见[管程](计算机操作系统%20-%20进程管理.md#4-管程)。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-hb-monitor.png" width="600px"/> </div><br>
+<div align="center"> <img src="../../../_assets/af73fa454ddcb45b3b399622.webp" width="600px"/> </div><br>
 
 #### 3. volatile 变量规则
 
 对一个 volatile 变量的写操作先行发生于后面对这个变量的读操作。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-hb-volatile.png" width="600px"/> </div><br>
+<div align="center"> <img src="../../../_assets/effe3898f2ce5fe8065bd8a8.webp" width="600px"/> </div><br>
 
 #### 4. 线程启动规则
 
 Thread 对象的 start() 方法调用先行发生于此线程的每一个动作。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-hb-start.png" width="600px"/> </div><br>
+<div align="center"> <img src="../../../_assets/116ad605f6e3284281ac73ce.webp" width="600px"/> </div><br>
 
 #### 5. 线程加入规则
 
 线程中的所有操作先行发生于其它线程检测到它已经结束，例如从它的 join() 成功返回，或者调用它的 isAlive() 返回 false。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-hb-join.png" width="600px"/> </div><br>
+<div align="center"> <img src="../../../_assets/345b89ad01ac8a083b493c1a.webp" width="600px"/> </div><br>
 
 #### 6. 线程中断规则
 
@@ -1825,7 +1825,7 @@ volatile 变量单次的读、写是原子的（包括 long、double），但它
 
 在 HotSpot 的常见实现中，这两项保证由即时编译器和处理器共同完成：即时编译器按规则保留 volatile 字段的读写、不做上面禁止的重排序，并在读写前后插入内存屏障，禁止处理器重排序（ARM 的指令为 JDK 21 实测，见[附录 A24](#a24-volatile-的自增与机器码)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-volatile-barrier.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/2f114e5c39a5638bd09053cd.webp" width="760px"/> </div><br>
 
 HotSpot 有客户端编译器 C1 和服务端编译器 C2 两个即时编译器，C1 编译快、优化少，C2 优化程度高。表中 ARM 的指令是 C2 编译后的结果，C1 编译的代码在 ARM 上仍用普通的读写加 dmb 屏障指令。
 
@@ -1990,7 +1990,7 @@ public class LockFreeStack<T> {
 
 例如下图，线程 1 出栈时执行完 next = old.next 后被挂起，期间栈从 A → B → C 变成了 A → D → C，线程 1 的 CAS(栈顶, A, B) 仍然成功，D 丢失了（JDK 21 实测，见[附录 A9](#a9-aba-与-atomicstampedreference)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-aba-stack.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/a16ff8c1d597033a5c3aad67.webp" width="760px"/> </div><br>
 
 在 Java 中，线程 1 持有 A 的引用，A 不会被回收，新建的节点不可能与 A 是同一个对象，所以只有把弹出的节点重新压栈、复用节点时才会出现这种情况。
 
@@ -2006,7 +2006,7 @@ J.U.C 包提供了一个带版本号的原子引用类 AtomicStampedReference �
 
 以库存 10、版本号 1 的商品为例，两个请求各买一件：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-optimistic-pessimistic.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/9be0b37449b121a94fb7462a.webp" width="760px"/> </div><br>
 
 悲观锁的 SELECT ... FOR UPDATE 要在事务中执行，锁持有到事务提交，加锁范围见 [Next-Key Locks](数据库系统原理.md#next-key-locks)。乐观锁的检查写在 UPDATE 的条件中，影响 0 行就重新读取再试：
 
@@ -2119,7 +2119,7 @@ public class ThreadLocalExample1 {
 
 它所对应的底层结构图为：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/jc-threadlocal.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/02297b39f4d8bb2bc37b6695.webp" width="760px"/> </div><br>
 
 每个 Thread 都有一个用于保存普通 ThreadLocal 数据的 threadLocals 字段，初始为 null，首次保存值时才按需创建 ThreadLocalMap 对象（InheritableThreadLocal 使用独立的 inheritableThreadLocals 字段）。
 
@@ -2279,13 +2279,13 @@ JDK 1.6 引入了偏向锁，加上此前已有的轻量级锁，锁拥有了四
 
 以下是 JDK 8 中 64 位 HotSpot 虚拟机对象头的内存布局，这些数据被称为 Mark Word。末尾两位的锁标志和倒数第 3 位的偏向标志区分了五种状态：上面的四种，以及 GC 时使用的标记状态。偏向锁的实现在 JDK 18 中删除，JDK 21 的 Mark Word 中倒数第 3 位不再使用，只靠末尾两位区分无锁、轻量级锁、重量级锁和 GC 标记。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/markword.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/f62543dacaedaf811eea9297.webp" width="760px"/> </div><br>
 
 轻量级锁是相对于传统的重量级锁而言的：绝大部分的锁在整个同步周期内都不存在竞争，所以先用 CAS 操作加锁，CAS 失败了再改用互斥量，避免每次都付出互斥量的开销。
 
 下图左侧是一个线程的虚拟机栈，其中有一部分称为 Lock Record 的区域，这是在轻量级锁运行过程创建的，用于存放锁对象的 Mark Word。而右侧就是一个锁对象，包含了 Mark Word 和其它信息。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/lock-record.png" width="720px"/> </div><br>
+<div align="center"> <img src="../../../_assets/248214685372a16ce6134bfb.webp" width="720px"/> </div><br>
 
 当尝试获取一个锁对象时，如果锁对象标记为 0 01，说明锁对象的锁未锁定（unlocked）状态。此时虚拟机在当前线程的虚拟机栈中创建 Lock Record，然后使用 CAS 操作将对象的 Mark Word 更新为 Lock Record 指针。如果 CAS 操作成功了，那么线程就获取了该对象上的锁，并且对象的 Mark Word 的锁标记变为 00，表示该对象处于轻量级锁状态。
 
@@ -2313,7 +2313,7 @@ synchronized 设计锁升级，是因为重量级锁的代价在阻塞和唤醒�
 
 下图是这个过程中 Mark Word 的变化（JDK 21 实测，见[附录 A10](#a10-锁状态与监视器的回收)）：
 
-<div align="center"> <img src="https://raw.githubusercontent.com/CyC2018/CS-Notes/fee5d2f7394c75bd5fb61b110c05a12a1b64c30c/notes/pics/lock-states.png" width="760px"/> </div><br>
+<div align="center"> <img src="../../../_assets/6bdeaeb6ed08152d28075f26.webp" width="760px"/> </div><br>
 
 JDK 15 之前，无锁和轻量级锁之间还有偏向锁，其它线程来加锁时往往要先[撤销偏向](#偏向锁)（涉及存活线程栈检查时需进入安全点），代价很高。偏向锁的收益主要来自 Vector、Hashtable 这类每个方法都加锁、实际只被一个线程使用的旧代码，又让 JVM 的同步代码很复杂，所以 JDK 15 起被默认禁用（JEP 374），之后被移除。
 

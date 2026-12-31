@@ -7,7 +7,7 @@ For an agent built on a `ChatClient`, the backbone of the harness is the client'
 Every call runs through the chain, and only its last advisor calls the model: every other advisor is part of the harness.
 The chain also connects the harness to what lies outside it, such as tools, MCP servers, the session store and vector stores.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-agent-harness.svg["Agent = Model + Harness: the advisor chain of a ChatClient and what it calls form the harness, and the chat model is outside it",700,opts=inline]
+image::../../../../../../../../../../_assets/005f380d4f5eb30a4ca9785b.svg["Agent = Model + Harness: the advisor chain of a ChatClient and what it calls form the harness, and the chat model is outside it",700,opts=inline]
 
 Building an agent on a `ChatClient` therefore means choosing its advisors and its tools.
 The following table maps the responsibilities of a harness to Spring AI:

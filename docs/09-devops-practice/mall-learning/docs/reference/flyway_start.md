@@ -21,14 +21,14 @@ Flyway具有如下特点：
 使用Flyway时我们需要编写好数据库迁移的SQL脚本，比如`	V1__Initial_Setup.sql`中初始化了三种表，`V2__First_Changes.sql`中又新增了两种表。Flyway会创建`flyway_schema_history`表，用于存储这些SQL脚本的执行情况，从而对数据库进行版本控制。当我们使用Flyway进行数据库迁移时，Flyway会根据`flyway_schema_history`表中的记录，自行决定需要执行哪些SQL脚本，从而实现数据库迁移。
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_01.png)
+![](../../../../_assets/cfc1034fb122c100201e21db.webp)
 
 ### 脚本命名规范
 
 在创建Flyway的SQL脚本时，有些命名规范需要遵守，这些命名规范决定了Flyway执行脚本的顺序和方式，可以先参考下面的示意图。
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_02.png)
+![](../../../../_assets/32a24f1db5af92091726f90b.png)
 
 为了能被Flyway正确执行，SQL迁移脚本需要遵循如下规范：
 
@@ -55,12 +55,12 @@ Flyway具有如下特点：
 - 首先需要下载Flyway的命令行工具，下载社区版即可，下载地址：https://flywaydb.org/download
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_03.png)
+![](../../../../_assets/75e920f0cef48faa53977b50.png)
 
 - 下载完成后进行解压，解压完成后目录结构如下；
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_04.png)
+![](../../../../_assets/cb0f6cd2ef297dd821d51e68.png)
 
 - 修改Flyway的配置文件`/conf/flyway.conf`，修改下数据库配置即可；
 
@@ -94,12 +94,12 @@ CREATE TABLE `ums_admin`
 - 使用`flyway migrate`命令进行数据迁移，此时我们会发现需要先使用`flyway baseline`命令创建保存迁移记录的表`flyway_schema_history`才行；
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_05.png)
+![](../../../../_assets/e310b8c053bd1df0a8b803e9.png)
 
 - 先使用`flyway baseline`命令，再使用`flyway migrate`命令，命令行会输出执行成功的信息；
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_06.png)
+![](../../../../_assets/7b5dcf39514322c4a961ace6.png)
 
 - 在`\sql`目录下添加SQL执行脚本，给`ums_admin`表添加一些数据，执行脚本为`V1.0.2__Add_ums_admin.sql`；
 
@@ -115,7 +115,7 @@ VALUES ('andy', '123456', 'andy@qq.com', '普通账号', 1);
 - 我们可以使用`flyway info`命令查看`flyway_schema_history`表中的数据迁移记录，可以发现`1.0.2`版本的更新还处于`Pending`状态，使用`flyway migrate`命令后变为`Success`；
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_07.png)
+![](../../../../_assets/172e83c0b8e0fefdb59f9fdc.png)
 
 - 我们可以创建可重复执行的SQL脚本，通常可以用来创建视图、存储过程、函数等，比如基于`ums_admin`表创建一个视图，执行脚本为`R__Ums_admin_view.sql`;
 
@@ -131,7 +131,7 @@ FROM ums_admin;
 - 使用`flyway migrate`命令可以重复执行（当R开头的脚本有变更时），该脚本会在所有`V`开头的脚本执行完成后执行；
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_08.png)
+![](../../../../_assets/0aca3908f363b3d2da87b221.png)
 
 - Flyway的回滚机制需要依赖SQL脚本，这里创建`U1.0.1__Create_ums_admin_table.sql`和`U1.0.2__Add_ums_admin.sql`两个回滚脚本；
 
@@ -148,7 +148,7 @@ DELETE FROM ums_admin;
 - 使用`flyway undo`命令可以执行回滚，很遗憾的是社区版本不支持回滚，看样子数据库升级之前还是得通过工具做好备份才行！
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_09.png)
+![](../../../../_assets/9c4d98e3bb55e6296f79122f.png)
 
 ## Maven插件
 
@@ -180,12 +180,12 @@ DELETE FROM ums_admin;
 - 在resouce目录下创建`db\migration`目录，将数据库升级使用的SQL脚本放入进去；
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_10.png)
+![](../../../../_assets/857b243d4cf9b5286d86cc8e.png)
 
 - Flyway的Maven插件支持如下几种命令；
 
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/flyway_start_11.png)
+![](../../../../_assets/ba02e3cc1a9feedef5bf12ff.png)
 
 - 双击`flyway:info`命令使用，输出如下内容，此方式与命令行工具使用基本没啥区别。
 

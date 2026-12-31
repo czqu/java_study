@@ -35,7 +35,7 @@ In plain words
 
 Sequence diagram
 
-![Tolerant Reader sequence diagrams](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/tolerant-reader/etc/tolerant-reader-sequence-diagram.png)
+![Tolerant Reader sequence diagrams](../../../_assets/cc177a3661ec9742652d1b4c.webp)
 
 ## Programmatic Example of Tolerant Reader Pattern in Java
 

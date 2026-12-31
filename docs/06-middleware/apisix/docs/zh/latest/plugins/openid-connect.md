@@ -203,7 +203,7 @@ admin_key=$(yq '.deployment.admin.admin_key[0].key' conf/config.yaml | sed 's/"/
 
 下图展示了实现授权码流程时不同实体之间的交互：
 
-![授权码流程图](https://static.api7.ai/uploads/2026/04/21/YNKYPd8l_1-authorization-code-flow.webp)
+![授权码流程图](../../../../../../_assets/8db8b1f886152b3b62972109.webp)
 
 当传入请求的头中或合适的会话 Cookie 中不包含访问令牌时，插件作为依赖方重定向到授权服务器以继续授权码流程。
 
@@ -497,7 +497,7 @@ PKCE 在 [RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636) 中定义。P
 
 下图展示了实现带 PKCE 的授权码流程时不同实体之间的交互：
 
-![带 PKCE 的授权码流程图](https://static.api7.ai/uploads/2026/04/21/LzQthDM5_2-pkce-flow.webp)
+![带 PKCE 的授权码流程图](../../../../../../_assets/638906b4fe26783834f6f2e4.webp)
 
 要使用 PKCE，在插件配置中将 `use_pkce` 设置为 `true`。同时确保已配置 IdP 客户端以使用 PKCE。
 
@@ -509,7 +509,7 @@ PKCE 在 [RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636) 中定义。P
 
 下图展示了实现客户端凭证流程时不同实体之间的交互：
 
-![客户端凭证流程图](https://static.api7.ai/uploads/2026/04/21/HvD0Qe34_3-client-credential-flow.webp)
+![客户端凭证流程图](../../../../../../_assets/27ce019b4b6a2a47cbf3e52c.webp)
 
 详见[实现客户端凭证授权](../tutorials/keycloak-oidc.md#实现-client-credential-grant)，获取使用 `openid-connect` 插件与 Keycloak 集成并使用客户端凭证流程的示例。
 
@@ -521,7 +521,7 @@ PKCE 在 [RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636) 中定义。P
 
 下图展示了实现带令牌内省的授权码流程时不同实体之间的交互：
 
-![带内省的客户端凭证流程图](https://static.api7.ai/uploads/2026/04/21/LWQa6pFl_4-introspection-flow.webp)
+![带内省的客户端凭证流程图](../../../../../../_assets/8bbfed27645241e9ba75a737.webp)
 
 详见[实现客户端凭证授权](../tutorials/keycloak-oidc.md#实现-client-credential-grant)，获取使用 `openid-connect` 插件与 Keycloak 集成并使用带令牌内省的客户端凭证流程的示例。
 
@@ -533,7 +533,7 @@ PKCE 在 [RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636) 中定义。P
 
 下图展示了实现密码流程时不同实体之间的交互：
 
-![密码流程图](https://static.api7.ai/uploads/2026/04/21/upuEwfeB_5-password-flow.webp)
+![密码流程图](../../../../../../_assets/03d49be33b9faa632bb8d137.webp)
 
 详见[实现密码授权](../tutorials/keycloak-oidc.md#实施-password-grant)，获取使用 `openid-connect` 插件与 Keycloak 集成并使用密码流程的示例。
 
@@ -543,7 +543,7 @@ PKCE 在 [RFC 7636](https://datatracker.ietf.org/doc/html/rfc7636) 中定义。P
 
 下图展示了实现带刷新令牌的密码流程时不同实体之间的交互：
 
-![带刷新令牌的密码授权流程图](https://static.api7.ai/uploads/2026/04/21/Te2eJDus_6-refresh-token-grant-flow.webp)
+![带刷新令牌的密码授权流程图](../../../../../../_assets/92f80433f097b04cab420626.webp)
 
 详见[刷新令牌](../tutorials/keycloak-oidc.md#refresh-token)，获取使用 `openid-connect` 插件与 Keycloak 集成并使用带令牌刷新的密码流程的示例。
 
@@ -553,7 +553,7 @@ OpenID Connect (OIDC) 中的 UserInfo 端点在 [OpenID Connect Core 1.0 第 5.3
 
 下图展示了在 APISIX 验证用户信息时，不同实体之间的交互过程。
 
-![用户信息流程图](https://static.api7.ai/uploads/2026/04/21/WU7wdpMu_7-user-info-flow.webp)
+![用户信息流程图](../../../../../../_assets/6b4b86534ef9b4e7843235f1.webp)
 
 当 `set_userinfo_header` 为 `true`（默认值）时，插件在 `X-Userinfo` 请求头中设置用户信息数据，上游服务可使用该数据进行进一步处理。
 
@@ -653,4 +653,4 @@ upstream sent too big header while reading response header from upstream
 
 如果你在授权码流程中启用了 PKCE，请确保你已配置 IdP 客户端以使用 PKCE。例如，在 Keycloak 中，你应在客户端的高级设置中配置 PKCE 挑战方法：
 
-![PKCE IdP 配置](https://static.api7.ai/uploads/2026/04/21/YhDIbbBO_8-pkce-idp-configuration.webp)
+![PKCE IdP 配置](../../../../../../_assets/ed653f5f86c2be0837b67807.webp)

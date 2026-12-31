@@ -12,7 +12,7 @@ tag:
 数据总线模式（译者：实际上，就是 Event-Bus 消息总线模式）允许在一个应用程序的组件之间收发消息/事件，而不需要这些组件相互感知，它们只需要知道所发送/接收的消息/事件的类型即可。
 
 ## 类图
-![data bus pattern uml diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/data-bus/etc/data-bus.urm.png "Data Bus pattern")
+![data bus pattern uml diagram](../../../../../_assets/050fc85192359e02a292d5e9.webp "Data Bus pattern")
 
 ## 适用场景
 可以在以下场景使用数据总线模式：

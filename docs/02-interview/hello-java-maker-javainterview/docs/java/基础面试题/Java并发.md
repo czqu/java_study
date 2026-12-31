@@ -127,7 +127,7 @@ https://juejin.cn/post/6844904119338024974#heading-17
 *   多个线程同时被阻塞，它们中的一个或者全部都在等待某个资源被释放。由于线程被无限期地阻塞，因此程序不可能正常终止。
 *   如下图所示，线程 A 持有资源 2，线程 B 持有资源 1，他们同时都想申请对方的资源，所以这两个线程就会互相等待而进入死锁状态。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bab440e1912~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/8e9f7ffd0d9c789649b9ffc1.webp)
 #### 形成死锁的四个必要条件是什么
 
 *   互斥条件：在一段时间内某资源只由一个进程占用。如果此时还有其它进程请求资源，就只能等待，直至占有资源的进程用毕释放。
@@ -234,7 +234,7 @@ public class CreateRunnable {
 
 #### 线程的状态
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bab4672a149~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/cd08d1f96c2f2e76c8861f43.webp)
 
 *   新建(new)：新创建了一个线程对象。
 
@@ -561,7 +561,7 @@ Lock lock = new ReentrantLock();
 
 *   共享内存模型指的就是Java内存模型(简称JMM)，JMM决定一个线程对共享变量的写入时,能对另一个线程可见。从抽象的角度来看，JMM定义了线程和主内存之间的抽象关系：线程之间的共享变量存储在主内存（main memory）中，每个线程都有一个私有的本地内存（local memory），本地内存中存储了该线程以读/写共享变量的副本。本地内存是JMM的一个抽象概念，并不真实存在。它涵盖了缓存，写缓冲区，寄存器以及其他的硬件和编译器优化。
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bab46986d99~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/14da88753ff89ddb29384827.webp)
 
 *   从上图来看，线程A与线程B之间如要通信的话，必须要经历下面2个步骤：
     1.  首先，线程A把本地内存A中更新过的共享变量刷新到主内存中去。
@@ -569,7 +569,7 @@ Lock lock = new ReentrantLock();
 
 **下面通过示意图来说明线程之间的通信**
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bab7ff494ac~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/49fc94f2fd06125b262f6da7.webp)
 
 *   总结：什么是Java内存模型：java内存模型简称jmm，定义了一个线程对另一个线程可见。共享变量存放在主内存中，每个线程都有自己的本地内存，当多个线程同时访问一个数据的时候，可能本地内存没有及时刷新到主内存，所以就会发生线程安全问题。
 
@@ -602,7 +602,7 @@ r = a*a;      //语句4
 
 #### 重排序实际执行的指令步骤
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bab5818fe21~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/efb2de86cd707f181f8e8903.webp)
 
 1.  编译器优化的重排序。编译器在不改变单线程程序语义的前提下，可以重新安排语句的执行顺序。
 2.  指令级并行的重排序。现代处理器采用了指令级并行技术（ILP）来将多条指令重叠执行。如果不存在数据依赖性，处理器可以改变语句对应机器指令的执行顺序。
@@ -947,7 +947,7 @@ r = a*a;      //语句4
 
 构造参数图：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172babf4c562f1~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)`构造参数参数介绍：`<code class="copyable">corePoolSize 核心线程数量
+![在这里插入图片描述](../../../../../_assets/fddc0d893d03fc8150671d35.webp)`构造参数参数介绍：`<code class="copyable">corePoolSize 核心线程数量
 maximumPoolSize 最大线程数量
 keepAliveTime 线程保持时间，N个时间单位
 unit 时间单位（比如秒，分）
@@ -963,7 +963,7 @@ handler 线程池拒绝策略
 
 Executor工厂类如何创建线程池图：
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bab8fc18fd3~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/2f97a2248e0533b4d7d08dbe.webp)
 #### 线程池四种创建方式？
 
 *   **Java通过Executors（jdk1.5并发包）提供四种线程池，分别为：**
@@ -1161,7 +1161,7 @@ package com.lijie;
 
 *   先看ThreadPoolExecutor（线程池）这个类的构造参数
 
-    ![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bab8f7d464b~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)构造参数参数介绍：
+    ![在这里插入图片描述](../../../../../_assets/058a886bd050562c3db6f31e.webp)构造参数参数介绍：
 ```java
     corePoolSize 核心线程数量
     maximumPoolSize 最大线程数量
@@ -1210,7 +1210,7 @@ package com.lijie;
 
 #### 线程池的执行原理？
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bac2446a113~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/c885eddc0ca63cc98c69b3a5.webp)
 
 *   提交一个任务到线程池中，线程池的处理流程如下：
 
@@ -1277,15 +1277,15 @@ package com.lijie;
 
 *   Vector方法带上了synchronized关键字，是线程同步的
 
-1.  ArrayList添加方法源码![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bac57d8b760~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
-2.  Vector添加源码（加锁了synchronized关键字）![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bac5bc35f22~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+1.  ArrayList添加方法源码![在这里插入图片描述](../../../../../_assets/6201ed995682175bed5dc0a2.webp)
+2.  Vector添加源码（加锁了synchronized关键字）![在这里插入图片描述](../../../../../_assets/25b9afb3e736fde331ebe3a4.webp)
 
 #### 为什么HashTable是线程安全的？
 
 *   因为HasTable的内部方法都被synchronized修饰了，所以是线程安全的。其他的都和HashMap一样
 
-1.  HashMap添加方法的源码![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bac5c47d65f~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
-2.  HashTable添加方法的源码![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bac599568da~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+1.  HashMap添加方法的源码![在这里插入图片描述](../../../../../_assets/e899630d88e6d2bbb774885f.webp)
+2.  HashTable添加方法的源码![在这里插入图片描述](../../../../../_assets/44ed26495bbc3899617b8a8c.webp)
 
 #### 用过ConcurrentHashMap，讲一下他和HashTable的不同之处？
 
@@ -1309,7 +1309,7 @@ package com.lijie;
 
 *   Collections.synchronized * ：原理是什么，我猜的话是代理模式：[Java代理模式理解](https://link.juejin.cn?target=https%3A%2F%2Fblog.csdn.net%2Fweixin_43122090%2Farticle%2Fdetails%2F104883274 "https://blog.csdn.net/weixin_43122090/article/details/104883274")
 
-![在这里插入图片描述](https://p1-jj.byteimg.com/tos-cn-i-t2oaga2asx/gold-user-assets/2020/4/13/17172bac6e2aff60~tplv-t2oaga2asx-zoom-in-crop-mark:1304:0:0:0.awebp)
+![在这里插入图片描述](../../../../../_assets/68dc74e69affc35a983cf385.webp)
 #### Java 中 ConcurrentHashMap 的并发度是什么？
 
 *   ConcurrentHashMap 把实际 map 划分成若干部分来实现它的可扩展性和线程安全。这种划分是使用并发度获得的，它是 ConcurrentHashMap 类构造函数的一个可选参数，默认值为 16，这样在多线程情况下就能避免争用。

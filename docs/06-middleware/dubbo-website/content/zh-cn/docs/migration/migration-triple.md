@@ -80,7 +80,7 @@ public class IGreeter2Impl implements IWrapperGreeter {
 为保证兼容性，我们先将部分 provider 升级到 `dubbo3` 版本并使用 `dubbo` 协议。
 
 使用 `dubbo` 协议启动一个 [`Provider`](https://github.com/apache/dubbo-samples/tree/master/3-extensions/protocol/dubbo-samples-triple/src/main/java/org/apache/dubbo/sample/tri/migration/ApiMigrationDubboProvider.java) 和 [`Consumer`](https://github.com/apache/dubbo-samples/tree/master/3-extensions/protocol/dubbo-samples-triple/src/main/java/org/apache/dubbo/sample/tri/migration/ApiMigrationDubboConsumer.java) ,完成调用，输出如下:
-![result](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/dubbo3-tri-migration-dubbo-dubbo-result.png)
+![result](../../../../../../_assets/b090502971e9a9701924e989.webp)
 
 ###  同时使用 dubbo 和 triple 协议
 
@@ -88,13 +88,13 @@ public class IGreeter2Impl implements IWrapperGreeter {
 第二步, provider 提供双协议的方式同时支持 dubbo + tri 两种协议的客户端。
 
 结构如图所示:
-![strust](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-dubbo-tri-strust.png)
+![strust](../../../../../../_assets/cc9f23b8c6212453fdd723e4.webp)
 
 > 按照推荐升级步骤，provider 已经支持了tri协议，所以 dubbo3的 consumer 可以直接使用 tri 协议
 
 使用`dubbo`协议和`triple`协议启动[`Provider`](https://github.com/apache/dubbo-samples/tree/master/3-extensions/protocol/dubbo-samples-triple/src/main/java/org/apache/dubbo/sample/tri/migration/ApiMigrationBothProvider.java)和[`Consumer`](https://github.com/apache/dubbo-samples/tree/master/3-extensions/protocol/dubbo-samples-triple/src/main/java/org/apache/dubbo/sample/tri/migration/ApiMigrationBothConsumer.java),完成调用，输出如下:
 
-![result](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/dubbo3-tri-migration-both-dubbo-tri-result.png)
+![result](../../../../../../_assets/8fda59c30a2bb4c3c9c11aa0.webp)
 
 
 ### 仅使用 triple 协议
@@ -102,12 +102,12 @@ public class IGreeter2Impl implements IWrapperGreeter {
 当所有的 consuemr 都升级至支持 `Triple` 协议的版本后，provider 可切换至仅使用 `Triple` 协议启动 
 
 结构如图所示:
-![strust](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-only-tri-strust.png)
+![strust](../../../../../../_assets/be141156fcbd684e19225f5b.webp)
 
 [Provider](https://github.com/apache/dubbo-samples/tree/master/3-extensions/protocol/dubbo-samples-triple/src/main/java/org/apache/dubbo/sample/tri/migration/ApiMigrationTriProvider.java)
 和 [Consumer](https://github.com/apache/dubbo-samples/tree/master/3-extensions/protocol/dubbo-samples-triple/src/main/java/org/apache/dubbo/sample/tri/migration/ApiMigrationTriConsumer.java) 完成调用，输出如下:
 
-![result](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/dubbo3-tri-migration-tri-tri-result.png)
+![result](../../../../../../_assets/71a1178fe35b7471d2827994.webp)
 
 
 ### 实现原理
@@ -152,7 +152,7 @@ message TripleResponseWrapper {
 
 将编写好的 `.proto` 文件使用 `dubbo-compiler` 插件进行编译并编写实现类，完成方法调用：
 
-![result](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/dubbo3-tri-migration-tri-tri-result.png)
+![result](../../../../../../_assets/71a1178fe35b7471d2827994.webp)
 
 从上面升级的例子我们可以知道，`Triple` 协议使用 `protbuf` 对象序列化后进行传输，所以对于本身就是 `protobuf` 对象的方法来说，没有任何其他逻辑。
 
@@ -186,11 +186,11 @@ Stream 是 Dubbo3 新提供的一种调用类型，在以下场景时建议使�
 
 Stream 分为以下三种:
 - SERVER_STREAM(服务端流)
-![SERVER_STREAM](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-server-stream.png)
+![SERVER_STREAM](../../../../../../_assets/3c15dc408dd3c9cc2989ec7d.webp)
 - CLIENT_STREAM(客户端流)
-![CLIENT_STREAM](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-client-stream.png)
+![CLIENT_STREAM](../../../../../../_assets/6ba776054f4353416b12f34a.webp)
 - BIDIRECTIONAL_STREAM(双向流)
-![BIDIRECTIONAL_STREAM](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/tri/migrate-bi-stream.png)
+![BIDIRECTIONAL_STREAM](../../../../../../_assets/b409c0547679daafbd118519.webp)
 
 > 由于 `java` 语言的限制，BIDIRECTIONAL_STREAM 和 CLIENT_STREAM 的实现是一样的。
 

@@ -69,7 +69,7 @@ the Service (actually both a pull and a push/injection approach are supported). 
 hierarchical, meaning a ServiceRegistry can have a parent ServiceRegistry.  Services in one registry can depend on
 and utilize services in that same registry as well as any parent registries.
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/topical/registries/images/registry_hierarchy.jpg[ServiceRegistry UML,align="center"]
+image::../../../../../../../../_assets/8d546f472752d50e94d98b3c.webp[ServiceRegistry UML,align="center"]
 
 
 == ServiceBinding

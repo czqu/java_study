@@ -56,7 +56,7 @@ _bindings_. Then the broker either delivers messages to
 consumers subscribed to queues, or consumers
 fetch/pull messages from queues on demand.
 
-![Publish path from publisher to consumer via exchange and queue](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/tutorials/amqp-concepts/hello-world-example-routing.png)
+![Publish path from publisher to consumer via exchange and queue](../../../../_assets/5f210158053ac19f1bcc21b5.webp)
 
 When publishing a message, publishers may specify various
 _message attributes_ (message meta-data). Some of this
@@ -189,7 +189,7 @@ Here is how it works:
 
 A direct exchange can be represented graphically as follows:
 
-![exchange delivering messages to  queues based on routing key](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/tutorials/amqp-concepts/exchange-direct.png)
+![exchange delivering messages to  queues based on routing key](../../../../_assets/6c7ee804d68ffa4165faf5ca.webp)
 
 ### Fanout Exchange {#exchange-fanout}
 
@@ -216,7 +216,7 @@ every queue bound to it, its use cases are quite similar:
 
 A fanout exchange can be represented graphically as follows:
 
-![exchange delivering messages to three queues](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/tutorials/amqp-concepts/exchange-fanout.png)
+![exchange delivering messages to three queues](../../../../_assets/2339acf1f8715c00cc83f8a3.webp)
 
 ### Topic Exchange {#exchange-topic}
 
@@ -519,7 +519,7 @@ brokers in response to the aforementioned "requests").
 As an example, the client asks the broker to declare a new
 exchange using the `exchange.declare` method:
 
-![exchange.declare](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/tutorials/amqp-concepts/exchange-declare.png)
+![exchange.declare](../../../../_assets/c9f5ce94caa4b7f469559b1f.webp)
 
 As shown on the diagram above,
 `exchange.declare` carries several
@@ -528,7 +528,7 @@ exchange name, type, durability flag and so on.
 
 If the operation succeeds, the broker responds with the `exchange.declare-ok` method:
 
-![exchange.declare-ok](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/tutorials/amqp-concepts/exchange-declare-ok.png)
+![exchange.declare-ok](../../../../_assets/853f7bf5e58cb1880f9d22c1.webp)
 
 `exchange.declare-ok` does not carry any
 parameters except for the channel number (channels will be
@@ -538,9 +538,9 @@ The sequence of events is very similar for another
 method pair on the AMQP 0-9-1 _queue_ method class: `queue.declare` and
 `queue.declare-ok`:
 
-![queue.declare](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/tutorials/amqp-concepts/queue-declare.png)
+![queue.declare](../../../../_assets/80295a9ddb5434478d57c245.webp)
 
-![queue.declare-ok](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/tutorials/amqp-concepts/queue-declare-ok.png)
+![queue.declare-ok](../../../../_assets/c1ce5c3a7e0320415aa7ff12.webp)
 
 Not all AMQP 0-9-1 methods have counterparts. Some
 (`basic.publish` being the most widely used one)

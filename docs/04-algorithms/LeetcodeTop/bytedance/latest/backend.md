@@ -31,4 +31,4 @@
 
 :heartbeat:期待大家来codetop分享考到的题目
 
-![微信小程序：CodeTop](https://note.youdao.com/yws/public/resource/a9216f577fb9d322425561dfea9188bc/xmlnote/04CF90C97EE8448CA24A68F195D53218/10762)
+![微信小程序：CodeTop](../../../../_assets/fd49733d31e792d7ced883f4.png)

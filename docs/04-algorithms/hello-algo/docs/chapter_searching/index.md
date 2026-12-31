@@ -1,6 +1,6 @@
 # 搜索
 
-![搜索](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_searching.jpg)
+![搜索](../../../../_assets/c57572ac5d2da1dfcbd1981e.webp)
 
 !!! abstract
 

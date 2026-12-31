@@ -73,7 +73,7 @@ Source sets are a powerful concept that tie together several aspects of compilat
 You can see how these relate to one another in this diagram:
 
 .Source sets and Java compilation
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/java-sourcesets-compilation.png[]
+image::../../../../../../_assets/70dc6f38f14b531f545cc653.webp[]
 
 The shaded boxes represent properties of the source set itself.
 On top of that, the Java Library Plugin automatically creates a compilation task for every source set you or a plugin defines — named `compile__SourceSet__Java` — and several <<java_plugin.adoc#java_source_set_configurations,dependency configurations>>.
@@ -88,7 +88,7 @@ The Java Library Plugin handles this by automatically creating a dedicated task 
 The following diagram shows how the source set fits in with this task:
 
 .Processing non-source files for a source set
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/java-sourcesets-process-resources.png[]
+image::../../../../../../_assets/f9a686d63db1898eb8550641.webp[]
 
 As before, the shaded boxes represent properties of the source set, which in this case comprises the locations of the resource files and where they are copied to.
 

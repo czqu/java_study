@@ -11,7 +11,7 @@ tags:
   - "cap theorem"
 ---
 
-![a close up of text and logo over a white background](https://assets.bytebytego.com/diagrams/0131-cap-theorem.jpeg)
+![a close up of text and logo over a white background](../../../../_assets/9fbb090a0bc7fc908a600c4e.webp)
 
 The CAP theorem is one of the most famous terms in computer science, but I bet different developers have different understandings. Let’s examine what it is and why it can be confusing.
 

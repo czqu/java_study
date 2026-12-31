@@ -93,7 +93,7 @@ kubectl port-forward -n dubbo-system service/dubbo-admin 8888:8888
 
 > 默认账号密码配置在 `release/kubernetes/dubbo-system/dubbo-admin.yaml` 的 ConfigMap（`console.auth`）中。生产环境请务必修改。
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="admin overview" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/overview.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="admin overview" src="../../../../../../../_assets/21f5e68be93e614c9c25f1e3.webp"/>
 
 此时控制台中还没有任何应用，接下来部署示例微服务。
 
@@ -118,7 +118,7 @@ cd ../../..
 
 线上商城的架构图如下：
 
-<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="shop-arc" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/traffic/shop-arc.png"/>
+<img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="shop-arc" src="../../../../../../../_assets/bf53b0254f2b6b843c89aefe.webp"/>
 
 系统由 5 个微服务应用组成：
 
@@ -168,7 +168,7 @@ kubectl port-forward -n dubbo-samples-shop service/shop-frontend 8080:8080
 
 - 商城首页：<http://localhost:8080>
 
-  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="samples-shop" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/reference/admin/console-new/samples-shop.png"/>
+  <img style="display:block;max-width:min(800px, 100%);height:auto;margin:12px 0;" alt="samples-shop" src="../../../../../../../_assets/5c36d1d81f97a76b98637e78.webp"/>
 
 - Dubbo Admin 控制台：<http://localhost:8888/admin>
 

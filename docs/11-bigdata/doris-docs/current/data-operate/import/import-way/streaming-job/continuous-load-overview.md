@@ -92,7 +92,7 @@ S3 文件导入支持三种模式：默认的 `ORDERED_LIST` 按 key 字典序�
 
 Streaming Job 在运行过程中会在以下状态之间迁移，**SQL 映射同步和自动建表同步遵循同一套状态机**：
 
-![job-state-flow](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/data-operate/streaming-job/job-state-flow.jpg)
+![job-state-flow](../../../../../../../_assets/42fa3437e7ea82c6765e7be3.webp)
 
 ### 状态说明
 

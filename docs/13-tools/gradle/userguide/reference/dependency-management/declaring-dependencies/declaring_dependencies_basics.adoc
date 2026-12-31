@@ -51,7 +51,7 @@ These APIs provide expose properties and configuration methods for defining depe
 
 Project dependencies allow you to reference other projects within a multi-project Gradle build.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-project-dependencies.png[]
+image::../../../../../../_assets/810cc9a9ba09144bb0d73b7c.webp[]
 
 This is useful for organizing large projects into smaller, modular components:
 
@@ -103,7 +103,7 @@ File dependencies also allow you to add a set of files directly to a configurati
 NOTE: File dependencies are generally discouraged.
 Instead, prefer declaring dependencies on an external repository, or if necessary, declaring a maven or ivy repository using a `file://` URL.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-file-dependencies.png[]
+image::../../../../../../_assets/3945f456915765009a665df8.webp[]
 
 File dependencies are unique because they represent a direct reference to files on the filesystem without any associated metadata, such as transitive dependencies, origin, or author information.
 

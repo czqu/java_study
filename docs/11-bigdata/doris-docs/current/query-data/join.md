@@ -71,7 +71,7 @@ Doris 支持两种 JOIN 的物理实现方式：**Hash Join** 和 **Nest Loop Jo
 
 该方法适用于多种通用场景，但不适用于 RIGHT OUTER、RIGHT ANTI 和 RIGHT SEMI 类型的 Hash Join。其网络开销为 JOIN 的节点数 N 乘以右表数据量 T(R)。
 
-![Implementation of Hash Join in Doris](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/broadcast-join.jpg)
+![Implementation of Hash Join in Doris](../../../../_assets/b93947f34487e4c8b3614987.webp)
 
 ### Partition Shuffle Join
 
@@ -79,7 +79,7 @@ Doris 支持两种 JOIN 的物理实现方式：**Hash Join** 和 **Nest Loop Jo
 
 该方法的网络开销主要包括两个部分：传输左表数据 T(S) 所需的开销和传输右表数据 T(R) 所需的开销。该方法仅支持 Hash Join 操作，因为它依赖于 JOIN 条件来执行数据的分桶操作。
 
-![Partition Shuffle Join](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/partition-shuffle-join.jpg)
+![Partition Shuffle Join](../../../../_assets/a38b824246226ec1ce0d2663.webp)
 
 ### Bucket Shuffle Join
 
@@ -91,7 +91,7 @@ Doris 支持两种 JOIN 的物理实现方式：**Hash Join** 和 **Nest Loop Jo
 
 此过程的网络开销主要来自于右表数据的移动，即 T(R)。
 
-![Bucket Shuffle Join](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/bucket-shuffle-join.png)
+![Bucket Shuffle Join](../../../../_assets/2e48d74d33b4fa75f16ebda5.webp)
 
 ### Colocate Join
 
@@ -103,7 +103,7 @@ Doris 支持两种 JOIN 的物理实现方式：**Hash Join** 和 **Nest Loop Jo
 对于直接 Scan 数据后执行 JOIN 的场景，建表时需要满足一定的条件，具体请参考后续关于两张物理表进行 [Colocate Join 的限制说明](#colocate-join-的限制)。
 :::
 
-![Colocate Join](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/colocate-join.png)
+![Colocate Join](../../../../_assets/846212caf086641be697dc92.webp)
 
 ## 四种 Shuffle 方式对比
 

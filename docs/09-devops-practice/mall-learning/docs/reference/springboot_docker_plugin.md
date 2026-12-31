@@ -137,7 +137,7 @@ a809535ee2a2        registry:2                                                  
 
 - 如果你使用的是IDEA的话，直接双击SpringBoot插件的`build-image`命令即可一键打包并推送到镜像仓库；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_maven_plugin_docker_01.png)
+![](../../../../_assets/d8d1bff4d02d1197ed79b910.png)
 
 - 也可以在命令行使用如下Maven命令来打包构建镜像；
 
@@ -273,7 +273,7 @@ paketobuildpacks/builder                              base                511452
 
 - 我们可以从`Docker Registry UI`中查看镜像仓库中的镜像，访问地址：http://192.168.3.101:8280/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_maven_plugin_docker_02.png)
+![](../../../../_assets/0992442877a8455464afc50b.png)
 
 - 接着使用如下命令启动我们的SpringBoot应用：
 
@@ -287,7 +287,7 @@ docker run -p 8080:8080 --name mall-tiny-docker-plugin \
 
 - 启动成功后，可以成功访问到SpringBoot应用的Swagger页面，访问地址：http://192.168.3.101:8080/swagger-ui.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/sb_maven_plugin_docker_03.png)
+![](../../../../_assets/4dbb83ef094b88ded5467e36.png)
 
 ## 总结
 

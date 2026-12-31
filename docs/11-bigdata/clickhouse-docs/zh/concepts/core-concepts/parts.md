@@ -32,7 +32,7 @@ ORDER BY (town, street);
 
 <div className="ch-image-lg">
   <Frame>
-    ![](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/part.webp)
+    ![](../../../../../_assets/3d2b19863d750ea4462ba059.webp)
   </Frame>
 </div>
 
@@ -68,7 +68,7 @@ ORDER BY (town, street);
 
 <div className="ch-image-lg">
   <Frame>
-    ![](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/merges.webp)
+    ![](../../../../../_assets/47209466c6598a2e3a8f3ebf.webp)
   </Frame>
 </div>
 

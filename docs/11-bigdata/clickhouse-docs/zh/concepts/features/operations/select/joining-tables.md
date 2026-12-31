@@ -17,7 +17,7 @@ doc_type: 'guide'
 
 <div className="ch-image-sm">
   <Frame>
-    ![INNER JOIN 的维恩图：仅返回左表与右表中连接键相匹配的行的交集，即匹配行的笛卡尔积](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/inner-join.png)
+    ![INNER JOIN 的维恩图：仅返回左表与右表中连接键相匹配的行的交集，即匹配行的笛卡尔积](../../../../../../../_assets/e3f80759d09fd22f452bfb9a.webp)
   </Frame>
 </div>
 
@@ -27,7 +27,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![LEFT、RIGHT 和 FULL OUTER JOIN 的维恩图：每种连接都返回匹配行的笛卡尔积，并分别额外返回左表、右表或两个表中的未匹配行](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/outer-join.png)
+    ![LEFT、RIGHT 和 FULL OUTER JOIN 的维恩图：每种连接都返回匹配行的笛卡尔积，并分别额外返回左表、右表或两个表中的未匹配行](../../../../../../../_assets/42187aa47219aa736e83d317.webp)
   </Frame>
 </div>
 
@@ -43,7 +43,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![LEFT、RIGHT 和 INNER ANY JOIN 的维恩图：每种连接都返回匹配的行，且不产生笛卡尔积；LEFT 和 RIGHT 还会分别返回左表或右表中未匹配的行](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/any-join.png)
+    ![LEFT、RIGHT 和 INNER ANY JOIN 的维恩图：每种连接都返回匹配的行，且不产生笛卡尔积；LEFT 和 RIGHT 还会分别返回左表或右表中未匹配的行](../../../../../../../_assets/4c04ab32a5cde561924a0553.webp)
   </Frame>
 </div>
 
@@ -82,7 +82,7 @@ LEFT ANY JOIN right_table AS r ON l.c = r.c;
 
 <div className="ch-image-sm">
   <Frame>
-    ![ASOF JOIN 的维恩图：连接键不完全匹配的行也会被连接，为每一行返回最接近的匹配，且不产生笛卡尔积](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/guides/join-algorithms/asof-join.png)
+    ![ASOF JOIN 的维恩图：连接键不完全匹配的行也会被连接，为每一行返回最接近的匹配，且不产生笛卡尔积](../../../../../../../_assets/d4cb126fb2055987a73045c1.webp)
   </Frame>
 </div>
 

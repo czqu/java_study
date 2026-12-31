@@ -15,7 +15,7 @@ author: 0x03A6, abc1763613206, auuuu4, CCXXXI, Conless, Enter-tainer, fanenr, ha
 
 下图为一棵合法的红黑树：
 
-![rbtree-example](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-example.svg)
+![rbtree-example](../../../../_assets/1abb769f01ff0e1b2bfd9d73.svg)
 
 ???+ note "Note"
     部分资料中还加入了第五条性质，即根节点必须为黑色，这条性质要求完成插入操作后若根节点为红色则将其染黑，但由于将根节点染黑的操作也可以延迟至删除操作时进行，因此，该条性质并非必须满足（本文给出的代码实现中满足该性质）．为严谨起见，这里同时引用 [维基百科原文](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree#Properties) 进行说明：
@@ -51,7 +51,7 @@ author: 0x03A6, abc1763613206, auuuu4, CCXXXI, Conless, Enter-tainer, fanenr, ha
 
 旋转操作是多数平衡树能够维持平衡的关键，它能在不改变一棵合法 BST 中序遍历结果的情况下改变局部节点的深度．
 
-![rbtree-rotations](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-rotate.svg)
+![rbtree-rotations](../../../../_assets/a4f5b35b6a61843ffd696cda.svg)
 
 ???+ note "实现"
     ```cpp
@@ -92,7 +92,7 @@ author: 0x03A6, abc1763613206, auuuu4, CCXXXI, Conless, Enter-tainer, fanenr, ha
 
 $p$ 和 $u$ 均为红色．此时我们只需重新染色即可．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-insert-case1.svg)
+![](../../../../_assets/92d1dee5a055c3c2eae6ede9.svg)
 
 ???+ note "实现"
     ```cpp
@@ -105,7 +105,7 @@ $p$ 为红色，$u$ 为黑色，$p$ 的方向和 $n$ 的方向不同．
 
 此时我们需要旋转 $p$ 节点来转为第三种情况．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-insert-case2.svg)
+![](../../../../_assets/4fb9e2f3a5c37b749d5035da.svg)
 
 ???+ note "实现"
     ```cpp
@@ -118,7 +118,7 @@ $p$ 为红色，$u$ 为黑色，$p$ 的方向和 $n$ 的方向相同．
 
 此时我们需要旋转 $g$ 节点以将 $p$ 转为子树的根，之后交换 $p$ 和 $g$ 的颜色即可．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-insert-case3.svg)
+![](../../../../_assets/da8532e2ef208043dc22c752.svg)
 
 ???+ note "实现"
     ```cpp
@@ -167,7 +167,7 @@ $s$ 为红色．
 
 此时我们旋转 $p$，将 $s$ 转为子树根节点，之后交换 $s$ 和 $p$ 的颜色来转为其余三种情况之一．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-remove-case1.svg)
+![](../../../../_assets/1449c0930ad8dfb880665653.svg)
 
 ???+ note "实现"
     ```cpp
@@ -180,7 +180,7 @@ $p$ 的颜色不确定，$s$、$c$、$d$ 均为黑色．
 
 此时只需将 $s$ 染红即可．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-remove-case2.svg)
+![](../../../../_assets/3d4908c8530b28fa2d0f9afb.svg)
 
 需要注意的是，若 $p$ 为红色则会违反性质 3，但是若 $p$ 为红色则会直接退出循环，所以我们在最后将其染黑．
 
@@ -195,7 +195,7 @@ $p$ 的颜色不确定，$s$、$d$ 均为黑色，$c$ 为红色．
 
 此时需要旋转 $s$ 使 $c$ 为原来 $s$ 对应子树的根节点，并交换 $s$ 和 $c$ 的颜色转为第四种情况即可．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-remove-case3.svg)
+![](../../../../_assets/e5040494125abf95d186219a.svg)
 
 ???+ note "实现"
     ```cpp
@@ -208,7 +208,7 @@ $p$、$c$ 的颜色不确定，$s$ 为黑色，$d$ 为红色．
 
 此时需要旋转 $p$ 使 $s$ 为子树的根节点，交换 $s$ 和 $p$ 的颜色，并将 $d$ 染黑即可终止维护平衡．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/rbtree-remove-case4.svg)
+![](../../../../_assets/4617ed4a8340b14d135b7adb.svg)
 
 ???+ note "实现"
     ```cpp
@@ -236,11 +236,11 @@ $p$、$c$ 的颜色不确定，$s$ 为黑色，$d$ 为红色．
 
 2-3-4 树和红黑树是同构的，任意一棵红黑树都唯一对应一棵 2-3-4 树．在 2-3-4 树上的插入和删除操作导致节点的扩展、分裂和合并，相当于红黑树中的变色和旋转．下图是 2-3-4 树的 2 节点、3 节点和 4 节点对应的红黑树节点．注意到 2-3-4 树的 3 节点对应红黑树中红色节点左偏和右偏两种情况，所以多棵红黑树可能对应一棵 2-3-4 树．
 
-![2-3-4-tree-rbt-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/2-3-4-tree-rbt-1.svg)
+![2-3-4-tree-rbt-1](../../../../_assets/f2a230c4ed9d032019c4d962.svg)
 
 下图是一棵红黑树和与之对应的 2-3-4 树．将红黑树中的红色节点上移到父节点的左右两侧，形成一个 B 树节点，就可以得到与之对应的 2-3-4 树．可以发现，红黑树的节点数等于 2-3-4 树的数据元素个数．
 
-![2-3-4-tree-rbt](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/2-3-4-tree-rbt-2.svg)
+![2-3-4-tree-rbt](../../../../_assets/c4ea636d8bf34e7080d0c17e.svg)
 
 可以通过对比 2-3-4 树来理解红黑树的插入和删除操作．[^234-vs-rbt]
 

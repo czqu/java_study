@@ -6,7 +6,7 @@ description: 网关属性配置
 
 本篇主要讲解如何在 `Apache Shenyu` 网关配置 `ShenYu` 的相关属性。
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/config/shenyu_gateway_application_config.jpg" width="80%" height="70%" />
+<img src="../../../../../../../../_assets/0c9f16fa7e6ba35f59f28be8.webp" width="80%" height="70%" />
 
 ### 属性配置
 

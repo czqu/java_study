@@ -13,7 +13,7 @@ tags:
 
 Have you heard of Domain-Driven Design (DDD), a major software design approach?
 
-![](https://assets.bytebytego.com/diagrams/0163-ddd.png)
+![](../../../../_assets/805980e073f4788dc86265f6.webp)
 
 DDD was introduced in Eric Evans’ classic book “Domain-Driven Design: Tackling Complexity in the Heart of Software”. It explained a methodology to model a complex business. In this book, there is a lot of content, so I'll summarize the basics.
 

@@ -9,7 +9,7 @@
 ## JDK1.7 实现
 
 ### 数据结构
-![](https://i.loli.net/2019/05/08/5cd1d2c5ce95c.jpg)
+![](../../../../_assets/b91a3cc78d94f7749b675f62.webp)
 
 如图所示，是由 `Segment` 数组、`HashEntry` 数组组成，和 `HashMap` 一样，仍然是数组加链表组成。
 
@@ -58,13 +58,13 @@
 
 ## JDK1.8 实现
 
-![](https://i.loli.net/2019/05/08/5cd1d2ce33795.jpg)
+![](../../../../_assets/8be22ca3db147b692398548b.webp)
 
 1.8 中的 ConcurrentHashMap 数据结构和实现与 1.7 还是有着明显的差异。
 
 其中抛弃了原有的 Segment 分段锁，而采用了 `CAS + synchronized` 来保证并发安全性。
 
-![](https://s2.loli.net/2024/05/21/MVr92SEeJI34fas.png)
+![](../../../../_assets/85de27df9fbfa7310ada378d.webp)
 
 
 也将 1.7 中存放数据的 HashEntry 改为 Node，但作用都是相同的。
@@ -75,7 +75,7 @@
 
 重点来看看 put 函数：
 
-![](https://s2.loli.net/2024/05/21/EpBRMOQnD8bx2wH.png)
+![](../../../../_assets/84acde5abb5e4fd33dd0901c.webp)
 
 
 - 根据 key 计算出 hashcode 。
@@ -87,7 +87,7 @@
 
 ### get 方法
 
-![](https://s2.loli.net/2024/05/21/CFvAuGp8BMUko6I.png)
+![](../../../../_assets/b26ae73c9ab335095a3807ca.webp)
 
 
 - 根据计算出来的 hashcode 寻址，如果就在桶上那么直接返回值。

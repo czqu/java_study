@@ -11,7 +11,7 @@ tags:
   - Performance
 ---
 
-![](https://assets.bytebytego.com/diagrams/0226-how-tiktok-manages-a-200k-file-frontend-monorepo.png)
+![](../../../../_assets/d58523f36bf2be42d2eb3055.webp)
 
 A MonoRepo, short for a monolithic repository, is a software development strategy where a single repository contains multiple projects, libraries, and services.
 

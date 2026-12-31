@@ -765,7 +765,7 @@ int findLeftBound(int[] nums,double target) {
 说明：你不能倾斜容器。
 示例 1：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/question_11.jpg)输入：[1,8,6,2,5,4,8,3,7]
+![img](../../../_assets/400006d6c28fdfacef3877d3.webp)输入：[1,8,6,2,5,4,8,3,7]
 输出：49 
 解释：图中垂直线代表输入数组 [1,8,6,2,5,4,8,3,7]。在此情况下，容器能够容纳水（表示为蓝色部分）的最大值为 49。
 
@@ -955,7 +955,7 @@ for(int i=0;i<nums.length;i++) {
 
 给定一个链表，判断链表中是否有环。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/circularlinkedlist.png)
+![img](../../../_assets/1869c60c6fe4c1a59fdcfb85.png)
 
 ##### 解题思路
 
@@ -1072,7 +1072,7 @@ void backtrack(路径, 选择列表stack):
 
 示例 1：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/rainwatertrap.png)
+![img](../../../_assets/b016d05ee3a8eed86b505df4.png)
 
 输入：height = [0,1,0,2,1,0,1,3,2,1,2,1]
 输出：6
@@ -1295,7 +1295,7 @@ Integer[] saveTable;
 
 回溯算法实际上一个类似枚举的搜索尝试过程，主要是在搜索尝试过程中寻找问题的解，当发现已不满足求解条件时，就“回溯”返回，尝试别的路径。回溯法是一种选优[搜索](https://baike.baidu.com/item/搜索/2791632)法，按选优条件向前搜索，以达到目标。但当探索到某一步时，发现原先选择并不优或达不到目标，就退回一步重新选择，这种走不通就退回再走的技术为回溯法，而满足回溯条件的某个状态的点称为“回溯点”。这道题中其实就是用回朔方法对多叉树进行一次遍历，每次到叶子节点后，发现没有元素了就退回。
 
-![6111](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/6111.jpeg)
+![6111](../../../_assets/a7e1e7b115fdf265dfbf6d6a.webp)
 
 ```java
 List<List<Integer>> totalList = new ArrayList<List<Integer>>();
@@ -1404,7 +1404,7 @@ public boolean canJump(int[] nums) {
 
 
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/robot_maze.png)
+![img](../../../_assets/0d20ad91997e3af0b0180069.png)
 
 输入：m = 3, n = 2
 输出：3
@@ -1723,7 +1723,7 @@ public ListNode mergeKLists(ListNode[] lists) {
 
 **示例 1：**
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/inorder_1.jpg)
+![img](../../../_assets/7cd36e2751e35a3fe4ecf927.jpg)
 
 ```
 输入：root = [1,null,2,3]
@@ -1785,7 +1785,7 @@ public List<Integer> inorderTraversal1(TreeNode root) {
 
 示例 1：
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/minpath.jpg)
+![img](../../../_assets/f00d3337e1b710fa8534344c.jpg)
 
 ```
 输入：grid = [[1,3,1],[1,5,1],[4,2,1]]
@@ -2395,7 +2395,7 @@ public void nextPermutation(int[] nums) {
 
 这里会有一个递归的 `dp` 函数，一般来说函数的参数就是状态转移中会变化的量，也就是上面说到的「状态」；函数的返回值就是题目要求我们计算的量。就这个题来说，状态只有一个，即「目标金额」，题目要求我们计算凑出目标金额所需的最少硬币数量，每个目标金额的最少硬币数量=min(目标金额-硬币面额后的金额所需最少硬币数)，所以我们可以这样定义 `dp` 函数：
 
-![coin](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/coin.png)
+![coin](../../../_assets/ef58c84f65c1dd308aeebf75.png)
 
 搞清楚上面这几个关键点，解法的伪码就可以写出来了：
 

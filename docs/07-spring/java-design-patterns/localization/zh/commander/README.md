@@ -12,7 +12,7 @@ tag:
 > 用于处理执行分布式事务时可能遇到的所有问题。
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/commander/etc/commander.urm.png "Commander class diagram")
+![alt text](../../../../../_assets/41da7a16ec5c5ec0b2f1136b.webp "Commander class diagram")
 
 ## 适用场合
 当我们需要提交两个数据库去完成事务，提交不是原子性且可能因此造成问题时，适合用这个设计模式。

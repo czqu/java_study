@@ -68,7 +68,7 @@ docker run -p 80:80 --name nginx \
 
 - 然后将我们的文档项目和mall前端项目上传到nginx的html目录中去，并进行解压操作：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_01.png)
+![](../../../../_assets/682b1de8e1804b69194a1497.png)
 
 - 在`/mydata/nginx/conf/conf.d`文件夹中添加配置文件docs.conf对文档项目进行反向代理：
 
@@ -118,11 +118,11 @@ docker restart nginx
 
 - 通过`docs.macrozheng.com`即可访问到我们的文档项目了：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_02.png)
+![](../../../../_assets/546e9d952081541d957c903a.webp)
 
 - 通过`mall.macrozheng.com`即可访问到mall的前端项目了：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_03.png)
+![](../../../../_assets/7b4dfcbbc9a920380a599c1e.png)
 
 ### 动态代理
 
@@ -156,7 +156,7 @@ server {
 
 - 重启动nginx服务后，通过`api.macrozheng.com/swagger-ui.html`即可访问到mall-admin的API文档页面了：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_04.png)
+![](../../../../_assets/c82395d30a45c26e1cb77535.png)
 
 ## 文件压缩
 
@@ -188,11 +188,11 @@ server {
 
 - 对mall的前端项目`mall.macrozheng.com`进行访问，我们可以发现网站中有个js文件比较大，需要加载12s：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_05.png)
+![](../../../../_assets/a76dd7a826450da79d2feacf.png)
 
 - nginx返回请求头信息如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_06.png)
+![](../../../../_assets/46f5a70b637899b5ac9284e7.png)
 
 - 修改`/mydata/nginx/conf`目录下的`nginx.conf`配置文件，开启GZIP压缩；
 
@@ -216,11 +216,11 @@ http {
 
 - 再次对mall的前端项目`mall.macrozheng.com`进行访问，我们可以发现js文件已经被压缩，加载时间缩短到3.88s，提速3倍左右：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_07.png)
+![](../../../../_assets/6508f12ab4c11a80cace4217.png)
 
 - nginx返回请求头中添加了`Content-Encoding: gzip`的信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/nginx_use_08.png)
+![](../../../../_assets/046f2b05c0420670788770f5.png)
 
 ## 地址重写
 

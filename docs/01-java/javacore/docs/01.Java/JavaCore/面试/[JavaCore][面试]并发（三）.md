@@ -50,7 +50,7 @@ Java 提供了多种创建线程池的方法，主要通过 `java.util.concurren
 - **`CachedThreadPool`**： 可根据实际情况调整线程数量的线程池。线程池的线程数量不确定，但若有空闲线程可以复用，则会优先使用可复用的线程。若所有线程均在工作，又有新的任务提交，则会创建新的线程处理任务。所有线程在当前任务执行完毕后，将返回线程池进行复用。
 - **`ScheduledThreadPool`**：给定的延迟后运行任务或者定期执行任务的线程池。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/3eb5fff39bec5cd51950b9f11e4499ca.jpg)
+![](../../../../../../_assets/ac8d734c40e8ea6fa9a65ee8.webp)
 
 **（2）直接使用 `ThreadPoolExecutor` 构造器**
 
@@ -201,7 +201,7 @@ public void execute(Runnable command) {
 3. 如果 `workerCount >= corePoolSize && workerCount < maximumPoolSize`，且线程池内的阻塞队列已满，则创建并启动一个线程来执行新提交的任务；
 4. 如果`workerCount >= maximumPoolSize`，并且线程池内的阻塞队列已满，则根据拒绝策略来处理该任务，默认的处理方式是直接抛异常。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/495409421cd54f0289115628bf09ec32.png)
+![](../../../../../../_assets/fe2333251710770c0e48b175.webp)
 
 ::: info 线程池任务状态
 
@@ -242,7 +242,7 @@ private static final int TERMINATED =  3 << COUNT_BITS;
   - `workerCount` 为 0；
   - 设置 `TIDYING` 状态成功。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2024/09/e926fa2451744708b1bcaee5b301c6ad.png)
+![](../../../../../../_assets/271dd77961455f8265b1589f.webp)
 
 在 `execute` 方法中，多次调用 `addWorker` 方法。`addWorker` 这个方法主要用来创建新的工作线程，如果返回 true 说明创建和启动工作线程成功，否则的话返回的就是 false。
 
@@ -356,7 +356,7 @@ private boolean addWorker(Runnable firstTask, boolean core) {
 
 **根据任务类型设置线程数指导**
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/57c20e84d64150eae2f7a907c033a9be.png)
+![](../../../../../../_assets/1b4443bb7500a0191727dbea.webp)
 
 | 场景       | 推荐设置                     | 关键考虑                     |
 | :--------- | :--------------------------- | :--------------------------- |
@@ -399,7 +399,7 @@ private boolean addWorker(Runnable firstTask, boolean core) {
 
 **最佳实践**
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/d2eb46cd51e067e94f23768a087283ab.jpg)
+![](../../../../../../_assets/e2a62ee4f95603f8981060f8.webp)
 
 - 通过 `Runtime.getRuntime().availableProcessors()` 获取核心数
 - 配合有界队列+合理拒绝策略
@@ -641,7 +641,7 @@ executor.execute(() -> {
 
 :::
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/7140bd7ebb766e419822879f3610e11e.jpg)
+![](../../../../../../_assets/ccf0242e39e0d062b505818d.webp)
 
 ThreadPoolExecutor 提供了以下核心参数的动态修改方法：
 
@@ -733,7 +733,7 @@ public class ResizableCapacityLinkedBlockingQueue<E> extends LinkedBlockingQueue
 
 ### 【中等】DelayQueue 和 ScheduledThreadPool 有什么区别？⭐⭐
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/68f78c2ce2b6d26c35107b7ba59f5d96.jpg)
+![](../../../../../../_assets/dfd78f4c175035e729465370.webp)
 
 **`DelayQueue`** 是一个支持延迟获取元素的阻塞队列；**`ScheduledThreadPoolExecutor`** 是支持定时和周期性任务的线程池。二者都基于堆（PriorityQueue）实现，但有本质区别：
 
@@ -836,7 +836,7 @@ graph TD
     C -->|被唤醒| D
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/10/4050a64b7ad141ecb59cdbda6abf0bcb.png)
+![](../../../../../../_assets/fcb79db70862d9eb11073456.webp)
 
 1. 等待方（主线程 / 等待线程）
 
@@ -883,7 +883,7 @@ CyclicBarrier 是基于「锁 + 条件等待」实现的同步工具，核心作
 
 初始化需集齐的线程数 N，线程调用 await () 则计数 + 1，计数达标后触发屏障、重置计数器，所有等待线程放行。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/10/eb0b20ab653b47e09fd3cea6ca186e78.png)
+![](../../../../../../_assets/59138b3686c1ca2c45be4cc9.webp)
 
 **核心机制**
 
@@ -944,7 +944,7 @@ for (int i = 0; i < 3; i++) {
 
 Semaphore 是基于 AQS 实现的限流同步工具，核心作用是**控制同时访问共享资源的线程数量**。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2025/10/27ee310c93bf4ab48ec62ec57c4e7cfb.png)
+![](../../../../../../_assets/6868a9ef664757bbb4f49d5d.webp)
 
 **核心机制**
 
@@ -960,7 +960,7 @@ Semaphore 是基于 AQS 实现的限流同步工具，核心作用是**控制同
 
    - 非公平（默认）：直接抢证，性能更高，可能导致线程饥饿；
 
-     ![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/6f8b6e4367c0b860a521f7937ad9d2e4.jpg)
+     ![](../../../../../../_assets/1424c7cfe058a69e9e541b20.webp)
 
 4. **可响应中断 / 超时**：`acquireInterruptibly()` 响应线程中断，`tryAcquire(timeout)` 支持超时放弃抢证；
 5. **许可证可超额归还**：`release()` 不校验线程是否持有许可证，可手动调用增加许可证（需谨慎，避免超预期限流）。
@@ -1047,7 +1047,7 @@ Thread-4 占用资源
 | **典型场景**     | 多任务并行后汇总              | 多阶段并行计算、回合制同步 | 限流、数据库连接池、信号量                 |
 | **底层机制**     | AQS                           | ReentrantLock + Condition  | AQS                                        |
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/a2d1794274bb877273c78d461a2e6059.jpg)
+![](../../../../../../_assets/8e641e7844b2299f41cd8721.webp)
 
 **原理简述**
 
@@ -1153,7 +1153,7 @@ ForkJoinPool 是专为**分治任务**设计的线程池，核心作用是将大
 
 ForkJoinPool 基于 “分治 + 工作窃取” 算法，让空闲线程偷取繁忙线程的任务，最大化利用多核 CPU，适配递归拆分的 CPU 密集型任务。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2020/07/338c79b1b1d34e258454af64336b9356.png)
+![](../../../../../../_assets/ad43d9323315b03d17d91199.webp)
 
 ::: info ForkJoinPool 特性
 
@@ -1470,7 +1470,7 @@ JDK 内置的三种实现定时器的方式，实现思路都非常相似，都�
 
 时间轮（Timing Wheel）是 George Varghese 和 Tony Lauck 在 1996 年的论文 [Hashed and Hierarchical Timing Wheels: data structures to efficiently implement a timer facility](https://www.cse.wustl.edu/~cdgill/courses/cs6874/TimingWheels.ppt) 实现的，它在 Linux 内核中使用广泛，是 Linux 内核定时器的实现方法和基础之一。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/8bf5f55729b1407e8e68177e6997c7a6.png)
+![](../../../../../../_assets/b064625cab4ad2dee9f5d3bb.webp)
 
 **核心设计思想**
 
@@ -1897,7 +1897,7 @@ public class ProducerConsumerDemo03 {
 
 ### 【中等】Java 线程安全的集合有哪些?⭐⭐⭐⭐
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/3f7e1da990267bd02ce54177e71db170.jpg)
+![](../../../../../../_assets/fc115958e69469d10ac961cf.webp)
 
 Java 线程安全的集合主要分为**遗留类**、**同步包装器**和**并发集合（JUC）** 三类：
 

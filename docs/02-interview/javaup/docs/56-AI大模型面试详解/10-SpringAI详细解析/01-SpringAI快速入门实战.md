@@ -323,7 +323,7 @@ public class ChatController {
 
 启动应用后，访问 `http://localhost:7089/chat/ask?question=请介绍一下SpringAI的核心能力` 就能看到 AI 的回答了。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/SpringAI/%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%BC%9A%E8%AF%9D.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/c1ca3422f10db809cf613a18.webp" alt="讲解" width="100%" />
 
 ## 流式输出：打字机效果
 
@@ -350,7 +350,7 @@ public Flux<String> stream(
 
 启动应用后，访问 `http://localhost:7089/chat/stream?question=请介绍一下SpringAI的核心能力` 就能看到 AI 的流式回答了。
 
-<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/super-agent/SpringAI/%E6%B5%81%E5%A4%B1%E5%9B%9E%E7%AD%94.png" alt="讲解" width="100%" />
+<img src="../../../../../_assets/17f7cc023d1cef9367f546a4.webp" alt="讲解" width="100%" />
 
 ## 给AI设定角色
 

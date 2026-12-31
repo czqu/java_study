@@ -4,7 +4,7 @@ comments: true
 
 # [《剑指 Offer（专项突击版）》系列](https://leetcode.cn/problem-list/e8X3pBZi)
 
-![](https://raw.githubusercontent.com/doocs/leetcode/48529ea4cfe7a273fba2bf43747157e0fff9522e/lcof2/lcof2.jpg)
+![](../../../_assets/835342ba789973e415cad059.jpg)
 
 本书精选国内外名企高频面试题并深度拓展，系统地总结了程序员面试中必备的数据结构与算法知识，并以面试者及面试官的双向视角剖析考点与解题思路，适合所有正在准备面试的程序员阅读。
 
@@ -144,7 +144,7 @@ comments: true
 
 欢迎各位小伙伴们添加 @yanglbme 的个人微信（微信号：YLB0109），备注 「**leetcode**」。后续我们会创建算法、技术相关的交流群，大家一起交流学习，分享经验，共同进步。
 
-| <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-yanglbme.png" width="260px" align="left"/> |
+| <img src="../../../_assets/0b1da55feae6daef63a27463.webp" width="260px" align="left"/> |
 | ------------------------------------------------------------------------------------------------------------------------------ |
 
 ## 许可证

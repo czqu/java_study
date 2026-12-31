@@ -16,7 +16,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![ClickHouse 中的反规范化](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-modeling/denormalization-diagram.webp)
+    ![ClickHouse 中的反规范化](../../../../../../_assets/e5c52462bd6d601fb4bb321c.webp)
   </Frame>
 </div>
 
@@ -145,7 +145,7 @@ LIMIT 5
 
 <div className="ch-image-lg">
   <Frame>
-    ![Users 和 徽章 schema](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/data-modeling/denormalization-schema.webp)
+    ![Users 和 徽章 schema](../../../../../../_assets/c7600c11a0497eb5c35a8b2f.webp)
   </Frame>
 </div>
 

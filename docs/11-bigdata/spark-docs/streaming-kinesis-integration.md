@@ -209,7 +209,7 @@ A Kinesis stream can be set up at one of the valid Kinesis endpoints with 1 or m
     [Maven repository](http://search.maven.org/#search|ga|1|a%3A%22spark-streaming-kinesis-asl-assembly_{{site.SCALA_BINARY_VERSION}}%22%20AND%20v%3A%22{{site.SPARK_VERSION_SHORT}}%22) and add it to `spark-submit` with `--jars`.
 
     <p style="text-align: center;">
-          <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/streaming-kinesis-arch.png"
+          <img src="../../_assets/44365b559036c324aea5a3a8.webp"
                title="Spark Streaming Kinesis Architecture"
                alt="Spark Streaming Kinesis Architecture"
            width="60%"

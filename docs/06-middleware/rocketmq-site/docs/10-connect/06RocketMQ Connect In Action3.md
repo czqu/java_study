@@ -1,6 +1,6 @@
 # RocketMQ Connect实战3
 
-![RocketMQ Connect Overview](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/32rocketmq-connect/RocketMQ-Connect-Integration-Demo.jpg)
+![RocketMQ Connect Overview](../../../../_assets/1c6df3272ae9561610e3949c.webp)
 
 ## 准备
 

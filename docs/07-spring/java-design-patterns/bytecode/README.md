@@ -33,7 +33,7 @@ In plain words
 
 Sequence diagram
 
-![Bytecode sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/bytecode/etc/bytecode-sequence-diagram.png)
+![Bytecode sequence diagram](../../../_assets/877ee8c5e0d2103ca4f78f5c.webp)
 
 ## Programmatic Example of Bytecode Pattern in Java
 

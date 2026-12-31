@@ -1,4 +1,4 @@
-![](https://i.loli.net/2019/06/26/5d1394364203855229.jpg)
+![](../../../../_assets/676b769572b3df4c9461aa5d.webp)
 
 ## 前言
 
@@ -151,15 +151,15 @@ public void doSomething(){}
 
 > 为了验证分布式效果启动了两个 Order 应用。
 
-![](https://i.loli.net/2019/06/26/5d139436e765a73996.jpg)
+![](../../../../_assets/d1b9cee52351327e4d2ea03d.webp)
 
 效果如下：
-![](https://i.loli.net/2019/06/26/5d13943f1d81465048.jpg)
+![](../../../../_assets/476664c0f1dd329a80bf3328.webp)
 
 
-![](https://i.loli.net/2019/06/26/5d139440e0b0e36306.jpg)
+![](../../../../_assets/fda172003538f3be7e5a8bad.webp)
 
-![](https://i.loli.net/2019/06/26/5d139441c7bb338785.jpg)
+![](../../../../_assets/c146931a4f53e10eabcc05b8.webp)
 
 
 ## 实现原理

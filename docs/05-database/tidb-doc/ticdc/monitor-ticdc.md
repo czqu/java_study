@@ -28,7 +28,7 @@ cdc cli changefeed create --server=http://10.0.10.25:8300 --sink-uri="mysql://ro
 
 2. 在 Grafana 页面导入下载的监控指标文件
 
-    ![导入监控指标文件](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-import-grafana.png)
+    ![导入监控指标文件](../../../_assets/d84e4b03b6e39b2746a2b1b2.webp)
 
 TiCDC 新架构的监控面板主要包括以下部分：
 
@@ -42,7 +42,7 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Summary** 面板示例如下：
 
-![Summary](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-metric-summary.png)
+![Summary](../../../_assets/06cc3b85d1667ce3b89fae88.webp)
 
 **Summary** 面板的各指标说明如下：
 
@@ -60,7 +60,7 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Server** 面板示例如下：
 
-![Server](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-metric-server.png)
+![Server](../../../_assets/74622820337e4d9568d6cad9.webp)
 
 **Server** 面板的各指标说明如下：
 
@@ -76,7 +76,7 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Log Puller** 面板示例如下：
 
-![Log Puller](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-metric-log-puller.png)
+![Log Puller](../../../_assets/6f303207ab56204dfa5300a9.webp)
 
 **Log Puller** 面板的各指标说明如下：
 
@@ -91,7 +91,7 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Event Store** 面板示例如下：
 
-![Event Store](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-metric-event-store.png)
+![Event Store](../../../_assets/42f8a45c12c74e461f300f35.webp)
 
 **Event Store** 面板的各指标说明如下：
 
@@ -116,7 +116,7 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Sink** 面板示例如下：
 
-![Sink](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-new-arch-metric-sink.png)
+![Sink](../../../_assets/e9cb0b6e497f9a4212b197a6.webp)
 
 **Sink** 面板的各指标说明如下：
 
@@ -139,7 +139,7 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Server** 面板示例如下：
 
-![TiCDC Dashboard - Server metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-server.png)
+![TiCDC Dashboard - Server metrics](../../../_assets/aa5227db8115745a8cc20e2f.webp)
 
 **Server** 面板的各指标说明如下：
 
@@ -155,7 +155,7 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Changefeed** 面板示例如下：
 
-![TiCDC Dashboard - Changefeed metrics 1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-changefeed-1.png)
+![TiCDC Dashboard - Changefeed metrics 1](../../../_assets/01786e04b0d477d7a51fefc3.webp)
 
 - Changefeed table count：一个同步任务中分配到各个 TiCDC 节点同步的数据表个数
 - Processor resolved ts：TiCDC 节点内部状态中已同步的时间点
@@ -166,20 +166,20 @@ TiCDC 新架构的监控面板主要包括以下部分：
 - Changefeed checkpoint lag：同步任务上下游数据的进度差（以时间计算）
 - Processor resolved ts lag：TiCDC 节点内部同步状态与上游的进度差（以时间计算）
 
-![TiCDC Dashboard - Changefeed metrics 2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-changefeed-2.png)
+![TiCDC Dashboard - Changefeed metrics 2](../../../_assets/3baf908afd49e92824241614.webp)
 
 - Sink write duration：TiCDC 将一个事务的更改写到下游的耗时直方图
 - Sink write duration percentile：每秒钟中 95%、99% 和 99.9% 的情况下，TiCDC 将一个事务的更改写到下游所花费的时间
 - Flush sink duration：TiCDC 异步刷写数据入下游的耗时直方图
 - Flush sink duration percentile：每秒钟中 95%、99% 和 99.9% 的情况下，TiCDC 异步刷写数据入下游所花费的时间
 
-![TiCDC Dashboard - Changefeed metrics 3](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-changefeed-3.png)
+![TiCDC Dashboard - Changefeed metrics 3](../../../_assets/0ce53a536bfda0745cfc223e.webp)
 
 - MySQL sink conflict detect duration：MySQL 写入冲突检测耗时直方图
 - MySQL sink conflict detect duration percentile：每秒钟中 95%、99% 和 99.9% 的情况下，MySQL 写入冲突检测耗时
 - MySQL sink worker load：TiCDC 节点中写 MySQL 线程的负载情况
 
-![TiCDC Dashboard - Changefeed metrics 4](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-changefeed-4.png)
+![TiCDC Dashboard - Changefeed metrics 4](../../../_assets/f04fbb7902f9ba23f3e74d13.webp)
 
 - Changefeed catch-up ETA：同步完上游写入的数据所需时间的估计值。当上游的写入速度大于 TiCDC 同步速度时，该值可能会异常的大。（由于 TiCDC 的同步速度受到较多因素制约，因此该值仅供参考，不能完全代表实际所需的同步时间。）
 
@@ -187,9 +187,9 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **Events** 面板示例如下：
 
-![TiCDC Dashboard - Events metrics 2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-events-1.png)
-![TiCDC Dashboard - Events metrics 2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-events-2.png)
-![TiCDC Dashboard - Events metrics 2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-events-3.png)
+![TiCDC Dashboard - Events metrics 2](../../../_assets/1531b01514b6b56702a8ded8.webp)
+![TiCDC Dashboard - Events metrics 2](../../../_assets/862ba09c778039d406d49b1c.webp)
+![TiCDC Dashboard - Events metrics 2](../../../_assets/9126ffcf791c8d07890a6633.webp)
 
 **Events** 面板的各指标说明如下：
 
@@ -217,8 +217,8 @@ TiCDC 新架构的监控面板主要包括以下部分：
 
 **TiKV** 面板示例如下：
 
-![TiCDC Dashboard - TiKV metrics 1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-tikv-1.png)
-![TiCDC Dashboard - TiKV metrics 2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-dashboard-tikv-2.png)
+![TiCDC Dashboard - TiKV metrics 1](../../../_assets/9ba67d6e26ed08a8dfa41792.webp)
+![TiCDC Dashboard - TiKV metrics 2](../../../_assets/3e81767c62c6c170291afd75.webp)
 
 **TiKV** 面板的各指标说明如下：
 

@@ -109,11 +109,11 @@ When extension of filename in `--file` parameter is `html` or `jfr`, the output 
 
 By default, arthas uses port 3658, which can be opened: [http://localhost:3658/arthas-output/](http://localhost:3658/arthas-output/) View the `arthas-output` directory below Profiler results:
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-output.jpg)
+![](../../../../../../_assets/cffac7ed963231f48b78de83.webp)
 
 Click to view specific results:
 
-![](https://raw.githubusercontent.com/alibaba/arthas/583fb45726236bc3b2a5ce914c175e81650e78fd/site/docs/.vuepress/public/images/arthas-output-svg.jpg)
+![](../../../../../../_assets/fe4a7411380527140f2a046d.webp)
 
 ::: tip
 If using the chrome browser, may need to be refreshed multiple times.

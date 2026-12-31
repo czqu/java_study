@@ -11,7 +11,7 @@ tags:
   - No-Code
 ---
 
-![](https://assets.bytebytego.com/diagrams/0426-api-of-apis-app-integrations.png)
+![](../../../../_assets/0656594b2ae42485f69ceb03.webp)
 
 No-code tools such as Zapier, IFTTT, etc., allow anyone to build apps and automate workflows using a visual interface.
 

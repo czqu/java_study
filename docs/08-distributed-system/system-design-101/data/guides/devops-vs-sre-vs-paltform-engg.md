@@ -11,7 +11,7 @@ tags:
   - SRE
 ---
 
-![](https://assets.bytebytego.com/diagrams/0172-devops-sre-platform.png)
+![](../../../../_assets/1815272240aecfbb634de288.webp)
 
 The concepts of DevOps, SRE, and Platform Engineering have emerged at different times and have been developed by various individuals and organizations.
 

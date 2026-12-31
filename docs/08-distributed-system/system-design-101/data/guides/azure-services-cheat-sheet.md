@@ -11,7 +11,7 @@ tags:
   - "Cloud Computing"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0083-azure-cloud-services-cheat-sheet.png)
+![](../../../../_assets/986b32e436b26b34cd1ce563.webp)
 
 Launched in 2010, Microsoft Azure has quickly grown to hold the No. 2 position in market share by evolving from basic offerings to a comprehensive, flexible cloud ecosystem.
 

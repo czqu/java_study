@@ -35,7 +35,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Observer sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/observer/etc/observer-sequence-diagram.png)
+![Observer sequence diagram](../../../_assets/9513eb2799bb313a500eb82d.webp)
 
 ## Programmatic Example of Observer Pattern in Java
 

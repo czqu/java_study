@@ -11,7 +11,7 @@ tags:
   - "Command Line"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0263-log-parsing.png)
+![](../../../../_assets/8bc5a72fa529f7b02567c699.webp)
 
 The diagram below lists the top 6 log parsing commands.
 

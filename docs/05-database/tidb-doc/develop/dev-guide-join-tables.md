@@ -18,7 +18,7 @@ aliases: ['/zh/tidb/dev/join-tables','/zh/tidb/stable/dev-guide-join-tables/','/
 
 例如，想要知道编写过最多书的作家是谁，需要将作家基础信息表 `authors` 与书籍作者表 `book_authors` 进行连接。
 
-![Inner Join](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/inner-join.png)
+![Inner Join](../../../_assets/3f1cb81a262a1d78739b8241.webp)
 
 <SimpleTab groupId="language">
 <div label="SQL" value="sql">
@@ -91,7 +91,7 @@ public List<Author> getTop10AuthorsOrderByBooks() throws SQLException {
 
 左外连接会返回左表中的所有数据行，以及右表当中能够匹配连接条件的值，如果在右表当中没有找到能够匹配的行，则使用 `NULL` 填充。
 
-![Left Outer Join](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/left-outer-join.png)
+![Left Outer Join](../../../_assets/5e055e6dd625a0a6d5c24cb0.webp)
 
 在一些情况下，希望使用多张表来完成数据的查询，但是并不希望因为不满足连接条件而导致数据集变小。
 
@@ -196,7 +196,7 @@ public List<Book> getLatestBooksWithAverageScore() throws SQLException {
 
 右外连接返回右表中的所有记录，以及左表当中能够匹配连接条件的值，没有匹配的值则使用 `NULL` 填充。
 
-![Right Outer Join](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/develop/right-outer-join.png)
+![Right Outer Join](../../../_assets/f95738201143ba07d3b863b4.webp)
 
 ### 交叉连接 CROSS JOIN
 

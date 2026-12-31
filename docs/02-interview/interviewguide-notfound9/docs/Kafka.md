@@ -143,7 +143,7 @@ ISR（in-sync replica） 就是 Kafka 为某个分区维护的一组同步集合
 
 #### read()和write()
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640)
+![图片](../../../_assets/01d7117e92cbcf7ff667a7eb.webp)
 
 **read()系统调用的步骤：**
 1.会涉及到到一次用户态到内核态的切换，然后会发出 sys_read()系统调用，从文件读取数据。(一次上下文切换)
@@ -158,7 +158,7 @@ ISR（in-sync replica） 就是 Kafka 为某个分区维护的一组同步集合
 
 #### 2.MMAP和write()
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20210326173442637)
+![图片](../../../_assets/42be6edcd28df4d45f1c5fb1.webp)
 
 ##### mmap
 
@@ -181,7 +181,7 @@ https://blog.csdn.net/choumu8867/article/details/100658332
 
 这种方式只能用于发送文件，不能修改文件，在Kakfa发送消息给消费者时有用到。
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-20210326191349615)
+![图片](../../../_assets/41230316c65cadd0b7a0a4db.webp)
 
 读取时：
 

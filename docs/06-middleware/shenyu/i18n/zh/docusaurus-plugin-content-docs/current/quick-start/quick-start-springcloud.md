@@ -86,16 +86,16 @@ shenyu:
 `shenyu-examples-springcloud`项目成功启动之后会自动把加 `@ShenyuSpringMvcClient` 注解的接口方法注册到网关。
 
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/springcloud/rule-list.png)
+![](../../../../../../../_assets/ebc7e841f7b4c0f33831bd54.webp)
 
 下面使用`postman`模拟`http`的方式来请求你的`SpringCloud`服务：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/springcloud/postman-test.png)
+![](../../../../../../../_assets/8eff3983e50e80b9f31c2675.webp)
 
 使用 `IDEA HTTP Client` 插件模拟`http`的方式来请求你的`SpringCloud`服务[本地访问，不使用`shenyu`代理]:
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/springcloud/idea-http-test-local.png)
+![](../../../../../../../_assets/0de009137ec54c526e49c385.webp)
 
 使用 `IDEA HTTP Client` 插件模拟`http`的方式来请求你的`SpringCloud`服务[使用`shenyu`代理]:
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/springcloud/idea-http-test-proxy.png)
+![](../../../../../../../_assets/3b355dda674c0cd469fa4e58.webp)

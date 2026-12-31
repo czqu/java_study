@@ -14,13 +14,13 @@ author: Ir1d, sshwy, GavinZhengOI, Planet6174, ouuan, Marcythm, ylxmf2005, 0xis-
 
 首先，我们上一个图：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/cut1.svg)
+![](../../../../_assets/2feba3beee9d66728b63ad69.svg)
 
 很容易地看出割点是 2，而且这个图仅有这一个割点．
 
 首先，我们按照 DFS 序给它打上时间戳（访问的顺序）．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/cut2.svg)
+![](../../../../_assets/49d0cee8867bf0fb75f1a0c4.svg)
 
 我们把这些信息保存在一个叫做 `dfn` 的数组中．
 
@@ -32,7 +32,7 @@ author: Ir1d, sshwy, GavinZhengOI, Planet6174, ouuan, Marcythm, ylxmf2005, 0xis-
 
 此根据惟独不适用于搜索的起始点，其需要特殊考虑：若该点不是割点，则其他路径亦能到达全部结点，因此从起始点只「向下搜了一次」，即在搜索树内仅有一个子结点．如果在搜索树内有两个及以上的儿子，那么它一定是割点了（设想上图从 2 开始搜索，搜索树内应有两个子结点：3 或 4 及 5 或 6）．如果只有一个儿子，那么把它删掉，不会有任何的影响．比如下面这个图，此处形成了一个环．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/cut3.svg)
+![](../../../../_assets/8eae65b33f049e46b0320d2d.svg)
 
 访问 1 的儿子时，假设先 DFS 到 2，标记已访问，再递归到 4，然后从 4 到 3；回溯时发现 3 已经访问过，所以不是割点．
 
@@ -64,7 +64,7 @@ $$
 
 比如说，下图中，
 
-![割边示例图](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/bridge1.svg)
+![割边示例图](../../../../_assets/33d4ba2053c89736d9135f44.svg)
 
 红色的边就是割边．
 

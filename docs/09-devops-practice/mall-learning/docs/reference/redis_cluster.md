@@ -149,7 +149,7 @@ redis-server  /config/nodes-${PORT}.conf
 
 - 接下来我们需要把Redis的配置文件和`redis.sh`上传到Linux服务器的`/mydata/redis-cluster/config`目录下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_cluster_01.png)
+![](../../../../_assets/9486bdda7f8f12578acf4cc8.png)
 
 - 接下来上传我们的docker-compose.yml文件到Linux服务器，并使用docker-compose命令来启动所有容器；
 
@@ -159,7 +159,7 @@ docker-compose up -d
 
 - 启动过程中会输出如下信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_cluster_02.png)
+![](../../../../_assets/06b0bbce49365da34c307562.png)
 
 - 此时进入其中一个Redis容器之中，初始化Redis集群；
 
@@ -175,11 +175,11 @@ redis-cli --cluster create \
 
 - 集群创建过程中会让你确认配置，输入`yes`确认即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_cluster_03.png)
+![](../../../../_assets/6a3d729b652af3035b2b67c1.png)
 
 - Redis集群创建成功后会输出如下信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_cluster_04.png)
+![](../../../../_assets/39e0402119f58f77c5f930cf.png)
 
 - 创建成功后我们可以使用`redis-cli`命令连接到其中一个Redis服务；
 
@@ -192,7 +192,7 @@ redis-cli -c -h 127.0.0.1 -p 6391
 
 - 之后通过`cluster nodes`命令可以查看节点信息，发现符合原来3主3从的预期。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_cluster_05.png)
+![](../../../../_assets/4f7fa864eb7ad6d8581549a7.png)
 
 ## SpringBoot中使用Redis集群
 
@@ -228,7 +228,7 @@ spring:
 
 - 由于Redis容器`redis-master1`和`redis-slave2`互为主从，所以里面都缓存了相同的品牌详情信息。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/redis_cluster_06.png)
+![](../../../../_assets/dfd69261cae3a787413fd0f5.png)
 
 ## 配置文件地址
 

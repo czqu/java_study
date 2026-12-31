@@ -37,7 +37,7 @@ Wikipedia says
 
 Flowchart
 
-![Sharding flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/sharding/etc/sharding-flowchart.png)
+![Sharding flowchart](../../../_assets/5d4a0bf9d7647bfe0bfc6bd0.webp)
 
 ## Programmatic Example of Sharding Pattern in Java
 

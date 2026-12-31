@@ -7,7 +7,7 @@ description: Admin属性配置
 本篇主要讲解如何在 `admin`端配置 `ShenYu` 的相关属性。
 
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/config/shenyu_admin_application_config.png" width="80%" height="70%" />
+<img src="../../../../../../../../_assets/76fa0e92aa098ba2bc679b8f.webp" width="80%" height="70%" />
 
 
 ### 属性配置

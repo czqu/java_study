@@ -10,7 +10,7 @@ weight: 3
 
 
 
-![dubbo-architucture](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-architecture.jpg)
+![dubbo-architucture](../../../../../../../_assets/ff7023a758332575d41c47bc.webp)
 
 ### 节点角色说明
 
@@ -62,7 +62,7 @@ Dubbo 架构具有以下几个特点，分别是连通性、健壮性、伸缩�
 
 当服务集群规模进一步扩大，带动IT治理结构进一步升级，需要实现动态部署，进行流动计算，现有分布式服务架构不会带来阻力。下图是未来可能的一种架构：
 
-![dubbo-architucture-futures](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-architecture-future.jpg)
+![dubbo-architucture-futures](../../../../../../../_assets/ec110230d7e23fd53e96f1b5.webp)
 
 ##### 节点角色说明
 

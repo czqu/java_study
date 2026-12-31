@@ -225,7 +225,7 @@ The https://github.com/spring-projects/spring-ai/blob/main/models/spring-ai-bedr
 
 Following class diagram illustrates the TitanEmbeddingBedrockApi interface and building blocks:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/bedrock/bedrock-titan-embedding-low-level-api.jpg[align="center", width="500px"]
+image::../../../../../../../../../../../../_assets/e4b2e1f6d968fd2f260221dc.webp[align="center", width="500px"]
 
 The `TitanEmbeddingBedrockApi` supports the `amazon.titan-embed-image-v1`, `amazon.titan-embed-text-v1` and `amazon.titan-embed-text-v2:0` models.
 Each request computes one embedding: the Titan API has no batch embedding, so `BedrockTitanEmbeddingModel` sends one request per input.

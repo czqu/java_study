@@ -34,7 +34,7 @@ DataGrip 是 JetBrains 出品的适用于关系数据库和 NoSQL 数据库的�
 
 启动 DataGrip，在 DataGrip 窗口左上角单击加号 (**+**) 图标，选择 MySQL 数据源。
 
-![添加数据源](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/datagrip1.png)
+![添加数据源](../../../../../_assets/89c2104f00d8c21f5bb770dd.webp)
 
 ### 2. 配置 Doris 连接
 
@@ -61,23 +61,23 @@ Database 可以用于区别 internal catalog 和 external catalog。可以使用
 
 internal catalog 连接示例如下：
 
-![连接 internal catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/datagrip2.png)
+![连接 internal catalog](../../../../../_assets/03eea1023bce22cf07bcb67c.webp)
 
 external catalog 连接示例如下：
 
-![连接 external catalog](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/datagrip3.png)
+![连接 external catalog](../../../../../_assets/ab43b01545de3d898bd12eca.webp)
 
 ### 3. 测试数据源连接
 
 填写完连接信息后，单击左下角 Test Connection，验证数据库连接信息的准确性。DataGrip 返回如下弹窗时，表示测试连接成功。然后单击右下角 OK 完成连接配置。
 
-![测试连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/datagrip4.png)
+![测试连接](../../../../../_assets/97295bae3b7ed67086e6938b.webp)
 
 ### 4. 连接并管理数据库
 
 数据库连接建立后，可以在左侧的数据库连接导航中看到已创建的数据源连接，并通过 DataGrip 连接并管理数据库。
 
-![建立连接](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/datagrip5.png)
+![建立连接](../../../../../_assets/69b1116141aeda019a96b690.webp)
 
 ## 功能支持范围
 

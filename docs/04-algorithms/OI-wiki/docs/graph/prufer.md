@@ -34,7 +34,7 @@ Prüfer 是这样建立的：每次选择一个编号最小的叶结点并删掉
 
 例如，这是一棵 7 个结点的树的 Prüfer 序列构建过程：
 
-![Prüfer](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/prufer-1.svg)
+![Prüfer](../../../../_assets/9e418afa8d41b6701eb59245.svg)
 
 最终的序列就是 $2,2,3,3,2$．
 

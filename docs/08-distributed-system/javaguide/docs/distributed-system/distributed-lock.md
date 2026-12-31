@@ -45,7 +45,7 @@ head:
 
 以 Redis 锁为例，两个实例约定操作商品 `1001` 前，都先获取 `lock:stock:1001` 这把锁。下面展示 A 先获得锁、且锁在业务执行期间始终有效的情况：
 
-![A 持锁时扣减库存并提交订单，B 重试获锁后查到库存为零，不再下单](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/distributed-system/images/distributed-lock/stock-lock-timeline.svg)
+![A 持锁时扣减库存并提交订单，B 重试获锁后查到库存为零，不再下单](../../../../_assets/50478037021784c2c225ac6a.svg)
 
 图中的 Redis 保存的是**锁状态**，数据库保存的是**业务数据**。实例获取锁后，仍然由自己访问数据库。Redis 锁不会自动锁住数据库记录，所有需要互斥的访问方都必须遵守同一套加锁约定；绕过锁直接修改库存的请求不受它约束。
 

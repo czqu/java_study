@@ -11,7 +11,7 @@ This guide covers the legacy generator. See the [new code generator](/en/guides/
 
 Demo effect:
 
-![relationship](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/generator.gif)
+![relationship](../../../../../../../_assets/1d403ddb9e315f7d1e1ffb1b.webp)
 
 ```java
 // Demo example, run the main method and enter the table name in the console to automatically generate code in the corresponding project directory
@@ -282,7 +282,7 @@ Custom property injection abc=$!{cfg.abc}
 
 ## Field Additional Information Query Injection
 
-![relationship](https://raw.githubusercontent.com/baomidou/mybatis-plus-doc/9f024322c7492bf36b2bea822d0db80f8e393b0b/public/images/content/custom-fields.webp)
+![relationship](../../../../../../../_assets/7b2bb46d41e6bbfec2dfedaf.webp)
 
 ```java
 new DataSourceConfig().setDbQuery(new MySqlQuery() {

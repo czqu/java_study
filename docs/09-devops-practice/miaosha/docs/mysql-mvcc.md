@@ -22,7 +22,7 @@ Multi-Version Concurrency Control,翻译为中文即多版本并发控制，使�
 | | | | select name from account where id=1;       readview[100,200] 300 --> lilei300 | select name from account where id=1;       readview[200] 300 --> lilei2 |
 |  | commit; |
     
-![版本变更流程](https://raw.githubusercontent.com/qiurunze123/miaosha/e58017658e549b63fc4db2160d2325ccd7f8435b/docs/imgs/mysql-mvcc-1.png)
+![版本变更流程](../../../_assets/0646de0aa4e1d1801caefe0f.webp)
 
 操作的时候会生成事务id  
 ①每条记录都会拼接trx_id（事务id）和roll_pointer(回滚指针)2个字段  
@@ -42,7 +42,7 @@ Multi-Version Concurrency Control,翻译为中文即多版本并发控制，使�
 
 删除算修改的一种特殊情况，会在undo log 的record header中记录下delete flag，如果被删除了，就忽略这条数据。  
 
-![匹配规则](https://raw.githubusercontent.com/qiurunze123/miaosha/e58017658e549b63fc4db2160d2325ccd7f8435b/docs/imgs/mysql-mvcc-2.png)
+![匹配规则](../../../_assets/e322f4f278712ea52e477a54.png)
 
 ### MVCC & 2PL解决了部分幻读问题
     主要参考https://www.zhihu.com/question/372905832，分别讲了MVCC和2PL（悲观锁，对应还有OCC乐观锁）解决的幻读问题
@@ -51,7 +51,7 @@ Multi-Version Concurrency Control,翻译为中文即多版本并发控制，使�
 #### MVCC解决的幻读
 阿里：http://mysql.taobao.org/monthly/2017/06/07/，这边文章是以mysql可重复度解决了幻读，但此情况还是出现了幻读的角度。我们反过来看mysql是如何通过MVCC解决部分幻读的  
 
-![mvcc解决幻读](https://raw.githubusercontent.com/qiurunze123/miaosha/e58017658e549b63fc4db2160d2325ccd7f8435b/docs/imgs/mysql-mvcc-3.png)  
+![mvcc解决幻读](../../../_assets/5bf5294c7d009ed846ee0182.png)  
 
 在这个案例中。如果mysql的可重复读不解决幻读问题。哪session1在第二次select中应该是可以查出session2插入的数据的。但是由于MVCC的存在，session2的事务id是大于session1中readview的最大事务的，所以我们是看不到session2插入的数据的，保证了此时的不可幻读。但是记住MVCC只是解决读问题。在update时 讲session2插入的数据的事务id更新成seesion1的事务id了，导致最后一次查询数据的事务id==当前事务id变成可见了。
  
@@ -59,9 +59,9 @@ Multi-Version Concurrency Control,翻译为中文即多版本并发控制，使�
 
 美团：https://tech.meituan.com/2014/08/20/innodb-lock.html  
  
-![mvcc解决幻读](https://raw.githubusercontent.com/qiurunze123/miaosha/e58017658e549b63fc4db2160d2325ccd7f8435b/docs/imgs/mysql-mvcc-4.png)  
+![mvcc解决幻读](../../../_assets/5019ed7ceae0310db7eb1e86.webp)  
  
 以我们的认知可重复不解决幻读问题，此时事务B的数据应该是能插入的，但实际上被阻塞了，这是因为事务A在执行update的时候加上了间隙锁  
-![mvcc解决幻读](https://raw.githubusercontent.com/qiurunze123/miaosha/e58017658e549b63fc4db2160d2325ccd7f8435b/docs/imgs/mysql-mvcc-5.png)  
+![mvcc解决幻读](../../../_assets/f89e28c389ab1b5af94c63c2.png)  
   
 导致此时无法插入，需等事务A提交后释放锁（2PL第二步）才能插入。

@@ -4,7 +4,7 @@
 
 :::center
 
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/observability/images/mon.png)
+![](../../../../_assets/4a25b100f5a9b378eb502173.png)
 
 图 10-8 Windows 系统的任务管理器界面
 
@@ -30,7 +30,7 @@
 对于“如何将这些指标告诉服务端”这个问题，通常有两种解决方案：**拉取式采集**（Pull-Based Metrics Collection）和**推送式采集**（Push-Based Metrics Collection）。所谓 Pull 是指度量系统主动从目标系统中拉取指标，相对地，Push 就是由目标系统主动向度量系统推送指标。这两种方式并没有绝对的好坏优劣，以前很多老牌的度量系统，如[Ganglia](<https://en.wikipedia.org/wiki/Ganglia_(software)>)、[Graphite](https://graphiteapp.org/)、[StatsD](https://github.com/statsd/statsd)等是基于 Push 的，而以 Prometheus、[Datadog](https://www.datadoghq.com/pricing/)、[Collectd](https://en.wikipedia.org/wiki/Collectd)为代表的另一派度量系统则青睐 Pull 式采集（Prometheus 官方解释[选择 Pull 的原因](https://prometheus.io/docs/introduction/faq/#why-do-you-pull-rather-than-push?)）。Push 还是 Pull 的权衡，不仅仅在度量中才有，所有涉及客户端和服务端通讯的场景，都会涉及该谁主动的问题，上一节中讲的追踪系统也是如此。
 
 :::center
-![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/distribution/observability/images/prometheus_architecture.png)
+![](../../../../_assets/bc4a382575745816dcdcc36e.png)
 图 10-9 Prometheus 组件流程图（图片来自[Prometheus 官网](https://github.com/prometheus/prometheus)）
 :::
 

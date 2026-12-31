@@ -11,7 +11,7 @@ tags:
   - Orchestration
 ---
 
-![](https://assets.bytebytego.com/diagrams/0108-kubernetes-periodic-table.png)
+![](../../../../_assets/45532998390527c13a6802f4.webp)
 
 A comprehensive visual guide that demystifies the key building blocks of this powerful container orchestration platform.
 

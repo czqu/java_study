@@ -18,7 +18,7 @@ weight: 4
 
 在 Dubbo 2.6 及更早版本中，所有的服务治理规则都只针对服务粒度，如果要把某条规则作用到应用粒度上，需要为应用下的所有服务配合相同的规则，变更，删除的时候也需要对应的操作，这样的操作很不友好，因此 Dubbo 2.7 版本中增加了应用粒度的服务治理操作，对于条件路由(包括黑白名单)，动态配置(包括权重，负载均衡)都可以做应用级别的配置：  
 
-![condition](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/conditionRoute.jpg)  
+![condition](../../../../../../../_assets/9c49a7e21e95541a23e5c64c.webp)  
  
 上图是条件路由的配置，可以按照应用名，服务名两个维度来填写，也可以按照这两个维度来查询。  
 
@@ -26,7 +26,7 @@ weight: 4
 
 标签路由是 Dubbo 2.7 引入的新功能，配置以应用作为维度，给不同的服务器打上不同名字的标签，配置如下图所示：
 
-![tag](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/route.jpg)
+![tag](../../../../../../../_assets/769ee1a3e7f300301eaf0392.webp)
 
 调用的时候，客户端可以通过`setAttachment`的方式，来设置不同的标签名称，比如本例中，`setAttachment(tag1)`，客户端的选址范围就在如图所示的三台机器中，可以通过这种方式来实现流量隔离，灰度发布等功能。
 
@@ -38,19 +38,19 @@ weight: 4
 
 黑白名单是条件路由的一部分，规则存储和条件路由放在一起，为了方便配置所以单独拿出来，同样可以通过服务和应用两个维度，指定黑名单和白名单:  
 
-![blackList](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/blackList.jpg) 
+![blackList](../../../../../../../_assets/b73346433941e77b9a9403ae.webp) 
 
 ### 动态配置  
 动态配置是和路由规则平行的另一类服务治理治理功能，主要作用是在不重启服务的情况下，动态改变调用行为，从Dubbo2.7版本开始，支持服务和应用两个维度的配置，采用`yaml`格式，界面如下： 
  
-![config](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/config.jpg)
+![config](../../../../../../../_assets/d4d553dc52de825f01215353.webp)
 
 具体的规则体说明请参考[这里](../../../user/examples/config-rule)
 
 ### 权重调节  
 权重调节是动态配置的子功能，主要作用是改变服务端的权重，更大的权重会有更大的几率被客户端选中作为服务提供者，从而达到流量分配的目的：  
 
-![weight](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/admin/weight.jpg)
+![weight](../../../../../../../_assets/c8d753db9d1b37eb7609e904.webp)
 
 ### 负载均衡
 负载均衡也是动态配置的子功能，主要作用是调整客户端的选址逻辑，目前可选的负载均衡策略有随机，轮训和最小活跃，关于各个策略的解释请参考[这里](../../../user/examples/loadbalance)
@@ -60,13 +60,13 @@ weight: 4
 
 * 全局配置： 
 
-    ![config](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/config.jpg)  
+    ![config](../../../../../../../_assets/f93d8af54a894dd9cad70962.webp)  
 
     全局配置里可以指定注册中心，元数据中心的地址，服务端和客户端的超时时间等，这些配置在全局内生效。除了配置写入，也可以用来查看。如果使用zookeeper作为注册中心和元数据中心，还可以看到配置文件所在位置的目录结构。  
     
 * 应用， 服务配置  
 
-    ![appConfig](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/blog/admin/appConfig.jpg)  
+    ![appConfig](../../../../../../../_assets/f6d6817fb491eeec7f51ea9e.webp)  
     
     应用级别的配置可以为应用或者应用内的服务指定配置，在服务维度上，需要区分提供者和消费者。`dubbo.reference.{serviceName}`表示作为该服务消费者的配置，`dubbo.provider.{servcieName}`表示作为该服务提供者的配置。其中注册中心和元数据中心的地址，只能在全局配置中指定，这也是Dubbo2.7中推荐的使用方式。  
     

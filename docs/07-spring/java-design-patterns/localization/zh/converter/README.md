@@ -84,7 +84,7 @@ var user = userConverter.convertFromDto(dtoUser);
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/converter/etc/converter.png "Converter Pattern")
+![alt text](../../../../../_assets/a9fd48b20e83469833fe0f00.png "Converter Pattern")
 
 ## 适用性
 

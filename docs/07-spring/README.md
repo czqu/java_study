@@ -1,4 +1,6 @@
 # 07 · Spring 生态与设计模式（开源文字资料合集）
+> **图片说明（2027-01-01 更新）**：本目录文档引用的图片现已全部下载、压缩并集中存放在仓库根目录的 `docs/_assets/`，正文中的图片链接已改写为本地相对路径（离线可看图）。本文件及 `SOURCES.md` 中早先关于“图片外链 / 未落盘 / 需联网看图”的描述属于历史记录，不再适用；详情见根目录 `README.md`。
+
 
 本目录收录 **Spring 生态**（Spring Framework、Spring Boot、Spring Security、Spring Cloud / Spring Cloud Alibaba / Spring Cloud Gateway / Spring Cloud Netflix、Spring Data / Batch / AMQP / Kafka / Session / Modulith / GraphQL、Sa-Token、MyBatis / MyBatis-Plus、Shiro、Hibernate ORM）的原理与教程、**Java 框架源码分析**以及 **Java 设计模式** 的开源文字资料。
 

@@ -20,7 +20,7 @@
 
 [[cluster-two-nodes]]
 .拥有两个节点的集群——所有主分片和副本分片都已被分配
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_0203.png["拥有两个节点的集群"]
+image::../../../_assets/126774dd4f5434d585082c09.png["拥有两个节点的集群"]
 
 当第二个节点加入到集群后，3个 _副本分片_ 将会分配到这个节点上——每个主分片对应一个副本分片。
 这意味着当集群内任何一个节点出现问题时，我们的数据都完好无损。

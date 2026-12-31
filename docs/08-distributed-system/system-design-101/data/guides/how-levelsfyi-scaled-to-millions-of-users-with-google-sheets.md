@@ -11,7 +11,7 @@ tags:
   - Google Sheets
 ---
 
-![](https://assets.bytebytego.com/diagrams/0255-levels-fyi.jpg)
+![](../../../../_assets/72e5aa48eb592214983e1d29.webp)
 
 I read something unbelievable today: Levelsfyi scaled to millions of users using Google Sheets as a backend!
 

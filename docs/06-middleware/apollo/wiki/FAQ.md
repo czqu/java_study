@@ -34,7 +34,7 @@ Apollo是支持的。请参考[Apollo使用指南](https://www.apolloconfig.com/
 
 配置方式很简单，用超级管理员账号登录后，进入`管理员工具 - 系统参数`页面新增或修改`configView.memberOnly.envs`配置项即可。
 
-![configView.memberOnly.envs](https://user-images.githubusercontent.com/837658/46456519-c155e100-c7e1-11e8-969b-8f332379fa29.png)
+![configView.memberOnly.envs](../../../_assets/b63aa6a688317c7f4d2ef2b7.webp)
 
 配置加密可以参考[spring-boot-encrypt demo项目](https://github.com/ctripcorp/apollo-use-cases/tree/master/spring-boot-encrypt)
 

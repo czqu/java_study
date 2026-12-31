@@ -5,7 +5,7 @@
 
 Given a List of words, return the words that can be typed using letters of **alphabet** on only one row's of American keyboard like the image below.
 
-![](https://assets.leetcode-cn.com/aliyun-lc-upload/uploads/2018/10/12/keyboard.png)
+![](../../../../_assets/38a0b5fbba2e44fb08e5c4f2.webp)
 
 **Example:**
 

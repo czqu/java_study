@@ -107,7 +107,7 @@ As shown in the following figure, there are three applications: Application A, A
  * Application B has one Namespace of private type: application, and one Namespace of public type: NS-Public.
  * Application C has only one Namespace of type private: application
 
-![Namespace Example](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/namespace-model-example.png)
+![Namespace Example](../../../../../_assets/a45fd9447594151aaf04042b.webp)
 
 ##### 5.4.1 Application A gets the Apollo configuration
 

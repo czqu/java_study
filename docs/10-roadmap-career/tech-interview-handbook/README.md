@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://www.techinterviewhandbook.org/">
-    <img src="https://raw.githubusercontent.com/yangshun/tech-interview-handbook/8c005d83f117e1341b30c9bdd377e3d8a80bf086/assets/logo.svg" alt="Tech Interview Handbook" width="400" />
+    <img src="../../_assets/9d0e00c8a109b9f1634af6df.svg" alt="Tech Interview Handbook" width="400" />
   </a>
   <br />
   <h3>
@@ -16,7 +16,7 @@
 ---
 
 <a href="https://www.techinterviewhandbook.org/software-engineering-interview-guide/" target="_blank">
-  <img src="https://raw.githubusercontent.com/yangshun/tech-interview-handbook/8c005d83f117e1341b30c9bdd377e3d8a80bf086/assets/start-reading-button.jpg" alt="Start Reading Tech Interview Handbook" />
+  <img src="../../_assets/0a08064615e2f6f3aa9e7b01.webp" alt="Start Reading Tech Interview Handbook" />
 </a>
 
 ## What is this?

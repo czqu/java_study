@@ -6,7 +6,7 @@ It provides portable abstractions for AI models, vector stores and tools, so the
 
 NOTE: Spring AI addresses the fundamental challenge of AI integration: connecting your enterprise data and APIs with AI models.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-overview.svg[Spring AI connects your application to AI models,860,opts=inline]
+image::../../../../../../../../../_assets/e070eabd44991f0e00ee1bb2.svg[Spring AI connects your application to AI models,860,opts=inline]
 
 Spring AI sits between your application and the models.
 In one direction it gives a model the context it needs: your prompts, your documents and the memory of the conversation.
@@ -27,7 +27,7 @@ Green parts belong to Spring AI, purple parts incubate in https://github.com/spr
 A light-blue model provider is a xref:integrations/community/index.adoc[community-maintained integration] that its provider maintains in its own repository.
 Select a part to go to its documentation.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-project-map.svg[The building blocks of Spring AI,920,opts=inline]
+image::../../../../../../../../../_assets/ed1f134727f72d10e037f247.svg[The building blocks of Spring AI,920,opts=inline]
 
 The table describes the main building blocks:
 

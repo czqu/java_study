@@ -190,7 +190,7 @@ ORDER BY (PostTypeId, toDate(CreationDate))
 
 <div className="ch-image-lg">
   <Frame>
-    ![构建数据跳过索引](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/building_skipping_indices.webp)
+    ![构建数据跳过索引](../../../../../_assets/cbeacd2ccfd2fb78b21e2f0b.webp)
   </Frame>
 </div>
 
@@ -259,7 +259,7 @@ WHERE (CreationDate > '2009-01-01') AND (ViewCount > 10000000)
 
 <div className="ch-image-lg">
   <Frame>
-    ![使用数据跳过索引](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/bestpractices/using_skipping_indices.webp)
+    ![使用数据跳过索引](../../../../../_assets/e4db32f44a813648022e2906.webp)
   </Frame>
 </div>
 

@@ -12,15 +12,15 @@
 
 - 安装Erlang，下载地址：[http://erlang.org/download/otp_win64_21.3.exe](http://erlang.org/download/otp_win64_21.3.exe)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_53.png)
+![](../../../../_assets/e6e83c0280f6f7370890e19a.webp)
 
 - 安装RabbitMQ，下载地址：[https://dl.bintray.com/rabbitmq/all/rabbitmq-server/3.7.14/rabbitmq-server-3.7.14.exe](https://dl.bintray.com/rabbitmq/all/rabbitmq-server/3.7.14/rabbitmq-server-3.7.14.exe)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_54.png)
+![](../../../../_assets/a1fa2b989337f014da71d63c.webp)
 
 - 安装完成后，进入RabbitMQ安装目录下的sbin目录：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_55.png)
+![](../../../../_assets/cff0e57a4007d08639cd8840.webp)
 
 - 在地址栏输入cmd并回车启动命令行，然后输入以下命令启动管理功能：
 
@@ -28,11 +28,11 @@
 rabbitmq-plugins enable rabbitmq_management
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_56.png)
+![](../../../../_assets/ebd1846b24eca0313e8b313f.png)
 
 - 访问地址查看是否安装成功：[http://localhost:15672/](http://localhost:15672/)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_57.png)
+![](../../../../_assets/f0fc20b91e39ed1046a4693b.webp)
 
 - 输入账号密码并登录：guest guest
 
@@ -134,13 +134,13 @@ management:
 
 - 我们先启动相关服务，启动eureka-server，以application-amqp.yml为配置启动config-server，以bootstrap-amqp1.yml为配置启动config-client，以bootstrap-amqp2.yml为配置再启动一个config-client，启动后注册中心显示如下：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_08.png)
+![](../../../../_assets/b09c8799116dff0b00552fd4.webp)
 
 - 启动所有服务后，我们登录RabbitMQ的控制台可以发现Spring Cloud Bus 创建了一个叫springCloudBus的交换机及三个以 springCloudBus.anonymous开头的队列：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_10.png)
+![](../../../../_assets/389abb5a33ebd9f3b1761a27.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_11.png)
+![](../../../../_assets/2c81f1d4659854056ddd8626.webp)
 
 - 我们先修改Git仓库中dev分支下的config-dev.yml配置文件：
 
@@ -155,7 +155,7 @@ config:
 
 - 调用注册中心的接口刷新所有配置：[http://localhost:8904/actuator/bus-refresh](http://localhost:8904/actuator/bus-refresh)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_09.png)
+![](../../../../_assets/2e60ccf358a1d2794d9a1a81.webp)
 
 - 刷新后再分别调用[http://localhost:9004/configInfo](http://localhost:9004/configInfo) 和 [http://localhost:9005/configInfo](http://localhost:9005/configInfo) 获取配置信息，发现都已经刷新了；
 
@@ -170,7 +170,7 @@ update config info for dev(dev)
 
 WebHooks相当于是一个钩子函数，我们可以配置当向Git仓库push代码时触发这个钩子函数，这里以Gitee为例来介绍下其使用方式，这里当我们向配置仓库push代码时就会自动刷新服务配置了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/springcloud_config_12.png)
+![](../../../../_assets/b55d828c5559e30b5a5ca0e3.webp)
 
 
 ## 使用到的模块

@@ -16,7 +16,7 @@ weight: 1
 * 在后端服务与前端设备之间有一层网关，负责流量过滤、路由、限流等流量管理工作
 * 在后端集群中有一个连接 http 与 dubbo 服务的 “统一微服务入口应用”（通常也叫做 BFF，即Backend for Frontend）。
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gateway/arch-centralized-bff.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/258fe4974bb8dc32de7f5384.webp"/>
 
 BFF 应用通常可以使用 Spring Web 等常用框架开发，应用发布一系列的 http 服务，接收网关或前端设备流量，同时负责按需发起 dubbo 调用。
 
@@ -31,7 +31,7 @@ BFF 应用通常可以使用 Spring Web 等常用框架开发，应用发布一�
 
 但这种方式对网关有特别要求。如果后端是 dubbo 协议的话，则要求网关具备 `http -> dubbo` 协议转换的能力，但你会在接下来的文档中发现，我们可以通过多协议发布绕过协议转换，让网关直接通过 http 访问后端服务；如果后端是 triple 协议，就会更简单了，因为 triple 协议支持 application/json 格式的 http 请求。
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/gateway/arch-decentralized-dubbo.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/bc911e075a39a5ae4ac78fc8.webp"/>
 
 ## 总结
 使用不同的协议也会影响架构选择，triple 协议由于原生支持 HTTP 访问，因此对两种架构方式都可以无差别支持，并且接入原理上也会更简单直接。而 dubbo 协议作为 Dubbo2 时代主推的协议，由于是基于 tcp 的二进制协议，因此在接入方式上存在一些不同。

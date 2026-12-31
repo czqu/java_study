@@ -8,7 +8,7 @@ description: SkyWalking Metrics Query Expression(MQE)的介绍以及在查询与
 MQE是SkyWalking的核心metrics查询服务引擎，自从SkyWalking v9.5.0开始支持MQE以来，MQE展现了其强大灵活和便利性，丰富了metrics的查询方式，随后在v9.6.0 中告警规则配置也全面使用MQE，
 让告警规则配置更简单并且可以设定更复杂的条件和计算。在SkyWalking v10以后，官方UI已经全面迁移至使用MQE与OAP进行交互。
 
-![mqe.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-05-30-skywalking-in-practice-s01e05/mqe.png)
+![mqe.png](../../../../../_assets/6e323bfcd2ca0a6ba49e1c7c.webp)
 
 本次直播由SkyWalking PMC 万凯为大家介绍 SkyWalking Metrics Query Expression(MQE)，主要包含以下几部分内容：
 - 什么是MQE，它的基本原理和在SkyWalking中的架构

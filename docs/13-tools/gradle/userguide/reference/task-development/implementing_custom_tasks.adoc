@@ -20,7 +20,7 @@ These tasks have actions.
 In Gradle core, the `compileJava` task compiles the Java source code.
 The `Jar` and `Zip` tasks zip files into archives.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/writing-tasks-3.png[]
+image::../../../../../_assets/4cc12349254ce8fb41036100.webp[]
 
 Custom actionable tasks can be created by extending the `DefaultTask` class and defining inputs, outputs, and actions.
 
@@ -656,7 +656,7 @@ include::sample[dir="snippets/reference/task-development/implementingCustomTasks
 One advantage of this mechanism is that you can link the output file of one task to the input file of another, all before the filename has even been decided.
 The `Property` class also knows about which task it’s linked to, so using inputs and outputs in this way enables Gradle to automatically add the required task dependency.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/writing-tasks-7.png[]
+image::../../../../../_assets/643fac7bce69415030ea3703.webp[]
 
 To ensure proper lazy configuration, you should avoid using Java Bean types.
 Let’s explore the common options for what Gradle lazy types can be declared as task inputs and outputs:

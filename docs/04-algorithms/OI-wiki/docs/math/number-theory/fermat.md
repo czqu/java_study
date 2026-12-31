@@ -107,7 +107,7 @@ author: PeterlitsZo, Tiphereth-A
 
 在严格证明定理之前，可以首先直观理解定理的含义．
 
-![fermat1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/number-theory/images/fermat.svg)
+![fermat1](../../../../../_assets/8c1d52f4ab3d72963327f636.svg)
 
 考虑余数 $a^k\bmod m$ 随着 $k$ 增大而变化的情况．由于余数的取值一定在区间 $[0,m)$ 内，而 $k$ 有无限多个．将 $a^k\bmod m \mapsto a^{k+1}\bmod m$ 看作这些余数结点之间的有向边．那么，一定可以构成如图所示的循环．
 

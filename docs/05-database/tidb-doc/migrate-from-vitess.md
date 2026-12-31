@@ -28,14 +28,14 @@ summary: 介绍从 Vitess 迁移数据到 TiDB 所使用的工具。
 
 - 在此示例中，TiDB Lightning 使用[逻辑导入模式](/tidb-lightning/tidb-lightning-logical-import-mode.md)，先将数据编码为 SQL 语句，然后运行这些 SQL 语句来导入数据。
 
-    ![Vitess to TiDB Migration with TiDB backend](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/vitess_to_tidb.png)
+    ![Vitess to TiDB Migration with TiDB backend](../../_assets/7c488bd569bb77154c6e6003.webp)
 
 - 在此示例中，TiDB Lightning 使用[物理导入模式](/tidb-lightning/tidb-lightning-physical-import-mode.md)直接将数据导入 TiKV。
 
-    ![Vitess to TiDB Migration with local backend](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/vitess_to_tidb_dumpling_local.png)
+    ![Vitess to TiDB Migration with local backend](../../_assets/af65c91ba422ba788de48d98.webp)
 
 ### DM
 
 以下示例展示了 [DM](/dm/dm-overview.md) 如何将数据从 Vitess 迁移到 TiDB。
 
-![Vitess to TiDB with DM](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/vitess_to_tidb_dm.png)
+![Vitess to TiDB with DM](../../_assets/a245de845fa7781bccb8e03c.webp)

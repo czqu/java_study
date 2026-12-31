@@ -14,4 +14,4 @@ OpenTelemetry 作为一个行业标准，得到了 [40 多个可观测供应商�
 被许多[代码库、服务和应用](/ecosystem/integrations/)集成，
 被[众多终端用户](/ecosystem/adopters/)采用。
 
-![OpenTelemetry 基准架构](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/static/img/otel-diagram.svg)
+![OpenTelemetry 基准架构](../../../../../_assets/a903086b99d1ed717e26e6e1.svg)

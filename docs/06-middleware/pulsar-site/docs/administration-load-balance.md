@@ -166,7 +166,7 @@ A broker is considered overloaded if its resource usage exceeds the average reso
 
 Note that recently unloaded bundles are not unloaded again.
 
-![Shedding strategy - ThresholdShedder](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/shedding-strategy-thresholdshedder.svg)
+![Shedding strategy - ThresholdShedder](../../../_assets/4e8add83b9543651377b85f9.svg)
 
 For example, assume you have three brokers, the average broker usage of broker1 is 40%, the average broker usage of broker2 and broker3 is 10%, then the cluster average usage is 20% ((40% + 10% + 10%) / 3). If you set `loadBalancerBrokerThresholdShedderPercentage` to `10`, then only broker1's certain bundles get unloaded, because the average usage of broker1 is greater than the sum of the cluster average usage (20%) plus `loadBalancerBrokerThresholdShedderPercentage`(10%).
 
@@ -207,7 +207,7 @@ loadBalancerDirectMemoryResourceWeight=1.0
 ### OverloadShedder
 This strategy attempts to shed exactly one bundle on brokers which are overloaded, that is, whose maximum system resource usage exceeds [`loadBalancerBrokerOverloadedThresholdPercentage`](#broker-overload-thresholds). To see which resources are considered when determining the maximum system resource. A bundle is recommended for unloading off that broker if and only if the following conditions hold: The broker has at least two bundles assigned and the broker has at least one bundle that has not been unloaded recently according to `LoadBalancerSheddingGracePeriodMinutes`. The unloaded bundle will be the most expensive bundle in terms of message rate that has not been recently unloaded. Note that this strategy does not take into account "underloaded" brokers when determining which bundles to unload. If you are looking for a strategy that spreads load evenly across all brokers, see [ThresholdShedder](#thresholdshedder).
 
-![Shedding strategy - OverloadShedder](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/shedding-strategy-overloadshedder.svg)
+![Shedding strategy - OverloadShedder](../../../_assets/072344dca6e230d8750c71cd.svg)
 
 To use the `OverloadShedder` strategy, configure brokers with this value.
 `loadBalancerLoadSheddingStrategy=org.apache.pulsar.broker.loadbalance.impl.OverloadShedder`
@@ -231,7 +231,7 @@ You can set `loadBalancerOverrideBrokerNicSpeedGbps` in the `conf/broker.conf` f
 ### UniformLoadShedder
 This strategy tends to distribute load uniformly across all brokers. This strategy checks the load difference between the broker with the highest load and the broker with the lowest load. If the difference is higher than configured thresholds `loadBalancerMsgRateDifferenceShedderThreshold` and `loadBalancerMsgThroughputMultiplierDifferenceShedderThreshold` then it finds out bundles that can be unloaded to distribute traffic evenly across all brokers.
 
-![Shedding strategy - UniformLoadShedder](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/shedding-strategy-uniformLoadshedder.svg)
+![Shedding strategy - UniformLoadShedder](../../../_assets/11ac6f26e00277a295d5438f.svg)
 
 To use the `UniformLoadShedder` strategy, configure brokers with this value.
 `loadBalancerLoadSheddingStrategy=org.apache.pulsar.broker.loadbalance.impl.UniformLoadShedder`

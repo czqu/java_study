@@ -31,7 +31,7 @@ description: RequestPlugin
 
 ## 2.1 插件使用流程图
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/request/request-plugin-procedure-zh.png" width="40%" height="30%" />
+<img src="../../../../../../../../_assets/6db7504e7ceea0101e7ab267.webp" width="40%" height="30%" />
 
 ## 2.2 导入 pom
 
@@ -53,7 +53,7 @@ description: RequestPlugin
 
   > 如果此处页面上存在需要配置 `ruleHandlePageType` 的选项，可以配置任一字符串，如：`custom`，对请求没有影响，后面版本会移除掉该选项。
   
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/request/request-plugin-enable-zh.png" width="70%" height="60%" />
+  <img src="../../../../../../../../_assets/d0a87165329f8354d5dc0ef5.webp" width="70%" height="60%" />
 
 ## 2.4 配置插件
 
@@ -61,11 +61,11 @@ description: RequestPlugin
 - `shenyu-admin`插件列表 --> `HttpProcess` --> `Request`，先添加选择器，然后添加规则：
 - 添加选择器：
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/request/request-plugin-selector-zh.png" width="70%" height="60%" />
+  <img src="../../../../../../../../_assets/47819155bfcd1b25b5db835f.webp" width="70%" height="60%" />
 
 - 添加规则：
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/request/request-plugin-rule-zh.png" width="70%" height="60%" />
+  <img src="../../../../../../../../_assets/d23e9dcd2cadfded862c9b9c.webp" width="70%" height="60%" />
 
 ## 2.5 示例
 
@@ -81,10 +81,10 @@ description: RequestPlugin
 6. 接口调用：[http-test-api.http](https://github.com/apache/shenyu/blob/v2.7.2/shenyu-examples/shenyu-examples-http/src/main/http/http-test-api.http)
 - 调用选择器和规则声明的接口，将会看到request插件中配置的请求参数。
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/request/request-plugin-example-zh.png" width="70%" height="60%" />
+  <img src="../../../../../../../../_assets/73190da9df2d17401355ab21.webp" width="70%" height="60%" />
 
 # 3. 如何禁用插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `Request` 设置为禁用。
 
-  <img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/request/request-plugin-disable-zh.png" width="70%" height="60%" />
+  <img src="../../../../../../../../_assets/413ce965c459ba29d4d187ca.webp" width="70%" height="60%" />

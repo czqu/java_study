@@ -7,7 +7,7 @@ weight: 2
 ---
 这种模式与传统的非 Kubernetes 部署并无太大差异，如下图所示，仍然使用 Nacos 或者 Zookeeper 等作为注册中心，只不过将 Kubernetes 作为应用生命周期调度的底层平台。
 
-<img src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/tutorial/kubernetes/kubernetes.png" style="max-width:650px;height:auto;" />
+<img src="../../../../../../../../../_assets/6cbd1a5d0965fe0691cf0d0f.webp" style="max-width:650px;height:auto;" />
 
 ## 选择注册方式
 

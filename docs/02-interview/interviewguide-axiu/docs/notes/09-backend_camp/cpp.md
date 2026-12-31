@@ -49,8 +49,8 @@ comment: false
 是的，我们已经准备好了！
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323180002280.png" alt="训练营学员反馈" style="zoom: 50%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323180124379.png" style="zoom:67%;" />
+  <img src="../../../../../_assets/4f5ccbf73345c82b6bf0c572.webp" alt="训练营学员反馈" style="zoom: 50%;" />
+  <img src="../../../../../_assets/23fda3a6c27e0c0b295dcf8f.webp" style="zoom:67%;" />
 </div>
 
 
@@ -72,7 +72,7 @@ comment: false
 
 **有这么多大佬的加持，训练营的质量绝对有保障**。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195015595-2730617.png)
+![](../../../../../_assets/5ab8fcaa996f0a21d69a13f7.webp)
 
 训练营主要包含以下几个模块，建议感兴趣的同学仔细看一下上图，详细了解训练营，并判断训练营是否适合自己。
 
@@ -86,7 +86,7 @@ comment: false
 
 以下为**基础能力提升专项训练**，还有项目实战、面试培训等日程。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195041102-2730642.png" alt="基础能力提升" style="zoom:67%;" />
+<img src="../../../../../_assets/9d5ad7f2a24a351efb42d6b2.webp" alt="基础能力提升" style="zoom:67%;" />
 
 
 
@@ -94,7 +94,7 @@ comment: false
 
 下面是其中一些内容的学习目标及验收标准：
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195109054.png)
+![](../../../../../_assets/8cbb2c89c22cfcd81099dc9b.webp)
 
 这一阶段的目的，是为了让学员将 C++ 知识点，掌握牢固，也是为之后的项目实战打下基础。
 
@@ -104,15 +104,15 @@ comment: false
 
 不用担心，训练营导师会为你每天批改代码，**从大厂 C++ 工程师的角度帮你指出问题，给出优化建议，帮助你更好的理解知识点，让你养成良好的代码风格**。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195139091.png" alt="代码Review" style="zoom:67%;" />
+<img src="../../../../../_assets/6bb3198268b67b9d86ad77d4.webp" alt="代码Review" style="zoom:67%;" />
 
 
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195205960.png)
+![](../../../../../_assets/b326257c310d95e34911368a.webp)
 
 当遇到较难理解的知识点，直接在群内沟通，导师写出示例代码帮助学员理解，下面是部分记录：
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195229021.png" alt="1v1专属群内沟通" style="zoom:67%;" />
+<img src="../../../../../_assets/7bf01ae9e313f6a64ecd7ab1.webp" alt="1v1专属群内沟通" style="zoom:67%;" />
 
 1v1专属群内沟通
 
@@ -124,7 +124,7 @@ comment: false
 
 遇到不会的问题，导师会拉会讲解（讲解时会录屏，方便后面的学生学习）帮助你更好的理解知识点。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195259038.png" alt="例题讲解" style="zoom:67%;" />
+<img src="../../../../../_assets/a8165b96ccea0c099319e0cd.webp" alt="例题讲解" style="zoom:67%;" />
 
 例题讲解
 
@@ -159,7 +159,7 @@ comment: false
 
 
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195439172.png" alt="项目文档" style="zoom:67%;" />
+<img src="../../../../../_assets/1a18dae1e5f7600fbed7bd29.webp" alt="项目文档" style="zoom:67%;" />
 
 项目文档
 
@@ -179,7 +179,7 @@ comment: false
 
 
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195456307.png" style="zoom:67%;" />
+<img src="../../../../../_assets/44c145c1f7cdb9cde2d9abf4.webp" style="zoom:67%;" />
 
 训练营所提供的面试真题均来自各大互联网大厂，并配备了详细的参考答案，助力学员全面了解大厂面试的难度。
 
@@ -195,7 +195,7 @@ comment: false
 
 
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195515978.png" style="zoom:67%;" />
+<img src="../../../../../_assets/f086943b91cb4727067a856f.webp" style="zoom:67%;" />
 
 以上就是我们训练营的简单介绍。
 
@@ -234,9 +234,9 @@ comment: false
 
 
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/%E5%8A%9D%E9%80%801.png" alt="背景不合适，劝退" style="zoom:50%;" />
+<img src="../../../../../_assets/67203799094f8896c75ffc3e.webp" alt="背景不合适，劝退" style="zoom:50%;" />
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/%E5%8A%9D%E9%80%802.jpg" alt="背景不合适，同样劝退" style="zoom:50%;" />
+<img src="../../../../../_assets/806ea18720ba918e5913deeb.webp" alt="背景不合适，同样劝退" style="zoom:50%;" />
 
 
 
@@ -255,7 +255,7 @@ comment: false
 以下为该学员入营时的面试诊断
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195759058-2731080.png" style="zoom:80%;" />
+  <img src="../../../../../_assets/8084c0768d72ed282ebe9382.webp" style="zoom:80%;" />
 </div>
 
 
@@ -269,7 +269,7 @@ comment: false
 **量身定制学习计划**
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195541295.png" style="zoom: 67%;" />
+  <img src="../../../../../_assets/fe201a1bcb381b4a06b45b28.webp" style="zoom: 67%;" />
 </div>
 
 
@@ -279,8 +279,8 @@ comment: false
 制定好计划之后，学员每天完成特定任务即可，并将作业提交到作文本上，每天会有导师为其批改作业，指出代码中的问题
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195607027.png" style="zoom: 67%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195618841.png" style="zoom:67%;" />
+  <img src="../../../../../_assets/89c9f444118cd067b34cd6ea.webp" style="zoom: 67%;" />
+  <img src="../../../../../_assets/9849929dd1e2f8da9f83a1d3.webp" style="zoom:67%;" />
   </div>
 
 
@@ -294,7 +294,7 @@ comment: false
 因为是非科班出身，相比科班同学，确实吃了不少亏，所以这位同学非常珍惜这次机会，学习非常努力，最终拿到了满意的 offer。
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323132028095.png" style="zoom:67%;" />
+  <img src="../../../../../_assets/2f65974dc7bddda5f638dceb.webp" style="zoom:67%;" />
 </div>
 
 
@@ -302,7 +302,7 @@ comment: false
 这个训练营确实，是在用心做的，也绝对是超值的，需要了解更多细节可以扫描下方二维码联系阿秀。
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/cpp.assets/image-20250323195709941.png" style="zoom:33%;" />
+  <img src="../../../../../_assets/31bfdeb7603c23b0e3d3fbba.webp" style="zoom:33%;" />
    <p>
      麻烦备注"<strong>C++训练营</strong>"，否则可能会不予通过。
   </p></div>

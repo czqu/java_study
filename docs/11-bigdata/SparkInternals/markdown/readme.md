@@ -4,7 +4,7 @@
 京东链接：https://item.jd.com/12924768.html
 
 书的封面:
-![book cover](https://raw.githubusercontent.com/JerryLead/ApacheSparkBook/master/figures/%E5%B0%81%E9%9D%A2/%E5%B0%81%E9%9D%A2.jpeg)
+![book cover](../../../_assets/8445dd58d910c4ddf8e2dd32.webp)
 
 书的前言：https://github.com/JerryLead/ApacheSparkBook/blob/master/Preface.pdf
 

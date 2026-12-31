@@ -4,7 +4,7 @@
 
 The following diagram provides a high-level overview of how Spring Cloud Gateway works:
 
-image::https://raw.githubusercontent.com/spring-cloud/spring-cloud-gateway/31204d49ca2b6520e6cd453e818a4c5ae0e34ba4/docs/modules/ROOT/assets/images/spring_cloud_gateway_diagram.png[Spring Cloud Gateway Diagram]
+image::../../../../../../../_assets/326cbb41946c60f00cb495d9.webp[Spring Cloud Gateway Diagram]
 
 Clients make requests to Spring Cloud Gateway. If the Gateway Handler Mapping determines that a request matches a route, it is sent to the Gateway Web Handler.
 This handler runs the request through a filter chain that is specific to the request.

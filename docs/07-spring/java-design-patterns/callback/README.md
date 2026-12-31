@@ -39,7 +39,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Callback sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/callback/etc/callback-sequence-diagram.png)
+![Callback sequence diagram](../../../_assets/d2d211462b6caca159353421.webp)
 
 ## Programmatic Example of Callback Pattern in Java
 

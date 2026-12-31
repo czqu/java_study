@@ -31,7 +31,7 @@ Wikipedia says
 
 Flowchart
 
-![Composite View flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/composite-view/etc/composite-view-flowchart.png)
+![Composite View flowchart](../../../_assets/d12d8bf23ab51c4d5107775f.webp)
 
 ## Programmatic Example of Composite View Pattern in Java
 

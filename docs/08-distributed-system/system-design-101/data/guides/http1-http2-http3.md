@@ -11,7 +11,7 @@ tags:
   - Protocols
 ---
 
-![](https://assets.bytebytego.com/diagrams/0101-http-1-http-2-http-3.png)
+![](../../../../_assets/bf9c035c43cae3c7391e6059.webp)
 
 HTTP 1 started in 1996 followed by HTTP 1.1 the very next year. In 2015, HTTP 2 came about and in 2019 we got HTTP 3.
 

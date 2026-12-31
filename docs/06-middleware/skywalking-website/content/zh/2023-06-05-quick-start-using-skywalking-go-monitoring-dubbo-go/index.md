@@ -185,15 +185,15 @@ export SW_AGENT_NAME=dubbo-client
 
 几秒钟后，重新访问 `http://localhost:8080` 的 SkyWalking UI。能够在主页上看到部署的 `dubbo-server` 和 `dubbo-client` 服务。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-05-quick-start-using-skywalking-go-monitoring-dubbo-go/services.png)
+![](../../../../../_assets/76dfb7601e6e483e35257cf3.webp)
 
 此外，在追踪页面上，可以看到刚刚发送的请求。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-05-quick-start-using-skywalking-go-monitoring-dubbo-go/trace.png)
+![](../../../../../_assets/884db6a247047946a556c296.webp)
 
 并可以在拓扑图页面中看到服务之间的关系。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2023-06-05-quick-start-using-skywalking-go-monitoring-dubbo-go/topology.png)
+![](../../../../../_assets/6bc34ceb8d96c8809a2056bd.webp)
 
 ## 总结
 

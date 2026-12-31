@@ -10,7 +10,7 @@ Given the `root` of a binary tree, find the maximum value `V` for which ther
 
 **Example 1**:
 
-![https://assets.leetcode.com/uploads/2019/09/09/2whqcep.jpg](https://assets.leetcode.com/uploads/2019/09/09/2whqcep.jpg)
+![https://assets.leetcode.com/uploads/2019/09/09/2whqcep.jpg](../../../../_assets/78e3b75e1a77d27a12aefd2f.webp)
 
 ```
 Input: [8,3,10,1,6,null,14,null,null,4,7,13]

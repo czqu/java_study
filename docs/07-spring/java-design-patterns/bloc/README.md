@@ -40,7 +40,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Bloc sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/bloc/etc/bloc-sequence-diagram.png)
+![Bloc sequence diagram](../../../_assets/ee7ea1b949e1489563af9cdb.webp)
 
 ## Programmatic Example of the Bloc Pattern in Java
 

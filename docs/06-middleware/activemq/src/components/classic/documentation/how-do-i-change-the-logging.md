@@ -66,7 +66,7 @@ But stopping ActiveMQ to change the logging level is not always feasible. There 
 
 To change the ActiveMQ logging level from INFO to DEBUG while ActiveMQ is running, start up jconsole, point to the ActiveMQ instance and navigate to the Broker object's Operations tab as shown below:
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/reloadLog4jProperties1.png)
+![](../../../../../../_assets/26941919835be7137dfc0901.webp)
 
 To enable debug level logging in ActiveMQ, edit the `conf/log4j.properties` file that is part of the ActiveMQ binary distribution to disable INFO level logging and enable DEBUG level logging from this:
 ```
@@ -94,7 +94,7 @@ log4j.rootLogger=DEBUG, out, stdout
 ```
 Notice that the line `log4j.rootLogger=INFO, stdout, out` has been commented out and the line `log4j.rootLogger=DEBUG, out, stdout` has been uncommented. Save this change and then, in jconsole, click the button named **reloadLog4jProperties** as shown below:
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/reloadLog4jProperties2.png)
+![](../../../../../../_assets/71f67c4cacd48c591c78641b.webp)
 
 After clicking the **reloadLog4jProperties** button, the dialog pops up stating, 'Method successfully invoked'. This just lets you know that the `reloadLog4jProperties` method was invoked to reload the `conf/log4j.properties` file. Now notice in the terminal where ActiveMQ is running that the logging that is being output is now DEBUG:
 ```

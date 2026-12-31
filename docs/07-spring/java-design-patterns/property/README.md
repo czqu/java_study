@@ -33,7 +33,7 @@ In plain words
 
 Sequence diagram
 
-![Property sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/property/etc/property-sequence-diagram.png)
+![Property sequence diagram](../../../_assets/824dfb93d8a000bc7227e338.webp)
 
 ## Programmatic Example of Property Pattern in Java
 

@@ -26,33 +26,33 @@ With these action cards you can share your passion for Maven on social media!
 <li class="span12"></li> <!--  hack to align grid -->
 
 <li class="span3">
-<a href="/images/branding/i_am_a_proud_maven_user_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/i_am_a_proud_maven_user_1.png" class="thumbnail" alt="Action card: I'm a proud Maven user" /></a>
+<a href="/images/branding/i_am_a_proud_maven_user_1.png"><img src="../../../../_assets/438cedb3a2be8591c86cd18d.webp" class="thumbnail" alt="Action card: I'm a proud Maven user" /></a>
 </li>
 <li class="span3">
-<a href="/images/branding/im_a_grateful_maven_user_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/im_a_grateful_maven_user_1.png" class="thumbnail" alt="Action card: I'm a grateful Maven user" /></a>
+<a href="/images/branding/im_a_grateful_maven_user_1.png"><img src="../../../../_assets/de8aabc6e9bc9f67b1f57705.webp" class="thumbnail" alt="Action card: I'm a grateful Maven user" /></a>
 </li>
 <li class="span3">
-<a href="/images/branding/im_a_happy_maven_user_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/im_a_happy_maven_user_1.png" class="thumbnail" alt="Action card: I'm a happy Maven user" /></a>
-</li>
-
-<li class="span3">
-<a href="/images/branding/i_sumbitted_my_first_maven_pull_request_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/i_sumbitted_my_first_maven_pull_request_1.png" class="thumbnail" alt="Action card: I submitted my first Maven pull request" /></a>
-</li>
-<li class="span3">
-<a href="/images/branding/my_first_maven_pr_was_merged_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/my_first_maven_pr_was_merged_1.png" class="thumbnail" alt="Action card: My first Maven PR was merged" /></a>
-</li>
-<li class="span3">
-<a href="/images/branding/i_am_a_maven_contributor_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/i_am_a_maven_contributor_1.png" class="thumbnail" alt="Action card: I am a Maven contributor" /></a>
+<a href="/images/branding/im_a_happy_maven_user_1.png"><img src="../../../../_assets/45895557fd0cba766e227ea5.webp" class="thumbnail" alt="Action card: I'm a happy Maven user" /></a>
 </li>
 
 <li class="span3">
-<a href="/images/branding/i_am_a_maven_content_contributor_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/i_am_a_maven_content_contributor_1.png" class="thumbnail" alt="Action card: I am a Maven content contributor" /></a>
+<a href="/images/branding/i_sumbitted_my_first_maven_pull_request_1.png"><img src="../../../../_assets/2bbe0c2955d5e8c9c5768499.webp" class="thumbnail" alt="Action card: I submitted my first Maven pull request" /></a>
 </li>
 <li class="span3">
-<a href="/images/branding/i_maintain_maven_plugins_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/i_maintain_maven_plugins_1.png" class="thumbnail" alt="Action card: I maintain Maven plugins" /></a>
+<a href="/images/branding/my_first_maven_pr_was_merged_1.png"><img src="../../../../_assets/01b312fe543e210160c4a808.webp" class="thumbnail" alt="Action card: My first Maven PR was merged" /></a>
 </li>
 <li class="span3">
-<a href="/images/branding/i_am_a_maven_committer_1.png"><img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/branding/i_am_a_maven_committer_1.png" class="thumbnail" alt="Action card: I am a Maven committer" /></a>
+<a href="/images/branding/i_am_a_maven_contributor_1.png"><img src="../../../../_assets/f4611415ab55382cc9857e43.webp" class="thumbnail" alt="Action card: I am a Maven contributor" /></a>
+</li>
+
+<li class="span3">
+<a href="/images/branding/i_am_a_maven_content_contributor_1.png"><img src="../../../../_assets/cea2079c1faf590a8d6bae90.webp" class="thumbnail" alt="Action card: I am a Maven content contributor" /></a>
+</li>
+<li class="span3">
+<a href="/images/branding/i_maintain_maven_plugins_1.png"><img src="../../../../_assets/1db18c73c93179384211a67e.webp" class="thumbnail" alt="Action card: I maintain Maven plugins" /></a>
+</li>
+<li class="span3">
+<a href="/images/branding/i_am_a_maven_committer_1.png"><img src="../../../../_assets/559027a9af386624e1e2cfaa.webp" class="thumbnail" alt="Action card: I am a Maven committer" /></a>
 </li>
 
 </ul>

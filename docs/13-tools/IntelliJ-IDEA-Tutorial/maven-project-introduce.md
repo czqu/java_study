@@ -8,13 +8,13 @@
 
 ## Maven 常用设置介绍
 
-![Maven 常用设置介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-a-maven-setting-1.jpg)
+![Maven 常用设置介绍](../../_assets/c6b9b4129d0d3f86dad6503b.webp)
 
 > * 如上图标注 1 所示，我们可以指定我们本地 Maven 的安装目录所在，因为我已经配置了 `MAVEN_HOME` 系统参数，所以直接这样配置 IntelliJ IDEA 是可以找到的。但是假如你没有配置的话，这里可以选择你的 Maven 安装目录。
 > * 如上图标注 1 上面的 Threads 中可以设置多个线程数，比如填写：2（线程数并不一定是越多越快，需要执行测试）
 > * 如上图标注 2 所示，我们还可以指定 Maven 的 `settings.xml` 位置和本地仓库位置。
 
-![Maven 常用设置介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-a-maven-setting-2.jpg)
+![Maven 常用设置介绍](../../_assets/f45cd606457a6ad75c5dd107.webp)
 
 > * 如上图标注 1 所示，`Import Maven projects automatically` 表示 IntelliJ IDEA 会实时监控项目的 `pom.xml` 文件，进行项目变动设置。
 > * 如上图标注 2 所示，在 Maven 导入依赖包的时候是否自动下载源码和文档。默认是没有勾选的，也不建议勾选，原因是这样可以加快项目从外网导入依赖包的速度，如果我们需要源码和文档的时候我们到时候再针对某个依赖包进行联网下载即可。IntelliJ IDEA 支持直接从公网下载源码和文档的。
@@ -22,14 +22,14 @@
 
 ## Maven 骨架创建 Java Web 项目
 
-![Maven 骨架创建 Java Web 项目](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-b-maven-hello-world-project-1.gif)
+![Maven 骨架创建 Java Web 项目](../../_assets/6e2e214195e14871f8f41bd2.webp)
 
 > * 如上图 Gif 演示，根据已有的 Maven 骨架进行 Java Web 项目创建。其中需要特别注意的是，在创建项目过程中 Maven 会去外网中央仓库中下载对应的依赖或是组件，这个过程根据自身网络环境决定其快慢。如果出现无法下载的情况请自备 VPN 或者通过修改 Maven 配置文件 `settings.xml` 切换国内的中央仓库。
 > * 由于我已经试过多次了，所以 Gif 演示中我可以快速创建好，但是你那边不一定是这种情况的。
 
 ## 启动 Java Web 项目
 
-![Maven 骨架创建 Java Web 项目](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-b-maven-hello-world-project-2.gif)
+![Maven 骨架创建 Java Web 项目](../../_assets/6b84287ea463ff70d738c6eb.webp)
 
 > * 如上图 Gif 演示，配置好项目之后，启动 Tomcat 容器可以良好运行。
 
@@ -39,7 +39,7 @@
 
 ## Maven 组件界面介绍
 
-![Maven 组件界面介绍](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-c-maven-component-1.jpg)
+![Maven 组件界面介绍](../../_assets/8d2be7fd89a1a4c9817b3e2d.webp)
 
 > * 如上图标注 1 所示，为常用的 Maven 工具栏，其中最常用的有：
 >> * 第一个按钮：`Reimport All Maven Projects` 表示根据 `pom.xml` 重新载入项目。一般当我们在 `pom.xml` 添加了依赖包或是插件的时候，发现标注 4 的依赖区中没有看到最新写的依赖的话，可以尝试点击此按钮进行项目的重新载入。
@@ -56,19 +56,19 @@
 
 ## Maven 的 Tomcat 插件运行项目
 
-![Maven 的 Tomcat 插件运行项目](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-d-maven-tomcat-run-1.gif)
+![Maven 的 Tomcat 插件运行项目](../../_assets/dbaaffe06daf158eca8ce740.webp)
 
 > * 如上图 Gif 演示，通过 Maven 生命周期的命令进行编译和打包，及用 Maven 的 Tomcat 插件运行项目。
 > * 虽然我们可以通过 Maven 组件进行项目的管理，但是这并不等同于我们可以完全抛弃 IntelliJ IDEA 的项目设置，比如我们在 `pom.xml` 文件中设置了 JDK 编译版本是 1.7，但是在项目的 `Ctrl + Shift + Alt + S` 配置中，我们配置的 JDK 是 1.8，那即使我们用 Maven 的编译工具或命令进行编译也是会调用 1.8的。还有即使我们在 `Ctrl + Shift + Alt + S` 配置中没有配置 Artifacts，在我们运行 Maven 的 Tomcat 插件的时候也会自动帮我们生成的。
 
 ## Maven 快速排查依赖包冲突
 
-![Maven 快速排查依赖包冲突](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-e-maven-dependent-exclude-1.jpg)
+![Maven 快速排查依赖包冲突](../../_assets/f96e300f632054a8e22cbc3c.webp)
 
 > * 如上图箭头所示，点击此按钮会出现左边的项目依赖结构图，通过此图我们可以很好的观察项目的依赖依赖情况。
 > * 如上图标注 1 所示，我们可以直接在依赖结构图上编辑依赖，常用的就是此排除功能。
 
-![Maven 快速排查依赖包冲突](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-e-maven-dependent-exclude-2.jpg)
+![Maven 快速排查依赖包冲突](../../_assets/8a70a41e0c8594054c7f9ff9.webp)
 
 > * 如上图描述，一般我们在出现红色线的时候是都要进行排除的，防止出现因为版本不同的依赖包造成代码无法编译。
 

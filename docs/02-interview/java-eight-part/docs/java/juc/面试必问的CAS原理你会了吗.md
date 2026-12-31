@@ -19,7 +19,7 @@
 
 `Synchronized`是悲观锁，线程开始执行第一步就是获取锁，一旦获得锁，其他的线程进入后就会阻塞等待锁。如果不好理解，举个生活中的例子：一个人进入厕所后首先把门锁上（获取锁），然后开始上厕所，这个时候有其他人来了只能在外面等（阻塞），就算再急也没用。上完厕所完事后把门打开（解锁），其他人就可以进入了。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424231036.png)
+![](../../../../../_assets/035e2c02f91bc13dd78c7f31.webp)
 
 `CAS`是乐观锁，线程执行的时候不会加锁，假设没有冲突去完成某项操作，如果因为冲突失败了就重试，最后直到成功为止。
 
@@ -31,27 +31,27 @@ CAS机制当中使用了3个基本操作数：内存地址V，旧的预期值A�
 
 （1）初始状态：在内存地址V中存储着变量值为 1。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424204102.png)
+![](../../../../../_assets/8e6007f636e5acb76a528c05.webp)
 
  （2）线程1想要把内存地址为 V 的变量值增加1。这个时候对线程1来说，旧的预期值A=1，要修改的新值B=2。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424230126.png)
+![](../../../../../_assets/f7d8d9c3151cfd101705f01e.webp)
 
 （3）在线程1要提交更新之前，线程2捷足先登了，已经把内存地址V中的变量值率先更新成了2。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424210449.png)
+![](../../../../../_assets/c11588d4914bcdb3df43c8ea.webp)
 
 （4）线程1开始提交更新，首先将预期值A和内存地址V的实际值比较（Compare），发现A不等于V的实际值，提交失败。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424205654.png)
+![](../../../../../_assets/44daa70b4c539620829912fc.webp)
 
 （5）线程1重新获取内存地址 V 的当前值，并重新计算想要修改的新值。此时对线程1来说，A=2，B=3。这个重新尝试的过程被称为`自旋`。如果多次失败会有多次自旋。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424210002.png)
+![](../../../../../_assets/640369b47986f204f62504c7.webp)
 
 （6）线程 1 再次提交更新，这一次没有其他线程改变地址 V 的值。线程1进行Compare，发现预期值 A 和内存地址 V的实际值是相等的，进行 Swap 操作，将内存地址 V 的实际值修改为 B。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424230152.png)
+![](../../../../../_assets/b6362ada65615656693fd22a.webp)
 
 总结：更新一个变量的时候，只有当变量的预期值 A 和内存地址 V 中的实际值相同时，才会将内存地址 V 对应的值修改为 B，这整个操作就是`CAS`。
 
@@ -83,7 +83,7 @@ public final native boolean compareAndSwapLong(Object o, long offset, long expec
 
 目前 CAS 在 JDK 中主要应用在 J.U.C 包下的 Atomic 相关类中。
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424220317.png)
+![](../../../../../_assets/abfd42493c7a1d994556b616.webp)
 
 比如说 AtomicInteger 类就可以解决 i++ 非原子性问题，通过查看源码可以发现主要是靠 volatile 关键字和 CAS 操作来实现，具体原理和源码分析后面的文章会展开分析。
 
@@ -101,7 +101,7 @@ ABA 是 CAS 操作的一个经典问题，假设有一个变量初始值为 A，
 
 如何解决？思路其实很简单，在变量前加版本号，每次变量更新了就把版本号加一，结果如下：
 
-![](https://cdn.jsdelivr.net/gh/smileArchitect/assets/202102/20210424222404.png)
+![](../../../../../_assets/2d629e78c8123931c6502eaf.webp)
 
 最终结果都是 A 但是版本号改变了。
 

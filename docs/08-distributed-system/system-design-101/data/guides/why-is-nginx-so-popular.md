@@ -11,7 +11,7 @@ tags:
   - "Web Servers"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0423-why-is-nginx-so-popular.png)
+![](../../../../_assets/bc36232ffdb4e6260e2e16a8.webp)
 
 Nginx is a high-performance web server and reverse proxy.
 

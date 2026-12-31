@@ -21,7 +21,7 @@ comment: false
 
 在研三那年校招结束后，我开始系统的分享自己的学习过程，分享自己学习过程中所记录的笔记，后来则干脆将自己的笔记搭建成了一个干净简洁的学习笔记网站。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205050582.png)
+![](../../../../../_assets/65e11fae6147e41cfb37553f.webp)
 
 截止到今天为止整个网站的内容超过 70W+ 字，我的公众号也记录了  270+ 篇的原创文章。
 
@@ -34,7 +34,7 @@ comment: false
 **前段时间，我收到小林的训练营合伙人角色邀请，说他们搞了一个「后端训练营」，现在还缺一个合伙人。**
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205145167.png" style="zoom:50%;" />
+  <img src="../../../../../_assets/9cd13eeeb2e76a9caf9e2c2b.webp" style="zoom:50%;" />
 </div>
 
 
@@ -54,30 +54,30 @@ comment: false
 他们学员拿到的offer，覆盖「**字节、阿里、美团、腾讯、百度、京东、快手、小红书、滴滴、华为、荣耀、网易、微博、得物、金山、搜狐、拼多多、七牛云、B站、小米、米哈游、理想、蔚来、58 同城、携程、猿辅导、OPPO、大华、深信服等各大互联网公司**」。
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205203340.png" style="zoom:67%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205217652.png" style="zoom:67%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205236573.png" style="zoom:67%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205242314.png" style="zoom:67%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205247301.png" style="zoom:67%;" />
+  <img src="../../../../../_assets/15816a597eae6476bfd523a8.webp" style="zoom:67%;" />
+  <img src="../../../../../_assets/1da765a15873a4c3d77454f7.webp" style="zoom:67%;" />
+  <img src="../../../../../_assets/01868fd4e8fab01ae148a350.webp" style="zoom:67%;" />
+  <img src="../../../../../_assets/626b619d721f8d03c2553db8.webp" style="zoom:67%;" />
+  <img src="../../../../../_assets/6df03b917737f0ee2daebc3b.webp" style="zoom:67%;" />
 </div>
 
 
 
 看到我们团队付出的努力能出成绩，成就感直接拉满啊，没有什么比看到学员拿到offer更兴奋的了！以下是秋招时期同学 offer 反馈。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640.jpeg" style="zoom:67%;" />
+<img src="../../../../../_assets/da25a1965aeff31d273aca14.webp" style="zoom:67%;" />
 
-![](https://mmbiz.qpic.cn/sz_mmbiz_jpg/CyYeuk3Cxje7JnCBSmTxH0icRBtP0hKvC23rQT7glWGhatpwzCyS2VuPSpJFYKkJm8KTePsYuBFgvklydkdy4cA/640?wx_fmt=jpeg&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+![](../../../../../_assets/61ffa03b6e9eab4526334c82.webp)
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205257290.jpeg" style="zoom: 67%;" />
+<img src="../../../../../_assets/2b1f45a69ece04be51b8ec42.webp" style="zoom: 67%;" />
 
 **社招同学的情况**：
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205305538.png" style="zoom:67%;" />
+<img src="../../../../../_assets/892fc4bfc1a6bba461800f1f.webp" style="zoom:67%;" />
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205301748.png" style="zoom:67%;" />
+<img src="../../../../../_assets/1e03ef073341fd1d414cfa54.webp" style="zoom:67%;" />
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205310853.png" style="zoom: 50%;" />
+<img src="../../../../../_assets/db93cf109108afbb95f7f3cc.webp" style="zoom: 50%;" />
 
 好了，接下来，详细说说我们的后端训练营，能为大家提供什么价值？
 
@@ -91,43 +91,43 @@ comment: false
 
 而你需要做的就是按照这份文档系统学下去，相当”**无脑**“。下面是导师出完学习计划后同学反馈：
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205315831.jpeg)
+![](../../../../../_assets/c7671256e132d4c14cb04fa3.webp)
 
 ### 2. 保姆级专项训练
 
 我们是把后端所要学习的知识，**划分成一个一个专项训练**，比如  Java语言专项训练、Go 语言专项训练、算法专项训练、网络专项训练、操作系统专项训练、MySQL 专项训练、Redis 专项训练、项目专项训练等等。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205320589.png)
+![](../../../../../_assets/2e327463049ed9446ee970f0.webp)
 
 每一个你可能在面试中遇到的问题点，我们都有定向的专项训练营，对于每个专项训练，我们都会提供严格甄选的资料，告诉你在你当前的这个阶段你应该学些什么？看些什么？该精进哪些内容？
 
 口说无凭，下面是一位 3 个月 0 后端基础转 go 进行腾讯同学，对我们专项训练营的评价。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205325223.png)
+![](../../../../../_assets/1a7991f64c55eac24057b2a8.webp)
 
 比如，下面是 MySQL 专项训练的指引，每一个知识都给出需不需要重点掌握，以及要学到什么程度，**带着什么问题学**。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205329665.jpeg)
+![](../../../../../_assets/d201f911cdee1d8eb22035d2.webp)
 
 除了之外，我们还会陆续对每一个专项训练**自产「学习与面试」的资料**，是完全体系化的学习资料。
 
 **相比传统的理论书籍，我们会更注重面试方面的问答**，直白说，你学到的知识，在面试中都是会被问到的，不会被问，我们会标注出来，让你学习过程中知道哪些是重点学习。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205336340.png)
+![](../../../../../_assets/cf700f6581eeafffb2569df8.webp)
 
 学完一个专项后， 都要布置专项题库作为练习，每一个专项题库都有大厂导师版本的回答做比对，先自己写，再比对，很容易就找到自己缺失的内容，快速补齐。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205342136.png)
+![](../../../../../_assets/4c8e4d75d1670c6c90174861.webp)
 
 专项学习过程中，遇到任何不会的问题，都可以在专项群进行提问。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205347716.png)
+![](../../../../../_assets/69e83e0eb474d8279cede55a.webp)
 
 而且好的问题，我们会统一收录起来，会定期分享一些好的问题给大家一起学习。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205356084.jpeg)每个专项群氛围还是很不错的，有问题在专项群提问，同学之间可以讨论，各个导师也会负责解答，贴几个图片，给大家感受下氛围。
+![](../../../../../_assets/090fe32f6b8e8b788b6b1392.webp)每个专项群氛围还是很不错的，有问题在专项群提问，同学之间可以讨论，各个导师也会负责解答，贴几个图片，给大家感受下氛围。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205352047.png)
+![](../../../../../_assets/725d1a9235adaeb42224ab85.webp)
 
 ### 3. 对标大厂的项目
 
@@ -135,7 +135,7 @@ comment: false
 
 我们会从项目设计、架构设计、难点挖掘给大家讲解，这样的项目有数据支撑并经过生产验证，知道哪里有问题，哪里可优化，在面试时也会比较有优势。同时**针对项目的简历描述和面试问题**，我们都帮你整理好的了。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205400340.png)
+![](../../../../../_assets/0736033fad469731eb1c343b.webp)
 
 很多同学的项目都是网上烂大街的项目，比如C++校招大多会做一个WebServe服务器项目、Java技术栈的则是会做XX秒杀系统/XX电商项目等项目，这类项目面试官一看，就知道是培训机构项目或者玩具Demo项目。
 
@@ -143,61 +143,61 @@ comment: false
 
 根据学员的反馈，训练营的项目是能让面试官感兴趣的，**一个能引起面试官感兴趣的项目，在面试是很加分的，你想想面试的时常通常都是固定的，如果有 60-70% 时间都在问项目，那么是不是八股文就问的少了，这样面试的难度相比全程都在挖八股文就降低了很多**。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205404994.jpeg)
+![](../../../../../_assets/ba4a429f31b2a7369294b260.webp)
 
 我们项目的问题都帮大家准备好的了，完全不慌，面试可以完全不慌的！有黑马同学反馈我们的项目很顶，在面试中取到了很关键的作用！
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205408704.png)
+![](../../../../../_assets/4a05ced60eb0afeaaf4c741e.webp)
 
 ### 4.  模拟面试&面试复盘
 
 等学员完成了全部专项训练后，我们最后会进行**模拟面试**（40-60 分钟）。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205413238.png)
+![](../../../../../_assets/33a61fb9779c546ff2be214a.webp)
 
 模拟面试可以让学员适应面试节奏，根治学员面试的紧张感，更要的是梳理面试回答的层次和逻辑，清楚知道面试官想要的答案，等到真实自己去面试的时候，就能从容面对面试了。
 
 下面这是学员模拟面试后的感受。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205417507.png)
+![](../../../../../_assets/c90a6cc1fddf64b287706461.webp)
 
 我们也会**对学员真实的面试记录进行复盘**。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205431657.png)
+![](../../../../../_assets/b251dc488c21a4f729a488ec.webp)
 
 目前训练营沉淀了很多同学新鲜出炉的大厂面经，这里的每一份面经都是可以学习的资料，因为每一份面经，导师们都针对同学面试回答做了评论和解析，会补充怎样答会更好，又或者需要去看哪些资料进一步学习。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205437090.png)
+![](../../../../../_assets/ad532c1aaedd2452e052e27a.webp)
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205445426.png)
+![](../../../../../_assets/3dc3cc2a34b5f8f02d395040.webp)
 
 ### 5. 每周直播专项会
 
 之前每周六晚上，我们都会组织全员的分享会（平均每次1小时），主题涉猎技术讨论、技术开阔、求职心得、学习方法等等。这些是我们历史沉淀的视频分享会，每周都会有新的视频分享会，一周周的积累，以后这里也是一个庞大的学习资料。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205454619.png)
+![](../../../../../_assets/7f87ec56787762c0ccbb3add.webp)
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205501067.png)
+![](../../../../../_assets/1961cf3f4155e55c2b5d9780.webp)
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205511198.png)
+![](../../../../../_assets/3400a79feedcf52ea34c1217.webp)
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205518121.png)
+![](../../../../../_assets/54b8c4b2c21cea2b49b189f3.webp)
 
 最近我们提出了新的形式，全新升级为专项夜市，**以专项技术为驱动的技术分享！**
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205522664.jpeg)
+![](../../../../../_assets/7190ac1b9e9dc9a40f0db086.webp)
 
 每周各个导师会有更多机会直播的机会，每次直播分享 1 小时！
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205526845.png)
+![](../../../../../_assets/4f790eea7777c6f2e48bcdaa.webp)
 
 涵盖多个方向的专项：**Go 专项学习会议、Java 专项会议、Redis 专项会议、MySQL专项会议、项目专项会议**等。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205531031.png)
+![](../../../../../_assets/7e336cd6eb0d187cd1aee06b.webp)
 
 同学也反馈这种面试讲解的会议分享很有帮助！对同学有帮助的事情，必须坚持做下去！
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205535851.jpeg)
+![](../../../../../_assets/412aa669ab4031097b6537fb.webp)
 
 ### 6. 简历指导&项目挖掘
 
@@ -205,11 +205,11 @@ comment: false
 
 比如这位同学，之前自己写的简历，投了很多岗位，都没有面试机会，被我们修改之后，获得了很多机会，并且还进了大厂。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205547458.png)
+![](../../../../../_assets/686fa878a71aaf98a28880fd.webp)
 
 对于社招同学来说，项目挖掘这一块是收益最大的，提前挖掘你的项目面试的重难点，然后针对性的复习和巩固，到真实面试的时候，就能从容应对的了，项目挖掘会议平均持续 1 小时。
 
-![](https://mmbiz.qpic.cn/sz_mmbiz_png/CyYeuk3Cxje7JnCBSmTxH0icRBtP0hKvC4YMzrO1EaOr6NJ0OmwZp6WS9s3saHkjdiagaD9OgBmutdKM4Y9kHbtg/640?wx_fmt=png&from=appmsg&tp=wxpic&wxfrom=5&wx_lazy=1&wx_co=1)
+![](../../../../../_assets/c03fc8efd3b3e92b596d18c7.webp)
 
 ### 7. 周报监督学员
 
@@ -217,22 +217,22 @@ comment: false
 
 每周六我们会要求学员写周报，把自己这一周所学的知识记录下来。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205551546.png)
+![](../../../../../_assets/5f4726fe80fd45736596016a.webp)
 
 同学们在学习上或者生活上有道困难，都可以在周报提出，我们会针对你的困难做出答复，除了技术问题解答之外，情绪上开始焦虑、emo 了、工作上被 pua 了，都可以找我们沟通，我们也会做给你做**心理按摩**。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205555701.png)
+![](../../../../../_assets/f6b4151cd165519dfa60db5f.webp)
 
 ## 总结
 
 最后简单概括下我们提供的服务：
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205604145.png)
+![](../../../../../_assets/7c3c40af30fd7f4764f62142.webp)
 
 ### 导师有哪些？
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205608721.jpeg" style="zoom:50%;" />
+  <img src="../../../../../_assets/0c035997ba907b235b1d6607.webp" style="zoom:50%;" />
 </div>
 
 
@@ -266,7 +266,7 @@ comment: false
 
 直接扫码阿秀的微信，记得要加备注【**训练营**】，请一定要通过下方这个微信联系，其余微信号不提供该项服务。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/09-backend_camp/java_go.assets/640-20250323205614688.png" style="zoom:50%;" /></div>
+<div align="center"><img src="../../../../../_assets/14cb077da90cb0bd0bb48d3f.webp" style="zoom:50%;" /></div>
 
 
 

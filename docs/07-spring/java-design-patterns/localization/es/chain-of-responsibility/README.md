@@ -153,7 +153,7 @@ Orc soldier handling request "collect tax"
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/chain-of-responsibility/etc/chain-of-responsibility.urm.png "Diagrama de clases de la cadena de responsabilidad")
+![alt text](../../../../../_assets/3398909ce6c9832e62b542c3.webp "Diagrama de clases de la cadena de responsabilidad")
 
 ## Aplicabilidad
 

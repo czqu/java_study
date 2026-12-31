@@ -49,7 +49,7 @@ Pulsar is a multi-tenant event streaming system. Administrators can manage the t
 
 Each namespace has a [system topic](concepts-messaging.md#system-topic) named `__change_events`. This system topic stores change events for a given namespace. The following figure illustrates how to leverage the system topic to update topic-level policies.
 
-![Leverage the system topic to update topic-level policies in Pulsar](https://raw.githubusercontent.com/apache/pulsar-site/8f9238bf471622f87ec602228d0b76b9a770e737/static/assets/system-topic-for-topic-level-policies.svg)
+![Leverage the system topic to update topic-level policies in Pulsar](../../../_assets/d243082beb647ce722bf5207.svg)
 
 1. Pulsar Admin clients communicate with the Admin Restful API to update topic-level policies.
 2. Any broker that receives the Admin HTTP request publishes a topic policy change event to the corresponding system topic (`__change_events`) of the namespace.

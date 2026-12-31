@@ -531,7 +531,7 @@ printf( "\n" ); return;
 
 
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20190620150142604.png?x-oss-process=image/watermark,type_ZmFuZ3poZW5naGVpdGk,shadow_10,text_aHR0cHM6Ly9ibG9nLmNzZG4ubmV0L0Jvc3RvblJheUFsZW4=,size_16,color_FFFFFF,t_70)
+![在这里插入图片描述](../../_assets/1a3c7bd719e69049802d260f.webp)
 
 注意：在直接选择排序中，具有相同关键码的对象可能会颠倒次序，因而直接选择排序算法是一种不稳定的排序方法。在本例中只是例举了简单的整形数组排序，肯定不会有什么问题。但是在复杂的数据元素序列组合中，只是根据单一的某一个关键值排序，直接选择排序则不保证其稳定性，这是直接选择排序的一个弱点。
 
@@ -2812,7 +2812,7 @@ strncpy函数：用来复制源字符串的前n个字符，src 和 dest 所指�
 
 说明：很多时候一个变量，只是声明不分配内存空间，直到具体使用时才初始化，分配内存空间，如外部变量。
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 int main()
@@ -2826,7 +2826,7 @@ int main()
 int A;  //定义A变量
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
  
 
@@ -2856,7 +2856,7 @@ printf("Indebugging.......!\r\n");
 
 ## 235.请写出int、bool、float、指针变量与"零值"比较的if语句？
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 //int类型与零值比较
@@ -2876,7 +2876,7 @@ if (p == NULL)
 if (p != NULL)
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
  
 
@@ -2963,7 +2963,7 @@ if (p != NULL)
 
 ## 245.用C语言编写一个死循环程序？
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 while (1)
@@ -2977,7 +2977,7 @@ for (;;)
 }
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 注意：很多种途径都可以实现同一种功能，但是不同的方式，时间和空间占用度不同，特别是对于嵌入式软件，处理器速度比较慢，存储空间有限，所以时间和空间优势是选择各种方法的首要考虑条件。
 
@@ -3081,7 +3081,7 @@ ptr = (int *)0x67a9;
 
 编码实现函数atoi()，设计一个程序，把一个字符串转化为一个整型数值，例如：字符串"5486321"，转化成整型5486321。
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 int myatoi(const char *str)
@@ -3121,7 +3121,7 @@ int myatoi(const char *str)
 }
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
  
 
@@ -5650,7 +5650,7 @@ https://blog.csdn.net/weixin_49303682/article/details/118662325
 
 ## **446.给定一个整型变量a，写两段代码，第一个设置a的bit3，第二个清除a的bit，在以上两个操作中，要保持其它位不变。**
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
  1 #define BIT3 (0x1<<3)
@@ -5665,7 +5665,7 @@ https://blog.csdn.net/weixin_49303682/article/details/118662325
 10 　　}
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
  
 
@@ -5720,7 +5720,7 @@ float:1bit(符号位)+8bit(指数位)+23（尾数位） 2^23=8388608，共7位�
 
 double:1bit(符号位)+11bit（指数位）+52bit(尾数位) 2^52=4503599627370496. 一共16位，同理double的精度为15~16位。
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 #include <stdio.h>
@@ -5733,7 +5733,7 @@ double:1bit(符号位)+11bit（指数位）+52bit(尾数位) 2^52=45035996273704
 8 }
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 输出：3.140000,10.500000 因为%lf只保留小数点后6位。
 
@@ -5835,7 +5835,7 @@ printf(“%10d”,101010); 在%和d之间加上数字宽度，就可以右对齐
 
 ## **459.惰性计算方法**
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 #include "stdio.h"
@@ -5847,7 +5847,7 @@ printf(“%10d”,101010); 在%和d之间加上数字宽度，就可以右对齐
 7 }
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 输出的正确答案是1  2
@@ -6014,7 +6014,7 @@ C++函数的三种传递方式为：值传递、指针传递和引用传递。
 
 ## 475.用C++设计一个不能继承的类
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
  1 template <typename T> 
@@ -6041,7 +6041,7 @@ C++函数的三种传递方式为：值传递、指针传递和引用传递。
 22 } 
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
  
 
@@ -6064,7 +6064,7 @@ const修饰的变量是只读的，本质上还是变量，与C语言不同，c+
 
 ***C语言中的const还是可变的：***
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
  1 int main()
@@ -6079,11 +6079,11 @@ const修饰的变量是只读的，本质上还是变量，与C语言不同，c+
 10 }
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 由于c++中const常量的值在编译期就已经决定，下面的做法是OK的，但是c中是编译通不过的。
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 int main(void)
@@ -6095,7 +6095,7 @@ const修饰的变量是只读的，本质上还是变量，与C语言不同，c+
 7 }
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
  
 
@@ -6255,7 +6255,7 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 
 ## **490.陷阱题**
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 int main()
@@ -6269,9 +6269,9 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 9  输出为5；如果再加上if(i=3)j=6;则输出6。
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
  1 int main(void)
@@ -6286,9 +6286,9 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 10  被当成了无符号数，它远远大于6，所以得到上述结果。
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 main()
@@ -6300,9 +6300,9 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 7  *(a+1）就是a[1]，*(ptr-1)就是a[4],执行结果是2，5
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 int main()
@@ -6316,9 +6316,9 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 9 将字符串赋值给字符变量，内存不够，存在越界。
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 void test(void) {
@@ -6331,9 +6331,9 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 8 野指针问题
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 wap( int* p1,int* p2 )
@@ -6346,9 +6346,9 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 8 段错误，p没有空间，为其分配空间或者不使用指针
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
  1 char *RetMenory(void)
@@ -6398,7 +6398,7 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 45 所以，我们要记住函数传参的两种方式：1）值传递 2）地址传递。
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 下面两种if语句判断方式。请问哪种写法更好？为什么？
@@ -6408,7 +6408,7 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 5 【答案】这是一个风格问题，第二种方式如果少了个=号,编译时就会报错,减少了出错的可能行,可以检测出是否少了=。
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
  1 #include "stdafx.h"
@@ -6450,9 +6450,9 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 37 human over…
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
  1 以下三条输出语句分别输出什么？
@@ -6468,7 +6468,7 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 11 【答案】分别输出false,false,true。str1和str2都是字符数组，每个都有其自己的存储区，它们的值则是各存储区首地址，不等；str3和str4同上，只是按const语义，它们所指向的数据区不能修改。str5和str6并非数组而是字符指针，并不分配存储区，其后的“abc”以常量形式存于静态数据区，而它们自己仅是指向该区首地址的指针，相等。
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 int a=5, b=7, c;
@@ -6476,7 +6476,7 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 3 【答案】a=6,b=7,c=12
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 ```
 1 一个栈的入栈序列是A，B，C，D，E，则栈的不可能的输出序列是（ ）
@@ -6487,7 +6487,7 @@ set二叉树，map二叉树，底层实现都是 红黑树，**它可以在`O(lo
 6 【答案】C
 ```
 
-[![复制代码](https://common.cnblogs.com/images/copycode.gif)](javascript:void(0);)
+[![复制代码](../../_assets/2e908ecf7be8f8b89e716c8f.gif)](javascript:void(0);)
 
 原文作者：[xiaogudexuexibiji](https://www.cnblogs.com/xiaogudexuexibiji/)
 

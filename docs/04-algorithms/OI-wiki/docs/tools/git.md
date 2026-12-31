@@ -258,7 +258,7 @@ $ git commit -a -m "feat: update README.md"
 
 下面用一张图来解释刚才的操作过程．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/git1.svg)
+![](../../../../_assets/7efafdcd0adecf61a71f602c.svg)
 
 `master` 分支被标红，表明在这几次操作后，它是当前分支（即 HEAD 指向的位置）．
 
@@ -282,7 +282,7 @@ Merge made by the 'recursive' strategy.
  create mode 100644 aplusb.cpp
 ```
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/git2.svg)
+![](../../../../_assets/1d6157b59689f623a9c45375.svg)
 
 这次合并具体是怎么执行的呢？
 
@@ -524,7 +524,7 @@ Git 本身自带有 GUI，市面上也有很多优秀的 Git GUI 工具，例如
 
 这里简单介绍一下 TortoiseGit 的使用．下载并安装好 TortoiseGit 之后，在本地仓库的目录下，单击鼠标右键，在右键菜单中就可以看到 Git 的各个功能．
 
-![TortoiseGit Example](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/images/git11.png)
+![TortoiseGit Example](../../../../_assets/6e0a9c1f0091b73502c19718.webp)
 
 详细的使用方法这里不再赘述，可以参考官网里的使用文档或者通过搜索引擎学习，例如 [TortoiseGit Manual](https://tortoisegit.org/docs/tortoisegit/index.html)．
 

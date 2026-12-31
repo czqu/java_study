@@ -31,7 +31,7 @@ routing a message to a mail outbound channel adapter), so that an email notifica
 be sent out based on some condition.
 
 .Handling Informational Messages
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/handling-informational-messages.png[Handling Informational Messages, scaledwidth="60%"]
+image::../../../../../../../_assets/a095f95ddfabfe0daf22b940.webp[Handling Informational Messages, scaledwidth="60%"]
 
 The following two-part example shows how a listener is configured to send a
 message to a `Gateway` for a `StepExecution` events and log its output to a

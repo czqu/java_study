@@ -41,7 +41,7 @@ ClickHouse 提供三种读取开放表格式的方式：表函数、表引擎，
 
     <div className="ch-image-lg">
       <Frame>
-        ![Iceberg 查询](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/datalake/iceberg-query-direct.webp)
+        ![Iceberg 查询](../../../../../../../_assets/1bdbbbfa731d8672830536be.webp)
       </Frame>
     </div>
 
@@ -72,7 +72,7 @@ ClickHouse 提供三种读取开放表格式的方式：表函数、表引擎，
 
     <div className="ch-image-lg">
       <Frame>
-        ![Iceberg 查询](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/datalake/iceberg-query-engine.webp)
+        ![Iceberg 查询](../../../../../../../_assets/cc47f8f91a81e187842dc6b0.webp)
       </Frame>
     </div>
 
@@ -168,7 +168,7 @@ ClickHouse 提供三种读取开放表格式的方式：表函数、表引擎，
 
     <div className="ch-image-lg">
       <Frame>
-        ![Iceberg 查询](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/datalake/iceberg-query.webp)
+        ![Iceberg 查询](../../../../../../../_assets/f9a10af63ff395fb8be7b8ea.webp)
       </Frame>
     </div>
 
@@ -206,7 +206,7 @@ ClickHouse 提供三种读取开放表格式的方式：表函数、表引擎，
 
     <div className="ch-image-lg">
       <Frame>
-        ![ClickHouse 查询](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/datalake/clickhouse-query.webp)
+        ![ClickHouse 查询](../../../../../../../_assets/49b53cbcde5f2af5c0b9706f.webp)
       </Frame>
     </div>
 

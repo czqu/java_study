@@ -10,7 +10,7 @@ tags:
   - Architecture
   - Social Media
 ---
-![](https://assets.bytebytego.com/diagrams/0356-the-core-reddit-architecture.png)
+![](../../../../_assets/cb65652423d15b00fa4feca0.webp)
 
 A quick look at Reddit’s Core Architecture that helps it serve over 1 billion users every month.
 

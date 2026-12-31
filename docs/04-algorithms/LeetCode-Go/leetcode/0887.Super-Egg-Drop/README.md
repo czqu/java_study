@@ -58,7 +58,7 @@ What is the minimum number of moves that you need to know with certainty what 
 - 这一题是微软的经典面试题。拿到题最容易想到的是二分搜索。但是仔细分析以后会发现单纯的二分是不对的。不断的二分确实能找到最终安全的楼层，但是这里没有考虑到 `K` 个鸡蛋。鸡蛋数的限制会导致二分搜索无法找到最终楼层。题目要求要在保证能找到最终安全楼层的情况下，找到最小步数。所以单纯的二分搜索并不能解答这道题。
 - 这一题如果按照题意正向考虑，动态规划的状态转移方程是 `searchTime(K, N) = max( searchTime(K-1, X-1), searchTime(K, N-X) )`。其中 `X` 是丢鸡蛋的楼层。随着 `X` 从 `[1,N]`，都能计算出一个 `searchTime` 的值，在所有这 `N` 个值之中，取最小值就是本题的答案了。这个解法可以 AC 这道题。不过这个解法不细展开了。时间复杂度 `O(k*N^2)`。    
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_8.png'>
+<img src='../../../../_assets/10ad872a5e6e9387b7203608.gif'>
 </p>
 
 - 换个角度来看这个问题，定义 `dp[k][m]` 代表 `K` 个鸡蛋，`M` 次移动能检查的最大楼层。考虑某一步 `t` 应该在哪一层丢鸡蛋呢？一个正确的选择是在 `dp[k-1][t-1] + 1` 层丢鸡蛋，结果分两种情况：
@@ -71,39 +71,39 @@ What is the minimum number of moves that you need to know with certainty what 
 - 用反证法就能得出每一步都应该在第 `dp[k-1][t-1] + 1` 层丢鸡蛋。
 - 这道题还可以用二分搜索来解答。回到上面分析的状态转移方程：`dp[k][m] = dp[k-1][m-1] + dp[k][m-1] + 1` 。用数学方法来解析这个递推关系。令 `f(t,k)` 为 `t` 和 `k` 的函数，题目所要求能测到最大楼层是 `N` 的最小步数，即要求出 `f(t,k) ≥ N` 时候的最小 `t`。由状态转移方程可以知道：`f(t,k) = f(t-1,k) + f(t-1,k-1) + 1`，当 `k = 1` 的时候，对应一个鸡蛋的情况，`f(t,1) = t`，当 `t = 1` 的时候，对应一步的情况，`f(1,k) = 1`。有状态转移方程得：    
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_1.png'>
+<img src='../../../../_assets/3cc6f925d5acfdc21ad5b018.gif'>
 </p>
 
 - 令 `g(t,k) = f(t,k) - f(t,k-1)`，可以得到：  
 
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_2.png'>
+<img src='../../../../_assets/b1478e859b20310b3d3bdcd4.gif'>
 </p>  
 
 - 可以知道 `g(t,k)` 是一个杨辉三角，即二项式系数： 
  
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_3.png'>
+<img src='../../../../_assets/18525bb5ab4fbf3173d26007.gif'>
 </p>  
 
 - 利用裂项相消的方法：  
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_4.png'>
+<img src='../../../../_assets/58fea93e8b79bddba79d0e1a.gif'>
 </p>  
 
 - 于是可以得到：    
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_5.png'>
+<img src='../../../../_assets/d7c099007f2fb35715ccc5e0.gif'>
 </p>
 
 - 其中：    
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_6.png'>
+<img src='../../../../_assets/eac6515fafc5bb2a98f1fa06.gif'>
 </p>
 
 - 于是针对每一项的二项式常数，都可以由前一项乘以一个分数得到下一项。  
 <p align='center'>
-<img src='https://img.halfrost.com/Leetcode/leetcode_887_7.png'>
+<img src='../../../../_assets/f626dc87ce0b5b8fd67a4a35.gif'>
 </p>
 
 - 利用二分搜索，不断的二分 `t`，直到逼近找到 `f(t,k) ≥ N` 时候最小的 `t`。时间复杂度 `O(K * log N)`，空间复杂度 `O(1)`。

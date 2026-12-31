@@ -11,7 +11,7 @@ tags:
   - "Deployment"
 ---
 
-![Kubernetes Deployment Strategies](https://assets.bytebytego.com/diagrams/0247-kubernates-deployment-strategy.jpeg)
+![Kubernetes Deployment Strategies](../../../../_assets/9d005442ae562eeb7e904393.webp)
 
 Each strategy offers a unique approach to manage updates.
 

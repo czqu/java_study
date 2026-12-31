@@ -11,7 +11,7 @@ tags:
   - API
 ---
 
-![](https://assets.bytebytego.com/diagrams/0055-what-is-graphql.png)
+![](../../../../_assets/b73bf26bf9ffed4b6b4eda5d.webp)
 
 ### Is it a replacement for the REST API?
 

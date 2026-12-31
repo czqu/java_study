@@ -2,7 +2,7 @@
 ### Java内存区域的分配
 JVM虚拟机内存模型实现规范：
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/JVM%E8%A7%84%E8%8C%83.png)
+![](../../../_assets/ded86123341cc0694e83ff32.webp)
 
 
 按线程是否共享分为以下区域：
@@ -20,7 +20,7 @@ JVM虚拟机内存模型实现规范：
 
 以HotSpot虚拟机实现为例，Java8中内存区域如下：
 
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/JVM1.8.png)
+![](../../../_assets/a24eff271421599145a891de.webp)
 
 与规范中的区别：
 
@@ -66,7 +66,7 @@ JVM虚拟机内存模型实现规范：
 3. 为了实现代码热替换，OSGi是为了实现自己的类加载逻辑，用平级查找的逻辑替换掉了向下传递的逻辑。但其实可以不破坏双亲委派逻辑而是自定义类加载器来达到代码热替换。比如[这篇文章](https://www.cnblogs.com/pfxiong/p/4070462.html)
 
 ### 内存分配（堆上的内存分配）
-![](https://raw.githubusercontent.com/xbox1994/Java-Interview/56eba7937bdd9faa878813ed4846dc136ef2a062/images/%E5%A0%86%E7%9A%84%E5%86%85%E5%AD%98%E5%88%86%E9%85%8D.png)
+![](../../../_assets/c0533cde8463c647ed6635cb.webp)
 #### 新生代
 ##### 进入条件
 优先选择在新生代的Eden区被分配。

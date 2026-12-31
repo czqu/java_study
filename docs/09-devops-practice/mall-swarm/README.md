@@ -30,7 +30,7 @@
 
 项目演示地址： [https://www.macrozheng.com/admin/index.html](https://www.macrozheng.com/admin/index.html)
 
-![后台管理系统功能演示](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_admin_show.png)
+![后台管理系统功能演示](../../_assets/a659a2d42c56d03271274a63.png)
 
 ### 前台商城系统
 
@@ -38,17 +38,17 @@
 
 项目演示地址（将浏览器切换为手机模式效果更佳）：[https://www.macrozheng.com/app/](https://www.macrozheng.com/app/)
 
-![前台商城系统功能演示](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_app_show.jpg)
+![前台商城系统功能演示](../../_assets/8b83783472b6a1f91710aaa2.webp)
 
 ## 项目架构
 
 ### 系统架构
 
-![系统架构图](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/mall_micro_service_arch.jpg)
+![系统架构图](../../_assets/f75e9eecfb28c31df3c5f806.webp)
 
 ### 业务架构
 
-![业务架构图](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_business_arch.jpg)
+![业务架构图](../../_assets/39f252e4e930300131384f12.webp)
 
 ### 组织结构
 
@@ -141,27 +141,27 @@ mall
 
 - 查看注册中心注册服务信息，访问地址：http://192.168.3.101:8848/nacos/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_swarm_run_01.png)
+![](../../_assets/00771ac809cc53e29fd89e21.webp)
 
 - 监控中心应用信息，访问地址：http://192.168.3.101:8101
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_swarm_run_02.png)
+![](../../_assets/bec12a7b06d4a6ca294ae88e.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_swarm_run_03.png)
+![](../../_assets/0383e7989a70351009750c0d.webp)
 
 - API文档信息，访问地址：http://192.168.3.101:8201
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_swarm_run_04.png)
+![](../../_assets/2997888a766faeed7c9fee82.webp)
 
 - 日志收集系统信息，访问地址：http://192.168.3.101:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_swarm_run_05.png)
+![](../../_assets/d9fe7a23a887a844850bdc3f.webp)
 
 - 使用Kubernetes部署后项目运行状态，访问地址：http://192.168.3.101:30880
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_swarm_run_06.png)
+![](../../_assets/36c1407832bb8c5b4534cbc0.webp)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-swarm/04c442fe318356bae4445a109dde7af297ce1e84/document/resource/re_mall_swarm_run_07.png)
+![](../../_assets/bf5d2f9d7ff414f0de184dd9.webp)
 
 ## 公众号
 

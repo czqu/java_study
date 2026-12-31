@@ -84,4 +84,4 @@ summary: TiUP 部署 TiDB 集群时，一键部署监控系统 (Prometheus & Gra
 
 ## 图例
 
-![overview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/grafana_monitor_overview.png)
+![overview](../../_assets/30c70780e5ec1d06fab98ab9.webp)

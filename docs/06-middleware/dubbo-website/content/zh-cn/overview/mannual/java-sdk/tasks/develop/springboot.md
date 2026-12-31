@@ -13,7 +13,7 @@ Dubbo 提供了对 Spring 框架的完整支持，我们推荐使用官方提供
 
 另一种更灵活的方式是使用官方项目脚手架工具 - <a href="https://start.dubbo.apache.org" target="_blank">start.dubbo.apache.org</a> 在线服务。它可以帮助开发者创建 Spring Boot 结构应用，根据用户的选择自动管理 `dubbo-spring-boot-starter` 等依赖和必要配置。
 
-<img style="max-width:800px;height:auto;margin-bottom:10px;" alt="项目结构截图" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/quickstart/start.jpg"/>
+<img style="max-width:800px;height:auto;margin-bottom:10px;" alt="项目结构截图" src="../../../../../../../../../_assets/0996f5607c79ce4dd774b362.webp"/>
 
 {{% alert title="注意" color="info" %}}
 另外，Jetbrain 官方也提供了 Apache Dubbo 项目插件，可用于快速创建 Dubbo Spring Boot 项目，能力与 start.dubbo.apache.org 对等，具体安装使用请查看 [博客文章](/zh-cn/blog/2023/10/23/intellij-idea%EF%B8%8Fapache-dubboidea官方插件正式发布/)

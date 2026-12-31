@@ -192,7 +192,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![选择你的 MCP 服务器](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/librechat.webp)
+        ![选择你的 MCP 服务器](../../../../../../../_assets/e17c7c9d00d606ef7086554d.webp)
       </Frame>
     </div>
 

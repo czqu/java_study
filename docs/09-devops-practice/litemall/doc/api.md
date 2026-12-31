@@ -355,7 +355,7 @@ API应该存在版本控制，以保证兼容性。
 
 例如测试2.4.2节商品详情API
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/admin/get.png)
+![](../../../_assets/f327219cca01d624fb7712fe.webp)
 
 #### 1.8.2 GET & Token 示例
 
@@ -365,15 +365,15 @@ API应该存在版本控制，以保证兼容性。
 
 如果没有登录，则返回未登录信息
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/admin/get_no_token.png)
+![](../../../_assets/24f0bc39f9e6d003494fc789.webp)
 
 因此测试这些API，需要先登录
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/admin/login.png)
+![](../../../_assets/b6eed19106b9406feb59f0ee.webp)
 
 然后，采用自定义`X-Litemall-Token`来携带token访问商场API
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/admin/get_with_token.png)
+![](../../../_assets/19f745f4854eb40f0d756627.webp)
 
 注意：
 > 访问受保护商场API是采用自定义`X-Litemall-Token`头部；
@@ -387,15 +387,15 @@ API应该存在版本控制，以保证兼容性。
 
 如果需要登录才能提交数据，则需要先向后端请求登录，得到token，然后请求时携带token。
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/admin/post_no_token.png)
+![](../../../_assets/86fedcd467702d75073ed307.webp)
 
 因此测试这些API，需要先登录
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/admin/login.png)
+![](../../../_assets/b6eed19106b9406feb59f0ee.webp)
 
 然后，采用自定义`X-Litemall-Token`来携带token访问商场API
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/admin/get_with_token.png)
+![](../../../_assets/19f745f4854eb40f0d756627.webp)
 
 注意：
 > 访问受保护商场API是采用自定义`X-Litemall-Token`头部；

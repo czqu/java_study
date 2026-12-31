@@ -1,4 +1,4 @@
-# ![coolplay_spark_logo](https://raw.githubusercontent.com/lw-lin/CoolplaySpark/d4880cfb051d3e03ba8d8189eb3699000628ebdc/coolplay_spark_logo_cn_small.png)
+# ![coolplay_spark_logo](../../_assets/eb8ff0457bf7051a6e08e8b2.png)
 
 欢迎来到 Coolplay Spark（中文名：酷玩 Spark）！
 
@@ -11,6 +11,6 @@ Coolplay Spark 将包含 Spark 源代码解析、Spark 类库、Spark 代码等�
 - [Spark Streaming 源码解析系列](https://github.com/lw-lin/CoolplaySpark/tree/master/Spark%20Streaming%20%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90%E7%B3%BB%E5%88%97)
   - Spark Streaming 是 Spark 1.x 的流数据处理系统
 - [Spark 资源集合](https://github.com/lw-lin/CoolplaySpark/tree/master/Spark%20%E8%B5%84%E6%BA%90%E9%9B%86%E5%90%88)
-  - 包括 Spark 技术交流（中文社群）<br/>![wechat_spark_streaming_small](https://raw.githubusercontent.com/lw-lin/CoolplaySpark/d4880cfb051d3e03ba8d8189eb3699000628ebdc/Spark%20%E8%B5%84%E6%BA%90%E9%9B%86%E5%90%88/resources/wechat_spark_streaming_small_.PNG)
+  - 包括 Spark 技术交流（中文社群）<br/>![wechat_spark_streaming_small](../../_assets/e1bd41658ac075e46aaf7e54.webp)
   - Spark Summit 视频等资源集合
 

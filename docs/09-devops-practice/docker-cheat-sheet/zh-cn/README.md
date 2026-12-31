@@ -806,14 +806,14 @@ docker run --rm -ti -v "$PWD/httpd.conf:/usr/local/apache2/conf/httpd.conf:ro" -
 
 点击 [README.md](https://github.com/wsargent/docker-cheat-sheet/blob/master/README.md) <-- 这个链接
 
-![点击](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/click.png)
+![点击](../../../_assets/4f5c5fd8dc08a2d8ed987a79.webp)
 
 ### 编辑页面
 
-![编辑](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/edit.png)
+![编辑](../../../_assets/02a098d0015943e69078f267.png)
 
 ### 更新并提交
 
-![修改](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/change.png)
+![修改](../../../_assets/1a9960dad2a99e6546ad9ec6.webp)
 
-![提交](https://raw.githubusercontent.com/wsargent/docker-cheat-sheet/5b1b6d7738d7abf44bdc04eb8c4635359f2f909d/images/commit.png)
+![提交](../../../_assets/6946b411698c0488f45ae2e7.webp)

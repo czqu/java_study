@@ -25,7 +25,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![启用 OpenAI 模型](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/0_janai_openai.webp)
+        ![启用 OpenAI 模型](../../../../../../../_assets/81bc05c0ea200e6003d39ab0.webp)
       </Frame>
     </div>
   </Step>
@@ -36,7 +36,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![启用 MCP 服务器](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/1_janai_mcp_servers.webp)
+        ![启用 MCP 服务器](../../../../../../../_assets/96a8cde162e773a2d6330153.webp)
       </Frame>
     </div>
 
@@ -48,7 +48,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![MCP 服务器列表](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/2_janai_mcp_servers_list.webp)
+        ![MCP 服务器列表](../../../../../../../_assets/f4fb430fcd24c7dd01dec94e.webp)
       </Frame>
     </div>
 
@@ -58,7 +58,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![添加 MCP 服务器](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/3_janai_add_mcp_server.webp)
+        ![添加 MCP 服务器](../../../../../../../_assets/e9df05f1b6dff8364168c9c3.webp)
       </Frame>
     </div>
 
@@ -66,7 +66,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![启用 MCP 服务器](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/4_janai_toggle.webp)
+        ![启用 MCP 服务器](../../../../../../../_assets/84297e5def33199a2162978f.webp)
       </Frame>
     </div>
 
@@ -74,7 +74,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![ClickHouse MCP 服务器工具](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/5_jani_tools.webp)
+        ![ClickHouse MCP 服务器工具](../../../../../../../_assets/ba12619b7b3abc36d734e08e.webp)
       </Frame>
     </div>
   </Step>
@@ -85,7 +85,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![提问](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/6_janai_question.webp)
+        ![提问](../../../../../../../_assets/afd68fe74f51916cc0717993.webp)
       </Frame>
     </div>
 
@@ -93,7 +93,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![工具确认](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/7_janai_tool_confirmation.webp)
+        ![工具确认](../../../../../../../_assets/ee00743f4a6f5b990edb4b4f.webp)
       </Frame>
     </div>
 
@@ -101,7 +101,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![已调用的工具](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/8_janai_tools_called.webp)
+        ![已调用的工具](../../../../../../../_assets/3359b6bfc3a1246e636e30b4.webp)
       </Frame>
     </div>
 
@@ -109,7 +109,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![已调用工具的展开视图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/9_janai_tools_called_expanded.webp)
+        ![已调用工具的展开视图](../../../../../../../_assets/c0418bd44d0f8ae9d37c9855.webp)
       </Frame>
     </div>
 
@@ -117,7 +117,7 @@ doc_type: 'guide'
 
     <div className="ch-image-md">
       <Frame>
-        ![结果](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/MCP/10_janai_result.webp)
+        ![结果](../../../../../../../_assets/ee381b4a967f91f298d83efe.webp)
       </Frame>
     </div>
   </Step>

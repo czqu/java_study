@@ -31,7 +31,7 @@ Wikipedia says
 
 Flowchart
 
-![Double-Checked Locking flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/double-checked-locking/etc/double-checked-locking-flowchart.png)
+![Double-Checked Locking flowchart](../../../_assets/43ef24511b9a8498f0d1ccb1.webp)
 
 ## Programmatic Example of Double-Checked Locking Pattern in Java
 

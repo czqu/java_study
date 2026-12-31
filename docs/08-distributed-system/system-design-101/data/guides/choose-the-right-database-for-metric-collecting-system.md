@@ -11,7 +11,7 @@ tags:
   - "metrics"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0273-metrics-access-pattern.jpg)
+![](../../../../_assets/a7e57bb16b06468abfed6f61.webp)
 
 Which database shall I use for the **metric collecting system**? This is one of the most important questions we need to address in a system design interview.
 

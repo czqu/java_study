@@ -15,13 +15,13 @@ kubectl 是 Kubernetes 官方命令行工具，极大简化了 API 交互、认�
 
 Kubernetes API 是控制面的核心，提供 HTTP REST 接口，支持用户、集群组件及外部系统通信。kubectl 作为官方 CLI，负责处理认证、请求格式化与响应解析。
 
-![kubectl 到 API Server 交互流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubectl/kubectl-apiserver-flow.svg)
+![kubectl 到 API Server 交互流程](../../../../_assets/fb0473ffd630fc7693c58a0a.svg)
 
 ## Kubernetes API 基础
 
 Kubernetes API 遵循 RESTful 设计，支持标准 HTTP 动作（GET、POST、PUT、PATCH、DELETE）操作资源。资源按 API 组、版本、类型组织。
 
-![Kubernetes API 结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubectl/kubernetes-api-structure.svg)
+![Kubernetes API 结构](../../../../_assets/d07a325a408a7fd8370b1e06.svg)
 
 常见 API 路径模式：
 
@@ -33,7 +33,7 @@ Kubernetes API 遵循 RESTful 设计，支持标准 HTTP 动作（GET、POST、P
 
 kubectl 作为 API 客户端，将用户命令转为 HTTP 请求，读取 kubeconfig 配置集群、认证与上下文信息。
 
-![kubectl 证书签发流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubectl/csr-signing-sequence.svg)
+![kubectl 证书签发流程](../../../../_assets/858d788b196a4c7b151b83b3.svg)
 
 ## kubectl 认证机制
 
@@ -45,7 +45,7 @@ kubectl 通过 kubeconfig 自动完成 API Server 认证，支持多种方式：
 - OAuth2 Token（外部插件）
 - 服务账号 Token（集群内）
 
-![kubectl 认证流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubectl/kubectl-auth-flow.svg)
+![kubectl 认证流程](../../../../_assets/70d11629113de4c8fb5f375f.svg)
 
 ## kubectl 基本用法
 
@@ -125,7 +125,7 @@ kubectl 支持多种输出格式，便于脚本与自动化：
 
 Server-Side Apply 支持多管理者协作管理同一对象，追踪字段所有权，避免相互覆盖。
 
-![Server-Side Apply 工作原理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/kubectl/server-side-apply-flow.svg)
+![Server-Side Apply 工作原理](../../../../_assets/6522334a931c585eeaa324ad.svg)
 
 关键点：
 
@@ -183,7 +183,7 @@ kubectl 的子命令按功能主要分为以下几个类别：
 
 为提升 kubectl 的调试与管理效率，推荐结合多种开源增强工具。
 
-![kubectl 增强工具推荐](https://assets.jimmysong.io/images/book/kubernetes-handbook/cli/using-kubectl/tools-to-supercharge-kubectl.webp)
+![kubectl 增强工具推荐](../../../../_assets/621ddf068f9d193347e88c00.webp)
 
 ### 推荐工具清单
 
@@ -199,7 +199,7 @@ kubectl 的子命令按功能主要分为以下几个类别：
 
 [kube-shell](https://github.com/cloudnativelabs/kube-shell) 为 kubectl 提供交互式命令行体验，适合复杂调试和命令探索。
 
-![kube-shell 交互终端界面](https://assets.jimmysong.io/images/book/kubernetes-handbook/cli/using-kubectl/kube-shell.webp)
+![kube-shell 交互终端界面](../../../../_assets/6b6c3d3c401b243a37557c4a.webp)
 
 **主要特性**：
 

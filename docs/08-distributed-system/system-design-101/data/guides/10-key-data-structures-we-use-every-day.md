@@ -11,7 +11,7 @@ tags:
   - "Algorithms"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0024-10-data-structures-used-in-daily-life.png)
+![](../../../../_assets/8a0c70e1d4676bdc7f8f4e72.webp)
 
 Here are 10 key data structures we use every day:
 

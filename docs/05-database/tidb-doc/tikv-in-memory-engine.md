@@ -18,7 +18,7 @@ TiKV MVCC 内存引擎在内存中缓存最近写入的 MVCC 版本，并实现�
 
 下图为 TiKV 如何组织 MVCC 版本的示意图：
 
-![IME 通过缓存近期的版本以减少 CPU 开销](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/tikv-ime-data-organization.png)
+![IME 通过缓存近期的版本以减少 CPU 开销](../../_assets/5e5141953cb351ce3b6eb2ac.webp)
 
 以上示意图中共有 2 行记录，每行记录各有 9 个 MVCC 版本。在开启内存引擎和未开启内存引擎的情况下，行为对比如下：
 

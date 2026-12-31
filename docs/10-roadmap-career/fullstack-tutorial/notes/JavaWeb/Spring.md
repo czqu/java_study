@@ -310,7 +310,7 @@ public class Factory {
 超详细原理讲解：[java-bible/4.principle.md at master · biezhi/java-bible](https://github.com/biezhi/java-bible/blob/master/ioc/4.principle.md)
 
 
-<div align="center"> <img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/spring-ioc.png" width=""/></div><br/>
+<div align="center"> <img src="../../../../_assets/bdb4e28ff208bf7e4caae929.webp" width=""/></div><br/>
 
 
 
@@ -518,9 +518,9 @@ public class UserService {
 
 #### （4）p名称空间注入 
 
-![p名称空间注入](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/ioc-p1.png)
+![p名称空间注入](../../../../_assets/e9b10816968ab9692e27992a.webp)
 
-![p名称空间注入](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/ioc-p2.png)
+![p名称空间注入](../../../../_assets/7fda1ef732354ee849be6d8b.webp)
 
 #### （5）注入复杂类型属性
 
@@ -571,7 +571,7 @@ public class UserService {
 
 
 
-<div align="center"> <img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/spring-aop.png" width="650"/></div><br/>
+<div align="center"> <img src="../../../../_assets/937317cf20786f3415babdd9.webp" width="650"/></div><br/>
 
 
 
@@ -592,7 +592,7 @@ AOP（Aspect Oriented Programming ）称为面向切面编程，扩展功能不�
 
 ### 3.2 底层原理
 
-<div align="center"> <img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/aop2.png" width="650"/></div><br/>
+<div align="center"> <img src="../../../../_assets/4c4cc18d0e64ebbfcd6d2deb.webp" width="650"/></div><br/>
 
 
 
@@ -614,7 +614,7 @@ Spring使用CGlib 进行AOP代理， hibernate 也是支持CGlib（默认使用 
 
 原理：Spring AOP 底层，会判断用户是根据接口代理还是目标类代理，如果针对接口代理就使用JDK代理，如果针对目标类代理就使用Cglib代理。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/aop1.png" width="650"/></div><br/>
+<div align="center"> <img src="../../../../_assets/f1e61dfa7e725e16592b1829.webp" width="650"/></div><br/>
 
 
 
@@ -1475,7 +1475,7 @@ Bean 工厂（com.springframework.beans.factory.BeanFactory）是Spring 框架�
 
 几乎所有的应用场合我们都直接使用ApplicationContext 而非底层的BeanFactory。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/beanfactory.jpg" width=""/></div><br/>
+<div align="center"> <img src="../../../../_assets/3235a5371244f64a8ca7053b.webp" width=""/></div><br/>
 
 ApplicationContext 的初始化和BeanFactory有一个重大的区别：
 

@@ -5,13 +5,13 @@ keywords: Sa-Token,satoken,sa-token文档,Java权限认证,Spring Boot,框架介
 ---
 
 <p align="center">
-	<img alt="logo" src="https://sa-token.com/logo.png" width="150" height="150">
+	<img alt="logo" src="../../../../_assets/bf21213e15674e1c3407b7f3.png" width="150" height="150">
 </p>
 <h1 align="center" style="margin: 30px 0 30px; font-weight: bold;">Sa-Token v1.46.0</h1>
 <h5 align="center">✨ 开源、免费、一站式 java 权限认证框架，让鉴权变得简单、优雅！</h5>
 <p align="center" class="badge-box">
-	<a href="https://gitee.com/dromara/sa-token/stargazers"><img src="https://gitee.com/dromara/sa-token/badge/star.svg?theme=gvp"></a>
-	<a href="https://gitee.com/dromara/sa-token/members"><img src="https://gitee.com/dromara/sa-token/badge/fork.svg?theme=gvp"></a>
+	<a href="https://gitee.com/dromara/sa-token/stargazers"><img src="../../../../_assets/f7a06c518b4cdad7eeb01881.svg"></a>
+	<a href="https://gitee.com/dromara/sa-token/members"><img src="../../../../_assets/d5c1a8be97a85c1be4aade2b.svg"></a>
 	<a href="https://atomgit.com/dromara/sa-token/stargazers"><img src="https://atomgit.com/dromara/Sa-Token/star/badge.svg"></a>
 	<a href="https://github.com/dromara/sa-token/stargazers"><img src="https://img.shields.io/github/stars/dromara/sa-token?style=flat-square&logo=GitHub"></a>
 	<a href="https://github.com/dromara/sa-token/network/members"><img src="https://img.shields.io/github/forks/dromara/sa-token?style=flat-square&logo=GitHub"></a>
@@ -197,7 +197,7 @@ Sa-Token 社区成员贡献了多语言实现版本：
 
 <p class="un-dec-a-pre"></p>
 
-[![github-chart](https://starchart.cc/dromara/sa-token.svg 'GitHub')](https://starchart.cc/dromara/sa-token)
+[![github-chart](../../../../_assets/091295de79634ccbef07ce13.svg 'GitHub')](https://starchart.cc/dromara/sa-token)
 
 如果 Sa-Token 帮助到了您，希望您可以为其点上一个 `star`：
 [码云](https://gitee.com/dromara/sa-token)、

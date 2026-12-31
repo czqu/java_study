@@ -11,7 +11,7 @@ tags:
   - SSE
 ---
 
-![](https://assets.bytebytego.com/diagrams/0337-short-long-polling-sse-websocket.jpeg)
+![](../../../../_assets/6b9090f69a3cab81616fa9b0.webp)
 
 An HTTP server cannot automatically initiate a connection to a browser. As a result, the web browser is the initiator. What should we do next to get real-time updates from the HTTP server?
 

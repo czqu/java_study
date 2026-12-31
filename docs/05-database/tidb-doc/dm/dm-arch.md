@@ -7,7 +7,7 @@ summary: Data Migration 架构包括三个组件：DM-master，DM-worker 和 dmc
 
 DM 主要包括三个组件：DM-master，DM-worker 和 dmctl。
 
-![Data Migration architecture](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/dm-architecture-2.0.png)
+![Data Migration architecture](../../../_assets/07f1e8ab1e2f8ff8a671bca6.webp)
 
 ## 架构组件
 

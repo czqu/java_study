@@ -1,4 +1,4 @@
-![newbee-logo](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/newbee-logo.png?x-oss-process=image/resize,h_240,w_480)
+![newbee-logo](../../_assets/f050339b59528625957ae277.webp)
 
 ![Build Status](https://img.shields.io/badge/build-passing-green.svg)
 ![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-yellow.svg)
@@ -19,7 +19,7 @@ newbee-mall 项目是一套电商系统，包括 newbee-mall 商城系统及 new
 
 **坚持不易，如果觉得项目还不错的话可以给项目一个 Star 吧，也是对我自 2019 年开始一直更新这个项目的一种鼓励啦，谢谢各位的支持。**
 
-![newbee-mall-info](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/store/newbee-mall-star.png)
+![newbee-mall-info](../../_assets/9b6f212190e2c322358f519e.png)
 
 - newbee-mall 对新手开发者十分友好，无需复杂的操作步骤，**仅需 2 秒就可以启动这个完整的商城项目；**
 - newbee-mall **也是一个企业级别的 Spring Boot 大型项目，对于各个阶段的 Java 开发者都是极佳的选择；**
@@ -29,11 +29,11 @@ newbee-mall 项目是一套电商系统，包括 newbee-mall 商城系统及 new
 - **newbee-mall 还有一些不完善的地方，鄙人才疏学浅，望见谅；** 
 - **有任何问题都可以反馈给我，我会尽量完善该项目。** 
 
-![](https://raw.githubusercontent.com/newbee-ltd/newbee-mall-vue-app/master/static-files/newbee-mall.png)
+![](../../_assets/32722eb7875da6c3926ec3b4.webp)
 
 ## newbee-mall （新蜂商城）系列项目概览
 
-![newbee-mall-course-2022](https://github.com/newbee-ltd/newbee-mall-cloud/raw/main/static-files/newbee-mall-course-2022.png)
+![newbee-mall-course-2022](../../_assets/1c95903e94b559c2dbcb426b.webp)
 
 | 项目名称             | 仓库地址                                                     | 备注                                                         |
 | :------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -50,7 +50,7 @@ newbee-mall 项目是一套电商系统，包括 newbee-mall 商城系统及 new
 
 关注公众号：**程序员十三**，回复"勾搭"进群交流。
 
-![wx-gzh](https://newbee-mall.oss-cn-beijing.aliyuncs.com/wx-gzh/%E7%A8%8B%E5%BA%8F%E5%91%98%E5%8D%81%E4%B8%89-%E5%85%AC%E4%BC%97%E5%8F%B7.png)
+![wx-gzh](../../_assets/fafd4216ab2160c71f87ecd2.jpg)
 
 ## 项目演示
 
@@ -115,13 +115,13 @@ newbee-mall 项目是一套电商系统，包括 newbee-mall 商城系统及 new
 
 - [newbee-mall in GitHub](https://github.com/newbee-ltd/newbee-mall)
 - [newbee-mall in Gitee](https://gitee.com/newbee-ltd/newbee-mall)
-![newbee-mall-info](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/store/newbee-mall-info-3.png)
+![newbee-mall-info](../../_assets/087ca01e61d369cba1201a5a.png)
 
 ## 软件著作权
 
 >本系统已申请软件著作权，受国家版权局知识产权以及国家计算机软件著作权保护！
 
-![](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/store/newbee-mall-copyright.png)
+![](../../_assets/c3a85f743c5191f8d5d01399.jpg)
 
 ## 页面展示
 
@@ -131,64 +131,64 @@ newbee-mall 项目是一套电商系统，包括 newbee-mall 商城系统及 new
 
 - 商城首页 1
 
-	![index](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/index-01-2023.gif)
+	![index](../../_assets/6fa27e16fc0b51430bbaf1f3.webp)
 
 - 商城首页 2
 
-	![index](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/index-02-2023.png)
+	![index](../../_assets/24d95c3fc5701efb22741564.webp)
 
 - 商品搜索
 
-	![search](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/search-2023.png)
+	![search](../../_assets/671f20f22ae578896c838044.webp)
 
 - 购物车
 
-	![cart](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/cart-2023.png)
+	![cart](../../_assets/093821566892e43cccba5c0d.webp)
 	
 - 订单结算
 
-	![settle](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/settle-2023.png)
+	![settle](../../_assets/6418ddb04839c98b8ec879e4.webp)
 			
 - 订单列表
 
-	![orders](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/orders-2023.png)	
+	![orders](../../_assets/ca44c56b482bc741def1ad1f.webp)	
 	
 - 支付页面
 
-	![settle](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/wx-pay.png)
+	![settle](../../_assets/ae06c44ab998d0c815b58075.webp)
 
 
 ### 后台管理页面
 
 - 登录页
 
-	![login](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/manage-login.png)
+	![login](../../_assets/bda38c2d3426594c7090bc6f.webp)
 
 - 轮播图管理
 
-	![carousel](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/manage-carousel-2023.png)
+	![carousel](../../_assets/ece3528742a062325ee165fc.webp)
 	
 - 新品上线
 
-    ![config](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/manage-index-config-2023.png)
+    ![config](../../_assets/fea0cb26110f3b64dbb23fd3.webp)
 
 - 分类管理
 
-	![category](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/manage-category.png)
+	![category](../../_assets/b489cccb408806d1c3951172.png)
 
 - 商品管理
 
-	![goods](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/manage-goods-2023.png)
+	![goods](../../_assets/3426954c64547c37ee0c8ab4.webp)
 
 - 商品编辑
 
-	![edit](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/goods-edit-2023.png)
+	![edit](../../_assets/ecdb7804d88db0b2abdfda4f.webp)
 
 - 订单管理
 
-	![order](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/product/manage-order-2023.png)
+	![order](../../_assets/b479fe466a6fb790fe482cb3.png)
 
-![newbee-mall-info](https://newbee-mall.oss-cn-beijing.aliyuncs.com/poster/store/newbee-mall-info-3.png)
+![newbee-mall-info](../../_assets/087ca01e61d369cba1201a5a.png)
 
 ## 感谢
 

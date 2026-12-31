@@ -152,7 +152,7 @@ CDN 获取源站资源的过程被称为“内容分发”，“内容分发网�
 - 访问控制：CDN 可以实现 IP 黑/白名单功能，根据不同的来访 IP 提供不同的响应结果，根据 IP 的访问流量来实现 QoS 控制、根据 HTTP 的 Referer 来实现防盗链，等等。
 - 注入功能：CDN 可以在不修改源站代码的前提下，为源站注入各种功能，图 4-7 是国际 CDN 巨头 CloudFlare 提供的 Google Analytics、PACE、Hardenize 等第三方应用，在 CDN 下均能做到无须修改源站任何代码即可使用。
   :::center
-  ![](https://raw.githubusercontent.com/fenixsoft/awesome-fenix/0a714b503441ae7d7c82c662744692a3717c1051/architect-perspective/general-architecture/diversion-system/images/cloudflare.gif)
+  ![](../../../../../_assets/ac962fda63743d3bf35dddf7.gif)
   图 4-7 CloudFlare 提供的第三方应用
   :::
 - 绕过某些“不存在的”网络措施，这也是在国内申请 CDN 也必须实名备案的原因，就不细说了。

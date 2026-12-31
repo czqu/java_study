@@ -15,7 +15,7 @@ weight: 21
 
 基于 NIO 的非阻塞实现并行调用，客户端不需要启动多线程即可完成并行调用多个远程服务，相对多线程开销较小。
 
-![/user-guide/images/future.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/future.jpg)
+![/user-guide/images/future.jpg](../../../../../../../_assets/68f91b5b5fb56da6511df3b6.webp)
 
 ## 示例
 

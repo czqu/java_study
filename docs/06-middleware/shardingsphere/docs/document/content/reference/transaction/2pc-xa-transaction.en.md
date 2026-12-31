@@ -6,7 +6,7 @@ weight = 1
 `XAShardingSphereTransactionManager` is XA transaction manager of Apache ShardingSphere.
 Its main responsibility is manage and adapt multiple data sources, and sent corresponding transactions to concrete XA transaction manager.
 
-![Principle of ShardingSphere transaction XA](https://shardingsphere.apache.org/document/current/img/transaction/2pc-xa-transaction-design.png)
+![Principle of ShardingSphere transaction XA](../../../../../../../_assets/a64e19e9d6a39f51cdb79bed.webp)
 
 ## Transaction Begin
 

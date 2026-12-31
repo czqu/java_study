@@ -30,15 +30,15 @@ Splay Tree 是 SATT 的基础，但是 SATT 用的 Splay Tree 和普通的 Splay
 
 具体地，树收缩有两个基本操作：**Compress** 和 **Rake**，Compress 操作指定一个度数为 $2$ 的点 $x$，与点 $x$ 相邻的那两个点记为 $y$、$z$，我们连一条新边 $yz$；将点 $x$、边 $xz$、边 $xy$ 的信息放到 $yz$ 中储存，并删去它们．如图所示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-1.svg)
+![](../../../../_assets/3f08abcffe477d50aec07205.svg)
 
 Rake 操作指定一个度为 $1$ 的点 $x$，而且与点 $x$ 相邻的点 $y$ 的度数需大于 $1$，设点 $y$ 的另一个邻点为 $z$，我们将点 $x$、边 $xy$ 的信息放入边 $yz$ 中储存，并删去它们．如图所示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-2.svg)
+![](../../../../_assets/2afc6fd0ffa04802dcf3f77a.svg)
 
 不难证明，任何一棵树都可以只用 Compress 操作和 Rake 操作来将它收缩为一条边，如图所示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-3.svg)
+![](../../../../_assets/ca319ec23c1c2de935c1e289.svg)
 
 ### 簇
 
@@ -48,7 +48,7 @@ Rake 操作指定一个度为 $1$ 的点 $x$，而且与点 $x$ 相邻的点 $y$
 
 这条边除了带有它本身的信息（当然，如果这条边在 $T$ 中不存在，这条边就没有本身的信息）之外，还可能包含其它通过 Compress/Rake 操作合并到它上面的点、边的信息．我们不妨先从下图中的树收缩过程中选取一条边，看看它所包含的信息在 $T$ 中代表哪些点、边．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-4.svg)
+![](../../../../_assets/aba37152629bd9ac811bd11c.svg)
 
 如图，选取的边和对应的图已用红线圈出．
 
@@ -66,7 +66,7 @@ Rake 操作指定一个度为 $1$ 的点 $x$，而且与点 $x$ 相邻的点 $y$
 
 特别地，对于 $T$ 中的每条边，都各自独立为一个簇（仅包含边自己的信息），这种簇我们称之为 **基簇（Base Cluster）**．对于由 $T$ 收缩到只有一条边的最终的 $T_x$，那条边代表的簇包含除了两个端点之外的整棵 $T$ 的信息，这个簇我们称之为 **根簇（Root Cluster）**．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-5.svg)
+![](../../../../_assets/8ac3508bb1542d054c648d41.svg)
 
 如图，上文提到的基簇已用红线标出．
 
@@ -74,7 +74,7 @@ Rake 操作指定一个度为 $1$ 的点 $x$，而且与点 $x$ 相邻的点 $y$
 
 所以我们也可以得到下图，是对一系列树收缩操作的另一表示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-6.svg)
+![](../../../../_assets/29a9292dd6631123ac23c9a7.svg)
 
 ### Top Tree
 
@@ -84,7 +84,7 @@ Rake 操作指定一个度为 $1$ 的点 $x$，而且与点 $x$ 相邻的点 $y$
 
 为更简便地表示树的收缩过程，引入 **Top Tree**．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-7.svg)
+![](../../../../_assets/533271b8043527606bd8ccde.svg)
 
 如图，是以上文的收缩方法和原树为基础的一棵 Top Tree．
 
@@ -110,7 +110,7 @@ Top Tree 对树收缩过程的极大简化，使我们看到通过维护树收�
 
 然而，如果我们选的点它在 Top Tree 中簇信息包含 $x$ 的节点个数很少，也就是说使它的信息尽可能晚地加入簇中，我们单次操作的时间复杂度就会有一个很大的提升．如图．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-8.svg)
+![](../../../../_assets/b86ab35448ef540f2e074139.svg)
 
 SATT 通过调整 **某个点/某条路径** 的信息在树收缩过程中加入簇的先后顺序来维护树上信息，从而降低修改该点或该路径时的单次时间复杂度．
 
@@ -118,7 +118,7 @@ SATT 通过调整 **某个点/某条路径** 的信息在树收缩过程中加�
 
 我们先将一棵原树 $T$ 分层定根，然后我们考虑对某种树收缩顺序的 Top Tree 的根簇，它有两个端点，我们令这其中一个端点就是原树的根，另一个端点任选．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-9.svg)
+![](../../../../_assets/d617b9e2df40dea1c00c0c3f.svg)
 
 如图，选取 $d$ 为原树的根，$k$ 为根簇的另一个端点，箭头由子节点指向父节点．这里标注簇时将端点也圈进去了．
 
@@ -126,7 +126,7 @@ SATT 通过调整 **某个点/某条路径** 的信息在树收缩过程中加�
 
 我们将簇路径单独拿出来，这是一条形态特殊（为链）的树，我们为这棵树建出一棵 top tree（其代表的树收缩顺序任意）．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-10.svg)
+![](../../../../_assets/62c3bf06a12146b16240fbb2.svg)
 
 我们将这一结构称之为 **Compress Tree**，因为在这棵 Top Tree 中任一个点的两个儿子之间是通过 Compress 操作来合并成它们的父亲．
 
@@ -136,23 +136,23 @@ Compress Tree 里的节点称为 **Compress Node**．只考虑当前这条簇路
 
 现在来维护那些非簇路径的信息，我们假设这些非簇路径上的点、边已经形成了一个个极大簇，而这些极大簇是由这些用黄线圈出的更小簇之间互相 Rake 形成的，对由一些更小簇合并形成一个极大簇的过程，我们用一个三叉树来表示，类似地，我们称这一结构为 **Rake Tree**，对应地 Rake Tree 里的点就是 **Rake Node**．每个 Rake Node 都代表一个簇，是由其左儿子和右儿子 Rake 到其中儿子代表的更小簇上形成的．具体可见下图，可知 Rake Tree 中的每个点都代表了 $T$ 中具有相同端点的更小簇．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-11.svg)
+![](../../../../_assets/f04b10edc892814623b6cc88.svg)
 
 如图，蓝线圈出的是一个个极大簇，黄线圈出的是一个个更小簇．
 
 对于那些更小簇，我们对它们进行相同处理，给它们选择簇路径、建出 Compress Tree、……如此递归下去，就建出了许多表示树收缩过程的 Compress Tree，Rake Tree．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-12.svg)
+![](../../../../_assets/58419a4ca3ff548ccaabaaef.svg)
 
 上图为原树的 Rake-Compress Tree（因为每个 Rake Node 都连着一棵 Compress Tree，所以表现为一棵 Rake Tree 连着许多 Compress Tree 的形态）和代表根簇路径的 Compress Tree．
 
 考虑将这些树以某种方式拼接在一起，使它们形成一个有序的整体．记一个 Rake Tree 代表的最小簇的集合的公共端点是点 $x$．我们给这些 Rake Node 的中儿子（一个 Compress Tree 集合）都加入非 $x$ 的另一端点，但仍保持其中序遍历和 Top Tree 的基本性质，如图．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-13.svg)
+![](../../../../_assets/613357aca3ccabcec991a531.svg)
 
 这一步相当于是让 Rake 操作加入某个 $T$ 中点的操作直接发生在 Compress Tree 中，这不仅使我们能正确维护 Rake Node 的信息（只需将三个儿子信息合并即可），还使我们 Compress Tree 的结构更完整．下一步，我们将 Compress Tree 改为三叉树，若某个 Rake Tree 的公共端点是点 $x$，我们就将 Rake Tree 挂在 `compress(x)` 的中儿子处，如图．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-14.svg)
+![](../../../../_assets/5d899e320d84a79c60807638.svg)
 
 此时经过三叉化的 `compress(x)` 点，它的意义就变成先将其中儿子 Rake 到簇路径上，再统计左右儿子和点 $x$ 的信息．
 
@@ -160,7 +160,7 @@ Compress Tree 里的节点称为 **Compress Node**．只考虑当前这条簇路
 
 于是我们就实现了用三度化 Self-Adjusting Top Tree 实现一棵树的信息维护．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-15.svg)
+![](../../../../_assets/1f53b719d0054f87aa7b7047.svg)
 
 总结一下，SATT 有以下性质：
 
@@ -320,17 +320,17 @@ $$
 a = 1 + r'(\gamma)- 0 \leq \log n +1
 $$
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-16.svg)
+![](../../../../_assets/e4e0b5c57cfe139cfac9e6e1.svg)
 
 如图，为去掉点 $x$ 的右儿子过程．
 
 然后交替执行 Local Splay 和 Splice，经过若干次 Splice，点 $x$ 被旋至 SATT 的根．我们对其中一组 Local Splay，Splice 进行分析：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-17.svg)
+![](../../../../_assets/698f14d1771447bd77f7a8ff.svg)
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-18.svg)
+![](../../../../_assets/b9903c3e1bdee3223cdbe650.svg)
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-19.svg)
+![](../../../../_assets/8ee3210077a6ba5e8c39a55a.svg)
 
 如图，体现了对点 $x$ 做一次 Splice 的过程，不包括最后左旋点 $x$ 的部分．
 
@@ -479,7 +479,7 @@ SATT 支持动态 $O(\log n)$ 维护树的重心，做到这需要 **非局部�
 --8<-- "docs/ds/code/top-tree/top-tree_6.cpp:example176"
 ```
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/top-tree-20.svg)
+![](../../../../_assets/5a0c4e94e31032e840d4eaca.svg)
 
 如图，为在进行 Non-local Search 时的 SATT 和对应的原树 $T$．
 

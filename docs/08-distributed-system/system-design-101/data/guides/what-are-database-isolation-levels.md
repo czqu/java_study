@@ -11,7 +11,7 @@ tags:
   - "Transactions"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0239-isolation-level.png)
+![](../../../../_assets/3ccd54426e0f00ee397db943.webp)
 
 ## What are they used for?
 

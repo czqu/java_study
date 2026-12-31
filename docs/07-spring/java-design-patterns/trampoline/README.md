@@ -38,7 +38,7 @@ Wikipedia says
 
 Flowchart
 
-![Trampoline Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/trampoline/etc/trampoline-flowchart.png)
+![Trampoline Pattern Flowchart](../../../_assets/1c6e2a418a1befeb641c7ae1.webp)
 
 ## Programmatic Example of Trampoline Pattern in Java
 

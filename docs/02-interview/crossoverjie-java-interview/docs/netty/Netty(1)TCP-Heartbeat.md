@@ -1,5 +1,5 @@
 
-![photo-1522204657746-fccce0824cfd.jpeg](https://i.loli.net/2018/05/25/5b0774828db53.jpeg)
+![photo-1522204657746-fccce0824cfd.jpeg](../../../../_assets/aa5910e93d1e26f748684bec.webp)
 
 # 前言
 
@@ -14,7 +14,7 @@ Netty 是一个高性能的 NIO 网络框架，本文基于 SpringBoot 以常见
 
 效果如下：
 
-![show](https://crossoverjie.top/uploads/netty-Heartbeat.gif)
+![show](../../../../_assets/aeddb5c17c1c1ed7fcd2edec.webp)
 
 <!--more-->
 
@@ -137,7 +137,7 @@ public class CustomerHandleInitializer extends ChannelInitializer<Channel> {
 
 所以当应用启动每隔 10 秒会检测是否发送过消息，不然就会发送心跳信息。
 
-![](https://i.loli.net/2019/07/19/5d313938a059249899.jpg)
+![](../../../../_assets/bda810708cc685ce527b2b51.webp)
 
 ## 服务端心跳
 
@@ -286,7 +286,7 @@ public class HeartbeatInitializer extends ChannelInitializer<Channel> {
 
 也是同样将IdleStateHandler 添加到 ChannelPipeline 中，也会有一个定时任务，每5秒校验一次是否有收到消息，否则就主动发送一次请求。
 
-![](https://i.loli.net/2019/07/19/5d31393e0f8c660705.jpg)
+![](../../../../_assets/148c563c42e1eebc7328b45d.webp)
 
 因为测试是有两个客户端连上所以有两个日志。
 
@@ -474,10 +474,10 @@ public class HeartbeatDecoder extends ByteToMessageDecoder {
 就开启了 SpringBoot 的 actuator 监控功能，他可以暴露出很多监控端点供我们使用。
 
 如一些应用中的一些统计数据：
-![](https://i.loli.net/2019/07/19/5d31393fa017351196.jpg)
+![](../../../../_assets/5e0caeb30278d22e65f36471.webp)
 
 存在的 Beans：
-![](https://i.loli.net/2019/07/19/5d31394d8fb6d16523.jpg)
+![](../../../../_assets/1eb6f94cba841923bf3cc008.webp)
 
 更多信息请查看：[https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html](https://docs.spring.io/spring-boot/docs/current/reference/html/production-ready-endpoints.html)
 
@@ -536,10 +536,10 @@ public class EndPointConfig {
 这样我们就可以通过配置文件中的 `monitor.channel.map.key` 来访问了：
 
 一个客户端连接时：
-![](https://i.loli.net/2019/07/19/5d31394e55fe384723.jpg)
+![](../../../../_assets/61a80874905365b7a33f93e6.webp)
 
 两个客户端连接时：
-![](https://i.loli.net/2019/07/19/5d31395522dda45659.jpg)
+![](../../../../_assets/72e6420ad19a255cb19456be.webp)
 
 
 ## 整合 SBA
@@ -552,7 +552,7 @@ public class EndPointConfig {
 
 简单来说我们可以利用该工具将 actuator 暴露出来的接口可视化并聚合的展示在页面中：
 
-![](https://i.loli.net/2019/07/19/5d313956b3aca18512.jpg)
+![](../../../../_assets/fe6c5f0c47991f298cc3b130.webp)
 
 接入也很简单，首先需要引入依赖：
 
@@ -609,7 +609,7 @@ public class AdminApplication {
 
 这样我们在 SpringBootAdmin 的页面中就可以查看很多应用信息了。
 
-![](https://i.loli.net/2019/07/19/5d31395886b8e59039.jpg)
+![](../../../../_assets/be6101e102261ec384aa2e32.webp)
 
 更多内容请参考官方指南：
 
@@ -668,21 +668,21 @@ public class IndexController {
 
 当我们调用该接口时：
 
-![](https://i.loli.net/2019/07/19/5d313960a3a9826851.jpg)
+![](../../../../_assets/3173b674354b3eb470fdc419.webp)
 
-![](https://i.loli.net/2019/07/19/5d3139634d9e553115.jpg)
+![](../../../../_assets/872a3603544f19bc93eca7ed.webp)
 
 在监控页面中可以查询刚才的调用情况：
 
-![](https://i.loli.net/2019/07/19/5d313964b932568620.jpg)
+![](../../../../_assets/e186dbafe96e246e97d0d608.webp)
 
 服务端主动 push 消息也是类似，只是需要在发送时候根据客户端的 ID 查询到具体的 Channel 发送：
 
-![](https://i.loli.net/2019/07/19/5d31396c18f0c66961.jpg)
+![](../../../../_assets/aa7948c16266c087af7078fa.webp)
 
-![](https://i.loli.net/2019/07/19/5d313aacddff648185.jpg)
+![](../../../../_assets/5bf534100e9828dfe47678bd.webp)
 
-![](https://i.loli.net/2019/07/19/5d313aada4d3082044.jpg)
+![](../../../../_assets/6832d94b9d0e740a18d560e0.webp)
 
 
 # 总结

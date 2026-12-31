@@ -53,7 +53,7 @@ web UI 专为像您这样的专业用户而设计。
 
 <div className="ch-image-md">
   <Frame>
-    ![ClickHouse Web UI 截图](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/play.webp)
+    ![ClickHouse Web UI 截图](../../../../../../_assets/ffb92f523e34119c2920e70d.webp)
   </Frame>
 </div>
 

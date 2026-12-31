@@ -13,7 +13,7 @@ drifted_from_default: true
 如果你使用 [Jaeger](https://www.jaegertracing.io/) 作为可观测性后端，
 资源属性会被归类显示在 **Process（进程）** 标签页下：
 
-![来自 Jaeger 的截图，展示了与某个 trace 关联的资源属性](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/resources/screenshot-jaeger-resources.png)
+![来自 Jaeger 的截图，展示了与某个 trace 关联的资源属性](../../../../../../../_assets/c71530a1c462919c010e69ee.webp)
 
 资源在初始化时被添加到 `TracerProvider` 或 `MetricProvider` 中，
 并且这一绑定在创建之后无法更改。一旦资源被设置，

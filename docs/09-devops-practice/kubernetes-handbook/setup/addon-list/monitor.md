@@ -17,7 +17,7 @@ Kubernetes 社区提供了一些列的工具来监控容器和集群的状态，
 
 [cAdvisor](https://github.com/google/cadvisor) 是一个来自 Google 的容器监控工具，也是 Kubelet 内置的容器资源收集工具。它会自动收集本机容器 CPU、内存、网络和文件系统的资源占用情况，并对外提供 cAdvisor 原生的 API（默认端口为 `--cadvisor-port=4194`）。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/14842107270881%20%285%29.png)
+![](../../../../_assets/92a43826d72d18e9ca9a6073.webp)
 
 从 v1.7 开始，Kubelet metrics API 不再包含 cadvisor metrics，而是提供了一个独立的 API 接口：
 
@@ -36,7 +36,7 @@ helm install stable/prometheus --set rbac.create=true --name prometheus --namesp
 
 [InfluxDB](https://www.influxdata.com/time-series-platform/influxdb/) 是一个开源分布式时序、事件和指标数据库；而 [Grafana](http://grafana.org/) 则是 InfluxDB 的 Dashboard，提供了强大的图表展示功能。它们常被组合使用展示图表化的监控数据。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/14842114123604%20%282%29.jpg)
+![](../../../../_assets/046b16c6cd69e5a2ffe2ac00.webp)
 
 ## Heapster
 
@@ -48,7 +48,7 @@ Kubelet 内置的 cAdvisor 只提供了单机的容器资源占用情况，而 [
 
 Heapster 首先从 Kubernetes apiserver 查询所有 Node 的信息，然后再从 kubelet 提供的 API 采集节点和容器的资源占用，同时在 `/metrics` API 提供了 Prometheus 格式的数据。Heapster 采集到的数据可以推送到各种持久化的后端存储中，如 InfluxDB、Google Cloud Monitoring、OpenTSDB 等。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/14842118198998%20%286%29.png)
+![](../../../../_assets/366ea9a9621e6f7f389344da.webp)
 
 ### 部署 Heapster、InfluxDB 和 Grafana
 
@@ -82,13 +82,13 @@ kubectl proxy --address='0.0.0.0' --port=8080 --accept-hosts='^*$' &
 
 然后打开 `http://<master-ip>:8080/api/v1/proxy/namespaces/kube-system/services/monitoring-grafana` 就可以访问 Grafana。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/grafana%20%284%29.png)
+![](../../../../_assets/58df0de8292b17da069ddad2.webp)
 
 ## Prometheus
 
 [Prometheus](https://prometheus.io) 是另外一个监控和时间序列数据库，并且还提供了告警的功能。它提供了强大的查询语言和 HTTP 接口，也支持将数据导出到 Grafana 中展示。
 
-![prometheus](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/prometheus%20%284%29.png)
+![prometheus](../../../../_assets/0d329c33a6008a1b6774a8b3.webp)
 
 使用 Prometheus 监控 Kubernetes 需要配置好数据源，一个简单的示例是 [prometheus.yml](https://github.com/feiskyer/kubernetes-handbook/tree/39446adab1639adec0fe906a85dfd0ba1f0b45f9/addons/prometheus.txt)。
 
@@ -100,7 +100,7 @@ helm install stable/prometheus-operator --name prometheus-operator --namespace m
 
 使用端口转发的方式访问 Prometheus，如 `kubectl --namespace monitoring port-forward service/kube-prometheus-prometheus :9090`
 
-![prometheus-web](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/14842125295113%20%281%29.jpg)
+![prometheus-web](../../../../_assets/967ff499eaea07eb69fe2ba1.webp)
 
 如果发现 exporter-kubelets 功能不正常，比如报 `server returned HTTP status 401 Unauthorized` 错误，则需要给 Kubelet 配置 webhook 认证：
 
@@ -267,11 +267,11 @@ kubectl apply -f "https://cloud.weave.works/k8s/scope.yaml?k8s-version=$(kubectl
 kubectl -n weave get service weave-scope-app
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/weave-scope%20%282%29.png)
+![](../../../../_assets/001616a08c5857da9ee3dbbd.webp)
 
 点击 Pod，还可以查看该 Pod 所有容器的实时状态和度量数据：
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/scope-pod%20%284%29.png)
+![](../../../../_assets/3e0eb5a065a9d5ff9f62dbaf.webp)
 
 ## 参考文档
 

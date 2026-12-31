@@ -1,9 +1,9 @@
-![](https://raw.githubusercontent.com/ZhongFuCheng3y/3y/a1b9fa47fd6ed027136737f6d5775dffe1f11959/doc/images/1.jpg)
+![](../../_assets/6f9876fb570bda6e6ec5a5f3.webp)
 
 <p align="center">
   <a href="#"><img src="https://img.shields.io/badge/Author-3y-orange.svg" alt="作者"></a>
-  <a href="https://gitee.com/zhongfucheng/athena"><img src="https://gitee.com/zhongfucheng/athena/badge/star.svg?theme=dark" alt="gitee Starts"></a>
-  <a href="https://gitee.com/zhongfucheng/athena"><img src="https://gitee.com/zhongfucheng/athena/badge/fork.svg?theme=dark" alt="gitee Starts"></a>
+  <a href="https://gitee.com/zhongfucheng/athena"><img src="../../_assets/cce72bb526b78650cc84ccb4.svg" alt="gitee Starts"></a>
+  <a href="https://gitee.com/zhongfucheng/athena"><img src="../../_assets/c900f143381f09575d683d51.svg" alt="gitee Starts"></a>
   <a href="https://github.com/ZhongFuCheng3y/athena"><img src="https://img.shields.io/github/forks/ZhongFuCheng3y/3y.svg?style=flat&label=GithubFork"></a> 
   <a href="https://github.com/ZhongFuCheng3y/athena"><img src="https://img.shields.io/github/stars/ZhongFuCheng3y/3y.svg?style=flat&label=GithubStars"></a> 
 
@@ -18,7 +18,7 @@
 :fire:项目在线演示地址：[http://119.91.205.248:3001](http://119.91.205.248:3001)
 
 :fire:**11W+字，共107个文档，带你玩转austin**，详情可戳：[消息推送平台文档](https://www.yuque.com/u1047901/eg5qvy/hh0gk5p4uwie8bva)
-![](https://raw.githubusercontent.com/ZhongFuCheng3y/3y/a1b9fa47fd6ed027136737f6d5775dffe1f11959/doc/images/2.png)
+![](../../_assets/0d20cb17306b04e61a4b9d5a.webp)
 
 ###  :dollar: 对线面试官面试系列
 
@@ -137,14 +137,14 @@
 
 ### **《对线面试官 第一季》离线版**
 
-![](https://raw.githubusercontent.com/ZhongFuCheng3y/3y/a1b9fa47fd6ed027136737f6d5775dffe1f11959/doc/images/3.jpg)
+![](../../_assets/21dc7a96ca29a6c9e0bb608d.webp)
 
-![](https://raw.githubusercontent.com/ZhongFuCheng3y/3y/a1b9fa47fd6ed027136737f6d5775dffe1f11959/doc/images/4.jpg)
+![](../../_assets/a79ae71bf57f452de19a6794.webp)
 
 想要获取这份电子书，**点击关注**下方公众号，回复「**对线**」得到我的联系方式即可进群获取电子书
 
 
-<img src='https://raw.githubusercontent.com/ZhongFuCheng3y/3y/a1b9fa47fd6ed027136737f6d5775dffe1f11959/doc/images/5.jpg' width=300px height=300px />
+<img src='../../_assets/0941145e64a4c064e1c14ed0.webp' width=300px height=300px />
 
 
 ###  :coffee: 我的原创电子书
@@ -165,7 +165,7 @@
 
 电子书文档的内容**均为手打**，有任何的不懂都可以直接来问我（公众号有我的**私人的联系方式**）。扫下方二维码或者**微信搜索Java3y**，在公众号下回复「**888**」即可获取！！
 
-<img src='https://raw.githubusercontent.com/ZhongFuCheng3y/3y/a1b9fa47fd6ed027136737f6d5775dffe1f11959/doc/images/6.gif' width=300px height=300px />
+<img src='../../_assets/7cca970fa10b064b2e1f609f.webp' width=300px height=300px />
 
 
 ***
@@ -632,4 +632,4 @@
 
 :fire:**11W+字，共107个文档，带你玩转austin**，详情可戳：[消息推送平台文档](https://www.yuque.com/u1047901/eg5qvy/hh0gk5p4uwie8bva)
 
-![](https://raw.githubusercontent.com/ZhongFuCheng3y/3y/a1b9fa47fd6ed027136737f6d5775dffe1f11959/doc/images/2.png)
+![](../../_assets/0d20cb17306b04e61a4b9d5a.webp)

@@ -17,7 +17,7 @@
 
 A Gradle build is made up of several key components that work together to automate tasks like compiling code, running tests, and packaging artifacts.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-1.png[]
+image::../../../../../_assets/14bdf079bbb87158ed0acc34.webp[]
 
 At a high level, a build includes:
 
@@ -128,7 +128,7 @@ WARNING: Gradle creates the `build` directory by default, so it must be writable
 
 Gradle uses two main directories to perform and manage its work: the <<#gradle_user_home>> and the <<#project_root>>.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/author-gradle-2.png[]
+image::../../../../../_assets/c1204316099c05b68ceeb707.webp[]
 
 [[project_root]]
 == Project Root Directory

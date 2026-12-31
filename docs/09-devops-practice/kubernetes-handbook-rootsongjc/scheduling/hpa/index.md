@@ -40,7 +40,7 @@ Horizontal Pod Autoscaling 适用于任何实现了 `scale` 子资源的工作�
 
 下图展示了 HPA 的整体架构：
 
-![Horizontal Pod Autoscaler 工作原理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/scheduling/hpa/hpa-architecture.svg)
+![Horizontal Pod Autoscaler 工作原理](../../../../_assets/9d77472e72a984b39bc0d012.svg)
 
 ### 工作机制
 

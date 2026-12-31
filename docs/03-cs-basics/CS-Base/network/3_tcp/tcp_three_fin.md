@@ -4,17 +4,17 @@
 
 有位读者面美团时，被问到：**TCP 四次挥手中，能不能把第二次的 ACK 报文，放到第三次 FIN 报文一起发送？**
 
-![](https://img-blog.csdnimg.cn/6e02477ccea24facbf7eada108158bc2.png)
+![](../../../../_assets/8b2fdc46216ef3325b15110c.webp)
 
 
 虽然我们在学习 TCP 挥手时，学到的是需要四次来完成 TCP 挥手，但是**在一些情况下，TCP 四次挥手是可以变成 TCP 三次挥手的**。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/52f35dcbe24a4ca7abb23f292837c707.png)
+![在这里插入图片描述](../../../../_assets/c8bd9448b7e5cc384e1afd2a.webp)
 
 
 而且在用 wireshark 工具抓包的时候，我们也会常看到 TCP 挥手过程是三次，而不是四次，如下图：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/361207c2e5c34bec8708b79990ba7e99.png)
+![在这里插入图片描述](../../../../_assets/1beee1a76a13dc2c15830986.webp)
 
 先来回答为什么 RFC 文档里定义 TCP 挥手过程是要四次？
 
@@ -24,7 +24,7 @@
 
 TCP 四次挥手的过程如下：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/18635e15653a4affbdab2c9bf72d599e.png)
+![在这里插入图片描述](../../../../_assets/99b5079d38def9fde76ca0b7.webp)
 
 
 具体过程：
@@ -63,7 +63,7 @@ TCP 四次挥手的过程如下：
 
 如果客户端是用 close 函数来关闭连接，那么在 TCP 	四次挥手过程中，如果收到了服务端发送的数据，由于客户端已经不再具有发送和接收数据的能力，所以客户端的内核会回 RST 报文给服务端，然后内核会释放连接，这时就不会经历完成的 TCP 四次挥手，所以我们常说，调用 close 是粗暴的关闭。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/3b5f1897d2d74028aaf4d552fbce1a74.png)
+![在这里插入图片描述](../../../../_assets/a504f5e2235a9132d7bbbbcf.webp)
 
 
 当服务端收到 RST 后，内核就会释放连接，当服务端应用程序再次发起读操作或者写操作时，就能感知到连接已经被释放了：
@@ -73,7 +73,7 @@ TCP 四次挥手的过程如下：
 
 相对的，shutdown 函数因为可以指定只关闭发送方向而不关闭读取方向，所以即使在 TCP 四次挥手过程中，如果收到了服务端发送的数据，客户端也是可以正常读取到该数据的，然后就会经历完整的 TCP 四次挥手，所以我们常说，调用 shutdown 是优雅的关闭。
 
-![优雅关闭.drawio.png](https://img-blog.csdnimg.cn/71f5646ec58849e5921adc08bb6789d4.png)
+![优雅关闭.drawio.png](../../../../_assets/f20664e92744e3f1e2b8c553.webp)
 
 
 但是注意，shutdown 函数也可以指定「只关闭读取方向，而不关闭发送方向」，但是这时候内核是不会发送 FIN 报文的，因为发送 FIN 报文是意味着我方将不再发送任何数据，而 shutdown 如果指定「不关闭发送方向」，就意味着 socket 还有发送数据的能力，所以内核就不会发送 FIN。
@@ -82,7 +82,7 @@ TCP 四次挥手的过程如下：
 
 当被动关闭方（上图的服务端）在 TCP 挥手过程中，「**没有数据要发送」并且「开启了 TCP 延迟确认机制」，那么第二和第三次挥手就会合并传输，这样就出现了三次挥手。**
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/d7b349efa4f94453943b433b704a4ca8.png)
+![在这里插入图片描述](../../../../_assets/c8bd9448b7e5cc384e1afd2a.webp)
 
 
 然后因为 TCP 延迟确认机制是默认开启的，所以导致我们抓包时，看见三次挥手的次数比四次挥手还多。
@@ -97,16 +97,16 @@ TCP 延迟确认的策略：
 - 当没有响应数据要发送时，ACK 将会延迟一段时间，以等待是否有响应数据可以一起发送
 - 如果在延迟等待发送 ACK 期间，对方的第二个数据报文又到达了，这时就会立刻发送 ACK
 
-![](https://img-blog.csdnimg.cn/33f3d2d54a924b0a80f565038327e0e4.png)
+![](../../../../_assets/268d8b75ab70b59491b459da.webp)
 
 
 延迟等待的时间是在 Linux 内核中定义的，如下图：
 
-![](https://img-blog.csdnimg.cn/ae241915337a4d2c9cb2f7ab91e6661d.png)
+![](../../../../_assets/f479f69d2322fc636cf25045.webp)
 
 关键就需要 HZ 这个数值大小，HZ 是跟系统的时钟频率有关，每个操作系统都不一样，在我的 Linux 系统中 HZ 大小是 1000，如下图：
 
-![](https://img-blog.csdnimg.cn/7a67bd4dc2894335b974e38674ba90b4.png)
+![](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 
 知道了 HZ 的大小，那么就可以算出：
@@ -278,14 +278,14 @@ int main(int argc, char *argv[])
 
 编译服务端和客户端的代码：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/291c6bdf93fa4e04b1606eef57d76836.png)
+![在这里插入图片描述](../../../../_assets/d585d82e4455ce68ea57eef3.png)
 
 
 
 
 先启用服务端：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/a975aa542caf41b2a1f303563df697b7.png)
+![在这里插入图片描述](../../../../_assets/057df6ec86ca0a64ec38b866.png)
 
 
 然后用 tcpdump 工具开始抓包，命令如下：
@@ -296,17 +296,17 @@ tcpdump -i lo tcp and port 8888 -s0 -w /home/tcp_close.pcap
 
 然后启用客户端，可以看到，与服务端连接成功后，发完数据就退出了。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/8ea9f527a68a4c0184edc8842aaf55d6.png)
+![在这里插入图片描述](../../../../_assets/663e1bb0b44c7db787e7cb10.png)
 
 
 此时，服务端的输出：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/ff5f9ae91a3a4576b59e6e9c4716464d.png)
+![在这里插入图片描述](../../../../_assets/6dca9f2c58d30c96f2106a23.webp)
 
 
 接下来，我们来看看抓包的结果。
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/b542a2777aca4419b47205484b52cc03.png)
+![在这里插入图片描述](../../../../_assets/1a3c7bd719e69049802d260f.webp)
 
 
 可以看到，TCP 挥手次数是 3 次。
@@ -323,13 +323,13 @@ tcpdump -i lo tcp and port 8888 -s0 -w /home/tcp_close.pcap
 
 在上面服务端代码中，增加了打开了 TCP_QUICKACK（快速应答）机制的代码，如下：
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/fbbe19e6b1cc4a21b024588950b88eee.png)
+![在这里插入图片描述](../../../../_assets/99a4f6f81496fd6cc3f4d39c.webp)
 
 
 编译好服务端代码后，就开始运行服务端和客户端的代码，同时用 tcpdump 进行抓包。
 
 抓包的结果如下，可以看到是四次挥手。
-![在这里插入图片描述](https://img-blog.csdnimg.cn/b6327b1057d64f54997c0eb322b28a55.png)
+![在这里插入图片描述](../../../../_assets/38a8d1a3ec40151aa5870f96.webp)
 
 
 所以，当被动关闭方（上图的服务端）在 TCP 挥手过程中，「**没有数据要发送」，同时「关闭了 TCP 延迟确认机制」，那么就会是四次挥手。**
@@ -353,5 +353,5 @@ tcpdump -i lo tcp and port 8888 -s0 -w /home/tcp_close.pcap
 
 ***哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」***
 
-![img](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost3@main/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![img](../../../../_assets/89a65fc4b7393044c99edc88.webp)
 

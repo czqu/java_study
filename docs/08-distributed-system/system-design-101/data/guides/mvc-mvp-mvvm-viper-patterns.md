@@ -11,7 +11,7 @@ tags:
   - "software design"
 ---
 
-![MVC, MVP, MVVM, VIPER Patterns](https://assets.bytebytego.com/diagrams/0143-client-arch-patterns.png)
+![MVC, MVP, MVVM, VIPER Patterns](../../../../_assets/8aa1acfad654b14fa9e37888.webp)
 
 What distinguishes MVC, MVP, MVVM, MVVM-C, and VIPER architecture patterns from each other?
 

@@ -9,12 +9,12 @@
 2. 配置中心通知Apollo客户端有配置更新
 3. Apollo客户端从配置中心拉取最新的配置、更新本地配置并通知到应用
 
-![basic-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/basic-architecture.png)
+![basic-architecture](../../../../../_assets/4aa4bc647f229fea01e07429.webp)
 
 ## 1.2 架构模块
 
 下图是Apollo架构模块的概览，详细说明可以参考[Apollo配置中心架构剖析](https://mp.weixin.qq.com/s/-hUaQPzfsl9Lm3IqQW3VDQ)。
-![overall-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/overall-architecture.png)
+![overall-architecture](../../../../../_assets/66f987a66806c6878c942cef.webp)
 
 上图简要描述了Apollo的总体设计，我们可以从下往上看：
 
@@ -168,7 +168,7 @@ sequenceDiagram
 ## 1.4 E-R Diagram
 
 ### 1.4.1 主体E-R Diagram
-![apollo-erd](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-erd.png)
+![apollo-erd](../../../../../_assets/38653bb3ea43da6905bff4ee.webp)
 
 * **App**
     * App信息
@@ -188,7 +188,7 @@ sequenceDiagram
     * 审计信息，记录用户在何时使用何种方式操作了哪个实体。
 
 ### 1.4.2 权限相关E-R Diagram
-![apollo-erd-role-permission](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-erd-role-permission.png)
+![apollo-erd-role-permission](../../../../../_assets/268de55c4c55c4338db6897a.webp)
 
 * **User**
     * Apollo portal用户
@@ -216,7 +216,7 @@ sequenceDiagram
 
 在配置中心中，一个重要的功能就是配置发布后实时推送到客户端。下面我们简要看一下这块是怎么设计实现的。
 
-![release-message-notification-design](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/release-message-notification-design.png)
+![release-message-notification-design](../../../../../_assets/7456f22e35d9b92b0af52c80.webp)
 
 上图简要描述了配置发布的大致过程：
 
@@ -242,7 +242,7 @@ Admin Service在配置发布后，需要通知所有的Config Service有配置�
 
 示意图如下：
 
-<img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/release-message-design.png" alt="release-message-design" width="400px">
+<img src="../../../../../_assets/c11a65bcdac02378abccb0d6.webp" alt="release-message-design" width="400px">
 
 ### 2.1.2 Config Service通知客户端的实现方式
 
@@ -256,7 +256,7 @@ Admin Service在配置发布后，需要通知所有的Config Service有配置�
 4. 如果有该客户端关心的配置发布，NotificationControllerV2会调用DeferredResult的[setResult](http://docs.spring.io/spring/docs/current/javadoc-api/org/springframework/web/context/request/async/DeferredResult.html#setResult-T-)方法，传入有配置变化的namespace信息，同时该请求会立即返回。客户端从返回的结果中获取到配置变化的namespace后，会立即请求Config Service获取该namespace的最新配置。
 
 # 三、客户端设计
-![client-architecture](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/client-architecture.png)
+![client-architecture](../../../../../_assets/939cac1c7ade6c1eea6d729f.webp)
 
 上图简要描述了Apollo客户端的实现原理：
 
@@ -284,7 +284,7 @@ Spring从3.1版本开始增加了`ConfigurableEnvironment`和`PropertySource`：
     * 可以理解为很多个Key - Value的属性配置
 
 在运行时的结构形如：
-![Overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/environment.png)
+![Overview](../../../../../_assets/6acaab235ee349dc6b43bb76.webp)
 
 需要注意的是，PropertySource之间是有优先级顺序的，如果有一个Key在多个property source中都存在，那么在前面的property source优先。
 
@@ -296,7 +296,7 @@ Spring从3.1版本开始增加了`ConfigurableEnvironment`和`PropertySource`：
 
 在理解了上述原理后，Apollo和Spring/Spring Boot集成的手段就呼之欲出了：在应用启动阶段，Apollo从远端获取配置，然后组装成PropertySource并插入到第一个即可，如下图所示：
 
-![Overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/environment-remote-source.png)
+![Overview](../../../../../_assets/b29f4e0af924f1c48301591a.webp)
 
 相关代码可以参考[PropertySourcesProcessor](https://github.com/apolloconfig/apollo-java/blob/main/apollo-client/src/main/java/com/ctrip/framework/apollo/spring/config/PropertySourcesProcessor.java)
 

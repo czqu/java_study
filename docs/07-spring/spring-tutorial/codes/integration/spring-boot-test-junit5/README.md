@@ -53,7 +53,7 @@
 
 组件间依赖关系：
 
-![img](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javalib/test/junit/junit5-components.png)
+![img](../../../../../_assets/e428eacc550a8f237c8fd765.webp)
 
 ## 2. JUnit 注解
 

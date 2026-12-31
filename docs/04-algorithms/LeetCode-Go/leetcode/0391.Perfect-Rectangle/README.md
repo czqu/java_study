@@ -8,7 +8,7 @@ Return true if all the rectangles together form an exact cover of a rectangular 
 
 **Example1:**
 
-![https://assets.leetcode.com/uploads/2021/03/27/perectrec1-plane.jpg](https://assets.leetcode.com/uploads/2021/03/27/perectrec1-plane.jpg)
+![https://assets.leetcode.com/uploads/2021/03/27/perectrec1-plane.jpg](../../../../_assets/31fd54f62e378d30e40b602e.jpg)
 
     Input: rectangles = [[1,1,3,3],[3,1,4,2],[3,2,4,4],[1,3,2,4],[2,3,3,4]]
     Output: true
@@ -16,7 +16,7 @@ Return true if all the rectangles together form an exact cover of a rectangular 
 
 **Example2:**
 
-![https://assets.leetcode.com/uploads/2021/03/27/perfectrec2-plane.jpg](https://assets.leetcode.com/uploads/2021/03/27/perfectrec2-plane.jpg)
+![https://assets.leetcode.com/uploads/2021/03/27/perfectrec2-plane.jpg](../../../../_assets/534aae6138b838fab3d6edad.jpg)
 
     Input: rectangles = [[1,1,2,3],[1,3,2,4],[3,1,4,2],[3,2,4,4]]
     Output: false
@@ -24,7 +24,7 @@ Return true if all the rectangles together form an exact cover of a rectangular 
 
 **Example3:**
 
-![https://assets.leetcode.com/uploads/2021/03/27/perfectrec3-plane.jpg](https://assets.leetcode.com/uploads/2021/03/27/perfectrec3-plane.jpg)
+![https://assets.leetcode.com/uploads/2021/03/27/perfectrec3-plane.jpg](../../../../_assets/2c8e2c5f3692a1cd7a105f6a.jpg)
 
     Input: rectangles = [[1,1,3,3],[3,1,4,2],[1,3,2,4],[3,2,4,4]]
     Output: false
@@ -32,7 +32,7 @@ Return true if all the rectangles together form an exact cover of a rectangular 
 
 **Example4:**
 
-![https://assets.leetcode.com/uploads/2021/03/27/perfecrrec4-plane.jpg](https://assets.leetcode.com/uploads/2021/03/27/perfecrrec4-plane.jpg)
+![https://assets.leetcode.com/uploads/2021/03/27/perfecrrec4-plane.jpg](../../../../_assets/ebf19740e3516ce4dfdb807c.webp)
 
     Input: rectangles = [[1,1,3,3],[3,1,4,2],[1,3,2,4],[2,2,4,4]]
     Output: false

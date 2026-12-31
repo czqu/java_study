@@ -525,10 +525,10 @@ Consumer: namespace: 'public', dataId: '{service name}:::consumer:{application n
 可以通过 Nacos 自带的 web console 界面进行查看.
 
 Provider data:
-![nacos-metadata-report-provider-metadata.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-metadata-report-provider-metadata.png)
+![nacos-metadata-report-provider-metadata.png](../../../../../../_assets/6402479165d7c80643170c8a.webp)
 
 Consumer data:
-![nacos-metadata-report-consumer-metadata.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-metadata-report-consumer-metadata.png)
+![nacos-metadata-report-consumer-metadata.png](../../../../../../_assets/ee2e4e91f13d2bba5f3b70e1.webp)
 
 
 #### 应用级别元数据
@@ -559,7 +559,7 @@ Redis 元数据中心目前还不支持应用级别元数据，但已提上日�
 ##### [Nacos](https://nacos.io/)
 Nacos 应用级别的元数据位于 namespace: 'public', dataId: '{application name}', group: '{revision}'
 
-![nacos-metadata-report-application-metadata.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-metadata-report-application-metadata.png)
+![nacos-metadata-report-application-metadata.png](../../../../../../_assets/9697808a24408f02757d6fee.webp)
 
 
 #### 服务自省映射 - Service Name Mapping
@@ -616,4 +616,4 @@ configService.publishConfigCas(key, group, content, ticket);
 
 映射信息位于 namespace: 'public', dataId: '{service name}', group: 'mapping'.
 
-![nacos-metadata-report-service-name-mapping.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/nacos-metadata-report-service-name-mapping.png)
+![nacos-metadata-report-service-name-mapping.png](../../../../../../_assets/ed2a69a62b1594379508691c.webp)

@@ -12,21 +12,21 @@ Return `true` if and only if the nodes corresponding to the values `x` and 
 
 **Example 1:**
 
-![](https://assets.leetcode.com/uploads/2019/02/12/q1248-01.png)
+![](../../../../_assets/a5cde758b2febb116600623e.webp)
 
     Input: root = [1,2,3,4], x = 4, y = 3
     Output: false
 
 **Example 2:**
 
-![](https://assets.leetcode.com/uploads/2019/02/12/q1248-02.png)
+![](../../../../_assets/ef6bd50b74e82787e9ffd621.webp)
 
     Input: root = [1,2,3,null,4,null,5], x = 5, y = 4
     Output: true
 
 **Example 3:**
 
-![](https://assets.leetcode.com/uploads/2019/02/13/q1248-03.png)
+![](../../../../_assets/bab79afe6c78773b2012bfbd.png)
 
     Input: root = [1,2,3,null,4], x = 2, y = 3
     Output: false

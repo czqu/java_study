@@ -8,7 +8,7 @@
 
     给定 $n$ 个物品，第 $i$ 个物品的重量为 $wgt[i-1]$、价值为 $val[i-1]$ ，和一个容量为 $cap$ 的背包。**每个物品可以重复选取**，问在限定背包容量下能放入物品的最大价值。示例如下图所示。
 
-![完全背包问题的示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/unbounded_knapsack_example.svg)
+![完全背包问题的示例数据](../../../../_assets/a22353177cd452603cadba98.svg)
 
 ### 动态规划思路
 
@@ -43,22 +43,22 @@ $$
 这个遍历顺序与 0-1 背包正好相反。请借助下图来理解两者的区别。
 
 === "<1>"
-    ![完全背包问题在空间优化后的动态规划过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/unbounded_knapsack_dp_comp_step1.svg)
+    ![完全背包问题在空间优化后的动态规划过程](../../../../_assets/540ac2e003be5c2cdbc5eef5.svg)
 
 === "<2>"
-    ![unbounded_knapsack_dp_comp_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/unbounded_knapsack_dp_comp_step2.svg)
+    ![unbounded_knapsack_dp_comp_step2](../../../../_assets/ee0fc7f7b13c54499b5b7874.svg)
 
 === "<3>"
-    ![unbounded_knapsack_dp_comp_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/unbounded_knapsack_dp_comp_step3.svg)
+    ![unbounded_knapsack_dp_comp_step3](../../../../_assets/57c22750f45278ab33e909b0.svg)
 
 === "<4>"
-    ![unbounded_knapsack_dp_comp_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/unbounded_knapsack_dp_comp_step4.svg)
+    ![unbounded_knapsack_dp_comp_step4](../../../../_assets/34b5b62d440f9b076083389c.svg)
 
 === "<5>"
-    ![unbounded_knapsack_dp_comp_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/unbounded_knapsack_dp_comp_step5.svg)
+    ![unbounded_knapsack_dp_comp_step5](../../../../_assets/2730991cb638e20cbc5b9d6f.svg)
 
 === "<6>"
-    ![unbounded_knapsack_dp_comp_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/unbounded_knapsack_dp_comp_step6.svg)
+    ![unbounded_knapsack_dp_comp_step6](../../../../_assets/dd1eba3669bd1ea4a1f1b1b6.svg)
 
 代码实现比较简单，仅需将数组 `dp` 的第一维删除：
 
@@ -74,7 +74,7 @@ $$
 
     给定 $n$ 种硬币，第 $i$ 种硬币的面值为 $coins[i - 1]$ ，目标金额为 $amt$ ，**每种硬币可以重复选取**，问能够凑出目标金额的最少硬币数量。如果无法凑出目标金额，则返回 $-1$ 。示例如下图所示。
 
-![零钱兑换问题的示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_example.svg)
+![零钱兑换问题的示例数据](../../../../_assets/fcf409a85ab6591cac5efa18.svg)
 
 ### 动态规划思路
 
@@ -120,49 +120,49 @@ $$
 下图展示了零钱兑换的动态规划过程，和完全背包问题非常相似。
 
 === "<1>"
-    ![零钱兑换问题的动态规划过程](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step1.svg)
+    ![零钱兑换问题的动态规划过程](../../../../_assets/70504565e1070b3af8f2544a.svg)
 
 === "<2>"
-    ![coin_change_dp_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step2.svg)
+    ![coin_change_dp_step2](../../../../_assets/897e1c02a8377a6859acf3ad.svg)
 
 === "<3>"
-    ![coin_change_dp_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step3.svg)
+    ![coin_change_dp_step3](../../../../_assets/f4c4a6eeb3e365323e66fd2d.svg)
 
 === "<4>"
-    ![coin_change_dp_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step4.svg)
+    ![coin_change_dp_step4](../../../../_assets/80719e7a2b5d2197d273809d.svg)
 
 === "<5>"
-    ![coin_change_dp_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step5.svg)
+    ![coin_change_dp_step5](../../../../_assets/db40356bf30628c3b0a5595e.svg)
 
 === "<6>"
-    ![coin_change_dp_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step6.svg)
+    ![coin_change_dp_step6](../../../../_assets/8c8401f9d307a8256c6983ff.svg)
 
 === "<7>"
-    ![coin_change_dp_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step7.svg)
+    ![coin_change_dp_step7](../../../../_assets/06966556893c65e1f12ce216.svg)
 
 === "<8>"
-    ![coin_change_dp_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step8.svg)
+    ![coin_change_dp_step8](../../../../_assets/943000ef63fb4242e3d21135.svg)
 
 === "<9>"
-    ![coin_change_dp_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step9.svg)
+    ![coin_change_dp_step9](../../../../_assets/e60e798fd1c13a5962c3b166.svg)
 
 === "<10>"
-    ![coin_change_dp_step10](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step10.svg)
+    ![coin_change_dp_step10](../../../../_assets/4fbc2fffa460488293ab456c.svg)
 
 === "<11>"
-    ![coin_change_dp_step11](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step11.svg)
+    ![coin_change_dp_step11](../../../../_assets/d0263796119da866524b5ceb.svg)
 
 === "<12>"
-    ![coin_change_dp_step12](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step12.svg)
+    ![coin_change_dp_step12](../../../../_assets/c281e4d5a13586dd2dd77cf9.svg)
 
 === "<13>"
-    ![coin_change_dp_step13](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step13.svg)
+    ![coin_change_dp_step13](../../../../_assets/dc802cc72f20bd9fbaaf6e06.svg)
 
 === "<14>"
-    ![coin_change_dp_step14](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step14.svg)
+    ![coin_change_dp_step14](../../../../_assets/eb6b110568188bc9c5be029d.svg)
 
 === "<15>"
-    ![coin_change_dp_step15](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_dp_step15.svg)
+    ![coin_change_dp_step15](../../../../_assets/5f558276acb96c8c674e367a.svg)
 
 ### 空间优化
 
@@ -178,7 +178,7 @@ $$
 
     给定 $n$ 种硬币，第 $i$ 种硬币的面值为 $coins[i - 1]$ ，目标金额为 $amt$ ，每种硬币可以重复选取，**问凑出目标金额的硬币组合数量**。示例如下图所示。
 
-![零钱兑换问题 II 的示例数据](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_dynamic_programming/unbounded_knapsack_problem.assets/coin_change_ii_example.svg)
+![零钱兑换问题 II 的示例数据](../../../../_assets/e70ac1d268e6c983626a3576.svg)
 
 ### 动态规划思路
 

@@ -1,6 +1,6 @@
 Sentinel supports flow control for API gateways including Spring Cloud Gateway and Zuul 1.x/2.x.
 
-![image](https://user-images.githubusercontent.com/9434884/70883552-4ce61700-200e-11ea-8324-e803d0753a20.png)
+![image](../../../_assets/0b6de07d64e7bca4a5d28d7f.webp)
 
 Sentinel 1.6.0 introduced the `sentinel-api-gateway-adapter-common` module, which includes common management logic for gateway rules and customized API groups.
 

@@ -47,7 +47,7 @@ Node 是集群中的一个节点，节点也有一个名称，默认是随机分
 
 这么说吧，shard 分为 primary shard 和 replica shard。而 primary shard 一般简称为 shard，而 replica shard 一般简称为 replica。
 
-![es-cluster-0](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/images/es-cluster-0.png)
+![es-cluster-0](../../../../_assets/05d036410c1e4f8896186a40.png)
 
 ## es 核心概念 vs. db 核心概念
 | es | db |

@@ -41,7 +41,7 @@ Wikipedia says
 
 Flowchart
 
-![Spatial Partition flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/spatial-partition/etc/spatial-partition-flowchart.png)
+![Spatial Partition flowchart](../../../_assets/4d210d39a7a06e18de1dc0c3.webp)
 
 ## Programmatic Example of Spatial Partition Pattern in Java
 

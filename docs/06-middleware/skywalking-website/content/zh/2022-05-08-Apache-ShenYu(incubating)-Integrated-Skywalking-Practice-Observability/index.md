@@ -35,7 +35,7 @@ zh_tags:
 兼容各种主流框架体系，支持热插拔，用户可以定制化开发，满足用户各种场景的现状和未来需求，经历过大规模场景的锤炼。
 支持丰富的协议：`Http`、`Spring Cloud`、`gRPC`、`Dubbo`、`SOFARPC`、`Motan`、`Tars`等等。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/shenyu-arch.png)
+![](../../../../../_assets/dc15375a88962425fb9a0ac9.webp)
 
 
 ## 2.ApacheShenYu插件实现原理
@@ -51,7 +51,7 @@ ShenYu的异步和以往接触的异步有一点不一样，是一种全链路�
  因为可以通过在创建ExitSpan的线程中，创建一个LocalSpan就可以实现和ExitSpan串联，然后将异步的EntrySpan和LocalSpan通过`快照传递`的方式串联。这样实现完全可以不改动原先插件的代码。
 
 span连接如下图所示:  
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/span-connect.png)
+![](../../../../../_assets/391820ec54146c9bf50c7e92.webp)
 
 也许你会问是否可以在一个通用的插件里面创建LocalSpan,而不是ShenYu RPC插件分别创建一个？
 答案是不行，因为需要保证LocalSpan和ExitSpan在同一个线程，而ShenYu是全链路异步. 在实现上创建LocalSpan的代码是复用的。
@@ -63,7 +63,7 @@ span连接如下图所示:
 在这种情况下，需要让gRPC插件支持泛化调用，而同时需要保持兼容，不影响原先的追踪方式。实现上通过判断请求参数是否是动态消息(DynamicMessage)，如果不是则走原先通过存根的追踪逻辑，
 如果是则走泛化调用追踪逻辑。另外的兼容则是在gRPC新旧版本的差异，以及获取服务端IP各种情况的兼容，感兴趣的可以看看源码。
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/grpc-generic-call.png)
+![](../../../../../_assets/3b7d1066ee5a104f086e7ed1.webp)
 
 ## 4. ShenYu网关可观测性实践
 上面讲解了SkyWalking ShenYu插件的实现原理，下面部署应用看下效果。SkyWalking功能强大，除了了链路追踪需要开发插件外，其它功能强大功能开箱即用。
@@ -81,52 +81,52 @@ SkyWalking的设计非常易用，配置和激活插件请参考官方文档。
 通过`postman`客户端或者其它方式向网关发起各种服务请求
 
 ### 4.2 请求拓扑图
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/topology.png)
+![](../../../../../_assets/e802beb69d4232a10049c1d8.webp)
 
 ---
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/topology2.png)
+![](../../../../../_assets/4700f5782f84ebbaf663cfb8.webp)
 
 ### 4.3 请求链路(以gRPC为例)
 
 #### 正常链路：  
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/grpc-ok.png)
+![](../../../../../_assets/bdae1f0b6d7c0d3b2c7fc54b.webp)
 
 #### 异常链路：  
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/grpc-error.png)
+![](../../../../../_assets/169689a81f1991b25ce78416.webp)
 
 点击链路节点变可以看到对应的节点信息和异常信息  
 #### 服务提供者span
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/grpc-error-span.png)
+![](../../../../../_assets/b44e4f3ee80c988c22202ee6.webp)
 
 #### 网关请求span
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/gateway-error-span.png)
+![](../../../../../_assets/d0bddd849b15b08ee14d83d9.webp)
 
 ### 4.4 服务指标监控
 
 服务指标监控
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/overview.png)
+![](../../../../../_assets/5779ed708f346952e70dfb54.webp)
 
 ### 4.5 网关后台指标监控
 #### 数据库监控:
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/database.png)
+![](../../../../../_assets/53ac47c1d5e9e6a2821f950c.webp)
 
 #### 线程池和连接池监控
-![img.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/img.png)
+![img.png](../../../../../_assets/3562d26d323d417709df1f8e.webp)
 
 ### 4.6 JVM监控
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/jvm.png)
+![](../../../../../_assets/475d36d4a67b6297b1c99a06.webp)
 
 ### 4.7 接口分析
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/endpoint.png)
+![](../../../../../_assets/be11b8aa29bea964fe1b9fb2.webp)
 
 ### 4.8 异常日志和异常链路分析
 [日志配置见官方文档](https://skywalking.apache.org/docs/skywalking-java/latest/en/setup/service-agent/java-agent/application-toolkit-logback-1.x/)
 
 日志监控
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/log-trace.png)
+![](../../../../../_assets/25289c1677bd9552fba0e114.webp)
 
 异常日志对应的分布式链路追踪详情
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-05-08-Apache-ShenYu%28incubating%29-Integrated-Skywalking-Practice-Observability/log-trace-detail.png)
+![](../../../../../_assets/8c1d3463c57449853f88056b.webp)
 
 
 ## 5. 总结

@@ -19,7 +19,7 @@ type: docs
 
 对于 Dubbo-go 微服务框架，注册中心在 RPC 场景下复杂保存 Provider 应用的服务信息。Provider 注册地址到注册中心，Consumer 从注册中心读取和订阅 Provider 地址列表。如图所示：
 
-![img](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/architecture.png)
+![img](../../../../../../../../../_assets/b849c193392e5100116551bd.webp)
 
 关于 Dubbo 服务发现细节，详情可参考 [Dubbo 官网的概念介绍](/zh-cn/docs/concepts/service-discovery/)
 

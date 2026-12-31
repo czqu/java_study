@@ -279,12 +279,12 @@ rabbitmqadmin policies list
 Both optional queue arguments and effective policy for a queue can be seen on the Queues tab or individual queue page:
 
 <figure>
-![Effective queue policy and optional arguments in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/maxlength/max_length_queues_page.png)
+![Effective queue policy and optional arguments in management UI](../../../../_assets/5a3797af27cf56ca3a0e7ac8.webp)
 </figure>
 
 The policy name is a clickable link that leads to the policy definition page where you
 can see the limits:
 
 <figure>
-![Effective queue policy and optional arguments in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/maxlength/max_length_policy_definition.png)
+![Effective queue policy and optional arguments in management UI](../../../../_assets/e006be79a7fe4cb033d0655f.webp)
 </figure>

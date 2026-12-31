@@ -131,13 +131,13 @@ public class SomeReader extends Reader {
 
 框架按照如下的顺序执行`Job`和`Task`的接口：
 
-![DataXReaderWriter (2)](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/plugin_dev_guide_1.png)
+![DataXReaderWriter (2)](../../_assets/3078c9660b8e1d37aec45be4.webp)
 
 上图中，黄色表示`Job`部分的执行阶段，蓝色表示`Task`部分的执行阶段，绿色表示框架执行阶段。
 
 相关类关系如下：
 
-![DataX](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/plugin_dev_guide_2.png)
+![DataX](../../_assets/ec1354a4e06697aa42ec2789.webp)
 
 ### 插件定义
 
@@ -402,7 +402,7 @@ public interface Record {
 
 `Column`除了提供数据相关的方法外，还提供一系列以`as`开头的数据类型转换转换方法。
 
-![Columns](https://raw.githubusercontent.com/alibaba/DataX/0dd8de1d53c01097dde6802725a8303d37024eab/images/plugin_dev_guide_3.png)
+![Columns](../../_assets/61b7e7077e806bc055094b9d.webp)
 
 
 DataX的内部类型在实现上会选用不同的java类型：

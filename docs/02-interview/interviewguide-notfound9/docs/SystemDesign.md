@@ -23,7 +23,7 @@
 
 通过这种方式判断的思路跟布隆过滤器比较像。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/v2-e3634165fbe1c09983d564c34e2bbfb9_b.jpg)
+![img](../../../_assets/d83510758fab2f5e76aff002.webp)
 
 #### 2.分片上传
 
@@ -156,7 +156,7 @@ zookeeper里面会存上次生成id的时间戳，如果上次存储的时间戳
 
 #### 2PC方案(2阶段提交制)
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-8127488.)
+![图片](../../../_assets/739bb2088387500ce8d9d094.webp)
 
 这种方案就是引入了一个协调者，主要分为prepare和commit两个阶段，在第一阶段其实就是协调者给各个业务系统发送命令，业务系统收到后，就会开始执行这个子事务的具体操作，然后给协调者反馈，子事务执行成功还是失败，发送后，业务系统就会同步阻塞等待协调者的第二阶段的指令。
 
@@ -193,7 +193,7 @@ zookeeper里面会存上次生成id的时间戳，如果上次存储的时间戳
 
 协调者如果收到所有参与者给他返回执行成功的ACK，那么他就会给所有协调者发送doCommit指令，让参与者提交。如果在第二阶段有一个参与者执行失败，给协调返回执行失败的结果，那么在第三阶段，协调者就会给参与者发送Abort指令，让参与者回滚。
 
-![图片](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/640-8127813.png)
+![图片](../../../_assets/b157deb8d726b813b23b4d1f.webp)
 
 **与2PC的区别：**
 
@@ -229,7 +229,7 @@ TCC框架主要有ByteTCC，TCC-transaction，Himly。
 
 
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/v2-90179fa933c0a389ffa6ac04e244a58f_b.jpg)
+![img](../../../_assets/493c9cfcfcfedc2cc0feb597.webp)
 
 https://www.cnblogs.com/jajian/p/10014145.html
 
@@ -245,7 +245,7 @@ https://www.cnblogs.com/jajian/p/10014145.html
 
 RocketMQ在4.3以后，增加了对分布式事务的支持，就是将事务的执行状态保存在RocketMQ中，由RocketMQ去负责将commit状态的消息推送给下游系统。
 
-![img](https://raw.githubusercontent.com/NotFound9/interviewGuide/2d117250c7df32ce37fd8f635c37bd221310531d/static/66b6ae1dec5b96084c3a6d29174a20e3.png)
+![img](../../../_assets/cbeef7c93174af73fa224a03.webp)
 
 1.上游系统发送prepare消息到RocketMQ。
 

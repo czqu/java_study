@@ -60,7 +60,7 @@ OpenTelemetry collector 提供[多个发行版](https://github.com/open-telemetr
 
 <div className="ch-image-md">
   <Frame>
-    ![收集日志](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-3.webp)
+    ![收集日志](../../../../../../../_assets/9538639ccdc0e81bed6545ac.webp)
   </Frame>
 </div>
 
@@ -72,7 +72,7 @@ OpenTelemetry collector 提供[多个发行版](https://github.com/open-telemetr
 
 <div className="ch-image-md">
   <Frame>
-    ![通过 otlp 收集日志](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-4.webp)
+    ![通过 otlp 收集日志](../../../../../../../_assets/a6faf4ae629015cdd0cb2944.webp)
   </Frame>
 </div>
 
@@ -82,7 +82,7 @@ OpenTelemetry collector 提供[多个发行版](https://github.com/open-telemetr
 
 <div className="ch-image-md">
   <Frame>
-    ![File log 接收器](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-5.webp)
+    ![File log 接收器](../../../../../../../_assets/b02cc38c599b11dffa9bc780.webp)
   </Frame>
 </div>
 
@@ -656,7 +656,7 @@ SETTINGS ttl_only_drop_parts = 1
 
 <div className="ch-image-md">
   <Frame>
-    ![异步插入](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-6.webp)
+    ![异步插入](../../../../../../../_assets/ac78cfd66088ead5c0cb9b7f.webp)
   </Frame>
 </div>
 
@@ -688,7 +688,7 @@ SETTINGS ttl_only_drop_parts = 1
 
 <div className="ch-image-md">
   <Frame>
-    ![仅使用 agent](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-7.webp)
+    ![仅使用 agent](../../../../../../../_assets/360c43c7594ce30775026269.webp)
   </Frame>
 </div>
 
@@ -706,7 +706,7 @@ OTel 采集器 可以部署为 Gateway 实例，以应对上述限制。它们�
 
 <div className="ch-image-md">
   <Frame>
-    ![通过 Gateway 扩缩容](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-8.webp)
+    ![通过 Gateway 扩缩容](../../../../../../../_assets/11544f3a4b146d5ade49b783.webp)
   </Frame>
 </div>
 
@@ -804,7 +804,7 @@ service:
 
 <div className="ch-image-md">
   <Frame>
-    ![添加 Kafka](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/observability/observability-9.webp)
+    ![添加 Kafka](../../../../../../../_assets/22668b1b9b60b9100bfa5bb3.webp)
   </Frame>
 </div>
 

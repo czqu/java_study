@@ -93,7 +93,7 @@ TiDB 采用计算存储分离架构，具有出色的扩展性和弹性的扩缩
 
 TiDB 分布式执行框架的架构图如下：
 
-![分布式执行框架的架构](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dist-task/dist-task-architect.jpg)
+![分布式执行框架的架构](../../_assets/8dc89a6fbc98f1ff0f5cf258.webp)
 
 根据上图，分布式执行框架中任务的执行主要由以下模块负责：
 

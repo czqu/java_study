@@ -26,7 +26,7 @@ bundle exec jekyll serve -w
 
 ## 贡献者
 
-[![贡献者](https://contrib.rocks/image?repo=missing-semester-cn/missing-semester-cn.github.io)](https://github.com/missing-semester-cn/missing-semester-cn.github.io/graphs/contributors)
+[![贡献者](../../_assets/931b4e3dec1e90d79655b540.svg)](https://github.com/missing-semester-cn/missing-semester-cn.github.io/graphs/contributors)
 
 
 

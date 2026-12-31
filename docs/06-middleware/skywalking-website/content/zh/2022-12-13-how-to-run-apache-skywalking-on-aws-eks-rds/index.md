@@ -149,43 +149,43 @@ kubectl -n istio-system port-forward $(kubectl -n istio-system get pod -l app=sk
 
 #### 服务流量
 
-![Service Traffic Locust](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-cpm-locust.png)
-![Service Traffic SW](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-cpm.png)
+![Service Traffic Locust](../../../../../_assets/dc419c496500b1ed686498fa.webp)
+![Service Traffic SW](../../../../../_assets/78b67ff0998945ccf5262848.webp)
 
 #### RDS 性能
 
-![RDS Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-postgresql-1.png)
-![RDS Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-postgresql-2.png)
-![RDS Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-postgresql-3.png)
+![RDS Performance](../../../../../_assets/fc70d91e178fc496f6f83a65.webp)
+![RDS Performance](../../../../../_assets/6980a0d843e2a32fb8a92789.webp)
+![RDS Performance](../../../../../_assets/da9dadf6451555af872fb328.webp)
 
 #### SkyWalking 性能
 
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-so11y-1.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-so11y-2.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-so11y-3.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-so11y-4.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/postgresql/test1-so11y-5.png)
+![SkyWalking Performance](../../../../../_assets/d827add9f6cce4432b786c9f.webp)
+![SkyWalking Performance](../../../../../_assets/6c99a4c8eb1898f6cfd962da.webp)
+![SkyWalking Performance](../../../../../_assets/85ac3e872518f74f7dcc901a.webp)
+![SkyWalking Performance](../../../../../_assets/adbae3569a392b0b8542f231.webp)
+![SkyWalking Performance](../../../../../_assets/5c5f641c3d6513bc3b293eb1.webp)
 
 ### 测试 2：使用 EKS 和 Aurora PostgreSQL 的 SkyWalking
 
 #### 服务流量
 
-![Service Traffic Locust](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-cpm-locust.png)
-![Service Traffic SW](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-cpm-skywalking.png)
+![Service Traffic Locust](../../../../../_assets/740bbf81db9509ce3390fe60.webp)
+![Service Traffic SW](../../../../../_assets/0f1d306a27a096dc44e54b7e.webp)
 
 #### RDS 性能
 
-![RDS Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-postgresql-1.png)
-![RDS Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-postgresql-2.png)
-![RDS Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-postgresql-3.png)
+![RDS Performance](../../../../../_assets/4fc610985add4866204b562b.webp)
+![RDS Performance](../../../../../_assets/3c884c8016b3d23002e6b51b.webp)
+![RDS Performance](../../../../../_assets/9d56039d95bfad99e16409b9.webp)
 
 #### SkyWalking 性能
 
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-so11y-1.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-so11y-2.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-so11y-3.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-so11y-4.png)
-![SkyWalking Performance](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2022-12-13-how-to-run-apache-skywalking-on-aws-eks-rds/outputs/aurora/test1-so11y-5.png)
+![SkyWalking Performance](../../../../../_assets/0e2658b8a02ba55fe038d378.webp)
+![SkyWalking Performance](../../../../../_assets/055b2966c4b9f8b8c3456521.webp)
+![SkyWalking Performance](../../../../../_assets/75dda3a86532072a1a9d9b81.webp)
+![SkyWalking Performance](../../../../../_assets/8f93a8d8d5f18b6a35d37bf2.webp)
+![SkyWalking Performance](../../../../../_assets/c8d0fed4605d7af2f6e7112c.webp)
 
 ## 清理
 

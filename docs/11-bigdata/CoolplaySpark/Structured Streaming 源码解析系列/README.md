@@ -20,7 +20,7 @@
   - [4.1 Structured Streaming 之 Event Time 解析](4.1%20Structured%20Streaming%20之%20Event%20Time%20解析.md)
   - [4.2 Structured Streaming 之 Watermark 解析](4.2%20Structured%20Streaming%20之%20Watermark%20解析.md)
 - *#、一些资源和 Q&A*
-  - [Spark 资源集合](https://github.com/lw-lin/CoolplaySpark/tree/master/Spark%20%E8%B5%84%E6%BA%90%E9%9B%86%E5%90%88) (包括 Spark Streaming 中文微信群、Spark Summit 视频等资源集合)<br/>![wechat_spark_streaming_small](https://raw.githubusercontent.com/lw-lin/CoolplaySpark/d4880cfb051d3e03ba8d8189eb3699000628ebdc/Spark%20%E8%B5%84%E6%BA%90%E9%9B%86%E5%90%88/resources/wechat_spark_streaming_small_.PNG)
+  - [Spark 资源集合](https://github.com/lw-lin/CoolplaySpark/tree/master/Spark%20%E8%B5%84%E6%BA%90%E9%9B%86%E5%90%88) (包括 Spark Streaming 中文微信群、Spark Summit 视频等资源集合)<br/>![wechat_spark_streaming_small](../../../_assets/e1bd41658ac075e46aaf7e54.webp)
   - [Q&A] Structured Streaming 与 Spark Streaming 的区别
 
 ## 致谢
@@ -33,6 +33,6 @@
 
 ## 知识共享
 
-![](https://licensebuttons.net/l/by-nc/4.0/88x31.png)
+![](../../../_assets/0033f2f6fa0f02ba7525fbbf.png)
 
 除非另有注明，本《Structured Streaming 源码解析系列》系列文章使用 [CC BY-NC（署名-非商业性使用）](https://creativecommons.org/licenses/by-nc/4.0/) 知识共享许可协议。

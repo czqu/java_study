@@ -41,7 +41,7 @@ Wikipedia says
 
 Flowchart
 
-![Microservices Idempotent Consumer flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-idempotent-consumer/etc/microservices-idempotent-consumer-flowchart.png)
+![Microservices Idempotent Consumer flowchart](../../../_assets/0076d2998568d5ed01c16e9f.webp)
 
 ## Programmatic example of Idempotent Consumer Pattern
 

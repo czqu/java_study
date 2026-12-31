@@ -226,7 +226,7 @@ La salida de la consola
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/double-buffer/etc/double-buffer.urm.png "Double Buffer pattern class diagram")
+![alt text](../../../../../_assets/6e8b1d3d74be76a4a4c67bb7.webp "Double Buffer pattern class diagram")
 
 ## Aplicabilidad
 

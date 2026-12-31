@@ -762,7 +762,7 @@ logger.info(response);
 
 它将 `test.png` 图像作为输入：
 
-![multimodal.test.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/multimodal.test.png)
+![multimodal.test.png](../../../../../_assets/bee78df4bc980281868e7ce0.webp)
 
 以及文本消息 "Explain what do you see on this picture?"，并生成如下响应：
 
@@ -795,7 +795,7 @@ logger.info(response);
 
 它将 `test.video.mp4` 图像作为输入：
 
-![test.video.jpeg](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/test.video.jpeg)
+![test.video.jpeg](../../../../../_assets/e2bd730c6db2f5605a1d04cc.webp)
 
 以及文本消息 "Explain what do you see in this video?"，并生成如下响应：
 
@@ -830,7 +830,7 @@ logger.info(response);
 
 它将 `spring-ai-reference-overview.pdf` 文档作为输入：
 
-![test.pdf.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/test.pdf.png)
+![test.pdf.png](../../../../../_assets/77d7c6701d52358cae9c90a3.webp)
 
 以及文本消息 "You are a very professional document summarization specialist. Please summarize the given document."，并生成如下响应：
 

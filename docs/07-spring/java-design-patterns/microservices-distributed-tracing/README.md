@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Microservices Distributed Tracing Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-distributed-tracing/etc/microservices-distributed-tracing-sequence-diagram.png)
+![Microservices Distributed Tracing Sequence Diagram](../../../_assets/227cbcb3f7c7bdf4209c5294.webp)
 
 ## Programmatic Example of Microservices Distributed Tracing in Java
 

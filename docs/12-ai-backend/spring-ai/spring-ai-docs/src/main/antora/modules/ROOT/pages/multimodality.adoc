@@ -2,7 +2,7 @@
 = Multimodality API
 :page-aliases: api/multimodality.adoc
 
-// image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/orbis-sensualium-pictus2.jpg[Orbis Sensualium Pictus, align="center"]
+// image::../../../../../../../../../_assets/d3aa7e220d636e7d83767bc2.webp[Orbis Sensualium Pictus, align="center"]
 
 > "All things that are naturally connected ought to be taught in combination" - John Amos Comenius, "Orbis Sensualium Pictus", 1658
 
@@ -24,7 +24,7 @@ Multimodality refers to a model’s ability to simultaneously understand and pro
 
 The Spring AI Message API provides all necessary abstractions to support multimodal LLMs.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-message-api.svg[The Message API,900,opts=inline]
+image::../../../../../../../../../_assets/0de199a5453cc8843c1a0dd5.svg[The Message API,900,opts=inline]
 
 A `UserMessage` holds its content as an ordered list of parts: `TextPart` entries for the text, and `MediaPart` entries for images, audio, video and documents.
 `getText()` and `getMedia()` are views over these parts (see xref:models/chat.adoc#message-parts[Message Parts]), and `MediaContent` is the interface that declares `getMedia()`.
@@ -38,7 +38,7 @@ For other non-text output, use one of the dedicated single-modality models, such
 
 For example, we can take the following picture (`multimodal.test.png`) as an input and ask the LLM to explain what it sees.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/multimodal.test.png[Multimodal Test Image, 200, 200, align="left"]
+image::../../../../../../../../../_assets/bee78df4bc980281868e7ce0.webp[Multimodal Test Image, 200, 200, align="left"]
 
 For most of the multimodal LLMs, the Spring AI code would look something like this:
 

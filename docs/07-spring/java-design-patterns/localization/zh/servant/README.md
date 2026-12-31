@@ -219,7 +219,7 @@ Poor Travis. His days are numbered
 
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/servant/etc/servant-pattern.png "Servant")
+![alt text](../../../../../_assets/f057168e7b720f49befa998d.png "Servant")
 
 ## 适用场景
 在什么时候使用仆人模式

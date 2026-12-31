@@ -11,7 +11,7 @@ tags:
   - Version Control
 ---
 
-![](https://assets.bytebytego.com/diagrams/0205-git-workflow.jpg)
+![](../../../../_assets/a75942f9f705cbdaf6901c22.webp)
 
 Git is a distributed version control system that allows multiple developers to work on the same project simultaneously. It is widely used in software development to manage source code history.
 

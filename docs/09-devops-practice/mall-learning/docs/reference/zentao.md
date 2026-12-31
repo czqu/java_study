@@ -37,7 +37,7 @@ docker run -d -p 80:80 -p 4306:3306 --name zentao-server \
 
 - 安装成功后，访问该地址即可登录禅道系统，登录用户名和密码为`admin:123456`：http://192.168.6.132/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_01.png)
+![](../../../../_assets/681709ef6f8f0401cff8adb4.webp)
 
 ## Scrum的核心概念
 
@@ -62,7 +62,7 @@ Scrum是由产品经理(product owner)、项目经理(scrum master)和研发团�
 
 ### Scrum的基本流程
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_02.png)
+![](../../../../_assets/eb3476d6fa4c10e1e3671ae7.png)
 
 Scrum的基本流程如上图所示：
 
@@ -83,19 +83,19 @@ Scrum的基本流程如上图所示：
 
 - 通过`组织->用户->维护部门`可以为企业添加部门结构：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_03.png)
+![](../../../../_assets/2bdca19c63186c35ab0915ee.png)
 
 - 通过`组织->用户->添加用户`可以为企业添加用户：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_04.png)
+![](../../../../_assets/8cd7d556f1dbcc30109d3a5e.png)
 
 - 注意添加用户是需要添加职位和权限分组的：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_05.png)
+![](../../../../_assets/55c908bf746dc561c5596b14.png)
 
 - 这里我们添加了产品经理、项目经理、研发主管、测试主管四个账号以便下面使用。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_06.png)
+![](../../../../_assets/b88391aac5d833f30bb13ce2.png)
 
 ### 产品经理
 
@@ -104,47 +104,47 @@ Scrum的基本流程如上图所示：
 
 - 通过产品左上角的下拉菜单可以添加产品：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_07.png)
+![](../../../../_assets/d41a68534e1d9333e389996d.png)
 
 - 添加产品时需要完善相关信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_08.png)
+![](../../../../_assets/8ef9e3d1b31c9ff071fcdba1.png)
 
 - 添加完产品后产品经理可以通过`产品->需求->维护模块`来创建产品的模块：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_09.png)
+![](../../../../_assets/5c13e6631fc9cd02afe9279e.png)
 
 - 在相应模块中通过`产品->需求->提需求`可以创建需求：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_10.png)
+![](../../../../_assets/6d8803e98a62a4d11bc0e7b3.png)
 
 - 之后可以完善需求的信息并进行创建：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_11.png)
+![](../../../../_assets/6084ecac6a7e6bb31fbe654c.png)
 
 - 创建完需求后还需要对需求进行评审操作，只有评审通过的需求才会由项目经理进行任务分解，从而转为为开发任务指派给开发团队：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_12.png)
+![](../../../../_assets/5ba2fe8150f52dc3ed746fcd.png)
 
 - 评审时选择评审结果为确认通过后该需求就会被激活了：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_13.png)
+![](../../../../_assets/7a932b348896725fd21b4a97.png)
 
 - 当然产品经理也可以对当前的需求进行变更操作，但是变更完的需求需要开发团队确认后才能进行后续开发；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_14.png)
+![](../../../../_assets/5249ca2a67328b1d70b00549.png)
 
 - 产品经理还可以创建计划，规定需求的完成时间：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_15.png)
+![](../../../../_assets/bf9c02c88d63a7afd3f2c2d3.png)
 
 - 完善计划信息时，主要是要完善计划的开始和截止时间：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_16.png)
+![](../../../../_assets/b7e9b2a906ff24d12bd2f105.png)
 
 - 可以通过关联需求，指定此次产品计划需要完成的需求：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_17.png)
+![](../../../../_assets/b60708cb23e19347f8965080.png)
 
 ### 项目经理
 
@@ -152,35 +152,35 @@ Scrum的基本流程如上图所示：
 
 - 在禅道中项目其实对应的是敏捷开发里面的迭代的概念，项目经理首先需要创建一个项目：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_18.png)
+![](../../../../_assets/c040f60e00e74c883e592668.png)
 
 - 创建时需要完善项目信息，设定项目开发时间以及关联相关产品与计划：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_19.png)
+![](../../../../_assets/ce51a99cc2e4d3e27e210488.png)
 
 - 接下来项目经理要做的就是创建项目团队，可以通过`项目->团队->团队管理`来为项目团队添加成员：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_20.png)
+![](../../../../_assets/07fc37372098b4f83a3c850a.png)
 
 - 项目团队组建完毕之后，项目经理通过关联产品即可将项目和产品进行关联：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_21.png)
+![](../../../../_assets/b9293ef5e73988a40f0acc77.png)
 
 - 然后通过关联需求即可确定当前项目要做的需求，可以选择关联需求或按计划关联需求：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_22.png)
+![](../../../../_assets/f4965204be50374d03805f76.png)
 
 - 需求确定之后，项目中几个关键的因素都有了：周期确定、资源确定、需求确定。下面项目经理要做的事情就是为每一个需求做任务分解：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_23.png)
+![](../../../../_assets/a118e26d734ecd66e2592935.png)
 
 - 任务分解时需要完善任务详情，明确任务的执行时间：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_24.png)
+![](../../../../_assets/64c23cd7c8c25570b235cc5a.png)
 
 - 这里把商品管理功能这个需求分解为了商品列表、添加商品和编辑商品三个任务并指派给了开发人员。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_25.png)
+![](../../../../_assets/6b4aecab9d649bb9bc5ab269.png)
 
 ### 开发团队
 
@@ -188,39 +188,39 @@ Scrum的基本流程如上图所示：
 
 - 首先开发人员需要找到自己需要完成的任务，从`项目->任务`中可以查看到指派给自己的任务：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_26.png)
+![](../../../../_assets/21bc8d8deff553f9d6d509a4.png)
 
 - 开发人员开始做任务时点击开始按钮，完成任务时点击完成按钮：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_27.png)
+![](../../../../_assets/7d4188804215ba1cbca41ad4.png)
 
 - 任务开始时需要填写自己的预计剩余时间，最初预计工时可以在编辑任务里设置：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_28.png)
+![](../../../../_assets/4d09e17500a660a09afa5fcd.png)
 
 - 任务完成时需要填写自己的本次消耗时间：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_29.png)
+![](../../../../_assets/1625a22cc2eac7f47983e279.png)
 
 - 物理介质的看板比较直观，是Scrum标准的管理工具，禅道里面也有一个电子看板：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_30.png)
+![](../../../../_assets/c4f8a7ca73dcf016b8ced521.png)
 
 - 当项目的任务都完成以后，开发人员可以创建版本：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_31.png)
+![](../../../../_assets/423c7e5d8cb2be8181edd2b1.png)
 
 - 完善完版本信息后即可创建版本：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_32.png)
+![](../../../../_assets/7b03de51b26d5d6d2e681cf8.png)
 
 - 有了版本以后，才可以根据当前版本创建测试单：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_33.png)
+![](../../../../_assets/bb08dc3e9e647680285c0a26.png)
 
 - 创建测试单需要完善版本、负责人、名称等信息：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_34.png)
+![](../../../../_assets/808838c99e67b3886d5cbe4a.png)
 
 ### 测试团队
 
@@ -228,29 +228,29 @@ Scrum的基本流程如上图所示：
 
 - 测试人员开始测试时，需要把测试单状态设置为进行中：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_35.png)
+![](../../../../_assets/68ea84026c35dd44a8ca8566.png)
 
 - 测试人员可以在`测试->Bug`中提出测试过程中发现的Bug：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_36.png)
+![](../../../../_assets/7947d5e300c43f60f44c0411.png)
 
 - 需要完善BUG信息并指派给相应开发人员：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_37.png)
+![](../../../../_assets/e901f898d07801d10dad8e47.png)
 
 - 当开发人员解决完Bug后可以把Bug标记为已经解决：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_38.png)
+![](../../../../_assets/3757d38db685eb9d45e542bb.png)
 
 - 此时该Bug会自动指派给测试人员，测试人员确认已经解决后可以关闭该问题，如未解决，可以激活该问题。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_39.png)
+![](../../../../_assets/8657318f2cc57e58e5704d47.png)
 
 ## 总结
 
 我们通过在禅道里面的一系列操作完整地演示了一套基于Scrum敏捷开发流程，其实所有角色的职责可以用下图来概况。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/zentao_use_40.png)
+![](../../../../_assets/187ca14c660412394535e13f.png)
 
 ## 参考资料
 

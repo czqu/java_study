@@ -31,7 +31,7 @@ In plain words
 
 Sequence diagram
 
-![Repository sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/repository/etc/repository-sequence-diagram.png)
+![Repository sequence diagram](../../../_assets/c8f3e89f325769474ec19ad1.webp)
 
 ## Programmatic Example of Repository Pattern in Java
 

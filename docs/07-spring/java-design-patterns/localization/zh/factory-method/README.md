@@ -61,7 +61,7 @@ blacksmith.manufactureWeapon(WeaponType.AXE);
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/factory-method/etc/factory-method.urm.png "Factory Method pattern class diagram")
+![alt text](../../../../../_assets/50c19de5ec2e82ef63ea59b1.webp "Factory Method pattern class diagram")
 
 ## 适用性
 使用工厂方法模式当

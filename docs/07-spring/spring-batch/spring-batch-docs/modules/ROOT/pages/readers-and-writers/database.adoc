@@ -29,7 +29,7 @@ uses SQL (because SQL is so widely known), any technology could implement the ba
 approach.
 
 .Cursor Example
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/cursorExample.png[Cursor Example, scaledwidth="60%"]
+image::../../../../../../../_assets/2cc3eb722a29023b7ab95019.png[Cursor Example, scaledwidth="60%"]
 
 This example illustrates the basic pattern. Given a 'FOO' table, which has three columns:
 `ID`, `NAME`, and `BAR`, select all rows with an ID greater than 1 but less than 7. This
@@ -654,7 +654,7 @@ an exception or even if any individual item was responsible, as illustrated in t
 following image:
 
 .Error On Flush
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/errorOnFlush.png[Error On Flush, scaledwidth="60%"]
+image::../../../../../../../_assets/3b59da7fb020e1c2a83e6a5d.png[Error On Flush, scaledwidth="60%"]
 
 If items are buffered before being written, any errors are not thrown until the buffer is
 flushed just before a commit. For example, assume that 20 items are written per chunk,
@@ -669,7 +669,7 @@ issue. The whole buffer was being written when the failure happened. The only wa
 solve this issue is to flush after each item, as shown in the following image:
 
 .Error On Write
-image::https://raw.githubusercontent.com/spring-projects/spring-batch/c6d67d9c8cf287f4f86932c6593f58d29c0b41f6/spring-batch-docs/modules/ROOT/assets/images/errorOnWrite.png[Error On Write, scaledwidth="60%"]
+image::../../../../../../../_assets/b7e6c112335b5425ad0ae4a0.png[Error On Write, scaledwidth="60%"]
 
 This is a common use case, especially when using Hibernate, and the simple guideline for
 implementations of `ItemWriter` is to flush on each call to `write()`. Doing so allows

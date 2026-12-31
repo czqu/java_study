@@ -40,7 +40,7 @@ WikiWikiWeb says
 
 Flowchart
 
-![Arrange/Act/Assert flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/arrange-act-assert/etc/arrange-act-assert-flowchart.png "Arrange/Act/Assert flowchart")
+![Arrange/Act/Assert flowchart](../../../_assets/d8f2b8b0ca9aa1a20cf6f256.webp "Arrange/Act/Assert flowchart")
 
 ## Programmatic Example of Arrange/Act/Assert Pattern in Java
 

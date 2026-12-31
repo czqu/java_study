@@ -42,7 +42,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![添加示例数据集](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/1.webp)
+    ![添加示例数据集](../../../../../../../_assets/343592d2a8d07b9cbc569f00.webp)
   </Frame>
 </div>
 
@@ -50,7 +50,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![选择英国房产成交价格数据集](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/2.webp)
+    ![选择英国房产成交价格数据集](../../../../../../../_assets/fe1a3d9f2c26e10429cf089b.webp)
   </Frame>
 </div>
 
@@ -58,7 +58,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![导入英国房产成交价格数据集](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/jupyter/3.webp)
+    ![导入英国房产成交价格数据集](../../../../../../../_assets/882ccf55e8f017f079a94b47.webp)
   </Frame>
 </div>
 
@@ -101,7 +101,7 @@ marimo edit clickhouse_exploration.py
 
 <div className="ch-image-md">
   <Frame>
-    ![Marimo 界面](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Marimo/4.webp)
+    ![Marimo 界面](../../../../../../../_assets/d2c08665702fbb282b9e48be.webp)
   </Frame>
 </div>
 
@@ -134,7 +134,7 @@ result
 
 <div className="ch-image-md">
   <Frame>
-    ![Marimo hello world](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Marimo/5.webp)
+    ![Marimo hello world](../../../../../../../_assets/abe74b3bce025c379a396c79.webp)
   </Frame>
 </div>
 
@@ -218,7 +218,7 @@ fig
 
 <div className="ch-image-md">
   <Frame>
-    ![Marimo 数据可视化](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Marimo/6.webp)
+    ![Marimo 数据可视化](../../../../../../../_assets/e6a88e204324abc15d3fe62e.webp)
   </Frame>
 </div>
 
@@ -281,7 +281,7 @@ fig_reactive
 
 <div className="ch-image-md">
   <Frame>
-    ![Marimo 动态图表](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Marimo/7.webp)
+    ![Marimo 动态图表](../../../../../../../_assets/8be3de7159c1dffb51da4562.webp)
   </Frame>
 </div>
 
@@ -359,7 +359,7 @@ fig_box
 
 <div className="ch-image-md">
   <Frame>
-    ![Marimo 动态图表](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/use-cases/AI_ML/Marimo/8.webp)
+    ![Marimo 动态图表](../../../../../../../_assets/9f0f1135d2fa63e882c2e75e.webp)
   </Frame>
 </div>
 

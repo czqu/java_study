@@ -11,7 +11,7 @@ tags:
   - Streaming
 ---
 
-![](https://assets.bytebytego.com/diagrams/0288-netflix-overal-arch.png)
+![](../../../../_assets/a70d2e5031663498d664c9bd.webp)
 
 This post is based on research from many Netflix engineering blogs and open-source projects. If you come across any inaccuracies, please feel free to inform us.
 

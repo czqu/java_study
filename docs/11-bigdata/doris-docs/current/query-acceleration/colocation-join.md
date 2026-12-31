@@ -41,7 +41,7 @@ Colocation Join 是 Doris 提供的一种 Join 优化能力：通过将多张表
 
 <!-- 知识类型: 架构原理 -->
 
-![colocation-group](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/query-acceleration/colocation-group.jpg)
+![colocation-group](../../../../_assets/efa905fbe8e90e40fe1472f5.webp)
 
 Colocation Join 功能将一组拥有相同 CGS 的 Table 组成一个 CG，并保证这些 Table 对应的数据分片会落在同一个 BE 节点上。这样，当 CG 内的表进行分桶列上的 Join 操作时，可直接进行本地数据 Join，减少数据在节点间的传输耗时。
 

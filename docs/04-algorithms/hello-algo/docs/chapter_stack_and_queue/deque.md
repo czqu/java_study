@@ -2,7 +2,7 @@
 
 在队列中，我们仅能删除头部元素或在尾部添加元素。如下图所示，<u>双向队列（double-ended queue）</u>提供了更高的灵活性，允许在头部和尾部执行元素的添加或删除操作。
 
-![双向队列的操作](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/deque_operations.svg)
+![双向队列的操作](../../../../_assets/1a70062daa9bbd1a863ec5c5.svg)
 
 ## 双向队列常用操作
 
@@ -42,19 +42,19 @@ deque_operations
 如下图所示，我们将双向链表的头节点和尾节点视为双向队列的队首和队尾，同时实现在两端添加和删除节点的功能。
 
 === "<1>"
-    ![基于链表实现双向队列的入队出队操作](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/linkedlist_deque_step1.svg)
+    ![基于链表实现双向队列的入队出队操作](../../../../_assets/9de8b0d11af68ef81206a065.svg)
 
 === "<2>"
-    ![linkedlist_deque_push_last](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/linkedlist_deque_step2_push_last.svg)
+    ![linkedlist_deque_push_last](../../../../_assets/73aa828a3ba840fab8b4470a.svg)
 
 === "<3>"
-    ![linkedlist_deque_push_first](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/linkedlist_deque_step3_push_first.svg)
+    ![linkedlist_deque_push_first](../../../../_assets/e3987efe397f9218deeb6360.svg)
 
 === "<4>"
-    ![linkedlist_deque_pop_last](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/linkedlist_deque_step4_pop_last.svg)
+    ![linkedlist_deque_pop_last](../../../../_assets/1240f4902fd9450f9327bf29.svg)
 
 === "<5>"
-    ![linkedlist_deque_pop_first](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/linkedlist_deque_step5_pop_first.svg)
+    ![linkedlist_deque_pop_first](../../../../_assets/89b2adaf674c9c5c6cee2b39.svg)
 
 实现代码如下所示：
 
@@ -67,19 +67,19 @@ deque_operations
 如下图所示，与基于数组实现队列类似，我们也可以使用环形数组来实现双向队列。
 
 === "<1>"
-    ![基于数组实现双向队列的入队出队操作](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/array_deque_step1.svg)
+    ![基于数组实现双向队列的入队出队操作](../../../../_assets/f4ceb0835d1098afb12e04b5.svg)
 
 === "<2>"
-    ![array_deque_push_last](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/array_deque_step2_push_last.svg)
+    ![array_deque_push_last](../../../../_assets/8efd1edb911597f799d2f96f.svg)
 
 === "<3>"
-    ![array_deque_push_first](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/array_deque_step3_push_first.svg)
+    ![array_deque_push_first](../../../../_assets/bb0407be87f97bfb99bf81dd.svg)
 
 === "<4>"
-    ![array_deque_pop_last](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/array_deque_step4_pop_last.svg)
+    ![array_deque_pop_last](../../../../_assets/02843f80b28aeab9d3284e2d.svg)
 
 === "<5>"
-    ![array_deque_pop_first](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_stack_and_queue/deque.assets/array_deque_step5_pop_first.svg)
+    ![array_deque_pop_first](../../../../_assets/b1e17f0d48bbacbde0cf977f.svg)
 
 在队列的实现基础上，仅需增加“队首入队”和“队尾出队”的方法：
 

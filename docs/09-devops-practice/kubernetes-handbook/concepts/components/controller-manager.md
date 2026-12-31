@@ -2,7 +2,7 @@
 
 Controller Manager 由 kube-controller-manager 和 cloud-controller-manager 组成，是 Kubernetes 的大脑，它通过 apiserver 监控整个集群的状态，并确保集群处于预期的工作状态。
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/post-ccm-arch%20%284%29.png)
+![](../../../../_assets/aa14b01f2f5beba79147e0aa.webp)
 
 kube-controller-manager 由一系列的控制器组成
 

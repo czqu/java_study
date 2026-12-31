@@ -146,4 +146,4 @@ dubbo.consumer.router=stickfirst
 ## 运行结果
 以**使用本地IDE**的方式来运行任务，结果如下：
 
-![dubbo-samples-extensibility-router-output.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/extensibility/dubbo-samples-extensibility-router-output.png)
+![dubbo-samples-extensibility-router-output.png](../../../../../../../../../_assets/5368a9992efe3fccaa6bedc8.webp)

@@ -11,7 +11,7 @@ tags:
   - "Databases"
 ---
 
-![Visualizing a SQL Query](https://assets.bytebytego.com/diagrams/0114-sql-query-logical-order.png)
+![Visualizing a SQL Query](../../../../_assets/b19048ed1878fdd5888c1b6b.webp)
 
 SQL statements are executed by the database system in several steps, including:
 

@@ -1,4 +1,4 @@
-<img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/logo/logo-simple.png" alt="apollo-logo" width="40%">
+<img src="../../../../_assets/f56f54026c64cf06cf31bd61.webp" alt="apollo-logo" width="40%">
 
 # Introduction
 
@@ -17,7 +17,7 @@ Java客户端不依赖任何框架，能够运行于所有Java运行时环境，
 > 如访问GitHub速度缓慢，可以访问[Gitee镜像](https://gitee.com/apolloconfig/apollo)，不定期同步
 
 # Screenshots
-![配置界面](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-home-screenshot.jpg)
+![配置界面](../../../../_assets/90d51e91c030ac9ba9bfc286.webp)
 
 # Features
 * **统一管理不同环境、不同集群的配置**
@@ -87,11 +87,11 @@ Java客户端不依赖任何框架，能够运行于所有Java运行时环境，
   </thead>
   <tbody>
     <tr>
-      <td><img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo-community@master/images/tech-support/tech-support-qq-2.png" alt="tech-support-qq-2"></td>
-      <td><img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo-community@master/images/tech-support/tech-support-qq-5.png" alt="tech-support-qq-5"></td>
-      <td><img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo-community@master/images/tech-support/tech-support-qq-4.png" alt="tech-support-qq-4"></td>
-      <td><img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo-community@master/images/tech-support/tech-support-qq-3.png" alt="tech-support-qq-3"></td>
-      <td><img src="https://cdn.jsdelivr.net/gh/apolloconfig/apollo-community@master/images/tech-support/tech-support-qq-1.png" alt="tech-support-qq-1"></td>
+      <td><img src="../../../../_assets/9e78463e121bc2eee4a3eda8.png" alt="tech-support-qq-2"></td>
+      <td><img src="../../../../_assets/f10bc24630cc99db7e91994b.png" alt="tech-support-qq-5"></td>
+      <td><img src="../../../../_assets/1aee78ff54041bb2bdb64acd.png" alt="tech-support-qq-4"></td>
+      <td><img src="../../../../_assets/2270b474f73415024bc00081.png" alt="tech-support-qq-3"></td>
+      <td><img src="../../../../_assets/9f277cb8d8c335ba07c63915.png" alt="tech-support-qq-1"></td>
     </tr>
   </tbody>
 </table>

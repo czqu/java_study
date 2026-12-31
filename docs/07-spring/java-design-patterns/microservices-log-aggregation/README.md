@@ -40,7 +40,7 @@ Wikipedia says
 
 Flowchart
 
-![Microservices Log Aggregration flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/microservices-log-aggregation/etc/microservices-log-aggregation-flowchart.png)
+![Microservices Log Aggregration flowchart](../../../_assets/0962c3f31f622c44a94830c1.webp)
 
 ## Programmatic Example of Microservices Log Aggregation Pattern in Java
 

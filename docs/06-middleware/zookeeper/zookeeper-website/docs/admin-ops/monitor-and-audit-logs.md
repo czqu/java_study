@@ -268,7 +268,7 @@ Apache ZooKeeper supports audit logging from version 3.6.0. By default audit log
 To enable them, set `audit.enable=true` in `conf/zoo.cfg`. Audit logs for client znode operations
 are written only on the servers to which a client is connected, as illustrated below.
 
-![Audit Logs](https://raw.githubusercontent.com/apache/zookeeper/2af572864349715886bac92d494926ca53c71335/zookeeper-website/public/docs-images/zkAuditLogs.jpg)
+![Audit Logs](../../../../../_assets/866e220156243e30d3cc9cf7.webp)
 
 The audit log captures detailed information for audited operations, written as `key=value` pairs:
 

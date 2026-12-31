@@ -9,7 +9,7 @@ Given the `root` of a Binary Search Tree (BST), return *the minimum differenc
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2021/02/05/bst1.jpg](https://assets.leetcode.com/uploads/2021/02/05/bst1.jpg)
+![https://assets.leetcode.com/uploads/2021/02/05/bst1.jpg](../../../../_assets/28c3b01d743f5738f2a1492a.jpg)
 
 ```
 Input: root = [4,2,6,1,3]
@@ -18,7 +18,7 @@ Output: 1
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2021/02/05/bst2.jpg](https://assets.leetcode.com/uploads/2021/02/05/bst2.jpg)
+![https://assets.leetcode.com/uploads/2021/02/05/bst2.jpg](../../../../_assets/01902d8e7875661a77baec51.jpg)
 
 ```
 Input: root = [1,0,48,null,null,12,49]

@@ -9,7 +9,7 @@ tags:
   - Profiling
 ---
 
-![banner](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/banner.jpg)
+![banner](../../../../../_assets/b538d3b1a03fa99cb8303fed.webp)
 
 ## 背景
 
@@ -31,7 +31,7 @@ HTTP 是最常用的 7 层协议之一，通常用于为外部方提供服务和
 
 为了获取 HTTP 内容，必须从此过程的第二步读取它。根据 [RFC](http://rfc-editor.org/rfc/rfc2068.html) 定义，内容包含在 4 层协议的数据中，可以通过解析数据来获取。请求和响应对可以相关联，因为它们都在两端的同一连接内发生。
 
-![图 1：HTTP 通信时间线。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f1.png)
+![图 1：HTTP 通信时间线。](../../../../../_assets/8551f2f45209a88295650761.png)
 
 *图 1：HTTP 通信时间线。*
 
@@ -43,7 +43,7 @@ HTTP 是最常用的 7 层协议之一，通常用于为外部方提供服务和
 
 在设计 HTTP 解析时，我们应该遵循这个原则，将请求数据添加到列表中，并在解析响应时删除第一个项目。这可以确保响应按正确的顺序处理。
 
-![图 2： HTTP/1.1 管道。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f2.png)
+![图 2： HTTP/1.1 管道。](../../../../../_assets/2ff8bed5cb284a2f89d85843.png)
 
 *图 2： HTTP/1.1 管道。*
 
@@ -62,7 +62,7 @@ HTTP 是最常用的 7 层协议之一，通常用于为外部方提供服务和
 | 客户端持续时间                 | 计数器 / 直方图 | 毫秒 | 客户端单个 HTTP 响应的持续时间   |
 | 服务器持续时间                 | 计数器 / 直方图 | 毫秒 | 服务器端单个 HTTP 响应的持续时间 |
 
-![图 3：进程到进程指标。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f3.png)
+![图 3：进程到进程指标。](../../../../../_assets/814a080b5cde52141c8a1a91.webp)
 
 *图 3：进程到进程指标。*
 
@@ -76,7 +76,7 @@ HTTP 是最常用的 7 层协议之一，通常用于为外部方提供服务和
 
 图 4 显示了 Wireshark 拦截的 HTTP 请求的原始内容。由 Zipkin Tracing 系统生成的追踪上下文信息可以通过头中的 “X-B3” 前缀进行标识。通过使用 eBPF 拦截 HTTP 头中的追踪上下文，可以将当前请求与追踪系统连接起来。
 
-![图 4：Wireshark 中的 HTTP Header 视图。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f4.png)
+![图 4：Wireshark 中的 HTTP Header 视图。](../../../../../_assets/e93b5e8561c5c17d48db5477.webp)
 
 *图 4：Wireshark 中的 HTTP Header 视图。*
 
@@ -88,7 +88,7 @@ HTTP 是最常用的 7 层协议之一，通常用于为外部方提供服务和
 
 以前，我们只能观察用户空间的执行状态。现在，通过结合追踪和 eBPF 技术，我们还可以在内核空间获取更多关于当前追踪的信息，如果我们在追踪 SDK 和代理中执行类似的操作，将对目标服务的性能产生较小的影响。
 
-![图 5：分析 HTTP 请求和响应的逻辑视图。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f5.png)
+![图 5：分析 HTTP 请求和响应的逻辑视图。](../../../../../_assets/82418bfebd1a2fda89617d2d.png)
 
 *图 5：分析 HTTP 请求和响应的逻辑视图。*
 
@@ -110,7 +110,7 @@ SkyWalking Rover 项目已经实现了 HTTP 协议的分析和追踪关联。当
 
 图 6 演示了 SkyWalking 和 SkyWalking Rover 在服务网格环境中的部署方式。SkyWalking Rover 作为一个 DaemonSet 部署在每台服务所在的机器上，并与 SkyWalking 后端集群通信。它会自动识别机器上的服务并向 SkyWalking 后端集群报告元数据信息。当出现新的网络分析任务时，SkyWalking Rover 会感知该任务并对指定的进程进行分析，在最终将数据报告回 SkyWalking 后端服务之前，收集和聚合网络数据。
 
-![图 6：服务网格中的 SkyWalking rover 部署拓扑。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f6.png)
+![图 6：服务网格中的 SkyWalking rover 部署拓扑。](../../../../../_assets/004df422ffbf581147e0f65b.png)
 
 *图 6：服务网格中的 SkyWalking rover 部署拓扑。*
 
@@ -124,7 +124,7 @@ SkyWalking Rover 项目已经实现了 HTTP 协议的分析和追踪关联。当
 
 如图 7 所示，选项卡中有三个列表，每个列表对应事件抽样规则中的一个条件。每个列表显示符合预先规定条件的追踪。当您单击追踪列表中的一个项目时，就可以查看完整的追踪。
 
-![图 7：Tracing 上下文中的采样 HTTP 请求。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f7.png)
+![图 7：Tracing 上下文中的采样 HTTP 请求。](../../../../../_assets/7cc0a1c6832f6addb63ca707.webp)
 
 *图 7：Tracing 上下文中的采样 HTTP 请求。*
 
@@ -132,19 +132,19 @@ SkyWalking Rover 项目已经实现了 HTTP 协议的分析和追踪关联。当
 
 由于我们在服务网格环境中，每个服务都涉及与 Envoy 交互。因此，当前的跨度包括 Envoy 的请求和响应信息。此外，由于当前的服务有传入和传出的请求，因此相应的跨度中有事件。
 
-![图 8：Tracing 详细信息中的事件。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f8.png)
+![图 8：Tracing 详细信息中的事件。](../../../../../_assets/3c815f721cce9025f9335af2.webp)
 
 *图 8：Tracing 详细信息中的事件。*
 
 当单击跨度时，将显示跨度的详细信息。如果当前跨度中有事件，则相关事件信息将在时间轴上显示。如图 9 所示，当前跨度中一共有 6 个相关事件。每个事件代表一个 HTTP 请求 / 响应的数据样本。其中一个事件跨越多个时间范围，表示较长的系统调用时间。这可能是由于系统调用被阻塞，具体取决于不同语言中的 HTTP 请求的实现细节。这也可以帮助我们查询错误的可能原因。
 
-![图 9：一个 Tracing 范围内的事件。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f9.png)
+![图 9：一个 Tracing 范围内的事件。](../../../../../_assets/9543f8bca7bcbad76e3e619d.webp)
 
 *图 9：一个 Tracing 范围内的事件。*
 
 最后，我们可以单击特定的事件查看它的完整信息。如图 10 所示，它显示了一个请求的抽样信息，包括从 HTTP 原始数据中的请求头中包含的 SkyWalking 追踪上下文协议。原始请求数据允许您快速重新请求以解决任何问题。
 
-![图 10：事件的详细信息。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f10.png)
+![图 10：事件的详细信息。](../../../../../_assets/6008634f7b49bcad3e198b4f.webp)
 
 *图 10：事件的详细信息。*
 
@@ -159,11 +159,11 @@ Zipkin 是世界上广泛使用的分布式追踪系统。SkyWalking 可以作�
 
 图 11 和图 12 显示了同一跨度中的注释和标签。在这些图中，我们可以看到跨度包含至少两个具有相同事件名称和序列后缀的事件（例如，图中的 “Start/Finished HTTP Request/Response Sampling-x”）。这两个事件均具有单独的时间戳，用于表示其在跨度内的相对时间。在标签中，对应事件的数据内容分别由事件名称和序列号表示。
 
-![图 11：Zipkin span 注释中的事件时间戳。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f11.png)
+![图 11：Zipkin span 注释中的事件时间戳。](../../../../../_assets/b4f1919eb8cb38207da0f27c.webp)
 
 *图 11：Zipkin span 注释中的事件时间戳。*
 
-![图 12：Zipkin span 标签中的事件原始数据。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f12.png)
+![图 12：Zipkin span 标签中的事件原始数据。](../../../../../_assets/e2fed0e31f0b937496d28f9f.webp)
 
 *图 12：Zipkin span 标签中的事件原始数据。*
 
@@ -198,7 +198,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 在图 13 中，我们已在网络分析选项卡中选择了一个具有任务列表的实例。
 
-![图 13：数据平面中的网络分析选项卡。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f13.png)
+![图 13：数据平面中的网络分析选项卡。](../../../../../_assets/f74e84030328a747dd29ad34.webp)
 
 *图 13：数据平面中的网络分析选项卡。*
 
@@ -212,7 +212,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 抽样配置完成后，我们就可以创建任务了。
 
-![图 14：创建网络分析任务页面。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f14.png)
+![图 14：创建网络分析任务页面。](../../../../../_assets/a44ca9ed4dd3794648df3ddf.webp)
 
 *图 14：创建网络分析任务页面。*
 
@@ -220,7 +220,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 几秒钟后，你会看到页面的右侧出现进程拓扑结构。
 
-![图 15：网络分析任务中的流程拓扑。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f15.png)
+![图 15：网络分析任务中的流程拓扑。](../../../../../_assets/bf9d99bc75ff077b8afb12b5.webp)
 
 *图 15：网络分析任务中的流程拓扑。*
 
@@ -230,15 +230,15 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 2. **HTTP/1.x**：显示 HTTP 1 协议中的指标。
 3. **HTTP 请求**：显示已分析的请求，并根据抽样规则保存到列表中。
 
-![图 16：网络分析任务中的 TCP 指标。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f16.png)
+![图 16：网络分析任务中的 TCP 指标。](../../../../../_assets/562be61217fd411f3644766d.webp)
 
 *图 16：网络分析任务中的 TCP 指标。*
 
-![图 17：网络分析任务中的 HTTP/1.x 指标。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f17.png)
+![图 17：网络分析任务中的 HTTP/1.x 指标。](../../../../../_assets/c7d8d9766a5f086f0bda2f34.webp)
 
 *图 17：网络分析任务中的 HTTP/1.x 指标。*
 
-![图 18：网络分析任务中的 HTTP 采样请求。](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/ebpf-enhanced-http-observability-l7-metrics-and-tracing/f18.png)
+![图 18：网络分析任务中的 HTTP 采样请求。](../../../../../_assets/c878dd268eda3aaaf33a06db.webp)
 
 *图 18：网络分析任务中的 HTTP 采样请求。*
 

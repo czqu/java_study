@@ -25,7 +25,7 @@
 # sqoop help
 ```
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop-help.png"/> </div>
+<div align="center"> <img  src="../../../_assets/f6e80d3e20f38d8865617db4.png"/> </div>
 
 <br/>
 
@@ -50,7 +50,7 @@ sqoop list-databases \
 --password root
 ```
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop-list-databases.png"/> </div>
+<div align="center"> <img  src="../../../_assets/4ed06dc24112f7c5ebcfa61a.png"/> </div>
 
 <br/>
 
@@ -92,7 +92,7 @@ sqoop import \
 + 添加 `-- autoreset-to-one-mapper` 参数，代表只启动一个 `map task`，即不并行执行；
 + 若仍希望并行执行，则可以使用 `--split-by <column-name>` 指明拆分数据的参考列。
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop-map-task.png"/> </div>
+<div align="center"> <img  src="../../../_assets/2fb02b1914a7b6763125d091.png"/> </div>
 
 #### 2. 导入验证
 
@@ -105,7 +105,7 @@ hadoop fs -text  /sqoop/part-m-00000
 
 查看 HDFS 导入目录,可以看到表中数据被分为 3 部分进行存储，这是由指定的并行度决定的。
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop_hdfs_ls.png"/> </div>
+<div align="center"> <img  src="../../../_assets/f771801d777cef5806c6c244.png"/> </div>
 
 <br/>
 
@@ -170,11 +170,11 @@ sqoop import \
  hive> SELECT * FROM sqoop_test.help_keyword;
 ```
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop_hive_tables.png"/> </div>
+<div align="center"> <img  src="../../../_assets/d6311197ca634f9564655552.webp"/> </div>
 
 #### 3. 可能出现的问题
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop_hive_error.png"/> </div>
+<div align="center"> <img  src="../../../_assets/870016a261ddb5853d5581bf.png"/> </div>
 
 <br/>
 
@@ -203,11 +203,11 @@ hive> desc formatted help_keyword;
 
 `Location` 属性为其存储位置：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop-hive-location.png"/> </div>
+<div align="center"> <img  src="../../../_assets/5a6f55336f030d1c1f4bf683.png"/> </div>
 
 这里可以查看一下这个目录，文件结构如下：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop-hive-hdfs.png"/> </div>
+<div align="center"> <img  src="../../../_assets/85c83d846d33bac90bc3669e.png"/> </div>
 
 #### 3.2 执行导出命令
 
@@ -265,7 +265,7 @@ hbase> desc 'help_keyword_hbase'
 
 使用 `scan` 查看表数据：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/sqoop_hbase.png"/> </div>
+<div align="center"> <img  src="../../../_assets/393b970bf13d22048a93e727.png"/> </div>
 
 
 
@@ -387,4 +387,4 @@ $ sqoop import ... --map-column-java id=String,value=Integer
 [Sqoop User Guide (v1.4.7)](http://sqoop.apache.org/docs/1.4.7/SqoopUserGuide.html)
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

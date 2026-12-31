@@ -377,7 +377,7 @@ ChatResponse response = chatModel.call(new Prompt(this.userMessage,
 
 该示例显示模型将 `multimodal.test.png` 图像作为输入：
 
-![multimodal.test.png](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/multimodal.test.png)
+![multimodal.test.png](../../../../_assets/bee78df4bc980281868e7ce0.webp)
 
 以及文本消息 "Explain what do you see on this picture?"，并生成如下响应：
 
@@ -479,7 +479,7 @@ Ollama 是 OpenAI API 兼容的，您可以使用 [Spring AI OpenAI](openai-chat
 > **提示：** 使用 OpenAI 客户端与 Ollama 时，您可以使用 [extraBody option](openai-chat#openai-compatible-servers) 传递 Ollama 特定的参数（如 `top_k`、`repeat_penalty`、`num_predict`）。
 > 这允许您在 using OpenAI 客户端时利用 Ollama 的完整功能。
 
-![spring-ai-ollama-over-openai.jpg](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/spring-ai-ollama-over-openai.jpg)
+![spring-ai-ollama-over-openai.jpg](../../../../_assets/efeccc3ee6e7b0ccc5e3a339.webp)
 
 ### Reasoning Content via OpenAI Compatibility
 
@@ -616,7 +616,7 @@ Flux<ChatResponse> response = this.chatModel.stream(
 
 以下类图说明了 `OllamaApi` chat 接口和构建块：
 
-![ollama-chat-completion-api.jpg](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/integration/ollama-chat-completion-api.jpg)
+![ollama-chat-completion-api.jpg](../../../../_assets/5924d9920651e22edb9856e5.webp)
 
 > **注意：** `OllamaApi` 是一个 low-level API，不建议直接使用。请改用 `OllamaChatModel`。
 

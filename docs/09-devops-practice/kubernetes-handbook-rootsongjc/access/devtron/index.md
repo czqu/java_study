@@ -56,7 +56,7 @@ Devtron 提供丰富的功能，覆盖应用部署、CI/CD 流水线、安全合
 
 Devtron 采用分层架构，由 API、服务、基础设施和数据层组成，协同提供全面的 Kubernetes 应用管理。下图展示了 Devtron 的主要架构组件及其交互关系。
 
-![Devtron 系统架构：客户端、API、服务、基础设施与数据层](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/devtron/devtron-system-architecture.svg)
+![Devtron 系统架构：客户端、API、服务、基础设施与数据层](../../../../_assets/53de90c0492c74a9596d3301.svg)
 
 ### 核心组件说明
 
@@ -69,13 +69,13 @@ Devtron 采用分层架构，由 API、服务、基础设施和数据层组成�
 
 Devtron 提供完整的 CI/CD 流水线，自动化实现从代码提交到生产部署的全流程。下图展示了主要流程。
 
-![Devtron CI/CD 流水线：从代码提交到部署](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/devtron/devtron-cicd-pipeline-flow.svg)
+![Devtron CI/CD 流水线：从代码提交到部署](../../../../_assets/431df66c377e47d6a9782f78.svg)
 
 ## 部署配置与模板
 
 Devtron 采用模板化方法配置和管理应用部署，支持多种部署模板类型，适应不同应用需求。
 
-![Devtron 部署配置：应用定义、环境覆盖与部署过程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/access/devtron/devtron-deployment-config-flow.svg)
+![Devtron 部署配置：应用定义、环境覆盖与部署过程](../../../../_assets/65194914e437af8d1ab1c219.svg)
 
 ### 部署模板类型
 

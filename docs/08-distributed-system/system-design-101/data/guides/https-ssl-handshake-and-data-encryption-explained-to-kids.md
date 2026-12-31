@@ -11,7 +11,7 @@ tags:
   - "Encryption"
 ---
 
-![HTTPS, SSL Handshake, and Data Encryption Explained](https://assets.bytebytego.com/diagrams/0409-https-ssl-handshake-and-data-encryption-explained-to-kids.png)
+![HTTPS, SSL Handshake, and Data Encryption Explained](../../../../_assets/18bb0f7ce862ae23520ce36b.webp)
 
 HTTPS: Safeguards your data from eavesdroppers and breaches. Understand how encryption and digital certificates create an impregnable shield.
 

@@ -16,7 +16,7 @@ El mundo del juego mantiene una colección de objetos. Cada objeto implementa un
 Para obtener más información sobre cómo se ejecuta el bucle de juego y cuándo se invocan los métodos de actualización, consulte Patrón de bucle de juego.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/update-method/etc/update-method.urm.png "Update Method pattern class diagram")
+![alt text](../../../../../_assets/283f732ba904dde96f6d280b.webp "Update Method pattern class diagram")
 
 ## Aplicabilidad
 Si el patrón Game Loop es lo mejor desde el pan rebanado, entonces el patrón Update Method es su mantequilla. Una amplia gama de juegos con entidades vivas con las que el jugador interactúa utilizan este patrón de una forma u otra. Si el juego tiene marines espaciales, dragones, marcianos, fantasmas o atletas, es muy probable que utilice este patrón.

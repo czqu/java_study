@@ -28,7 +28,7 @@ under the License.
 
 |**Doxia Tool**| | **Version**|**Release Date**|**Description**|**Source Repository**|**Issue Tracking**|
 |:---|:---|:---|:---|:---|:---|:---|
-|[ Doxia Converter](./doxia-converter/) | [<img src="https://raw.githubusercontent.com/apache/maven-site/faa8fe18df387b40d5137d4974efeea6ba76faf6/content/resources/images/history-icon.svg" alt="History" width="15"/>](./doxia-converter.html)|1\.3|2023-01-14|Convert a source document from one supported Doxia format to other supported Doxia format\.\.|[Git](https://gitbox.apache.org/repos/asf/maven-doxia-converter.git) / [GitHub](https://github.com/apache/maven-doxia-converter/)|[GitHub Issues](https://github.com/apache/maven-doxia-converter/issues) |
+|[ Doxia Converter](./doxia-converter/) | [<img src="../../../../_assets/b3f74ce8628eb679b65e5a0f.svg" alt="History" width="15"/>](./doxia-converter.html)|1\.3|2023-01-14|Convert a source document from one supported Doxia format to other supported Doxia format\.\.|[Git](https://gitbox.apache.org/repos/asf/maven-doxia-converter.git) / [GitHub](https://github.com/apache/maven-doxia-converter/)|[GitHub Issues](https://github.com/apache/maven-doxia-converter/issues) |
 
 ## Retired
 

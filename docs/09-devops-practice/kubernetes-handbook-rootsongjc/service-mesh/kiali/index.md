@@ -29,7 +29,7 @@ Kiali 具备以下核心能力：
 
 下图展示了 Kiali 的主要架构组件及其交互关系。
 
-![Kiali 架构总览：界面层、业务逻辑层、数据源层与存储层](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-mesh/kiali/kiali-architecture.svg)
+![Kiali 架构总览：界面层、业务逻辑层、数据源层与存储层](../../../../_assets/ac9e76f828f187f11ce005a6.svg)
 
 ### 组件说明
 
@@ -231,7 +231,7 @@ Kiali 提供丰富的服务网格观测与配置能力，核心功能包括：
 
 Kiali 的核心功能是可视化服务网格的拓扑结构，下图为典型拓扑示意。
 
-![服务网格拓扑图示例：从 Istio Gateway 经服务 A、B、C、D 到数据库与缓存](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/service-mesh/kiali/service-mesh-topology.svg)
+![服务网格拓扑图示例：从 Istio Gateway 经服务 A、B、C、D 到数据库与缓存](../../../../_assets/e3a6d2f5062bf49990e400aa.svg)
 
 拓扑图展示：
 

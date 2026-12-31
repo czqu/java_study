@@ -17,7 +17,7 @@ lock: need
 在我们做Java业务代码开发时，经常会碰到大量的流程判断，`验证场景渠道`、`验证用户身份`、`验证会员级别`等等10来个甚至几十个分支节点。对于这样的编码80%的T2码农都是 if...else 编码。那除了贴膏药一样的写代码还有别的什么办法吗？
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/zsxq/student-learn-01.gif" width="150px">
+    <img src="../../../../../../_assets/b71408d0ba3471a342f75ce8.gif" width="150px">
 </div>
 
 **if...else 写代码有什么问题吗？**
@@ -33,7 +33,7 @@ lock: need
 Java 开发，尤其是 Java 业务开发的，就离不开大量的流程分支处理。产品给的需求，也是在编码中调用一系列的接口做流程验证处理。而且需求是频繁变化的，这也就间接的导致了程序员的 if...else 代码也要跟着一次次调整，从原来的几十行编程几百几千行。这个过程中还有一些要去掉的、要根据流程类型选择切换的、要覆盖所有的之前的需求不能出问题的。所以腐化越来越严重，开发成本越来越高。
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-01.png" width="550px">
+    <img src="../../../../../../_assets/b1e11b6af050b6b067d3557c.webp" width="550px">
 </div>
 
 ```java
@@ -52,7 +52,7 @@ Java 开发，尤其是 Java 业务开发的，就离不开大量的流程分支
 对于大量的有衔接关系的 if...else 判断流程，有两种设计手段对应这3种编码方式。包括；责任链和规则树。
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-02.png" width="500px">
+    <img src="../../../../../../_assets/fbe3e57602daba1e1cb94022.webp" width="500px">
 </div>
 
 - 责任链是一条单向执行链，没有过程中的分支流转，适合简单的单一规则校验。
@@ -71,7 +71,7 @@ Java 开发，尤其是 Java 业务开发的，就离不开大量的流程分支
 #### 1.2 设计类图
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-03.png" width="750px">
+    <img src="../../../../../../_assets/f5b97c2fe85204355ea75817.webp" width="750px">
 </div>
 
 - 首先，定义出责任链装配接口和责任链逻辑接口，之后由抽象类实现接口，做链的封装实现。
@@ -81,7 +81,7 @@ Java 开发，尤其是 Java 业务开发的，就离不开大量的流程分支
 #### 1.3 核心代码
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-04.png" width="450px">
+    <img src="../../../../../../_assets/23195445bb15e109cd8e499e.webp" width="450px">
 </div>
 
 ```java
@@ -169,11 +169,11 @@ public ILogicChain openLogicChain(Long strategyId) {
 #### 2.2 设计类图
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-05.png" width="750px">
+    <img src="../../../../../../_assets/f46f37af61d52a9194bb827e.webp" width="750px">
 </div>
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-06.png" width="750px">
+    <img src="../../../../../../_assets/fb163b74e890728f7b52efde.webp" width="750px">
 </div>
 
 - 首先，定义出规则树接口，并实现出对应的业务逻辑节点。包括；次数锁、库存扣减、兜底奖品。—— 次数锁判断为抽奖时，必须抽奖N次才可以获得某个奖品。
@@ -183,7 +183,7 @@ public ILogicChain openLogicChain(Long strategyId) {
 #### 2.3 核心代码
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-07.png" width="450px">
+    <img src="../../../../../../_assets/0303c29ba6a984c3c57818f5.webp" width="450px">
 </div>
 
 ```java
@@ -273,7 +273,7 @@ public DefaultTreeFactory.StrategyAwardVO process(String userId, Long strategyId
 #### 3.2 设计类图
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-08.png" width="450px">
+    <img src="../../../../../../_assets/854c46a000d46788a8445a85.webp" width="450px">
 </div>
 
 - 首先，定义2个接口，一个是策略的执行接口 StrategyHandler，这个接口除了手里逻辑执行外，还要做一个兜底的上线文参数填充方法，也就是接口的默认方法。一个是策略映射接口 StrategyMapper。映射接口的作用是为了让每个节点实现类，可以动态的控制当前节点走到下一个节点的逻辑处理。
@@ -282,7 +282,7 @@ public DefaultTreeFactory.StrategyAwardVO process(String userId, Long strategyId
 #### 3.3 核心代码
 
 <div align="center">
-    <img src="https://bugstack.cn/images/article/develop/xfg-dev-tech-design-240528-09.png" width="450px">
+    <img src="../../../../../../_assets/b49e3d3dcf0118034b0f5d57.webp" width="450px">
 </div>
 
 ```java

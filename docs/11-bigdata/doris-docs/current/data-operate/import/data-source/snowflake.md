@@ -145,9 +145,9 @@ HEADER=TRUE;
 
 导出完成后，S3 上会按照分区生成对应的子目录，每个分区对应一个目录：
 
-![snowflake_s3_out](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/data-operate/snowflake_s3_out_en.png)
+![snowflake_s3_out](../../../../../../_assets/55b92e4b5c9919c2e903f01f.webp)
 
-![snowflake_s3_out2](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/data-operate/snowflake_s3_out2_en.png)
+![snowflake_s3_out2](../../../../../../_assets/3091b66461692fe9c07b08e5.webp)
 
 ### 步骤 3：通过 S3 Load 导入 Doris
 

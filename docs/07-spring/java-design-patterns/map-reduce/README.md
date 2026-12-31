@@ -40,7 +40,7 @@ The Map step: The master node takes the input, divides it into smaller sub-probl
 
 Flowchart
 
-![MapReduce flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/map-reduce/etc/mapreduce-flowchart.png)
+![MapReduce flowchart](../../../_assets/d3719988a16790612b00aed7.webp)
 
 ## Programmatic Example of Map Reduce in Java
 

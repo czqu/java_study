@@ -63,7 +63,7 @@ HttpBroadcast 是通过传统的 http 协议和 httpServer 去传 data，在 Tor
 
 下面讨论 TorrentBroadcast 的一些细节：
 
-![TorrentBroadcast](https://raw.githubusercontent.com/JerryLead/SparkInternals/86e6a913f6eb763f0371a0e8ecfe9c7d4e8da428/markdown/PNGfigures/TorrentBroadcast.png)
+![TorrentBroadcast](../../../_assets/4d524644775bb9121679985c.webp)
 
 #### driver 端：
 Driver 先把 data 序列化到 byteArray，然后切割成 BLOCK_SIZE（由 `spark.broadcast.blockSize = 4MB` 设置）大小的 data block，每个 data block 被 TorrentBlock 对象持有。切割完 byteArray 后，会将其回收，因此内存消耗虽然可以达到 2 * Size(data)，但这是暂时的。

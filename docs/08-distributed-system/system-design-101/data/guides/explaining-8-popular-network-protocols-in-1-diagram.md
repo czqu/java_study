@@ -13,7 +13,7 @@ tags:
 
 Network protocols are standard methods of transferring data between two computers in a network.
 
-![](https://assets.bytebytego.com/diagrams/0292-explaining-8-popular-network-protocols-in-1-diagram.png)
+![](../../../../_assets/d644ff71d1c623bce704b645.webp)
 
 ## 1. HTTP (HyperText Transfer Protocol)
 

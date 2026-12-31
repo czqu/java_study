@@ -24,11 +24,11 @@ java版的MCP源码：https://github.com/modelcontextprotocol/java-sdk
 
 初始化连接链路...
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-desc/initialize.png)
+![Image](../../../_assets/917d8ea5d455093458117cdf.webp)
 
 客户端咨询问题，调用服务端工具链路
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-desc/interactive.png)
+![Image](../../../_assets/7251121523c0115072ba0346.webp)
 
 ### McpClient（客户端）
 
@@ -5397,7 +5397,7 @@ public final class McpSchema {
 
 写法同下文Webflux端Server保持一致。完成后打成jar包形式
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-desc/stdio-jar.png)
+![Image](../../../_assets/26dc68bbfb34739ad11f4dfe.webp)
 
 #### Client
 
@@ -5479,7 +5479,7 @@ public class ClientStdioApplication {
 
 #### 效果展示
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-desc/stdio-example.png)
+![Image](../../../_assets/5f1bf3f39c580c68e6d6495e.webp)
 
 ### Webflux
 
@@ -5928,7 +5928,7 @@ public class ClientWebfluxApplication {
 
 先启动server端，再启动client端，在client端端命令行中可进行多轮问答，触发在server配置过的MCP服务
 
-![Image](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/mcp-desc/webflux-example.png)
+![Image](../../../_assets/a1c8ba1fcd5e1e9e42658503.webp)
 
 ## 参考资料
 

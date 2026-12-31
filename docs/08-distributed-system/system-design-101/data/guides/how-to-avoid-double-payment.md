@@ -11,7 +11,7 @@ tags:
   - Idempotency
 ---
 
-![](https://assets.bytebytego.com/diagrams/0178-double-charge.jpg)
+![](../../../../_assets/7a13d7f15724b7f5068717c8.webp)
 
 One of the most serious problems a payment system can have is to **double charge** a customer. When we design the payment system, it is important to guarantee that the payment system executes a payment order exactly-once.
 

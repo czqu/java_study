@@ -204,7 +204,7 @@ Consumer CONSUMER_1 receive request to terminate.
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/poison-pill/etc/poison-pill.png "Poison Pill")
+![alt text](../../../../../_assets/0dc2e441d1c20fd08b39b094.png "Poison Pill")
 
 ## Aplicabilidad
 

@@ -11,7 +11,7 @@ tags:
   - "Databases"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0100-eventual-consistency-patterns-you-must-know.png)
+![](../../../../_assets/f5de9f7a299a8a70a5a135b6.webp)
 
 Eventual consistency is a data consistency model that ensures that updates to a distributed database are eventually reflected across all nodes. Techniques like async replication help achieve eventual consistency.
 

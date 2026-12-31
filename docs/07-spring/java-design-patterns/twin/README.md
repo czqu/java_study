@@ -33,7 +33,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Twin Pattern Sequence Diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/twin/etc/twin-sequence-diagram.png)
+![Twin Pattern Sequence Diagram](../../../_assets/3c1fe309071f105a8ce4fb0b.webp)
 
 ## Programmatic Example of Twin Pattern in Java
 

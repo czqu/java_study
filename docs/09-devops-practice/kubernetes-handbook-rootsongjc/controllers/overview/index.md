@@ -19,13 +19,13 @@ Kubernetes 工作负载管理的核心是 Pod——Kubernetes 中最小的可部
 
 Pod 是由一个或多个容器组成的组，容器间共享存储和网络资源。Pod 是所有工作负载的基础构建块。
 
-![Pod 结构示意图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/pod-structure.svg)
+![Pod 结构示意图](../../../../_assets/2a50937c09f9881b30a60079.svg)
 
 ### 工作负载资源层级
 
 Kubernetes 提供多种控制器管理 Pod，适用于不同类型的工作负载。
 
-![工作负载资源层级关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/workload-resource-hierarchy.svg)
+![工作负载资源层级关系](../../../../_assets/1f7ed16b05aae0851b736b66.svg)
 
 ## Deployment 控制器
 
@@ -35,13 +35,13 @@ Deployment 提供 Pod 和 ReplicaSet 的声明式更新。用户定义期望状�
 
 Deployment 管理 ReplicaSet，ReplicaSet 再管理 Pod。这种所有权链条支持滚动更新和回滚等高级特性。
 
-![Deployment 控制器结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/deployment-controller-structure.svg)
+![Deployment 控制器结构](../../../../_assets/b81fd1e7c1bb3f1122ec1818.svg)
 
 ### 滚动更新流程
 
 滚动更新时，Deployment 创建新 ReplicaSet 并逐步扩容，同时缩减旧 ReplicaSet，确保应用高可用。
 
-![Deployment 滚动更新流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/deployment-rolling-update.svg)
+![Deployment 滚动更新流程](../../../../_assets/597fde979ad57352d75789e3.svg)
 
 ## StatefulSet 控制器
 
@@ -56,7 +56,7 @@ StatefulSet 适用于需要以下特性的应用：
 
 与 Deployment 不同，StatefulSet 为每个 Pod 保持粘性标识，提供稳定主机名和持久卷，Pod 重调度后依然保持数据和身份。
 
-![StatefulSet 结构示意图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/statefulset-structure.svg)
+![StatefulSet 结构示意图](../../../../_assets/73eb05babdb5a41287da7a92.svg)
 
 ### StatefulSet 与 Deployment 对比
 
@@ -80,7 +80,7 @@ Job 和 CronJob 创建会运行至完成的 Pod，而非长期运行。
 
 Job 可配置为不同模式：
 
-![Job 类型与模式](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/job-types-and-modes.svg)
+![Job 类型与模式](../../../../_assets/75b52fcb5099feb63e9557a6.svg)
 
 ### CronJob 定时调度
 
@@ -98,7 +98,7 @@ DaemonSet 常用于：
 - 节点日志收集守护进程
 - 节点监控守护进程
 
-![DaemonSet 结构示意图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/daemonset-structure.svg)
+![DaemonSet 结构示意图](../../../../_assets/697bdf1f7a42402e88a76860.svg)
 
 ## ReplicaSet 控制器
 
@@ -106,7 +106,7 @@ ReplicaSet 用于维持指定数量的 Pod 副本，保证应用高可用。通�
 
 ### ReplicaSet 与 Deployment 关系
 
-![Deployment 与 ReplicaSet 关系](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/deployment-replicaset-relationship.svg)
+![Deployment 与 ReplicaSet 关系](../../../../_assets/9cb0641f4b813cf573fe0541.svg)
 
 ## 工作负载生命周期管理
 
@@ -116,7 +116,7 @@ ReplicaSet 用于维持指定数量的 Pod 副本，保证应用高可用。通�
 
 Pod 遵循明确的生命周期，从创建到终止经历多个阶段。
 
-![Pod 生命周期状态图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/pod-lifecycle-states.svg)
+![Pod 生命周期状态图](../../../../_assets/4564e26c7f4d5b67de0bc4f2.svg)
 
 ### 容器探针
 
@@ -136,7 +136,7 @@ Kubernetes 提供多种探针检测容器健康：
 
 Horizontal Pod Autoscaler（HPA）可根据 CPU 或自定义指标自动扩缩 Deployment、ReplicaSet 或 StatefulSet 的 Pod 数量。
 
-![HPA 自动扩缩容流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/hpa-autoscaling-flow.svg)
+![HPA 自动扩缩容流程](../../../../_assets/7d5c0bf78a53a7f43f40e997.svg)
 
 ## 高级工作负载模式
 
@@ -144,13 +144,13 @@ Horizontal Pod Autoscaler（HPA）可根据 CPU 或自定义指标自动扩缩 D
 
 Init 容器在主容器启动前依次运行并完成。Sidecar 容器与主容器并行运行，提供辅助功能；自 v1.29 起 Kubernetes 提供原生 Sidecar 语义（`initContainers` 中设置 `restartPolicy: Always`），保证 Sidecar 先于主容器启动、晚于主容器退出，并且不会阻塞 Job 的完成。
 
-![Pod 启动与 Sidecar 容器结构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/pod-init-sidecar-containers.svg)
+![Pod 启动与 Sidecar 容器结构](../../../../_assets/dbb26e7fc86207014c4c0ad7.svg)
 
 ### Pod 中断管理
 
 Pod Disruption Budget（PDB）限制应用可同时中断的 Pod 数，保障高可用。
 
-![Pod Disruption Budget 示意图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/pod-disruption-budget.svg)
+![Pod Disruption Budget 示意图](../../../../_assets/49f9da92c87be9d73be34946.svg)
 
 ## 最佳实践
 
@@ -193,7 +193,7 @@ Pod Disruption Budget（PDB）限制应用可同时中断的 Pod 数，保障高
 
 根据应用需求选择合适的控制器：
 
-![工作负载控制器选择流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/controllers/overview/workload-controller-selection.svg)
+![工作负载控制器选择流程](../../../../_assets/215130685dba24b26141aa3b.svg)
 
 该流程图有助于根据实际需求选择最合适的工作负载控制器。
 

@@ -36,7 +36,7 @@ Wikipedia says
 
 Flowchart
 
-![Strategy flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/strategy/etc/strategy-flowchart.png)
+![Strategy flowchart](../../../_assets/84d83b2d6a83a7818a615fae.webp)
 
 ## Programmatic Example of Strategy Pattern in Java
 

@@ -29,7 +29,7 @@ Kubernetes 提供丰富的原语和架构模式，支持复杂企业级应用的
 
 下图展示了 Pod 内外常见的容器协作模式。
 
-![容器架构模式：Pod 内、应用层与 Pod 间协作模式](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/container-architecture-patterns.svg)
+![容器架构模式：Pod 内、应用层与 Pod 间协作模式](../../../../_assets/8b70c2c0fb0e4b66cb3da8cc.svg)
 
 #### Sidecar 容器模式
 
@@ -319,7 +319,7 @@ spec:
 
 多集群架构提升高可用性与灾备能力，常见同步机制包括 Federation、配置同步与服务发现同步。
 
-![多集群部署架构：全局负载均衡与同步机制](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/multi-cluster-deployment.svg)
+![多集群部署架构：全局负载均衡与同步机制](../../../../_assets/ae56c5d44b2278ca1f3ef2a9.svg)
 
 #### Karmada 多集群管理实践
 
@@ -381,7 +381,7 @@ Kubernetes 支持多种 API 扩展方式，满足复杂应用的自动化与智�
 
 下图展示了 Operator 架构及其与核心资源的关系。
 
-![Operator 架构：从 CRD 到应用管理](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/operator-architecture.svg)
+![Operator 架构：从 CRD 到应用管理](../../../../_assets/2204ce8fc88996e7529280b1.svg)
 
 Operator 模式是主流的 Kubernetes API 扩展方式，支持应用生命周期自动化管理。
 
@@ -406,7 +406,7 @@ spec:
 
 Operator 开发工具栈涵盖 Go、Python、Java、Rust 等多语言生态。
 
-![Operator 开发工具栈](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/operator-development-toolchain.svg)
+![Operator 开发工具栈](../../../../_assets/08e182f36e0111448c3bf8ba.svg)
 
 ### CRD 最佳实践
 
@@ -476,7 +476,7 @@ spec:
 
 API 聚合适用于企业级复杂扩展，支持自定义 API Server 与统一入口。
 
-![API 聚合层扩展](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/api-aggregation-layer.svg)
+![API 聚合层扩展](../../../../_assets/b85aa9bdf354674d9e8a140e.svg)
 
 ## 现代开发实践
 
@@ -486,7 +486,7 @@ API 聚合适用于企业级复杂扩展，支持自定义 API Server 与统一�
 
 GitOps 通过代码驱动基础设施变更，实现自动化部署与回滚。
 
-![GitOps 工作流](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/gitops-workflow.svg)
+![GitOps 工作流](../../../../_assets/067fda6914b3607d12535911.svg)
 
 #### ArgoCD 应用管理
 
@@ -523,7 +523,7 @@ spec:
 
 服务网格提升微服务治理能力，实现流量管理、安全加固与可观测性。
 
-![服务网格架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/service-mesh-architecture.svg)
+![服务网格架构](../../../../_assets/c83f26dfb083d287ed4a1258.svg)
 
 #### Istio 服务治理
 
@@ -568,7 +568,7 @@ spec:
 
 Knative 支持事件驱动与自动扩缩容，适合函数即服务场景。
 
-![Knative 架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/knative-architecture.svg)
+![Knative 架构](../../../../_assets/e6d0eff06cc7e6cdf32fe15c.svg)
 
 #### Knative 服务部署
 
@@ -605,7 +605,7 @@ spec:
 
 下图展示了监控、日志与分布式追踪的整体架构。
 
-![可观测性架构：指标、追踪与日志](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/observability-architecture.svg)
+![可观测性架构：指标、追踪与日志](../../../../_assets/94194e5a27f76de7d37a31fb.svg)
 
 #### Prometheus 监控配置
 
@@ -641,7 +641,7 @@ spec:
 
 安全加固涵盖身份认证、网络安全与运行时安全，保障集群与数据安全。
 
-![安全加固架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/security-hardening-architecture.svg)
+![安全加固架构](../../../../_assets/0bad8d3def957c3b765b6c28.svg)
 
 #### Pod 安全策略实施
 
@@ -688,7 +688,7 @@ spec:
 
 灾备体系保障集群与数据的高可用与快速恢复。
 
-![灾难恢复与备份架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/develop/advance-developer/disaster-recovery-and-backup.svg)
+![灾难恢复与备份架构](../../../../_assets/d42dab3f7754d1037aa7c6c4.svg)
 
 #### Velero 备份配置
 

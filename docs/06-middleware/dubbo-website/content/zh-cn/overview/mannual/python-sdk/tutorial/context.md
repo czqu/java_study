@@ -12,7 +12,7 @@ weight: 4
 
 本页的例子包含三个应用：客户端调用订单服务，订单服务再调用库存服务。两个服务都会收到附加参数：
 
-![客户端调用订单服务，订单服务调用库存服务，附加参数 trace-id 和 user 会到达两个服务。](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/python/zh-cn/attachments.svg)
+![客户端调用订单服务，订单服务调用库存服务，附加参数 trace-id 和 user 会到达两个服务。](../../../../../../../../_assets/e83ed1d3be1e2fb637fcc0f4.svg)
 
 ## 发送附加参数 {#send}
 

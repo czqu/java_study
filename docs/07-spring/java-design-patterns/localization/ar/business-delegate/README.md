@@ -142,7 +142,7 @@ public class MobileClient {
 
 ## مخطط الفئات
 
-![مخطط الفئات](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/business-delegate/etc/business-delegate.urm.png "Business Delegate")
+![مخطط الفئات](../../../../../_assets/c770e4add0aac3a2c3fc6c37.webp "Business Delegate")
 
 ## الأنماط ذات الصلة
 

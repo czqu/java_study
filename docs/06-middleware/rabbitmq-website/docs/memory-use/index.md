@@ -303,26 +303,26 @@ Management UI can be used to produce a memory breakdown chart. This information 
 node metrics page that can be accessed from Overview:
 
 <figure>
-![Cluster node list in management UI](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/memory-use/mgmt-ui-node-list.png)
+![Cluster node list in management UI](../../../../_assets/110e6e6e5d7ad8a27cd6a7e3.webp)
 </figure>
 
 On the node metrics page, scroll down to the memory breakdown buttons:
 
 <figure>
-![Node memory use breakdown buttons](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/memory-use/mgmt-ui-memory-use-breakdown-buttons.png)
+![Node memory use breakdown buttons](../../../../_assets/d128d8bc2b75722af605a345.webp)
 </figure>
 
 Memory and binary heap breakdowns can be expensive to calculate and are produced on demand when the <code>Update</code> button is pressed:
 
 <figure>
-![Node memory use breakdown chart](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/memory-use/mgmt-ui-memory-use-breakdown.png)
+![Node memory use breakdown chart](../../../../_assets/3bd2d86a6d4d1eda7ae9197d.webp)
 </figure>
 
 It is also possible to display a breakdown of binary heap use by various
 things in the system (e.g. connections, queues):
 
 <figure>
-![Binary heap use breakdown chart](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/memory-use/mgmt-ui-binaries-breakdown.png)
+![Binary heap use breakdown chart](../../../../_assets/8c2eef985c5b0977b7cfca76.webp)
 </figure>
 
 ## Producing Memory Use Breakdown Using HTTP API and curl {#breakdown-http-api-curl}
@@ -517,14 +517,14 @@ tab displays top processes by one of the metrics:
  * For `gen_server2` processes, internal operation buffer length
 
 <figure>
-![Top processes in rabbitmq-top](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/memory-use/rabbitmq-top-processes.png)
+![Top processes in rabbitmq-top](../../../../_assets/9101ec04e6f05735643354b3.webp)
 </figure>
 
 Second tab displays ETS (internal key/value store) tables. The tables can be sorted by
 the amount of memory used or number of rows:
 
 <figure>
-![Top ETS tables in rabbitmq-top](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/memory-use/rabbitmq-top-ets-tables.jpg)
+![Top ETS tables in rabbitmq-top](../../../../_assets/889456a2d6a735a19695ca39.webp)
 </figure>
 
 
@@ -685,7 +685,7 @@ When garbage collection runs, it will copy used process memory before deallocati
 This can lead to the queue process using up to twice as much memory during garbage collection, as shown here (queue contains a lot of messages):
 
 <figure>
-![Queue under load memory usage](https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/cde27b98a41baf50c664cc7918517643c2bda06e/docs/memory-use/queue-memory-usage-spikes.png)
+![Queue under load memory usage](../../../../_assets/effe6da5ce1e68d536f4e0de.webp)
 </figure>
 
 ### Is queue memory growth during garbage collection a concern? {#queue-memory-usage-gc}

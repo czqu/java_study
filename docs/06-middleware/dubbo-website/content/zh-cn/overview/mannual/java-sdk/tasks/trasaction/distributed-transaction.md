@@ -14,7 +14,7 @@ weight: 42
 Apache Seata 是一款开源的分布式事务解决方案，致力于在微服务架构下提供高性能和简单易用的分布式事务服务。
 在Dubbo中集成Seata实现分布式事务非常方便，只需简单几步即可完成，本文将通过一个示例带你快速体验，示例总体架构图如下：
 
-![seata-flow](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs3-v2/java-sdk/seata/flow.png)
+![seata-flow](../../../../../../../../../_assets/ed2ca705a674d481517367f0.webp)
 
 开始前，请先完成以下内容:
 

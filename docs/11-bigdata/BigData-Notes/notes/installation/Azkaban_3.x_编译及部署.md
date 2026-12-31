@@ -37,7 +37,7 @@ Azkaban 3.70.0 编译需要依赖 `gradle-4.6-all.zip`。Gradle 是一个项目�
 
 需要注意的是不同版本的 Azkaban 依赖 Gradle 版本不同，可以在解压后的 `/gradle/wrapper/gradle-wrapper.properties` 文件查看
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-gradle-wrapper.png"/> </div>
+<div align="center"> <img  src="../../../../_assets/7efdd2bea4e764fc9b08f901.png"/> </div>
 
 在编译时程序会自动去图中所示的地址进行下载，但是下载速度很慢。为避免影响编译过程，建议先手动下载至 `/gradle/wrapper/` 目录下：
 
@@ -47,7 +47,7 @@ Azkaban 3.70.0 编译需要依赖 `gradle-4.6-all.zip`。Gradle 是一个项目�
 
 然后修改配置文件 `gradle-wrapper.properties` 中的 `distributionUrl` 属性，指明使用本地的 gradle。
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-gradle-wrapper-2.png"/> </div>
+<div align="center"> <img  src="../../../../_assets/570a4dfa9913a465dfcac640.png"/> </div>
 
 #### 3. Git
 
@@ -100,7 +100,7 @@ tar -zxvf  azkaban-solo-server-3.70.0.tar.gz
 
 这一步不是必须的。但是因为 Azkaban 默认采用的时区是 `America/Los_Angeles`，如果你的调度任务中有定时任务的话，就需要进行相应的更改，这里我更改为常用的 `Asia/Shanghai`
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-setting.png"/> </div>
+<div align="center"> <img  src="../../../../_assets/f992a1e60e2493bde547f660.png"/> </div>
 
 ### 2.3 启动
 
@@ -114,14 +114,14 @@ tar -zxvf  azkaban-solo-server-3.70.0.tar.gz
 
 验证方式一：使用 `jps` 命令查看是否有 `AzkabanSingleServer` 进程：
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/akaban-jps.png"/> </div>
+<div align="center"> <img  src="../../../../_assets/1b013867f08a1b0878b8e642.png"/> </div>
 <br/>
 
 验证方式二：访问 8081 端口，查看 Web UI 界面，默认的登录名密码都是 `azkaban`，如果需要修改或新增用户，可以在 `conf/azkaban-users.xml ` 文件中进行配置：
 
-<div align="center"> <img width="700px" src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/azkaban-web-ui.png"/> </div>
+<div align="center"> <img width="700px" src="../../../../_assets/0227911b5c9ecf8aa6867e39.webp"/> </div>
 
 
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

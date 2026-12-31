@@ -26,8 +26,8 @@ comment: false
 另，下文中的"通软"代表"通用软件开发"，没有硬性编程语言要求，望周知。
 
 <div align="center" >
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/10-interview/0-guide.assets/202503171454563.png" alt="面经" style="zoom: 60%;" />
-  <img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/10-interview/0-guide.assets/202503171454467.png" alt="面经" style="zoom: 60%;" />
+  <img src="../../../../../_assets/1032d25c41905b24ce2bd081.webp" alt="面经" style="zoom: 60%;" />
+  <img src="../../../../../_assets/5629b430229b4daeb820c9a6.webp" alt="面经" style="zoom: 60%;" />
   </div>
 
 ## 大厂真实面经系列

@@ -9,7 +9,7 @@ summary: 了解 TiCDC 基本的监控指标。
 
 下图显示了 TiCDC Dashboard 的监控栏：
 
-![TiCDC Summary Dashboard - Overview](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor.png)
+![TiCDC Summary Dashboard - Overview](../../../_assets/29f95e638503c702b481c0e6.webp)
 
 各监控栏说明如下：
 
@@ -25,7 +25,7 @@ summary: 了解 TiCDC 基本的监控指标。
 
 Server 监控栏示例如下：
 
-![TiCDC Summary Dashboard - Server metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-server.png)
+![TiCDC Summary Dashboard - Server metrics](../../../_assets/b39cc783e05f1213ece8b08c.webp)
 
 - Uptime：TiCDC 节点已经运行的时间。
 - CPU usage：TiCDC 节点的 CPU 使用量。
@@ -35,29 +35,29 @@ Server 监控栏示例如下：
 
 Changefeed 监控栏示例如下：
 
-![TiCDC Summary Dashboard - Changefeed metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-changefeed.png)
+![TiCDC Summary Dashboard - Changefeed metrics](../../../_assets/3cc13ace86197c3a07477e99.webp)
 
 - Changefeed checkpoint lag：这个指标代表上游 TiDB 集群和下游系统之间的数据复制延迟，延迟以时间为单位。该指标反映了 Changefeed 整体的数据同步状况是否健康，通常情况下，lag 越小，说明同步任务状态越好。而当 lag 上升时，通常说明 Changefeed 的同步能力或者下游系统的消费能力无法匹配上游的写入速度。
 - Changefeed resolved ts lag：这个指标代表了上游 TiDB 集群与 TiCDC 节点之间的数据延迟，延迟以时间为单位。该指标能够反映 Changefeed 拉取上游数据变更的能力，当 lag 上升时，说明 Changefeed 无法及时地拉取上游产生的数据变更。
 
 ## Dataflow 监控栏
 
-![TiCDC Summary Dashboard - Puller metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-dataflow-puller.png)
+![TiCDC Summary Dashboard - Puller metrics](../../../_assets/20efec32317b49d8a7d8c93a.webp)
 
 - Puller output events/s：TiCDC 节点中 Puller 模块每秒输出到 Sorter 模块的数据变更个数。该指标能够反映 TiCDC 拉取上游变更事件的速度。
 - Puller output events：TiCDC 节点中 Puller 模块输出到 Sorter 模块的数据变更总数。
 
-![TiCDC Summary Dashboard - Sorter metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-dataflow-sorter.png)
+![TiCDC Summary Dashboard - Sorter metrics](../../../_assets/44a914544c09e0b614f1716f.webp)
 
 - Sorter output events/s：TiCDC 节点中 Sorter 模块每秒输出到 Sink 模块的数据变更个数。值得注意的是，Sorter 的数据输出速率会受到 Sink 模块的影响，因此在发现 Sorter 模块输出速率比 Puller 模块低时，不一定是因为 Sorter 模块排序速度过慢；而应该先观察 Sink 模块的相关指标，确认是否是因为 Sink 模块 Flush 数据的耗时较长，导致 Sorter 模块输出降低。
 - Sorter output event：TiCDC 节点中 Sorter 模块输出到 Sink 模块的数据变更总个数。
 
-![TiCDC Summary Dashboard - Mounter metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-dataflow-mounter.png)
+![TiCDC Summary Dashboard - Mounter metrics](../../../_assets/436875fb8bc2bd9c949ecd2b.webp)
 
 - Mounter output events/s：TiCDC 节点中 Mounter 模块每秒解码的数据变更的个数。当上游发生的数据变更包含较多字段时，Mounter 的解码速度可能会受到影响。
 - Mounter output event：TiCDC 节点中 Mounter 模块解码的数据变更的总个数。
 
-![TiCDC Summary Dashboard - Sink metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-dataflow-sink.png)
+![TiCDC Summary Dashboard - Sink metrics](../../../_assets/2ca494dc55648d240a93e00f.webp)
 
 - Sink flush rows/s：TiCDC 节点中 Sink 模块每秒往下游输出的数据变更个数。该指标反映的是同步任务向下游进行同步的速率，当 Sink flush rows/s 小于 Puller output events/s 时，同步延迟可能会上升。
 - Sink flush rows：TiCDC 节点中 Sink 模块输出的数据变更的总个数。
@@ -66,7 +66,7 @@ Changefeed 监控栏示例如下：
 
 Transaction Sink 监控栏示意如下，该监控栏只有下游为 MySQL 或者 TiDB 时才有数据。
 
-![TiCDC Summary Dashboard - Transaction Sink metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-transaction-sink.png)
+![TiCDC Summary Dashboard - Transaction Sink metrics](../../../_assets/9e5b6172437a5469041aed63.webp)
 
 - Backend Flush Duration：TiCDC Transaction Sink 模块在向下游执行一条 SQL 语句的耗时。通过观察该指标，能够判断下游的性能是否为同步速度的瓶颈。一般来说，p999 应该维持在 500 ms 内为佳，超过该值时，同步速度可能就会受到影响，引起 Changefeed checkpoint lag 上升。
 - Full Flush Duration：TiCDC 中每个事务从 Sorter 排序完成直到发送到下游之间的总耗时。用该值减去 Backend Flush Duration 的值，即可得出一个事务在被执行到下游之前的总排队时长。如果排队时长较高，可以考虑给同步任务分配更多的内存 Quota。
@@ -75,7 +75,7 @@ Transaction Sink 监控栏示意如下，该监控栏只有下游为 MySQL 或�
 
 MQ Sink 监控栏示意如下，该监控栏只有下游为 Kafka 时才有数据。
 
-![TiCDC Summary Dashboard - Transaction Sink metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-mq-sink.png)
+![TiCDC Summary Dashboard - Transaction Sink metrics](../../../_assets/cb00405a8a59ef5aceae343f.webp)
 
 - Worker Send Message Duration Percentile：TiCDC MQ Sink 的 Worker 往下游发送数据的延迟。
 - Kafka Ongoing Bytes：TiCDC MQ Sink 往下游发送数据的速率。
@@ -84,7 +84,7 @@ MQ Sink 监控栏示意如下，该监控栏只有下游为 Kafka 时才有数�
 
 Cloud Storage Sink 监控栏示意如下，该监控栏只有下游为 Cloud Storage 时才有数据。
 
-![TiCDC Summary Dashboard - Transaction Sink metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-cloud-storage.png)
+![TiCDC Summary Dashboard - Transaction Sink metrics](../../../_assets/b457d1133692fcd6b7c2ee8d.webp)
 
 - Write Bytes/s：Cloud Storage Sink 模块往下游写数据的速率。
 - File Count：Cloud Storage Sink 模块写文件的总数量。
@@ -93,7 +93,7 @@ Cloud Storage Sink 监控栏示意如下，该监控栏只有下游为 Cloud Sto
 
 Redo 监控栏示意如下，该监控栏只有在开启了 Redo Log 功能时才有数据。
 
-![TiCDC Summary Dashboard - Transaction Sink metrics](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/ticdc/ticdc-summary-monitor-redo.png)
+![TiCDC Summary Dashboard - Transaction Sink metrics](../../../_assets/2efdd0c382cb896f06f1da85.webp)
 
 - Redo Write rows/s：Redo 模块每秒写数据的行数。当开启 Redo 功能时，如果发现同步任务的延迟上升，那么可以观察该指标是否和 Puller Output event/s 的值有较大差距。如果是，那么可能是由于 Redo 模块的写入能力不足造成延迟上升。
 - Redo Write Byte/s：Redo 模块每秒写数据的速率。

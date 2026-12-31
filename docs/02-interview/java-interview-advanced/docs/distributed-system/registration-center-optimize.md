@@ -1,5 +1,5 @@
 
-![分布式注册中心](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/registration-center-optimize.png)
+![分布式注册中心](../../../../_assets/c5535ef878d4702681a4bc9c.webp)
 #### eureka：peer-to-peer，每台机器都是高并发请求，有瓶颈
 #### zookeeper：服务上下线，全量通知其他服务，网络带宽被打满，有瓶颈
 

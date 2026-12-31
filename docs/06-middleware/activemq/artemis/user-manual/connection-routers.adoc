@@ -233,7 +233,7 @@ The connection router workflow include the following steps:
 * Add the selected broker in the <<cache,cache>>;
 * Return the selected broker.
 
-Let's take a look at flowchart of the connection router workflow: image:https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/connection_router_workflow.png[Connection Router Workflow]
+Let's take a look at flowchart of the connection router workflow: image:../../../../_assets/6b2317a593eafb1ab93c30b5.webp[Connection Router Workflow]
 
 == Data gravity
 
@@ -277,14 +277,14 @@ Applications using a protocol supporting native redirection connect to the accep
 The acceptor redirects the connection to the target broker and closes the connection.
 The client then establishes a connection to the target broker.
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/native_redirect_sequence.png[Native Redirect Sequence]
+image::../../../../_assets/2bf081823980807b4ec38d65.png[Native Redirect Sequence]
 
 === Management API Redirection
 
 Applications using a protocol not supporting native redirection can query the management API of connection router to get the target broker to redirect.
 If the API returns a target broker the client connects to it otherwise the client can query the API again.
 
-image::https://raw.githubusercontent.com/apache/activemq-artemis/636c1c01638e36f34c6bd2e245ef380463b7a704/docs/user-manual/images/management_api_redirect_sequence.png[Management API Redirect Sequence]
+image::../../../../_assets/3b3f3d7229a87685c7826e28.png[Management API Redirect Sequence]
 
 The relevant `ConnectionRouterControl` MBean is named like:
 

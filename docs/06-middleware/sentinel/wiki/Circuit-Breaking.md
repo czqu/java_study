@@ -2,7 +2,7 @@
 
 Circuit breaking provides stability and prevents cascading failures in distributed systems.
 
-![chain](https://user-images.githubusercontent.com/9434884/62410811-cd871680-b61d-11e9-9df7-3ee41c618644.png)
+![chain](../../../_assets/e1b067515915779de1f919b9.webp)
 
 > Note: This document is for Sentinel 1.8.0 or above.
 

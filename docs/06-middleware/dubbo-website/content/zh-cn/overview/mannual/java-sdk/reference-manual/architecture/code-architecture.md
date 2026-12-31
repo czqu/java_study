@@ -18,7 +18,7 @@ weight: 2
 
 ## 整体设计
 
-![/dev-guide/images/dubbo-framework.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-framework.jpg)
+![/dev-guide/images/dubbo-framework.jpg](../../../../../../../../../_assets/2316abdb55cd83f8fd3b1a82.webp)
 
 图例说明：
 
@@ -50,7 +50,7 @@ weight: 2
 
 ## 模块分包
 
-![/dev-guide/images/dubbo-modules.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-modules.jpg)
+![/dev-guide/images/dubbo-modules.jpg](../../../../../../../../../_assets/313a2955a71c16477c5865cf.webp)
 
 模块说明：
 
@@ -72,7 +72,7 @@ weight: 2
 
 ## 依赖关系
 
-![/dev-guide/images/dubbo-relation.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-relation.jpg)
+![/dev-guide/images/dubbo-relation.jpg](../../../../../../../../../_assets/6a785a1cbd6c7f0a8abe0704.webp)
 
 图例说明：
 
@@ -85,19 +85,19 @@ weight: 2
 
 展开总设计图的红色调用链，如下：
 
-![/dev-guide/images/dubbo-extension.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-extension.jpg)
+![/dev-guide/images/dubbo-extension.jpg](../../../../../../../../../_assets/24680d7b7969c95934b93ab5.webp)
 
 ## 暴露服务时序
 
 展开总设计图右边服务提供方暴露服务的蓝色初始化链，时序图如下：
 
-![/dev-guide/images/dubbo-export.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-export.jpg)
+![/dev-guide/images/dubbo-export.jpg](../../../../../../../../../_assets/bdf8016f7aafd0bc9ee9f497.webp)
 
 ## 引用服务时序
 
 展开总设计图左边服务消费方引用服务的绿色初始化链，时序图如下：
 
-![/dev-guide/images/dubbo-refer.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/dev/dubbo-refer.jpg)
+![/dev-guide/images/dubbo-refer.jpg](../../../../../../../../../_assets/1c17710465266f06ebde8552.webp)
 
 ## 领域模型
 

@@ -102,11 +102,11 @@ From version 0.11.0 Apollo Administrator has added a page to delete applications
 
 Page entry :
 
-![delete-app-cluster-namespace-entry](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/delete-app-cluster-namespace-entry.png)
+![delete-app-cluster-namespace-entry](../../../../../_assets/89693b2744d160bc5616a8d4.webp)
 
 Page details :
 
-![delete-app-cluster-namespace-detail](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/delete-app-cluster-namespace-detail.png)
+![delete-app-cluster-namespace-detail](../../../../../_assets/862dab8e096dd2b10b04fe59.webp)
 
 ### 6. How to solve the problem of getting inaccurate IP due to multiple NICs on the client side?
 
@@ -200,7 +200,7 @@ The project members here are
 
 The configuration is very simple, after logging in with the super administrator account, go to `Administrator Tools - System Parameters` page to add or modify `configView.memberOnly.envs` configuration items.
 
-![configView.memberOnly.envs](https://user-images.githubusercontent.com/837658/46456519-c155e100-c7e1-11e8-969b-8f332379fa29.png)
+![configView.memberOnly.envs](../../../../../_assets/b63aa6a688317c7f4d2ef2b7.webp)
 
 ### 13. How to put apollo in a separate tomcat to run?
 

@@ -101,7 +101,7 @@ link:{doc-javadoc-url}org/hibernate/StatelessSession.html[`StatelessSession`], w
 
 Hibernate also offers a range of SPIs for frameworks and libraries which extend or integrate with Hibernate, but we're not interested in any of that stuff here.
 
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/introduction/images/api-overview.png[API overview,width=700,align="center"]
+image::../../../../../../../_assets/f857594d7892898d88a184e9.webp[API overview,width=700,align="center"]
 
 Before JPA 4, many teams chose to write their program in terms of `Session` and `SessionFactory`, to take advantage of the larger feature set accessible via these APIs.
 Other teams chose to maximize portability to other implementations of JPA by, wherever reasonable, writing code in terms of  `EntityManager` and `EntityManagerFactory`, falling back to the native APIs only where necessary.

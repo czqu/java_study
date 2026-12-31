@@ -32,7 +32,7 @@ In plain words
 
 Flowchart
 
-![Serialized LOB flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/serialized-lob/etc/serialized-lob-flowchart.png)
+![Serialized LOB flowchart](../../../_assets/926a21a642ccd6fed7b17775.webp)
 
 ## Programmatic Example of Serialized LOB Pattern in Java
 

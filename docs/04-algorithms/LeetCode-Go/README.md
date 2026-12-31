@@ -7,21 +7,21 @@
 
 
 <p align='center'>
-<img src='https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/logo.png'>
+<img src='../../_assets/e898883857fb74075c72abe6.webp'>
 </p>
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/static/wechat-qr-code.png)
+![](../../_assets/8e4115f59eecf38be69f74c7.webp)
 
 <p align='center'>
 <a href="https://github.com/halfrost/LeetCode-Go/releases/" rel="nofollow"><img alt="GitHub All Releases" src="https://img.shields.io/github/downloads/halfrost/LeetCode-Go/total?label=PDF%20downloads"></a>
 <img src="https://img.shields.io/badge/Total%20Word%20Count-1049299-success">
-<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/deploy.yml" rel="nofollow"><img src="https://github.com/halfrost/LeetCode-Go/actions/workflows/deploy.yml/badge.svg?branch=master" alt="Deploy Status"></a>
-<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/test.yml" rel="nofollow"><img src="https://github.com/halfrost/LeetCode-Go/actions/workflows/test.yml/badge.svg?branch=master" alt="Go Test Status"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/deploy.yml" rel="nofollow"><img src="../../_assets/8b913830ee51f1bc7f74a698.svg" alt="Deploy Status"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/actions/workflows/test.yml" rel="nofollow"><img src="../../_assets/cdb3b9b096ea290615eb490f.svg" alt="Go Test Status"></a>
 <a href="https://goreportcard.com/report/github.com/halfrost/LeetCode-Go" rel="nofollow"><img src="https://goreportcard.com/badge/github.com/halfrost/LeetCode-Go"></a>
 <img src="https://img.shields.io/badge/runtime%20beats-100%25-success">
 <a href="https://codecov.io/gh/halfrost/LeetCode-Go"><img src="https://codecov.io/gh/halfrost/LeetCode-Go/branch/master/graph/badge.svg" /></a>
 <img alt="Go Version" src="https://img.shields.io/github/go-mod/go-version/halfrost/LeetCode-Go?label=Go&color=26C2F0">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=halfrost.LeetCode-Go">
+<img src="../../_assets/6a5163a97bce4a62b9f194ba.svg">
 </p>
 
 <p align='center'>
@@ -40,22 +40,22 @@
 The solution e-book *LeetCode Cookbook*, with Progressive Web App and Dark Mode support — <a href="https://books.halfrost.com/leetcode/" rel="nofollow">Online Reading</a>
 
 <p align='center'>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_Safari_0.png"></a>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_Chrome_PWA.png"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/f5e6c931c48085ead5591156.webp"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/5498ec3b302b930dc7dcdf2b.webp"></a>
 </p>
 
 Offline PDF edition of the e-book *LeetCode Cookbook* — <a href="https://github.com/halfrost/LeetCode-Go/releases/" rel="nofollow">Download here</a>
 
 <p align='center'>
-<a href="https://github.com/halfrost/LeetCode-Go/releases/"><img src="https://img.halfrost.com/Leetcode/Cookbook.png"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/releases/"><img src="../../_assets/4bc93395e164d3a6caf8e555.webp"></a>
 </p>
 
 Install the PWA edition of *LeetCode Cookbook* to your home screen from an iOS / Android browser and study anytime.
 
 <p align='center'>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_PWA_iPad.png"></a>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_PWA_iPad_example1__.png"></a>
-<a href="https://books.halfrost.com/leetcode/"><img src="https://img.halfrost.com/Leetcode/Cookbook_PWA_iPad_example2__.png"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/f5233916512a0aa5685178cb.webp"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/05e591ce0b787a24d59471e5.webp"></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/40a4e70b7ec330d001f607fc.webp"></a>
 </p>
 
 
@@ -63,7 +63,7 @@ Install the PWA edition of *LeetCode Cookbook* to your home screen from an iOS /
 
 > Topics marked with ✅ have all their problems completed; those without the mark still have problems left to solve.
 
-<a href="https://books.halfrost.com/leetcode/"><img src="https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/website/static/logo.png" alt="logo" height="550" align="right" /></a>
+<a href="https://books.halfrost.com/leetcode/"><img src="../../_assets/208d4999f06e8b867b37a1c2.webp" alt="logo" height="550" align="right" /></a>
 
 * [Array](#array)
 * [String](#string)
@@ -2608,7 +2608,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Strin
 
 ## Two Pointers
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Two_pointers.png)
+![](../../_assets/69dd10096ebda97bc9f59cb1.png)
 
 - The classic two-pointer sliding-window pattern. Keep moving the right pointer rightward until it can no longer move (the exact condition depends on the problem). Once the right pointer reaches the far right, start moving the left pointer to release the window's left boundary. Problems 3, 76, 209, 424, 438, 567, 713, 763, 845, 881, 904, 978, 992, 1004, 1040, 1052.
 
@@ -2637,7 +2637,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Two_P
 
 ## Linked List
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Linked_List.png)
+![](../../_assets/8a59a229da676dea34a77b69.png)
 
 
 - Cleverly introduce a dummy head node to make the traversal logic more uniform.
@@ -2657,7 +2657,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Linke
 
 ## Stack
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Stack.png)
+![](../../_assets/0ca5449532291c6323d527b6.png)
 
 - Parentheses-matching problems and the like. Problems 20, 921, 1021.
 - Basic stack pop and push operations. Problems 71, 150, 155, 224, 225, 232, 946, 1047.
@@ -2685,7 +2685,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Dynam
 
 ## Backtracking
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Backtracking.png)
+![](../../_assets/cc20c1e5d1d46ad5b9165507.png)
 
 - Permutation problems. Problems 46, 47, 60, 526, 996.
 - Combination problems. Problems 39, 40, 77, 216.
@@ -2946,7 +2946,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Hash_
 
 ## Sort
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Sort.png)
+![](../../_assets/ea4b7d03db52462f702af3b4.png)
 
 - Develop a deep understanding of multi-way quicksort. Problem 75.
 - Sorting a linked list: insertion sort (Problem 147) and merge sort (Problem 148).
@@ -2960,7 +2960,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Sorti
 
 ## Bit Manipulation
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Bit_Manipulation.png)
+![](../../_assets/94074825ec648eebd205c5f9.png)
 
 - Properties of XOR. Problems 136, 268, 389, 421.
 
@@ -2999,7 +2999,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Bit_M
 
 ## Union Find
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Union_Find.png)
+![](../../_assets/1274e76bd93b9bf7be9da483.png)
 
 - Use the union-find idea flexibly and get comfortable with the union-find [template](https://github.com/halfrost/LeetCode-Go/blob/master/template/UnionFind.go). The template offers two implementations: one with path compression + union by rank, and one that tracks the size of each set + the largest set size; each has its own use cases. Problems that fit the first template: 128, 130, 547, 684, 721, 765, 778, 839, 924, 928, 947, 952, 959, 990. Problems that fit the second template: 803, 952. In Problem 803, union by rank and counting set sizes are where time gets tight; skip these optimizations and you'll TLE.
 - Union-Find is an idea; some problems require applying it flexibly rather than blindly reusing the template, e.g. Problem 399, a stringUnionFind built on the union-find idea. Here each node is keyed by strings and a map rather than plain integer node IDs.
@@ -3015,7 +3015,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Union
 
 ## Sliding Window
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Sliding_Window.png)
+![](../../_assets/d82a1c3347a264d50241df12.png)
 
 - The classic two-pointer sliding-window pattern. Keep moving the right pointer rightward until it can no longer move (the exact condition depends on the problem). Once the right pointer reaches the far right, start moving the left pointer to release the window's left boundary. Problems 3, 76, 209, 424, 438, 567, 713, 763, 845, 881, 904, 978, 992, 1004, 1040, 1052.
 
@@ -3040,7 +3040,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Slidi
 
 ## Segment Tree
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Segment_Tree.png)
+![](../../_assets/c3dddd53ebd1398e3868d5e6.png)
 
 - The classic array-based segment-tree implementation. The pushUp logic for merging two nodes is abstracted out, so it can support arbitrary operations (common ones: addition, max, min, etc.). Problems 218, 303, 307, 699.
 - The classic counting segment tree. Problems 315, 327, 493.
@@ -3073,7 +3073,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Segme
 
 ## Binary Indexed Tree
 
-![](https://raw.githubusercontent.com/halfrost/LeetCode-Go/1dde49c8ab37a08f21a4fb249d7bd90af4a9c58e/topic/Binary_Indexed_Tree.png)
+![](../../_assets/da7a38105b2c1d62e712219e.png)
 
 Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Binary_Indexed_Tree/)
 
@@ -3081,7 +3081,7 @@ Problems List in [there](https://books.halfrost.com/leetcode/en/ChapterTwo/Binar
 ----------------------------------------------------------------------------------------
 
 <p align='center'>
-<a href="https://github.com/halfrost/LeetCode-Go/releases/tag/Special"><img src="https://img.halfrost.com/Leetcode/ACM-ICPC_Algorithm_Template.png"></a>
+<a href="https://github.com/halfrost/LeetCode-Go/releases/tag/Special"><img src="../../_assets/37a2863f6fed25d005283934.webp"></a>
 </p>
 
 Thank you for reading this far — here's a bonus. You can download my [ACM-ICPC Algorithm Template](https://github.com/halfrost/LeetCode-Go/releases/tag/Special/).
@@ -3096,5 +3096,5 @@ The **code** in this repository (all Go solutions) is licensed under the [MIT Li
 
 Thanks for your Star！
 
-[![Star History Chart](https://api.star-history.com/chart?repos=halfrost/LeetCode-Go&type=date&legend=top-left&sealed_token=EQkNj9wWdqUge56cVafCkwjphuAeZuxwsNNiR0KstjGR4b5wfg5byc4GRkcJHWsW1L0oXyq9peCFb-COlsFW6k-WoKEZX6bA6tHyv0YGQl9qIl0GmgFo6movMRy7LzJhMwZW_zPMT0oXVZ2SQQdzSumyKiFE0lmZZy3dvlRPtTpg0pr2Uh13bYdXH_y7)](https://www.star-history.com/?type=date&repos=halfrost%2FLeetCode-Go)
+[![Star History Chart](../../_assets/0d3d6901a7f0681469cc21ee.svg)](https://www.star-history.com/?type=date&repos=halfrost%2FLeetCode-Go)
 

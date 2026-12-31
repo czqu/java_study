@@ -169,7 +169,7 @@
 
 - 在 IntelliJ IDEA 上调用 profile 简单，如下图勾选对应的复选框即可，可以多选。
 
-![IntelliJ IDEA 配合 Maven 的一些技巧](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/xxii-f-maven-skill-introduce.jpg)
+![IntelliJ IDEA 配合 Maven 的一些技巧](../../_assets/474c2f594e54fe15ba3a3fa9.webp)
 
 - 只使用 aliyun 仓库可以这样配置 settings.xml：
 

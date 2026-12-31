@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Business Delegate sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/business-delegate/etc/business-delegate-sequence-diagram.png)
+![Business Delegate sequence diagram](../../../_assets/d01aaeb02138e5be715ddbe8.webp)
 
 ## Programmatic Example of Business Delegate Pattern in Java
 

@@ -26,7 +26,7 @@ JDK 24 共有 24 个新特性，这篇文章会挑选其中较为重要的一些
 
 下图是从 JDK 8 到 JDK 25 每个版本的更新带来的新特性数量和更新时间：
 
-![](https://oss.javaguide.cn/github/javaguide/java/new-features/jdk8~jdk24.png)
+![](../../../../../_assets/9787b275b7d69ffe1dc99898.webp)
 
 ## JEP 478: Key Derivation Function API（密钥派生函数 API，预览）
 
@@ -135,7 +135,7 @@ ScopedValue.where(V, <value>)
 
 例如，虚拟线程 A 持有 `synchronized` 锁，正在等待支持卸载的网络读取。从 JDK 24 起，单纯持有这把锁不会再固定载体线程。A 可以卸载并继续持有锁，载体线程可以去运行不需要这把锁的 B。调用本地方法等情况仍可能导致固定。
 
-![在 synchronized 内等待网络读取时，JDK 21 至 23 的虚拟线程 A 可能固定载体，JDK 24 起 A 通常可卸载，载体可运行不争用该锁的 B](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/concurrent/images/virtual-thread/virtual-thread-unmount.svg)
+![在 synchronized 内等待网络读取时，JDK 21 至 23 的虚拟线程 A 可能固定载体，JDK 24 起 A 通常可卸载，载体可运行不争用该锁的 B](../../../../../_assets/c5d2a1fbfec51a3dbe4cfc96.svg)
 
 ## JEP 493: Linking Run-Time Images Without JMOD Files（在没有 JMOD 文件的情况下链接运行时镜像）
 

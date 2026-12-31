@@ -37,7 +37,7 @@ Most messaging systems support both the pub/sub and message queue models in thei
 
 Sequence diagram
 
-![Publish-Subscribe sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/publish-subscribe/etc/publish-subscribe-sequence-diagram.png)
+![Publish-Subscribe sequence diagram](../../../_assets/82714f08ce2560d7fdccc189.webp)
 
 ## Programmatic Example of Publish-Subscribe Pattern in Java
 

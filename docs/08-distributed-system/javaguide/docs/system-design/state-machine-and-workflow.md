@@ -74,7 +74,7 @@ head:
 
 假设本轮要等检测任务 `D7` 和拍照任务 `P7` 都成功。下面两种情况各收到了两条成功通知，只有第二种能创建入库任务。
 
-![同一轮内，检测 D7 重复通知仍须等待拍照 P7，两项都成功才创建一个入库任务](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/system-design/images/state-machine-and-workflow/workflow-parallel-task-join.svg)
+![同一轮内，检测 D7 重复通知仍须等待拍照 P7，两项都成功才创建一个入库任务](../../../../_assets/038b132b0e037180cefda7de.svg)
 
 只用唯一约束可以防止重复创建后续任务，却不能保证流程一定被推进：两个并发事务如果各自看不到对方刚完成的任务，都可能判断“条件未满足”。因此，还需要统一的汇聚并发控制，并能在进程中断后通过事件重投或恢复扫描重新检查。
 
@@ -95,7 +95,7 @@ head:
 
 例如，把任务的完成状态和待发送事件 `E1` 一起提交。即使投递进程中途退出，恢复后也能找到 `E1`，下游则用事件 ID 去重。
 
-![业务数据与待发事件一起提交，发送前退出可以补发，发送后未标记成功则可能重复投递](https://oss.javaguide.cn/projects/shared/transactional-outbox-recovery.webp)
+![业务数据与待发事件一起提交，发送前退出可以补发，发送后未标记成功则可能重复投递](../../../../_assets/8a914687c02f1c56b854641d.webp)
 
 流程引擎管理执行进度，并不能自动把多个业务系统合成一个原子事务。跨服务一致性可继续阅读 [分布式事务](../distributed-system/distributed-transaction.md)。
 

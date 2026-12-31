@@ -11,7 +11,7 @@
 
 ## 核心思想
 
-![架构图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/controller_design_1.png)
+![架构图](../../../../../_assets/b3a965a3ffbd40cccedfb965.webp)
 
 如图是 Controller 模式的核心架构，介绍如下：
 
@@ -22,7 +22,7 @@
 
 ## DLedgerController 核心设计
 
-![image-20220605213143645](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/quick-start/controller.png)
+![image-20220605213143645](../../../../../_assets/5a6f4b261baeb23bc703c181.webp)
 
 如图是 DledgerController 的核心设计：
 
@@ -119,7 +119,7 @@ nextTransferFromWhere + size > currentTransferEpochEndOffset，则将 selectMapp
 
 1.AutoSwitchHaClient (Slave) 会向 Master 发送 HandShake 包，如下：
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/controller_design_3.png)
+![示意图](../../../../../_assets/fe8d699b72c63a06363a4ff1.webp)
 
 `current state(4byte) + Two flags(4byte) + slaveBrokerId(8byte)`
 
@@ -131,7 +131,7 @@ nextTransferFromWhere + size > currentTransferEpochEndOffset，则将 selectMapp
 
 2.AutoSwitchHaConnection (Master) 会向 Slave 回送 HandShake 包，如下：
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/controller_design_4.png)
+![示意图](../../../../../_assets/30bb2969e35554d75d777861.webp)
 
 `current state(4byte) + body size(4byte) + offset(8byte) + epoch(4byte) + body`
 
@@ -147,7 +147,7 @@ Slave 收到 Master 回送的包后，就会在本地进行上文阐述的日志
 
 1.AutoSwitchHaConnection (Master) 会不断的往 Slave 发送日志包，如下：
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/controller_design_5.png)
+![示意图](../../../../../_assets/a808c37072adc75558500323.webp)
 
 `current state(4byte) + body size(4byte) + offset(8byte) + epoch(4byte)  + epochStartOffset(8byte) + additionalInfo(confirmOffset) (8byte)+ body`
 
@@ -161,7 +161,7 @@ Slave 收到 Master 回送的包后，就会在本地进行上文阐述的日志
 
 2.AutoSwitchHaClient (Slave) 会向 Master 发送 ACK 包：
 
-![示意图](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/cn/image/controller/controller_design_6.png)
+![示意图](../../../../../_assets/203ebd59fece4a0bb57ba8c1.png)
 
 ` current state(4byte) + maxOffset(8byte)`
 

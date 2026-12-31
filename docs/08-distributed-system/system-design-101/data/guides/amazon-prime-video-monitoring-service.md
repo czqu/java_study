@@ -11,7 +11,7 @@ tags:
   - "System Design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0328-serverless-to-monolithic.jpeg)
+![](../../../../_assets/ca82d79e2ef18b6b3dd26780.webp)
 
 Why did Amazon Prime Video monitoring move **from serverless to monolithic**? How can it save 90% cost?
 

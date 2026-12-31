@@ -59,7 +59,7 @@ significativamente en el caso de un gran número de objetos.
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/spatial-partition/etc/spatial-partition.urm.png "Spatial Partition pattern class diagram")
+![alt text](../../../../../_assets/2f94e93d0b537b8b7f22aab2.webp "Spatial Partition pattern class diagram")
 
 ## Aplicabilidad
 

@@ -8,7 +8,7 @@
 
 我们在学习某项新技术的时候，一定是有`目标`的，有`目标`的学习才不是瞎忙。比如说我学习Vue的目标是啥，其实就是`做个后台管理系统的前端界面`，就是长下面这样的！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_01.png)
+![](../../../../_assets/62b8246ad7169de821b2835b.webp)
 
 做前端有很多技术，最流行的无外乎这三个：Vue、React、Angular，但是我为什么选择了Vue呢？起初的时候这三种都研究了下，首先研究的是React，但是看了一下语法，感觉和自己以前的习惯不太符合（以前学过一点JavaScript）就没选它，Angular倒是研究了一整子，用了一段时间TypeScript还是不太习惯，最终还是选择了Vue。
 
@@ -26,7 +26,7 @@
 
 刚开始学习的时候只看`教程`这块即可：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_02.png)
+![](../../../../_assets/fef6ca469a0f5ee18ac5001f.webp)
 
 说说我看文档时的一些思考吧，核心是以`理解`为主，难以理解的内容可以暂时跳过。不需要去死磕一些难以理解的部分，有可能你当时死磕的东西以后根本用不上。快速把文档看一遍，扩充你对这门新技术的认知才是最重要的。你对新技术认知越足，你就越能更好地去运用它。
 
@@ -36,23 +36,23 @@
 
 怎么找到这个项目呢？直接去Github上面找就可以了，直接搜索关键字`Vue`，按`Star数最多`排行！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_03.png)
+![](../../../../_assets/152dd3e28b5b1bf85ac49161.webp)
 
 于是我们就找到了`vue-element-admin`这个开源项目：https://github.com/PanJiaChen/vue-element-admin
 
 一般这种前端项目都会有在线预览的地址，我们先看下：https://panjiachen.github.io/vue-element-admin
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_04.png)
+![](../../../../_assets/43d5dfd42d27ff1e35090966.webp)
 
 这个项目和我们的目标很符合，不过看着太复杂了，我们刚刚学完Vue的基础，学它就和劝退差不多了。算了我们还是先去它的官方文档上面看看：https://panjiachen.gitee.io/vue-element-admin-site/zh/guide/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_05.png)
+![](../../../../_assets/d515c17dffb68e236681258b.webp)
 
 我们可以发现原来还有一个叫`vue-admin-template`的基础模板项目：https://github.com/PanJiaChen/vue-admin-template
 
 看了一下它的预览页面，发现这个比上面的简单多了，就决定是它了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_06.png)
+![](../../../../_assets/1ff4a0f0cf56c87d39358239.webp)
 
 ## 扩充知识面
 
@@ -138,7 +138,7 @@ https://vuex.vuejs.org/zh/
 
 https://github.com/PanJiaChen/vue-admin-template/blob/master/README-zh.md
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_07.png)
+![](../../../../_assets/56f66cb67f1bc4af4392a789.webp)
 
 学习了目标项目的整套技术栈，同时看过了它的配套教程文章，看懂源码应该不是难事了，接下来就是看一遍该项目源码了。
 
@@ -154,7 +154,7 @@ https://github.com/PanJiaChen/vue-admin-template/blob/master/README-zh.md
 
 这里我推荐大家自行实现下我的商品和订单模块，这两个模块最复杂，只要能实现这两个模块，其他的就都能实现了，使用Vue开发一整套后台管理系统也不在话下了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/vue_learning_08.png)
+![](../../../../_assets/994fe6c4e8844a2b8701411d.webp)
 
 ## 总结
 

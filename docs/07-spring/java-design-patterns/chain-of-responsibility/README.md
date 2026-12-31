@@ -37,7 +37,7 @@ Wikipedia says
 
 Flowchart
 
-![Chain of Responsibility flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/chain-of-responsibility/etc/chain-of-responsibility-flowchart.png)
+![Chain of Responsibility flowchart](../../../_assets/a316ed6a8c47339878128b8a.webp)
 
 ## Programmatic Example of Chain of Responsibility Pattern
 

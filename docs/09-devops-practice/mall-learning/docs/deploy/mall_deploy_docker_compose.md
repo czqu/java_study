@@ -194,7 +194,7 @@ services:
 docker-compose -f docker-compose-env.yml up -d
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_03.png)
+![](../../../../_assets/8aefc3eb46d7349a8913c4c1.png)
 
 ### 对依赖服务进行以下设置
 
@@ -254,25 +254,25 @@ docker restart logstash
 
 - 访问管理页面地址：http://192.168.3.101:15672
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_05.png)
+![](../../../../_assets/78dad8ac413bbe569232502a.png)
 
 - 输入账号密码并登录：guest guest
 
 - 创建帐号并设置其角色为管理员：mall mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_06.png)
+![](../../../../_assets/2fd308c9b9819620ab44566e.png)
 
 - 创建一个新的虚拟host为：/mall
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_07.png)
+![](../../../../_assets/9a7bf37bc9f7034808116169.png)
 
 - 点击mall用户进入用户配置页面
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_08.png)
+![](../../../../_assets/309462aed2e82e2a26d8d22c.png)
 
 - 给mall用户配置该虚拟host的权限
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_09.png)
+![](../../../../_assets/782ca72cb02dcdc8eb88ae42.png)
 
 ### 执行docker-compose-app.yml脚本
 
@@ -329,7 +329,7 @@ services:
 docker-compose -f docker-compose-app.yml up -d
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_04.png)
+![](../../../../_assets/3f9f5022b1d474f19b069707.png)
 
 ### 开启防火墙即可在其他主机上访问所有服务
 
@@ -339,9 +339,9 @@ systemctl stop firewalld
 
 ### 至此所有服务已经正常启动
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_01.png)
+![](../../../../_assets/cafc127e2d4acda199d219cc.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/mall_docker_compose_02.png)
+![](../../../../_assets/6f3d93ef1025a6a598488756.png)
 
 ## 公众号
 

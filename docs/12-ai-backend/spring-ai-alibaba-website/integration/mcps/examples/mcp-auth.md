@@ -170,6 +170,6 @@ public class HttpClientConfig {
 ## 验证
 
 当 mcp client 侧携带对应请求头 kv 对`{token-1:yingzi-1}`时，通过，否则将不予连接
-![mcp-auth-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-auth-1.png)
+![mcp-auth-1](../../../../../_assets/6097168e5d9ffe014485dda5.webp)
 
-![mcp-auth-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/base/mcp/mcp-auth-2.png)
+![mcp-auth-2](../../../../../_assets/7f12baad5cc96f8e8efc7483.webp)

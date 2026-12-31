@@ -915,7 +915,7 @@ ConfigDB and PortalDB are not put into idc1 or idc2 in the diagram, you need to 
 
 In ctrip, We deployment strategy is as follows.
 
-![Deployment](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-deployment.png)
+![Deployment](../../../../../_assets/913ad058e46f3b7292ab5993.webp)
 
 * Portal is deployed in the server room of the production environment, through which the configuration of FAT, UAT, PRO and other environments are managed directly
 * Meta Server, Config Service and Admin Service are deployed separately in each environment, using separate databases
@@ -926,5 +926,5 @@ In ctrip, We deployment strategy is as follows.
 
 Sample deployment diagram contributed by [@lyliyongblue](https://github.com/lyliyongblue) (we recommend right-clicking a new window to open a larger version).
 
-![Deployment](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/lyliyongblue-apollo-deployment.png)
+![Deployment](../../../../../_assets/b184c2faefddebae11b0ec94.png)
 

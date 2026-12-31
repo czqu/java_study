@@ -14,7 +14,7 @@ tag:
 تحتوي وحدات المعالجة المركزية الحديثة على ذاكرات تخزين مؤقت لتسريع الوصول إلى الذاكرة. يمكنها الوصول بسرعة أكبر إلى الذاكرة المجاورة لذاكرة تم الوصول إليها مؤخرًا. استفد من ذلك لتحسين الأداء عن طريق زيادة محلية البيانات، من خلال الحفاظ عليها في ذاكرة متجاورة بالترتيب الذي تعالجها فيه.
 
 ## مخطط الفئات
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/data-locality/etc/data-locality.urm.png "Data Locality pattern class diagram")
+![alt text](../../../../../_assets/7d6ca97506f72c160a82c534.webp "Data Locality pattern class diagram")
 
 ## قابلية التطبيق
 

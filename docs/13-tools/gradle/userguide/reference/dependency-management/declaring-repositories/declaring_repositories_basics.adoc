@@ -34,7 +34,7 @@ Popular public repositories include <<#sec:maven-central,Maven Central>> and the
 
 Gradle provides built-in shorthand notations for these widely-used repositories.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/dependency-management-shortcut-repositories.png[]
+image::../../../../../../_assets/ea0d6588ce1f1ab53a584a2c.webp[]
 
 Under the covers, Gradle resolves dependencies from the respective URL of the public repository defined by the shorthand notation.
 All shorthand notations are available via the link:{groovyDslPath}/org.gradle.api.artifacts.dsl.RepositoryHandler.html[RepositoryHandler] API.

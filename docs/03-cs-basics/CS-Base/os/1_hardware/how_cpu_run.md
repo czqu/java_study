@@ -9,7 +9,7 @@ CPU 看了那么多，我们都知道 CPU 通常分为 32 位和 64 位，你知
 不知道也不用慌张，接下来就循序渐进的、一层一层的攻破这些问题。
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/程序执行提纲.png)
+![](../../../../_assets/0109476bbe7c50b336f64f10.webp)
 
 ---
 
@@ -20,7 +20,7 @@ CPU 看了那么多，我们都知道 CPU 通常分为 32 位和 64 位，你知
 图灵机长什么样子呢？你从下图可以看到图灵机的实际样子：
 
 
-![图来源自：http://www.kristergustafsson.me/turing-machine/](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/Turing%2Bmachine%2B1.jpeg)
+![图来源自：http://www.kristergustafsson.me/turing-machine/](../../../../_assets/d91456e017d4e014504c8ae2.webp)
 
 图灵机的基本组成如下：
 
@@ -35,25 +35,25 @@ CPU 看了那么多，我们都知道 CPU 通常分为 32 位和 64 位，你知
 
 - 首先，用读写头把「1、2、+」这 3 个字符分别写入到纸带上的 3 个格子，然后读写头先停在 1 字符对应的格子上；
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/图灵机-第一步.png)
+![](../../../../_assets/4cc1d8cce41bd37189e6fdf8.webp)
 
 
 - 接着，读写头读入 1 到存储设备中，这个存储设备称为图灵机的状态；
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/图灵机-第二步.png)
+![](../../../../_assets/3a4ef3c01f5b0f373ade89d8.webp)
 
 - 然后读写头向右移动一个格，用同样的方式把 2 读入到图灵机的状态，于是现在图灵机的状态中存储着两个连续的数字，1 和 2；
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/图灵机-第三步.png)
+![](../../../../_assets/29b5011db8865a043c35a5b8.webp)
 
 - 读写头再往右移动一个格，就会碰到 + 号，读写头读到 + 号后，将 + 号传输给「控制单元」，控制单元发现是一个 + 号而不是数字，所以没有存入到状态中，因为 `+` 号是运算符指令，作用是加和目前的状态，于是通知「运算单元」工作。运算单元收到要加和状态中的值的通知后，就会把状态中的 1 和 2 读入并计算，再将计算的结果 3 存放到状态中；
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/图灵机-第四步.png)
+![](../../../../_assets/99d382d4ad58e6ad628cb6ac.webp)
 
 
 - 最后，运算单元将结果返回给控制单元，控制单元将结果传输给读写头，读写头向右移动，把结果 3 写入到纸带的格子中；
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/图灵机-第五步.png)
+![](../../../../_assets/2f51379a0c96d3aab2160fd4.webp)
 
 
 通过上面的图灵机计算 `1 + 2`  的过程，可以发现图灵机主要功能就是读取纸带格子中的内容，然后交给控制单元识别字符是数字还是运算符指令，如果是数字则存入到图灵机状态中，如果是运算符，则通知运算符单元读取状态中的数值进行计算，计算结果最终返回给读写头，读写头把结果写入到纸带的格子中。
@@ -69,13 +69,13 @@ CPU 看了那么多，我们都知道 CPU 通常分为 32 位和 64 位，你知
 
 最重要的是定义计算机基本结构为 5 个部分，分别是**运算器、控制器、存储器、输入设备、输出设备**，这 5 个部分也被称为**冯诺依曼模型**。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost4/操作系统/Von_Neumann_architecture.svg)
+![](../../../../_assets/7f5c1219757110fc559ce65d.svg)
 
 运算器、控制器是在中央处理器里的，存储器就我们常见的内存，输入输出设备则是计算机外接的设备，比如键盘就是输入设备，显示器就是输出设备。
 
 存储单元和输入输出设备要与中央处理器打交道的话，离不开总线。所以，它们之间的关系如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/冯诺依曼模型.png)
+![](../../../../_assets/84f0eb00357a63b02781cc35.webp)
 
 接下来，分别介绍内存、中央处理器、总线、输入输出设备。
 
@@ -172,7 +172,7 @@ CPU 的位宽最好不要小于线路位宽，比如 32 位 CPU 控制 40 位宽
 
 程序实际上是一条一条指令，所以程序的运行过程就是把每一条指令一步一步的执行起来，负责执行指令的就是 CPU 了。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/CPU执行程序.png)
+![](../../../../_assets/4efdfc11805478a8f48dce7c.webp)
 
 那 CPU 执行程序的过程如下：
 
@@ -203,7 +203,7 @@ CPU 是不认识 `a = 1 + 2` 这个字符串，这些字符串只是方便我们
 
 注意，数据和指令是分开区域存放的，存放指令区域的地方称为「正文段」。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/数据段与正文段.png)
+![](../../../../_assets/e0e0362171961427b424cce1.webp)
 
 编译器会把 `a = 1 + 2` 翻译成 4 条指令，存放到正文段中。如图，这 4 条指令被存放到了 0x100 ~ 0x10c 的区域中： 
 
@@ -226,7 +226,7 @@ CPU 是不认识 `a = 1 + 2` 这个字符串，这些字符串只是方便我们
 
 MIPS 的指令是一个 32 位的整数，高 6 位代表着操作码，表示这条指令是一条什么样的指令，剩下的 26 位不同指令类型所表示的内容也就不相同，主要有三种类型 R、I 和 J。
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/MIPS指令集.png)
+![](../../../../_assets/97cc92effa1febbb155ab343.webp)
 
 一起具体看看这三种类型的含义：
 
@@ -237,7 +237,7 @@ MIPS 的指令是一个 32 位的整数，高 6 位代表着操作码，表示�
 接下来，我们把前面例子的这条指令：「`add` 指令将寄存器 `R0` 和 `R1` 的数据相加，并把结果放入到 `R2`」，翻译成机器码。
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/add的MIPS指令.png)
+![](../../../../_assets/447309edd5dbc08a987765d7.webp)
 
 加和运算 add 指令是属于 R 指令类型：
 
@@ -253,7 +253,7 @@ MIPS 的指令是一个 32 位的整数，高 6 位代表着操作码，表示�
 
 现代大多数 CPU 都使用来流水线的方式来执行指令，所谓的流水线就是把一个任务拆分成多个小任务，于是一条指令通常分为 4 个阶段，称为 4 级流水线，如下图：
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/CPU指令周期.png)
+![](../../../../_assets/db35645a323a7f1437d5b34b.webp)
 
 四个阶段的具体含义：
 
@@ -268,7 +268,7 @@ MIPS 的指令是一个 32 位的整数，高 6 位代表着操作码，表示�
 事实上，不同的阶段其实是由计算机中的不同组件完成的：
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/指令周期工作组件.png)
+![](../../../../_assets/cca315b8f7bdf1755723aa2f.webp)
 
 - 取指令的阶段，我们的指令是存放在**存储器**里的，实际上，通过程序计数器和指令寄存器取出指令的过程，是由**控制器**操作的；
 - 指令的译码过程，也是由**控制器**进行的；
@@ -299,7 +299,7 @@ CPU 的硬件参数都会有 `GHz` 这个参数，比如一个 1 GHz 的 CPU，�
 程序执行的时候，耗费的 CPU 时间少就说明程序是快的，对于程序的 CPU 执行时间，我们可以拆解成 **CPU 时钟周期数（*CPU Cycles*）和时钟周期时间（*Clock Cycle Time*）的乘积**。
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/程序的CPU执行时间公式1.png)
+![](../../../../_assets/3d5cf780b245005850830c39.webp)
 
 时钟周期时间就是我们前面提及的 CPU 主频，主频越高说明 CPU 的工作速度就越快，比如我手头上的电脑的 CPU 是 2.4 GHz 四核 Intel Core i5，这里的 2.4 GHz 就是电脑的主频，时钟周期时间就是 1/2.4G。
 
@@ -311,7 +311,7 @@ CPU 的硬件参数都会有 `GHz` 这个参数，比如一个 1 GHz 的 CPU，�
 对于 CPU 时钟周期数我们可以进一步拆解成：「**指令数 x 每条指令的平均时钟周期数（*Cycles Per Instruction*，简称 `CPI`）**」，于是程序的 CPU 执行时间的公式可变成如下：
 
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/操作系统/程序执行/程序的CPU执行时间公式2.png)
+![](../../../../_assets/9323f546a6f17230ffb68776.webp)
 
 
 因此，要想程序跑的更快，优化这三者即可：
@@ -353,4 +353,4 @@ CPU 的硬件参数都会有 `GHz` 这个参数，比如一个 1 GHz 的 CPU，�
 
 **哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，欢迎微信搜索「小林 coding」，关注后，回复「网络」再送你图解网络 PDF**
 
-![](https://cdn.xiaolincoding.com/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/89a65fc4b7393044c99edc88.webp)

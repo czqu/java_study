@@ -81,7 +81,7 @@ Java 是强类型语言，每个变量都必须声明其类型。Java 提供了 
 | **整数型** | `byte` / `short` / `int` / `long` | 8/16/32/64 bit | `0` | 有符号整数 |
 | **浮点型** | `float` / `double` | 32/64 bit | `0.0` | IEEE 754 浮点数 |
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java基本数据类型.svg)
+![](../../../../../../_assets/585e7140f031d470a0cd5b5b.svg)
 
 ### 特点
 
@@ -141,7 +141,7 @@ public static final String VERSION = "1.0.0";
 
 Java 中支持的操作符类型如下：
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java操作符.svg)
+![](../../../../../../_assets/5d4b4065b134c036c0ecd46e.svg)
 
 ### 操作符分类
 
@@ -194,7 +194,7 @@ int first = arr2[0];  // 获取第一个元素
 arr2[2] = 10;         // 修改第三个元素
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java数组.svg)
+![](../../../../../../_assets/93ad9aeaad1ce71396a51790.svg)
 
 > 👉 扩展阅读：[深入理解 Java 数组](https://dunwu.github.io/waterdrop/pages/ae0740ef/)
 
@@ -224,7 +224,7 @@ enum ErrorCode {
 }
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java枚举.svg)
+![](../../../../../../_assets/3e8556876d2bc57e3eefb78b.svg)
 
 > 👉 扩展阅读：[深入理解 Java 枚举](https://dunwu.github.io/waterdrop/pages/2f0a1ca4/)
 
@@ -242,7 +242,7 @@ public static int add(int a, int b) {
 int result = add(3, 5);  // result = 8
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2022/01/2dc621e5218e41ab9e8dd3e07e337a80.png)
+![](../../../../../../_assets/6752c76960f694f466adb7a4.webp)
 
 > 👉 扩展阅读：[深入理解 Java 方法](https://dunwu.github.io/waterdrop/pages/e70c4bf9/)
 
@@ -266,7 +266,7 @@ graph TB
     D --> D3[return]
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java控制语句.svg)
+![](../../../../../../_assets/98da1576e7ff09f3d5243442.svg)
 
 > 👉 扩展阅读：[Java 控制语句](https://dunwu.github.io/waterdrop/pages/36fd1ce8/)
 
@@ -289,9 +289,9 @@ graph TB
     C2 --> C2c[ClassCastException]
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java异常框架.svg)
+![](../../../../../../_assets/464b3ebd9953a7717260b59f.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java异常.svg)
+![](../../../../../../_assets/d274bf48e795cb7bac0b0ac1.svg)
 
 > 👉 扩展阅读：[深入理解 Java 异常](https://dunwu.github.io/waterdrop/pages/07ac0613/)
 
@@ -312,7 +312,7 @@ Box<String> stringBox = new Box<>();
 stringBox.setValue("Hello");  // 类型安全
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java泛型.svg)
+![](../../../../../../_assets/399685102ec7035347b2d969.svg)
 
 > 👉 扩展阅读：[深入理解 Java 泛型](https://dunwu.github.io/waterdrop/pages/ddc68bb5/)
 
@@ -335,9 +335,9 @@ graph TB
     D --> D2[CGLIB 动态代理]
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java反射.svg)
+![](../../../../../../_assets/c0badef047e34b7f7b09538a.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java代理.svg)
+![](../../../../../../_assets/91ab44f9a14d777a8fef44c3.svg)
 
 > 👉 扩展阅读：[深入理解 Java 反射和动态代理](https://dunwu.github.io/waterdrop/pages/6ef470ed/)
 
@@ -358,13 +358,13 @@ public @interface Log {
 }
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/注解简介.svg)
+![](../../../../../../_assets/efa37d50d06acf14871da910.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/元注解.svg)
+![](../../../../../../_assets/b9736c384795b75b1333c62e.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/内置注解.svg)
+![](../../../../../../_assets/839ae2f7bb8cfd561444d31c.svg)
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/自定义注解.svg)
+![](../../../../../../_assets/b1f6456bb80e4271f777310c.svg)
 
 > 👉 扩展阅读：[深入理解 Java 注解](https://dunwu.github.io/waterdrop/pages/56a4a49d/)
 
@@ -380,7 +380,7 @@ graph LR
     B -->|传输| D[网络]
 ```
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java序列化.svg)
+![](../../../../../../_assets/2d17d6c155db32f02ad3362c.svg)
 
 ### 序列化要点
 

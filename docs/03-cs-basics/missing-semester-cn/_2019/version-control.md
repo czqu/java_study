@@ -320,7 +320,7 @@ if your push is rejected, what do you do?
 
 # Further reading
 
-[![XKCD on git](https://imgs.xkcd.com/comics/git.png)](https://xkcd.com/1597/)
+[![XKCD on git](../../../_assets/5cfa73ca8325e0636dc9e934.webp)](https://xkcd.com/1597/)
 
  - [Learn git branching](https://learngitbranching.js.org/)
  - [How to explain git in simple words](https://smusamashah.github.io/blog/2017/10/14/explain-git-in-simple-words)

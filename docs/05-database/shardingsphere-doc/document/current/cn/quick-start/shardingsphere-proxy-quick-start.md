@@ -2,7 +2,7 @@
 
 ## 应用场景
 
-![shardingsphere-proxy](https://shardingsphere.apache.org/document/current/img/shardingsphere-proxy_v2.png)
+![shardingsphere-proxy](../../../../../../_assets/9a588192cebe13948dae6110.webp)
 
 ShardingSphere-Proxy 的定位为透明化的数据库代理，理论上支持任何使用 MySQL、PostgreSQL、openGauss 和 Firebird 协议的客户端操作数据，对异构语言、运维场景更友好。
 

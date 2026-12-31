@@ -30,7 +30,7 @@ ReplacingMergeTree 还允许指定一个 `deleted` 列。该列的值只能是 0
 
 <div className="ch-image-md">
   <Frame>
-    ![ReplacingMergeTree 过程](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/postgres-replacingmergetree.webp)
+    ![ReplacingMergeTree 过程](../../../../../../../_assets/d3e54c2b9749f333c30c4df2.webp)
   </Frame>
 </div>
 

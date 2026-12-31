@@ -29,7 +29,7 @@
 
 纯虚数，虚数，实数，复数的关系如下图所示．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/math/images/complex-relation.svg)
+![](../../../../_assets/510531152d6a6800c1f09902.svg)
 
 ## 性质与运算
 

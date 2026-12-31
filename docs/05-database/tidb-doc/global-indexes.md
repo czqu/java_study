@@ -51,7 +51,7 @@ summary: 介绍 TiDB 全局索引的适用场景、优势、使用方法、工�
 
 下图展示了本地索引和全局索引的区别：
 
-![Global Index vs. Local Index](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/global-index-vs-local-index.png)
+![Global Index vs. Local Index](../../_assets/3072609e9f3bfa046bb8876f.webp)
 
 **全局索引的适用场景**：
 
@@ -216,7 +216,7 @@ CREATE TABLE `sbtest` (
 
 下图直观地展示了在使用 `idx` 和 `global_idx` 两个不同索引执行 `SELECT * FROM sbtest WHERE k > 1` 查询语句时，在 RPC 请求和数据流转过程中的差异：
 
-![Mechanism of Global Indexes](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/global-index-mechanism.png)
+![Mechanism of Global Indexes](../../_assets/7e8d3bcb5ef13508451a62be.webp)
 
 ### 编码方式
 

@@ -11,7 +11,7 @@ tags:
   - "Parallelism"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0150-concurrency-is-not-parallelism.png)
+![](../../../../_assets/94cb521042378272fee36235.webp)
 
 In system design, it is important to understand the difference between concurrency and parallelism.
 

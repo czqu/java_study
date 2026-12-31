@@ -19,20 +19,20 @@ category: article
 
 1. **打开百度浏览器，在搜索框输入：阿里巴巴最最近一周股价，根据搜索到的信息绘制最近一周的股价趋势图并保存到本地目录。**
 
-![spring ai alibaba openmanus](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/manus/case1.png)
+![spring ai alibaba openmanus](../../../_assets/b06b924c6baa8ec3f271293a.webp)
 
 2. **我计划在接下来的五一劳动节假期到韩国旅行，行程是从杭州出发到韩国首尔，总预算为10000元。我想体验韩国的风土人情、文化、普通老百姓的生活，总行程计划为5天。请提供详细的行程并制作成一个简单的HTML旅行手册，其中包含地图、景点描述、基本的韩语短语和旅行提示，以供我在整个旅程中参考。**
 
-![spring ai alibaba openmanus](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/manus/case2.png)
+![spring ai alibaba openmanus](../../../_assets/cfe46328b0ea189db0abc3bb.webp)
 
 3. **在本机的/tmp/docs目录下有一些中文文档 ，请依次将这些文档翻译为中文并保存到一个独立文件，将新生成的文件都存放到/tmp/endocs目录下**
 
-![spring ai alibaba openmanus](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/manus/case3.png)
+![spring ai alibaba openmanus](../../../_assets/3d61c8ff4b0a5d5daf0fbee8.webp)
 
 ## 总体架构与原理
 Spring AI Alibaba Openmanus 与 Python 版本 OpenManus 设计理念相似，其总体架构如下图所示。
 
-![spring ai alibaba openmanus architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/manus/arch.png)
+![spring ai alibaba openmanus architecture](../../../_assets/74e993004f12c9c77fee6686.webp)
 
 分析上图架构，我们可以把它看作是一款多 Agent 智能自动协作实现，其中：
 
@@ -52,7 +52,7 @@ Spring AI Alibaba Openmanus 与 Python 版本 OpenManus 设计理念相似，其
 ### Spring AI Alibaba 未来规划与解决方案
 Spring AI Alibaba 是面向 Java 开发者的开源 AI 应用开发框架，它与 Spring 生态完美适配，可以基于 Spring AI Alibaba 构建全新的 AI 应用，也可以使用它为传统 Spring Boot 应用做智能化升级。
 
-![spring ai alibaba architecture](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/manus/design.png)
+![spring ai alibaba architecture](../../../_assets/2f983f22ecfcdb8c4f040624.webp)
 
 从上图我们可以看出，除了框架原子抽象之外，Spring AI Alibaba 重点规划了 multi-agent 框架，配套生态如可视化评估平台、调试 Studio 等。
 

@@ -20,7 +20,7 @@ Knative Eventing 是 Knative 的核心组件之一，提供事件驱动架构的
 
 下图展示了 Knative Eventing 的事件流转过程及核心组件。
 
-![Knative Eventing 事件驱动架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/eventing/event-driven-architecture.svg)
+![Knative Eventing 事件驱动架构](../../../../_assets/b1190ed193fbe43e0aae359d.svg)
 
 ### CloudEvents 标准
 
@@ -194,7 +194,7 @@ Knative Eventing 支持多种事件处理模式，满足不同业务场景需求
 
 下图展示了典型的发布 - 订阅事件分发流程。
 
-![发布 - 订阅模式](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/eventing/pub-sub-pattern.svg)
+![发布 - 订阅模式](../../../../_assets/e123fa490a80d51500534484.svg)
 
 ### 序列处理
 

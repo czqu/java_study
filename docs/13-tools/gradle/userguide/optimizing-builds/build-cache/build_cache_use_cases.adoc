@@ -44,7 +44,7 @@ Develocity may help you with fulfilling these requirements while still using the
 It allows you to easily find out which build produced an artifact coming from the build cache via a Build Scan.
 
 [.screenshot]
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/build-cache/from-cache-origin.png[]
+image::../../../../../_assets/a976d387b11ff8ef11470f7d.webp[]
 
 [[sec:accelerate_developer_builds_by_reusing_ci_results]]
 == Accelerate developer builds by reusing CI results

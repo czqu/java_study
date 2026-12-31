@@ -45,15 +45,15 @@ comment: false
 
 其中既有Java、C++、客户端、测试、测开等技术岗面经，也有产品等非技术岗面经，还有一些简历模板等分享。
 
-<img  src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/picture/202211242037481.png" align="middle" style="zoom:50%;"  />
+<img  src="../../../../../../_assets/1f5e0d8bd952e04392bb258e.webp" align="middle" style="zoom:50%;"  />
 
 
 
-​     <img  src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/picture/202211242037190.png" align="middle" style="zoom:50%;"  />
+​     <img  src="../../../../../../_assets/e6b0d6255bd62ac7e35322d6.webp" align="middle" style="zoom:50%;"  />
 
 
 
-  <img  src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/picture/202211242037292.png" align="middle" style="zoom:50%;"  />
+  <img  src="../../../../../../_assets/bf8200fc822fd3f59493f5e4.webp" align="middle" style="zoom:50%;"  />
 
 
 
@@ -82,7 +82,7 @@ comment: false
 
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/picture/202310061834557.jpg" />
+<img src="../../../../../../_assets/ebbaac7aac0a7445fb47f084.webp" />
 </div>
 
 

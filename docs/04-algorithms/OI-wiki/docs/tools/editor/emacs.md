@@ -50,7 +50,7 @@ Emacs 是一款非常容易上手的编辑器，只需要简短的几行配置�
 
 推荐的窗口布局为将窗口分为四块：先横向分，调整一块的宽度约为 3/4 屏，作为编辑窗口．将另一块横向分，一块作为调试和编译信息显示的窗口，另一块再纵向分，一块打开输入文件，一块打开输出文件．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/tools/editor/images/emacs.png)
+![](../../../../../_assets/5b2879bcd91e1dc8fc65178a.webp)
 
 ### 快捷键
 

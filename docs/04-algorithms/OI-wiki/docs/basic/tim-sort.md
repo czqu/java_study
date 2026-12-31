@@ -49,7 +49,7 @@ Timsort 是一种稳定的排序算法，即相同元素在排序后仍然保持
 
 只检查所需 Run 均存在的条件；每次合并后重新确定 X、Y、Z、W 并重复上述过程．下图示意合并 X 与 Y 时栈的变化．
 
-![Merge Rules](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/tim-sort-1.svg)
+![Merge Rules](../../../../_assets/0ad1105309eabe6353e53490.svg)
 
 ???+ note "为什么需要检查第四个 Run？"
     仅检查栈顶三个 Run，可能在合并后遗漏栈中更深处的不变量失效．例如，依次压入长度为 $240,160,50,40,60$ 的 Run（从栈底到栈顶），旧规则会合并 $50$ 和 $40$，得到 $240,160,90,60$．此时栈顶满足 $160>90+60$ 和 $90>60$，但更深处有 $240\le160+90$．
@@ -76,7 +76,7 @@ Timsort 是一种稳定的排序算法，即相同元素在排序后仍然保持
 
 因此，Run A 的前 $3$ 个元素和 Run B 的后 $3$ 个元素已经在正确位置，无需处理．只需归并 Run A 的 $[6, 10]$ 和 Run B 的 $[4, 5, 7, 9]$，其归并过程如下图所示：
 
-![Timsort Merge](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/basic/images/tim-sort-2.apng)
+![Timsort Merge](../../../../_assets/073835fb247dc38c12f681d4.png)
 
 #### 加速模式
 

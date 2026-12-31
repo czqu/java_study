@@ -26,7 +26,7 @@ tags:
 4. 启动job
 
 ## DataFlow:
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/data-flow.png)
+![](../../../../../_assets/92391ae1c698e1e34452aaac.webp)
 
 ## 配置   
 ### docker-compose
@@ -199,9 +199,9 @@ service:
 
 ## Cluster Metrics
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/cluster-dashboard-1.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/cluster-dashboard-2.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/cluster-dashboard-3.png)
+![](../../../../../_assets/0c03f3a06164167baf3e04ec.webp)
+![](../../../../../_assets/9712315d398cf74aceaefa0f.webp)
+![](../../../../../_assets/6e04322966cf76deb55c77b2.webp)
 
 `Cluster Metrics`主要是站在集群的角度统计以及jobManager的jvm相关指标展示,比如
 
@@ -214,9 +214,9 @@ service:
 
 ## TaskManager Metrics
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/broker-dashboard-1.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/broker-dashboard-2.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/broker-dashboard-3.png)
+![](../../../../../_assets/c0f221a933c181d76a69864b.webp)
+![](../../../../../_assets/e77b07ce98a42f53b2e16cb8.webp)
+![](../../../../../_assets/8c103d858a738f574aac03ef.webp)
 
 `TaskManager Metrics`主要是站在taskManager节点的角度来统计展示,比如 
 
@@ -229,8 +229,8 @@ service:
 
 ## Job Metrics
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/topic-dashboard-1.png)
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/topic-dashboard-2.png)
+![](../../../../../_assets/70067db07e12e2628c2ec424.webp)
+![](../../../../../_assets/c1797b095f5fb458f40fc60b.webp)
 
 `Job Metrics`主要是站在运行任务的角度来统计展示,比如 
 
@@ -242,7 +242,7 @@ service:
 
 各个指标的含义可以在图标的 tip 上找到解释
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-04-19-flink-monitoring-by-skywalking/tip.png)
+![](../../../../../_assets/c0b6332699721df15009ac97.webp)
 
 # 参考文档
 

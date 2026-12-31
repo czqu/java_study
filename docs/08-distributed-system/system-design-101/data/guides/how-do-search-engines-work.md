@@ -11,7 +11,7 @@ tags:
   - "Algorithms"
 ---
 
-![How Do Search Engines Work?](https://assets.bytebytego.com/diagrams/0103-how-do-search-engines-work.png)
+![How Do Search Engines Work?](../../../../_assets/e1fe892c6bae3f8a4ef467dd.webp)
 
 Search engines work through a combination of three core processes:
 

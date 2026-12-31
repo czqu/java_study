@@ -11,7 +11,7 @@ tags:
   - Read Replicas
 ---
 
-![](https://assets.bytebytego.com/diagrams/0162-database-middleware.png)
+![](../../../../_assets/5251f02e1014f86af95e137b.webp)
 
 There are two common ways to implement the read replica pattern:
 

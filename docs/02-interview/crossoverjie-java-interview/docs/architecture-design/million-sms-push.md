@@ -1,6 +1,6 @@
 # 设计一个百万级的消息推送系统
 
-![business-communication-computer-261706.jpg](https://i.loli.net/2018/09/23/5ba7ae180e8eb.jpg)
+![business-communication-computer-261706.jpg](../../../../_assets/25b1d1e0a690e91720562356.webp)
 
 # 前言
 
@@ -33,7 +33,7 @@
 
 最终的架构图如下：
 
-![](https://i.loli.net/2019/06/26/5d1393a70683166304.jpg)
+![](../../../../_assets/ddd316975ba62ef9fb619a03.webp)
 
 
 现在看着蒙没关系，下文一一介绍。
@@ -80,7 +80,7 @@
 
 这点和之前 [SpringBoot 整合长连接心跳机制](http://t.cn/EPcNHFZ) 类似。
 
-![](https://i.loli.net/2019/06/26/5d1393a5e41f832920.jpg)
+![](../../../../_assets/c68088f470694b77ff4df0ef.webp)
 
 同时为了可以通过 Channel 获取到客户端唯一标识（手机号码），还需要在 Channel 中设置对应的属性：
 
@@ -127,7 +127,7 @@ log.info("客户端下线，TelNo=" +  telNo);
 
 我们都知道在 Netty 中处理消息一般是在 `channelRead()` 方法中。
 
-![](https://i.loli.net/2019/06/26/5d1393a6126d530691.jpg)
+![](../../../../_assets/66d04afdd6526110f80ac4f4.webp)
 
 在这里可以解析消息，区分类型。
 
@@ -148,9 +148,9 @@ log.info("客户端下线，TelNo=" +  telNo);
 
 伪代码如下：
 
-![](https://i.loli.net/2019/06/26/5d1393a638fa183367.jpg)
+![](../../../../_assets/864d44ce8196c6c917c43547.webp)
 
-![](https://i.loli.net/2019/06/26/5d1393a68a53a59900.jpg)
+![](../../../../_assets/496595f701e1174dfe5dc5c5.webp)
 
 想要了解 cicada 的具体实现请点击这里：
 
@@ -181,7 +181,7 @@ log.info("客户端下线，TelNo=" +  telNo);
 
 伪代码如下：
 
-![](https://i.loli.net/2019/06/26/5d1393a6da88584453.jpg)
+![](../../../../_assets/702cf387bea78904efc96071.webp)
 
 具体可以参考：
 
@@ -207,7 +207,7 @@ log.info("客户端下线，TelNo=" +  telNo);
 
 在将具体实现之前首先得讲讲上文贴出的整体架构图。
 
-![](https://i.loli.net/2019/06/26/5d1393a70683166304.jpg)
+![](../../../../_assets/ddd316975ba62ef9fb619a03.webp)
 
 先从左边开始。
 
@@ -231,19 +231,19 @@ log.info("客户端下线，TelNo=" +  telNo);
 
 `注册鉴权` 模块会订阅 Zookeeper 中的节点，从而可以获取最新的服务列表。结构如下：
 
-![](https://i.loli.net/2019/06/26/5d1393a7327b184532.jpg)
+![](../../../../_assets/dd4020376f7dcfa7517aac0d.webp)
 
 以下是一些伪代码：
 
 应用启动注册 Zookeeper。
 
-![](https://i.loli.net/2019/06/26/5d1393a7624a976369.jpg)
+![](../../../../_assets/c5191fbfae84ff0f7e58a75f.webp)
 
-![](https://i.loli.net/2019/06/26/5d1393c2d2a1b31176.jpg)
+![](../../../../_assets/d91d838087b0cdc62019d49d.webp)
 
 对于`注册鉴权`模块来说只需要订阅这个 Zookeeper 节点：
 
-![](https://i.loli.net/2019/06/26/5d1393ad257fe34873.jpg)
+![](../../../../_assets/1e989e292c0f02e62f0aef1a.webp)
 
 ### 路由策略
 
@@ -288,7 +288,7 @@ log.info("客户端下线，TelNo=" +  telNo);
 
 伪代码如下：
 
-![](https://i.loli.net/2019/06/26/5d1393ad5e2e263573.jpg)
+![](../../../../_assets/6363b1a4d3df99af1ea57ed9.webp)
 
 这里存放路由关系的时候会有并发问题，最好是换为一个 `lua` 脚本。
 
@@ -357,4 +357,4 @@ log.info("客户端下线，TelNo=" +  telNo);
 
 **欢迎关注公众号一起交流：**
 
-![](https://i.loli.net/2019/06/26/5d1393ad8d38d78633.jpg)
+![](../../../../_assets/099b5d3b7ab7cb5c99085cf4.webp)

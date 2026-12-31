@@ -342,7 +342,7 @@
 
 ## Stars 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=doocs/source-code-hunter&type=Date)](https://star-history.com/#doocs/source-code-hunter&Date)
+[![Star History Chart](../../_assets/e3afa53cdfe71804317b46b7.svg)](https://star-history.com/#doocs/source-code-hunter&Date)
 
 ## Doocs 社区优质项目
 
@@ -375,14 +375,14 @@ GitHub 技术社区 [Doocs](https://github.com/doocs)，致力于打造一个内
 <table>
   <tr>
     <td align="center" style="width: 260px;">
-      <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-doocs.png" style="width: 400px;"><br>
+      <img src="../../_assets/fd5ac67c780cb7b81b94bdf9.webp" style="width: 400px;"><br>
     </td>
     <td align="center" style="width: 260px;">
-      <img src="https://cdn-doocs.oss-cn-shenzhen.aliyuncs.com/gh/doocs/images/qrcode-for-yanglbme.png" style="width: 400px;"><br>
+      <img src="../../_assets/0b1da55feae6daef63a27463.webp" style="width: 400px;"><br>
     </td>
   </tr>
 </table>
 
 关注「**Doocs**」公众号，回复 **PDF**，即可获取 [互联网 Java 工程师进阶知识完全扫盲](https://github.com/doocs/advanced-java) 项目离线 PDF 文档（283 页精华），学习更加方便！
 
-![](https://raw.githubusercontent.com/doocs/source-code-hunter/167c70932657cc565321dbca8d881d551ebc81e9/images/pdf.png)
+![](../../_assets/401ceb2a8ac14b6e447382f9.webp)

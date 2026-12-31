@@ -1,6 +1,6 @@
 问你**Dubbo底层架构原理**是一样的，不求你说能看过**Spring Cloud的源码**，单单就是说搞明白他的一些底层架构原理，也是不错的
 
-![Eureka服务注册中心的原理](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/springCloud-study-theory.png)
+![Eureka服务注册中心的原理](../../../../_assets/b517009216577d2def3aa019.webp)
 **Eureka、Ribbon、Feign、Zuul**
 
 就是优化并发冲突

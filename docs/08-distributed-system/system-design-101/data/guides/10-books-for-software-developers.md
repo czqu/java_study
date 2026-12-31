@@ -11,7 +11,7 @@ tags:
   - "Books"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0023-10-books-every-software-engineer-should-read.png)
+![](../../../../_assets/5dc64e5125a3e65a31754c9f.webp)
 
 ## General Advice
 

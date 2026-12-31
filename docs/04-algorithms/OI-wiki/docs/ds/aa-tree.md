@@ -1,14 +1,14 @@
 AA 树是一种用于高效存储和检索有序数据的平衡树形结构，Arne Andersson 教授于 1993 年在他的论文 "Balanced search trees made simple" 中介绍，设计的目的是减少红黑树考虑的不同情况．AA 树可以在 $O(\log N)$ 的时间内做查找，插入和删除．下面是一个 AA 树的例子．
 
-![aa-tree-1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/aa-tree-1.svg)
+![aa-tree-1](../../../../_assets/4ea2153645066f02466fd336.svg)
 
 AA 树是红黑树的一种变体，与红黑树不同，AA 树上的红色节点只能作为右子节点．这导致 AA 树模拟了 2-3 树而不是 2-3-4 树，从而极大地简化了维护操作．红黑树的维护算法需要考虑七种不同的情况来正确平衡树．
 
-![red-black tree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/aa-tree-2.svg)
+![red-black tree](../../../../_assets/0472d44cb5a5a9ebe2339d13.svg)
 
 因为红色节点只能作为右子节点，AA 树只需要考虑两种情况．
 
-![aa-tree](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/aa-tree-3.svg)
+![aa-tree](../../../../_assets/2a8e471dbe2a25028578676a.svg)
 
 ## 定义
 
@@ -35,13 +35,13 @@ AA 树的每个节点维护一个 **level** 字段，类似红黑树的每个节
 
 5、每个 level 大于 1 的节点有两个孩子．
 
-![aa-tree-4](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/aa-tree-4.svg)
+![aa-tree-4](../../../../_assets/1baa43d879014f2400f06d76.svg)
 
 ### 水平链接（Horizontal Link）
 
 子节点的 level 等于父节点的 level 的链接称为 **水平链接**，类似于红黑树中的红链接．允许单独的右水平链接，但不允许连续的右水平链接；不允许左水平链接．这些限制比红黑树的更严格，因此 AA 树的平衡维护实现起来比红黑树简单得多．
 
-![aa-tree-5](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/aa-tree-5.svg)
+![aa-tree-5](../../../../_assets/fa59ad1d9d1c98b657e2e915.svg)
 
 插入和删除操作可能会暂时导致 AA 树失去平衡（即违反 AA 树的不变性）．恢复平衡只需要两种不同的操作："**skew**"（斜化）和"**split**"（分裂）．"Skew"是将一个包含左水平链接的子树右旋，以替换为一个包含右水平链接的子树．"Split"是左旋并增加 level，以替换一个包含两个或更多连续的右水平链接的子树，使其变为一个包含两个较少连续的右水平链接的子树．保持平衡的插入和删除的实现通过依赖"skew"和"split"操作来仅在需要时修改树，而不是由调用者决定是否进行"skew"或"split"，从而变得更加简化．
 
@@ -55,7 +55,7 @@ AA 树的每个节点维护一个 **level** 字段，类似红黑树的每个节
 2.  原来的子树根变为新子树根的左孩子；
 3.  新的子树根 level+1．
 
-![aa-tree-split](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/aa-tree-split.svg)
+![aa-tree-split](../../../../_assets/7e42f4aa66a7da8162f72437.svg)
 
 ???+ note "伪代码实现"
     $$
@@ -76,7 +76,7 @@ AA 树的每个节点维护一个 **level** 字段，类似红黑树的每个节
 1.  子树的根的左孩子变为新的子树根；
 2.  原来的子树根变为新子树根的右孩子．
 
-![aa-tree-skew](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/ds/images/aa-tree-skew.svg)
+![aa-tree-skew](../../../../_assets/2cb269316e977bad101c4382.svg)
 
 ???+ note "伪代码实现"
     $$

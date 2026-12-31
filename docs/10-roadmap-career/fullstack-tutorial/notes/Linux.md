@@ -121,7 +121,7 @@
 
 ## 1. 顶层目录结构 
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/linux-filesystem.png" width=""/></div>
+<div align="center"><img src="../../../_assets/4b6a7aa5a3323f6748669d15.webp" width=""/></div>
 
 | 目录            | 说明                                                         |
 | --------------- | ------------------------------------------------------------ |
@@ -229,7 +229,7 @@ Change: 2018-07-22 16:37:10.833611360 +0800
 
 ### inode的大小
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/0417_WTD_Linux_F1.gif" width="450"/></div>
+<div align="center"><img src="../../../_assets/c78608603434243d1aa3d116.gif" width="450"/></div>
 
 inode 也会消耗硬盘空间，所以硬盘格式化的时候，操作系统自动将硬盘分成两个区域。一个是**数据区**，存放文件数据；另一个是 **inode 区**（inode table），存放 inode 所包含的信息。
 
@@ -321,7 +321,7 @@ ls -l /etc
 
 ## 3. 什么是硬链接与软链接
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/393890-20151128142803015-292063645.png" width="400"/></div>
+<div align="center"><img src="../../../_assets/23f730e367d5aedc805a434b.webp" width="400"/></div>
 
 ### 硬链接
 
@@ -493,7 +493,7 @@ crontab 文件的每一行均遵守特定的格式，由空格或 tab 分隔为�
 星号（'*'）代表任何可能的值。例如，在“小时域”里的星号等于是“每一个小时”，等等
 某些cron程序的扩展版本也支持斜线（'/'）操作符，用于表示跳过某些给定的数。例如，“/3”在小时域中等于“0,3,6,9,12,15,18,21”等被3整除的数；
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/crontab_cheatsheet.png" width="500"/></div>
+<div align="center"><img src="../../../_assets/40cc532cceda1fe81bbd6306.webp" width="500"/></div>
 
 **时间设置**
 
@@ -566,7 +566,7 @@ crontab 文件的每一行均遵守特定的格式，由空格或 tab 分隔为�
 
 ## 6. 文件权限
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/linux-permissions.png" width="500"/></div><br/>
+<div align="center"><img src="../../../_assets/b4e844d3643c92687cbc9ff5.webp" width="500"/></div><br/>
 
 - `Type`: 很多种 (最常见的是 `-` 为文件, `d` 为文件夹， 其他的还有`l`, `n` … 这种东西, 真正自己遇到了, 网上再搜就好, 一次性说太多记不住的).
   - d：目录
@@ -825,7 +825,7 @@ echo $PATH
 **解决方法：** 
 在使用 locate命令前，先手动运行updatedb命令（需要 root 权限）：`sudo updatedb`
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/locate-op.jpg" width="500"/></div>
+<div align="center"><img src="../../../_assets/b3b5ff5da3be30b54149f266.webp" width="500"/></div>
 
 ```shell
 # locate安装
@@ -939,7 +939,7 @@ $ ls -al /etc | less
 netstat -an | grep ESTABLISHED| wc -l
 ```
 
-<div align="center"> <img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/pics/Pipeline.svg" width="400"/></div><br/>
+<div align="center"> <img src="../../../_assets/0d0d55b08dcf2e5d044fdfc2.svg" width="400"/></div><br/>
 
 - 子进程从父进程继承文件描述符
   - file descriptor 0 stdin, 1 stdout, 2stderr
@@ -1559,7 +1559,7 @@ x：显示所有程序，不以终端机来区分。
 
 ### 进程状态
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/76a49594323247f21c9b3a69945445ee.png" width=""/></div>
+<div align="center"><img src="../../../_assets/530fff9f915b65964eedd18e.png" width=""/></div>
 
 | 状态 | 说明                                                         |
 | ---- | ------------------------------------------------------------ |
@@ -1578,7 +1578,7 @@ x：显示所有程序，不以终端机来区分。
 - 得到 SIGCHLD 信号；
 - waitpid() 或者 wait() 调用会返回。
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/flow.png" width=""/></div>
+<div align="center"><img src="../../../_assets/e647a7618ac2f59c7736377d.webp" width=""/></div>
 
 其中子进程发送的 SIGCHLD 信号包含了子进程的信息，包含了进程 ID、进程状态、进程使用 CPU 的时间等。
 
@@ -1902,7 +1902,7 @@ mkfs
 - 编辑模式（Insert mode）：按下 "i" 等按键之后进入，可以对文本进行编辑；
 - 指令列模式（Bottom-line mode）：按下 ":" 按键之后进入，用于保存退出等操作。
 
-<div align="center"><img src="https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/assets/5942debd-fc00-477a-b390-7c5692cc8070.jpg" width="400"/></div>
+<div align="center"><img src="../../../_assets/088e9780e1bb7128c62a46ec.webp" width="400"/></div>
 
 
 

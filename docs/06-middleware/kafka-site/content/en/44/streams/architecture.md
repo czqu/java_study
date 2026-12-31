@@ -30,7 +30,7 @@ Kafka Streams simplifies application development by building on the Kafka produc
 
 The picture below shows the anatomy of an application that uses the Kafka Streams library. Let's walk through some details. 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-architecture-overview.jpg)
+![](../../../../../../_assets/473d554375a6c82817f43299.webp)
 
 ## Stream Partitions and Tasks
 
@@ -52,14 +52,14 @@ It is important to understand that Kafka Streams is not a resource manager, but 
 
 The following diagram shows two tasks each assigned with one partition of the input streams. 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-architecture-tasks.jpg)   
+![](../../../../../../_assets/f8f6c914ffb7a502f3152656.webp)   
 
 
 ## Threading Model
 
 Kafka Streams allows the user to configure the number of **threads** that the library can use to parallelize processing within an application instance. Each thread can execute one or more tasks with their processor topologies independently. For example, the following diagram shows one stream thread running two stream tasks. 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-architecture-threads.jpg)
+![](../../../../../../_assets/bdf71ccb0e6431e358210263.webp)
 
 Starting more stream threads or more instances of the application merely amounts to replicating the topology and having it process a different subset of Kafka partitions, effectively parallelizing processing. It is worth noting that there is no shared state amongst the threads, so no inter-thread coordination is necessary. This makes it very simple to run topologies in parallel across the application instances and threads. The assignment of Kafka topic partitions amongst the various stream threads is transparently handled by Kafka Streams leveraging [Kafka's coordination](https://cwiki.apache.org/confluence/x/foynAw) functionality. 
 
@@ -78,7 +78,7 @@ Every stream task in a Kafka Streams application may embed one or more local sta
 
 The following diagram shows two stream tasks with their dedicated local state stores. 
 
-![](https://raw.githubusercontent.com/apache/kafka-site/3e9c8bedf7dd258826a0dd544dd946b579c91b29/static/44/images/streams-architecture-states.jpg)   
+![](../../../../../../_assets/181e30c0e9c3a622a1833b2e.webp)   
 
 
 ## Fault Tolerance

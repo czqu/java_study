@@ -41,7 +41,7 @@ PageInfo<PmsBrand> pageInfo = new PageInfo<PmsBrand>(list);
 
 ### 使用IDEA初始化一个SpringBoot项目
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_01.png)
+![](../../../../_assets/ab5f2485194477ce651339a3.webp)
 
 ### 添加项目依赖
 > 在pom.xml中添加相关依赖。
@@ -119,7 +119,7 @@ mybatis:
 
 ### 项目结构说明
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/arch_screen_02.png)
+![](../../../../_assets/151cd8d32e4fd1ae812910ca.webp)
 
 ### Mybatis generator 配置文件
 

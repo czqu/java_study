@@ -34,7 +34,7 @@ The Embedding API in turn is used by higher-level components to implement Embedd
 
 Following diagram illustrates the Embedding API and its relationship with the Spring AI Model API and the Embedding Models:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/spring-ai-embedding-api.svg[The Embedding Model API and the generic Model API,900,opts=inline]
+image::../../../../../../../../../../_assets/b21a5f9644ae1493eca07020.svg[The Embedding Model API and the generic Model API,900,opts=inline]
 
 === EmbeddingModel
 

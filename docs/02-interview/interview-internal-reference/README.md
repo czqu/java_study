@@ -2239,7 +2239,7 @@
 
 ##### 实时提供，每周发布北京，上海，广州，深圳，杭州，南京，合肥，武汉，长沙，重庆，成都，西安，厦门的c/c++，golang方向的招聘岗位信息。 校招，社招，实习岗位都有的。 面经，八股，简历都有的
 
-<img src="https://img.0voice.com/public/0e59910091576beaebe20f303357edf7.jpg" alt="零领工作" style="width:300px;height:300px;">
+<img src="../../_assets/4c6e5ed6355399cd16967d68.webp" alt="零领工作" style="width:300px;height:300px;">
 
 <br/>
 <br/>
@@ -2249,83 +2249,83 @@
 ##### 感谢各位贡献patch的朋友， 还很多在issue里面出谋划策的朋友，为此衷心感谢。使得该repo能够在github趋势榜，持续一周时间问鼎排行榜。
 
 <a href="https://github.com/zhiyong0804">
-    <img src="https://avatars2.githubusercontent.com/u/15864088?s=400&v=4" width="40px">
+    <img src="../../_assets/f3836551ec83700d6a6e2fe2.jpg" width="40px">
 </a> 
 <a href="https://github.com/wangbojing">
-    <img src="https://avatars2.githubusercontent.com/u/18027560?s=400&v=4" width="40px">
+    <img src="../../_assets/770729cbd42943ad7cde083d.webp" width="40px">
 </a> 
 <a href="https://github.com/pyinx">
-    <img src="https://avatars1.githubusercontent.com/u/3828540?s=400&v=4" width="40px">
+    <img src="../../_assets/c787a87f336b99fee7325602.webp" width="40px">
 </a> 
 <a href="https://github.com/ileler">
-    <img src="https://avatars3.githubusercontent.com/u/3371163?s=400&v=4" width="40px">
+    <img src="../../_assets/3f820b09d4a5c62e56244fa8.webp" width="40px">
 </a> 
 <a href="https://github.com/jiaoqiyuan">
-    <img src="https://avatars3.githubusercontent.com/u/13357933?s=400&v=4" width="40px">
+    <img src="../../_assets/e882fbaba87c9e5128a84bc8.webp" width="40px">
 </a> 
 <a href="https://github.com/seniorcandy">
-    <img src="https://avatars1.githubusercontent.com/u/11422477?s=400&v=4" width="40px">
+    <img src="../../_assets/366dadd03f9909e7bc258db2.webp" width="40px">
 </a> 
 <a href="https://github.com/kphn">
-    <img src="https://avatars1.githubusercontent.com/u/35964821?s=400&v=4" width="40px">
+    <img src="../../_assets/a728e54e2c7d8802b80a97f9.webp" width="40px">
 </a> 
 <a href="https://github.com/OhIAmFine">
-    <img src="https://avatars0.githubusercontent.com/u/10390004?s=400&v=4" width="40px">
+    <img src="../../_assets/7570f9177f1d7ad0ac18b1bc.webp" width="40px">
 </a> 
 <a href="https://github.com/ArtarisCN">
-    <img src="https://avatars2.githubusercontent.com/u/19167403?s=400&v=4" width="40px">
+    <img src="../../_assets/32bc4de6f9d2832c6a4eb8c1.jpg" width="40px">
 </a>
 <a href="https://github.com/Octobug">
-    <img src="https://avatars1.githubusercontent.com/u/8007022?s=400&v=4" width="40px">
+    <img src="../../_assets/70a07c1f068270a474d8e22e.jpg" width="40px">
 </a> 
 <a href="https://github.com/SenZhangAI">
-    <img src="https://avatars0.githubusercontent.com/u/8464676?s=400&v=4" width="40px">
+    <img src="../../_assets/bdcffcdf727cc0c6a9f3f947.webp" width="40px">
 </a> 
 <a href="https://github.com/wansho">
-    <img src="https://avatars2.githubusercontent.com/u/28779244?s=400&v=4" width="40px">
+    <img src="../../_assets/4fedd085b0b71b1ace620b50.webp" width="40px">
 </a> 
 <a href="https://github.com/dengchaoyun007">
-    <img src="https://avatars1.githubusercontent.com/u/38239467?s=400&v=4" width="40px">
+    <img src="../../_assets/3619ff30b84e216ee8eb1327.png" width="40px">
 </a> 
 <a href="https://github.com/FanShikun">
-    <img src="https://avatars1.githubusercontent.com/u/30170514?s=400&v=4" width="40px">
+    <img src="../../_assets/97a4ad8e953e8b177f6d4fb1.webp" width="40px">
 </a> 
 <a href="https://github.com/Carmon-Lee">
-    <img src="https://avatars3.githubusercontent.com/u/29457756?s=400&v=4" width="40px">
+    <img src="../../_assets/d0ff70bedd3261bfd927b4ef.webp" width="40px">
 </a> 
 <a href="https://github.com/gytHW">
-    <img src="https://avatars3.githubusercontent.com/u/13961667?s=400&v=4" width="40px">
+    <img src="../../_assets/b2dbd2d0432bae7537fa24b7.webp" width="40px">
 </a> 
 <a href="https://github.com/keytouch">
-    <img src="https://avatars0.githubusercontent.com/u/20770013?s=400&v=4" width="40px">
+    <img src="../../_assets/69fb409c956fc3588441fe79.webp" width="40px">
 </a> 
 <a href="https://github.com/SJshenjian">
-    <img src="https://avatars0.githubusercontent.com/u/25132537?s=400&v=4" width="40px">
+    <img src="../../_assets/ed56ea6e376eed0b904c3a02.webp" width="40px">
 </a> 
 <a href="https://github.com/likunyao">
-    <img src="https://avatars3.githubusercontent.com/u/16969814?s=400&v=4" width="40px">
+    <img src="../../_assets/26f4d843090f9c3412aeefc7.webp" width="40px">
 </a> 
 <tr>
 <a href="https://github.com/xiepeiyang">
-    <img src="https://avatars0.githubusercontent.com/u/8435589?s=400&v=4" width="40px">
+    <img src="../../_assets/7f35547dbd7f2d62b3ca30b4.jpg" width="40px">
 </a> 
 <a href="https://github.com/fnlearner">
-    <img src="https://avatars3.githubusercontent.com/u/38586156?s=400&v=4" width="40px">
+    <img src="../../_assets/695ef604d1955961b719a4ef.webp" width="40px">
 </a> 
 <a href="https://github.com/Macyrate">
-    <img src="https://avatars2.githubusercontent.com/u/20154121?s=400&v=4" width="40px">
+    <img src="../../_assets/dbe77c96f858ce256abc50b3.webp" width="40px">
 </a> 
 <a href="https://github.com/63isOK">
-    <img src="https://avatars2.githubusercontent.com/u/45553405?s=400&v=4" width="40px">
+    <img src="../../_assets/891cf7b60770426a1721f836.webp" width="40px">
 </a> 
 <a href="https://github.com/Innei">
-    <img src="https://avatars3.githubusercontent.com/u/41265413?s=400&v=4" width="40px">
+    <img src="../../_assets/2189539568a0f73a7d3360c3.webp" width="40px">
 </a> 
 <a href="https://github.com/EvanLeung08">
-    <img src="https://avatars0.githubusercontent.com/u/9621088?s=400&v=4" width="40px">
+    <img src="../../_assets/d1f971f0f241c822fd09bddf.webp" width="40px">
 </a> 
 <a href="https://github.com/yttsam">
-    <img src="https://avatars0.githubusercontent.com/u/51710251?s=400&v=4" width="40px">
+    <img src="../../_assets/6b66ab84c0f7fef682b11648.jpg" width="40px">
 </a> 
 <br>
 <br>

@@ -42,7 +42,7 @@ and live dashboards. In fact, you can apply Spark's
 
 <p style="text-align: center;">
   <img
-    src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/streaming-arch.png"
+    src="../../_assets/dc6f57d12a316b7cff5eede5.webp"
     title="Spark Streaming architecture"
     alt="Spark Streaming"
     width="70%"
@@ -54,7 +54,7 @@ the data into batches, which are then processed by the Spark engine to generate 
 stream of results in batches.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/streaming-flow.png"
+  <img src="../../_assets/10375ac831186383ebe1f175.webp"
        title="Spark Streaming data flow"
        alt="Spark Streaming"
        width="70%" />
@@ -575,7 +575,7 @@ distributed dataset (see [Spark Programming Guide](rdd-programming-guide.html#re
 as shown in the following figure.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/streaming-dstream.png"
+  <img src="../../_assets/f657d0625635776ef9e11c75.webp"
        title="Spark Streaming data flow"
        alt="Spark Streaming"
        width="70%" />
@@ -587,7 +587,7 @@ the `flatMap` operation is applied on each RDD in the `lines` DStream to generat
  `words` DStream. This is shown in the following figure.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/streaming-dstream-ops.png"
+  <img src="../../_assets/5166de834b2e294d65945364.webp"
        title="Spark Streaming data flow"
        alt="Spark Streaming"
        width="70%" />
@@ -1049,7 +1049,7 @@ transformations over a sliding window of data. The following figure illustrates 
 window.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/streaming-dstream-window.png"
+  <img src="../../_assets/f3dd6e621595278e916879ff.webp"
        title="Spark Streaming data flow"
        alt="Spark Streaming"
        width="60%" />

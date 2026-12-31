@@ -18,7 +18,7 @@ permalink: /pages/e058816d/
 
 ## 反射简介
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java反射.svg)
+![](../../../../../../_assets/c0badef047e34b7f7b09538a.svg)
 
 ### 什么是反射
 
@@ -45,7 +45,7 @@ permalink: /pages/e058816d/
 
 ### 类加载过程
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2019/03/e7386dacbce04b4c8840cc6d755884c0.png)
+![](../../../../../../_assets/213ad755b781b9cdbd52b802.webp)
 
 类加载的完整过程如下：
 
@@ -553,7 +553,7 @@ public class ReflectMethodConstructorDemo {
 
 实现动态代理的方式很多，比如 JDK 自身提供的动态代理，就是主要利用了上面提到的反射机制。还有其他的实现方式，比如利用传说中更高性能的字节码操作机制，类似 ASM、cglib（基于 ASM）、Javassist 等。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/cs/java/javacore/xmind/Java代理.svg)
+![](../../../../../../_assets/91ab44f9a14d777a8fef44c3.svg)
 
 ### 静态代理
 
@@ -561,7 +561,7 @@ public class ReflectMethodConstructorDemo {
 >
 > **代理模式为其他对象提供一种代理以控制对这个对象的访问。**
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2026/02/913f2977ba914b58b1c37596966f3ff5.webp)
+![](../../../../../../_assets/8a691c4e849ef39910f93595.webp)
 
 **Subject** 定义了 RealSubject 和 Proxy 的公共接口，这样就在任何使用 RealSubject 的地方都可以使用 Proxy 。
 
@@ -608,7 +608,7 @@ class Proxy extends Subject {
 
 在运行状态中，需要代理的地方，根据 Subject 和 RealSubject，动态地创建一个 Proxy，用完之后，就会销毁，这样就可以避免了 Proxy 角色的 class 在系统中冗杂的问题了。
 
-![](https://raw.githubusercontent.com/dunwu/images/master/archive/2019/03/c80619b22c024745b60814b553c9713f.png)
+![](../../../../../../_assets/20bea69d23754ac9c3dfe2c2.png)
 
 Java 动态代理基于经典代理模式，引入了一个 `InvocationHandler`，`InvocationHandler` 负责统一管理所有的方法调用。
 

@@ -29,7 +29,7 @@
 
 用户登录shenyu-admin后台，选择【基础配置-实例管理】，即可看见实例状态总览
 
-<img src="https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/basicConfig/instance/instance-visual.png" width="80%" height="50%" />
+<img src="../../../../../../../../_assets/0fddb00971259f30aa8121e4.webp" width="80%" height="50%" />
 
 ## 排查实例问题（2.7.3-SNAPSHOT）
 

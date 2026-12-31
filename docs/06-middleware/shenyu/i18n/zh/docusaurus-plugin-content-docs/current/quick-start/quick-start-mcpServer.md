@@ -11,9 +11,9 @@ description: Mcp Server 快速开始
 
 启动成功后，需要在基础配置 `->` 插件管理中开启 `McpServer` 和 `divide` 插件。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/mcpServer/mcp-server-enable-zh.png)
+![](../../../../../../../_assets/d51b2e3053c9abfa1e7e0456.webp)
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/mcpServer/divide-enable-zh.png)
+![](../../../../../../../_assets/ab3be36c20e89ef8a6bcdf6a.webp)
 
 启动网关。如果是通过源码的方式启动，可以直接运行 `shenyu-bootstrap` 模块中的 `ShenyuBootstrapApplication`。
 
@@ -54,9 +54,9 @@ description: Mcp Server 快速开始
 
 示例服务监听 8150 端口。在 Admin 中检查 `mcpServer` 选择器、`findAllOrder` 工具和指向示例服务的 Divide 路由。以下示例假设网关端口为 9195，选择器的服务路径为 `/mcp`。请按实际配置替换路径，并准备 Bash、curl 和 jq。
 
-![MCP 规则](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/mcpServer/mcp-server-rule-list.png)
+![MCP 规则](../../../../../../../_assets/95623c567a366b1f717c98b3.webp)
 
-![Divide 上游](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/quick-start/mcpServer/divide-discovery-upstream-config.png)
+![Divide 上游](../../../../../../../_assets/210d2747b9db69ac1f3dba4d.webp)
 
 ### Streamable HTTP {#streamable-http}
 

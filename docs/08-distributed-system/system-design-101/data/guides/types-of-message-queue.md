@@ -11,7 +11,7 @@ tags:
   - "Messaging Systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0272-message-queues.png)
+![](../../../../_assets/56fc5da31aa4cd9b468191a7.webp)
 
 ### How many message queues do you know?
 

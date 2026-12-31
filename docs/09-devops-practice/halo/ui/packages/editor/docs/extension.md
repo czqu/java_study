@@ -2,7 +2,7 @@
 
 本文档介绍如何对编辑器的功能进行扩展，包括但不限于扩展工具栏、悬浮工具栏、Slash Command、拖拽功能等。各扩展区域参考下图：
 
-![编辑器扩展说明](https://raw.githubusercontent.com/halo-dev/halo/ee52cd97d6c9ed4f012c2e9d6300acb32dcd84c3/ui/packages/editor/docs/extension.png)
+![编辑器扩展说明](../../../../../../_assets/d82aeb2a096068c0ff8aac5e.webp)
 
 目前支持的所有扩展类型 [ExtensionOptions](../packages/editor/src/types/index.ts) 如下所示：
 

@@ -11,7 +11,7 @@ tags:
   - "Software Development"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0120-top-8-programming-paradigms-2.png)
+![](../../../../_assets/738627a4b8898dbc52f8db51.webp)
 
 ## Imperative Programming
 

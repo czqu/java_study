@@ -132,7 +132,7 @@ public class MultipleFiltersExample {
 Este método permite manipular y comprobar los datos de forma rápida y sencilla antes de autenticar un inicio de sesión o finalizar otro tipo de acción.
 
 ## Diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/intercepting-filter/etc/intercepting-filter.png "Intercepting Filter")
+![alt text](../../../../../_assets/e53c14cb683b417fb0535f2a.png "Intercepting Filter")
 
 ## Aplicabilidad
 Utilice el patrón Filtro interceptor cuando

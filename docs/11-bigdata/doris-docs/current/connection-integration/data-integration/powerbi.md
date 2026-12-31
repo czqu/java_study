@@ -66,15 +66,15 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 3. 执行下载得到的 `.msi` 安装程序，并按照安装向导完成安装。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/WYRLb9JmcoEHeuxr41Ec8yMQnff.png)
+![](../../../../../_assets/451e918c9b39ad93bb3617e0.webp)
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/LYh9bi780o3DaCxwF3BcuPrknlh.png)
+![](../../../../../_assets/b6a24217eba7c015cac0187d.webp)
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/E1i7buBzHoquRCxT6VAc1FjCnNf.png)
+![](../../../../../_assets/d8b86505b75e861b6e86270f.webp)
 
 安装完成后，会显示如下界面。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/PURIbSCFhoara3xodBBc5xaNnjc.png)
+![](../../../../../_assets/f15fe7441492ab55cdc4274f.webp)
 
 ### 验证驱动
 
@@ -82,11 +82,11 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 1. 在 Windows 开始菜单中输入 `ODBC`，选择 **ODBC 数据源 (64 位)**。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/QhVVbjalNoIwvdxd1u7cX3UAnEf.png)
+![](../../../../../_assets/aa738db19886923958bb1508.webp)
 
 2. 确认 MySQL 驱动已出现在驱动列表中。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/OzVSbojxto9SpRxP3sLcnqHmnme.png)
+![](../../../../../_assets/6fdcccca55e50828a48fe110.webp)
 
 ## 安装 Doris Power BI 连接器
 
@@ -111,15 +111,15 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 1. 在 Power BI Desktop 中，选择 **File**。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/YeQDbcIoQoI5RtxU0mjcNXuJnrg.png)
+![](../../../../../_assets/ad37a69e2cb2f59caa901b67.webp)
 
 2. 选择 **Options and settings** > **Options**。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/LV6Tbdw54o5pqtxC2bCctM30nbe.png)
+![](../../../../../_assets/9d6cbbfc58194a813943869a.webp)
 
 3. 进入 **Options** 界面，选择 **GLOBAL** > **Security**。在 **Data Extensions** 下，勾选 **(Not Recommended) Allow any extension to load without validation or warning**，用于屏蔽未认证连接器的限制。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/Tg5cbS75HoBGIMxpcKScJ9WXnRg.png)
+![](../../../../../_assets/b6a6bf6709cd4c0da561db69.webp)
 
 4. 选择 **OK**，然后重启 Power BI Desktop。
 
@@ -136,11 +136,11 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 2. 在 Power BI Desktop 打开界面点击 **新建报表**。如果已经有本地报表，也可以选择打开已有报表。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/FuXNb5hb2oOq7cxNpPEcR1dKnyg.png)
+![](../../../../../_assets/e763dd5d2f52089faca87053.webp)
 
 3. 点击 **获取数据**，在弹出窗口中选择 Doris 数据库。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/G9UWbT1P6otb53xlgj4cljUInz1.png)
+![](../../../../../_assets/38af229a0abf3cb21550d0aa.webp)
 
 ### 填写连接信息
 
@@ -153,7 +153,7 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 | **SQL statement** | 可选 | 预先执行的 SQL 语句，仅在 `Import` 模式下可用 |
 | **数据连接模式** | 必填 | 选择 `DirectQuery` 或 `Import` |
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/KiM2bVPWhoYBg5xGQUQcJFNcntg.png)
+![](../../../../../_assets/7ac1985b3822de6292b16a43.webp)
 
 连接模式选择建议如下：
 
@@ -172,17 +172,17 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 指定 Doris 用户名和密码。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/KZXxbDPTBo2O3FxqgZdcE9I6ndc.png)
+![](../../../../../_assets/dfd9dd365012c943815f6399.webp)
 
 ### 加载表结构和预览数据
 
 在导航器视图中，您应该可以看到数据库和表。选择所需的表，然后单击 **加载**，从 Apache Doris 加载表结构和预览数据。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/J7xObwqSYoTdTQx3hjgcAjQznS5.png)
+![](../../../../../_assets/dcbac6a2b40478af39f31240.webp)
 
 导入完成后，Doris 数据即可在 Power BI 中正常访问。接下来可以配置所需的统计罗盘。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/JvIgbbyo2oWPlgxcb6Cct5ssnld.png)
+![](../../../../../_assets/58c88b92cbee86806b70cf82.webp)
 
 ## 在 Power BI 中构建可视化看板
 
@@ -197,13 +197,13 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 1. 点击 **Model view**，进入表模型关系配置界面。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/V7PsbP3oKoJpLjxK5HdcPsnLnKf.png)
+![](../../../../../_assets/6b7f86c84f12452b08be83e7.webp)
 
 2. 按需拖拽，将 `customer`、`nation`、`orders` 和 `region` 四张表放置在同一屏幕下，然后拖拽关联字段。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/FZL5b2kJcoifIaxI7Eocpak7nvf.png)
+![](../../../../../_assets/8872cf6b12aaa21ae52e0076.webp)
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/UxL2b1OV2or1LhxZjHsc0JG7ntb.png)
+![](../../../../../_assets/b1fda444f7eb951dff2e93a3.webp)
 
 四张表的关联关系如下：
 
@@ -215,7 +215,7 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 3. 关联完成后，结果如下。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/LomhbQTPPoZr58xp8f3cxcTen8d.png)
+![](../../../../../_assets/3015ebfca5b5aa96fc8f790b.webp)
 
 ### 配置订单营收看板
 
@@ -223,18 +223,18 @@ Microsoft Power BI 可以从 Apache Doris 查询数据，也可以将数据加�
 
 2. 将 `orders` 表中的 `o_totalprice` 拖拽到仪表盘。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/MB34bks6woK3mDx0eVccivKEngc.png)
+![](../../../../../_assets/27488e9ca08d1c0567093348.webp)
 
 3. 将 `region` 表中的 `r_name` 拖拽到 X 列。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/JxpJbihDHoHGwixjWQScNyxvn4e.png)
+![](../../../../../_assets/1cb8f731015096aac568c870.webp)
 
 4. 此时可以得到预期看板内容。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/CfGWb6oaYoj4LyxpPIGcz3Binzb.png)
+![](../../../../../_assets/22ec37d26d6c302542bc48cf.webp)
 
 5. 点击工作台左上角保存按钮，将创建好的统计罗盘保存至本地。
 
-![](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/next/connection-integration/data-integration/powerbi/WozGbmqAOoP2mqxq2NmcJRFyntc.png)
+![](../../../../../_assets/0d60ec511614d69997c60d29.webp)
 
 至此，已经成功将 Power BI 连接到 Apache Doris，并完成数据分析和可视化看板制作。

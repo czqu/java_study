@@ -12,7 +12,7 @@ In the Controller side, `BrokerName:BrokerId` is used as the unique identifier i
 
 ### Online Process
 
-![register process](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/persistent_unique_broker_id/register_process.png)
+![register process](../../../../../_assets/256e488107993c7c4c6fca4b.webp)
 
 #### 1. GetNextBrokerId Request
 
@@ -62,7 +62,7 @@ After updating the BrokerAddress, the Controller can return the master-slave inf
 
 ### Registration status rotation
 
-![register state transfer](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/persistent_unique_broker_id/register_state_transfer.png)
+![register state transfer](../../../../../_assets/95fb46b2a5f9f2ca2d3fe926.webp)
 
 ### Fault tolerance
 
@@ -72,11 +72,11 @@ After updating the BrokerAddress, the Controller can return the master-slave inf
 
 If it is a normal restart, then a unique BrokerId has already been negotiated by both sides, and the broker.meta already has the data for that BrokerId. Therefore, the registration process is not necessary and the subsequent process can be continued directly. That is, continue to come online from RegisterBrokerToController.
 
-![restart normally](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/persistent_unique_broker_id/normal_restart.png)
+![restart normally](../../../../../_assets/222fa16eda2f0e5258ab1d70.webp)
 
 #### CreateTempMetaFile Failure
 
-![fail at creating temp metadata file](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/persistent_unique_broker_id/fail_create_temp_metadata_file.png)
+![fail at creating temp metadata file](../../../../../_assets/a220b241f3803c22a0a6d6b5.webp)
 
 If the process shown in the figure fails, then after the Broker restarts, the Controller's state machine has not allocated any BrokerId. The Broker itself has not saved any data. Therefore, just restart the process from the beginning as described above.
 
@@ -84,13 +84,13 @@ If the process shown in the figure fails, then after the Broker restarts, the Co
 
 If the Controller already considers the ApplyBrokerId request to be incorrect (i.e., requesting to allocate a BrokerId that has already been allocated and the RegisterCode is not equal), and at this time returns the current NextBrokerId to the Broker, then the Broker directly deletes the .broker.meta.temp file and goes back to step 2 to restart the process and subsequent steps.
 
-![fail at applying broker id](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/persistent_unique_broker_id/fail_apply_broker_id.png)
+![fail at applying broker id](../../../../../_assets/d40ae87dbc860f01e8ed7bae.webp)
 
 #### ApplyBrokerId success，CreateMetaFileFromTemp fail
 
 The above situation can occur in the ApplyResult loss, and in the CAS deletion and creation of broker.meta failure processes. After restart, the Controller side thinks that our ApplyBrokerId process has succeeded and has already modified the BrokerId allocation data in the state machine. So at this point, we can directly start step 3 again, which is to send the ApplyBrokerId request.
 
-![fail at create metadata file](https://raw.githubusercontent.com/apache/rocketmq/0f3e45a16fb40758d95b3911ab864edb0c791dc3/docs/en/image/controller/persistent_unique_broker_id/fail_create_metadata_file_and_delete_temp.png)
+![fail at create metadata file](../../../../../_assets/006d093734a0ae9eae69b5e6.png)
 
 Since we have the .broker.meta.temp file, we can retrieve the BrokerId and RegisterCode that were successfully applied on the Controller side, and send them directly to the Controller. If the BrokerId exists in the Controller and the RegisterCode is equal to the one in the request, it is considered successful.
 

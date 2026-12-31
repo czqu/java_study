@@ -11,7 +11,7 @@ tags:
   - "System Design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0184-email.jpg)
+![](../../../../_assets/422fcc82e0fee953f75cac96.webp)
 
 One picture is worth more than a thousand words. In this post, we will take a look at what happens when Alice sends an email to Bob.
 

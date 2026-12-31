@@ -58,7 +58,7 @@ $\deg(v_i)\geq\deg(v_{i+1}),~\forall 1\leq i\leq n-1$
 
 示例如下：
 
-![Original](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/color-1.svg)
+![Original](../../../../_assets/792e0bd6863934f994883c21.svg)
 
 我们先对点按度数降序排序，得：
 
@@ -74,17 +74,17 @@ $\deg(v_i)\geq\deg(v_{i+1}),~\forall 1\leq i\leq n-1$
 
 -   第一次染色：
 
-    ![Colored 1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/color-2.svg)
+    ![Colored 1](../../../../_assets/67bbdc9dae9b7c1019a166d6.svg)
 
     染 `4 9 3 11` 号点．
 -   第二次染色：
 
-    ![Colored 2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/color-3.svg)
+    ![Colored 2](../../../../_assets/b36dda3784b6a02e8545fe0c.svg)
 
     染 `5 2 6 7 8` 号点．
 -   第三次染色：
 
-    ![Colored 3](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/color-4.svg)
+    ![Colored 3](../../../../_assets/fe24779be295ed5e01a7c3d8.svg)
 
     染 `0 1 10 12` 号点．
 

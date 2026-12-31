@@ -22,7 +22,7 @@ head:
 
 **语法糖（Syntactic Sugar）** 也称糖衣语法，是英国计算机学家 Peter.J.Landin 发明的一个术语，指在计算机语言中添加的某种语法，这种语法对语言的功能并没有影响，但是更方便程序员使用。简而言之，语法糖让程序更加简洁，有更高的可读性。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/syntactic-sugar/image-20220818175953954.png)
+![](../../../../../_assets/5c46237ace0c65ecdd9796ec.webp)
 
 > 有意思的是，在编程领域，除了语法糖，还有语法盐和语法糖精的说法，篇幅有限这里不做扩展了。
 
@@ -203,7 +203,7 @@ public static void main(String args[])
 
 把反编译结果和源码对照起来看，`Integer i = 10` 编译后调用 `Integer.valueOf(10)`，`int n = i` 则调用 `i.intValue()`。
 
-![自动装箱调用 Integer.valueOf，自动拆箱调用 intValue](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-01/integer-boxing.svg)
+![自动装箱调用 Integer.valueOf，自动拆箱调用 intValue](../../../../../_assets/d9dac213ae92a9443c67d356.svg)
 
 所以，**装箱过程是通过调用包装器的 valueOf 方法实现的，而拆箱过程是通过调用包装器的 xxxValue 方法实现的。**
 

@@ -32,7 +32,7 @@ In plain words
 
 Sequence diagram
 
-![Health Check sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/health-check/etc/health-check-sequence-diagram.png)
+![Health Check sequence diagram](../../../_assets/ca4cf505668fd8769e2898e9.webp)
 
 ## Programmatic Example of Health Check Pattern in Java
 

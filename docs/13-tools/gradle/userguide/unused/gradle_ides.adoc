@@ -21,7 +21,7 @@ Many IDEs support Gradle including Android Studio, IntelliJ IDEA, Visual Studio 
 
 IntelliJ IDEA supports a fully-functional integration with Gradle that helps you automate your building process.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/intellij_idea.png[]
+image::../../../../_assets/e98007a3babc7fd49d970f2c.webp[]
 
 You can easily create a new Gradle project, open and sync an existing one, work with several linked projects simultaneously, and manage them.
 
@@ -33,7 +33,7 @@ Android Studio is the official IDE for Android app development, based on Intelli
 
 Android Studio uses Gradle to automate and manage the build process while letting you define flexible, custom build configurations.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/android_studio.png[]
+image::../../../../_assets/bea8a25d51bed5d7bb371b23.webp[]
 
 You can find documentation link:https://developer.android.com/build[here].
 
@@ -41,7 +41,7 @@ You can find documentation link:https://developer.android.com/build[here].
 
 VS Code supports Gradle Java projects (not including Android) via the link:https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle[Gradle for Java extension].
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/visual_studio_code.png[]
+image::../../../../_assets/76c3bac7b7ff196fe8bd3fdc.webp[]
 
 The extension provides a visual interface for your Gradle build.
 You can use this interface to view Gradle Tasks and Project dependencies, or run Gradle Tasks as VS Code Tasks. The extension also offers a better Gradle build file authoring experience including syntax highlighting, error reporting, and auto-completion.
@@ -52,7 +52,7 @@ You can find documentation link:https://code.visualstudio.com/docs/java/java-bui
 
 The Eclipse IDE caters to the Java developer, and features Java tooling, a Git client, XML Editor, and Gradle integration.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/eclipse.png[]
+image::../../../../_assets/8965566728a9f8eef1487665.webp[]
 
 link:https://marketplace.eclipse.org/content/buildship-gradle-integration[Buildship] is a set of Eclipse Plug-ins that provide a deep integration of Gradle into the Eclipse IDE.
 
@@ -62,6 +62,6 @@ You can find documentation link:https://projects.eclipse.org/projects/tools.buil
 
 The Apache Software Foundation maintains NetBeans, an open-source IDE for Java, PHP, JavaScript and other languages.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/netbeans.png[]
+image::../../../../_assets/fdfa8168e5b354a609c0207b.webp[]
 
 You can find documentation link:https://cwiki.apache.org/confluence/display/BEAM/Gradle+Tips[here].

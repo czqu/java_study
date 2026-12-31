@@ -372,7 +372,7 @@ Answer:
 Answer:
 
 Goto [Settings -> Languages & Frameworks -> ANTLR v4 default project settings](jetbrains://idea/settings?name=Languages+%26+Frameworks--ANTLR+v4+default+project+settings) and configure the output directory of the generated code as `target/gen` as shown:
-![Configure ANTLR plugin](https://shardingsphere.apache.org/document/current/img/faq/configure-antlr-plugin.png)
+![Configure ANTLR plugin](../../../../../../_assets/8519597793191cb88a60a5e8.webp)
 
 ### Why is the database sharding result not correct when using `Proxool`?
 

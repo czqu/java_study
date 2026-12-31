@@ -14,7 +14,7 @@ ClickHouse Cloud 的资源组织方式与 [BigQuery 的资源层级结构](https
 
 <div className="ch-image-md">
   <Frame>
-    ![资源组织](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/bigquery-1.webp)
+    ![资源组织](../../../../../../_assets/9e738c21d65c357a45e709c0.webp)
   </Frame>
 </div>
 

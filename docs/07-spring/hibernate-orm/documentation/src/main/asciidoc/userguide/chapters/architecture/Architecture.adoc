@@ -5,7 +5,7 @@
 === Overview
 
 .Data Access Layers
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/userguide/images/architecture/data_access_layers.svg[Data Access Layers,align="center"]
+image::../../../../../../../../../_assets/e431157e797b0d1832c03524.svg[Data Access Layers,align="center"]
 
 Hibernate, as an ORM solution, effectively "sits between" the Java application data access layer and the Relational Database, as can be seen in the diagram above.
 The Java application makes use of the Hibernate APIs to load, store, query, etc. its domain data.
@@ -16,7 +16,7 @@ As a Jakarta Persistence provider, Hibernate implements the Jakarta Persistence 
 The following diagram shows the relationships between Jakarta Persistence interfaces, Hibernate interfaces, and their implementations:
 
 .Jakarta Persistence and Hibernate API relationships
-image::https://raw.githubusercontent.com/hibernate/hibernate-orm/b9be6fd32c286550e1d1a722796cfba99dddaf33/documentation/src/main/asciidoc/userguide/images/architecture/JPA_Hibernate.svg[Jakarta Persistence and Hibernate API relationships,align="center"]
+image::../../../../../../../../../_assets/112fc89056ba66de668068a7.svg[Jakarta Persistence and Hibernate API relationships,align="center"]
 
 SessionFactory (`org.hibernate.SessionFactory`):: A thread-safe (and immutable) representation of the mapping of the application domain model to a database.
 Acts as a factory for `org.hibernate.Session` and `org.hibernate.StatelessSession` instances.

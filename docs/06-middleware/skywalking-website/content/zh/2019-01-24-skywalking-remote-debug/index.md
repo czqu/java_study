@@ -46,49 +46,49 @@ IDE：推荐 [IntelliJ IDEA](https://www.jetbrains.com/idea/)
 ## 操作篇
 
 首要条件，下载源码后，先用maven 打包编译。然后使用Idea打开源码的父目录，整体结构大致如下图
-![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4h16jepj30u00ui0wk.jpg)
+![IMAGE](../../../../../_assets/92603eab98fb2128927b00c5.webp)
 
 ### 1 :agent调试
 
  #### 1)Idea 配置部分
 
- ![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gsba9dj32m803k40w.jpg)
+ ![IMAGE](../../../../../_assets/3ab33e71bf1d2643c3af5e8e.webp)
  点击Edit Configurations
  在弹出窗口中依次找到（红色线框的部分）并点击
- ![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gxw1u0j319s0c8mzm.jpg)
- ![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gsox3jj30ek10gadm.jpg)
+ ![IMAGE](../../../../../_assets/2ab42e923a68b619e42c14bb.webp)
+ ![IMAGE](../../../../../_assets/cbf5ba24f0805ac37641f5a6.webp)
  打开的界面如下
- ![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gt601gj31cp0u0gsh.jpg)
+ ![IMAGE](../../../../../_assets/cd6f0323fd8543ece6a4dd5a.webp)
 
  修改Name值，自己随意，好记即可
  然后Host输入10.193.78.2 Port默认或者其他的，重要的是这个端口在10.193.78.2上没有被占用
 
  然后找到Use module classpath 选择 apm-agent
  最终的结果如下：
- ![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4h0pw50j30yu0u0jxk.jpg)
+ ![IMAGE](../../../../../_assets/b8f36b1d84fd2f390f09e20a.webp)
 
  注意选择目标agent运行的jdk版本，很重要
 
  然后点击Apply，并找到如下内容，并且复制待用
- ![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gytahmj30y50u0wka.jpg)
+ ![IMAGE](../../../../../_assets/e7710264d26cd8a5273c3479.webp)
 
  #### 2）agent配置部分
 
 找到agent配置的脚本，并打开，找到配置agent的地方，
-![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4h05q0uj30ji016q3a.jpg)
+![IMAGE](../../../../../_assets/762eb4d60200806ee5e186c1.jpg)
 就这个地方，在这个后边加上刚才复制的内容 
 最终的结果如下
-![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gz8kowj31e000uaav.jpg)
+![IMAGE](../../../../../_assets/50cff3f102a3e481b9e509a7.webp)
 提供一个我配置的weblogic的配置（仅供参考）
-![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gyfw8lj31r6020abk.jpg)
+![IMAGE](../../../../../_assets/7aae405eab14c21210d2d2e8.webp)
 然后重启应用（agent）
 
 #### 3）调试
 
 回到Idea中找到这个地方，并点击debug按钮，你没看错，就是红色圈住的地方
-![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gun36lj30ew01mmxa.jpg)
+![IMAGE](../../../../../_assets/89129018a55091c7f7650cae.jpg)
 然后控制台如果出现以下字样：
-![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gzq0t3j30y40123z2.jpg)
+![IMAGE](../../../../../_assets/95b3e4391075158d6bf52f95.jpg)
 那么恭喜你，可以愉快的加断点调试了。
 ps:需要注意的是agent的、
 service instance的注册可能不能那么愉快的调试。因为这个注册比较快，而且是在agent启动的时候就发生的，
@@ -99,5 +99,5 @@ service instance的注册可能不能那么愉快的调试。因为这个注册�
 具体过程不在赘述，和上一步的agent调试大同小异，不同的是
 Use module classpath需要选择oap-server
 
-![IMAGE](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-01-24-skywalking-remote-debug/0081Kckwly1gkl4gxeoh7j319g03amxr.jpg) 
+![IMAGE](../../../../../_assets/399ce3b858ee58d620f597b6.jpg) 
 

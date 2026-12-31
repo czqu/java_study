@@ -114,7 +114,7 @@ fighter1.fight(fighter3); // This will raise a compilation error
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/crtp/etc/crtp.png "Diagrama de clases CRTP")
+![alt text](../../../../../_assets/bfcfbee32da938fc811bd673.webp "Diagrama de clases CRTP")
 
 ## قابلية التطبيق
 

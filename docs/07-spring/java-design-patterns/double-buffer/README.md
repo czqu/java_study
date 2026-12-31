@@ -36,7 +36,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Double Buffer sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/double-buffer/etc/double-buffer-sequence-diagram.png)
+![Double Buffer sequence diagram](../../../_assets/d45bba49d18fe7b582a63d2e.webp)
 
 ## Programmatic Example of Double Buffer Pattern in Java
 

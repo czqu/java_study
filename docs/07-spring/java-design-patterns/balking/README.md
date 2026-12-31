@@ -31,7 +31,7 @@ Wikipedia says
 
 Flowchart
 
-![Balking flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/balking/etc/balking-flowchart.png)
+![Balking flowchart](../../../_assets/28dbdbffdcc43ea8d32aeec3.webp)
 
 ## Programmatic Example of Balking Pattern in Java
 

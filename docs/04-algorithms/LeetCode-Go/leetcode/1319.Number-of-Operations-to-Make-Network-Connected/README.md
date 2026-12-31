@@ -9,7 +9,7 @@ Given an initial computer network `connections`. You can extract certain cables
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/01/02/sample_1_1677.png](https://assets.leetcode.com/uploads/2020/01/02/sample_1_1677.png)
+![https://assets.leetcode.com/uploads/2020/01/02/sample_1_1677.png](../../../../_assets/25406a87d87c82c1b2bd29cd.png)
 
 ```
 Input: n = 4, connections = [[0,1],[0,2],[1,2]]
@@ -19,7 +19,7 @@ Explanation: Remove cable between computer 1 and 2 and place between computers 1
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/01/02/sample_2_1677.png](https://assets.leetcode.com/uploads/2020/01/02/sample_2_1677.png)
+![https://assets.leetcode.com/uploads/2020/01/02/sample_2_1677.png](../../../../_assets/a53e6b36eb6d20f518f90ddf.webp)
 
 ```
 Input: n = 6, connections = [[0,1],[0,2],[0,3],[1,2],[1,3]]

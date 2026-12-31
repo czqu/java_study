@@ -6,7 +6,7 @@ There are N dominoes in a line, and we place each domino vertically upright.
 
 In the beginning, we simultaneously push some of the dominoes either to the left or to the right.
 
-![](https://s3-lc-upload.s3.amazonaws.com/uploads/2018/05/18/domino.png)
+![](../../../../_assets/177ccb501fe5cf3e83055666.png)
 
 
 After each second, each domino that is falling to the left pushes the adjacent domino on the left.

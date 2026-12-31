@@ -48,7 +48,7 @@ description: mock插件
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `mock` 设置为开启。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/mock/enable-mock-plugin-zh.png)
+![](../../../../../../../../_assets/1762782f9422001004fe655d.webp)
 
 ## 2.3 配置插件
 
@@ -57,7 +57,7 @@ description: mock插件
   - httpStatusCode:配置请求的响应码。
   - responseContent:配置响应体内容，支持配置 `${}` 占位符生成随机数据  。
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/mock/mock-rule-configuration-zh.png)
+![](../../../../../../../../_assets/2f71b085d89432c30b6d31b8.webp)
 
 ## 2.4 `${}` 支持的语法
 

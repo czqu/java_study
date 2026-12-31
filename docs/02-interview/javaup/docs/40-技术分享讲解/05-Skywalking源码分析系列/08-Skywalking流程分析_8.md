@@ -121,7 +121,7 @@ public class InterceptorInstanceLoader {
 
 `PoolingAddDruidDataSourceInterceptor`要修改`DruidDataSourceStatManager`的字节码，两个类需要能交互，前提就是`PoolingAddDruidDataSourceInterceptor`能通过某种方式访问到`DruidDataSourceStatManager`
 
-![类加载](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/skywalkiing/%E7%B1%BB%E5%8A%A0%E8%BD%BD.png)
+![类加载](../../../../../_assets/3beb8a6e7e1177b6dec95498.webp)
 让`AgentClassLoader`的父类加载器指向加载druid的`AppClassLoader`，当`PoolingAddDruidDataSourceInterceptor`去操作`DruidDataSourceStatManager`类时，通过双亲委派机制，`AgentClassLoader`的父类加载器`AppClassLoader`能加载到`DruidDataSourceStatManager`
 
 

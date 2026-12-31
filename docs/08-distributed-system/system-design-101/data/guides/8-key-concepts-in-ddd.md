@@ -11,7 +11,7 @@ tags:
   - Software Design
 ---
 
-![](https://assets.bytebytego.com/diagrams/0011-8-key-concepts-in-ddd.png)
+![](../../../../_assets/a5008819f3d482175f72fd8a.webp)
 
 Domain-driven design advocates driving the design of software through domain modeling.
 

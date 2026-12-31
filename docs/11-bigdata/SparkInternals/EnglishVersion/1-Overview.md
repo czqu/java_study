@@ -7,7 +7,7 @@ This chapter aims to answer the following questions:
 **Q2: How is the Spark application created and executed?**
 
 ## Deployment Diagram
-![deploy](https://raw.githubusercontent.com/JerryLead/SparkInternals/86e6a913f6eb763f0371a0e8ecfe9c7d4e8da428/PNGfigures/deploy.png)
+![deploy](../../../_assets/eb2b3a7bed783c75a94e94f6.webp)
 
 We can see from the deployment diagram (Standalone version):
   - A Spark cluster has a Master node and multiple Worker nodes, which are equivalent to Hadoop's Master and Slave nodes.
@@ -91,7 +91,7 @@ object GroupByTest {
 ```
 
 The code runs like the following figure in our brains:
-![deploy](https://raw.githubusercontent.com/JerryLead/SparkInternals/86e6a913f6eb763f0371a0e8ecfe9c7d4e8da428/PNGfigures/UserView.png)
+![deploy](../../../_assets/4f2f9267a785bd7ffb3c6e6f.webp)
 
 Since this is a simple application, let's estimate the runtime data size in each step:
 
@@ -119,7 +119,7 @@ The function call of `RDD.toDebugString` can return the logical plan:
 ```
 
 We can draw a diagram to illustrate logical plan:
-![deploy](https://raw.githubusercontent.com/JerryLead/SparkInternals/86e6a913f6eb763f0371a0e8ecfe9c7d4e8da428/PNGfigures/JobRDD.png)
+![deploy](../../../_assets/d0592e7a09aaf70048a3de86.webp)
 
 > Note that the **data in the partition** block only shows what data will be generated in this partition, but this does not mean that these data all reside in memory at the same time.
 
@@ -142,7 +142,7 @@ Let's detail the logical plan:
 The logical plan aims to model the dataflow, not the execution flow. The dataflow and execution flow are unified in Hadoop. In Hadoop, the dataflow is pre-defined and fixed, users just need to write map() and reduce() functions. The map/reduce tasks have fixed processing steps. However in Spark, the dataflow is very flexible and could be very complicated, so it's difficult to simply combine the dataflow and execution flow together. For this reason, Spark separates the dataflow from the actual task execution, and has algorithms to transform a logical plan into a physical plan. We'll discuss this transformation in later chapters.
 
 For the example application, let's draw its physical DAG:
-![deploy](https://raw.githubusercontent.com/JerryLead/SparkInternals/86e6a913f6eb763f0371a0e8ecfe9c7d4e8da428/PNGfigures/PhysicalView.png)
+![deploy](../../../_assets/b02a358bf97f01ac7aab0cc9.webp)
 
 We can see that the GroupByTest application generates 2 Spark jobs, the first job is triggered by the first action (i.e., `pairs1.count()`). Let's detail this first job:
 

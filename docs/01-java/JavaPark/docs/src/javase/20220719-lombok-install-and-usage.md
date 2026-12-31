@@ -21,11 +21,11 @@
 
 - 老版本 IDEA 安装 Lombok
 
-<img src="https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220719-lombok-install-and-usage/lombok-plugin.png"  />
+<img src="../../../../../_assets/2e814fbd0f9a1ccc15c860e3.png"  />
 
 - 新版本中集成了 Lombok
 
-<img src="https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220719-lombok-install-and-usage/intege-lombok.png"  />
+<img src="../../../../../_assets/0faa41b88198a38bdf2671b8.png"  />
 
 以上就是 Lombok 的安装过程了，是不是十分简单？那接下来我们就来看看，如何在我们的项目中使用 Lombok！
 
@@ -46,7 +46,7 @@
 
 在需要的实体类中引入相关注解即可，只不过注解不同它们所对应的功能也不同，而且同一个注解可能在不同位置的功能也不一样。如下图；
 
-![](https://raw.githubusercontent.com/cunyu1943/JavaPark/d25b283eadf88fc377bc46223b5cb7110d347424/docs/src/javase/assets/20220719-lombok-install-and-usage/%40data.png)
+![](../../../../../_assets/4d2da8f25a3c084a6aaa8366.webp)
 
 ### 常用注解
 

@@ -21,7 +21,7 @@ head:
 
 下图是 BIO、NIO 和 AIO 处理客户端请求的简单对比图（关于 AIO 的介绍，可以看我写的这篇文章：[Java IO 模型详解](https://javaguide.cn/java/io/io-model.html)，不是重点，了解即可）。
 
-![BIO、NIO 和 AIO 对比](https://oss.javaguide.cn/github/javaguide/java/nio/bio-aio-nio.png)
+![BIO、NIO 和 AIO 对比](../../../../../_assets/a68db5255e5e2bc1e7186a54.png)
 
 ⚠️需要注意：使用 NIO 并不一定意味着高性能，它的性能优势主要体现在高并发和高延迟的网络环境下。当连接数较少、并发程度较低或者网络传输速度较快时，NIO 的性能并不一定优于传统的 BIO。
 
@@ -35,7 +35,7 @@ NIO 主要包括以下三个核心组件：
 
 三者的关系如下图所示（暂时不理解没关系，后文会详细介绍）：
 
-![Buffer、Channel和Selector三者之间的关系](https://oss.javaguide.cn/github/javaguide/java/nio/channel-buffer-selector.png)
+![Buffer、Channel和Selector三者之间的关系](../../../../../_assets/7df2d9570fa2d5aa40389906.png)
 
 下面详细介绍一下这三个组件。
 
@@ -47,7 +47,7 @@ NIO 主要包括以下三个核心组件：
 
 `Buffer` 的子类如下图所示。其中，最常用的是 `ByteBuffer`，它可以用来存储和操作字节数据。
 
-![Buffer 的子类](https://oss.javaguide.cn/github/javaguide/java/nio/buffer-subclasses.png)
+![Buffer 的子类](../../../../../_assets/aab29a7b8c0d920d7b990f42.webp)
 
 你可以将 Buffer 理解为一段线性的、有限的同类型数据序列。部分 Buffer 由数组支持，但直接缓冲区等实现不一定具有可访问的底层数组。
 
@@ -74,11 +74,11 @@ public abstract class Buffer {
 
 对相对读写操作来说，下一次 `get()` 或 `put()` 从 `position` 开始，不能越过 `limit`。可操作的区间是 `[position, limit)`，剩余元素数为 `limit - position`。通常把向缓冲区填入数据的阶段叫作写模式，把取出数据的阶段叫作读模式。
 
-![Buffer 从写模式切换到读模式时 position 和 limit 的位置变化](https://oss.javaguide.cn/github/javaguide/java/nio/JavaNIOBuffer.png)
+![Buffer 从写模式切换到读模式时 position 和 limit 的位置变化](../../../../../_assets/06b5f9a5db30d250e1990498.png)
 
 看下图时，重点看箭头的位置。写模式下，`position` 到 `limit` 之间是可写空间。读模式下，这段区间是尚未读出的数据，`limit` 之后的空间不能再读。
 
-![写模式与读模式下 position、limit 和 capacity 的相对位置](https://oss.javaguide.cn/github/javaguide/java/nio/NIOBufferClassAttributes.png)
+![写模式与读模式下 position、limit 和 capacity 的相对位置](../../../../../_assets/3d9fb3480e7d62e379a371e5.png)
 
 `Buffer` 对象不能通过 `new` 调用构造方法创建对象，只能通过静态方法实例化 `Buffer`。
 
@@ -171,7 +171,7 @@ capacity: 8, limit: 8, position: 0
 
 下图省略了读完 `abc` 的一步。对照输出看，调用 `clear()` 后，`position` 回到 0，`limit` 恢复为 8，原来的三个字符仍在缓冲区里。
 
-![写入 abc、调用 flip 和 clear 后缓冲区的游标变化](https://oss.javaguide.cn/github/javaguide/java/nio/NIOBufferClassAttributesDataChanges.png)
+![写入 abc、调用 flip 和 clear 后缓冲区的游标变化](../../../../../_assets/856db7761abb1d860e0dcc50.png)
 
 ### Channel（通道）
 
@@ -181,13 +181,13 @@ BIO 中的流是单向的，分为各种 `InputStream`（输入流）和 `Output
 
 Channel 与前面介绍的 Buffer 打交道，读操作的时候将 Channel 中的数据填充到 Buffer 中，而写操作时将 Buffer 中的数据写入到 Channel 中。
 
-![Channel 和 Buffer之间的关系](https://oss.javaguide.cn/github/javaguide/java/nio/channel-buffer.png)
+![Channel 和 Buffer之间的关系](../../../../../_assets/61f12733b6eef4b5edd0b8d2.webp)
 
 另外，部分 Channel（例如 `SocketChannel`）同时支持读写，可以更直接地映射底层操作系统的双向通信能力。
 
 `Channel` 的子类如下图所示。
 
-![Channel 的子类](https://oss.javaguide.cn/github/javaguide/java/nio/channel-subclasses.png)
+![Channel 的子类](../../../../../_assets/9f721916a3fcdd2b675f1dde.webp)
 
 其中，最常用的是以下几种类型的通道：
 
@@ -195,7 +195,7 @@ Channel 与前面介绍的 Buffer 打交道，读操作的时候将 Channel 中�
 - `SocketChannel`、`ServerSocketChannel`：TCP 通信通道；
 - `DatagramChannel`：UDP 通信通道；
 
-![Channel继承关系图](https://oss.javaguide.cn/github/javaguide/java/nio/channel-inheritance-relationship.png)
+![Channel继承关系图](../../../../../_assets/8e0e39863d5b8027ba80cc77.png)
 
 Channel 最核心的两个方法：
 
@@ -215,7 +215,7 @@ channel.read(buffer);
 
 `Selector`（选择器）让一个线程可以同时监控多个通道。把通道和关心的事件注册到选择器后，调用 `select()` 等待事件就绪。比如有新连接可接收时，选择器会把对应的 `SelectionKey` 加入已选择键集合。遍历集合时，可以通过 `key.channel()` 取得通道，再处理就绪事件。
 
-![Selector 选择器工作示意图](https://oss.javaguide.cn/github/javaguide/java/nio/selector-channel-selectionkey.png)
+![Selector 选择器工作示意图](../../../../../_assets/1a3e4395e874170ec307c31f.png)
 
 一个多路复用器 Selector 可以同时监控多个 Channel。Selector 的底层实现由平台的 `SelectorProvider` 决定，例如 Linux 上可以使用 epoll，但其他平台会使用各自的实现。可接入的连接数量仍然受文件描述符、内存和系统配置等资源限制。
 
@@ -258,7 +258,7 @@ while (keyIterator.hasNext()) {
 
 跟踪同一个 `SelectionKey`。先执行上面的 `keyIterator.remove()`，再调用 `key.cancel()`，这个键还在哪些集合里？
 
-![迭代器移除已选键后注册仍有效，cancel 让键立即失效，下一次选择操作才清理注册](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/io/images/nio-basis/selector-key-lifecycle.svg)
+![迭代器移除已选键后注册仍有效，cancel 让键立即失效，下一次选择操作才清理注册](../../../../../_assets/e8ae35fda2050a503992fedd.svg)
 
 `remove()` 只把键从已选择键集合中移除，通道仍然注册在选择器上。`cancel()` 会让键立即失效，下一次选择操作（如 `selectNow()`）再清理注册关系。
 
@@ -374,7 +374,7 @@ public class NioSelectorExample {
 
 网卡支持分散/聚集 DMA（SG-DMA）时，内核可以把页缓存中数据的位置和长度交给网卡，省去从页缓存复制到 Socket 缓冲区的那一次 CPU 拷贝。如果文件已命中页缓存，图中从磁盘读取数据的步骤也可以省略。
 
-![sendfile 配合 SG-DMA，网卡根据描述信息直接读取页缓存中的文件数据](https://oss.javaguide.cn/github/javaguide/cs-basics/operating-system/zero-copy-sendfile-sg-dma.png)
+![sendfile 配合 SG-DMA，网卡根据描述信息直接读取页缓存中的文件数据](../../../../../_assets/f3e5f2b9b750c188c0d0fc83.png)
 
 Java 对零拷贝的支持：
 

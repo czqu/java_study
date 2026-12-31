@@ -90,7 +90,7 @@ If it doesn’t, revert the change and try another approach.
 For reference, the following Build Scan snapshot is a build of a project created using `gradle init`.
 It is a Java (JDK 21) `Application and library project` using Kotlin build files:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/performance-1.png[]
+image::../../../../_assets/303c9362f5c2e8e224d3d695.webp[]
 
 It builds in *21 seconds* using Gradle 8.10.
 
@@ -109,7 +109,7 @@ You can use the <<gradle_wrapper.adoc#gradle_wrapper,Gradle Wrapper>> to update 
 
 When our reference project is updated to use Gradle 8.13, the build (`./gradlew clean build`) takes *8 seconds*:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/performance-2.png[]
+image::../../../../_assets/83958b715f1bef555511ce27.webp[]
 
 [[update_java]]
 === Java
@@ -162,7 +162,7 @@ However, most multi-project builds see a noticeable reduction in build time.
 
 When the parallel flag is used on our reference project, the build (`./gradlew clean build --parallel`) time is *7 seconds*:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/performance-3.png[]
+image::../../../../_assets/053319cec6fd3f2d5e02f8a5.webp[]
 
 [[visualize_parallelism_with_build_scan]]
 === Visualize Parallelism with Build Scan
@@ -171,11 +171,11 @@ A Build Scan provides a visual timeline of task execution in the *"Timeline"* ta
 
 In the example below, the build initially has long-running tasks at the beginning and end, creating a bottleneck:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/parallel-task-slow.png[title="Bottleneck in parallel execution"]
+image::../../../../_assets/3226a75f54d2a30a71b42b3c.webp[title="Bottleneck in parallel execution"]
 
 By adjusting the build configuration to run these two slow tasks earlier and in parallel, the overall build time is reduced from *8 seconds* to *5 seconds*:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/parallel-task-fast.png[title="Optimized parallel execution"]
+image::../../../../_assets/e1001678c4e0b7e5086ba44b.webp[title="Optimized parallel execution"]
 
 [[sec:configure_tooling_api_actions_parallelism]]
 === Configure Tooling API actions parallelism
@@ -247,7 +247,7 @@ Since Gradle 3.0, Daemons automatically shut down under memory pressure, making 
 
 When the daemon is used on our reference project, the build (`./gradlew clean build --daemon`) time is *3 seconds*:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/performance-4.png[]
+image::../../../../_assets/7c59a2688580d7d361600c97.webp[]
 
 [[enable_build_cache]]
 == 4. Enable the Build Cache
@@ -280,7 +280,7 @@ Develocity link:https://develocity.ai/product/universal-cache/[Universal Cache] 
 
 When the build cache flag is used on our reference project, the build (`./gradlew clean build --build-cache`) time is *5 seconds*:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/performance-5.png[]
+image::../../../../_assets/4076d919a3a6d6a6a3835b97.webp[]
 
 For more information about the Build Cache, check out the
 <<build_cache_use_cases.adoc#use_cases_cache,Build Cache documentation>>.
@@ -295,14 +295,14 @@ This tab provides key statistics, including:
 - Which cache was used
 - Transfer and pack/unpack rates for cached entries
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/cache-performance.png[title="Inspecting the performance of the build cache for a build"]
+image::../../../../_assets/82cc35ba010a6943d3727388.webp[title="Inspecting the performance of the build cache for a build"]
 
 The *"Task Execution"* tab offers insights into task cacheability.
 Clicking on a category reveals a timeline highlighting tasks in that category:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/task-execution-cacheable.png[title="A task-oriented view of performance"]
+image::../../../../_assets/c497236fc67e6f3341aaeda4.webp[title="A task-oriented view of performance"]
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/timeline-not-cacheable.png[title="Timeline screen with 'not cacheable' tasks only"]
+image::../../../../_assets/47f4285b47a352793da2a8b4.webp[title="Timeline screen with 'not cacheable' tasks only"]
 
 To identify optimization opportunities, sort tasks by duration in the timeline view.
 The Build Scan above reveals that `:task1` and `:task3` could be improved and made cacheable, while also explaining why Gradle didn’t cache them.
@@ -364,7 +364,7 @@ org.gradle.configuration-cache=true
 
 When the configuration cache flag is used on our reference project, the build (`./gradlew clean build --build-cache`) time is *4 seconds*:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/performance-6.png[]
+image::../../../../_assets/daf1b2069d412dbc47f02464.webp[]
 
 For more details, see the <<configuration_cache.adoc#config_cache,Configuration Cache documentation>>.
 
@@ -386,7 +386,7 @@ For more details, see the <<incremental_build.adoc#incremental_build,incremental
 
 When leveraging incremental builds on our reference project, the build (`./gradlew clean build build`) time is *5 seconds*:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/performance-7.png[]
+image::../../../../_assets/a7b314f8dd0cdb3e47f09a87.webp[]
 
 [[visualize_incremental_builds_with_build_scan]]
 === Visualize Incremental Builds with Build Scan Timelines
@@ -394,7 +394,7 @@ image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71
 Look at the Build Scan *"Timeline"* view to identify tasks that could benefit from incremental builds.
 This helps you understand why tasks execute when you expect Gradle to skip them.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/timeline.png[title="The timeline view can help with incremental build inspection"]
+image::../../../../_assets/5520508380c1cb05db5b0b07.webp[title="The timeline view can help with incremental build inspection"]
 
 In the example above, the task was **not up-to-date** because one of its inputs (*"timestamp"*) changed, forcing it to re-run.
 
@@ -486,7 +486,7 @@ subprojects {
 }
 ----
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/script-a-application.png[title="Showing the application of script-a.gradle to the build"]
+image::../../../../_assets/b2c9894adfd07b0cc55953d4.webp[title="Showing the application of script-a.gradle to the build"]
 
 This script takes *1 second* to run per subproject, delaying the configuration phase by *3 seconds* in total.
 To optimize this:
@@ -611,7 +611,7 @@ Calculating task graph as configuration cache cannot be reused because cached ve
 
 To locate dynamic dependencies, use a Build Scan:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/dependency-dynamic-versions.png[title="Find dependencies with dynamic versions"]
+image::../../../../_assets/96b0bdfe61e0d21f6ecdcb26.webp[title="Find dependencies with dynamic versions"]
 
 Where possible, replace dynamic versions with fixed versions like `"1.2"` or `"3.0.3.GA"` for better caching.
 
@@ -661,7 +661,7 @@ This ensures that dependencies are resolved only when the `Copy` task executes.
 The "Dependency resolution" tab on the performance page of a Build Scan shows dependency
 resolution time during the configuration and execution phases:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/bad-dependency-resolution.png[title="Dependency resolution at configuration time"]
+image::../../../../_assets/a7ad2d2cf0b6e84a62a77cd4.webp[title="Dependency resolution at configuration time"]
 
 A Build Scan provides another means of identifying this issue.
 Your build should spend 0 seconds resolving dependencies during _"project configuration"_.
@@ -712,7 +712,7 @@ The *Performance* tab in a Build Scan includes a *Network Activity* section with
 
 In the example below, two slow downloads took *20 seconds* and *40 seconds*, impacting the overall build time:
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/slow-dependency-downloads.png[title="Identify slow dependency downloads"]
+image::../../../../_assets/d1fed7a34accc28761cc4b6f.webp[title="Identify slow dependency downloads"]
 
 Examine the list of downloaded dependencies for unexpected ones.
 For example, a dynamic version (`1.+`) may be triggering frequent remote lookups.
@@ -744,7 +744,7 @@ These may include both unit and integration tests, with integration tests typica
 
 A <<build_scans.adoc#build_scans,Build Scan>> can help you identify the slowest tests and prioritize performance improvements accordingly.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/performance/tests-longest.png[title="Tests screen, with tests by project, sorted by duration"]
+image::../../../../_assets/e79e7c57d3ff0c177aab159c.webp[title="Tests screen, with tests by project, sorted by duration"]
 
 The image above shows the interactive test report from a Build Scan, sorted by test duration.
 

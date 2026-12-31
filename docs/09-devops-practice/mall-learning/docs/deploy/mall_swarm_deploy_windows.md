@@ -20,13 +20,13 @@
 
 - 下载完成后解压到指定文件夹，使用bin目录下的`startup.cmd`启动Nacos服务，访问地址：http://localhost:8848/nacos/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_01.png)
+![](../../../../_assets/625f09f103c22ca3b8cafc10.png)
 
 - 将项目`config`目录下的配置文件添加到`Nacos`中，只要添加包含`dev`的配置即可，配置文件的文件名称需要和Nacos中的`Data Id`一一对应；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_02.png)
+![](../../../../_assets/ff277fadb27b7cb10b8e0e64.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_03.png)
+![](../../../../_assets/1fc58c458c1b6233a55bec48.png)
 
 ## 项目部署
 
@@ -48,33 +48,33 @@
 
 - 运行完成后可以直接通过如下地址访问API文档：http://localhost:8201/doc.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_04.png)
+![](../../../../_assets/3d2982056a245a4ebb7301c7.png)
 
 - 如何访问需要登录的接口，先调用认证中心接口获取token，后台管理`client_id`和`client_secret`为`admin-app:123456`，前台系统为`portal-app:123456`；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_05.png)
+![](../../../../_assets/2123d5354f653e19a1c1dbf2.png)
 
 - 然后将token添加到请求头中，即可访问需要权限的接口了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_06.png)
+![](../../../../_assets/1f8d535423a0c4df567b1351.png)
 
 ## 效果展示
 
 - 注册中心服务信息，访问地址：http://localhost:8848/nacos/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_07.png)
+![](../../../../_assets/d98881326dcba0ec7c98eb2c.png)
 
 - 监控中心服务概览信息，访问地址：http://localhost:8101
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_08.png)
+![](../../../../_assets/ec4b91785aba36ecb6341efe.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_09.png)
+![](../../../../_assets/4da79bd3c33d4f02b9c8a47c.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_10.png)
+![](../../../../_assets/0b99159471ecc4f51e30356b.png)
 
 - 日志收集系统信息，访问地址：http://localhost:5601
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/swarm_deploy_windows_11.png)
+![](../../../../_assets/8fdb2e60f4f322c7c1dfc50d.png)
 
 ## 公众号
 

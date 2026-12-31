@@ -14,7 +14,7 @@ head:
 
 **Java 异常类层次结构图概览**：
 
-![Java 异常类层次结构图](https://oss.javaguide.cn/github/javaguide/java/basis/types-of-exceptions-in-java.png)
+![Java 异常类层次结构图](../../../../../_assets/942a7a118b430b44be7ec46e.png)
 
 ### Exception 和 Error 有什么区别？
 
@@ -34,7 +34,7 @@ head:
 
 比如下面这段 IO 操作的代码：
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/checked-exception.png)
+![](../../../../../_assets/0cab3114c20f54579fdd7654.webp)
 
 除了 `RuntimeException` 及其子类以外，其他的 `Exception` 类及其子类都属于受检查异常。常见的受检查异常有：IO 相关的异常、`ClassNotFoundException`、`SQLException`...。
 
@@ -52,7 +52,7 @@ head:
 - `UnsupportedOperationException`（不支持的操作错误比如重复创建同一用户）
 - ……
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/unchecked-exception.png)
+![](../../../../../_assets/6353c43598f7acb0c5b1fc50.webp)
 
 ### 你更倾向于使用 Checked Exception 还是 Unchecked Exception？
 
@@ -437,7 +437,7 @@ AOP（Aspect-Oriented Programming:面向切面编程）能够将那些与业务�
 
 Spring AOP 基于动态代理实现。JDK 动态代理实现目标接口，CGLIB 通过生成目标类的子类来代理方法调用。目标类没有可用的业务接口时，通常需要使用类代理。有接口时，也可以通过配置选择类代理。
 
-![JDK 代理实现业务接口，CGLIB 代理继承目标类。调用经过代理和拦截器链后，可以到达目标对象的方法](https://oss.javaguide.cn/github/javaguide/system-design/framework/spring/proxy-types-and-invocation.svg)
+![JDK 代理实现业务接口，CGLIB 代理继承目标类。调用经过代理和拦截器链后，可以到达目标对象的方法](../../../../../_assets/e9c4cdcf73530d07a790c55a.svg)
 
 ## 注解
 
@@ -480,7 +480,7 @@ SPI 将服务接口和具体的服务实现分离开来，将服务调用方和�
 
 很多框架都使用了 Java 的 SPI 机制，比如：Spring 框架、数据库加载驱动、日志接口、以及 Dubbo 的扩展实现等等。
 
-<img src="https://oss.javaguide.cn/github/javaguide/java/basis/spi/22e1830e0b0e4115a882751f6c417857tplv-k3u1fbpfcp-zoom-1.jpeg" style="zoom:50%;" />
+<img src="../../../../../_assets/e1d014250028d3cabfafe715.jpg" style="zoom:50%;" />
 
 ### SPI 和 API 有什么区别？
 
@@ -488,7 +488,7 @@ SPI 将服务接口和具体的服务实现分离开来，将服务调用方和�
 
 说到 SPI 就不得不说一下 API（Application Programming Interface） 了，从广义上来说它们都属于接口，而且很容易混淆。下面先用一张图说明一下：
 
-![SPI VS API](https://oss.javaguide.cn/github/javaguide/java/basis/spi-vs-api.png)
+![SPI VS API](../../../../../_assets/e480d1ebed30a53a25ec01ce.png)
 
 一般模块之间都是通过接口进行通讯，因此我们在服务调用方和服务实现方（也称服务提供者）之间引入一个“接口”。
 
@@ -532,7 +532,7 @@ SPI 将服务接口和具体的服务实现分离开来，将服务调用方和�
 
 综上：**序列化的主要目的是把对象转换为适合网络传输或持久化到文件系统、数据库、缓存等介质的表示。**
 
-![](https://oss.javaguide.cn/github/javaguide/a478c74d-2c48-40ae-9374-87aacf05188c.png)
+![](../../../../../_assets/b422d99480ab2d4412fe67a5.png)
 
 <p style="text-align:right;font-size:13px;color:gray">https://www.corejavaguru.com/java/serialization/interview-questions-1</p>
 
@@ -545,7 +545,7 @@ SPI 将服务接口和具体的服务实现分离开来，将服务调用方和�
 3. 网络层
 4. 网络接口层
 
-![TCP/IP 四层模型](https://oss.javaguide.cn/github/javaguide/cs-basics/network/tcp-ip-4-model.png)
+![TCP/IP 四层模型](../../../../../_assets/b1f6f5002cd2a234cbc152c4.png)
 
 如上图所示，OSI 七层协议模型中，表示层做的事情主要就是对应用层的用户数据进行处理转换为二进制流。反过来的话，就是将二进制流转换成应用层的用户数据。这不就对应的是序列化和反序列化么？
 

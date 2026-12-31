@@ -1,7 +1,7 @@
 MyBatis SQL Mapper Framework for Java
 =====================================
 
-[![build](https://github.com/mybatis/mybatis-3/actions/workflows/ci.yaml/badge.svg)](https://github.com/mybatis/mybatis-3/actions?query=workflow%3A%22Java+CI%22)
+[![build](../../_assets/f938c5cffc2b94aa1d41877b.svg)](https://github.com/mybatis/mybatis-3/actions?query=workflow%3A%22Java+CI%22)
 [![Coverage Status](https://coveralls.io/repos/mybatis/mybatis-3/badge.svg?branch=master&service=github)](https://coveralls.io/github/mybatis/mybatis-3?branch=master)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=mybatis_mybatis-3&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=mybatis_mybatis-3)
 [![Maven Central](https://img.shields.io/maven-central/v/org.mybatis/mybatis.svg)](https://central.sonatype.com/artifact/org.mybatis/mybatis)
@@ -10,7 +10,7 @@ MyBatis SQL Mapper Framework for Java
 [![Stack Overflow](https://img.shields.io/:stack%20overflow-mybatis-brightgreen.svg)](https://stackoverflow.com/questions/tagged/mybatis)
 [![Project Stats](https://www.openhub.net/p/mybatis/widgets/project_thin_badge.gif)](https://www.openhub.net/p/mybatis)
 
-![mybatis](https://mybatis.org/images/mybatis-logo.png)
+![mybatis](../../_assets/cc7ca07d123a84ce57505cb8.webp)
 
 The MyBatis SQL mapper framework makes it easier to use a relational database with object-oriented applications.
 MyBatis couples objects with stored procedures or SQL statements using an XML descriptor or annotations.

@@ -11,7 +11,7 @@ tags:
   - Microservices
 ---
 
-![Top 3 API Gateway Use Cases](https://assets.bytebytego.com/diagrams/0073-top-3-api-gateway-use-cases.png)
+![Top 3 API Gateway Use Cases](../../../../_assets/65f28354a380dd32e8a42bc8.webp)
 
 API gateway sits between the clients and services, providing API communications between them.
 

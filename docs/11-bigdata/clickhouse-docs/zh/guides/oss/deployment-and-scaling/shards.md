@@ -18,7 +18,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![分片](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/shards_01.webp)
+    ![分片](../../../../../../_assets/188759b1dfe25fc77ab1db3f.webp)
   </Frame>
 </div>
 
@@ -28,7 +28,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![分片](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/shards_02.webp)
+    ![分片](../../../../../../_assets/2b2ec6d5bda86ef6b7c97339.webp)
   </Frame>
 </div>
 
@@ -63,7 +63,7 @@ ENGINE = Distributed('test_cluster', 'uk', 'uk_price_paid_simple', rand())
 
 <div className="ch-image-lg">
   <Frame>
-    ![分片](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/shards_03.webp)
+    ![分片](../../../../../../_assets/f37c86ceac95d722042afbbe.webp)
   </Frame>
 </div>
 
@@ -81,7 +81,7 @@ ENGINE = Distributed('test_cluster', 'uk', 'uk_price_paid_simple', rand())
 
 <div className="ch-image-lg">
   <Frame>
-    ![分片](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/shards_04.webp)
+    ![分片](../../../../../../_assets/7e290e8d1d81f1ef4fb91da4.webp)
   </Frame>
 </div>
 
@@ -103,7 +103,7 @@ ClickHouse 中的复制通过在多台服务器上维护**分片数据的副本*
 
 <div className="ch-image-lg">
   <Frame>
-    ![分片](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/managing-data/core-concepts/shards_replicas_01.webp)
+    ![分片](../../../../../../_assets/68f9c9283e191b3e790e5af6.webp)
   </Frame>
 </div>
 

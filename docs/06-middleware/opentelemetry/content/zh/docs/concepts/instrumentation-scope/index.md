@@ -27,4 +27,4 @@ weight: 80
 - `CartService::getCart` 和 `ProductService::getProduct` 的 Span 也是应用程序代码，按 `CartService` 和 `ProductService` 类分组。
 - 橙色（`Cache::find`）和浅蓝色（`DB::query`）的 Span 是库代码，按库名称和版本分组。
 
-![此图展示了具有多个插桩范围的链路](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/concepts/instrumentation-scope/spans-with-instrumentation-scope.svg)
+![此图展示了具有多个插桩范围的链路](../../../../../../../_assets/f26384a35e8a951589b3a217.svg)

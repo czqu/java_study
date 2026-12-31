@@ -182,7 +182,7 @@ weaponRepository.commit();
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/unit-of-work/etc/unit-of-work.urm.png "unit-of-work")
+![alt text](../../../../../_assets/0f049828d598573605ffbe2b.webp "unit-of-work")
 
 ## 应用
 

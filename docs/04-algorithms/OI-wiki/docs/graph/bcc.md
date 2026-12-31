@@ -16,7 +16,7 @@
 
 点双连通 **不** 具有传递性，反例如下图，$A,B$ 点双连通，$B,C$ 点双连通，而 $A,C$  **不** 点双连通．
 
-![bcc-counterexample.png](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/bcc-0.svg)
+![bcc-counterexample.png](../../../../_assets/791737c0a6e4b5d39485120f.svg)
 
 无向图中的 **极大** 边双连通子图称为 **边双连通分量**．
 
@@ -84,7 +84,7 @@ DFS 的代码如下：
 
 首先，对原图进行 DFS．
 
-![bcc-1.png](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/bcc-1.svg)
+![bcc-1.png](../../../../_assets/b08322a700e7cdc518b0bad6.svg)
 
 如上图所示，黑色与绿色边为树边，红色边为非树边．每一条非树边的两个端点都唯一对应了树上的一条由树边构成的简单路径，我们说这条非树边 **覆盖** 了这条简单路径上所有的边．
 
@@ -146,7 +146,7 @@ DFS 的代码如下：
 
 ### 差分算法
 
-![bcc-2.png](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/bcc-2.svg)
+![bcc-2.png](../../../../_assets/44f3c041de81b806039d8c4e.svg)
 
 如上图所示，黑色边为树边，红色边为非树边，每一条非树边的两个端点都唯一对应了树上由树边构成的一条简单路径．
 

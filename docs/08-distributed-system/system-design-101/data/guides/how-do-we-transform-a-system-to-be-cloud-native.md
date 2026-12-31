@@ -13,7 +13,7 @@ tags:
 
 The diagram below shows the action spectrum and adoption roadmap. You can use it as a blueprint for adopting cloud-native in your organization.
 
-![](https://assets.bytebytego.com/diagrams/0149-how-doe-we-adopt-cloud-native.png)
+![](../../../../_assets/c0ba2f7d739f54462846ec65.webp)
 
 For a company to adopt cloud native architecture, there are 6 aspects in the spectrum:
 

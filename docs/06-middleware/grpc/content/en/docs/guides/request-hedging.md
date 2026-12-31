@@ -11,7 +11,7 @@ hedging, a gRPC client sends multiple copies of the same request to different
 backends and uses the first response it receives. Subsequently, the client
 cancels any outstanding requests and forwards the response to the application.
 
-![Basic hedging diagram](https://raw.githubusercontent.com/grpc/grpc.io/e27153c2c6dc2fcb3e6e5711a5cbec6f26ace805/static/img/basic_hedge.svg)
+![Basic hedging diagram](../../../../../../_assets/a09f95b1813b731eec1ae540.svg)
 
 ### Use cases
 

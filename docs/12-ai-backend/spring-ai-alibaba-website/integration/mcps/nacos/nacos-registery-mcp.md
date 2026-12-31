@@ -428,31 +428,31 @@ public class OpenMeteoService {
 ```
 
 ## 验证
-![nacos-registry-1](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-registry-1.png)
+![nacos-registry-1](../../../../../_assets/85bb2a9903612b46b011c95e.webp)
 
 点击详情后，可查看当前 MCP 服务提供的工具信息
 
-![nacos-registry-2](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-registry-2.png)
+![nacos-registry-2](../../../../../_assets/62178263d3d7ce7f014aba26.webp)
 
 在服务管理/服务列表处的 public-mcp 命名空间下，能看到当前节点实例信息
 
-![nacos-registry-3](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-registry-3.png)
+![nacos-registry-3](../../../../../_assets/19d439558f86459a5dfb1eb5.webp)
 
 在配置管理/配置列表处的 public-mcp 命名空间下，能看到当前 mcp 服务对应的配置详情信息
 
-![nacos-registry-4](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-registry-4.png)
+![nacos-registry-4](../../../../../_assets/f4440b7b093a3ba37fde5cd9.webp)
 
 4bd0fcb7-6e2e-4617-98a7-21b90f0bc69e-1.0.0-mcp-server.json 文件如下
 
-![nacos-registry-5](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-registry-5.png)
+![nacos-registry-5](../../../../../_assets/d084c1c380757ea36d215a8c.webp)
 
 4bd0fcb7-6e2e-4617-98a7-21b90f0bc69e-mcp-versions.json 文件如下
 
-![nacos-registry-6](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-registry-6.png)
+![nacos-registry-6](../../../../../_assets/2c8166cd1529705ecfb07d56.webp)
 
 4bd0fcb7-6e2e-4617-98a7-21b90f0bc69e-1.0.0-mcp-tools.json 文件如下
 
-![nacos-registry-7](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/blog/extensions/mcp/nacos-registry-7.png)
+![nacos-registry-7](../../../../../_assets/4cb25360f58dda488b14610f.webp)
 
 ## 升级验收
 

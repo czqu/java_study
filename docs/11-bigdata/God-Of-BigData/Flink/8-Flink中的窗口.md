@@ -30,7 +30,7 @@
 
 上一张经典图：
 
-![1ee4f402b32040ef6ed9dcc44a212078](https://raw.githubusercontent.com/wangzhiwubigdata/God-Of-BigData/4b83d906ac7b74d3966f2c806bd41ae5215a4fc6/Flink/8-Flink%E4%B8%AD%E7%9A%84%E7%AA%97%E5%8F%A3.resources/CD34BCB4-E2D4-41AD-B8E7-B6EFDB0BAB82.png)
+![1ee4f402b32040ef6ed9dcc44a212078](../../../_assets/9b75b4eecdd6a82393225518.webp)
 
 
 * Tumbling Time Window

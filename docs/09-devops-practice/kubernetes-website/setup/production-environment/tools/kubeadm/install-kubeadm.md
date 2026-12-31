@@ -20,12 +20,12 @@ card:
 <!-- overview -->
 
 <!--
-<img src="https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/kubeadm-stacked-color.png" align="right" width="150px"></img>
+<img src="../../../../../../_assets/2502feff57ee0dfa2dd0bbd7.png" align="right" width="150px"></img>
 This page shows how to install the `kubeadm` toolbox.
 For information on how to create a cluster with kubeadm once you have performed this installation process,
 see the [Creating a cluster with kubeadm](/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/) page.
 -->
-<img src="https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/kubeadm-stacked-color.png" align="right" width="150px"></img>
+<img src="../../../../../../_assets/2502feff57ee0dfa2dd0bbd7.png" align="right" width="150px"></img>
 本页面显示如何安装 `kubeadm` 工具箱。
 有关在执行此安装过程后如何使用 kubeadm 创建集群的信息，
 请参见[使用 kubeadm 创建集群](/zh-cn/docs/setup/production-environment/tools/kubeadm/create-cluster-kubeadm/)。

@@ -36,7 +36,7 @@ dubbo.registry.address=10.20.153.10:9090
 
 ## 重写与优先级
 
-![properties-override](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/dubbo-properties-override.jpg)
+![properties-override](../../../../../../../_assets/7ecd750be00e30ce49a3ef16.webp)
 
 优先级从高到低：
 

@@ -13,7 +13,7 @@ tags:
 
 We've created a template to tackle various system design problems in interviews.
 
-![System Design Blueprint](https://assets.bytebytego.com/diagrams/0324-system-design-blueprint.png)
+![System Design Blueprint](../../../../_assets/55952eeaa1ca489c544a475a.webp)
 
 Hope this checklist is useful to guide your discussions during the interview process.
 

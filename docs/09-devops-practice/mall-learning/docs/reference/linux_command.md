@@ -16,7 +16,7 @@
 systemctl list-units --type=service
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_01.png)
+![](../../../../_assets/e52b2e58d9b7bfeaa9018597.png)
 
 - 查看服务的运行状态：
 
@@ -24,7 +24,7 @@ systemctl list-units --type=service
 systemctl status firewalld
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_02.png)
+![](../../../../_assets/756a34eee4139d3e259ca783.png)
 
 - 关闭服务：
 
@@ -32,14 +32,14 @@ systemctl status firewalld
 systemctl stop firewalld
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_03.png)
+![](../../../../_assets/c606063bccd88efe8f505d0f.png)
 
 - 启动服务：
 
 ```bash
 systemctl start firewalld
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_04.png)
+![](../../../../_assets/eb8ce98a4293c783db37aabd.png)
 
 - 重新启动服务（不管当前服务是启动还是关闭）：
 
@@ -59,7 +59,7 @@ systemctl reload firewalld
 systemctl disable firewalld
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_05.png)
+![](../../../../_assets/c5414c770c9bac83cf02d8e9.png)
 
 - 设置服务开机自启动：
 
@@ -67,7 +67,7 @@ systemctl disable firewalld
 systemctl enable firewalld
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_06.png)
+![](../../../../_assets/74fd90ab2c75fc43d458d98b.png)
 
 ## 文件管理
 
@@ -79,13 +79,13 @@ systemctl enable firewalld
 ls -l /
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_07.png)
+![](../../../../_assets/366177c24e14b3240f9cd725.png)
 
 ### pwd
 
 获取目前所在工作目录的绝对路径：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_08.png)
+![](../../../../_assets/d1291be91170e09269444201.png)
 
 ### cd
 
@@ -95,7 +95,7 @@ ls -l /
 cd /usr/local
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_09.png)
+![](../../../../_assets/7425a1006134228d5e073966.png)
 
 ### date
 
@@ -105,7 +105,7 @@ cd /usr/local
 date '+%Y-%m-%d %H:%M:%S'
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_10.png)
+![](../../../../_assets/95efe509793e2d77f82bf01c.png)
 
 ### passwd
 
@@ -115,7 +115,7 @@ date '+%Y-%m-%d %H:%M:%S'
 passwd root
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_11.png)
+![](../../../../_assets/fc029fa4f1154b36ee52137b.png)
 
 ### su
 
@@ -145,13 +145,13 @@ man ls
 who -r
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_12.png)
+![](../../../../_assets/ea1db5cbe6334f783a1f1372.png)
 
 - 显示目前登录到系统的用户：
 ```bash
 who -buT
 ```
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_13.png)
+![](../../../../_assets/6a354eb03415f37343392928.png)
 
 ### free
 
@@ -161,7 +161,7 @@ who -buT
 free -m
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_14.png)
+![](../../../../_assets/cdfecc483f9e845de35d5d57.png)
 
 ### ps
 
@@ -177,19 +177,19 @@ ps -ef
 ps -ef | grep sshd
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_15.png)
+![](../../../../_assets/d16d9e1d611d45dd96b3cdb6.png)
 
 ### top
 
 查看即时活跃的进程，类似Windows的任务管理器。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_16.png)
+![](../../../../_assets/45769ce07aab5ef718e8b45a.png)
 
 ### mkdir
 
 创建目录：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_17.png)
+![](../../../../_assets/4c3596eddc6b3337089f5d4e.png)
 
 ### more
 
@@ -199,7 +199,7 @@ ps -ef | grep sshd
 more -c -10 /var/log/boot.log
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_18.png)
+![](../../../../_assets/3eed35a4b3b5c7fd9e55d64b.png)
 
 ### cat
 
@@ -209,7 +209,7 @@ more -c -10 /var/log/boot.log
 cat -Ab /var/log/boot.log
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_19.png)
+![](../../../../_assets/f00e14820471a20f9fa8b948.png)
 
 ### touch
 
@@ -219,7 +219,7 @@ cat -Ab /var/log/boot.log
 touch text.txt
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_20.png)
+![](../../../../_assets/a84fba3cac2a63d1d6929f6c.png)
 
 ### rm
 
@@ -235,7 +235,7 @@ rm text.txt
 rm -rf testdir/
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_21.png)
+![](../../../../_assets/b29b5934e4b939f192daf122.png)
 
 ### cp
 
@@ -275,7 +275,7 @@ tar -zcvf /mydata/etc.tar.gz /etc
 tar -jcvf /mydata/etc.tar.bz2 /etc
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_22.png)
+![](../../../../_assets/d32f8dd29445a36ee982e79a.png)
 
 - 分页查看压缩包中内容（gzip）：
 
@@ -283,7 +283,7 @@ tar -jcvf /mydata/etc.tar.bz2 /etc
 tar -ztvf /mydata/etc.tar.gz |more -c -10
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_24.png)
+![](../../../../_assets/3d771f9d641887284204899f.png)
 
 - 解压文件到当前目录（gzip）：
 
@@ -307,7 +307,7 @@ tar -zxvf /mydata/etc.tar.gz -C /mydata/etc
 df -hT
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_25.png)
+![](../../../../_assets/2eadcd66b8051480bea878cf.png)
 
 ### dh
 
@@ -317,13 +317,13 @@ df -hT
 du -h --max-depth=1 ./*
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_26.png)
+![](../../../../_assets/fc1e8dbebe785e3751b01e4b.png)
 
 ### ifconfig
 
 显示当前网络接口状态：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_27.png)
+![](../../../../_assets/1322230cd79773bc31c58d65.png)
 
 ### netstat
 
@@ -333,7 +333,7 @@ du -h --max-depth=1 ./*
 netstat -rn
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_28.png)
+![](../../../../_assets/01eb6632eafdbb444c430eb9.png)
 
 - 查看所有有效TCP连接：
 
@@ -347,7 +347,7 @@ netstat -an
 netstat -tulnp
 ```
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_29.png)
+![](../../../../_assets/497bdcb7719d91d9926a13ff.png)
 
 - 查看处于连接状态的系统资源信息：
 
@@ -359,7 +359,7 @@ netstat -atunp
 
 从网络上下载文件
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/linux_command_30.png)
+![](../../../../_assets/c77bb975ad4b1693d272703f.png)
 
 ## 文件上传下载
 

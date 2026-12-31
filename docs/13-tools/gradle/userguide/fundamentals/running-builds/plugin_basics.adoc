@@ -20,7 +20,7 @@ Gradle is built on a flexible plugin system.
 Out of the box, Gradle provides core infrastructure like dependency resolution, task orchestration, and incremental builds.
 Most functionality — like compiling Java, building Android apps, or publishing artifacts — comes from *plugins*.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/gradle-basic-6.png[]
+image::../../../../../_assets/44f9699236fbe3f1a6df39ab.webp[]
 
 A plugin is a reusable piece of software that *provides additional functionality to the Gradle build system*.
 It can:

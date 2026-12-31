@@ -48,7 +48,7 @@ Among them, TM and RM use XA protocol to carry out both-way communication, which
 Compared to traditional local transactions, XA transaction adds a preparation stage where the database can also inform the caller whether the transaction can be committed, in addition to passively accepting commit instructions.
 TM can collect the results of all branch transactions and make atomic commit at the end to ensure the strong consistency of transactions.
 
-![Two-phase commit model](https://shardingsphere.apache.org/document/current/img/transaction/overview.png)
+![Two-phase commit model](../../../../../../../_assets/194b548b989a2fdeda9b7906.webp)
 
 XA transaction is implemented based on the interface of ShardingSphere's proxy database xa start/end/prepare/commit/rollback/recover.
 

@@ -21,7 +21,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 Kubernetes 自 2014 年开源以来已走过近十年历程，开启了云原生时代。云原生的发展可分为以下几个阶段：
 
-![云原生的发展阶段](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cloud-native/post-kubernetes-era/cloud-native-stages.svg)
+![云原生的发展阶段](../../../../_assets/c1584bd6694978d5ff54511e.svg)
 
 ### 孵化期（2014 年）
 
@@ -60,7 +60,7 @@ Kubernetes 继承了 Google Borg 系统经验，统一了 PaaS 平台基础设�
 
 基于 Kubernetes 原语的云原生应用包含多个层次：
 
-![Kubernetes 原生应用的四层模型](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cloud-native/post-kubernetes-era/kubernetes-native-application-layers.svg)
+![Kubernetes 原生应用的四层模型](../../../../_assets/daca16c1c5875845859d896e.svg)
 
 **分层架构：**
 
@@ -99,7 +99,7 @@ Operator 基于调节器模式，遵循四个原则：
 
 Helm 通过 Chart 模板提供应用打包和版本管理能力：
 
-![Helm 3 架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cloud-native/post-kubernetes-era/helm3-architecture.svg)
+![Helm 3 架构](../../../../_assets/7451f3b216b3bca74210d831.svg)
 
 **核心能力：**
 
@@ -113,7 +113,7 @@ Helm 主要关注 12 因素应用中的"发布"环节，但仍有局限性。
 
 ### 应用分层模型
 
-![云原生应用的分层模型](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/cloud-native/post-kubernetes-era/cloud-native-app-layers.svg)
+![云原生应用的分层模型](../../../../_assets/351e79adb33d5d34ecf0d9a7.svg)
 
 **分层说明：**
 

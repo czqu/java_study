@@ -22,15 +22,15 @@ comment: false
 
 这里先带你们看看其中的内容吧，我觉得是很清晰明了了。
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211290007332.png)
+![](../../../../../../../_assets/af6a253d24b422b2e96bfc96.webp)
 
 
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211290007610.png)
+![](../../../../../../../_assets/4ebb4816b097e92477476e45.webp)
 
 
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202211290008058.png)
+![](../../../../../../../_assets/0a11757c1ceff0e62708934e.webp)
 
 ## 获取方式
 
@@ -38,7 +38,7 @@ comment: false
 
 扫描下方二维码，后台回复 “**计算机基础**” 即可获取。
 
-<div align="center"><img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/07-resources/01-free/C%E8%AF%AD%E8%A8%80%E4%B8%8ECPP%E7%BC%96%E7%A8%8B/picture/202301191549506.jpg" style="width: 300px; height: 300px;" /></div>
+<div align="center"><img src="../../../../../../../_assets/c2376c8c316be6318907d51c.webp" style="width: 300px; height: 300px;" /></div>
 
 
 

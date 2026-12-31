@@ -4,30 +4,30 @@
     
 > 分布式系统历程----1
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/fenbushi1.png)
+![整体流程](../../../_assets/d7c42fb682789147f5f1744a.webp)
 
 > 分布式系统历程----2
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/fenbushi2.png)
+![整体流程](../../../_assets/cafa6c6696927d783f22786c.webp)
 
 > 分布式系统历程----3
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/fenbushi3.png)
+![整体流程](../../../_assets/e88c59bd249b430eb3e6a0a3.webp)
 
 > 分布式系统历程----4
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/fenbushi4.png)
+![整体流程](../../../_assets/a94f83fbcb14c8e89aacd78a.webp)
 
 > 分布式系统历程----5
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/fenbushi5.png)
+![整体流程](../../../_assets/4d69e0bcd927519b4439ba22.webp)
 
 > 分布式系统历程----6
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/fenbushi6.png)
+![整体流程](../../../_assets/14825fb74ceb08ab777bb6a1.webp)
 
 > 分布式系统历程----7
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/fenbushi7.png)
+![整体流程](../../../_assets/a7883bfda2464d80b44aa07e.webp)
 
 

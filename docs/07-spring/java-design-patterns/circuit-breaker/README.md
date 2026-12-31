@@ -35,7 +35,7 @@ Wikipedia says
 
 Flowchart
 
-![Circuit Breaker flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/circuit-breaker/etc/circuit-breaker-flowchart.png)
+![Circuit Breaker flowchart](../../../_assets/ad52b10631ed190eb1dbae18.webp)
 
 ## Programmatic Example of Circuit Breaker Pattern in Java
 

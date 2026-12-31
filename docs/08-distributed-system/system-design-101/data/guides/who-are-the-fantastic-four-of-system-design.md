@@ -11,7 +11,7 @@ tags:
   - "scalability"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0357-who-are-the-fantastic-four-of-system-design.png)
+![](../../../../_assets/7fbb3588d967cd7b05cbb658.webp)
 
 Scalability, Availability, Reliability, and Performance. They are the most critical components to crafting successful software systems.
 

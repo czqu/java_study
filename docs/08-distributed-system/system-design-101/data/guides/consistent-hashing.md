@@ -11,7 +11,7 @@ tags:
   - "Distributed Systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0151-consistent-hashing.png)
+![](../../../../_assets/854eceb50eaf3df8202198d8.webp)
 
 ## Algorithm 1: Consistent Hashing
 

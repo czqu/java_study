@@ -25,7 +25,7 @@
 
 **划重点**：获取上面的资源，请关注我的公众号 `程序员的技术圈子`，**微信扫描下面二维码**，回复：`Java资料`，获取思维导图，绿色通道关注福利，等你拿。
 
-<div align="center"> <img src="https://raw.githubusercontent.com/hello-java-maker/JavaInterview/cb1e426145d2df3682eeec922d2052732403e3ab/assets/%E7%A8%8B%E5%BA%8F%E5%91%98%E6%8A%80%E6%9C%AF%E5%9C%88%E5%AD%90.jpg" width = 40% align="center"> </div>
+<div align="center"> <img src="../../_assets/9f91f3cba2ed6e497fd51e27.webp" width = 40% align="center"> </div>
 
 
 
@@ -420,12 +420,12 @@
 
 添加我的微信备注 **github**, 即可入群。
 
-<img src="https://raw.githubusercontent.com/hello-java-maker/JavaInterview/cb1e426145d2df3682eeec922d2052732403e3ab/assets/wx.jpg" width = 40%>
+<img src="../../_assets/f58a44aa241cef0f92ef8d1c.webp" width = 40%>
 
 ### 公众号
 
 如果大家想要实时关注我更新的文章以及分享的干货的话，关注我的公众号 **程序员的技术圈子**。
 
-<img src="https://raw.githubusercontent.com/hello-java-maker/JavaInterview/cb1e426145d2df3682eeec922d2052732403e3ab/assets/%E7%A8%8B%E5%BA%8F%E5%91%98%E6%8A%80%E6%9C%AF%E5%9C%88%E5%AD%90.jpg" width = 40%>
+<img src="../../_assets/9f91f3cba2ed6e497fd51e27.webp" width = 40%>
 
 

@@ -1,7 +1,7 @@
 # 《算法图解》笔记
 
 <p align='center'>
-<img src='https://img.halfrost.com/Blog/ArticleTitleImage/Grokking_Algorithms_cover.png'>
+<img src='../../../_assets/71a11fb30653340fd8e952d4.webp'>
 </p>
 
 - 仅当列表是有序的时候，二分查找才管用

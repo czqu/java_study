@@ -21,7 +21,7 @@
 
 而 Ingress 就是为进入集群的请求提供路由规则的集合，如下图所示
 
-![image-20190316184154726](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/image-20190316184154726%20%281%29.png)
+![image-20190316184154726](../../../../_assets/2e8d6800d7480db0e1183cc0.webp)
 
 Ingress 可以给 service 提供集群外部访问的 URL、负载均衡、SSL 终止、HTTP 路由等。为了配置这些 Ingress 规则，集群管理员需要部署一个 [Ingress controller](../../extension/ingress/)，它监听 Ingress 和 service 的变化，并根据规则配置负载均衡并提供访问入口。
 

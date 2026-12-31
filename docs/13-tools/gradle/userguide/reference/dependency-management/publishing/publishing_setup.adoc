@@ -35,7 +35,7 @@ Gradle makes it easy to publish to these types of repository by providing some p
 These plugins allow you to configure what to publish and perform the publishing with a minimum of effort.
 
 .The publishing process
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/publishing-process.png[]
+image::../../../../../../_assets/9f404923e5051026b06100df.webp[]
 
 Let's take a look at those steps in more detail:
 

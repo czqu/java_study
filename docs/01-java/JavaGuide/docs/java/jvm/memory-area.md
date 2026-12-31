@@ -32,11 +32,11 @@ JDK 1.8 和之前的版本略有不同，我们这里以 JDK 1.7 和 JDK 1.8 这
 
 **JDK 1.7**：
 
-![Java 运行时数据区域（JDK1.7）](https://oss.javaguide.cn/github/javaguide/java/jvm/java-runtime-data-areas-jdk1.7.png)
+![Java 运行时数据区域（JDK1.7）](../../../../../_assets/19b353d666e95715091695fd.png)
 
 **JDK 1.8**：
 
-![Java 运行时数据区域（JDK1.8 ）](https://oss.javaguide.cn/github/javaguide/java/jvm/java-runtime-data-areas-jdk1.8.png)
+![Java 运行时数据区域（JDK1.8 ）](../../../../../_assets/9a14a8a5e3f1217deb8c1b9a.png)
 
 **线程私有的：**
 
@@ -55,7 +55,7 @@ Java 虚拟机规范对于运行时数据区域的规定是相当宽松的。以
 
 ### 程序计数器
 
-![线程 A 暂停时保留自己的程序计数器，B 的执行不会覆盖 A 的位置](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/thread-program-counter.svg)
+![线程 A 暂停时保留自己的程序计数器，B 的执行不会覆盖 A 的位置](../../../../../_assets/9a5d575c89c246442c4e0543.svg)
 
 程序计数器是一块较小的内存空间，可以看作是当前线程所执行的字节码的行号指示器。字节码解释器工作时通过改变这个计数器的值来选取下一条需要执行的字节码指令，分支、循环、跳转、异常处理、线程恢复等功能都需要依赖这个计数器来完成。
 
@@ -77,7 +77,7 @@ Java 虚拟机规范对于运行时数据区域的规定是相当宽松的。以
 
 ### Java 虚拟机栈
 
-![main 调用 f 时将 f 的栈帧压到栈顶，f 返回时先弹出自己的栈帧](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/java-stack-frames.svg)
+![main 调用 f 时将 f 的栈帧压到栈顶，f 返回时先弹出自己的栈帧](../../../../../_assets/aa50895d23ce74d6bf4e5464.svg)
 
 与程序计数器一样，Java 虚拟机栈（后文简称栈）也是线程私有的，它的生命周期和线程相同，随着线程的创建而创建，随着线程的死亡而死亡。
 
@@ -87,17 +87,17 @@ Java 虚拟机规范对于运行时数据区域的规定是相当宽松的。以
 
 栈由一个个栈帧组成，而每个栈帧中都拥有：局部变量表、操作数栈、动态链接、方法返回地址。和数据结构上的栈类似，两者都是先进后出的数据结构，只支持出栈和入栈两种操作。
 
-![Java 虚拟机栈](https://oss.javaguide.cn/github/javaguide/java/jvm/stack-area.png)
+![Java 虚拟机栈](../../../../../_assets/8eecc204837fe500aa92896f.png)
 
 **局部变量表** 主要存放了编译期可知的各种数据类型（boolean、byte、char、short、int、float、long、double）、对象引用（reference 类型，它不同于对象本身，可能是一个指向对象起始地址的引用指针，也可能是指向一个代表对象的句柄或其他与此对象相关的位置）。
 
-![局部变量表](https://oss.javaguide.cn/github/javaguide/java/jvm/local-variables-table.png)
+![局部变量表](../../../../../_assets/40ebbb4ccc7e8ddec9ec0619.png)
 
 **操作数栈** 主要作为方法调用的中转站使用，用于存放方法执行过程中产生的中间计算结果。另外，计算过程中产生的临时变量也会放在操作数栈中。
 
 **动态链接**是栈帧的一项功能。每个栈帧都持有指向当前方法所属类型的运行时常量池的引用，用于把方法代码中的方法符号引用转换为具体的方法引用，并把变量访问转换为对应运行时存储结构中的偏移；解析尚未确定的符号时还可能触发类加载。需要根据接收者实际类型选择虚方法实现的过程属于方法调用指令的动态分派，不能简单等同于这里的动态链接。
 
-![](https://oss.javaguide.cn/github/javaguide/jvmimage-20220331175738692.png)
+![](../../../../../_assets/7405928e7533cb736353bfd2.png)
 
 栈空间虽然不是无限的，但一般正常调用的情况下是不会出现问题的。不过，如果函数调用陷入无限递归的话，就会导致栈中被压入太多栈帧而占用太多空间，导致栈空间过深。那么当线程请求栈的深度超过当前 Java 虚拟机栈的最大深度的时候，就抛出 `StackOverflowError` 错误。
 
@@ -115,11 +115,11 @@ Java 虚拟机规范对于运行时数据区域的规定是相当宽松的。以
 - **`StackOverflowError`：** 当线程执行所需的栈空间超过 JVM 允许的大小时，抛出 `StackOverflowError` 错误。
 - **`OutOfMemoryError`：** 如果栈的内存大小可以动态扩展， 那么当虚拟机在动态扩展栈时无法申请到足够的内存空间，则抛出 `OutOfMemoryError` 异常。
 
-![](https://oss.javaguide.cn/github/javaguide/java/jvm/%E3%80%8A%E6%B7%B1%E5%85%A5%E7%90%86%E8%A7%A3%E8%99%9A%E6%8B%9F%E6%9C%BA%E3%80%8B%E7%AC%AC%E4%B8%89%E7%89%88%E7%9A%84%E7%AC%AC2%E7%AB%A0-%E8%99%9A%E6%8B%9F%E6%9C%BA%E6%A0%88.png)
+![](../../../../../_assets/f4f863a2e13ff2fca87248c2.png)
 
 ### 本地方法栈
 
-![HotSpot 在线程的同一条栈上执行 Java 和本地方法，本地方法的帧布局由实现决定](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/native-stack.svg)
+![HotSpot 在线程的同一条栈上执行 Java 和本地方法，本地方法的帧布局由实现决定](../../../../../_assets/74c9d9624f9b7303379a65a7.svg)
 
 和虚拟机栈所发挥的作用非常相似，区别是：**虚拟机栈为虚拟机执行 Java 方法（也就是字节码）服务，而本地方法栈则为虚拟机使用到的 Native 方法服务。** 在 HotSpot 虚拟机中和 Java 虚拟机栈合二为一。
 
@@ -129,7 +129,7 @@ Java 虚拟机规范对于运行时数据区域的规定是相当宽松的。以
 
 ### 堆
 
-![在典型分代堆中，对象通常在 Eden 分配，在两个 Survivor 区之间复制，满足条件后晋升老年代](https://oss.javaguide.cn/github/javaguide/java/jvm/heap-generations.svg)
+![在典型分代堆中，对象通常在 Eden 分配，在两个 Survivor 区之间复制，满足条件后晋升老年代](../../../../../_assets/c8e58135228e6cefeeee7ea3.svg)
 
 Java 虚拟机所管理的内存中最大的一块，Java 堆是所有线程共享的一块内存区域，在虚拟机启动时创建。**此内存区域的唯一目的就是存放对象实例，几乎所有的对象实例以及数组都在这里分配内存。**
 
@@ -155,7 +155,7 @@ MaxTenuringThreshold of 20 is invalid; must be between 0 and 15
 
 这个年龄信息就是在标记字段中存放的（标记字段还存放了对象自身的其他信息比如哈希码、锁状态信息等等）。下面旧版 HotSpot 源码中的 `markOop.hpp` 展示了当时标记字（Mark Word）的结构；现代 JDK 的对应实现和对象头布局已经发生变化：
 
-![标记字段结构](https://oss.javaguide.cn/github/javaguide/java/jvm/hotspot-markOop.hpp..png)
+![标记字段结构](../../../../../_assets/726737b49f3e571afedf4eff.png)
 
 可以看到对象年龄占用的大小确实是 4 位。
 
@@ -187,7 +187,7 @@ MaxTenuringThreshold of 20 is invalid; must be between 0 and 15
 
 ### 方法区
 
-![HotSpot 中方法区保存类元数据、字节码和运行时常量池，静态字段值和驻留字符串在堆中，JIT 机器码在代码缓存中](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/method-area-storage.svg)
+![HotSpot 中方法区保存类元数据、字节码和运行时常量池，静态字段值和驻留字符串在堆中，JIT 机器码在代码缓存中](../../../../../_assets/69e2ddf3ea8ff84084926f8f.svg)
 
 方法区属于是 JVM 运行时数据区域的一块逻辑区域，是各个线程共享的内存区域。
 
@@ -205,17 +205,17 @@ MaxTenuringThreshold of 20 is invalid; must be between 0 and 15
 - **字符串常量池（String Pool）**：同样自 JDK 7 起，字符串常量池也**移至 Java 堆中**。
 - **即时编译器编译后的代码缓存（JIT Code Cache）**：JIT 编译器将热点方法的字节码编译成的本地机器码，存放在一个**独立的、名为“Code Cache”的内存区域**，而不是方法区本身。这样做是为了实现更高效的执行和内存管理。
 
-![method-area-jdk1.7](https://oss.javaguide.cn/github/javaguide/java/jvm/method-area-jdk1.7.png)
+![method-area-jdk1.7](../../../../../_assets/6cdf283ea152c8c2e98152c3.webp)
 
 **方法区和永久代以及元空间是什么关系呢？** 方法区和永久代以及元空间的关系很像 Java 中接口和类的关系，类实现了接口，这里的类就可以看作是永久代和元空间，接口可以看作是方法区，也就是说永久代以及元空间是 HotSpot 虚拟机对虚拟机规范中方法区的两种实现方式。并且，永久代是 JDK 1.8 之前的方法区实现，JDK 1.8 及以后方法区的实现变成了元空间。
 
-![HotSpot 虚拟机方法区的两种实现](https://oss.javaguide.cn/github/javaguide/java/jvm/method-area-implementation.png)
+![HotSpot 虚拟机方法区的两种实现](../../../../../_assets/9e5b0f8fc050c74b7c11846c.png)
 
 **为什么要将永久代 (PermGen) 替换为元空间 (MetaSpace) 呢?**
 
 下图来自《深入理解 Java 虚拟机》第 3 版 2.2.5
 
-![](https://oss.javaguide.cn/github/javaguide/java/jvm/20210425134508117.png)
+![](../../../../../_assets/9b1e3101993a0cabe2f63823.webp)
 
 1、永久代的容量受 `-XX:MaxPermSize` 上限约束，这个上限可以配置；元空间改用本地内存，并可通过 `-XX:MaxMetaspaceSize` 限制。两者都可能溢出，实际风险取决于配置和类元数据的增长情况。
 
@@ -251,7 +251,7 @@ JDK 1.8 的时候，方法区（HotSpot 的永久代）被彻底移除了（JDK1
 
 ### 运行时常量池
 
-![类加载时由 Class 文件的常量池表构建运行时常量池，字面量与符号引用随之进入方法区](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/runtime-constant-pool.svg)
+![类加载时由 Class 文件的常量池表构建运行时常量池，字面量与符号引用随之进入方法区](../../../../../_assets/1acd49f4ed8c87a3c1ace88f.svg)
 
 Class 文件中除了有类的版本、字段、方法、接口等描述信息外，还有用于存放编译期生成的各种字面量（Literal）和符号引用（Symbolic Reference）的 **常量池表(Constant Pool Table)**。
 
@@ -259,7 +259,7 @@ Class 文件中除了有类的版本、字段、方法、接口等描述信息�
 
 《深入理解 Java 虚拟机》7.34 节第三版对符号引用和直接引用的解释如下：
 
-![符号引用和直接引用](https://oss.javaguide.cn/github/javaguide/java/jvm/symbol-reference-and-direct-reference.png)
+![符号引用和直接引用](../../../../../_assets/6ac194eef6b5e0f3dc872a00.webp)
 
 常量池表会在类加载后存放到方法区的运行时常量池中。
 
@@ -269,7 +269,7 @@ Class 文件中除了有类的版本、字段、方法、接口等描述信息�
 
 ### 字符串常量池
 
-![现代 HotSpot 的 StringTable 通过弱句柄关联堆内的驻留字符串，aa 和 bb 都引用同一个字符串对象](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/string-intern-table.svg)
+![现代 HotSpot 的 StringTable 通过弱句柄关联堆内的驻留字符串，aa 和 bb 都引用同一个字符串对象](../../../../../_assets/3c0c7f94f45e08c0e3b34602.svg)
 
 **字符串常量池** 是 JVM 为了提升性能和减少内存消耗针对字符串（String 类）专门开辟的一块区域，主要目的是为了避免字符串的重复创建。
 
@@ -286,9 +286,9 @@ HotSpot 虚拟机中字符串常量池的实现可以在 `src/hotspot/share/clas
 
 JDK1.7 之前，字符串常量池存放在永久代。JDK1.7 将字符串常量池和类静态变量移到了 Java 堆中。
 
-![method-area-jdk1.6](https://oss.javaguide.cn/github/javaguide/java/jvm/method-area-jdk1.6.png)
+![method-area-jdk1.6](../../../../../_assets/c7a53f202ee9c11bb87f2990.webp)
 
-![method-area-jdk1.7](https://oss.javaguide.cn/github/javaguide/java/jvm/method-area-jdk1.7.png)
+![method-area-jdk1.7](../../../../../_assets/6cdf283ea152c8c2e98152c3.webp)
 
 **JDK 1.7 为什么要将字符串常量池移动到堆中？**
 
@@ -302,7 +302,7 @@ JDK1.7 之前，字符串常量池存放在永久代。JDK1.7 将字符串常量
 
 ### 直接内存
 
-![Java 堆中的 DirectByteBuffer 指向堆外的字节缓冲区，部分本地 I/O 操作可直接访问缓冲区](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/direct-byte-buffer.svg)
+![Java 堆中的 DirectByteBuffer 指向堆外的字节缓冲区，部分本地 I/O 操作可直接访问缓冲区](../../../../../_assets/06156dae302b7986e9a225b9.svg)
 
 直接内存是一种特殊的内存缓冲区，并不在 Java 堆或方法区中分配，而是在本地内存中分配。具体分配机制属于虚拟机实现细节，并不等同于必须通过 JNI 分配。
 
@@ -324,7 +324,7 @@ JDK1.4 中新加入的 **NIO（New I/O）**，引入了一种基于**通道（Ch
 
 Java 对象的创建过程我建议最好是能默写出来，并且要掌握每一步在做什么。
 
-![以 new Point(3) 为例，经过类加载检查、内存分配、实例字段置零、对象头设置和构造方法初始化后得到可用对象](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/jvm/images/memory-area/hotspot-object-creation.svg)
+![以 new Point(3) 为例，经过类加载检查、内存分配、实例字段置零、对象头设置和构造方法初始化后得到可用对象](../../../../../_assets/7d7c1dde613a9de2eb52bdee.svg)
 
 #### Step1:类加载检查
 
@@ -387,13 +387,13 @@ Java 对象的创建过程我建议最好是能默写出来，并且要掌握每
 
 如果使用句柄的话，那么 Java 堆中将会划分出一块内存来作为句柄池，reference 中存储的就是对象的句柄地址，而句柄中包含了对象实例数据与对象类型数据各自的具体地址信息。
 
-![对象的访问定位-使用句柄](https://oss.javaguide.cn/github/javaguide/java/jvm/access-location-of-object-handle.png)
+![对象的访问定位-使用句柄](../../../../../_assets/e3fbe8ee0740273b8bc35ed8.webp)
 
 #### 直接指针
 
 如果使用直接指针访问，reference 中存储的直接就是对象的地址。
 
-![对象的访问定位-直接指针](https://oss.javaguide.cn/github/javaguide/java/jvm/access-location-of-object-handle-direct-pointer.png)
+![对象的访问定位-直接指针](../../../../../_assets/396bdc136ad0c067329fdb0e.png)
 
 这两种对象访问方式各有优势。使用句柄来访问的最大好处是 reference 中存储的是稳定的句柄地址，在对象被移动时只会改变句柄中的实例数据指针，而 reference 本身不需要修改。使用直接指针访问方式最大的好处就是速度快，它节省了一次指针定位的时间开销。
 

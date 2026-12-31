@@ -16,7 +16,7 @@ Knative Serving 是 Knative 的核心组件之一，提供 Serverless 应用的�
 
 下图展示了 Knative Serving 的核心架构及各组件关系。
 
-![Knative Serving 核心架构](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/serving/knative-serving-architecture.svg)
+![Knative Serving 核心架构](../../../../_assets/f68ee7080a0af26465eeb389.svg)
 
 ## 核心资源
 
@@ -275,7 +275,7 @@ Knative Serving 的请求处理流程涉及多组件协作，支持冷启动优�
 
 下图展示了请求从入口到业务容器的完整流转过程。
 
-![Knative Serving 请求处理流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/serverless/serving/knative-request-flow.svg)
+![Knative Serving 请求处理流程](../../../../_assets/4a3da863c8944cb0049a8241.svg)
 
 ### 冷启动优化
 

@@ -133,7 +133,7 @@ Kekuatan troll dengan gada: 20.
 
 ## Diagram kelas
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/id/decorator/etc/decorator.urm.png "Diagram kelas pola dekorator")
+![alt text](../../../../../_assets/a76154de68f967ae8cf9c265.webp "Diagram kelas pola dekorator")
 
 ## Penerapan
 

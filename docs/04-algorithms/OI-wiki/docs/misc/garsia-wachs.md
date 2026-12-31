@@ -22,7 +22,7 @@ Garsia–Wachs 算法一般包括三个阶段：
 2.  计算树中根到每个叶子的距离．
 3.  构建另一个二叉树，叶子的距离相同，但顺序正确．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/misc/images/garsia-wachs.svg)
+![](../../../../_assets/5d19a9405f0f8670f9826d1c.svg)
 
 如上图所示，在算法的第一阶段，通过查找合并输入序列的无序三元组构建的二叉树（左侧），和算法输出的正确排序的二叉树，其中叶子高度与另一棵树一样．
 

@@ -11,7 +11,7 @@ tags:
   - "DevOps"
 ---
 
-![diagram](https://assets.bytebytego.com/diagrams/0140-ci-cd-pipeline.png)
+![diagram](../../../../_assets/809457b84cae7c3fc6f3d613.webp)
 
 ## SDLC with CI/CD
 

@@ -21,13 +21,13 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 下图展示了将单体应用迁移到云原生的整体策略：
 
-![将单体应用迁移到云原生 (图片来自 DevOpsDay Toronto)](https://assets.jimmysong.io/images/book/kubernetes-handbook/devops/migrating-hadoop-yarn-to-kubernetes/migrating-monolith-to-kubernetes.webp)
+![将单体应用迁移到云原生 (图片来自 DevOpsDay Toronto)](../../../../_assets/3c29ab9f44d502bfbce971cf.webp)
 
 本文将以 Spark on YARN 迁移为例进行详细说明。该例子具有足够的复杂性和典型性，掌握这个案例有助于理解大部分传统应用的迁移过程。
 
 下图是整个架构的示意图，所有进程管理和容器扩容通过 Makefile 实现：
 
-![Spark on YARN with Kubernetes](https://assets.jimmysong.io/images/book/kubernetes-handbook/devops/migrating-hadoop-yarn-to-kubernetes/spark-on-yarn-with-kubernetes.webp)
+![Spark on YARN with Kubernetes](../../../../_assets/6e25476a9317e9f06ced1207.webp)
 
 > **重要提示**：本案例仅用于演示迁移步骤和复杂性，生产环境使用需要进一步验证和优化。
 
@@ -37,7 +37,7 @@ lastmod: 2026-11-01T00:00:00+08:00
 
 ## 迁移实施步骤
 
-![将 Hadoop YARN 迁移到 Kubernetes 的分解步骤](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/devops/migrating-hadoop-yarn-to-kubernetes/migration-steps.svg)
+![将 Hadoop YARN 迁移到 Kubernetes 的分解步骤](../../../../_assets/c03cc91939e787bc3ddfe079.svg)
 
 ### 第一步：应用服务化拆解
 

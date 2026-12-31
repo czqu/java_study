@@ -1,6 +1,6 @@
 # 前言
 
-![前言](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/assets/covers/chapter_preface.jpg)
+![前言](../../../../_assets/6b9b21ce881562d0090a435c.webp)
 
 !!! abstract
 

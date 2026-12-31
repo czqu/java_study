@@ -549,7 +549,7 @@ Basic做为开箱即用 Rest 映射，默认会将方法映射到: `/{contextPat
 
 Basic
 的无注解参数由类：[FallbackArgumentResolver.java](https://github.com/apache/dubbo/blob/dubbo-3.3.0-beta.5/dubbo-rpc/dubbo-rpc-triple/src/main/java/org/apache/dubbo/rpc/protocol/tri/rest/support/basic/FallbackArgumentResolver.java#L41)
-支持，具体处理流程如下：<br>![rest-arg.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/manual/java/protocol/rest-arg.jpg)
+支持，具体处理流程如下：<br>![rest-arg.jpg](../../../../../../../../../_assets/0e5f4d703a36f49cde961bcd.webp)
 <a name="nilSu"></a>
 
 ## SpringMVC使用指南

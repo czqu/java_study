@@ -15,7 +15,7 @@ For the conceptual placement of this advisor in the broader tool calling archite
 [[how-it-works]]
 == How It Works
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/tools/spring-ai-tool-search-tool-calling-flow.png[Tool Search Tool Calling Flow, width=600, align="center"]
+image::../../../../../../../../../../_assets/b55ad7bddcc577dd2fa68eab.webp[Tool Search Tool Calling Flow, width=600, align="center"]
 
 `ToolSearchToolCallingAdvisor` extends `ToolCallingAdvisor` and overrides the loop's initialization and per-iteration hooks.
 The runtime flow:

@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/baomidou/mybatis-plus">
-   <img alt="Mybatis-Plus-Logo" src="https://raw.githubusercontent.com/baomidou/logo/master/mybatis-plus-logo-new-mini.png">
+   <img alt="Mybatis-Plus-Logo" src="../../_assets/e282640ffd078c6190ff9966.webp">
   </a>
 </p>
 

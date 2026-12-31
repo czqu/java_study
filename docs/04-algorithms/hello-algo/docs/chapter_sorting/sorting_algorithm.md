@@ -4,7 +4,7 @@
 
 如下图所示，排序算法中的数据类型可以是整数、浮点数、字符或字符串等。排序的判断规则可根据需求设定，如数字大小、字符 ASCII 码顺序或自定义规则。
 
-![数据类型和判断规则示例](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_sorting/sorting_algorithm.assets/sorting_examples.svg)
+![数据类型和判断规则示例](../../../../_assets/8687e62d6eba017e3e8f91f7.svg)
 
 ## 评价维度
 

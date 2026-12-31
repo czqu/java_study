@@ -8,7 +8,7 @@ Sentinel provides a simple stand-alone dashboard, on which you can monitor your 
 - Resource monitoring for a single machine or clusters with less than 500 nodes
 - Rule management
 
-![Dashboard](https://user-images.githubusercontent.com/9434884/55449295-84866d80-55fd-11e9-94e5-d3441f4a2b63.png)
+![Dashboard](../../../_assets/01f618bdb52d3ed169ddae70.webp)
 
 ## 2. Start the dashboard
 
@@ -61,19 +61,19 @@ After the above steps are completed, if any resource is called, your application
 
 **Machine List** page:
 
-![Machine Discovery](https://user-images.githubusercontent.com/9434884/47998981-f84e4800-e13b-11e8-9e1d-04f0958b58b1.png)
+![Machine Discovery](../../../_assets/711dd57388394745a9865b10.webp)
 
 ### b. "Resources Tracing" will display resources by machine
 
 **Note:** Resources displayed in "Resource Chain" are stored in memory.
 
-![Resource Tracing](https://user-images.githubusercontent.com/9434884/48124680-ded20b00-e2b7-11e8-9e16-382746316ce0.png)
+![Resource Tracing](../../../_assets/bd8706af8f24c6b2ed3d1d2e.webp)
 
 ### c. "Monitoring" will summarize resource metrics of all machines in the same application
 
 **Note:** "Monitoring" will only record metrics in 5 minutes. If you need to persist these data, please refer to [Metrics](https://github.com/alibaba/Sentinel/wiki/Metrics#history-resource-metrics).
 
-![Dashboard](https://user-images.githubusercontent.com/9434884/47999307-208a7680-e13d-11e8-8431-f13fda939f91.png)
+![Dashboard](../../../_assets/7a07927a4a169e00e8613f27.webp)
 
 If any information is missed please check your configuration and troubleshoot via `record.log` and `metricStat.log.pid<Pid No>.<Date>`. For details please refer to [logs](https://github.com/alibaba/Sentinel/wiki/Logs).
 
@@ -85,7 +85,7 @@ Sentinel Dashboard provides rules management as well.
 
 Rule page in Sentinel Dashboard:
 
-![Rules](https://user-images.githubusercontent.com/9434884/47999114-7b6f9e00-e13c-11e8-9d78-9b937027e608.png)
+![Rules](../../../_assets/2559329b1cceb7707456747e.webp)
 
 You can also query rules on the dashboard via HTTP commands exposed by client site. For details please refer to
  [HTTP API for rules](https://github.com/alibaba/Sentinel/wiki/How-to-Use#http-commands-for-rules).
@@ -94,7 +94,7 @@ You can also query rules on the dashboard via HTTP commands exposed by client si
 
 You can add or edit rules in rule pages.
 
-![Add new rule](https://user-images.githubusercontent.com/9434884/48175515-5b5ffa80-e347-11e8-9dc0-c4f222768737.png)
+![Add new rule](../../../_assets/ecf102364f8dcadadb787cb3.webp)
 
 You can also modify rules on the dashboard in real-time via [HTTP API for rules](https://github.com/alibaba/Sentinel/wiki/How-to-Use#http-commands-for-rules).
 

@@ -14,7 +14,7 @@
 
 这就是远程仓库的意义：开发者可以很方便地从 GitHub 上获取仓库代码，并提交开发分支到远程仓库与他人交流和共享
 
-![1656601484232](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/03pull-request/1_Github.png)
+![1656601484232](../../../../_assets/33bab6cde69fce62df69130c.webp)
 
 那么，有了这个公共仓库，然后呢？
 
@@ -81,7 +81,7 @@ $ git push origin new-official-website	# push to https://github.com/cuser/rocket
 
 ③ compare across forks 选择请求分支和开发分支
 
-![1656580236831](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/03pull-request/2_compare.png)
+![1656580236831](../../../../_assets/28aa002f0541c4a47aee56b0.png)
 
 base repository / base : 请求仓库及请求分支
 
@@ -91,7 +91,7 @@ head repository / compare : 开发仓库及开发分支
 
 ④ 填写首字母大写的 PR 摘要，并在 Write 标签下简要描述 PR 内容
 
-![1656589498318](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/03pull-request/3_Write.png)
+![1656589498318](../../../../_assets/93119739929ca9d5d44534fa.png)
 
 ​	提交 PR 前，请先做如下确认：
 

@@ -77,33 +77,33 @@ $ jps
 
 ### 可视化线程栈
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-a606c6ac-1cfc-44c3-8fdf-e0eeeabbf05a.png)
+![](../../../../../_assets/05e401b02027eb135f41e6c1.webp)
 
 ### 对象直方图
 
 `Tools -> Object Histogram`，我们可以通过对象直方图快速定位某个类型的对象的地址以供我们进一步分析
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-cf39737a-7d6a-42de-b843-123cba1f96aa.png)
+![](../../../../../_assets/28525d3da906c698c612050d.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-974d211c-e627-40d6-af13-9560ebae0bfa.png)
+![](../../../../../_assets/0e42935fe3d7748d99049d3d.webp)
 
 ### OOP信息
 
 我们可以根据对象地址在 `Tools -> Inspector` 获取对象的在 JVM 层的实例 `instanceOopDesc` 对象，它包括对象头 `_mark` 和 `_metadata` 以及实例信息
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-026fb881-59a2-4e0f-ac4a-a2a7b505a707.png)
+![](../../../../../_assets/8e464b267b76252f0b302edf.webp)
 
 ### 堆信息
 
 我们可以通过 `Tools -> Heap Parameters` 获取堆信息，可以结合对象地址判断对象位置
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-3baabaf0-1681-4443-b8db-ae08128744d6.png)
+![](../../../../../_assets/8e071277617d20bc979caec3.webp)
 
 ### 加载类列表
 
 我们可以通过 `Tools -> Class Browser` 来获取所有加载类列表
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-7e4ebd1f-ba9c-4862-b4c3-574de5c30d6b.png)
+![](../../../../../_assets/9a7e5a4c897fef0a96ba9a03.webp)
 
 ### 元数据区
 
@@ -113,18 +113,18 @@ HotSpot VM 里有一套对象专门用来存放元数据，它们包括： 
 
 *   `ConstantPool/ConstantPoolCache` 对象：每个 `InstanceKlass` 关联着一个 `ConstantPool`，作为该类型的运行时常量池。这个常量池的结构跟 Class 文件里的常量池基本上是对应的
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-07d80d18-be4e-4861-bea3-291eea0ff262.png)
+![](../../../../../_assets/98e31cedaba957d8ab3798b5.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-b7b0ebed-cd38-42b7-bebc-41090409a1db.png)
+![](../../../../../_assets/c7cd2583d9ae4bdc86143b2f.webp)
 
 *   `Method` 对象，用来描述 Java 方法的总体信息，如方法入口地址、调用/循环计数器等等
 
     *   `ConstMethod` 对象，记录着 Java 方法的不变的描述信息，包括方法名、方法的访问修饰符、**字节码**、行号表、局部变量表等等。**注意，字节码指令被分配在 `constMethodOop` 对象的内存区域的末尾**
     *   `MethodData` 对象，记录着 Java 方法执行时的 profile 信息，例如某方法里的某个字节码之类是否从来没遇到过 null，某个条件跳转是否总是走同一个分支，等等。这些信息在解释器（多层编译模式下也在低层的编译生成的代码里）收集，然后供给 HotSpot Server Compiler 用于做激进优化。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-59231922-9ce3-4107-ab1a-b33818cbab96.png)
+![](../../../../../_assets/3c60d86a28b061ed952f8a5a.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-85c6fca7-2d1f-4194-bc07-fd1e2ab18632.png)
+![](../../../../../_assets/c6ffb7d6808e912540d28a78.webp)
 
 *   `Symbol` 对象，对应 Class 文件常量池里的 `JVM_CONSTANT_Utf8` 类型的常量。有一个 VM 全局的 `SymbolTable` 管理着所有 `Symbol`。`Symbol` 由所有 Java 类所共享。
 
@@ -164,23 +164,23 @@ class VMShow {
 
 首先查看对象直方图可以找到三个 VMShow 对象
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-e5f0f200-83fd-4529-b5d6-416f9a6f626b.png)
+![](../../../../../_assets/2f87ed89160750afe1a2bdc3.webp)
 
 那么如何确定这三个地址分别属于哪些变量呢？首先找静态变量，它在 JDK8 中是在 Class 对象中的，因此我们可以找它们的反向指针，如果是`java.lang.Class` 的那么就是静态变量
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-301ebfc3-c2c4-49de-946a-5d2f1660e669.png)
+![](../../../../../_assets/e6e6081253a18561ccc452d2.webp)
 
 我们可以从 ObjTest 的 `instanceKlass` 中的镜像找到 class 对象来验证是否是该对象的 class
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-f22359ab-b066-405f-a754-197ccbd36884.png)
+![](../../../../../_assets/2ae31a0f627334efc23874f9.webp)
 
 那么成员变量和局部变量如何区分呢？成员变量会被类实例引用，而局部变量地址则在会被被放在栈区
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-51cb7321-fb7a-42b0-9321-edd410e3d328.png)
+![](../../../../../_assets/cfc4ab0fd606276287359aab.webp)
 
 那么局部变量的反向指针都是 null，怎么确定它就被栈区所引用呢？我们可以看可视化线程栈
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-51fb09f4-06d7-4518-8038-5dd69d765862.png)
+![](../../../../../_assets/cd9019524d4f86f24f26ccd0.webp)
 
 ### 分析字符串字面量存储区域
 
@@ -203,7 +203,7 @@ public class StringTest {
 
 2.  打开对象直方图发现只有 1 个 `a` 的字符串对象
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-b5631e70-be3a-48de-99be-4468632d23e0.png)
+![](../../../../../_assets/a666ea87679e657bf766a5ca.webp)
 
 3.  查找 StringTable 中 `a` 的对象地址
 
@@ -213,7 +213,7 @@ jseval "st = sa.vm.stringTable;st.stringsDo(function (s) { if (sapkg.oops.OopUti
 
 可以根据需要改变 `matches` 中的值来匹配
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-76084b8d-6134-4866-8891-c24a43a3b836.png)
+![](../../../../../_assets/744cd171956d29c10859d67c.webp)
 
 可以看到这个对象地址就是 StringTable 中引用的地址
 
@@ -221,7 +221,7 @@ jseval "st = sa.vm.stringTable;st.stringsDo(function (s) { if (sapkg.oops.OopUti
 
 5.  重新使用对象直方图查看 String 值
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-f3c35027-2fe1-4b18-8a1c-b7243a9b5149.png)
+![](../../../../../_assets/5861bcdb210fbf59cdf7affd.webp)
 
 这里有5个值，`ab` 有3个：
 
@@ -236,13 +236,13 @@ jseval "st = sa.vm.stringTable;st.stringsDo(function (s) { if (sapkg.oops.OopUti
 ```
 
  
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-f07a9fc8-5744-4859-9df9-c3a1016e936a.png)
+![](../../../../../_assets/3a2423b1d5a4863fa5cdbb96.webp)
 
 那么运行时常量池中存放的是哪些呢？实际上它和 StringTable 一样是这些对象的引用，只不过 StringTable 是全局共享的，而运行时常量池只有该类的一些字面量。我们通过加载类列表可以查看
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-25fa5e06-0250-424b-8b05-aea770e80963.png)
+![](../../../../../_assets/39272aa0b55e25e16d9274ce.webp)
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-88e8c10d-e09c-4a74-95e6-e5b21577459f.png)
+![](../../../../../_assets/e2c90ef113d45426d0b7e5e1.webp)
 
 ### 分析String.intern
 
@@ -333,21 +333,21 @@ public class StringInternTest {
 jseval "st = sa.vm.stringTable;st.stringsDo(function (s) { if (sapkg.oops.OopUtilities.stringOopToString(s).matches('^(he|llo|hello|1|2|12)')) {print(s + ': ');s.printValueOn(java.lang.System.out); println('')}})"
 ```
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-ca5d06a0-1690-4a8f-98cb-aa6bd7800afe.png)
+![](../../../../../_assets/833aeb216df35e4cf4304ab6.webp)
 
 但是 `hello` 对象还是存在的（new）
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-85253e10-d0c2-442b-a26b-91b1b2588f1c.png)
+![](../../../../../_assets/8790cf34decd20f8e5fcb63d.webp)
 
 接着执行 s1.intern 会将 `hello` 对象的地址放入 StringTable
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-801d35f2-0c8a-4699-afbf-057c1e6cac6c.png)
+![](../../../../../_assets/e4e62e3363bb08175277db94.webp)
 
 再执行 `String s2="hello";` 会发现 `hello` 对象仍然只有一个，都指向同一个。
 
 而继续在 6 打断点，即执行完 `String s4 = "12";`，因为 `12` 不在字符串常量池，那么会新建一个 `12`的实例，并让字符串常量池引用它，这样会发现就有两个 `12` 了
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/jvm/hsdb-47a42bfa-7645-4c9b-bcd8-aeabea1ae44f.png)
+![](../../../../../_assets/99bae4f266e74315e3e84c03.webp)
 
 
 参考链接：https://juejin.cn/post/7072344870374866951
@@ -359,4 +359,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

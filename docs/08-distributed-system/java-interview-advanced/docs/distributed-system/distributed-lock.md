@@ -1,7 +1,7 @@
 
 下订单的环节，支付之前，创建一个订单
 
-![distributed-lock](https://raw.githubusercontent.com/shishan100/Java-Interview-Advanced/519a1e865b11fa06b6e012d3464db3c4121d782e/docs/distributed-system/images/distributed-lock.png)
+![distributed-lock](../../../../_assets/77fe792254222350549d6c73.webp)
 创建一个订单，订单里会指定对哪些商品要购买多少件，此时就需要走一个流程，校验一下库存
 
 查库存，确认库存充足，锁定库存

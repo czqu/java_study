@@ -47,23 +47,23 @@ dotnet run -p sample/SkyWalking.Sample.Frontend
 
 Dashboard 视图
 
-![dashboard](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-05-24-skywalking-net/0081Kckwly1gkkethvv8nj31kt0u0gpc.jpg)
+![dashboard](../../../../../_assets/462963c86a193bb8274a42c6.webp)
 
 TopologyMap 视图
 
-![topology_map](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-05-24-skywalking-net/0081Kckwly1gkketialrej31ku0u0761.jpg)
+![topology_map](../../../../../_assets/bfa04ebff86818c7e4a7ed18.webp)
 
 Application 视图
 
-![application](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-05-24-skywalking-net/0081Kckwly1gkketj8amrj31ky0u0dii.jpg)
+![application](../../../../../_assets/fc7b15589838045ea5784569.webp)
 
 Trace 视图
 
-![trace.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-05-24-skywalking-net/0081Kckwly1gkketir5ahj31kr0u0mzx.jpg)
+![trace.png](../../../../../_assets/de6232ae6678e4c47d2349f8.webp)
 
 TraceDetails 视图
 
-![trace_details.png](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2018-05-24-skywalking-net/0081Kckwly1gkketh1e85j31kl0u0wi4.jpg)
+![trace_details.png](../../../../../_assets/c030d6a040c67d87d8407989.webp)
 
 ## GitHub
 

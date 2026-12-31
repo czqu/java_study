@@ -8,7 +8,7 @@
 
 MQTT（Message Queuing Telemetry Transport，消息队列遥测传输协议），是一种基于发布/订阅（publish/subscribe）模式的`轻量级`通讯协议，该协议构建于`TCP/IP`协议上。MQTT最大优点在于，可以以极少的代码和有限的带宽，为连接远程设备提供实时可靠的消息服务。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_11.jpg)
+![](../../../../_assets/5693cb1aa9a9bebb11ea1cd2.png)
 
 ## MQTT相关概念
 
@@ -36,7 +36,7 @@ rabbitmq-plugins enable rabbitmq_mqtt
 
 - 开启成功后，查看管理控制台，我们可以发现MQTT服务运行在`1883`端口上了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_01.png)
+![](../../../../_assets/7362deb38dd869531890f62d.png)
 
 ## MQTT客户端
 
@@ -44,23 +44,23 @@ rabbitmq-plugins enable rabbitmq_mqtt
 
 - 首先下载并安装好`MQTTBox`，下载地址：http://workswithweb.com/mqttbox.html
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_02.png)
+![](../../../../_assets/efb5c435c7bd42cf3b858fba.png)
 
 - 点击`Create MQTT Client`按钮来创建一个MQTT客户端；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_03.png)
+![](../../../../_assets/4c4c0ae8b1e1958a5059ee5a.png)
 
 - 接下来对MQTT客户端进行配置，主要是配置好协议端口、连接用户名密码和QoS即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_04.png)
+![](../../../../_assets/a591c4be9ef478391191cf08.png)
 
 - 再配置一个订阅者，订阅者订阅`testTopicA`这个主题，我们会向这个主题发送消息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_05.png)
+![](../../../../_assets/f4675f1b8ccef5f5fc24865c.png)
 
 - 发布者向主题中发布消息，订阅者可以实时接收到。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_06.gif)
+![](../../../../_assets/9dc7160f19a367327d816ce5.gif)
 
 ## 前端直接实现即时通讯
 
@@ -74,11 +74,11 @@ rabbitmq-plugins enable rabbitmq_web_mqtt
 
 - 开启成功后，查看管理控制台，我们可以发现MQTT的WEB服务运行在`15675`端口上了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_07.png)
+![](../../../../_assets/e162f24bb3a63b87be3844cf.png)
 
 - WEB端与MQTT服务进行通讯需要使用一个叫`MQTT.js`的库，项目地址：https://github.com/mqttjs/MQTT.js
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_08.png)
+![](../../../../_assets/f2b0ff0eaad139ec402e842f.png)
 
 - 实现的功能非常简单，一个单聊功能，需要注意的是配置好MQTT服务的访问地址为：ws://localhost:15675/ws
 
@@ -161,7 +161,7 @@ rabbitmq-plugins enable rabbitmq_web_mqtt
 
 - 之后互相发送消息，让我们来看看效果吧！
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_09.gif)
+![](../../../../_assets/1b68804bbb4919bfb7a1f334.gif)
 
 ## 在SpringBoot中使用
 
@@ -367,7 +367,7 @@ public class MqttController {
 
 - 调用接口向主题中发送消息进行测试；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/rabbitmq_mqtt_start_10.png)
+![](../../../../_assets/5f90b5036042dc115d792102.png)
 
 
 - 后台成功接收到消息并进行打印。

@@ -16,12 +16,12 @@ weight: 40
 ### 基本思想
 基于路由链，采用Pipeline的处理方式，如下图所示：
 
-![route-rule1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/route-rule1.png)
+![route-rule1.png](../../../../../../../_assets/4e4547542e7275ed82aa116a.webp)
 
 
 可以把路由链的逻辑简单的理解为 target = rn(...r3(r2(r1(src))))。对于每一个 router 内部的逻辑，可以抽象为输入地址 addrs-in 与 router 中按全量地址 addrs-all 实现切分好的 n 个互不相交的地址池 addrs-pool-1 ... addrs-pool-n 按实现定义好的规则取交集作为输出 addrs-out。以此类推，完成整个路由链的计算。
 
-![route-rule2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/route-rule2.png)
+![route-rule2.png](../../../../../../../_assets/564fcbbe06014e23f558184f.webp)
 
 另外一方面，如果 router(n) 需要执行 fallback 逻辑的时候，那么需要经过 router(n) 就应该决定好 fallback 逻辑
 
@@ -242,7 +242,7 @@ spec:
 
 ### RouteChain 的组装模式 (目前未实现)
 
-![route-rule3.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/route-rule3.png)
+![route-rule3.png](../../../../../../../_assets/4e4547542e7275ed82aa116a.webp)
 
 
 我们看到上面的图，在路由的过程当中，我们是 Pipeline 的处理方式，Pipeline 的 Router 节点存在顺序，并且每个 Router 都有一个唯一对应的 VirtualService 和 **多个** 相应的 DestinationRule 进行描述。

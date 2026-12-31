@@ -45,7 +45,7 @@ Wikipedia says
 
 Flowchart
 
-![Monad flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/monad/etc/monad-flowchart.png)
+![Monad flowchart](../../../_assets/a46808d6c080886c6f2ee4e9.webp)
 
 ## Programmatic Example of Monad Pattern in Java
 

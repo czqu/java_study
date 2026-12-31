@@ -19,7 +19,7 @@ head:
 
 ### 01、if-else 相关
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-01.png)
+![](../../../../../_assets/d7be0c90c068f8b4e3671153.webp)
 
 #### **1）if 语句**
 
@@ -33,7 +33,7 @@ if(布尔表达式){
 
 画个流程图表示一下：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-02.png)
+![](../../../../../_assets/22f9a4e0d1a7269f85974001.webp)
 
 
 来写个示例：
@@ -65,7 +65,7 @@ if(布尔表达式){
 
 画个流程图表示一下：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-03.png)
+![](../../../../../_assets/758ca2eba6dc49de00735308.webp)
 
 来写个示例：
 
@@ -136,7 +136,7 @@ else{
 
 画个流程图表示一下：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-04.png)
+![](../../../../../_assets/66c588c2601fe9a695b598df.webp)
 
 来写个示例：
 
@@ -174,7 +174,7 @@ if(外侧条件){
 
 画个流程图表示一下：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-05.png)
+![](../../../../../_assets/cae1859fa650b08b8ae3e158.webp)
 
 
 来写个示例：
@@ -229,7 +229,7 @@ default: // 该关键字是可选项
 
 画个流程图：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-06.png)
+![](../../../../../_assets/0ccf90df9655c7b6d53b716f.webp)
 
 来个示例：
 
@@ -332,7 +332,7 @@ public class SwitchEnumDemo {
 
 ### 03、for 循环
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-07.png)
+![](../../../../../_assets/09dd2f1d15511b52a5234377.webp)
 
 #### **1）普通 for 循环**
 
@@ -356,7 +356,7 @@ for(初始变量;条件;自增/自减){
 
 画个流程图：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-08.png)
+![](../../../../../_assets/22ae1fcd6c56270a7159947b.webp)
 
 
 来个示例：
@@ -476,7 +476,7 @@ while(条件){
 
 画个流程图：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-09.png)
+![](../../../../../_assets/9a9b2e3e0f93853c6729f1c7.webp)
 
 来个示例：
 
@@ -540,7 +540,7 @@ do{
 
 画个流程图：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-10.png)
+![](../../../../../_assets/62ebfb3d7a1ec02d2a094c93.webp)
 
 来个示例：
 
@@ -592,7 +592,7 @@ do {
 
 把 do-while 的条件设置为 true，并且循环体中没有 break 关键字的话，程序一旦运行起来，就根本停不下来了，除非强制停止。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-11.png)
+![](../../../../../_assets/aa74ad6c8de712a9ba55d971.webp)
 
 ### 06、break
 
@@ -602,7 +602,7 @@ break 关键字通常用于中断循环或 switch 语句，它在指定条件下
 
 来画个流程图感受一下：
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/control/thirteen-12.png)
+![](../../../../../_assets/0891c18440cbdd370ca4387c.webp)
 
 用在 for 循环中的示例：
 
@@ -808,4 +808,4 @@ GitHub 上标星 17000+ 的开源知识库《[二哥的 Java 进阶之路](https
 
 微信搜 **沉默王二** 或扫描下方二维码关注二哥的原创公众号沉默王二，回复 **222** 即可免费领取。
 
-![](https://cdn.paicoding.com/tobebetterjavaer/images/gongzhonghao.png)
+![](../../../../../_assets/0e0080f4b0f360a52f80ce60.jpg)

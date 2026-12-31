@@ -8,7 +8,7 @@ Given an `m x n` matrix `board` where each cell is a battleship `'X'` or empty `
 
 **Example 1:**
 
-![img](https://assets.leetcode.com/uploads/2021/04/10/battelship-grid.jpg)
+![img](../../../../_assets/3b3d5eca2fc1029177e7d803.jpg)
 
 ```c
 Input: board = [["X",".",".","X"],[".",".",".","X"],[".",".",".","X"]]

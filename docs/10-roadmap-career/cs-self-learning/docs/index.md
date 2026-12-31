@@ -1,5 +1,5 @@
 <figure markdown>
-  ![Image title](https://raw.githubusercontent.com/PKUFlyingPig/cs-self-learning/ea99fb127d15cceb553002a81fe3b8a4f38d0b30/docs/images/title.png){ width="600" }
+  ![Image title](../../../_assets/23cf2841caca049496a7b53b.webp){ width="600" }
 </figure>
 
 # 前言
@@ -95,5 +95,5 @@
 本书的内容是完全开源免费的，如果你觉得该项目对你真的有帮助，可以给仓库点个 star 或者请作者喝一杯下午茶。
 
 <figure markdown>
-  ![Image title](https://raw.githubusercontent.com/PKUFlyingPig/cs-self-learning/ea99fb127d15cceb553002a81fe3b8a4f38d0b30/docs/images/sponsor.png){ width="500" }
+  ![Image title](../../../_assets/a7cc9afd8e0d80a554f1385c.webp){ width="500" }
 </figure>

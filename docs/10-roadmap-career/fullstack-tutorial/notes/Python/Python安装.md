@@ -6,7 +6,7 @@
 
 - 打开官网下载安装包
 
-  ![官网界面1](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/win%E5%AE%89%E8%A3%85.png)
+  ![官网界面1](../../../../_assets/cc0c2df8deb3aaf11d4aca6e.webp)
 
 - 安装包介绍
 
@@ -20,7 +20,7 @@
   X86-64 --> 64位系统
   ```
 
-![安装包介绍](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/%E5%AE%89%E8%A3%85%E5%8C%85%E4%BB%8B%E7%BB%8D.png)
+![安装包介绍](../../../../_assets/d74b9d7f99c28d6514df7b7c.webp)
 
 - 安装
 
@@ -28,31 +28,31 @@
 
   - Install Now `默认设置`
 
-  ![安装界面](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/%E5%AE%89%E8%A3%85.png)
+  ![安装界面](../../../../_assets/7df32a047d9d1f653178acca.webp)
 
   - Customize installation `自定义安装选项`
 
-  ![Customize_installation](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/Customize_installation.png)
+  ![Customize_installation](../../../../_assets/c2670e97e15ed2fd96adb8a2.webp)
 
   > 勾选 pip
   >
   > 其他可根据情况勾选
 
-  ![Advanced](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/Advanced.png)
+  ![Advanced](../../../../_assets/d0ee00fb3496eb87cf3454b1.webp)
 
   > 根据自身情况可选择勾选与修改，一般默认即可
   >
   > 继续 Install 即可
 
-  ![安装完成](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/%E5%AE%89%E8%A3%85%E5%AE%8C%E6%88%90.png)
+  ![安装完成](../../../../_assets/23defd167e02b6e561da62e2.webp)
 
 ##### 验证安装
 
 - 组合键(Win + R) 打开运行，输入`cmd`
 
-  ![win键](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/win%E9%94%AE.png)
+  ![win键](../../../../_assets/ec9bd1ab4f54154102c367c8.webp)
 
-  ![cmd](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/cmd.png)
+  ![cmd](../../../../_assets/d110df276f22b35cdcf8c787.webp)
 
   ```python
   #命令行界面输入
@@ -61,7 +61,7 @@
   # 输出如图示
   ```
 
-  ![cmd验证](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/cmd%E9%AA%8C%E8%AF%81.png)
+  ![cmd验证](../../../../_assets/922b59563f0e8fe7730575b1.png)
 
 - 安装结束
 
@@ -92,7 +92,7 @@
 
   > [Python 官网](https://www.python.org/ftp/python)
 
-  ![liunx_下载](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/liunx_%E4%B8%8B%E8%BD%BD.png)
+  ![liunx_下载](../../../../_assets/ab5d983effbf80ccf646e087.png)
 
 ##### 安装
 
@@ -115,7 +115,7 @@
   sudo make && make install
   ```
 
-  ![liunx安装成功](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/liunx%E5%AE%89%E8%A3%85%E6%88%90%E5%8A%9F.png)
+  ![liunx安装成功](../../../../_assets/b4ab634e7f481c9943bcaf11.png)
 
 - 建立软连接
 
@@ -135,9 +135,9 @@ python3
 pip3 -V  # V大写
 ```
 
-![linux_python_验证.png](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/linux_python_%E9%AA%8C%E8%AF%81.png)
+![linux_python_验证.png](../../../../_assets/91b247b33207f81dbda1d780.png)
 
-![liunx_pip 验证](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/liunx_pip_%E9%AA%8C%E8%AF%81.png)
+![liunx_pip 验证](../../../../_assets/4514b7a72346ac5f84f21972.png)
 
 ##### Python2
 
@@ -154,7 +154,7 @@ pip3 -V  # V大写
   pip -V
   ```
 
-  ![python2_pip验证](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/python2_pip%E9%AA%8C%E8%AF%81.png)
+  ![python2_pip验证](../../../../_assets/503c184860cf121b4e9f8fca.png)
 
 ---
 
@@ -170,17 +170,17 @@ pip3 -V  # V大写
 
 - 下载 Mac 安装包
 
-  ![Mac安装包](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/Mac%E5%8C%85%E4%B8%8B%E8%BD%BD.png)
+  ![Mac安装包](../../../../_assets/1c7c21b96b32af8b5181b248.webp)
 
   ***
 
   > 根据系统位数,下载相应版本 pkg 安装即可
 
-  ![Mac下载1](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/Mac%E4%B8%8B%E8%BD%BD1.png)
+  ![Mac下载1](../../../../_assets/7582ea550288a06f1d3ff12f.webp)
 
   - 双击安装即可
 
-    ![Mac安装](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/Mac%E5%AE%89%E8%A3%85.png)
+    ![Mac安装](../../../../_assets/e214750d780aa06565e68be4.webp)
 
 ##### 验证
 
@@ -190,4 +190,4 @@ pip -V #v 大写
 python3
 ```
 
-![mac验证](https://raw.githubusercontent.com/frank-lam/fullstack-tutorial/566d7368741e805bc7e5f4f4e3abfb5f9eecc598/notes/Python/assets/Mac%E9%AA%8C%E8%AF%81.png)
+![mac验证](../../../../_assets/fdd05bcd2eade91cb8278975.webp)

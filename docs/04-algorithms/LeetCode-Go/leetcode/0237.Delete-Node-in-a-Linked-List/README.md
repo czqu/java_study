@@ -9,7 +9,7 @@ It is **guaranteed** that the node to be deleted is **not a tail node** in t
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/09/01/node1.jpg](https://assets.leetcode.com/uploads/2020/09/01/node1.jpg)
+![https://assets.leetcode.com/uploads/2020/09/01/node1.jpg](../../../../_assets/1698c32b34412f6f0c9e94f1.webp)
 
 ```
 Input: head = [4,5,1,9], node = 5
@@ -20,7 +20,7 @@ Explanation:You are given the second node with value 5, the linked list should b
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/09/01/node2.jpg](https://assets.leetcode.com/uploads/2020/09/01/node2.jpg)
+![https://assets.leetcode.com/uploads/2020/09/01/node2.jpg](../../../../_assets/f8d3692a92e1631808f18e88.webp)
 
 ```
 Input: head = [4,5,1,9], node = 1

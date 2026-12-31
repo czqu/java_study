@@ -120,7 +120,7 @@ var console=new CompositeEntity();
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/composite-entity/etc/composite_entity.urm.png "Patrón de entidad compuesta")
+![alt text](../../../../../_assets/c7d090d418f14f45b4544acd.webp "Patrón de entidad compuesta")
 
 ## Aplicabilidad
 

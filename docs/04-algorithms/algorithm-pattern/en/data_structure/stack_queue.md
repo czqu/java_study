@@ -4,7 +4,7 @@
 
 The characteristic of a stack is last-in, first-out (LIFO).
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/stack.png)
+![image.png](../../../../_assets/1fa9691a4a5c76f47bb8fec2.png)
 
 Based on this property, we can temporarily save some data and later pop it back out in order when needed. It is commonly used in DFS (depth-first search).
 
@@ -297,11 +297,11 @@ func dfs(grid [][]byte,i,j int)int{
 
 Idea: Compute the area with the current bar as the height; that is, it reduces to finding the nearest values on the left and right that are smaller than the current value.
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/stack_rain.png)
+![image.png](../../../../_assets/6c64df54d181f9d7ee42716c.webp)
 
 Use a stack to save the left-side elements that are smaller than the current value.
 
-![image.png](https://cdn.jsdelivr.net/gh/greyireland/algorithm-pattern@master/images/stack_rain2.png)
+![image.png](../../../../_assets/4b2d3f3bfc3858c30eb4ee64.webp)
 
 ```go
 func largestRectangleArea(heights []int) int {

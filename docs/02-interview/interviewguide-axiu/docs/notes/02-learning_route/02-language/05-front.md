@@ -40,7 +40,7 @@ comment: false
 
 这是阿秀原创的学习路线以及项目推荐系列文章，如下图：
 
-![](https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202208220047450-20250321193849954.png)
+![](../../../../../../_assets/9dc45cb3e34940ad182fb7f9.webp)
 
 如有盗版，必回拿起法律武器捍卫自己的正当权利，《学习路线&项目推荐》的全部内容我将它放在了阿秀的学习圈中，欢迎了解[阿秀的学习圈](/notes/05-xiustar/01-xiustar_reading_guide/01-introduce.html#阿秀组建了一个校招学习圈子)。
 
@@ -56,7 +56,7 @@ comment: false
 
 这里简单贴一下自己总结的一些前端技能栈和学习路线这块的东西。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022015199.png" alt="front" style="zoom:50%;" />
+<img src="../../../../../../_assets/5e082e6ab9c30a6488eb7fd3.webp" alt="front" style="zoom:50%;" />
 
 ## 1、前端上岸经验
 
@@ -257,7 +257,7 @@ Express简介 MVC简介、Express常用API、Express路由模块、Jade/Ejs模�
 
 这个其实是最简单的，主要是一些标签的学习和使用，比如div、span这种很通用的模块，以及\<head>，\<title>，\<body>，\<header>，\<footer>，\<article>，\<section>，\<p>\<canvas>这种标签等，这部分建议去看下B站pink老师的教学视频就完事了。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022007111.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/6b61e9679c920da132628e5d.webp" style="zoom:50%;" />
 
 > 地址：https://www.bilibili.com/video/BV14J4114768
 
@@ -280,7 +280,7 @@ MDN：[https://developer.mozilla.org/zh-CN/docs/Web/HTML](https://developer.mozi
 
 阿秀自己买的是CSS揭秘。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022008040.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/7e0b850a5e7da1fba52bf846.webp" style="zoom:50%;" />
 
 
 
@@ -289,7 +289,7 @@ MDN：[https://developer.mozilla.org/zh-CN/docs/Web/HTML](https://developer.mozi
 JavaScript是前端三大马车中**最重要**的，可以不专门去学HTML，也可以在用的时候再具体去查CSS，但JavaScript不行，JavaScript是前端基本功的重中之重。
 推荐一本大黑书《JavaScript高级程序设计》，也叫蝴蝶书。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022008320.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/8176a787ee97f37ecdfdeaf1.webp" style="zoom:50%;" />
 
 
 
@@ -299,7 +299,7 @@ JavaScript是前端三大马车中**最重要**的，可以不专门去学HTML�
 
 如果你比较喜欢看视频，可以去看pink老师的JavaScript视频就行，这个比较全，下面是这个视频中的一些分P，都是前人总结好的。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022008459.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/a258d3c8a169b90122d1516e.webp" style="zoom:50%;" />
 
 - 变量：P11～19
 
@@ -331,7 +331,7 @@ JavaScript是前端三大马车中**最重要**的，可以不专门去学HTML�
 
 强烈推荐，阿秀自己就买了这本书。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022009467.png" style="zoom:33%;" />
+<img src="../../../../../../_assets/532e29105cdde0c64f4aa891.webp" style="zoom:33%;" />
 
 
 
@@ -342,7 +342,7 @@ JavaScript是前端三大马车中**最重要**的，可以不专门去学HTML�
 前端是一个特别需要你动手自己写的技术方向，千万要自己写！自己动手敲，包括各种CSS样式之类的都需要你动手做。
 这里推荐一个很有名的前端练手项目，**50projects50days，**也就是50天50个前端小项目。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022009040.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/bc88447e07177ac046eb948c.webp" style="zoom:50%;" />
 
 
 
@@ -352,7 +352,7 @@ JavaScript是前端三大马车中**最重要**的，可以不专门去学HTML�
 
 B站上也有人上传了自己的练手经过，你在练手的过程中，也可以看看别人的经验。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022010922.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/04bb3a2f69ad967cdd2ff0cb.webp" style="zoom:50%;" />
 
 
 
@@ -392,7 +392,7 @@ Vue的视频，黑马讲的比较好，这里推荐几个视频，学习顺序�
 
 **这个建议好好看，我就是直接学的这个项目开始上手前端的。**
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022010972.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/5fdaa2f697f9cb5f8bacf639.webp" style="zoom:50%;" />
 
 
 
@@ -405,7 +405,7 @@ Vue的视频，黑马讲的比较好，这里推荐几个视频，学习顺序�
 
 这个视频可以不看完，学几种比较常见的图表即可，比如折线图、饼图、柱状图就行。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022010989.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/303fb5f95695f4ccb6fba149.webp" style="zoom:50%;" />
 
 > 地址：[https://www.bilibili.com/video/BV1bh41197p8?spm_id_from=333.337.top_right_bar_window_custom_collection.content.click&vd_source=3fc05c3b7f095e12a12ea9850e2e0a35](https://www.bilibili.com/video/BV1bh41197p8?spm_id_from=333.337.top_right_bar_window_custom_collection.content.click&vd_source=3fc05c3b7f095e12a12ea9850e2e0a35)
 
@@ -413,7 +413,7 @@ Vue的视频，黑马讲的比较好，这里推荐几个视频，学习顺序�
 
 这个建议好好看。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022011236.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/e81cc4441c7655082e184cef.webp" style="zoom:50%;" />
 
 
 
@@ -423,7 +423,7 @@ Vue的视频，黑马讲的比较好，这里推荐几个视频，学习顺序�
 
 这个要求能力比较高，只能说学了有好处，面试的时候吹吹牛逼能用得上，不学也没什么。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022011664.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/d1e21b71a3030fda169c1574.webp" style="zoom:50%;" />
 
 
 
@@ -437,7 +437,7 @@ react的学习难度要大于Vue，**其实不是很推荐**。
 
 如果你打算学习React的话，不要去跟黑马的视频去学，黑马的React讲的不太好，去看尚硅谷张天禹的React会比较好一些。
 
-<img src="https://raw.githubusercontent.com/forthespada/InterviewGuide/25055ccfa146c11f2ccc986402ad36b34471e6c0/docs/notes/02-learning_route/02-language/05-front.assets/202210022012300.png" style="zoom:50%;" />
+<img src="../../../../../../_assets/0dff70f78d8b29fcdd04f99b.webp" style="zoom:50%;" />
 
 
 

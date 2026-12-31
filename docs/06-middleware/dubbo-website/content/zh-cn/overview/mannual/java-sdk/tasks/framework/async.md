@@ -18,7 +18,7 @@ Dubbo 异步调用分为 Provider 端异步调用和 Consumer 端异步两种模
 
 以下是消费端 consumer 异步调用的工作示例图：
 
-![/user-guide/images/future.jpg](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/user/future.jpg)
+![/user-guide/images/future.jpg](../../../../../../../../../_assets/68f91b5b5fb56da6511df3b6.webp)
 
 Provider 端异步执行和 Consumer 端异步调用是相互独立的，你可以任意正交组合两端配置。
 + Consumer同步 - Provider同步

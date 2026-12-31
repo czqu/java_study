@@ -11,7 +11,7 @@ tags:
   - "System Architecture"
 ---
 
-![Types of Memory](https://assets.bytebytego.com/diagrams/0045-memory-types.png)
+![Types of Memory](../../../../_assets/7186aa3b15d3f18b165d3fc5.webp)
 
 Memory types vary by speed, size, and function, creating a multi-layered architecture that balances cost with the need for rapid data access.
 

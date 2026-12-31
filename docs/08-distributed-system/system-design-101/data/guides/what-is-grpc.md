@@ -11,7 +11,7 @@ tags:
   - Microservices
 ---
 
-![](https://assets.bytebytego.com/diagrams/0054-what-is-grpc.png)
+![](../../../../_assets/4202444100928959be6132ff.webp)
 
 gRPC is a high-performance, open-source universal RPC (Remote Procedure Call) framework initially developed by Google. It leverages HTTP/2 for transport, Protocol Buffers as the interface description language, and provides features such as authentication, load balancing, and more.
 

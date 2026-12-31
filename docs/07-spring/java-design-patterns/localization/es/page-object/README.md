@@ -79,7 +79,7 @@ Utilice el patrón Page Object cuando
 * Haga sus pruebas menos frágiles, y más legibles y robustas.
 
 ## Otro ejemplo con diagrama de clases
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/page-object/etc/page-object.png "Page Object")
+![alt text](../../../../../_assets/e8f50f8235dfb312ca1484c6.webp "Page Object")
 
 ## Créditos
 

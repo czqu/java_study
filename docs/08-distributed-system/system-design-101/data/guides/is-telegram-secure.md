@@ -11,7 +11,7 @@ tags:
   - Encryption
 ---
 
-![](https://assets.bytebytego.com/diagrams/0354-is-telegram-secure.jpg)
+![](../../../../_assets/537f27af5adf484b12ff2e00.webp)
 
 Let’s first define what “secure” means. A “secure” chat in a messaging App generally means the message is encrypted at the sender side and is only decryptable at the receiver side. It is also called “E2EE” (end-to-end encryption).
 

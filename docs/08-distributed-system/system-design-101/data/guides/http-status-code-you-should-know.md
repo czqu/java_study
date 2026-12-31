@@ -11,7 +11,7 @@ tags:
   - API
 ---
 
-![](https://assets.bytebytego.com/diagrams/0233-http-status-code.png)
+![](../../../../_assets/720b22206b1061ab873728ba.webp)
 
 The response codes for HTTP are divided into five categories:
 

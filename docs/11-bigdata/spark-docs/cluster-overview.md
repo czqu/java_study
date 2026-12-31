@@ -35,7 +35,7 @@ Next, it sends your application code (defined by JAR or Python files passed to S
 the executors. Finally, SparkContext sends *tasks* to the executors to run.
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/cluster-overview.png" title="Spark cluster components" alt="Spark cluster components" />
+  <img src="../../_assets/02edec1332b65c7d9b096b00.webp" title="Spark cluster components" alt="Spark cluster components" />
 </p>
 
 There are several useful things to note about this architecture:

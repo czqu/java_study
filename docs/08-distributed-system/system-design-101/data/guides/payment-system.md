@@ -12,7 +12,7 @@ tags:
   - "System Design"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0299-payment-system.jpeg)
+![](../../../../_assets/dfeeea5e79a61224470de2ec.webp)
 
 Here is how money moves when you click the Buy button on Amazon or any of your favorite shopping websites.
 

@@ -11,7 +11,7 @@ tags:
   - Performance
 ---
 
-![](https://assets.bytebytego.com/diagrams/0418-cache-systems-every-developer-should-know.jpeg)
+![](../../../../_assets/fed7c053c6b777c8c1e47567.webp)
 
 Data is cached everywhere, from the client-facing side to backend systems. Let's look at the many caching layers:
 

@@ -39,17 +39,17 @@ description: Tcp插件
 
 - 初次使用时，启动 admin server，在 `shenyu-admin` --> 基础配置 --> 插件管理 中， 搜索 tcp 插件 并且点击“资源”激活 TCP 插件模块
 
-![init-tcp-zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/init_tcp_zh.png)
+![init-tcp-zh](../../../../../../../../_assets/3ec8fb7d0a8c39e3406f7f52.webp)
 
 - 在 `shenyu-admin` --> 基础配置 --> 插件管理 --> `tcp`，设置为开启
 
-![start-tcp-zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/start_tcp_zh.png)
+![start-tcp-zh](../../../../../../../../_assets/f5aaf8e3aa7f54c27a6d321d.webp)
 
 ## 2.2 配置插件
 
 - TCP 插件是以代理选择器（proxy-selector）为单位创建的，因此配置插件即是配置代理选择器的属性。 创建代理选择器时，点击页面的“添加选择器按钮”，在弹出的选择器表单中，即可对选择器属性进行配置：
 
-![selector_props](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/selector_props.png)
+![selector_props](../../../../../../../../_assets/0680564208a94fe403d41695.webp)
 
  默认配置如下：
 
@@ -75,7 +75,7 @@ ReactorNetty TcpServer 配置，详情见  `shenyu-protocol-tcp#TcpBootstrapServ
 
 用户可以在`shenyu-admin` --> 基础配置 --> 插件处理管理 中，搜索 tcp 插件，对默认配置进行修改编辑：
 
-![plugin_handle_zh](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/plugin_handle_zh.png)
+![plugin_handle_zh](../../../../../../../../_assets/de703d7d812ef74d28d426da.webp)
 
 ## 2.3 配置服务发现
 
@@ -86,11 +86,11 @@ TCP 插件支持插件级别、选择器级别两种级别的服务发现配置�
 ① 用户点击页面上的“服务发现配置”按钮，便可以在弹出的表单中配置插件级别的服务发现。配置完成后，再次打开表单，可以修改或删除之前的配置。
 插件级别discovery配置后，选择器的discovery设置默认与插件级别保持一致：
 
-![discovery_config](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/discovery_config.png)
+![discovery_config](../../../../../../../../_assets/5da6ceef36030903780b0d2e.webp)
 
 ② 如果用户没有配置插件级别的服务发现，在每次创建代理选择器（proxy-selector)时，都可以对该选择器的discovery进行配置：
 
-![selector_discovery](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/selector_discovery.png)
+![selector_discovery](../../../../../../../../_assets/1bcea3673fc5fdad11233d44.webp)
 
 
 目前，TCP 插件支持 Zookeeper 模式和 Local 模式的服务发现。
@@ -101,7 +101,7 @@ TCP 插件支持插件级别、选择器级别两种级别的服务发现配置�
 
 - zookeeper模式下，discovery模块会自动监听用户的 zookeeper 注册中心，自动维护 discovery_upstream 
 
-![zookeeper.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/zookeeper.png)
+![zookeeper.png](../../../../../../../../_assets/46123b9b9e10fbf437f181d7.webp)
 
 
 ### 2.3.2 Local 模式
@@ -109,7 +109,7 @@ TCP 插件支持插件级别、选择器级别两种级别的服务发现配置�
 - 当服务发现的类型选择local时，需要手动填写服务下游列表。如图所示，服务下游列表为可编辑表格，
 双击每一个单元格可以进行表格内容的修改:
 
-![local_selector_zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/local_selector_zh.png)
+![local_selector_zh.png](../../../../../../../../_assets/8672824c652e97b9f8e1efdd.webp)
 
 
 ## 2.4 配置选择器
@@ -119,12 +119,12 @@ TCP 插件支持插件级别、选择器级别两种级别的服务发现配置�
 
 > __注意__：选择器的名称唯一标识选择器，不能重复
 
-![selector_basic.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/selector_basic.png)
+![selector_basic.png](../../../../../../../../_assets/5fd4f3b608f981321e868fc3.webp)
 
 - 创建完选择器后，选择器以卡片的形式展现，鼠标悬停于卡片上，将会展示选择器的创建时间、更新时间与属性。
 卡片下方有三个图标按钮，从左至右依次为同步、编辑与删除选择器：
 
-![card_list_zh.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/card_list_zh.png)
+![card_list_zh.png](../../../../../../../../_assets/ebc7f1d388680b53c30a2bef.webp)
 
 - 如果当前 admin 的 UpstreamList 与 gateway 出现差异时，可以点击“同步”图标，强制同步到gateway。
 
@@ -132,17 +132,17 @@ TCP 插件支持插件级别、选择器级别两种级别的服务发现配置�
 
 - shenyu-gateway 端口启动log
 
-![gateway_start_port_log.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/gateway_start_port_log.png)
+![gateway_start_port_log.png](../../../../../../../../_assets/69cfcee6df16700dd892beea.webp)
 
 - shenyu-gateway 代理列表同步log
 
-![gateway_upstream_list.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/gateway_upstream_list.png)
+![gateway_upstream_list.png](../../../../../../../../_assets/ea3aa09344f3edcf555484e1.webp)
 
 ## 2.6 示例
 
 以代理 redis 为例，使用 `redis-cli -p {forwardPort}` 访问
 
-![connection.png](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/tcp/redis_connection.png)
+![connection.png](../../../../../../../../_assets/0e7b5f88d09ed962e057aab7.png)
 
 
 

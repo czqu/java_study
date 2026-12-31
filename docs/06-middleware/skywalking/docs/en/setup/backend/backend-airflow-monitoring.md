@@ -163,28 +163,28 @@ Open **Workflow Scheduler → Airflow** after OAP ingests metrics.
 When Airflow is linked to `K8S_SERVICE` via [service hierarchy](../../concepts-and-designs/service-hierarchy.md),
 start from the **3D Infrastructure Map** (middleware tier) and drill down into **Kubernetes Services**:
 
-![Horizon UI — 3D Infrastructure Map](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-infra-3d-map-airflow-dev.png)
+![Horizon UI — 3D Infrastructure Map](../../../../../../_assets/5aec1df1d70e6105faa94ed9.webp)
 
 **Service** — cluster KPIs and DAG processing trends (11 panels).
 
-![Horizon UI — Airflow service dashboard](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-airflow-service.png)
+![Horizon UI — Airflow service dashboard](../../../../../../_assets/5003b11fc929caa739f0fd05.webp)
 
 **Components** — per-host scheduler (**six** widgets) or triggerer (**three** widgets); the
 template defines nine widgets and each host shows only metrics present in OAP for that role.
 
-![Horizon UI — triggerer component](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-airflow-component-triggerer.png)
+![Horizon UI — triggerer component](../../../../../../_assets/97724142f723429fc8111872.webp)
 
-![Horizon UI — scheduler component](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-airflow-component-scheduler.png)
+![Horizon UI — scheduler component](../../../../../../_assets/46bf458b9e742ddc8088ce7f.webp)
 
 **Kubernetes Services** — service, instances, endpoints, and topology for the linked `K8S_SERVICE`:
 
-![Horizon UI — K8S_SERVICE service](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-k8s-service-service.png)
+![Horizon UI — K8S_SERVICE service](../../../../../../_assets/a12bd487b4a89ff2ff5c6c7a.webp)
 
-![Horizon UI — K8S_SERVICE instances](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-k8s-service-instances.png)
+![Horizon UI — K8S_SERVICE instances](../../../../../../_assets/8d2a708d8f85da770dd5132a.webp)
 
-![Horizon UI — K8S_SERVICE endpoints](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-k8s-service-endpoints.png)
+![Horizon UI — K8S_SERVICE endpoints](../../../../../../_assets/53f66888c53207a80c86437d.webp)
 
-![Horizon UI — K8S_SERVICE topology](https://raw.githubusercontent.com/apache/skywalking/ac3139703185d27838ae120e71ef9180e454b3f8/docs/en/setup/backend/images/airflow/horizon-k8s-service-topology.png)
+![Horizon UI — K8S_SERVICE topology](../../../../../../_assets/11e14fb0d323fb3dae9d40a3.webp)
 
 ## Customization
 

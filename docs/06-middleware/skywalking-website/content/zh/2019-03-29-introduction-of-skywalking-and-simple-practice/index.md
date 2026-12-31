@@ -32,19 +32,19 @@ APM和调用链跟踪均不是新诞生事务，很多公司已经有了大量�
 
 [Pinpoint](https://github.com/naver/pinpoint)是一个比较早并且成熟度也非常高的APM+调用链监控的项目，在全世界范围内均有用户使用，支持Java和PHP的探针，数据容器为HBase，其界面参考：
 
-![pinpoint_server-map](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q40u9jj316z0q7gpl.jpg)
+![pinpoint_server-map](../../../../../_assets/a38013e4906059056f24ff8e.webp)
 
 ###### Skywalking
 
 [Skywalking](https://github.com/apache/incubator-skywalking)是一个新晋的项目，最近一两年发展非常迅猛，本身支持OpenTracing规范，优秀的设计提供了良好的扩展性，支持Java、PHP、.Net、NodeJs探针，数据容器为ElasticSearch，其界面参考：
 
-![skywalking-dashboard](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4qcx4bzj31h10qjtcv.jpg)
+![skywalking-dashboard](../../../../../_assets/0ac90880b4c6ab832e3f3aa0.webp)
 
 ###### CAT
 
 [CAT](https://github.com/dianping/cat)是由美团开源的一个APM项目，也历经了多年的迭代升级，拥有大量的企业级用户，对于监控和报警整合比较紧密，支持Java、C/C++、.Net、Python、Go、NodeJs，不过CAT目前主要通过侵入性的方式接入，数据容器包括HDFS（存储原始数据）和mysql（二次统计），其界面参考：
 
-![CAT](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q862ehj31go0os0vv.jpg)
+![CAT](../../../../../_assets/ff81c69b9f390d4daf9cc88f.webp)
 
 ###### 横向对比
 
@@ -89,7 +89,7 @@ APM和调用链跟踪均不是新诞生事务，很多公司已经有了大量�
 
 如果分别去看Pinpoint/Skywalking/CAT的整体设计，我们会发现三者更像是一个规范的三种实现，虽然各自有不同的机制和特性，但是从模块划分和功能基本是一致的：
 
-![](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4qa2gf2j30no0gvwfd.jpg)
+![](../../../../../_assets/902e207576cf88d9f71b68c0.webp)
 
 当然也有一些微小的区别：
 
@@ -106,7 +106,7 @@ APM和调用链跟踪均不是新诞生事务，很多公司已经有了大量�
 
 首先，Skywalking进行了精准的领域模型划分：
 
-![integration](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4qcfso8j31ol0u0te6.jpg)
+![integration](../../../../../_assets/cec507bd278c31c252b034fe.webp)
 
 整个系统分为三部分：
 
@@ -167,7 +167,7 @@ Skywalking也提供了其他的一些特性：
 
 openTracing基本上是目前开源调用链跟踪系统的一个事实标准，它制定了调用链跟踪的基本流程和基本的数据结构，同时也提供了各个语言的实现。如果用一张图来表现openTracing，则是如下：
 
-![openTracing基本结构](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q9qhwaj30ms0fdjrl.jpg)
+![openTracing基本结构](../../../../../_assets/609509d85c76b6d03d340716.webp)
 
 其中：
 
@@ -180,13 +180,13 @@ openTracing基本上是目前开源调用链跟踪系统的一个事实标准，
 
 以一个Trace为例：
 
-![span间的关系](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q8omk9j30kg0bgabj.jpg)
+![span间的关系](../../../../../_assets/db8708f6f4ab27d84819ae5e.webp)
 
 首先是外部请求调用A，然后A依次同步调用了B和C，而B被调用时会去同步调用D，C被调用的时候会依次同步调用E和F，F被调用的时候会通过异步调用G，G则会异步调用H，最终完成一次调用。
 
 上图是通过Span之间的依赖关系来表现一个Trace，而在时间线上，则可以有如下的表达：
 
-![span的调用顺序](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q960foj30q009674i.jpg)
+![span的调用顺序](../../../../../_assets/cc21dc170c721aea96991779.webp)
 
 当然，如果是同步调用的话，父Span的时间占用是包括子Span的时间消耗的。
 
@@ -381,23 +381,23 @@ public interface InstanceMethodsAroundInterceptor {
 
 拓扑图：
 
-![测试拓扑图](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q5cqinj30o90dx3za.jpg)
+![测试拓扑图](../../../../../_assets/a03c4847bd55026255be46ff.webp)
 
 OAP机器监控：
 
-![OAP监控](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4qanxy5j30fn0gb750.jpg)
+![OAP监控](../../../../../_assets/2917fde6cc335afe6088ca64.webp)
 
 ES机器监控：
 
-![es机器监控](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4qbzgx2j30fn0js3zn.jpg)
+![es机器监控](../../../../../_assets/dd9a62a60e7b116358159fa4.webp)
 
 服务监控面板：
 
-![服务面板](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q0e7zwj30t20ta0vh.jpg)
+![服务面板](../../../../../_assets/931c25a7f3834fe776c55881.webp)
 
 其中一个调用链记录：
 
-![测试调用链](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q60h0uj30oo0dt0u5.jpg)
+![测试调用链](../../../../../_assets/2eb50ecb981ad3b97ecc2992.webp)
 
 可以看出，Skywalking非常依赖CPU（不论是OAP还是ES），同时对于网络IO也有一定的要求，至于ES的文件IO在可接受范围内，毕竟确实有大量内容需要持久化。测试结果也基本达到预期要求，调用链和各个指标的监控都工作良好。
 
@@ -417,15 +417,15 @@ ES机器监控：
 
 业务机器负载情况：
 
-![dp1-cpu](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q7aczcj30s20ht77p.jpg)
+![dp1-cpu](../../../../../_assets/9a3bd72106491fdee5846909.webp)
 
 从最敏感的CPU指标上来看，增加agent并没有导致可见的CPU使用率的变化，而其他的内存、网络IO、连接数也基本没有变化。
 
 OAP负载情况：
 
-![第一次测试CPU](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4qbjk28j30rz0httax.jpg)
+![第一次测试CPU](../../../../../_assets/9919861c8ff5f971055a61f3.webp)
 
-![第一次测试网络](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q6jo3sj30rs0lfq5n.jpg)
+![第一次测试网络](../../../../../_assets/79ce446ed27b907c9601d5fa.webp)
 
 可以看到机器的CPU和网络均有较大的波动，但是也都没有真正打爆服务器，但是我们的实例却经常出现两种日志：
 
@@ -470,11 +470,11 @@ OAP负载情况：
 
 OAP负载情况：
 
-![二次测试](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q7qh37j30nh0hmmzv.jpg)
+![二次测试](../../../../../_assets/29bc75794bffb87cc6540430.webp)
 
 ES集群负载：
 
-![二测es监控](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2019-03-29-introduction-of-skywalking-and-simple-practice/0081Kckwly1gkl4q6sscbj30uo0l80wj.jpg)
+![二测es监控](../../../../../_assets/10f8196626f08dbe5ce5ea96.webp)
 
 测试过程中，我们先接入了一台机器上的两个实例，完全没有遇到一测中的延迟或者数据丢弃的问题，三天后我们又接入了另外两台机器的4个实例，这之后两天我们又接入了另外两台机器的2个实例。依然没有遇到一测中的延迟或者数据丢弃的问题。
 

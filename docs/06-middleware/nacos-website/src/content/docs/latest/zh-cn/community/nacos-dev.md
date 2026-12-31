@@ -37,7 +37,7 @@ Contributor是对Nacos项目有贡献的个人，标准为：
 
 ### Nacos开发者权利及义务
 
-![image.png](https://cdn.nlark.com/yuque/0/2019/png/333810/1560151750546-03c55f48-c9c5-41cc-8634-88d62c98c5e4.png#align=left&display=inline&height=524&name=image.png&originHeight=704&originWidth=1002&size=181619&status=done&width=746)
+![image.png](../../../../../../../../_assets/62ff55e0216d88086e3b58b5.webp)
 
 ## 开发团队
 

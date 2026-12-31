@@ -74,7 +74,7 @@ public class Request {
 
 ## مخطط الهيكلية
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/ar/client-session/etc/session_state_pattern.png "نمط حالة الجلسة")
+![alt text](../../../../../_assets/2c53fb340443bb0e3678ab13.webp "نمط حالة الجلسة")
 
 ## قابلية التطبيق
 

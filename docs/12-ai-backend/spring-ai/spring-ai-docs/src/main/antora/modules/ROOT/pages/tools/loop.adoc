@@ -6,7 +6,7 @@
 When you call `.call()` or `.stream()` on a `ChatClient` request, the request flows through the advisor chain.
 `ToolCallingAdvisor` — auto-registered by `DefaultChatClient` — owns the tool execution lifecycle:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/tools/spring-ai-tool-calling-advisor-flow.png[Tool Calling Advisor Flow, width=800, align="center"]
+image::../../../../../../../../../../_assets/c0caf4e43c96c76b3b3e3dea.webp[Tool Calling Advisor Flow, width=800, align="center"]
 
 1. The advisor sends the request to the model with all registered tool definitions included.
 2. The model decides whether to call any tools and returns a response.
@@ -108,7 +108,7 @@ If you construct a `ToolCallingAdvisor` manually, call `.disableInternalConversa
 
 NOTE: Disabling internal history only changes what's forwarded to the rest of the chain each round — xref:tools/reference.adoc#tool-call-limits[tool call limits] still see the complete history for the current turn regardless, so limits keep working correctly with a memory advisor nested inside the loop.
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/tools/spring-ai-tool-calling-with-inside-memory.png[ChatMemoryAdvisor inside the ToolCallingAdvisor loop, width=800, align="center"]
+image::../../../../../../../../../../_assets/26f26a7750ce511a74d3de06.webp[ChatMemoryAdvisor inside the ToolCallingAdvisor loop, width=800, align="center"]
 
 [[backend-compatibility]]
 === Backend Compatibility

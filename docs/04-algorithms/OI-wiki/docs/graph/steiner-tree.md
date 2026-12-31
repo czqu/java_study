@@ -16,13 +16,13 @@
 
 连接三个以上的点的最短网络
 
-![steiner-tree1](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/steiner-tree-1.svg)
+![steiner-tree1](../../../../_assets/50e79d038de80a7446e19fbf.svg)
 
 在第一种情形，解是由五条线段组成的，其中有两个斯坦纳点（红色 $s_1,s_2$），在那里有三条线段相交且相互间的交角为 $120^{\circ}$．第二种情形的解含有三个斯坦纳点．第三种情形，一个或几个斯坦纳点可能退化，或被一个或几个给定的点所代替．
 
 我们将斯坦纳树的问题模型以图论形式呈现．
 
-![steiner-tree2](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/steiner-tree-2.svg)
+![steiner-tree2](../../../../_assets/6431a9905e21c79440b423ce.svg)
 
 对于形式一，若令关键点为 $\{1,2,3,4\}$，直接连接这四个关键点的最小边权和是 12．若使用 5 号节点，最小边权和为 9，得到更优的答案．
 

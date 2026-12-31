@@ -13,7 +13,7 @@ tags:
 
 What is a database? What are some common types of databases?
 
-![](https://assets.bytebytego.com/diagrams/0097-dbtypes.png)
+![](../../../../_assets/5cd2630563b437077e395506.webp)
 
 First off, what's a database? Think of it as a digital playground where we organize and store loads of information in a structured manner. Now, let's shake things up and look at the main types of databases.
 

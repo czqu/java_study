@@ -391,7 +391,7 @@ Imagine our [quick example](./getting-started.html#quick-example) is modified an
 
 The result tables would look something like the following.
 
-![Window Operations](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-window.png)
+![Window Operations](../../../_assets/397cc50de8e5487910600fc8.webp)
 
 Since this windowing is similar to grouping, in code, you can use `groupBy()` and `window()` operations to express windowed aggregations. You can see the full code for the below examples in
 [Python]({{site.SPARK_GITHUB_URL}}/blob/v{{site.SPARK_VERSION_SHORT}}/examples/src/main/python/sql/streaming/structured_network_wordcount_windowed.py)/[Scala]({{site.SPARK_GITHUB_URL}}/blob/v{{site.SPARK_VERSION_SHORT}}/examples/src/main/scala/org/apache/spark/examples/sql/streaming/StructuredNetworkWordCountWindowed.scala)/[Java]({{site.SPARK_GITHUB_URL}}/blob/v{{site.SPARK_VERSION_SHORT}}/examples/src/main/java/org/apache/spark/examples/sql/streaming/JavaStructuredNetworkWordCountWindowed.java).
@@ -453,7 +453,7 @@ naturally in our window-based grouping – Structured Streaming can maintain the
 for partial aggregates for a long period of time such that late data can update aggregates of
 old windows correctly, as illustrated below.
 
-![Handling Late Data](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-late-data.png)
+![Handling Late Data](../../../_assets/2dba4286506aa1b7269c84f9.webp)
 
 However, to run this query for days, it's necessary for the system to bound the amount of
 intermediate in-memory state it accumulates. This means the system needs to know when an old
@@ -530,7 +530,7 @@ the engine will keep updating counts of a window in the Result Table until the w
 than the watermark, which lags behind the current event time in column "timestamp" by 10 minutes.
 Here is an illustration.
 
-![Watermarking in Update Mode](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-watermark-update-mode.png)
+![Watermarking in Update Mode](../../../_assets/f120d327af88a89ed15be2a3.webp)
 
 As shown in the illustration, the maximum event time tracked by the engine is the
 *blue dashed line*, and the watermark set as `(max event time - '10 mins')`
@@ -553,7 +553,7 @@ This is illustrated below.
 Note that using `withWatermark` on a non-streaming Dataset is no-op. As the watermark should not affect
 any batch query in any way, we will ignore it directly.
 
-![Watermarking in Append Mode](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-watermark-append-mode.png)
+![Watermarking in Append Mode](../../../_assets/e5e394fc5256a19fad4dfb55.webp)
 
 Similar to the Update Mode earlier, the engine maintains intermediate counts for each window.
 However, the partial counts are not updated to the Result Table and not written to sink. The engine
@@ -591,7 +591,7 @@ query with a new checkpoint, which gives up its state and progress.
 
 Spark supports three types of time windows: tumbling (fixed), sliding and session.
 
-![The types of time windows](https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/structured-streaming-time-window-types.jpg)
+![The types of time windows](../../../_assets/85cce03fc4debb10a43c7572.webp)
 
 Tumbling windows are a series of fixed-sized, non-overlapping and contiguous time intervals. An input
 can only be bound to a single window.

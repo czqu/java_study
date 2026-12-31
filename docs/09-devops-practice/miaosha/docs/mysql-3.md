@@ -4,9 +4,9 @@
     
 ## 简介：
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/MySQLGood.png)
+![整体流程](../../../_assets/6d5518118bae15be7c1c67b7.png)
 
-![整体流程](https://raw.githubusercontent.com/qiurunze123/imageall/master/sql.jpg)
+![整体流程](../../../_assets/177ef40bb9fad5f55bb098f5.webp)
 
 **详情请下载**
 

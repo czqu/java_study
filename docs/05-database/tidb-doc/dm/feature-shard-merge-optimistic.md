@@ -77,7 +77,7 @@ DM 支持在线上执行分库分表的 DDL 语句（通称 Sharding DDL），�
 
 例如以下三个分表合并迁移到 TiDB：
 
-![optimistic-ddl-fail-example-1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-fail-example-1.png)
+![optimistic-ddl-fail-example-1](../../../_assets/e148c40138fbd341aaec4f5d.webp)
 
 在 `tbl01` 新增一列 `Age`，默认值定为 `0`：
 
@@ -85,7 +85,7 @@ DM 支持在线上执行分库分表的 DDL 语句（通称 Sharding DDL），�
 ALTER TABLE `tbl01` ADD COLUMN `Age` INT DEFAULT 0;
 ```
 
-![optimistic-ddl-fail-example-2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-fail-example-2.png)
+![optimistic-ddl-fail-example-2](../../../_assets/4b0ce1d1ae6202facdc3aaf6.webp)
 
  在 `tbl00` 新增一列 `Age`，但默认值定为 `-1`：
 
@@ -93,7 +93,7 @@ ALTER TABLE `tbl01` ADD COLUMN `Age` INT DEFAULT 0;
 ALTER TABLE `tbl00` ADD COLUMN `Age` INT DEFAULT -1;
 ```
 
-![optimistic-ddl-fail-example-3](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-fail-example-3.png)
+![optimistic-ddl-fail-example-3](../../../_assets/cd0de42aa7c0a2e34b2a64d2.webp)
 
 此时所有来自 `tbl00` 的 `Age` 都不一致了。这是由于 `DEFAULT 0` 和 `DEFAULT -1` 互不兼容。虽然 DM 遇到这种情况会报错，但上下游不一致的问题就需要手动去解决。
 
@@ -101,13 +101,13 @@ ALTER TABLE `tbl00` ADD COLUMN `Age` INT DEFAULT -1;
 
 在“乐观协调”模式下，DM-worker 接收到来自上游的 DDL 后，会把更新后的表结构转送给 DM-master。DM-worker 会追踪各分表当前的表结构，DM-master 合并成可兼容来自每个分表 DML 的合成结构，然后把与此对应的 DDL 迁移到下游；对于 DML 会直接迁移到下游。
 
-![optimistic-ddl-flow](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-flow.png)
+![optimistic-ddl-flow](../../../_assets/f61078a9a4fc69c5f2aaa839.webp)
 
 ### 例子
 
 例如上游 MySQL 有三个分表（`tbl00`, `tbl01` 以及 `tbl02`），使用 DM 迁移到下游 TiDB 的 `tbl` 表中，如下图所示：
 
-![optimistic-ddl-example-1](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-1.png)
+![optimistic-ddl-example-1](../../../_assets/fe99d24141b780002dbd13f7.webp)
 
 在上游增加一列 `Level`：
 
@@ -115,11 +115,11 @@ ALTER TABLE `tbl00` ADD COLUMN `Age` INT DEFAULT -1;
 ALTER TABLE `tbl00` ADD COLUMN `Level` INT;
 ```
 
-![optimistic-ddl-example-2](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-2.png)
+![optimistic-ddl-example-2](../../../_assets/ea66402f665100d23b52ba17.webp)
 
 此时下游 TiDB 要准备接受来自 `tbl00` 有 `Level` 的 DML、以及来自 `tbl01` 和 `tbl02` 没有 `Level` 的 DML。
 
-![optimistic-ddl-example-3](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-3.png)
+![optimistic-ddl-example-3](../../../_assets/5f65051f341aaa3eb35f6dfc.webp)
 
 这时候如下的 DML 无需修改就可以迁移到下游：
 
@@ -128,7 +128,7 @@ UPDATE `tbl00` SET `Level` = 9 WHERE `ID` = 1;
 INSERT INTO `tbl02` (`ID`, `Name`) VALUES (27, 'Tony');
 ```
 
-![optimistic-ddl-example-4](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-4.png)
+![optimistic-ddl-example-4](../../../_assets/8e4c6d45fe173a8383a12fab.webp)
 
 在 `tbl01` 同样增加一列 `Level`：
 
@@ -136,7 +136,7 @@ INSERT INTO `tbl02` (`ID`, `Name`) VALUES (27, 'Tony');
 ALTER TABLE `tbl01` ADD COLUMN `Level` INT;
 ```
 
-![optimistic-ddl-example-5](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-5.png)
+![optimistic-ddl-example-5](../../../_assets/eb6ae0f2e323d5d50d07f61a.webp)
 
 此时下游已经有相同的 Level 列了，所以 DM-master 比较表结构之后不做任何操作。
 
@@ -146,7 +146,7 @@ ALTER TABLE `tbl01` ADD COLUMN `Level` INT;
 ALTER TABLE `tbl01` DROP COLUMN `Name`;
 ```
 
-![optimistic-ddl-example-6](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-6.png)
+![optimistic-ddl-example-6](../../../_assets/d1f4ea5bc1d8c95cc2ae6be0.webp)
 
 此时下游仍需要接收来自 `tbl00` 和 `tbl02` 含 `Name` 的 DML 语句，因此不会立刻删除该列。
 
@@ -157,7 +157,7 @@ INSERT INTO `tbl01` (`ID`, `Level`) VALUES (15, 7);
 UPDATE `tbl00` SET `Level` = 5 WHERE `ID` = 5;
 ```
 
-![optimistic-ddl-example-7](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-7.png)
+![optimistic-ddl-example-7](../../../_assets/e50b5756b89c9b89d1a745f7.webp)
 
 在 `tbl02` 增加一列 `Level`：
 
@@ -165,7 +165,7 @@ UPDATE `tbl00` SET `Level` = 5 WHERE `ID` = 5;
 ALTER TABLE `tbl02` ADD COLUMN `Level` INT;
 ```
 
-![optimistic-ddl-example-8](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-8.png)
+![optimistic-ddl-example-8](../../../_assets/1d8f0efb437d957dc5f703e9.webp)
 
 此时所有分表都已有 `Level` 列。
 
@@ -176,7 +176,7 @@ ALTER TABLE `tbl00` DROP COLUMN `Name`;
 ALTER TABLE `tbl02` DROP COLUMN `Name`;
 ```
 
-![optimistic-ddl-example-9](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-9.png)
+![optimistic-ddl-example-9](../../../_assets/1ca5c8bb6dc83821cd97910c.webp)
 
 到此步 `Name` 列也从所有分表消失了，所以可以安全从下游移除：
 
@@ -184,4 +184,4 @@ ALTER TABLE `tbl02` DROP COLUMN `Name`;
 ALTER TABLE `tbl` DROP COLUMN `Name`;
 ```
 
-![optimistic-ddl-example-10](https://raw.githubusercontent.com/pingcap/docs-cn/f6df7d271ae52a513c20dd9931b6a34395a41b65/media/dm/optimistic-ddl-example-10.png)
+![optimistic-ddl-example-10](../../../_assets/badb9a0a632831124f518248.webp)

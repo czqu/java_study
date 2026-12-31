@@ -11,7 +11,7 @@ tags:
   - "Data Reconciliation"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0298-payment-reconciliation.jpg)
+![](../../../../_assets/324f75cc04635ee4a220ea74.webp)
 
 Reconciliation might be the most painful process in a payment system. It is the process of comparing records in different systems to make sure the amounts match each other.
 

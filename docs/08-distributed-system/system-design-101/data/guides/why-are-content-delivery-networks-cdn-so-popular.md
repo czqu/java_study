@@ -11,7 +11,7 @@ tags:
   - Performance
 ---
 
-![](https://assets.bytebytego.com/diagrams/0420-why-cdns-are-so-popular.png)
+![](../../../../_assets/2210e849baa15372906ef3c3.webp)
 
 The CDN market is expected to reach nearly $38 billion by 2028. Companies like Akamai, Cloudflare, and Amazon CloudFront are investing heavily in this area.
 

@@ -11,4 +11,4 @@ A plugin-oriented architecture has very high requirements for program architectu
 Apache ShardingSphere began to focus on the pluggable architecture since version 5.X, and the functional components of the project can be flexibly extended in a pluggable manner. Currently, features such as data sharding, read/write splitting, database high availability, data encryption, shadow DB stress testing, and support for SQL and protocols such as MySQL, PostgreSQL, SQLServer, Oracle, etc. are woven into the project through plugins. 
 Apache ShardingSphere has provided dozens of SPIs (service provider interfaces) as extension points of the system, with the total number still increasing.
 
-![Pluggable Platform](https://shardingsphere.apache.org/document/current/img/pluggable_platform.png)
+![Pluggable Platform](../../../../../../../_assets/6942abb61c767198d7747533.webp)

@@ -35,7 +35,7 @@ import TabItem from '@theme/TabItem';
 
 ## RocketMQ的基础消息模型，一个简单的Pub/Sub模型
 
-![RocketMQ概念模型](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/RocketMQ%E6%A6%82%E5%BF%B5%E6%A8%A1%E5%9E%8B.png)
+![RocketMQ概念模型](../../../../_assets/97c7c1194f29d98f03016aad.webp)
 
 
 
@@ -57,7 +57,7 @@ import TabItem from '@theme/TabItem';
 
 
 
-![RocketMQ基本模型](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/RocketMQ%E5%9F%BA%E6%9C%AC%E6%A8%A1%E5%9E%8B.png)
+![RocketMQ基本模型](../../../../_assets/f228989e7fc29bc4a0e1233d.webp)
 
 
 
@@ -85,7 +85,7 @@ import TabItem from '@theme/TabItem';
 
 Producer、Consumer又是如何找到Topic和Broker的地址呢？消息的具体发送和接收又是怎么进行的呢？
 
-![RocketMQ部署架构](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/RocketMQ%E9%83%A8%E7%BD%B2%E6%9E%B6%E6%9E%84.png)
+![RocketMQ部署架构](../../../../_assets/30920edd4e2216a3edf8e4ed.webp)
 
 Apache RocketMQ 部署架构上主要分为四部分:
 

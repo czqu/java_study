@@ -6,13 +6,13 @@ Write a program to find the node at which the intersection of two singly linked 
 
 For example, the following two linked lists:
 
-![](https://assets.leetcode.com/uploads/2018/12/13/160_statement.png)
+![](../../../../_assets/fc8be34b561dc52567230e7c.webp)
 
 begin to intersect at node c1.
 
 Example 1:
 
-![](https://assets.leetcode.com/uploads/2018/12/13/160_example_1.png)
+![](../../../../_assets/cdbc9b09f014fe33db5d9b07.webp)
 
 ```c
 Input: intersectVal = 8, listA = [4,1,8,4,5], listB = [5,0,1,8,4,5], skipA = 2, skipB = 3
@@ -22,7 +22,7 @@ Input Explanation: The intersected node's value is 8 (note that this must not be
 
 Example 2:
 
-![](https://assets.leetcode.com/uploads/2018/12/13/160_example_2.png)
+![](../../../../_assets/980f72f80011d16a44d26d93.webp)
 
 ```c
 Input: intersectVal = 2, listA = [0,9,1,2,4], listB = [3,2,4], skipA = 3, skipB = 1
@@ -33,7 +33,7 @@ Input Explanation: The intersected node's value is 2 (note that this must not be
 
 Example 3:
 
-![](https://assets.leetcode.com/uploads/2018/12/13/160_example_3.png)
+![](../../../../_assets/598e301421e11df1fee6c647.png)
 
 ```c
 Input: intersectVal = 0, listA = [2,6,4], listB = [1,5], skipA = 3, skipB = 2

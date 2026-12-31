@@ -11,7 +11,7 @@ tags:
   - LinkedIn
 ---
 
-![](https://assets.bytebytego.com/diagrams/0209-graphql-linkedin.jpeg)
+![](../../../../_assets/145ca93fd0aa7e6c21b60d51.webp)
 
 The diagram above shows how LinkedIn adopts GraphQL.
 

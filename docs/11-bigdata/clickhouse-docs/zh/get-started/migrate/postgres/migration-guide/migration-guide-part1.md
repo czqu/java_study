@@ -16,7 +16,7 @@ doc_type: 'guide'
 
 <div className="ch-image-lg">
   <Frame>
-    ![PostgreSQL Stack Overflow schema](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/migrations/postgres-stackoverflow-schema.webp)
+    ![PostgreSQL Stack Overflow schema](../../../../../../../_assets/6e1b466da4f8230525972b02.webp)
   </Frame>
 </div>
 

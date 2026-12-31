@@ -16,7 +16,7 @@ doc_type: 'guide'
 
 <div className="ch-image-md">
   <Frame>
-    ![Stack Overflow schema](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/stackoverflow.webp)
+    ![Stack Overflow schema](../../../../../_assets/bcf2b80e4235b5cba2d27581.webp)
   </Frame>
 </div>
 

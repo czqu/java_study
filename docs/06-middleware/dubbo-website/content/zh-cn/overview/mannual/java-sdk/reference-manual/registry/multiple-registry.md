@@ -84,7 +84,7 @@ public class HelloServiceImpl implements HelloService {}
 1. 注册中心集群间选址，选定一个集群
 2. 注册中心集群内选址，在集群内进行地址筛选
 
-![multi-registris-no-aggregation](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/registry/no-aggregation.png)
+![multi-registris-no-aggregation](../../../../../../../../../_assets/89152c9a6aa850f30a54a2fe.webp)
 
 下面我们着重分析下如何控制 **注册中心集群间选址**，可选的策略有如下几种
 **随机**
@@ -132,7 +132,7 @@ RpcContext.getContext().setAttachment("registry_zone", "qingdao");
 
 如下图所示，不同注册中心集群的地址会被聚合到一个地址池后在消费端做负载均衡或路由选址。
 
-![multi-registris-aggregation](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/registry/aggregation.png)
+![multi-registris-aggregation](../../../../../../../../../_assets/d513c505cf1547f447ae7d52.webp)
 
 在 3.1.0 版本及之后，还支持每个注册中心集群上设置特定的 attachments 属性，以实现对该注册中心集群下的地址做特定标记，后续配合 Router 组件扩展如 TagRouter 等就可以实现跨机房间的流量治理能力。
 

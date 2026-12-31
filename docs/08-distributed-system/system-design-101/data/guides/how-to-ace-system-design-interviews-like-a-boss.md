@@ -11,7 +11,7 @@ tags:
   - "Interview Preparation"
 ---
 
-![System Design Interviews](https://assets.bytebytego.com/diagrams/0104-how-to-ace-system-design-interviews-like-a-boss.png)
+![System Design Interviews](../../../../_assets/bc1517c286c2d43571cb7648.webp)
 
 Follow this 7-step process to do well in a System Design Round
 

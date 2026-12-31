@@ -171,11 +171,11 @@ public class JwtTokenController {
 
 - 调用使用HMAC算法生成JWT令牌的接口进行测试；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jose_jwt_01.png)
+![](../../../../_assets/3040db5326e05bde723c3e35.png)
 
 - 调用使用HMAC算法解析JWT令牌的接口进行测试。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jose_jwt_02.png)
+![](../../../../_assets/3ae5837358649eb006c714b1.png)
 
 ### 非对称加密（RSA）
 
@@ -183,7 +183,7 @@ public class JwtTokenController {
 
 - 如果我们需要使用固定的公钥和私钥来进行签名和验证的话，我们需要生成一个证书文件，这里将使用Java自带的`keytool`工具来生成`jks`证书文件，该工具在JDK的`bin`目录下；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jose_jwt_03.png)
+![](../../../../_assets/43a6480f4806542fee9731ee.png)
 
 - 打开CMD命令界面，使用如下命令生成证书文件，设置别名为`jwt`，文件名为`jwt.jks`；
 
@@ -193,7 +193,7 @@ keytool -genkey -alias jwt -keyalg RSA -keystore jwt.jks
 
 - 输入密码为`123456`，然后输入各种信息之后就可以生成证书`jwt.jks`文件了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jose_jwt_04.png)
+![](../../../../_assets/28f783d2de04fd1309302b43.png)
 
 - 将证书文件`jwt.jks`复制到项目的`resource`目录下，然后需要从证书文件中读取`RSAKey`，这里我们需要在`pom.xml`中添加一个Spring Security的RSA依赖；
 
@@ -255,7 +255,7 @@ public class JwtTokenController {
 
 - 调用该接口，查看公钥信息，公钥是可以公开访问的；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jose_jwt_05.png)
+![](../../../../_assets/4c42ea1211722d524a5ddc02.png)
 
 - 在`JwtTokenServiceImpl`中添加根据`RSA`算法生成和解析JWT令牌的方法，可以发现和上面的`HMAC`算法操作基本一致；
 
@@ -348,11 +348,11 @@ public class JwtTokenController {
 
 - 调用使用RSA算法生成JWT令牌的接口进行测试；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jose_jwt_06.png)
+![](../../../../_assets/3cff7576f373f0088b548a7d.png)
 
 - 调用使用RSA算法解析JWT令牌的接口进行测试。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/jose_jwt_07.png) 
+![](../../../../_assets/17826049477a7c148235c3c5.png) 
 
 ## 参考资料
 

@@ -14,7 +14,7 @@ dashboard命令改进项：
 * 增加统计JVM内部线程，更全面观测JVM的整体运行状况，可以快速识别GC繁忙、JIT编译繁忙的场景。
 
 新dashboard截图：
-![image](https://user-images.githubusercontent.com/5483385/93964327-ea3a5c80-fd91-11ea-83a4-993cd7657ff2.png)
+![image](../../_assets/4daa4ef9132e8df113284fd5.webp)
 
 ### 修复Trace大方法可能出现Metaspace OOM的问题
 * 优化类增强逻辑，生成的新类复制原始类的constant pool，避免JVM retransform classes 处理过程触发扩展ldc指令频繁复制method对象而激增内存（影响版本：3.3.0 ~ 3.4.1版本）。

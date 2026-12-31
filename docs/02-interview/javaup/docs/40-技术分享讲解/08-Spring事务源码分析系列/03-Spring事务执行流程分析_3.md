@@ -14,7 +14,7 @@ description: "AbstractApplicationContext#refresh ->。内容进一步围绕Sprin
 经过此方法向容器中真正注册了`AspectJAwareAdvisorAutoProxyCreator`对象
 
 singletonObjects的map缓存中存放了名字为 `org.springframework.aop.config.internalAutoProxyCreator`，类型为`AspectJAwareAdvisorAutoProxyCreator`的对象
-![Spring事务执行流程分析3：AspectJAwareAdvisorAutoProxyCreator](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/AspectJAwareAdvisorAutoProxyCreator.png)
+![Spring事务执行流程分析3：AspectJAwareAdvisorAutoProxyCreator](../../../../../_assets/b6bbc2f930d4d0c9f57a1954.webp)
 
 ## 初始化剩下的单实例（非懒加载的）
 
@@ -188,7 +188,7 @@ public List<Advisor> findAdvisorBeans() {
 ```
 
 执行到这里容器中真正创建好的对象：
-![BeanFactoryAdvisorRetrievalHelper#findAdvisorBeans：容器中真正创建好的对象](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/%E5%AE%B9%E5%99%A8%E4%B8%AD%E7%9C%9F%E6%AD%A3%E5%88%9B%E5%BB%BA%E5%A5%BD%E7%9A%84%E5%AF%B9%E8%B1%A1.png)
+![BeanFactoryAdvisorRetrievalHelper#findAdvisorBeans：容器中真正创建好的对象](../../../../../_assets/007f16a3203542e2ce8558a6.webp)
 这时`DefaultBeanFactoryPointcutAdvisor#0`对象中的advice属性还是空的
 
 ## bookService对象的创建
@@ -304,7 +304,7 @@ protected List<Advisor> findEligibleAdvisors(Class<?> beanClass, String beanName
 }
 ```
 
-![AbstractAdvisorAutoProxyCreator#findEligibleAdvisors：eligibleAdvisors](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/eligibleAdvisors.png)
+![AbstractAdvisorAutoProxyCreator#findEligibleAdvisors：eligibleAdvisors](../../../../../_assets/6f07fd34d845fbc4942d0ca2.webp)
 
 ### AbstractAdvisorAutoProxyCreator#findAdvisorsThatCanApply
 
@@ -559,4 +559,4 @@ public Object getProxy(@Nullable ClassLoader classLoader) {
 执行到这里创建了jdk的代理对象
 
 回到`AbstractAutowireCapableBeanFactory#initializeBean`将代理对象返回
-![JdkDynamicAopProxy#getProxy(@Nullable ClassLoader classLoader)：AbstractAutowireCapableBeanFactoryIni](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/technologySharing/spring/AbstractAutowireCapableBeanFactoryInitializeBean.png)
+![JdkDynamicAopProxy#getProxy(@Nullable ClassLoader classLoader)：AbstractAutowireCapableBeanFactoryIni](../../../../../_assets/a6d9482d3278c49f162fad57.webp)

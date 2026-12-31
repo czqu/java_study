@@ -11,7 +11,7 @@ tags:
   - resilience
 ---
 
-![](https://assets.bytebytego.com/diagrams/0336-shopify.png)
+![](../../../../_assets/1adb865f841a8c5c151bbe3f.webp)
 
 Shopify has some precious tips for building resilient payment systems.
 

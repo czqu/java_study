@@ -27,7 +27,7 @@ JDK 26 共有 10 个新特性，这篇文章会挑选其中较为重要的一些
 
 下图是从 JDK 8 到 JDK 25 每个版本的更新带来的新特性数量和更新时间：
 
-![](https://oss.javaguide.cn/github/javaguide/java/new-features/jdk8~jdk24.png)
+![](../../../../../_assets/9787b275b7d69ffe1dc99898.webp)
 
 ## JEP 517: 为 HTTP Client API 引入 HTTP/3 支持
 
@@ -205,7 +205,7 @@ JDK 19 以孵化器 API 的形式引入了结构化并发。JDK 26 中该 API �
 
 假设 A 失败时，B 还在运行。父线程何时能离开整个 `try` 语句？
 
-![默认策略下 A 失败会触发对 B 的中断请求，join 可以先抛出异常，close 仍要等待 B 的线程结束](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/new-features/images/java26/structured-scope-cancellation.svg)
+![默认策略下 A 失败会触发对 B 的中断请求，join 可以先抛出异常，close 仍要等待 B 的线程结束](../../../../../_assets/e72d9177fab67751788fe140.svg)
 
 默认策略下，`join()` 可以在 B 退出前就抛出 `StructuredTaskScope.FailedException`。离开代码块时自动调用的 `close()` 仍要等 B 的线程结束。如果 B 没有及时响应中断，这一步就可能等很久。
 

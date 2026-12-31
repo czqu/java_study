@@ -1067,7 +1067,7 @@ logger.info(response);
 
 It takes as an input the `test.png` image:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/multimodal.test.png[Multimodal Test Image, 200, 200, align="left"]
+image::../../../../../../../../../../../../_assets/bee78df4bc980281868e7ce0.webp[Multimodal Test Image, 200, 200, align="left"]
 
 along with the text message "Explain what do you see on this picture?", and generates a response something like:
 
@@ -1124,7 +1124,7 @@ logger.info(response);
 
 It takes as an input the `test.video.mp4` image:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/test.video.jpeg[Multimodal Test Video, 200, 200, align="left"]
+image::../../../../../../../../../../../../_assets/e2bd730c6db2f5605a1d04cc.webp[Multimodal Test Video, 200, 200, align="left"]
 
 along with the text message "Explain what do you see in this video?", and generates a response something like:
 
@@ -1185,7 +1185,7 @@ logger.info(response);
 
 It takes as an input the `spring-ai-reference-overview.pdf` document:
 
-image::https://raw.githubusercontent.com/spring-projects/spring-ai/20a97634cd2973035514b075207d171fbbce0312/spring-ai-docs/src/main/antora/modules/ROOT/images/test.pdf.png[Multimodal Test PNG, 200, 200, align="left"]
+image::../../../../../../../../../../../../_assets/77d7c6701d52358cae9c90a3.webp[Multimodal Test PNG, 200, 200, align="left"]
 
 along with the text message "You are a very professional document summarization specialist.
 Please summarize the given document.", and generates a response something like:

@@ -82,7 +82,7 @@ However, in some scenarios, end users may want to upload their custom documents 
 In this case, indexing should be performed online and be a part of the main application.
 
 Here is a simplified diagram of the indexing stage:
-![Indexing: a DocumentLoader with a DocumentParser loads your files as Documents; optionally, a DocumentTransformer cleans them, a DocumentSplitter splits them into TextSegments and a TextSegmentTransformer enriches the segments; the EmbeddingModel embeds each TextSegment, and the EmbeddingStore stores the TextSegments with their Embeddings](https://raw.githubusercontent.com/langchain4j/langchain4j/68c40fcf15f731665588ce838c5dc97bb56c7583/docs/static/img/rag-ingestion.svg)
+![Indexing: a DocumentLoader with a DocumentParser loads your files as Documents; optionally, a DocumentTransformer cleans them, a DocumentSplitter splits them into TextSegments and a TextSegmentTransformer enriches the segments; the EmbeddingModel embeds each TextSegment, and the EmbeddingStore stores the TextSegments with their Embeddings](../../../../../_assets/058b4e7428ea291ff8f10afb.svg)
 
 
 ### Retrieval
@@ -95,7 +95,7 @@ and performing a similarity search in the embedding store.
 Relevant segments (pieces of the original documents) are then injected into the prompt and sent to the LLM.
 
 Here is a simplified diagram of the retrieval stage:
-![Retrieval: the question is embedded, similar TextSegments are found in the EmbeddingStore and added to the prompt for the ChatModel](https://raw.githubusercontent.com/langchain4j/langchain4j/68c40fcf15f731665588ce838c5dc97bb56c7583/docs/static/img/rag-retrieval.svg)
+![Retrieval: the question is embedded, similar TextSegments are found in the EmbeddingStore and added to the prompt for the ChatModel](../../../../../_assets/ace4f4dd28a21e47c2bfa171.svg)
 
 
 ## RAG Flavours in LangChain4j
@@ -907,7 +907,7 @@ Advanced RAG can be implemented with LangChain4j with the following core compone
 - `ContentInjector`
 
 The following diagram shows how these components work together:
-![Advanced RAG: the QueryTransformer turns the user's query into one or more queries, the QueryRouter sends each query to one or more ContentRetrievers, the ContentAggregator combines and ranks what they return, and the ContentInjector adds it to the original UserMessage, which is sent to the LLM](https://raw.githubusercontent.com/langchain4j/langchain4j/68c40fcf15f731665588ce838c5dc97bb56c7583/docs/static/img/advanced-rag.svg)
+![Advanced RAG: the QueryTransformer turns the user's query into one or more queries, the QueryRouter sends each query to one or more ContentRetrievers, the ContentAggregator combines and ranks what they return, and the ContentInjector adds it to the original UserMessage, which is sent to the LLM](../../../../../_assets/0ffad17a3596418ab8bb0d3b.svg)
 
 The process is as follows:
 1. The user produces a `UserMessage`, which is converted into a `Query`

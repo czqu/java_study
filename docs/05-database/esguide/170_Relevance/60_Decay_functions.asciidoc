@@ -25,7 +25,7 @@
 
 [[img-decay-functions]]
 .衰减函数曲线
-image::https://raw.githubusercontent.com/elasticsearch-cn/elasticsearch-definitive-guide/9a6ce9b6223253002dcf8d0ad02ca3916c8e041b/images/elas_1705.png["衰减函数曲线"]
+image::../../../_assets/9d631e340ab178f5f2c2996a.webp["衰减函数曲线"]
 
 图 <<img-decay-functions>> 中所有曲线的原点 `origin` （即中心点）的值都是 `40` ， `offset` 是 `5` ，也就是在范围 `40 - 5 <= value <= 40 + 5` 内的所有值都会被当作原点 `origin` 处理——所有这些点的评分都是满分 `1.0` 。
 

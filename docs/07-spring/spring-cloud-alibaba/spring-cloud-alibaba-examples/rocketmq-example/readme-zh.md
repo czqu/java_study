@@ -26,7 +26,7 @@ Binding 在消息中间件与应用程序提供的 Provider 和 Consumer 之间�
 
 下图是 Spring Cloud Stream 的架构设计。
 
-![](https://docs.spring.io/spring-cloud-stream/docs/current/reference/html/images/SCSt-with-binder.png)
+![](../../../../_assets/8772abff59b47ebabe65255a.png)
 
 
 

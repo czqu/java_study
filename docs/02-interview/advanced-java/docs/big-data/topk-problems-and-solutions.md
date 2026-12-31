@@ -127,7 +127,7 @@ int main() {
 
 字典树（trie）的具体结构和查询方式，不在这里赘述了，自行百度一下就有很多。这里主要说一下优缺点。
 
-![](https://raw.githubusercontent.com/doocs/advanced-java/d35a08f60dbec3f803120bdfbb508ad87bbd44bf/docs/big-data/images/topk-trie.png)
+![](../../../../_assets/6f323395518df8d75794c989.webp)
 
 字典树的思想，还是通过前期建立索引信息，后期可以反复多次查询，并且后期增删数据也很方便。比较适合于需要反复多次查询的情况。
 

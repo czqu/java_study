@@ -4,7 +4,7 @@
 
 litemall是一个简单的商场系统，基于现有的开源项目，重新实现一个完整的前后端项目，包含小程序客户端、移动客户端和网页管理端。
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/project-structure.png)
+![](../../../_assets/e20f521f9c08035e8191b884.webp)
 
 
 项目的架构是四个系统和九个模块：
@@ -236,7 +236,7 @@ Spring Boot技术栈参考以下文档或者项目：
 
 接下来，从项目的开发、部署（测试）和上线三个阶段介绍litemall。
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/stage.png)
+![](../../../_assets/c20cc65bf7019a254addab8c.webp)
 
 首先需要明确的是三个不同阶段：
 
@@ -277,7 +277,7 @@ Spring Boot技术栈参考以下文档或者项目：
 
 ## 1.4 开发方案
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/develop-stage.png)
+![](../../../_assets/24bf4cf0763fd233f5a21c25.webp)
 
 如图所示，当前开发阶段的方案：
 
@@ -336,7 +336,7 @@ flush privilege
    
    或者采用IDEA的Maven插件安装本项目依赖库，点击`install`
 
-    ![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/idea-maven-insatll.png)
+    ![](../../../_assets/1e5ae7373d3249bc0798bb9a.webp)
 
 7. 采用Maven命令编译本项目
 
@@ -363,7 +363,7 @@ flush privilege
    如果采用IDEA，则litemall-all模块的Application类
    右键` Run Application.main()`方式运行该模块,
    
-   ![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/idea-run-all.png)
+   ![](../../../_assets/ce7f0c6b2f154a4172899937.webp)
    
    打开浏览器，输入
     ```
@@ -825,7 +825,7 @@ litemall:
 
 主要流程是：创建云服务器，安装ubuntu操作系统，按照JDK和MySQL应用运行环境，部署单一Spring Boot服务。
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/deploy-single.png)
+![](../../../_assets/6fa113864aecd3e184b8a95e.webp)
 
 #### 1.5.1.1 云服务器
 
@@ -840,7 +840,7 @@ litemall:
 
 3. 创建安全组
 
-    ![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/security-group.png)
+    ![](../../../_assets/13aa3c2688f8b257ba71e675.webp)
 
     目前允许的端口：8080，80，443，22，3306
     
@@ -1036,7 +1036,7 @@ cd litemall
 * 提供管理后台前端所需要的数据；
 * 提供小商城前端所需要的数据。
 
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/online-deploy.png)
+![](../../../_assets/8bf282b1a00a9b004a0e8f01.webp)
 
 
 开发者可以基于自身业务采用其他上线方案。
@@ -1422,9 +1422,9 @@ application配置文件中，但是问题就是数据库信息一旦改变则其
 3. 上线阶段，同样地，在litemall.jar包同级目录创建上线配置文件。
 
 此外，这里还可以采用另外一种思路，如下图：
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/maven-profile.png)
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/spring-profile.png)
-![](https://raw.githubusercontent.com/linlinjava/litemall/a1ef964a718b7277925b19ea26afe78ea3a1d325/doc/pics/project/yml-resource.png)
+![](../../../_assets/8776df91ed859670ac01db68.png)
+![](../../../_assets/8420504e3bb41904701fb9bc.png)
+![](../../../_assets/8137ac58b7de827881daf37e.png)
 
 其实原理也很简单，就是配置文件采用application-{module}-{profile}.yml来支持不同模块不同阶段的配置需求。
 

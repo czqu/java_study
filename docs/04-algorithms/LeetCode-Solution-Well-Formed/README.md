@@ -193,7 +193,7 @@
 
 + 很感谢「力扣」给我机会做课程的机会，帮助我完成一个小小心愿。
 
-[![使用「力扣」学习算法与数据结构](https://pic.leetcode-cn.com/061653aa002f6e95a58cc182080b645e9437a7bf9ab1bb779f29f1a6e17c56c7-image.png)](https://datayi.cn/w/qPkMjBG9)
+[![使用「力扣」学习算法与数据结构](../../_assets/eae90f662565fc5b6065e4f5.webp)](https://datayi.cn/w/qPkMjBG9)
 
 ---
 
@@ -858,7 +858,7 @@ public class Solution {
 
 #### 一、背包问题
 
-![image.png](https://pic.leetcode-cn.com/1606097488-eTRqgH-image.png)
+![image.png](../../_assets/3173084334acfbe65a17e710.webp)
 
 背包九讲：https://github.com/tianyicui/pack
 

@@ -40,7 +40,7 @@ ShenYu 2.5.1
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -54,7 +54,7 @@ ShenYu 2.5.1
 
 ### 2.4.1 插件配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-tencent-cls/plugin-config-zh.jpg)
+![](../../../../../../../../_assets/5565fd081cf578a43dd69a08.webp)
 
 | 配置项                 | 类型      | 备注                     | 描述                                                                                                                              |
 |:--------------------|:--------|:-----------------------|:--------------------------------------------------------------------------------------------------------------------------------|
@@ -76,7 +76,7 @@ ShenYu 2.5.1
 
 - 获取 `topic`
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-tencent-cls/tencent-topic.png)
+![](../../../../../../../../_assets/cd2262ce1091e89346f34842.webp)
 
 ### 2.4.2 规则和选择器配置
 
@@ -117,23 +117,23 @@ ShenYu 2.5.1
 
 * 开启插件，并配置 tencent cls插件,配置如下：
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-tencent-cls/plugin-config-zh.jpg)
+![](../../../../../../../../_assets/5565fd081cf578a43dd69a08.webp)
 
 #### 2.6.1.2 选择器配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-tencent-cls/tencent-cls-log-selector-zh.png)
+![](../../../../../../../../_assets/5e16c0736ea49c183eb5ea44.webp)
 
 #### 2.6.1.3 规则配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-tencent-cls/tencent-cls-log-rule-zh.png)
+![](../../../../../../../../_assets/dcc5f5e75f656d53495755f4.webp)
 
 #### 2.6.1.4 发送请求
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-tencent-cls/call-service.png)
+![](../../../../../../../../_assets/a4d9dd17ec97fd58505c8f4e.webp)
 
 #### 2.6.1.5 tencent sls 日志平台展示
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/logging/logging-tencent-cls/tencent-cls-log.jpg)
+![](../../../../../../../../_assets/454581ff45af4204f6ecc54c.webp)
 
 # 3. 如何禁用插件
 

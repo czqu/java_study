@@ -11,7 +11,7 @@ tags:
   - "Distributed Systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0377-top-6-cases-of-leveraging-idempotency.png)
+![](../../../../_assets/fa44f443df77d85459c6affd.webp)
 
 Idempotency is essential in various scenarios, particularly where operations might be retried or executed multiple times. Here are the top 6 use cases where idempotency is crucial:
 

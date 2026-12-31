@@ -36,7 +36,7 @@ handler读取事件JSON
 Claude Code合并决策并继续、询问或阻断
 ```
 
-![Hook事件判定链路图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/hook-event-decision.png)
+![Hook事件判定链路图](../../../../../_assets/513d84c6827c039632c5d6ca.webp)
 
 ## Hooks和自然语言规则怎样分工
 
@@ -195,7 +195,7 @@ command="$(jq -r '.tool_input.command // empty' <<<"$input")"
 
 对大多数事件属于非阻断错误，流程继续。Unix 脚本常用的 `exit 1` 在这里通常拦不住工具调用。策略型 Hook 要明确使用 `exit 2` 或 `exit 0` 加合法 JSON。
 
-![Hook输入输出与退出码判定图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/hook-exit-codes.png)
+![Hook输入输出与退出码判定图](../../../../../_assets/1cdfc3acc8ecf949338533e4.webp)
 
 ## 常用生命周期事件怎样选择
 
@@ -216,7 +216,7 @@ command="$(jq -r '.tool_input.command // empty' <<<"$input")"
 
 `PreToolUse`、`PostToolUse` 和 `PermissionRequest` 经常混淆。判断方法很简单：是否需要在执行前拦截，是否只做执行后收尾，还是权限弹窗出现时才介入。
 
-![Claude Code Hooks生命周期地图](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/hooks-lifecycle.png)
+![Claude Code Hooks生命周期地图](../../../../../_assets/624755384711e0794f77bea9.webp)
 
 ## 示例一：修改OpenAPI后自动跑兼容检查
 
@@ -361,7 +361,7 @@ Stop 只是“本轮准备结束”，并不自动等于完整任务已经完成
 7. 检查返回码，策略阻断不要误用 `exit 1`；
 8. HTTP Hook 需要返回 2xx 加合法决策，单独返回 403 只会被当成非阻断错误。
 
-![ClaudeCode的Context命令](https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/ai-interview/claudecode/ClaudeCode%E7%9A%84hooks%E5%91%BD%E4%BB%A4.png)
+![ClaudeCode的Context命令](../../../../../_assets/0da2d4ee26d16fef3a7e992a.webp)
 
 ## 面试回答要怎样落到工程边界上
 

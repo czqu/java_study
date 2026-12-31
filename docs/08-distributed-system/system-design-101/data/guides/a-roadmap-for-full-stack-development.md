@@ -11,7 +11,7 @@ tags:
   - "Software Development"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0199-full-stack-developer-roadmap.png)
+![](../../../../_assets/79506add9ced8be71a8b9413.webp)
 
 A full-stack developer needs to be proficient in a wide range of technologies and tools across different areas of software development. Here’s a comprehensive look at the technical stacks required for a full-stack developer.
 

@@ -56,11 +56,11 @@ When we develop locally, we usually start `apollo-assembly` in the IDE.
 
 The following is an example of how to start `apollo-assembly` locally with Intellij Community 2016.2 version.
 
-![ApolloApplication-Overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-Overview.png)
+![ApolloApplication-Overview](../../../../../_assets/4865381ad1498c1277f0ea53.webp)
 
 ### 2.1.1 Create a new running configuration
 
-![NewConfiguration-Application](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/NewConfiguration-Application.png)
+![NewConfiguration-Application](../../../../../_assets/1b316ca51e480d919e0ee8e8.webp)
 
 ### 2.1.2 Main class configuration
 
@@ -73,7 +73,7 @@ The following is an example of how to start `apollo-assembly` locally with Intel
 
 ### 2.1.3 VM options configuration
 
-![ApolloApplication-VM-Options](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-VM-Options.png)
+![ApolloApplication-VM-Options](../../../../../_assets/16d7215aed78ae87be4787a9.webp)
 ```
 -Dapollo_profile=github,auth
 
@@ -85,7 +85,7 @@ The following is an example of how to start `apollo-assembly` locally with Intel
 > ApolloConfigDB and ApolloPortalDB needs to be replaced with the actual database name,
 > apollo-username and apollo-password need to be replaced with the actual username and password
 
-![ApolloApplication-Mysql-VM-Options](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-Mysql-VM-Options.png)
+![ApolloApplication-Mysql-VM-Options](../../../../../_assets/7c28a9c0d2e03b93092f5bb7.webp)
 
 ```
 -Dspring.config-datasource.url=jdbc:mysql://your-mysql-server:3306/ApolloConfigDB?useUnicode=true&characterEncoding=UTF8
@@ -111,11 +111,11 @@ The initialization script for the MySQL database can be found in the scripts/sql
 
 Click Run or Debug for the new run configuration.
 
-![ApolloApplication-Run](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ApolloApplication-Run.png)
+![ApolloApplication-Run](../../../../../_assets/f4b5136937aae895e580fee9.webp)
 
 After starting, open [http://localhost:8080](http://localhost:8080) to see that both `apollo-configservice` and `apollo-adminservice` have been started and registered to Eureka.
 
-![ConfigAdminApplication-Eureka](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/ConfigAdminApplication-Eureka.png)
+![ConfigAdminApplication-Eureka](../../../../../_assets/5b203e8af274f349f43fbc02.webp)
 
 > Note: In addition to confirming the service status in Eureka, you can also confirm the service health through the health check interface at.
 >
@@ -134,7 +134,7 @@ After starting, open [http://localhost:8080](http://localhost:8080) to see that 
 
 After starting, open [http://localhost:8070](http://localhost:8070) to see the Apollo Configuration Center interface.
 
-![PortalApplication-Home](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/PortalApplication-Home.png)
+![PortalApplication-Home](../../../../../_assets/1ad5ae8973fd21e14fb77d71.webp)
 
 >Note: If `auth` profile is enabled, the default username is apollo and password is admin
 
@@ -221,7 +221,7 @@ There is a sample client project: [apollo-demo-java](https://github.com/apolloco
 
 When creating a demo project in `2.2.5 Demo Application Access`, the system will ask to fill in a globally unique AppId, which we need to configure into the app.properties file of the `apollo-demo` project: `apollo-demo-java/api-demo/src/main/resources/ META-INF/app.properties`.
 
-![apollo-demo-app-properties](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-app-properties.jpg)
+![apollo-demo-app-properties](../../../../../_assets/e46c9b2ab46ca64531635618.webp)
 
 If our own demo project uses an AppId of 100004458, then the file content would be
 
@@ -235,7 +235,7 @@ If our own demo project uses an AppId of 100004458, then the file content would 
 
 ### 2.2.2 New run configuration
 
-![NewConfiguration-Application](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/NewConfiguration-Application.png)
+![NewConfiguration-Application](../../../../../_assets/1b316ca51e480d919e0ee8e8.webp)
 
 ### 2.2.3 Main class configuration
 
@@ -243,7 +243,7 @@ If our own demo project uses an AppId of 100004458, then the file content would 
 
 ### 2.2.4 VM options configuration
 
-![apollo-demo-vm-options](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-vm-options.jpg)
+![apollo-demo-vm-options](../../../../../_assets/1d1fb68c7084168e79344691.webp)
 
     -Dapollo.meta=http://localhost:8080
 
@@ -253,13 +253,13 @@ If our own demo project uses an AppId of 100004458, then the file content would 
 
 ### 2.2.5 Overview
 
-![apollo-demo-overview](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-overview.jpg)
+![apollo-demo-overview](../../../../../_assets/3b2bab2df2d9356c045d1eed.webp)
 
 ### 2.2.6 Running
 
 Click Run or Debug on the newly created run configuration.
 
-![apollo-demo-run](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/local-development/apollo-demo-run.png)
+![apollo-demo-run](../../../../../_assets/d93c106de8516faeb342a743.png)
 
 After starting, ignore the previous debug message and you will see the following message.
 
@@ -286,7 +286,7 @@ The [apollo.net](https://github.com/ctripcorp/apollo.net) project has a sample c
 
 When creating a Demo project in `2.2.5 Demo Application Access`, the system will ask to fill in a globally unique AppId, which we need to configure into the App.config file of the `ApolloDemo` project: `apollo.net\ApolloDemo\App.config`.
 
-![apollo-demo-app-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-net-app-config.png)
+![apollo-demo-app-config](../../../../../_assets/fe73fdf5d7079e9984fff836.webp)
 
 If our own demo project uses an AppId of 100004458, then the contents of the file would be
 
@@ -302,7 +302,7 @@ If our own demo project uses an AppId of 100004458, then the contents of the fil
 
 Apollo client will get the configuration from different servers for different environments, so we need to configure the server address (Apollo.{ENV}.Meta) in app.config or web.config. Suppose the DEV environment's configuration service (apollo-config service) address is 11.22.33.44, then we will do the following configuration.
 
-![apollo-net-server-url-config](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/apollo-net-server-url-config.png)
+![apollo-net-server-url-config](../../../../../_assets/c597fcd56acafeec920bf818.png)
 
 ### 2.3.3 Running
 
@@ -326,7 +326,7 @@ Enter the value you configured on the Portal, such as `timeout` in our demo proj
 
 ## Module dependency diagram
 
-![Module Dependency Diagram](https://cdn.jsdelivr.net/gh/apolloconfig/apollo@master/doc/images/module-dependency.png)
+![Module Dependency Diagram](../../../../../_assets/235d7d929fe00e3cde9ca8d8.webp)
 
 ## 3.1 Portal implementation for user login
 

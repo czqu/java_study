@@ -17,7 +17,7 @@ Kubernetes 集群的运维管理涵盖从初始部署、日常维护到最终下
 
 下图展示了集群生命周期及关键工具的关系：
 
-![Kubernetes 集群生命周期与关键工具](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/overview/cluster-lifecycle-tools.svg)
+![Kubernetes 集群生命周期与关键工具](../../../../_assets/a0c0fdbbbc868e5c7cb2b87b.svg)
 
 ## 使用 kubeadm 部署集群
 
@@ -57,7 +57,7 @@ Kubernetes 集群的运维管理涵盖从初始部署、日常维护到最终下
 
 下图展示了使用 kubeadm 创建集群的完整流程：
 
-![kubeadm 集群创建流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/overview/kubeadm-cluster-create-flow.svg)
+![kubeadm 集群创建流程](../../../../_assets/415101e06236f03c7539cc2b.svg)
 
 ### 高可用集群部署
 
@@ -90,7 +90,7 @@ Kubernetes 集群的运维管理涵盖从初始部署、日常维护到最终下
 
 下图展示了 kubeadm 升级集群的主要步骤：
 
-![kubeadm 集群升级流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/overview/kubeadm-upgrade-flow.svg)
+![kubeadm 集群升级流程](../../../../_assets/0b74f9d159d2d7b4f7bc5e4a.svg)
 
 详细步骤如下：
 
@@ -143,7 +143,7 @@ kubeadm 证书存放于 `/etc/kubernetes/pki`，kubeconfig 文件位于 `/etc/ku
 
 Kubernetes 遵循固定的版本发布节奏。下图展示了小版本发布周期及支持策略：
 
-![Kubernetes 版本发布与支持周期](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/overview/release-and-support-cycle.svg)
+![Kubernetes 版本发布与支持周期](../../../../_assets/9e011240c7d4d5c5114645ff.svg)
 
 每个小版本通常支持约 14 个月：
 

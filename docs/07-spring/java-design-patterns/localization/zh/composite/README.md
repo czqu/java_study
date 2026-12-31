@@ -152,7 +152,7 @@ elfMessage.print(); // Much wind pours from your mouth.
 
 ## 类图
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/composite/etc/composite.urm.png "Composite class diagram")
+![alt text](../../../../../_assets/7ea122ddc30cf193fca68203.webp "Composite class diagram")
 
 ## 适用性
 

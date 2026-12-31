@@ -48,13 +48,13 @@ Java 虚拟机（Java Virtual Machine, JVM）是运行 Java 字节码的虚拟�
 
 如下图所示，不同编程语言（Java、Groovy、Kotlin、JRuby、Clojure ...）通过各自的编译器编译成 `.class` 文件，并最终通过 JVM 在不同平台（Windows、Mac、Linux）上运行。
 
-![运行在 Java 虚拟机之上的编程语言](https://oss.javaguide.cn/github/javaguide/java/basis/java-virtual-machine-program-language-os.png)
+![运行在 Java 虚拟机之上的编程语言](../../../../../_assets/47d154d92449dfe7c2e2318f.webp)
 
 **JVM 并不是只有一种！只要满足 JVM 规范，每个公司、组织或者个人都可以开发自己的专属 JVM。** 也就是说我们平时接触到的 HotSpot VM 仅仅是 JVM 规范的一种实现而已。
 
 除了我们平时最常用的 HotSpot VM 外，还有 J9 VM、Zing VM、JRockit VM 等 JVM。维基百科上就有常见 JVM 的对比：[Comparison of Java virtual machines](https://en.wikipedia.org/wiki/Comparison_of_Java_virtual_machines)，感兴趣的可以去看看。并且，你可以在 [Java SE Specifications](https://docs.oracle.com/javase/specs/index.html) 上找到各个版本的 JDK 对应的 JVM 规范。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/JavaSeSpecifications.jpg)
+![](../../../../../_assets/316ffcf4c88f47aa17da9472.jpg)
 
 #### JDK 和 JRE
 
@@ -71,7 +71,7 @@ JRE 是运行已编译 Java 程序所需的环境，主要包含以下两个部�
 
 下图对照了 JDK 8 的目录布局和模块化之后的运行环境。
 
-![JDK 8 典型布局包含 jre 目录。JDK 9 起采用模块化布局，可用 jlink 把 JVM 和所需模块打包成定制运行时](https://oss.javaguide.cn/github/javaguide/java/basis/jdk-runtime-images.svg)
+![JDK 8 典型布局包含 jre 目录。JDK 9 起采用模块化布局，可用 jlink 把 JVM 和所需模块打包成定制运行时](../../../../../_assets/dccceafedef385d7eb9f8990.svg)
 
 JDK 9 引入了模块系统，可以用 [jlink](https://openjdk.org/jeps/282) 把应用需要的模块打包成自定义运行时映像。从 JDK 11 开始，Oracle 不再单独提供 JRE 下载。
 
@@ -89,7 +89,7 @@ JDK 9 引入了模块系统，可以用 [jlink](https://openjdk.org/jeps/282) �
 
 **Java 程序从源代码到运行的过程如下图所示**：
 
-![Java程序转变为机器代码的过程](https://oss.javaguide.cn/github/javaguide/java/basis/java-code-to-machine-code.png)
+![Java程序转变为机器代码的过程](../../../../../_assets/cf6e16fd7410bc79ea173ae9.png)
 
 我们需要格外注意的是 `.class->机器码` 这一步。以 HotSpot 为例，JVM 加载字节码后可以先解释执行，并识别经常调用的方法和代码块（即热点代码），再由 **JIT（Just in Time Compilation）** 编译器将热点字节码编译为机器码。在当前 JVM 进程后续执行这些代码时，可以直接使用已编译的机器码。这也解释了我们为什么经常会说 **Java 是编译与解释共存的语言**。不过，JVM 规范并不要求具体实现必须包含解释器或 JIT 编译器。
 
@@ -98,17 +98,17 @@ JDK 9 引入了模块系统，可以用 [jlink](https://openjdk.org/jeps/282) �
 > - [基本功 | Java 即时编译器原理解析及实践 - 美团技术团队](https://mp.weixin.qq.com/s/7PH8o1tbjLsM4-nOnjbwLw)
 > - [基于静态编译构建微服务应用 - 阿里巴巴中间件](https://mp.weixin.qq.com/s/4haTyXUmh8m-dBQaEzwDJw)
 
-![Java程序转变为机器代码的过程](https://oss.javaguide.cn/github/javaguide/java/basis/java-code-to-machine-code-with-jit.png)
+![Java程序转变为机器代码的过程](../../../../../_assets/854c4f266d9ffaabd25e4596.png)
 
 > HotSpot 采用了惰性评估(Lazy Evaluation)的做法，根据二八定律，消耗大部分系统资源的只有那一小部分的代码（热点代码），而这也就是 JIT 所需要编译的部分。JVM 会根据代码每次被执行的情况收集信息并相应地做出一些优化，因此执行的次数越多，它的速度就越快。
 
 JDK、JRE、JVM、JIT 这四者的关系如下图所示。
 
-![JDK、JRE、JVM、JIT 这四者的关系](https://oss.javaguide.cn/github/javaguide/java/basis/jdk-jre-jvm-jit.png)
+![JDK、JRE、JVM、JIT 这四者的关系](../../../../../_assets/ed50dad0dd188c9ae7b4ccd6.png)
 
 下面这张图是 JVM 的大致结构模型。
 
-![JVM 的大致结构模型](https://oss.javaguide.cn/github/javaguide/java/basis/jvm-rough-structure-model.png)
+![JVM 的大致结构模型](../../../../../_assets/94d284da37e61987dd86ee67.webp)
 
 ### ⭐️ 为什么说 Java 语言“编译与解释并存”？
 
@@ -119,7 +119,7 @@ JDK、JRE、JVM、JIT 这四者的关系如下图所示。
 - **编译型**：[编译型语言](https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%AD%AF%E8%AA%9E%E8%A8%80) 会通过[编译器](https://zh.wikipedia.org/wiki/%E7%B7%A8%E8%AD%AF%E5%99%A8)将源代码一次性翻译成可被该平台执行的机器码。一般情况下，编译语言的执行速度比较快，开发效率比较低。常见的编译性语言有 C、C++、Go、Rust 等等。
 - **解释型**：[解释型语言](https://zh.wikipedia.org/wiki/%E7%9B%B4%E8%AD%AF%E8%AA%9E%E8%A8%80)会通过[解释器](https://zh.wikipedia.org/wiki/直譯器)一句一句的将代码解释（interpret）为机器代码后再执行。解释型语言开发效率比较快，执行速度比较慢。常见的解释性语言有 Python、JavaScript、PHP 等等。
 
-![编译型语言和解释型语言](https://oss.javaguide.cn/github/javaguide/java/basis/compiled-and-interpreted-languages.png)
+![编译型语言和解释型语言](../../../../../_assets/54d0ce66c4c5b92a383bd8a8.png)
 
 根据维基百科介绍：
 
@@ -147,7 +147,7 @@ JDK 9 曾通过 JEP 295 引入实验性的 AOT（Ahead of Time Compilation）工
 | **动态特性**     | 支持运行时加载、反射和字节码生成         | 闭世界分析工具通常需要元数据或构建期处理           |
 | **常见场景**     | 长时间运行、重视持续吞吐量的服务         | CLI、Serverless、弹性扩缩容和冷启动敏感的服务      |
 
-<img src="https://oss.javaguide.cn/github/javaguide/java/basis/jit-vs-aot.png" alt="JIT vs AOT" style="zoom: 25%;" />
+<img src="../../../../../_assets/74ee34f730e8d6164f76ba53.webp" alt="JIT vs AOT" style="zoom: 25%;" />
 
 AOT 的优势主要体现在启动速度和运行时内存占用，比较适合冷启动频繁、实例生命周期较短或者需要快速扩容的应用。JIT 则能根据程序运行时收集到的信息优化热点代码，长时间运行的服务通常更容易发挥这方面的优势。二者的吞吐量和延迟表现不能只由编译方式直接下结论，还需要结合具体工具链和实际负载测试。
 
@@ -205,7 +205,7 @@ AOT 把一部分运行时工作和信息搬到了构建阶段，同时增加了�
 >
 > 基于以上这些原因，OpenJDK 还是有存在的必要的！
 
-![oracle jdk release cadence](https://oss.javaguide.cn/github/javaguide/java/basis/oracle-jdk-release-cadence.jpg)
+![oracle jdk release cadence](../../../../../_assets/931151b325423d8ad538e6f2.webp)
 
 **Oracle JDK 和 OpenJDK 如何选择？**
 
@@ -256,7 +256,7 @@ Java 中的注释有三种：
 
 用的比较多的还是单行注释和文档注释，多行注释在实际开发中使用的相对较少。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/image-20220714112336911.png)
+![](../../../../../_assets/b85d52e56da63ccba371d560.png)
 
 在我们编写代码的时候，如果代码量比较少，我们自己或者团队其他成员还可以很轻易地看懂代码，但是当项目结构一旦复杂起来，我们就需要用到注释了。注释并不会执行（编译器在编译代码之前会把代码中的所有注释抹掉，字节码中不保留注释），是我们程序员写给自己看的，注释是你的代码说明书，能够帮助看代码的人快速地理清代码之间的逻辑关系。因此，在写程序的时候随手加上注释是一个非常好的习惯。
 
@@ -326,7 +326,7 @@ Java 中的注释有三种：
 
 为了方便记忆，可以使用下面的口诀：**符号在前就先加/减，符号在后就后加/减**。
 
-![初始 a 为 9，前缀自增把 10 赋给 b，后缀自增把 9 赋给 b，两者都让 a 变为 10](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-01/prefix-postfix.svg)
+![初始 a 为 9，前缀自增把 10 赋给 b，后缀自增把 9 赋给 b，两者都让 a 变为 10](../../../../../_assets/5f45e110b6f9412e7624fc8e.svg)
 
 下面来看一个考察自增自减运算符的高频笔试题：执行下面的代码后，`a`、`b`、 `c`、`d` 和 `e` 的值是？
 
@@ -372,7 +372,7 @@ static final int hash(Object key) {
 
 掌握最基本的移位运算符知识还是很有必要的，这不光可以帮助我们在代码中使用，还可以帮助我们理解源码中涉及到移位运算符的代码。
 
-![int 左移低位补 0，带符号右移高位补符号位，无符号右移高位补 0](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-01/int-bit-shifts.svg)
+![int 左移低位补 0，带符号右移高位补符号位，无符号右移高位补 0](../../../../../_assets/7def8345c12440149e815c40.svg)
 
 Java 中有三种移位运算符：
 
@@ -437,7 +437,7 @@ System.out.println("左移 10 位后的数据对应的二进制字符 " + Intege
 1. `return;`：直接使用 return 结束方法执行，用于没有返回值函数的方法
 2. `return value;`：return 一个特定值，用于有返回值函数的方法
 
-![for 循环中 continue 跳到更新表达式，break 转到循环后的代码，return 直接退出当前方法](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-01/loop-control.svg)
+![for 循环中 continue 跳到更新表达式，break 转到循环后的代码，return 直接退出当前方法](../../../../../_assets/981c61d2cd07b0de00f95704.svg)
 
 思考一下：下列语句的运行结果是什么？
 
@@ -493,7 +493,7 @@ Java 中有 8 种基本数据类型，分别为：
 - 1 种字符类型：`char`
 - 1 种布尔型：`boolean`。
 
-![Java 八种基本类型中，整数占 8 到 64 位，浮点数占 32 或 64 位，char 占 16 位，boolean 存储位数未规定](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-01/primitive-type-widths.svg)
+![Java 八种基本类型中，整数占 8 到 64 位，浮点数占 32 或 64 位，char 占 16 位，boolean 存储位数未规定](../../../../../_assets/f300dc907df704ba217515be.svg)
 
 这 8 种基本数据类型的默认值以及所占空间的大小如下：
 
@@ -639,7 +639,7 @@ System.out.println(i1==i2);
 
 记住：**所有整型包装类对象之间值的比较，全部使用 equals 方法比较**。
 
-![](https://oss.javaguide.cn/github/javaguide/up-1ae0425ce8646adfb768b5374951eeb820d.png)
+![](../../../../../_assets/17958bd08d3e33380e4ed56a.webp)
 
 ### 自动装箱与拆箱了解吗？原理是什么？
 
@@ -648,7 +648,7 @@ System.out.println(i1==i2);
 - **装箱（Boxing）**：将基本类型用它们对应的引用类型包装起来；
 - **拆箱（Unboxing）**：将包装类型转换为基本数据类型；
 
-![自动装箱通过 Integer.valueOf(10) 得到 Integer 对象，自动拆箱调用 i.intValue() 取出 int 值 10](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/java/basis/images/java-basic-questions-01/integer-boxing.svg)
+![自动装箱通过 Integer.valueOf(10) 得到 Integer 对象，自动拆箱调用 i.intValue() 取出 int 值 10](../../../../../_assets/d9dac213ae92a9443c67d356.svg)
 
 举例：
 
@@ -849,7 +849,7 @@ public class VariableExample {
 
 静态变量也就是被 `static` 关键字修饰的变量。它可以被类的所有实例共享，无论一个类创建了多少个对象，它们都共享同一份静态变量。也就是说，静态变量只会被分配一次内存，即使创建多个对象，这样可以节省内存。
 
-![](https://oss.javaguide.cn/github/javaguide/java/basis/java-basis-variables-static-variable.png)
+![](../../../../../_assets/2a2506efe8dcfaccc8ff3911.png)
 
 静态变量是通过类名来访问的，例如 `StaticVariableExample.staticVar`（如果被 `private` 关键字修饰就无法这样访问了）。
 

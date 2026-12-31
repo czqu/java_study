@@ -16,7 +16,7 @@ Filter 过滤器动态拦截请求（request）或响应（response）以转换�
 
 Filter 工作原理如下图所示：
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/framework/filter.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/5f36a96abf5b15898807cdda.webp"/>
 
 可以通过 Filter 实现的一些典型能力如下：
 * 记录请求参数、响应结果等到日志文件
@@ -116,7 +116,7 @@ public interface BaseFilter {
 
 基于以上 BaseFilter 定义，Dubbo 定义了两个 SPI 接口：ClusterFilter 与 Filter。这两个 SPI 实现能实现的效果基本是一致的，之所以定义两个主要是出于性能优化考虑，建议用户关注 Filter SPI 即可，仅在有严苛性能需求的情况下（如集群 provider 提供者实例数量庞大）才关注 ClusterFilter。
 
-<img style="max-width:800px;height:auto;" src="https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/tasks/framework/cluster-filter.png"/>
+<img style="max-width:800px;height:auto;" src="../../../../../../../../../_assets/89471ebf6119554f87a11da5.webp"/>
 
 ```java
 @SPI(scope = ExtensionScope.MODULE)

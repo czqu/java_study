@@ -82,7 +82,7 @@ public class CakeViewImpl implements View {
 
 ## Diagrama de clases
 
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/es/layers/etc/layers.png "Layers")
+![alt text](../../../../../_assets/6ba14aa70407f2c07b609b95.png "Layers")
 
 ## Aplicabilidad
 

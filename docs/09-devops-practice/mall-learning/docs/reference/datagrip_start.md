@@ -8,7 +8,7 @@
 
 > 直接从Jetbrains的官网下载即可，下载地址：https://www.jetbrains.com/datagrip/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_30.png)
+![](../../../../_assets/38a6f6964ec41fda0c7895ee.webp)
 
 ## 外观配置
 
@@ -16,11 +16,11 @@
 
 - 软件的外观配置，通过`File->Settings`打开软件设置（用过IDEA的朋友一定很熟悉），然后可以设置软件外观的字体大小；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_05.png)
+![](../../../../_assets/94540c6629699222cd854546.png)
 
 - 编辑器字体大小配置，通过软件设置中的`Editor->Font`配置可以调整编辑器字体大小。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_06.png)
+![](../../../../_assets/8648f45948be515d8984dee6.png)
 
 ## 创建数据源
 
@@ -28,19 +28,19 @@
 
 - 我们可以通过`左上角的加号->Data Source->MySQL`来创建一个MySQL的数据源；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_01.png)
+![](../../../../_assets/a38d30eb4805dbb76dcf00ac.png)
 
 - 输入相关数据库配置以后，点击`测试连接`，我们发现连接失败了，缺少`serverTimezone`参数的配置；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_02.png)
+![](../../../../_assets/d4e4d6f46c189fc241711edf.png)
 
 - 只需在`高级`选项中，设置`serverTimezone`属性的值为`Asia/Shanghai`即可；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_03.png)
+![](../../../../_assets/872956950f881736acc1780b.png)
 
 - 设置成功后，点击`测试连接`，就会返回连接成功的信息了。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_04.png)
+![](../../../../_assets/1b958adfa57b955eafd25d5c.png)
 
 ## 管理表相关操作
 
@@ -48,35 +48,35 @@
 
 - 连接成功后，在左侧就可以查看数据库中所有的表了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_07.png)
+![](../../../../_assets/f8755adb219856288174719b.png)
 
 - 选中表`右键->修改表`即可查看数据库表的相关信息；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_08.png)
+![](../../../../_assets/5f9141041cb6b3e04c4731d9.png)
 
 - 双击表就可以分页查看表中存储的数据了；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_09.png)
+![](../../../../_assets/213df04e8e3cafd24a795d06.png)
 
 - 有时候有些列的数据我们并不关心，可以右键表头选择隐藏列来隐藏它；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_10.png)
+![](../../../../_assets/a7ab318cc48236ff9d03d816.png)
 
 - 我们可以在顶部的过滤条件中直接编写WHERE语句来实现对数据的过滤筛选；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_11.png)
+![](../../../../_assets/27cf4f047de0b81c524f2d81.png)
 
 - 我们可以通过右键数据库名称，选择新建表；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_12.png)
+![](../../../../_assets/9133ebb39cb206b2fd8f2aad.png)
 
 - 新建时可以添加表中的列，并且可以预览对应的SQL脚本；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_13.png)
+![](../../../../_assets/b6dd628ee19d6f4a070b7974.png)
 
 - 数据导出功能，可以将数据导出为CSV、Html、Excel、JSON等格式。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_14.png)
+![](../../../../_assets/a300b5aee92e55d5012dee49.png)
 
 ## SQL操作技巧
 
@@ -84,45 +84,45 @@
 
 - 打开查询控制台，右键数据库，选择`Open Query Console`打开编辑器；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_15.png)
+![](../../../../_assets/9ea156617827ed2d11fe0987.png)
 
 - 强大的提示功能，对于SQL语句、数据库中的表和列均有提示；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_16.gif)
+![](../../../../_assets/cbb07d2a5c60ca4cbc5bcdaf.gif)
 
 - 编写`SELECT *`语句并不是好习惯，可以通过选中`*`再使用`Alt+Enter`快捷键来直接扩展成相关列；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_17.gif)
+![](../../../../_assets/384ebdf3d1f0eeb36a324cb5.gif)
 
 - 当我们查询的表取了别名以后，可以通过`Alt+Enter`快捷键来直接为所有查询的列添加前缀；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_18.gif)
+![](../../../../_assets/4f7007006b910fd4e4d15d5e.gif)
 
 - 当我们使用`INSERT INTO`语句时，可用直接生成所有需要插入的列名；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_19.gif)
+![](../../../../_assets/d74d16aec57497ce1608082d.gif)
 
 - 当我们把鼠标悬停在函数上方时，会显示非常详细的函数使用说明；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_20.png)
+![](../../../../_assets/c54252506fe1263543afb4a5.png)
 
 - 使用`Ctrl+Alt+L`快捷键可以格式化我们的SQL语句；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_21.gif)
+![](../../../../_assets/972321a4b7ffd2be07283de9.gif)
 
 - 对于执行的各种操作都会显示SQL日志；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_22.png)
+![](../../../../_assets/24a0bd021febe97c06f014f0.png)
 
 - 查看代码历史，直接右键编辑器，选择`Local History->Show History`可以打开查看SQL执行的历史记录；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_23.png)
+![](../../../../_assets/13b312423ffe82665660822f.png)
 
 - 查看执行计划，选中目标SQL并右键，选择`Explain Plain`，即可在底部查看。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_24.png)
+![](../../../../_assets/9691523a1967d106881a6fdc.png)
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_25.png)
+![](../../../../_assets/1882425fc0b8ad185bd94c3b.png)
 
 ## MongoDB支持
 
@@ -130,19 +130,19 @@
 
 - 创建数据源，通过`左上角的加号->Data Source->MongoDB`来创建一个MongoDB的数据源；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_26.png)
+![](../../../../_assets/70899543f333f7d55e7ed507.png)
 
 - 修改数据源配置并测试连接；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_27.png)
+![](../../../../_assets/06625429980070587b53086a.png)
 
 - 查看集合中的信息，可以设置筛选条件；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_28.png)
+![](../../../../_assets/8348540716c86efa443a2bc8.png)
 
 - 往集合中插入数据。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/datagrip_start_29.png)
+![](../../../../_assets/b28f3d6f32f2200c60a5c3b0.png)
 
 ## 总结
 

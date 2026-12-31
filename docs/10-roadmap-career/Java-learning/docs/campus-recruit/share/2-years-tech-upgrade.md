@@ -44,7 +44,7 @@ head:
 
 最后，推荐大家加入我的[知识星球](http://mp.weixin.qq.com/s?__biz=Mzg2OTY1NzY0MQ==&mid=2247492252&idx=1&sn=8fc12e97763e3b994b0dd0e717a4b674&chksm=ce9b1fdaf9ec96cca6c03cb6e7b61156d3226dbb587f81cea27b71be6671b81b537c9b7e9b2d&scene=21#wechat_redirect)，目前已经有200多位小伙伴加入了，星球已经更新了多篇**高质量文章、优质资源、经验分享**，利用好的话价值是**远超**门票的。
 
-<img src="http://img.topjavaer.cn/img/image-20230214074237528.png" style="zoom:60%;" />
+<img src="../../../../../_assets/389d886cd38803a6b920e45b.webp" style="zoom:60%;" />
 
 星球提供以下这些**服务**：
 
@@ -58,4 +58,4 @@ head:
 
 **加入方式**：**扫描二维码**领取优惠券即可加入~
 
-![](http://img.topjavaer.cn/img/202412271108286.png)
+![](../../../../../_assets/06270630dd8d6c2eeba9add1.webp)

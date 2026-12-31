@@ -11,7 +11,7 @@ tags:
   - data-transfer
 ---
 
-![](https://assets.bytebytego.com/diagrams/0159-data-transfer-between-apps.png)
+![](../../../../_assets/bd59ba7c86eb532d1da077aa.webp)
 
 The diagram below shows how a server sends data to another server.
 

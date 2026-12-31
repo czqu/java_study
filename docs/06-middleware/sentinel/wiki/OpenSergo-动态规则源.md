@@ -4,7 +4,7 @@ Sentinel 社区提供对接 OpenSergo spec 的动态数据源模块 [`sentinel-d
 
 > 注意：该适配模块目前还在 beta 阶段。目前 Sentinel OpenSergo 数据源支持流控规则、匀速排队规则以及熔断规则。
 
-![image](https://user-images.githubusercontent.com/9434884/186125289-efb5e75a-0d6d-486c-a577-f986024ad911.png)
+![image](../../../_assets/53ddfc3af73d25fef150dbbf.webp)
 
 以 Java 版本为例，首先 Maven 引入依赖：
 

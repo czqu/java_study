@@ -12,7 +12,7 @@
 
 此方法只适用于 $k \ll n$ 的情况，因为当 $k$ 与 $n$ 比较接近时，其时间复杂度趋向于 $O(n^2)$ ，非常耗时。
 
-![遍历寻找最大的 k 个元素](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_traversal.svg)
+![遍历寻找最大的 k 个元素](../../../../_assets/77e02be6b18fc0dfddb1ad2e.svg)
 
 !!! tip
 
@@ -24,7 +24,7 @@
 
 显然，该方法“超额”完成任务了，因为我们只需找出最大的 $k$ 个元素即可，而不需要排序其他元素。
 
-![排序寻找最大的 k 个元素](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_sorting.svg)
+![排序寻找最大的 k 个元素](../../../../_assets/81263d10d5a9f47c48e37b9c.svg)
 
 ## 方法三：堆
 
@@ -36,31 +36,31 @@
 4. 遍历完成后，堆中保存的就是最大的 $k$ 个元素。
 
 === "<1>"
-    ![基于堆寻找最大的 k 个元素](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step1.svg)
+    ![基于堆寻找最大的 k 个元素](../../../../_assets/681cfda2d01a3a8cae6b3b6f.svg)
 
 === "<2>"
-    ![top_k_heap_step2](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step2.svg)
+    ![top_k_heap_step2](../../../../_assets/a7bf8ce5d1cd5d0c35f97dc1.svg)
 
 === "<3>"
-    ![top_k_heap_step3](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step3.svg)
+    ![top_k_heap_step3](../../../../_assets/42ec21a574c2aa2afec3856a.svg)
 
 === "<4>"
-    ![top_k_heap_step4](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step4.svg)
+    ![top_k_heap_step4](../../../../_assets/48c2d00b989072c6c893cf73.svg)
 
 === "<5>"
-    ![top_k_heap_step5](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step5.svg)
+    ![top_k_heap_step5](../../../../_assets/0e11596968f43eaf3a5fc3b1.svg)
 
 === "<6>"
-    ![top_k_heap_step6](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step6.svg)
+    ![top_k_heap_step6](../../../../_assets/73717be47f0fb6f56ac7a340.svg)
 
 === "<7>"
-    ![top_k_heap_step7](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step7.svg)
+    ![top_k_heap_step7](../../../../_assets/a777c56028d5bf37d9ad09d1.svg)
 
 === "<8>"
-    ![top_k_heap_step8](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step8.svg)
+    ![top_k_heap_step8](../../../../_assets/91a2747e7930b160fdbd65bd.svg)
 
 === "<9>"
-    ![top_k_heap_step9](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_heap/top_k.assets/top_k_heap_step9.svg)
+    ![top_k_heap_step9](../../../../_assets/10b6f62809f97b083dbf5b29.svg)
 
 示例代码如下：
 

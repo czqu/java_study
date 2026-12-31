@@ -137,7 +137,7 @@ king.makeRequest(new Request(RequestType.COLLECT_TAX, "collect tax")); // Orc so
 ```
 
 ## 类图
-![alt text](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/localization/zh/chain/etc/chain-of-responsibility.urm.png "Chain of Responsibility class diagram")
+![alt text](../../../../../_assets/a8aa055d5d8e29f325159a0c.webp "Chain of Responsibility class diagram")
 
 ## 适用性
 使用责任链模式当

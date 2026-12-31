@@ -10,70 +10,70 @@
 
 ## 智能辅助
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-1.gif)
+![智能辅助](../../_assets/0f9be3d1e26252d0da45e910.webp)
 
 > * 在 **接口类** 中，如果光标当前所在的方法，已经在 **接口实现类** 中生成了，则此快捷键的效果是跳转。
 > * 在 **接口类** 中添加一个方法后，让该 **接口实现类** 也跟着生成
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-2.gif)
+![智能辅助](../../_assets/15e8a72b4925cfe9a01eccf9.webp)
 
 > * 在 **接口实现类** 中添加一个方法后，让该 **接口类** 也跟着生成
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-3.gif)
+![智能辅助](../../_assets/107dc58cb1dad1223594c9c2.webp)
 
 > * 对当前光标所在类，生成单元测试类
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-4.gif)
+![智能辅助](../../_assets/ee0ffaf0137dff5a0170551d.webp)
 
 > * 对当前光标所在类，创建子类，常用在对接口生成接口实现类
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-5.gif)
+![智能辅助](../../_assets/0b166097cc84ff331ba1a297.webp)
 
 > * 移除未使用的变量、对象等元素
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-6.gif)
+![智能辅助](../../_assets/bd361f705b4d8b8fad53863f.webp)
 
 > * 对属性创建 set、get 方法
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-7.gif)
+![智能辅助](../../_assets/f1a3965a5f51603ff755d3b8.webp)
 
 > * 添加 doc，只能把光标放在方法名或是变量名等这类元素上才会有
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-8.gif)
+![智能辅助](../../_assets/00039d3348bca690720ec274.webp)
 
 > * 把自己造的单词加入词库中，让拼写单词检查错误的波浪线效果消失。
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-9.jpg)
+![智能辅助](../../_assets/128ec2ddb63410bf05ec4594.webp)
 
 > * 自己造的词库在上图所示位置。
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-10.gif)
+![智能辅助](../../_assets/6a0706fbd9e186da1dd5e5f9.webp)
 
 > * 快速移除当前类所继承的接口，并且同时清空已经写好的该接口所有的 Override 方法。
 > * 光标只能方式 **接口实现类** 上的 **接口对象单词** 上才可以实现。
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-11.gif)
+![智能辅助](../../_assets/f800c5239baa0b7662245c5a.webp)
 
 > * 修改光标当前元素的作用域
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-12.gif)
+![智能辅助](../../_assets/1ae63a86e20ba524c394391d.webp)
 
 > * 给调用的方法生成返回值
 > * 根据返回值自动强转
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-13.gif)
+![智能辅助](../../_assets/6f40f2f55cfb5fcf1554deda.webp)
 
 > * 对光标所在的对象进行包导入
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-14.gif)
+![智能辅助](../../_assets/4a959d91cf1a6b313c9dfda8.webp)
 
 > * 切换成静态导入
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-15.gif)
+![智能辅助](../../_assets/2034ed74d852b405a899c4f5.webp)
 
 > * 根据 Language Level 级别不同，JDK 特性不同，给不同意见。Language Level 的含义在其他章节有讲过。
 
-![智能辅助](https://raw.githubusercontent.com/judasn/IntelliJ-IDEA-Tutorial/52832d194e0de3c933c82bcb99570f3bbd7216dd/images/hotkey-alt-enter-introduce-16.gif)
+![智能辅助](../../_assets/88b4a749ce6d1373b9f20dfa.webp)
 
 > * 给 Hibernate 的 Entity 对象分配数据源，从而产生一系列智能功能
 

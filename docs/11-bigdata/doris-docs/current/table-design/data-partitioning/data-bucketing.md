@@ -52,7 +52,7 @@ Doris 支持两种分桶方式：**Hash 分桶**与 **Random 分桶**。两者�
 
 例如下图中，`p250102` 分区根据 `region` 列被划分为 3 个分桶，Hash 值相同的行被归入同一个分桶。
 
-![hash-bucket](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/table-desigin/hash-bucket.png)
+![hash-bucket](../../../../../_assets/85260c081cb3ce8ab7f5d3ae.webp)
 
 **推荐使用场景：**
 
@@ -90,7 +90,7 @@ Random 分桶在每个分区中随机将数据分散到各个分桶中，不依�
 
 在导入数据时，单次导入作业的每个批次会被随机写入到一个 Tablet 中，以此保证数据的均匀分布。例如下图中，8 个批次的数据被随机分配到 `p250102` 分区下的 3 个分桶中。
 
-![random-bucket](https://raw.githubusercontent.com/apache/doris-website/2792bb9e31a020c7191e71579b2d4620c8f9d824/static/images/table-desigin/random-bucket.png)
+![random-bucket](../../../../../_assets/ae9541f2a389f999d8789b31.webp)
 
 在使用 Random 分桶时，可以启用单分片导入模式（设置 `load_to_single_tablet` 为 `true`），单个批次的数据仅写入一个数据分片。这样可以：
 

@@ -31,7 +31,7 @@ After the agent starts, open in your browser: **http://localhost:8080/chatui/ind
 
 
 <div style="border: 2px solid #999; display: inline-block;">
-  <img src="https://raw.githubusercontent.com/alibaba/spring-ai-alibaba/3fe0fe7ea38216f61608dca2714f6fa227547da8/docs/imgs/agent-chat-ui.jpg" alt="architecture" style="max-width: 740px; display: block;" />
+  <img src="../../../../_assets/e3dec4f64af0e091f6fe3570.webp" alt="architecture" style="max-width: 740px; display: block;" />
 </div>
 
 

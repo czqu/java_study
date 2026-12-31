@@ -94,7 +94,7 @@ cd flink-*
 
 <div class="row">
   <div class="col-md-6 text-center">
-    {{<img src="https://raw.githubusercontent.com/apache/flink/5d9cdeb901338b31da7b459fc92a036d02b4a945/docs/static/fig/quickstart_cluster.png" style="width: 60%">}}
+    {{<img src="../../../../../../../_assets/ecadd425a66daa9d9b0c17ad.webp" style="width: 60%">}}
   </div>
 <div class="col-md-6">
   <div class="row">

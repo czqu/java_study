@@ -35,11 +35,11 @@ Wikipedia says
 
 Mind map
 
-![Money Pattern Mind Map](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/money/etc/money-mind-map.png)
+![Money Pattern Mind Map](../../../_assets/321c41e7406f5418a55e6bdb.webp)
 
 Flowchart
 
-![Money Pattern Flowchart](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/money/etc/money-flowchart.png)
+![Money Pattern Flowchart](../../../_assets/27ebe515a13af1acda06cd10.webp)
 
 ## Programmatic Example of Money Pattern in Java
 

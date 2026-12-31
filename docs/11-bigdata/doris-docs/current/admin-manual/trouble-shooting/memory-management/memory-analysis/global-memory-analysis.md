@@ -12,7 +12,7 @@ GLobal Memory 是 Doris 全局共享的内存，主要包括 Cache 和 Metadata�
 
 Web 页面 `http://{be_host}:{be_web_server_port}/mem_tracker?type=global` 展示 `type=global` 的所有 Memory Tracker。
 
-![image](https://github.com/apache/doris/assets/13197424/e0b4a327-5bfb-4dfd-9e1e-bf58a482a456)
+![image](../../../../../../../_assets/b6d55ac980c3d14c7bf74d3c.webp)
 
 ```
 - Orphan: 收集不知所属的内存，理想情况下预期等于0。

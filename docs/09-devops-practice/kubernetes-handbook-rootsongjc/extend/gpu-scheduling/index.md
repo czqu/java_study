@@ -22,7 +22,7 @@ Kubernetes 社区通过多种机制支持 GPU 与 AI 作业调度，主要包括
 
 下图展示了 GPU 调度的主要流程和组件关系，有助于理解各环节的协同作用。
 
-![GPU 调度核心组件流程图](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/gpu-scheduling/gpu-scheduling-components.svg)
+![GPU 调度核心组件流程图](../../../../_assets/ddce4fd83fa4b8d3eab384c7.svg)
 
 - **Device Plugin**：向 kubelet 报告 GPU 资源
 - **Scheduler Framework**：执行 GPU 感知的过滤与打分
@@ -127,7 +127,7 @@ plugins:
 
 在 GPU 资源稀缺的场景下，一个物理 GPU 可被分割为多个逻辑 GPU（如 NVIDIA A100 的 MIG）。下图展示了 MIG 分区的资源暴露流程。
 
-![MIG 分区资源暴露流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/gpu-scheduling/mig-partition-resources.svg)
+![MIG 分区资源暴露流程](../../../../_assets/0b4dd5d951c79cbbdb24ddf6.svg)
 
 MIG 模式下，每个 GPU 分区在 Kubernetes 中暴露为独立资源：
 
@@ -150,7 +150,7 @@ AI 训练任务常常由多个并行 Pod 组成（如 Parameter Server / Worker�
 
 下图展示了同步调度的流程：
 
-![AI 训练作业同步调度流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/gpu-scheduling/gang-scheduling-permit-sequence.svg)
+![AI 训练作业同步调度流程](../../../../_assets/d62f733ce3e7efe69169a7fe.svg)
 
 示例插件逻辑如下：
 
@@ -235,7 +235,7 @@ spec:
 
 AI 原生调度的未来方向包括资源语义化、动态调度、能耗感知、多模型并行与 LLM-Aware Scheduling。下图展示了 AI-Native Scheduler 的主要发展方向。
 
-![AI-Native Scheduler 未来趋势](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/extend/gpu-scheduling/ai-native-scheduler-trends.svg)
+![AI-Native Scheduler 未来趋势](../../../../_assets/cce6d069e031e7ce118cddf8.svg)
 
 ## 总结
 

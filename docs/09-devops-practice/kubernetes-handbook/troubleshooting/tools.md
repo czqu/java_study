@@ -138,11 +138,11 @@ kubectl -n weave get service weave-scope-app
 kubectl -n weave port-forward service/weave-scope-app :80
 ```
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/weave-scope%20%2810%29.png)
+![](../../../_assets/001616a08c5857da9ee3dbbd.webp)
 
 点击 Pod，还可以查看该 Pod 所有容器的实时状态和度量数据：
 
-![](https://raw.githubusercontent.com/feiskyer/kubernetes-handbook/fb0f78606726e1d06083f0c866d930e5078c82ca/.gitbook/assets/scope-pod%20%287%29.png)
+![](../../../_assets/3e0eb5a065a9d5ff9f62dbaf.webp)
 
 ### 已知问题
 

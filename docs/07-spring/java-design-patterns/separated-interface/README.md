@@ -33,7 +33,7 @@ In plain words
 
 Sequence diagram
 
-![Separated Interface sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/separated-interface/etc/separated-interface-sequence-diagram.png)
+![Separated Interface sequence diagram](../../../_assets/bb0b96957362ac0d26ebdae8.webp)
 
 ## Programmatic Example of Separated Interface Pattern in Java
 

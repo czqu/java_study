@@ -17,7 +17,7 @@ Spring AI Alibaba Graph 有以下三个核心概念：
 + **节点（Node）**：Graph 中的每个 Node 是执行逻辑单元，接受当前 State 作为输入，执行某些操作（如调用 LLM 或自定义逻辑），并返回对 State 的更新。
 + **边（Edge）**：定义 Node 间的控制流，可为固定连接，也可依据状态条件动态决定下一步执行路径，实现分支逻辑
 
-![](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/workflow/graph.png)
+![](../../../../../../_assets/640d7abe6a5f336600681759.webp)
 
 通过组合 Node 和 Edge，开发者可以创建复杂的循环工作流，随着时间的推移不断更新 State 状态。然而，真正的力量来自 Spring AI Alibaba 如何管理这种 State 状态。
 
@@ -34,7 +34,7 @@ Spring AI Alibaba 同时提供了声明式的 Agentic API 与底层原子化的 
 
 在 Agentic Framework 这一层（下图蓝色部分），是 Spring AI Alibaba 框架提供的核心抽象。定义了 Graph 引擎将以及面向开发者的 Agentic API、Graph API 来实现智能体流程编排。
 
-![](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/agent/overview/architecture.png)
+![](../../../../../../_assets/e41a45639586b3ce684ef3ea.webp)
 
 除了流程编排之外，Graph 引擎还原生支持 Streaming、Human In the Loop、Memory & Context 等智能体核心能力。
 
@@ -875,11 +875,11 @@ workflow.addEdge("aggregator", StateGraph.END);`}
 
 Dify 压测截图：
 
-![Dify DSL to Graph](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/user/ai/practices/dify/dify-base-rps.png)
+![Dify DSL to Graph](../../../../../../_assets/33ab78e9f3dc969a3968736b.webp)
 
 Spring AI Alibaba 压测截图：
 
-![Dify DSL to Graph](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/user/ai/practices/dify/spring-ai-alibaba-base-rps.png)
+![Dify DSL to Graph](../../../../../../_assets/4c907cd997fe86251831b11b.webp)
 
 
 #### 极限场景下的吞吐量
@@ -888,11 +888,11 @@ Spring AI Alibaba 压测截图：
 
 Dify 压测截图：
 
-![Dify DSL to Graph](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/user/ai/practices/dify/dify-extreme-rps.png)
+![Dify DSL to Graph](../../../../../../_assets/09b52f4381971c49d872e1c9.webp)
 
 Spring AI Alibaba 压测截图：
 
-![Dify DSL to Graph](https://raw.githubusercontent.com/spring-ai-alibaba/website/6f28c4a45210b4dbe7e7380c7f17837bcb3a3d93/static/img/user/ai/practices/dify/spring-ai-alibaba-extreme-rps.png)
+![Dify DSL to Graph](../../../../../../_assets/6599b01daa0b59fd7c72e13b.webp)
 
 
 ## 相关资源

@@ -11,11 +11,11 @@
 
 所以，我们要抱有「**知其然，知其所以然**」的态度，这样就能避免面试过程中，出门右拐的情况了。
 
-![来自面试官的灵魂拷问](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/2.jpg)
+![来自面试官的灵魂拷问](../../../../_assets/2c214f463ec70d514779006e.webp)
 
 不知道的小伙伴也没关系，今天我们就来搞定它，搞懂它。消除本次的问号，**让问号少一点**。
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/3.jpg)
+![](../../../../_assets/5d12e0b307a13541c226f980.gif)
 
 ----
 
@@ -37,7 +37,7 @@ ICMP 全称是 **Internet Control Message Protocol**，也就是**互联网控�
 
 在 `IP` 通信中如果某个 `IP` 包因为某种原因未能达到目标地址，那么这个具体的原因将**由 ICMP 负责通知**。
 
-![ICMP 目标不可达消息](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/4.jpg)
+![ICMP 目标不可达消息](../../../../_assets/6ae47da9eb4a6115f45b7a43.webp)
 
 如上图例子，主机 `A` 向主机 `B` 发送了数据包，由于某种原因，途中的路由器 `2` 未能发现主机 `B` 的存在，这时，路由器 `2` 就会向主机 `A` 发送一个 `ICMP` 目标不可达数据包，说明发往主机 `B` 的包未能成功。
 
@@ -49,14 +49,14 @@ ICMP 的这种通知消息会使用 `IP` 进行发送。
 
 ICMP 报文是封装在 IP 包里面，它工作在网络层，是 IP 协议的助手。
 
-![ICMP 报文](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/5.jpg)
+![ICMP 报文](../../../../_assets/4f6e78191f38dca813ae9ec3.webp)
 
 ICMP 包头的**类型**字段，大致可以分为两大类：
 
 - 一类是用于诊断的查询消息，也就是「**查询报文类型**」
 - 另一类是通知出错原因的错误消息，也就是「**差错报文类型**」
 
-![常见的 ICMP 类型](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/6.jpg)
+![常见的 ICMP 类型](../../../../_assets/c02a6c6f06434ee38806a435.webp)
 
 
 ## 查询报文类型
@@ -65,11 +65,11 @@ ICMP 包头的**类型**字段，大致可以分为两大类：
 
 **回送消息**用于进行通信的主机或路由器之间，判断所发送的数据包是否已经成功到达对端的一种消息，`ping` 命令就是利用这个消息实现的。
 
-![ICMP 回送消息](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/7.jpg)
+![ICMP 回送消息](../../../../_assets/18189814d69e4e1b2d23d165.webp)
 
 可以向对端主机发送**回送请求**的消息（`ICMP Echo Request Message`，类型 `8`），也可以接收对端主机发回来的**回送应答**消息（`ICMP Echo Reply Message`，类型 `0`）。
 
-![ICMP 回送请求和回送应答报文](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/8.jpg)
+![ICMP 回送请求和回送应答报文](../../../../_assets/5961030d6c2370d64d657fa4.webp)
 
 相比原生的 ICMP，这里多了两个字段：
 
@@ -97,7 +97,7 @@ IP 路由器无法将 IP 数据包发送给目标地址时，会给发送端主�
 
 举例 6 种常见的目标不可达类型的**代码**：
 
-![目标不可达类型的常见代码号](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/9.jpg)
+![目标不可达类型的常见代码号](../../../../_assets/743785bc534bc3c33f16747d.webp)
 
 - 网络不可达代码为 `0`
 - 主机不可达代码为 `1`
@@ -110,7 +110,7 @@ IP 路由器无法将 IP 数据包发送给目标地址时，会给发送端主�
 
 为什么要送外卖？别问，问就是为 `35` 岁的老林做准备 ...
 
-![外卖员 —— 小林](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/10.jpg)
+![外卖员 —— 小林](../../../../_assets/00097a1cf83a34d93c4e0470.webp)
 
 #### a. 网络不可达代码为 0
 
@@ -196,7 +196,7 @@ IP 包中有一个字段叫做 `TTL` （`Time To Live`，生存周期），它�
 
 设置 IP 包生存周期的主要目的，是为了在路由控制遇到问题发生循环状况时，避免 IP 包无休止地在网络上被转发。
 
-![ICMP 时间超过消息](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/11.jpg)
+![ICMP 时间超过消息](../../../../_assets/ca63a8ff66e8e58165a6437d.webp)
 
 此外，有时可以用 TTL 控制包的到达范围，例如设置一个**较小的 TTL 值**。
 
@@ -209,7 +209,7 @@ IP 包中有一个字段叫做 `TTL` （`Time To Live`，生存周期），它�
 
 同个子网下的主机 A 和 主机 B，主机 A 执行`ping` 主机 B 后，我们来看看其间发送了什么？
 
-![主机 A ping 主机 B](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/12.jpg)
+![主机 A ping 主机 B](../../../../_assets/73b8dcf44920f7367d4f5e24.webp)
 
 ping 命令执行的时候，源主机首先会构建一个 **ICMP 回送请求消息**数据包。
 
@@ -220,15 +220,15 @@ ICMP 数据包内包含多个字段，最重要的是两个：
 
 每发出一个请求数据包，序号会自动加 `1`。为了能够计算往返时间 `RTT`，它会在报文的数据部分插入发送时间。
 
-![主机 A 的 ICMP 回送请求报文](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/13.jpg)
+![主机 A 的 ICMP 回送请求报文](../../../../_assets/45acb1750293f859172dc289.webp)
 
 然后，由 ICMP 协议将这个数据包连同地址 192.168.1.2 一起交给 IP 层。IP 层将以 192.168.1.2 作为**目的地址**，本机 IP 地址作为**源地址**，**协议**字段设置为 `1` 表示是 `ICMP` 协议，再加上一些其他控制信息，构建一个 `IP` 数据包。
 
-![主机 A 的 IP 层数据包](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/14.jpg)
+![主机 A 的 IP 层数据包](../../../../_assets/880ccfc48ed3d0829b6e5a62.webp)
 
 接下来，需要加入 `MAC` 头。如果在本地 ARP 映射表中查找出 IP 地址 192.168.1.2 所对应的 MAC 地址，则可以直接使用；如果没有，则需要发送 `ARP` 协议查询 MAC 地址，获得 MAC 地址后，由数据链路层构建一个数据帧，目的地址是 IP 层传过来的 MAC 地址，源地址则是本机的 MAC 地址；还要附加上一些控制信息，依据以太网的介质访问规则，将它们传送出去。
 
-![主机 A 的 MAC 层数据包](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/15.jpg)
+![主机 A 的 MAC 层数据包](../../../../_assets/63782fc42b76b7b338ff8e84.webp)
 
 主机 `B` 收到这个数据帧后，先检查它的目的 MAC 地址，并和本机的 MAC 地址对比，如符合，则接收，否则就丢弃。
 
@@ -236,7 +236,7 @@ ICMP 数据包内包含多个字段，最重要的是两个：
 
 主机 `B` 会构建一个 **ICMP 回送响应消息**数据包，回送响应数据包的**类型**字段为 `0`，**序号**为接收到的请求数据包中的序号，然后再发送出去给主机 A。
 
-![主机 B 的 ICMP 回送响应报文](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/16.jpg)
+![主机 B 的 ICMP 回送响应报文](../../../../_assets/d82c23a3a36743d95fc54ff9.webp)
 
 在规定的时候间内，源主机如果没有接到 ICMP 的应答包，则说明目标主机不可达；如果接收到了 ICMP 回送响应消息，则说明目标主机可达。
 
@@ -244,7 +244,7 @@ ICMP 数据包内包含多个字段，最重要的是两个：
 
 针对上面发送的事情，总结成了如下图：
 
-![主机 A ping 主机 B 期间发送的事情](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/17.png)
+![主机 A ping 主机 B 期间发送的事情](../../../../_assets/b9d5861ae5c5ef475630b63a.webp)
 
 当然这只是最简单的，同一个局域网里面的情况。如果跨网段的话，还会涉及网关的转发、路由器的转发等等。
 
@@ -295,7 +295,7 @@ traceroute 还有一个作用是**故意设置不分片，从而确定路径的 
 
 因为有的时候我们并不知道路由器的 `MTU` 大小，以太网的数据链路上的 `MTU` 通常是 `1500` 字节，但是非以外网的 `MTU` 值就不一样了，所以我们要知道 `MTU` 的大小，从而控制发送的包大小。
 
-![MTU 路径发现（UDP 的情况下）](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/ping/18.jpg)
+![MTU 路径发现（UDP 的情况下）](../../../../_assets/804ffeee5b26987db335bb4d.webp)
 
 它的工作原理如下：
 
@@ -325,5 +325,5 @@ traceroute 还有一个作用是**故意设置不分片，从而确定路径的 
 
 哈喽，我是小林，就爱图解计算机基础，如果觉得文章对你有帮助，别忘记关注我哦！
 
-![](https://cdn.jsdelivr.net/gh/xiaolincoder/ImageHost2/%E5%85%B6%E4%BB%96/%E5%85%AC%E4%BC%97%E5%8F%B7%E4%BB%8B%E7%BB%8D.png)
+![](../../../../_assets/12a17f0abca96a42ca0ea4d8.webp)
 

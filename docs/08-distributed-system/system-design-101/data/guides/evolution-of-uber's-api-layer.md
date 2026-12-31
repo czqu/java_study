@@ -11,7 +11,7 @@ tags:
   - Microservices
 ---
 
-![](https://assets.bytebytego.com/diagrams/0397-uber-api-layer.png)
+![](../../../../_assets/4db19ec641deede895f8a843.webp)
 
 Uber’s API gateway went through 3 main stages.
 

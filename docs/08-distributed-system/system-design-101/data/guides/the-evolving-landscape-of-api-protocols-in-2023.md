@@ -13,7 +13,7 @@ tags:
 
 This is a brief summary of the blog post I wrote for Postman.
 
-![](https://assets.bytebytego.com/diagrams/0077-api-protocols.png)
+![](../../../../_assets/bd1b48a086b7086ff1b05b7b.webp)
 
 In this blog post, I cover the six most popular API protocols: REST, Webhooks, GraphQL, SOAP, WebSocket, and gRPC. The discussion includes the benefits and challenges associated with each protocol.
 

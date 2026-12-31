@@ -25,7 +25,7 @@ DB 和 DBMS 我们通常会搞混，这里再简单提一下：**通常我们说
 
 ## DBMS 有哪些主要的功能
 
-![DBMS 定义表结构、读写记录、管理事务和权限，并负责备份与恢复](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/images/basis/dbms-functions.svg)
+![DBMS 定义表结构、读写记录、管理事务和权限，并负责备份与恢复](../../_assets/12171b83a3d32a0455cf39cb.svg)
 
 DBMS 通常提供四大核心功能：
 
@@ -93,7 +93,7 @@ NewSQL 数据库代表：Google 的 F1/Spanner、阿里的 [OceanBase](https://o
 
 在关系型数据库理论中，理解元组、码、候选码、主码、外码、主属性和非主属性这些核心概念，对于数据库设计和规范化至关重要。这些概念构成了关系数据库的理论基础。
 
-![学号与身份证号都能唯一标识学生，选课表的学号作为外码引用学生表的主码](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/images/basis/relational-keys.svg)
+![学号与身份证号都能唯一标识学生，选课表的学号作为外码引用学生表的主码](../../_assets/b3872a90d8da518118d7fbcc.svg)
 
 ### 基础概念
 
@@ -125,7 +125,7 @@ ER 图由下面 3 个要素组成：
 
 下图是一个学生选课的 ER 图，每个学生可以选若干门课程，同一门课程也可以被若干人选择，所以它们之间的关系是多对多（M: N）。另外，还有其他两种实体之间的关系是：1 对 1（1:1）、1 对多（1: N）。
 
-![选课表用学号和课程编号两个外键关联学生表与课程表，成绩属于每次选课](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/images/basis/student-enrollment.svg)
+![选课表用学号和课程编号两个外键关联学生表与课程表，成绩属于每次选课](../../_assets/a6380f483efd624bd257da6d.svg)
 
 ## 数据库范式了解吗?
 
@@ -143,7 +143,7 @@ ER 图由下面 3 个要素组成：
 
 满足 1NF 后，如果每个非主属性都完全依赖于每一个候选键，就满足 **第二范式（2NF）**。下图的供货明细以（供应商 ID，商品 ID）为联合主键。供应商电话只取决于供应商 ID。假设同一商品统一定价，商品名称和单价就只取决于商品 ID。拆表后，供货关系表仍要保留两家供应商各自的供货记录。
 
-![联合主键为供应商 ID 和商品 ID。拆表后，两家供应商与商品 1 的两条供货关系都保留](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/images/basis/second-normal-form.svg)
+![联合主键为供应商 ID 和商品 ID。拆表后，两家供应商与商品 1 的两条供货关系都保留](../../_assets/ca2595e607269f4c84733a30.svg)
 
 一些重要的概念：
 
@@ -198,7 +198,7 @@ ER 图由下面 3 个要素组成：
 
 ## 什么是存储过程?
 
-![应用调用存储过程后，数据库执行封装的 SQL 和分支逻辑，减少往返但增加数据库负担](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/images/basis/stored-procedure.svg)
+![应用调用存储过程后，数据库执行封装的 SQL 和分支逻辑，减少往返但增加数据库负担](../../_assets/bfb60bc32722e696f9e0f2cd.svg)
 
 存储过程是数据库中预编译的SQL语句集合，它将多条SQL语句和程序逻辑控制语句（如IF-ELSE、WHILE循环等）封装在一起，形成一个可重复调用的数据库对象。
 
@@ -214,7 +214,7 @@ ER 图由下面 3 个要素组成：
 
 基于以上原因，许多互联网公司的开发规范中明确限制或禁止使用存储过程。例如，《阿里巴巴Java开发手册》中明确规定禁止使用存储过程，推荐将业务逻辑放在应用层实现，保持数据库的简单和高效。
 
-![阿里巴巴Java开发手册: 禁止存储过程](https://oss.javaguide.cn/github/javaguide/csdn/0fa082bc4d4f919065767476a41b2156.png)
+![阿里巴巴Java开发手册: 禁止存储过程](../../_assets/a24282bef5695176b278a8a9.webp)
 
 ## DROP、DELETE、TRUNCATE 有什么区别？
 
@@ -277,7 +277,7 @@ Tips：你应该更多地关注在使用场景上，而不是执行效率。
 
 ## 数据库设计通常分为哪几步?
 
-![数据库设计从需求、概念模型、逻辑表结构到物理存储、实施和运维，监控结果再反馈到需求分析](https://raw.githubusercontent.com/Snailclimb/JavaGuide/65aae236c7a03993bee990e087ba316502475a28/docs/database/images/basis/database-design-cycle.svg)
+![数据库设计从需求、概念模型、逻辑表结构到物理存储、实施和运维，监控结果再反馈到需求分析](../../_assets/99898d86e828920f36b2dd7d.svg)
 
 ### 1. 需求分析阶段
 

@@ -26,7 +26,7 @@ kubeadm 是官方推荐的 Kubernetes 集群生命周期管理工具，旨在以
 
 下图展示了 kubeadm 在集群生命周期中的作用：
 
-![kubeadm 在集群生命周期中的作用](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/cluster-lifecycle-management/kubeadm-lifecycle.svg)
+![kubeadm 在集群生命周期中的作用](../../../../_assets/41967ac7b4cbc8824dc9bd0e.svg)
 
 ## 集群创建流程
 
@@ -50,7 +50,7 @@ kubeadm 是官方推荐的 Kubernetes 集群生命周期管理工具，旨在以
 
 kubeadm 不会自动安装 kubelet 或 kubectl，需手动安装。下图展示了安装流程：
 
-![kubeadm 组件安装流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/cluster-lifecycle-management/kubeadm-install-steps.svg)
+![kubeadm 组件安装流程](../../../../_assets/96dde0973cd122a76b5edaa0.svg)
 
 ### 容器运行时配置
 
@@ -69,7 +69,7 @@ kubelet 通过 CRI（Container Runtime Interface）与容器运行时通信。�
 
 `kubeadm init` 命令用于初始化控制平面节点，主要步骤如下：
 
-![kubeadm init 工作流](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/cluster-lifecycle-management/kubeadm-init-workflow.svg)
+![kubeadm init 工作流](../../../../_assets/7c2249419e19894d5c739ba4.svg)
 
 基础初始化命令：
 
@@ -87,7 +87,7 @@ kubeadm init --pod-network-cidr=192.168.0.0/16 --kubernetes-version=v1.37.1 --co
 
 控制平面初始化后，可通过 `kubeadm join` 添加工作节点。下图展示了节点加入流程：
 
-![工作节点加入流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/cluster-lifecycle-management/worker-join-steps.svg)
+![工作节点加入流程](../../../../_assets/b02e6d3414d9e1900f709ab6.svg)
 
 加入命令示例：
 
@@ -122,7 +122,7 @@ Kubernetes 依赖 PKI 证书保障安全通信。kubeadm 负责控制面组件�
 
 kubeadm 支持升级时自动续期，也可手动续期。下图展示了证书管理流程：
 
-![证书管理流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/cluster-lifecycle-management/cert-management-flow.svg)
+![证书管理流程](../../../../_assets/a89b51a25d3998e3f57770a4.svg)
 
 检查证书有效期：
 
@@ -140,7 +140,7 @@ kubeadm certs renew all
 
 升级 Kubernetes 集群需多步操作，建议严格按照官方流程执行。下图展示了升级流程：
 
-![集群升级流程](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/cluster-lifecycle-management/cluster-upgrade-workflow.svg)
+![集群升级流程](../../../../_assets/5791f1e6cdab24019cc9459a.svg)
 
 ### 控制平面节点升级步骤
 
@@ -206,7 +206,7 @@ kubeadm certs renew all
 
 kubeadm 支持两种高可用拓扑：
 
-![kubeadm 支持的两种高可用拓扑](https://raw.githubusercontent.com/rootsongjc/kubernetes-handbook/de5d27d9ea7562a1c0181258a5aef559e94857ce/operation/cluster-lifecycle-management/ha-topologies.svg)
+![kubeadm 支持的两种高可用拓扑](../../../../_assets/6d71c0d542e7ab78b323fb28.svg)
 
 高可用部署需满足：
 

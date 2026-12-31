@@ -161,7 +161,7 @@ ORDER BY date ASC;
 
 <div className="ch-image-md">
   <Frame>
-    ![每日事件数](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/sensors_01.webp)
+    ![每日事件数](../../../../../_assets/4eb369cd189d4159e0ba71bf.webp)
   </Frame>
 </div>
 
@@ -180,6 +180,6 @@ ORDER BY day ASC;
 
 <div className="ch-image-md">
   <Frame>
-    ![炎热且潮湿的天数](https://raw.githubusercontent.com/ClickHouse/ClickHouse/65e1ca7fd2f70a614bd15aa24f1c70d92b9c6219/docs/images/getting-started/example-datasets/sensors_02.webp)
+    ![炎热且潮湿的天数](../../../../../_assets/98def8baf76b5da36718d735.webp)
   </Frame>
 </div>

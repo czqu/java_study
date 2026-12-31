@@ -11,7 +11,7 @@ tags:
   - Microservices
 ---
 
-![](https://assets.bytebytego.com/diagrams/0427-zero-to-1-5-billion-guests-airbnb-s-architectural-evolution.png)
+![](../../../../_assets/b9f01827e4bd9750c1373fc5.webp)
 
 Airbnb operates in 200+ countries and has helped 4 million hosts welcome over 1.5 billion guests across the world.
 

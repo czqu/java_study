@@ -246,7 +246,7 @@ object SparkSqlApp {
 
 自定义聚合函数需要实现的方法比较多，这里以绘图的方式来演示其执行流程，以及每个方法的作用：
 
-<div align="center"> <img src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/spark-sql-自定义函数.png"/> </div>
+<div align="center"> <img src="../../../_assets/e9405636e03c21eb5b5a22c9.webp"/> </div>
 
 
 
@@ -339,4 +339,4 @@ object SparkSqlApp {
 1. Matei Zaharia, Bill Chambers . Spark: The Definitive Guide[M] . 2018-02 
 
 
-<div align="center"> <img  src="https://gitee.com/heibaiying/BigData-Notes/raw/master/pictures/weixin-desc.png"/> </div>
+<div align="center"> <img  src="../../../_assets/717b904aa1fe5354a98d4c91.webp"/> </div>

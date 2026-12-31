@@ -11,7 +11,7 @@ tags:
   - "Open Source"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0282-top-10-most-popular-open-source-databases.png)
+![](../../../../_assets/b32d6ad754068110bc1af9a8.webp)
 
 This list is based on factors like adoption, industry impact, and the general awareness of the database among the developer community.
 

@@ -30,7 +30,7 @@ include::example$kotlin/example/kotlin/TestingAStackDemo.kt[tags=user_guide]
 When executing this example in an IDE, the test execution tree in the GUI will look
 similar to the following image.
 
-image::https://raw.githubusercontent.com/junit-team/junit5/2768a843eb39d73ef3c6ec46542a1caad3d9d83b/documentation/modules/ROOT/images/writing-tests_nested_test_ide.png[caption='',title='Executing a nested test in an IDE']
+image::../../../../../../_assets/a0734b35dac9968659c0a45c.webp[caption='',title='Executing a nested test in an IDE']
 
 In this example, preconditions from outer tests are used in inner tests by defining
 hierarchical lifecycle methods for the setup code. For example, `createNewStack()` is a

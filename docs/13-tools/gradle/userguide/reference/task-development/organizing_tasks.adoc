@@ -21,7 +21,7 @@ Actionable tasks in Gradle are tasks that perform actual work, such as compiling
 Lifecycle tasks are tasks that do not do work themselves.
 These tasks have no actions, instead, they bundle actionable tasks and serve as _targets_ for the build.
 
-image::https://raw.githubusercontent.com/gradle/gradle/74205001706194bb6051f4b71443cffd86dccaae/platforms/documentation/docs/src/docs/userguide/img/writing-tasks-6.png[]
+image::../../../../../_assets/8e9405c150184b768e4dd2a0.webp[]
 
 A well-organized setup of lifecycle tasks enhances the accessibility of your build for new users and simplifies integration with CI.
 

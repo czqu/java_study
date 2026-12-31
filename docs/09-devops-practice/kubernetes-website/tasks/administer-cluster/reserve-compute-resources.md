@@ -52,7 +52,7 @@ kubelet [设置](/zh-cn/docs/reference/config-api/kubelet-config.v1beta1/)。
 <!--
 ## Node Allocatable
 
-![node capacity](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/node-capacity.svg)
+![node capacity](../../../../_assets/525dfe07899cefc2390ca94b.svg)
 
 'Allocatable' on a Kubernetes node is defined as the amount of compute resources
 that are available for pods. The scheduler does not over-subscribe
@@ -63,7 +63,7 @@ of `kubectl describe node` in the CLI.
 -->
 ## 节点可分配资源   {#node-allocatable}
 
-![节点容量](https://raw.githubusercontent.com/kubernetes/website/7e299f07554187bc46c7d46b854190d8d90c74e8/static/images/docs/node-capacity.svg)
+![节点容量](../../../../_assets/525dfe07899cefc2390ca94b.svg)
 
 Kubernetes 节点上的 'Allocatable' 被定义为 Pod 可用计算资源量。
 调度器不会超额申请 'Allocatable'。

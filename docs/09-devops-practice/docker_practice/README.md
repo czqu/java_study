@@ -16,7 +16,7 @@
 
 本书适合具备基础 Linux 知识的初学者，也可作为容器开发和运维的参考。书中示例以 [Docker Engine v29.x](https://docs.docker.com/engine/release-notes/29/) 为基础。
 
-<img src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/_images/open-source-cover.jpg" width="150" alt="《Docker 从入门到实践》开源版封面">
+<img src="../../_assets/2878b2a949a96c6dfc0e6bce.webp" width="150" alt="《Docker 从入门到实践》开源版封面">
 
 <a name="zheng-shi-chu-ban"></a>
 <a name="jin-jie-yue-du"></a>
@@ -29,7 +29,7 @@
 
 [京东图书](https://item.jd.com/15245456.html) · [豆瓣电子书](https://read.douban.com/ebook/685863553/) · [机械工业出版社](https://ebooks.cmpbook.com/detail?id=28975)
 
-<img src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/_images/docker_primer4.jpg" width="165" alt="《Docker 技术入门与实战》第 4 版封面">
+<img src="../../_assets/131459f5bea85a01803cc5dd.webp" width="165" alt="《Docker 技术入门与实战》第 4 版封面">
 
 <details>
 
@@ -101,7 +101,7 @@ mdpress-cli serve
 如果本书对你有帮助，欢迎扫码支持项目。
 
 <p align="center">
-<img width="200" src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/_images/donate.jpeg" alt="项目赞赏二维码">
+<img width="200" src="../../_assets/364e79472a56ceaa844532f2.webp" alt="项目赞赏二维码">
 </p>
 
 </details>
@@ -112,7 +112,7 @@ mdpress-cli serve
 
 <p align="center">
   <a href="https://star-history.com/#yeasy/docker_practice&Date">
-    <img src="https://api.star-history.com/svg?repos=yeasy/docker_practice&type=Date" alt="Star History Chart">
+    <img src="../../_assets/d8901b9a16da3aec2195da9f.svg" alt="Star History Chart">
   </a>
 </p>
 

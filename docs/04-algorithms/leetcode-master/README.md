@@ -42,7 +42,7 @@
 
 <p align="center">
 <a href="https://programmercarl.com/xunlian/damoxing.html" target="_blank">
-	<img src="https://raw.githubusercontent.com/youngyangyang04/leetcode-master/6fe1571732d41e8f425f8e702992adf7ffae95a0/pics/damoxing.jpg" width="800" />
+	<img src="../../_assets/3ae448f3dfd99c018ce4ba16.webp" width="800" />
 </a>
 </p>
 
@@ -179,7 +179,7 @@
 
 
 题目分类大纲如下：
-<img src='https://file1.kamacoder.com/i/algo/20240424172231.png' width=600 alt='二叉树大纲'> </img></div>
+<img src='../../_assets/24a4a85da5b0d821b0fba970.webp' width=600 alt='二叉树大纲'> </img></div>
 
 1. [关于二叉树，你该了解这些！](./problems/二叉树理论基础.md)
 2. [二叉树：二叉树的递归遍历](./problems/二叉树的递归遍历.md)
@@ -221,7 +221,7 @@
 <summary><b>回溯算法</b></summary>
 
 
-<img src='https://file1.kamacoder.com/i/algo/20240424172311.png' width=600 alt='回溯算法大纲'> </img></div>
+<img src='../../_assets/3c8bb08e93c39e085710b93f.webp' width=600 alt='回溯算法大纲'> </img></div>
 
 1. [关于回溯算法，你该了解这些！](./problems/回溯算法理论基础.md)
 2. [回溯算法：77.组合](./problems/0077.组合.md)
@@ -251,7 +251,7 @@
 <summary><b>贪心算法</b></summary>
 
 
-<img src='https://file1.kamacoder.com/i/algo/20210917104315.png' width=600 alt='贪心算法大纲'> </img></div>
+<img src='../../_assets/84808c26cc1e6585cf2301b6.webp' width=600 alt='贪心算法大纲'> </img></div>
 
 1. [关于贪心算法，你该了解这些！](./problems/贪心算法理论基础.md)
 2. [贪心算法：455.分发饼干](./problems/0455.分发饼干.md)
@@ -284,7 +284,7 @@
 
 动态规划专题已经开始啦，来不及解释了，小伙伴们上车别掉队！
 
-<img src='https://file1.kamacoder.com/i/algo/动态规划-总结大纲1.jpg' width=500> </img></div>
+<img src='../../_assets/2583c49544b7190273bf4869.webp' width=500> </img></div>
 1. [关于动态规划，你该了解这些！](./problems/动态规划理论基础.md)
 2. [动态规划：509.斐波那契数](./problems/0509.斐波那契数.md)
 3. [动态规划：70.爬楼梯](./problems/0070.爬楼梯.md)
@@ -298,7 +298,7 @@
 
 背包问题系列：
 
-<img src='https://file1.kamacoder.com/i/algo/动态规划-背包问题总结.png' width=500 alt='背包问题大纲'> </img></div>
+<img src='../../_assets/1c92630ad6a64154f599a664.webp' width=500 alt='背包问题大纲'> </img></div>
 
 
 11. [动态规划：01背包理论基础（二维dp数组）](./problems/背包理论基础01背包-1.md)
@@ -329,7 +329,7 @@
 
 股票系列：
 
-<img src='https://file1.kamacoder.com/i/algo/股票问题总结.jpg' width=500 alt='股票问题总结'> </img></div>
+<img src='../../_assets/1aa8db1c903a3a4844e428c0.webp' width=500 alt='股票问题总结'> </img></div>
 
 
 32. [动态规划：121.买卖股票的最佳时机](./problems/0121.买卖股票的最佳时机.md)
@@ -344,7 +344,7 @@
 
 子序列系列：
 
-<img src='https://file1.kamacoder.com/i/algo/动态规划-子序列问题总结.jpg' width=500 alt=''> </img></div>
+<img src='../../_assets/472039e97aacb41bfe578f86.webp' width=500 alt=''> </img></div>
 
 
 41. [动态规划：300.最长递增子序列](./problems/0300.最长上升子序列.md)
@@ -431,7 +431,7 @@
 
 ## ⭐ Star 趋势
 
-[![Star History Chart](https://api.star-history.com/svg?repos=youngyangyang04/leetcode-master&type=Date)](https://star-history.com/#youngyangyang04/leetcode-master&Date)
+[![Star History Chart](../../_assets/c15ea04e22446ab5bc36ea29.svg)](https://star-history.com/#youngyangyang04/leetcode-master&Date)
 
 ---
 
@@ -449,7 +449,7 @@
 > - **学生**：姓名-学校-年级（**无备注不通过**）
 
 <p align="center">
-  <img src="https://file1.kamacoder.com/i/algo/shuati20250519.jpg" width="200" height="200" />
+  <img src="../../_assets/a5ea9515afe24af97795f63d.webp" width="200" height="200" />
 </p>
 
 ---

@@ -16,7 +16,7 @@ Instead, we should have a standard way to allow users to access to the pulsar cl
 
 As we have refactored the organization of the function's context object hierarchy, it currently looks like the right side of the following graph:
 
-[![context hierarchy](https://user-images.githubusercontent.com/16407807/118730483-8ebf5200-b7ec-11eb-9220-d41261f148bb.png)](https://user-images.githubusercontent.com/16407807/118730483-8ebf5200-b7ec-11eb-9220-d41261f148bb.png)
+[![context hierarchy](../../../_assets/6f4990919dcaaaf032eeee3a.webp)](https://user-images.githubusercontent.com/16407807/118730483-8ebf5200-b7ec-11eb-9220-d41261f148bb.png)
 
 To allow Function, Source Connector, and Sink Connector all have the ability to access the pulsar cluster, we need to introduce a new API in the `BaseContext` object:
 

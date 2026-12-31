@@ -33,7 +33,7 @@ helm install -n nacos nacos-controller .
 
 安装成功后，使用"kubectl get crd  | grep nacos" 检查结果，如下结果表示正常：
 
-![image.png](https://alidocs.oss-cn-zhangjiakou.aliyuncs.com/res/Pd6l2Z7XEAxGMl7M/img/ea77285e-8fc2-4ea3-b89f-064c8844f693.png)
+![image.png](../../../../../../../../_assets/5737b90ba685226d7c513ba9.webp)
 
 ## 创建Secret
 
@@ -139,10 +139,10 @@ kubectl apply -f nginx-deployment.yaml -n nacos
   ```shell
   kubectl describe svc my-nginx -n nacos
   ```
-  ![image.png](https://alidocs.oss-cn-zhangjiakou.aliyuncs.com/res/Pd6l2Z7XEAxGMl7M/img/b3c62ce8-e7e2-4672-bcf5-885c45b92678.png)
+  ![image.png](../../../../../../../../_assets/1b812704878d4010a97f7eef.webp)
 
 ## 查看同步结果
   ```shell
   curl "$NACOS_ADDR/nacos/v3/admin/ns/instance/list?serviceName=my-nginx' -H "userName:$USER_NAME" -H "password:$PASSWORD"
   ```
-  ![image.png](https://alidocs.oss-cn-zhangjiakou.aliyuncs.com/res/Pd6l2Z7XEAxGMl7M/img/94a01669-a7a8-4120-b875-f6cbd259625c.png)
+  ![image.png](../../../../../../../../_assets/b35934430e44d74821bc39ae.webp)

@@ -11,7 +11,7 @@ tags:
   - Career Development
 ---
 
-![](https://assets.bytebytego.com/diagrams/0118-the-ultimate-software-architect-knowledge-map.png)
+![](../../../../_assets/22db6900ae67b4ad375e4de6.webp)
 
 Becoming a Software Architect is a journey where you are always learning. But there are some things you must definitely strive to know.
 

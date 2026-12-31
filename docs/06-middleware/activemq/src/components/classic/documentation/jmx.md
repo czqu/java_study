@@ -37,7 +37,7 @@ Remote connections to JMX are not enabled by default in the activemq.xml for sec
 
 Using the Apache ActiveMQ version on OS X it appears as follows:
 
-![](https://raw.githubusercontent.com/apache/activemq-website/ccdcbf83fe63a5c6542c4e3233d8dcf056038b09/src/assets/img/activemq-jmx.png)  
+![](../../../../../../_assets/4aa7ae0853446a03e73f37a9.webp)  
  
 
 ### ActiveMQ MBeans Reference

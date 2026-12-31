@@ -12,7 +12,7 @@ tags:
   - "Operating Systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0213-linux-boot-process-explained.png)
+![](../../../../_assets/9bd6d8abce9b1ca07a25810c.webp)
 
 Almost every software engineer has used Linux before, but only a handful know how its Boot Process works. Let's dive in.
 

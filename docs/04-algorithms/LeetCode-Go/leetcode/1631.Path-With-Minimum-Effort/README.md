@@ -10,7 +10,7 @@ Return *the minimum **effort** required to travel from the top-left cell to t
 
 **Example 1:**
 
-![https://assets.leetcode.com/uploads/2020/10/04/ex1.png](https://assets.leetcode.com/uploads/2020/10/04/ex1.png)
+![https://assets.leetcode.com/uploads/2020/10/04/ex1.png](../../../../_assets/527f4b0666791d9f73a67503.png)
 
 ```
 Input: heights = [[1,2,2],[3,8,2],[5,3,5]]
@@ -21,7 +21,7 @@ This is better than the route of [1,2,2,2,5], where the maximum absolute differe
 
 **Example 2:**
 
-![https://assets.leetcode.com/uploads/2020/10/04/ex2.png](https://assets.leetcode.com/uploads/2020/10/04/ex2.png)
+![https://assets.leetcode.com/uploads/2020/10/04/ex2.png](../../../../_assets/5fa34f093a605ed0929c181b.png)
 
 ```
 Input: heights = [[1,2,3],[3,8,4],[5,3,5]]
@@ -31,7 +31,7 @@ Explanation: The route of [1,2,3,4,5] has a maximum absolute difference of 1 in 
 
 **Example 3:**
 
-![https://assets.leetcode.com/uploads/2020/10/04/ex3.png](https://assets.leetcode.com/uploads/2020/10/04/ex3.png)
+![https://assets.leetcode.com/uploads/2020/10/04/ex3.png](../../../../_assets/a35bd0b9ce061aace5786128.webp)
 
 ```
 Input: heights = [[1,2,1,1,1],[1,2,1,2,1],[1,2,1,2,1],[1,2,1,2,1],[1,1,1,2,1]]

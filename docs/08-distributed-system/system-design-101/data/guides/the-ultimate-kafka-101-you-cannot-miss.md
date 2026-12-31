@@ -11,7 +11,7 @@ tags:
   - "Distributed Systems"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0246-kafka-101-8-steps-to-learn-the-fundamentals-of-kafka.png)
+![](../../../../_assets/0b674cb7cfbef8939c21cc62.webp)
 
 Kafka is super-popular but can be overwhelming in the beginning.
 

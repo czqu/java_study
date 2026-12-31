@@ -8,7 +8,7 @@
 * 散列函数/哈希函数/Hash：将 Key 映射到数组下标的函数
 * 散列值/哈希值：Key 经过散列函数得到的数值
 
-![](https://static001.geekbang.org/resource/image/92/73/92c89a57e21f49d2f14f4424343a2773.jpg)
+![](../../../../_assets/ac1e58c5a373e10ad31cd82f.webp)
 
 本质：利用散列函数将关键字映射到数组下标，而后利用数组随机访问时间复杂度为 $\Theta(1)$ 的特性快速访问。
 
@@ -36,11 +36,11 @@
 
 插入时，如果遇到冲突，那就依次往下寻找下一个空闲的槽位。（橙色表示已被占用的槽位，黄色表示空闲槽位）
 
-![](https://static001.geekbang.org/resource/image/5c/d5/5c31a3127cbc00f0c63409bbe1fbd0d5.jpg)
+![](../../../../_assets/effdd81fb1a654a7597c94af.webp)
 
 查找时，如果目标槽位上不是目标数据，则依次往下寻找；直至遇见目标数据或空槽位。
 
-![](https://static001.geekbang.org/resource/image/91/ff/9126b0d33476777e7371b96e676e90ff.jpg)
+![](../../../../_assets/20f5c3874264b25a4958dd18.webp)
 
 删除时，标记为 `deleted`，而不是直接删除。
 
@@ -60,7 +60,7 @@ $\text{load factor} = \frac{size()}{capacity()}$
 
 所有散列值相同的 key 以链表的形式存储在同一个槽位中。
 
-![](https://static001.geekbang.org/resource/image/a4/7f/a4b77d593e4cb76acb2b0689294ec17f.jpg)
+![](../../../../_assets/1b88808239601ea4c6e6f119.webp)
 
 插入时，不论是否有冲突，直接插入目标位置的链表。
 

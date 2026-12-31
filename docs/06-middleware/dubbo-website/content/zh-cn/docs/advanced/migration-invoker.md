@@ -19,7 +19,7 @@ weight: 42
 在 Dubbo 3 之前地址注册模型是以接口级粒度注册到注册中心的，而 Dubbo 3 全新的应用级注册模型注册到注册中心的粒度是应用级的。从注册中心的实现上来说是几乎不一样的，这导致了对于从接口级注册模型获取到的 invokers 是无法与从应用级注册模型获取到的 invokers 进行合并的。为了帮助用户从接口级往应用级迁移，Dubbo 3 设计了 Migration 机制，基于三个状态的切换实现实际调用中地址模型的切换。
 
 
-![//imgs/v3/migration/migration-1.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/migration-1.png)
+![//imgs/v3/migration/migration-1.png](../../../../../../_assets/8b9ae9be73eba67b6caff11c.webp)
 
 当前共存在三种状态，FORCE_INTERFACE（强制接口级），APPLICATION_FIRST（应用级优先）、FORCE_APPLICATION（强制应用级）。
 
@@ -161,9 +161,9 @@ return false;
 
 流程图如下：
 探测阶段
-![//imgs/v3/migration/migration-2.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/migration-2.png)
+![//imgs/v3/migration/migration-2.png](../../../../../../_assets/9b3c3b24f7bf5bfe49a47b12.webp)
 调用阶段
-![//imgs/v3/migration/migration-3.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/migration-3.png)
+![//imgs/v3/migration/migration-3.png](../../../../../../_assets/da9d8e0119f156df259273b4.webp)
 
 
 核心代码如下：
@@ -194,7 +194,7 @@ if (currentAvailableInvoker != null) {
 
 从强制接口级、强制应用级往应用级优先切换本质上是从某一单订阅往双订阅切换，保留原有的订阅并创建另外一种订阅的过程。这个切换模式下规则体中配置的 delay 配置不会生效，也即是创建完订阅后马上进行阈值探测并决策选择某一组订阅进行实际优先调用。由于应用级优先模式是支持运行时动态进行阈值探测，所以对于部分注册中心无法启动时即获取全量地址的场景在全部地址通知完也会重新计算阈值并切换。
 应用级优先模式下的动态切换是基于服务目录（Directory）的地址监听器实现的。
-![//imgs/v3/migration/migration-4.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/migration-4.png)
+![//imgs/v3/migration/migration-4.png](../../../../../../_assets/bd45aadb2606e0984b8bde71.webp)
 
 
 ### 2. 应用级优先切换到强制
@@ -202,9 +202,9 @@ if (currentAvailableInvoker != null) {
 
 应用级优先往强制接口级、强制应用级切换的过程是对双订阅的地址进行检查，如果满足则对另外一份订阅进行销毁，如果不满足则回滚保留原来的应用级优先状态。
 如果用户希望这个切换过程不经过检查直接切换可以通过配置 force 参数实现。
-![//imgs/v3/migration/migration-5.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/migration-5.png)
+![//imgs/v3/migration/migration-5.png](../../../../../../_assets/6815b7ab829f66b6fa8eaf6f.webp)
 ### 3. 强制接口级和强制应用级互相切换
 
 
 强制接口级和强制应用级互相切换需要临时创建一份新的订阅，判断新的订阅（即阈值计算时使用新订阅的地址数去除旧订阅的地址数）是否达标，如果达标则进行切换，如果不达标会销毁这份新的订阅并且回滚到之前的状态。
-![//imgs/v3/migration/migration-6.png](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/v3/migration/migration-6.png)
+![//imgs/v3/migration/migration-6.png](../../../../../../_assets/093d668dd8b19a0ac30b7556.webp)

@@ -11,7 +11,7 @@ tags:
   - Web Development
 ---
 
-![](https://assets.bytebytego.com/diagrams/0408-what-is-css-cascading-style-sheets.png)
+![](../../../../_assets/c9eb90b83a871722b1826c6a.webp)
 
 Front-end development requires not only content presentation, but also good-looking. CSS is a markup language used to describe how elements on a web page should be rendered.
 

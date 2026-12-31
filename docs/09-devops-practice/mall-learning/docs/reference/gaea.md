@@ -22,7 +22,7 @@ Gaea是小米中国区电商研发部研发的基于MySql协议的数据库中�
 
 - 安装Go语言环境，下载地址：https://golang.org/dl/
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_01.png)
+![](../../../../_assets/fcaaff4ec1a1938339dbacca.png)
 
 - 下载完成后解压到`/mydata`目录下；
 
@@ -76,7 +76,7 @@ make build
 
 - 编译完成后在`/mydata/gaea/bin`目录下会生成Gaea的执行文件`gaea`：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_02.png)
+![](../../../../_assets/9ff744ecf602b4738f3328bf.png)
 
 - 由于我们没有搭建`etcd`配置中心，所以需要修改本地配置文件`/mydata/gaea/etc/gaea.ini`，将配置类型改为`file`：
 
@@ -87,7 +87,7 @@ config_type=file
 
 - 添加namespace配置文件，用于配置我们的主从数据库信息，配置文件地址：`/mydata/gaea/etc/file/namespace/mall_namespace_1.json`
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_03.png)
+![](../../../../_assets/c33bde743a3d743be9503d94.png)
 
 - 配置文件内容如下：
 
@@ -209,7 +209,7 @@ MAINTAINER macrozheng
 
 - 在此之前我们需要把Gaea的源码压缩包转换为`.tar.gz`格式方便在Docker容器中的解压，可以使用`压缩软件`来实现：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_04.png)
+![](../../../../_assets/d531173a4e023f8a2fbc3b9b.png)
 
 - 之后使用Docker命令构建Gaea的Docker镜像：
 
@@ -219,7 +219,7 @@ docker build -t gaea:1.0.2 .
 
 - 构建成功控制台输出：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_12.png)
+![](../../../../_assets/7dd5ee90e9d8a808731716d4.png)
 
 - 将本地安装的Gaea配置文件复制到`/mydata/gaea-docker/etc/`目录下：
 
@@ -241,31 +241,31 @@ docker run -p 13306:13306 --name gaea \
 
 - 通过Navicat连接到Gaea代理，注意此处账号密码为Gaea的namespace中配置的内容，端口为Gaea的服务端口；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_05.png)
+![](../../../../_assets/8057aefce691b81710d9df55.png)
 
 - 通过Navicat分别连接到主库和从库，用于查看数据，此时建立了以下三个数据库连接；
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_06.png)
+![](../../../../_assets/6b68a3d485ad9370e5e21cd2.png)
 
 - 通过`stop slave`命令关闭`mysql-slave`实例的主从复制功能：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_07.png)
+![](../../../../_assets/4ed0b806c409b48db7e675ad.png)
 
 - 通过Gaea代理在`test`表中插入一条数据：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_08.png)
+![](../../../../_assets/fca67f2ad5c6d030de73d1c5.png)
 
 - 在主库中查看`test`表的数据，发现已有该数据：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_09.png)
+![](../../../../_assets/f0eeba1f3b163033cd51eb11.png)
 
 - 在从库中查看`test`表的数据，发现没有该数据，证明写操作走的是主库：
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_10.png)
+![](../../../../_assets/1727f036217c2f98a860de7e.png)
 
 - 直接在代理中查看`test`表中的数据，发现没有该数据，证明读操作走的是从库。
 
-![](https://raw.githubusercontent.com/macrozheng/mall-learning/cd02c000e57c693e49f1f72986dbfa6e4c952e09/docs/images/gaea_use_11.png)
+![](../../../../_assets/40ad7b0fcfb1fc7a10d6dc73.png)
 
 ## 结合SpringBoot使用
 

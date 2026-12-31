@@ -28,21 +28,21 @@ description: Casdoor插件
 
 ### 2.添加我们的回调url
 
-  ![casdoor_config](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_config.png)
+  ![casdoor_config](../../../../../../../../_assets/4a161f67500b0777b5f8cc99.webp)
 
 ### 3.在证书的编辑页面，我们能看到我们的`Certificate`
 
-  ![casdoor_cert](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_cert.png)
+  ![casdoor_cert](../../../../../../../../_assets/44be8898876ba8375bf5d809.webp)
 
 ## 第三步.运用Casdoor插件在Shenyu
 
 ### 1.设置Casdoor插件在Shenyu
 
-  ![casdoor_configPlugin](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_configPlugin.png)
+  ![casdoor_configPlugin](../../../../../../../../_assets/581a7c0cd8920703153cb9e2.webp)
 
 注意:因为Shenyu只有单行输入框所以我们需要增加\n在每一行的证书.
 
-  ![casdoor_cert2](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_cert2.png)
+  ![casdoor_cert2](../../../../../../../../_assets/69373acbc3dda9cd7dade7e2.png)
 
 我们可以在复制他们并将它们粘贴到Shenyu的Casdoor配置中的certificate这一项中
 
@@ -50,7 +50,7 @@ description: Casdoor插件
 
 #### 2.设置Shenyu Casdoor的插件配置
 
-  ![casdoor_casdoor](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_casdoor.png)
+  ![casdoor_casdoor](../../../../../../../../_assets/8b738414fd037fa1e2592e95.webp)
 
 ​我们可以设置你所拥有的casdoor配置在Shenyu配置中
 
@@ -58,15 +58,15 @@ description: Casdoor插件
 
 #### 3.1 直接访问页面
 
-  ![casdoor_faillogin](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_faillogin.png)
+  ![casdoor_faillogin](../../../../../../../../_assets/3505d1c36b003373e402f68f.png)
 
 #### 3.2 使用Casdoor登录
 
-  ![casdoor_login](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_login.png)
-  ![casdoor_successlogin](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_successlogin.png)
+  ![casdoor_login](../../../../../../../../_assets/b5e0acbd3bb029c6de12af05.webp)
+  ![casdoor_successlogin](../../../../../../../../_assets/a2f5156cb2c6866ed82119bf.png)
 
 #### 3.3携带token在Headers,你可以访问该页面
 
-  ![casdoor_token](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/casdoor/casdoor_token.png)
+  ![casdoor_token](../../../../../../../../_assets/c24dceee7e2ec3b72380a651.webp)
 
 #### 3.4 我们可以保存name,id和organization在Headers以至于你可以运用他们在下一次

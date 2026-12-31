@@ -62,7 +62,7 @@ by running `kubectl auth can-i <list|create|edit|delete> pods`.
 # How it works
 
 <p style="text-align: center;">
-  <img src="https://raw.githubusercontent.com/apache/spark/d80ba28760786597620b65f08e173ab0c9e36db5/docs/img/k8s-cluster-mode.png" title="Spark cluster components" alt="Spark cluster components" />
+  <img src="../../_assets/0ac761ac16bbcf791c12cbe4.webp" title="Spark cluster components" alt="Spark cluster components" />
 </p>
 
 <code>spark-submit</code> can be directly used to submit a Spark application to a Kubernetes cluster.

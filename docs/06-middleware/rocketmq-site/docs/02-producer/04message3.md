@@ -5,7 +5,7 @@
 
 在分布式定时调度触发、任务超时处理等场景，需要实现精准、可靠的延时事件触发。使用 RocketMQ 的延时消息可以简化定时调度任务的开发逻辑，实现高性能、可扩展、高可靠的定时触发能力。
 
-![定时消息场景一](https://raw.githubusercontent.com/apache/rocketmq-site/c2d994cb755407a9874a722bcb4a714c146d4591/docs/picture/%E5%AE%9A%E6%97%B6%E6%B6%88%E6%81%AF%E7%A4%BA%E4%BE%8B%E4%B8%80.png)
+![定时消息场景一](../../../../_assets/ecfa9f561f0007425610e9ab.webp)
 
 ## 延时消息约束
 Apache RocketMQ 一共支持18个等级的延迟投递，具体时间如下：

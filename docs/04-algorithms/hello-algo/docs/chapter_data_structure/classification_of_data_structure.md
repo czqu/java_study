@@ -18,7 +18,7 @@
 
 哈希表通过键查找值，图中单独列出这种映射关系。
 
-![线性数据结构与非线性数据结构](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_data_structure/classification_of_data_structure.assets/classification_logic_structure.svg)
+![线性数据结构与非线性数据结构](../../../../_assets/e61e48a653d4fac5e4cd2220.svg)
 
 ## 物理结构：连续与分散
 
@@ -26,7 +26,7 @@
 
 **系统通过内存地址来访问目标位置的数据**。如下图所示，计算机根据特定规则为表格中的每个单元格分配编号，确保每个内存空间都有唯一的内存地址。有了这些地址，程序便可以访问内存中的数据。
 
-![内存条、内存空间、内存地址](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_data_structure/classification_of_data_structure.assets/computer_memory_location.svg)
+![内存条、内存空间、内存地址](../../../../_assets/a93c2789b2684c8b10132ff6.svg)
 
 !!! tip
 
@@ -36,7 +36,7 @@
 
 如下图所示，**物理结构反映了数据在计算机内存中的存储方式**，可分为连续空间存储（数组）和分散空间存储（链表）。物理结构从底层决定了数据的访问、更新、增删等操作方法，两种物理结构在时间效率和空间效率方面呈现出互补的特点。
 
-![连续空间存储与分散空间存储](https://raw.githubusercontent.com/krahets/hello-algo/7d5cd3ef416e3d595e1790ba71c2a2977381a0bf/docs/chapter_data_structure/classification_of_data_structure.assets/classification_phisical_structure.svg)
+![连续空间存储与分散空间存储](../../../../_assets/ee963f5f7d2a0171f255efa3.svg)
 
 值得说明的是，**所有数据结构都是基于数组、链表或二者的组合实现的**。例如，栈和队列既可以使用数组实现，也可以使用链表实现；而哈希表的实现可能同时包含数组和链表。
 

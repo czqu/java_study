@@ -9,13 +9,13 @@
 
 以下是平面图的简单例子：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/planar-1.svg)
+![](../../../../_assets/918dfd3fcdd4a3f007b3bdac.svg)
 
 （左：蝴蝶图；右：$4$ 阶完全图 $K_4$）
 
 以下是不可平面图的简单例子：
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/planar-2.svg)
+![](../../../../_assets/5bfd1a84b9cb7549b14f1b47.svg)
 
 （左：$5$ 阶完全图 $K_5$；右：两部分各 $3$ 个顶点的完全二分图 $K_{3,3}$）
 
@@ -100,7 +100,7 @@
 
 平面图都有相应的（几何）对偶图．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/planar-dual-1.svg)
+![](../../../../_assets/2d2dd8b06eaa3e6f40281bd7.svg)
 
 设 $G$ 是平面图，可以绘制图 $G^*$ 如下：
 
@@ -128,13 +128,13 @@
 ???+ example "例子"
     下图画了两个同构的平面图，它们的对偶图并不同构．
     
-    ![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/planar-dual-2.svg)
+    ![](../../../../_assets/09af262f131dc988a813af63.svg)
     
     对偶图不同构的原因是，右图有一次面，它的对偶图有一度顶点，而左图没有．
 
 将可平面图的问题转化到对偶图上，有时更容易解决．一个典型的例子是，可平面图 [最小割](./flow/min-cut.md) 问题可以转化为对偶图 [最短路](./shortest-path.md) 问题．设 $G$ 是带边权的可平面图，$s,t$ 是它的两个顶点，需要求最小的 $s$-$t$ 割．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/planar-dual-3.svg)
+![](../../../../_assets/6907a54c0d846219428d52ec.svg)
 
 如图所示，通过选取合适的平面嵌入，使得 $s,t$ 出现在图 $G$ 外部面边界上．另外，添加自 $s$ 和 $t$ 延伸出去的射线，将外部面分为两部分 $f_{+}$ 和 $f_{-}$．基于该图，建立对偶图，并将边权赋给对偶图中的对应边．那么，对偶图 $G^*$ 中面 $f_{+}$ 和 $f_{-}$ 对应顶点之间的路径（红色粗线）就和图 $G$ 的 $s$-$t$ 边割集（黑色粗线）之间一一对应，且二者权值相同．这样，求解对偶图中的最短路，就得到了图 $G$ 中的最小 $s$-$t$ 割．
 
@@ -150,7 +150,7 @@
 
 例如，下图中添加边 $(s,t)$ 之后得到非平面图 $K_5$，故而不具有这样的平面嵌入，上述转化不适用．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/planar-st.svg)
+![](../../../../_assets/90ad458562904650403dc568.svg)
 
 ### 更多结果
 
@@ -247,7 +247,7 @@
 
 设 $G$ 为可平面图，若 $G$ 存在平面嵌入 $\tilde{G}$，使得 $G$ 中所有顶点都在 $\tilde{G}$ 的一个面的边界上，则称 $G$ 为 **外可平面图**（outerplanar graph）．这一嵌入也称为外平面嵌入或 **外平面图**．通常将边界经过所有顶点的那个面绘制为外部面．
 
-![](https://raw.githubusercontent.com/OI-wiki/OI-wiki/f20789c1b594dc76073ccfe4e5ecf03d2df62067/docs/graph/images/planar-outer.svg)
+![](../../../../_assets/0b3ae8bbbff7662d3c9699f2.svg)
 
 外可平面图都是可平面图，反之未必成立．外可平面图同样可以使用禁用图刻画．
 

@@ -38,7 +38,7 @@ Wikipedia says
 
 Sequence diagram
 
-![Monitor sequence diagram](https://raw.githubusercontent.com/iluwatar/java-design-patterns/4cabb204f240240bea319605a5ffa46ded728001/monitor/etc/monitor-sequence-diagram.png)
+![Monitor sequence diagram](../../../_assets/0a72d82777a0633f4661ea48.webp)
 
 ## Programmatic Example of Monitor Pattern in Java
 

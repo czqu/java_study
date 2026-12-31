@@ -13,7 +13,7 @@ description: "本文展示了 SkyWalking 中 async-profiler 的介绍和用法"
 
 async-profiler 是一个用于 Java 的低开销采样分析器，它不会受到[安全点偏差问题](http://psy-lob-saw.blogspot.ru/2016/02/why-most-sampling-java-profilers-are.html)的影响。它基于 HotSpot 特定的 API来收集堆栈并跟踪内存分配。该分析器可与 OpenJDK 和其他基于 HotSpot JVM 的 Java 运行时一起使用。async-profiler 同时支持官方支持 Linux、mac 平台常用的指令集架构，并且采样数据支持使用 JFR 格式存储，相比于 JDK 官方提供提供的 JFR 工具支持更低的 JDK 版本（JDK 6）。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-12-09-skywalking-async-profiler/arch.jpg)
+![img](../../../../../_assets/825e7abe3045cccf168f51fb.webp)
 
 ### 一次任务的流程
 
@@ -43,7 +43,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 
 部署完成后，用户可以点击进入配置了 Java agent 的 Service 页面。进入该服务页面后，用户将能够看到 **Async Profiling** 组件，点击该组件即可访问相关功能页面并进行操作。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-12-09-skywalking-async-profiler/facade.jpg)
+![img](../../../../../_assets/877d8d6760208e1a557e580b.webp)
 
 ### 任务下发
 
@@ -57,7 +57,7 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
   - **锁占用采样**：LOCK
 - 任务扩展参数: async-profiler 的扩展参数，具体使用说明请参考[下文](#任务创建中的扩展参数)
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-12-09-skywalking-async-profiler/create_task.jpg)
+![img](../../../../../_assets/f9619f93679cba9504b1a860.webp)
 
 ### 任务进度展示
 
@@ -69,13 +69,13 @@ kubectl port-forward svc/ui 8080:8080 --namespace default
 >
 > 目前的 JFR 解析器在解析200MB的JFR文件大概会带来1GB左右的内存分配（**注意只是内存分配，而不是需要1GB内存才能解析**），用户可以根据这个作为参考。
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-12-09-skywalking-async-profiler/progress.jpg)
+![img](../../../../../_assets/feb6b8f7edd25ae690b6d7b8.webp)
 
 ### 性能分析
 
 用户可以点击任务，选择需要进行性能分析的实例（支持选择多实例，汇总生成火焰图分析结果）。然后选择分析的 JFR 事件类型，点击 **分析** 按钮即可生成并显示相应的火焰图
 
-![img](https://raw.githubusercontent.com/apache/skywalking-website/e680b2f30bd9e8a4e17f822dbdd7ac830c5d750e/content/zh/2024-12-09-skywalking-async-profiler/performance.jpg)
+![img](../../../../../_assets/42c4e53c1b32338e14a3af46.webp)
 
 ## 一些细节
 

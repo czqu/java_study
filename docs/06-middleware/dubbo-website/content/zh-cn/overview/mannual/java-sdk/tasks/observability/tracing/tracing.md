@@ -15,7 +15,7 @@ Dubbo 内置了全链路追踪能力，你可以通过引入 spring-boot-starter
 
 Dubbo 目前借助 Micrometer Observation 完成 Tracing 的所有埋点工作，依赖 Micrometer 提供的各种 Bridge 适配，我们可以实现将 Tracing 导入各种后端系统，具体工作原理如下。
 
-![micrometer-bridge](https://raw.githubusercontent.com/apache/dubbo-website/61552b91fbb5c5f119102831cdff36025b3da6b5/static/imgs/docs3-v2/java-sdk/observability/micrometer-bridge.png)
+![micrometer-bridge](../../../../../../../../../../_assets/b42a67cafe7b1f978efafeb5.webp)
 
 ## 使用方式
 

@@ -11,7 +11,7 @@ tags:
   - "Disaster Recovery"
 ---
 
-![](https://assets.bytebytego.com/diagrams/0050-cloud-disaster-recovery-strategies.png)
+![](../../../../_assets/7f4fad70b0565b06fef7b243.webp)
 
 An effective Disaster Recovery (DR) plan is not just a precaution; it's a necessity.
 

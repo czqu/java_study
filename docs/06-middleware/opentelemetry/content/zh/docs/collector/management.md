@@ -49,7 +49,7 @@ OpAMP 是一种客户端/服务器协议，支持通过 HTTP 和 WebSockets 进�
 
 下面我们来看一个具体的设置：
 
-![OpAMP 示例设置](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/opamp.svg)
+![OpAMP 示例设置](../../../../../../_assets/a5e29592faaa7ff21de0cc2a.svg)
 
 1. OpenTelemetry Collector，配置了以下管道：
    - (A) 从下游来源接收信号
@@ -189,7 +189,7 @@ $ ./opampsupervisor --config=./supervisor.yaml
 如果一切正常，你现在应该可以访问 [http://localhost:4321/](http://localhost:4321/) 打开
 OpAMP 服务器 UI。你应该能在 Supervisor 管理的代理列表中看到你的 Collector：
 
-![OpAMP 示例设置](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/opamp-server-ui.png)
+![OpAMP 示例设置](../../../../../../_assets/c84e952ac4a18d370a68f307.webp)
 
 #### 步骤 6 - 远程配置 OpenTelemetry Collector
 
@@ -216,11 +216,11 @@ service:
 
 点击 `Save and Send to Agent`：
 
-![OpAMP 附加配置](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/opamp-server-additional-config.png)
+![OpAMP 附加配置](../../../../../../_assets/48c364fa77e3ccafc006129c.webp)
 
 刷新页面，确认代理状态显示为 `Up: true`：
 
-![OpAMP 代理](https://raw.githubusercontent.com/open-telemetry/opentelemetry.io/8ba12882fbacb1bbebc3823c0521e41330f553bf/content/en/docs/collector/img/opamp-server-agent.png)
+![OpAMP 代理](../../../../../../_assets/9b3c3f448070886b1774b26d.png)
 
 你可以查询 Collector 导出的指标（注意标签值）：
 

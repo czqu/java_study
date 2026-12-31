@@ -39,7 +39,7 @@ description: 缓存插件
 
 ## 2.1 插件使用流程图
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/plugin_use_zh.jpg)
+![](../../../../../../../../_assets/0f92eff7cebd5f9416f78426.webp)
 
 ## 2.2 导入pom
 
@@ -63,7 +63,7 @@ description: 缓存插件
 
 ### 2.4.1 插件配置
 
-![](https://raw.githubusercontent.com/apache/shenyu-website/1d500ec1a824be2782ec393bbbbdf781d91ff6ae/static/img/shenyu/plugin/cache/cache-plugin-config-zh.png)
+![](../../../../../../../../_assets/876b6a096bed17909e000a51.webp)
 
 * `cacheType`: Cache目前支持两种模式缓存数据
 

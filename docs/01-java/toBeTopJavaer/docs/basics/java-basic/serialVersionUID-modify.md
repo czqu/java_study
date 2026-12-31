@@ -270,9 +270,9 @@ Java中还提供了`Externalizable`接口，也可以实现它来提供序列化
  [1]: http://www.hollischuang.com/archives/1150
  [2]: http://www.hollischuang.com/archives/1140
  [3]: http://www.hollischuang.com/archives/1144
- [4]: http://www.hollischuang.com/wp-content/uploads/2018/12/15455608799770.jpg
- [5]: http://www.hollischuang.com/wp-content/uploads/2018/12/15455622116411.jpg
- [6]: http://www.hollischuang.com/wp-content/uploads/2018/12/15455655236269.jpg
- [7]: http://www.hollischuang.com/wp-content/uploads/2018/12/15455657868672.jpg
- [8]: http://www.hollischuang.com/wp-content/uploads/2018/12/15455658088098.jpg
- [9]: http://www.hollischuang.com/wp-content/uploads/2018/12/15455659620042.jpg
+ [4]: ../../../../../_assets/8f5f61753fbf3c532248c97a.webp
+ [5]: ../../../../../_assets/dd4bbf1986b37e6dbfb0fb09.webp
+ [6]: ../../../../../_assets/47296c962da37df0e130bb4c.webp
+ [7]: ../../../../../_assets/f19efcd9c67dbd76e239fca7.webp
+ [8]: ../../../../../_assets/34a06a78ec2a40bfba35a397.webp
+ [9]: ../../../../../_assets/337025b521aff496ffcbb8a9.webp
