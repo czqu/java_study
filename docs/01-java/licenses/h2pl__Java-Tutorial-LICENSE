@@ -1,0 +1,11 @@
+Repository: https://github.com/h2pl/Java-Tutorial
+Commit: f7dc65e3b5d850b64807727cda99edb54103211e
+
+The repository does not contain a LICENSE or COPYING file at this commit, and
+GitHub reports "license: not specified". The README only displays a shields.io
+license badge whose target repository name (h2pl/JavaTutorial) does not resolve
+to a declared license.
+
+原仓库未声明许可证，仅供个人学习参考，版权归原作者所有。
+No license was declared by the original repository; contents are included for
+personal study/reference only, and copyright remains with the original author.

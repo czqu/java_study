@@ -1,0 +1,15 @@
+CyC2018/CS-Notes — 许可证说明（仓库未放置独立 LICENSE 文件）
+来源：https://github.com/CyC2018/CS-Notes
+Commit：fee5d2f7394c75bd5fb61b110c05a12a1b64c30c
+
+以下摘自原仓库 README.md 的 “License” 一节：
+
+> 本仓库的内容不是将网上的资料随意拼凑而来，除了少部分引用书上和技术文档的原文（这部分内容都在末尾的参考链接中加了出处），其余都是我的原创。
+> 在您引用本仓库内容或者对内容进行修改演绎时，请署名并以相同方式共享，谢谢。
+> 转载文章请在开头明显处标明该页面地址，公众号等其它转载请联系 zhengyc101@163.com。
+
+README 中以知识共享许可协议链接形式声明：
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+说明：原仓库未提供 LICENSE 文件，上述内容摘自其 README；仅供个人学习参考，版权归原作者所有。

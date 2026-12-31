@@ -1,0 +1,7 @@
+原仓库未提供独立 LICENSE 文件。README.md 中声明：
+
+  本书采用署名 - 非商业性使用 - 相同方式共享 4.0 (CC BY-NC-SA 4.0) 协议共享。
+  https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh
+
+即：Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+来源：https://github.com/rootsongjc/kubernetes-handbook

@@ -1,0 +1,5 @@
+原仓库（macrozheng/mall-learning）未声明许可证，也没有 LICENSE 文件；
+其配套项目 macrozheng/mall 使用 Apache License 2.0（见 macrozheng__mall-LICENSE）。
+
+本目录内容仅供个人学习参考，版权归原作者所有。
+来源：https://github.com/macrozheng/mall-learning

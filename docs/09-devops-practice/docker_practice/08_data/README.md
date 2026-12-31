@@ -1,0 +1,13 @@
+# 第八章 数据管理
+
+容器的可写层随容器一起删除。需要持久保存、在容器间共享，或不希望写入磁盘的数据，应通过挂载放在可写层之外。Docker 常用的三类挂载如图 8-1 所示，区别在于数据存放的位置。
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yeasy/docker_practice/f3c640e77949023d80cd9dcdb82ec499829acfd0/08_data/_images/types-of-mounts.svg" alt="绑定挂载的数据在宿主机的任意路径，数据卷的数据在 Docker 管理的目录，tmpfs 的数据在宿主机内存；没有挂载的路径写入容器可写层">
+</p>
+
+图 8-1：三类挂载的数据位置
+
+* [数据卷](8.1_volume.md)
+* [挂载主机目录](8.2_bind-mounts.md)
+* [tmpfs 挂载](8.3_tmpfs.md)

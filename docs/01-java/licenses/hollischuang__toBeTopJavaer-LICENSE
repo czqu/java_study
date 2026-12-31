@@ -1,0 +1,12 @@
+Repository: https://github.com/hollischuang/toBeTopJavaer
+Commit: 4173f8a806c130d2ae6c71b678a06bb63c9213bb
+
+The repository does not contain a standalone LICENSE or COPYING file at this
+commit. Its README.md explicitly states:
+
+> 本着互联网的开放精神，本项目采用开放的[GPL]协议进行许可。
+
+(README badge: license-GPL)
+
+Note: 原仓库未放置 LICENSE 文件，仅在 README 中声明采用 GPL 协议。
+The original repo has no LICENSE file; README declares GPL.

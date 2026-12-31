@@ -1,0 +1,8 @@
+原仓库未提供独立 LICENSE 文件。README.md 中声明：
+
+  ## 许可证
+  本书采用 CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可证。
+  在注明作者、不用于商业目的的前提下，你可以分享和改编本书内容；改编作品须采用相同的许可证发布。
+
+即：署名-非商业性使用-相同方式共享 4.0 国际 (CC BY-NC-SA 4.0)
+来源：https://github.com/yeasy/docker_practice

@@ -1,0 +1,8 @@
+原仓库未提供独立 LICENSE 文件。README.md 中声明：
+
+  ## License
+  <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">
+  署名-非商业性使用-相同方式共享 4.0 国际 (CC BY-NC-SA 4.0)
+
+即：Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+来源：https://github.com/frank-lam/fullstack-tutorial

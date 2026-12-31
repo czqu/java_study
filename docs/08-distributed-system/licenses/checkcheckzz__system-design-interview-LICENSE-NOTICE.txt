@@ -1,0 +1,6 @@
+checkcheckzz/system-design-interview — 许可证说明
+来源：https://github.com/checkcheckzz/system-design-interview
+Commit：7c1d5d6debd51b0095d80d521bf23e929cab4117
+
+原仓库未声明许可证（仓库内无 LICENSE / COPYING 文件，README 中也未发现许可声明）。
+仅供个人学习参考，版权归原作者所有。如需再分发或商用，请先联系原仓库作者获得许可。

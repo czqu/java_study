@@ -1,0 +1,6 @@
+原仓库未提供独立 LICENSE 文件。README.md 以徽章形式声明：
+
+  ![license](https://img.shields.io/badge/license-MPL--2.0-blue.svg)
+
+即：Mozilla Public License 2.0 (MPL-2.0)
+来源：https://github.com/ityouknow/spring-boot-examples
