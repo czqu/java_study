@@ -1,0 +1,7 @@
+alibaba/arthas.wiki（https://github.com/alibaba/arthas.wiki）
+commit: 93b6e1432368f226e2a59a9a7e838c4ad73092bd
+
+许可说明：
+GitHub Wiki 仓库本身未声明独立许可证（无 LICENSE 文件）。Wiki 内容对应 Arthas 官方文档，
+Arthas 主仓库（alibaba/arthas）采用 Apache License 2.0，见 licenses/alibaba__arthas-LICENSE。
+Wiki 无独立许可声明，仅供个人学习参考，版权归原作者。

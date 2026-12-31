@@ -1,0 +1,5 @@
+来源：apache/activemq-website（https://github.com/apache/activemq-website）
+原仓库根目录未包含 LICENSE / NOTICE 文件（已通过 git ls-tree 核对）。
+该仓库为 Apache ActiveMQ 官方网站（Classic 文档），文档内容版权归 Apache Software Foundation / Apache ActiveMQ 社区所有；
+Apache ActiveMQ 项目主仓库（apache/activemq）采用 Apache License 2.0，见 licenses/apache__activemq-LICENSE 与 apache__activemq-NOTICE。
+本目录内容仅供个人学习参考，如对外分发请遵守 Apache 基金会相关许可与署名要求。

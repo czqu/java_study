@@ -1,0 +1,4 @@
+原仓库（qiurunze123/miaosha）未声明许可证，也没有 LICENSE 文件；README 中亦无许可声明。
+
+本目录内容仅供个人学习参考，版权归原作者所有。
+来源：https://github.com/qiurunze123/miaosha

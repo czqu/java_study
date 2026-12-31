@@ -1,0 +1,7 @@
+alibaba/easyexcel.wiki（https://github.com/alibaba/easyexcel.wiki）
+commit: fc874fc56155f9a31703df668ed089c22ae1441a
+
+许可说明：
+GitHub Wiki 仓库本身未声明独立许可证（无 LICENSE 文件）。EasyExcel 主仓库（alibaba/easyexcel）
+采用 Apache License 2.0，见 licenses/alibaba__easyexcel-LICENSE。
+Wiki 无独立许可声明，仅供个人学习参考，版权归原作者。

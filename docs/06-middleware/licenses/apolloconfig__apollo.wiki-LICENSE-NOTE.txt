@@ -1,0 +1,4 @@
+来源：https://github.com/apolloconfig/apollo.wiki.git（GitHub Wiki 仓库，commit c65ba6b6105c168a4bf0cc8a9dd0459db1b059f8）
+说明：该 Wiki 仓库根目录未包含 LICENSE / NOTICE 等许可证文件，未单独声明内容许可。
+主代码仓库 apolloconfig/apollo 采用 Apache License 2.0（见 licenses/apolloconfig__apollo-LICENSE）。
+本目录收录的 Wiki 文字内容仅供个人学习参考，版权归原作者及 Apollo 社区所有。

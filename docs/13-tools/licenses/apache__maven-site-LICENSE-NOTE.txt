@@ -1,0 +1,9 @@
+apache/maven-site（https://github.com/apache/maven-site）
+commit: faa8fe18df387b40d5137d4974efeea6ba76faf6
+
+许可说明：
+本仓库为 Apache 软件基金会（ASF）项目仓库，仓库根目录中未单独放置 LICENSE 文件
+（仅有 .asf.yaml 与带 Apache 许可证头的 README.md）。按 ASF 政策，项目内容遵循
+Apache License, Version 2.0（https://www.apache.org/licenses/LICENSE-2.0）。
+
+相关说明见仓库 README.md 头部注释与 .asf.yaml。

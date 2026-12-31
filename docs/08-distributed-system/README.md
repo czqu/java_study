@@ -3,9 +3,9 @@
 本目录汇集开源项目中关于**分布式系统、系统设计、高并发、高可用、微服务与架构、分布式事务**的文字资料。
 只收录 Markdown 正文，不存图片、视频、PDF/电子书；所有图片链接已改写为指向原仓库**固定 commit** 的 raw 地址，因此离线也能看文字、联网即可看图。
 
-- 收录来源：**8 个**（另登记 `apache/seata` 链接，正文见 `docs/06-middleware/seata/`）
-- 文件统计：**812 篇来源文档（md）**，约 **7.9 MB**（含本目录 `README.md`/`SOURCES.md`/`licenses/` 共 822 个文件，7.9 MB）
-- 语言：中文为主，另含 system-design-primer / system-design-101 / system-design-interview 的英文原文
+- 收录来源：**13 个**（第一批 8 个 + **第二批补充 5 个**；另登记 `apache/seata` 链接，正文见 `docs/06-middleware/seata/`）
+- 文件统计：**852 篇来源文档（md）**，约 **6.13 MiB**（含本目录 `README.md`/`SOURCES.md`/`licenses/` 共 867 个文件，6,582,508 字节 ≈ 6.28 MiB）
+- 语言：中文为主，另含 system-design-primer / system-design-101 / system-design-interview / awesome-scalability / awesome-microservices 的英文原文
 - 详细来源、commit、许可证：见 [`SOURCES.md`](SOURCES.md)；许可证全文见 [`licenses/`](licenses/)
 
 ---
@@ -22,6 +22,11 @@
 | [`awesome-fenix/`](awesome-fenix/) | fenixsoft/awesome-fenix | 中文 | 《凤凰架构》全书：架构演进、分布式连接、共识、可观测性、安全、流量治理、不可变基础设施、实战探索 | [`README.md`](awesome-fenix/README.md)、[`SUMMARY.md`](awesome-fenix/SUMMARY.md) |
 | [`system-design-resources/`](system-design-resources/) | InterviewReady/system-design-resources | 英文 | 系统设计学习资源清单（多为外链/视频/课程），本目录只收其文字 md | [`README.md`](system-design-resources/README.md)、[`top-20-questions.md`](system-design-resources/top-20-questions.md) |
 | [`java-interview-advanced/`](java-interview-advanced/) | shishan100/Java-Interview-Advanced | 中文 | 面试进阶笔记（补充来源）：分布式系统 75 篇、高并发 33 篇、高可用 12 篇，分布式锁/事务/一致性、Dubbo、Hystrix、Redis/MySQL/MQ 高并发 | [`docs/distributed-system/README.md`](java-interview-advanced/docs/distributed-system/README.md)、[`docs/high-concurrency/README.md`](java-interview-advanced/docs/high-concurrency/README.md) |
+| [`awesome-scalability/`](awesome-scalability/README.md) | binhnguyennus/awesome-scalability | 英文 | **（第二批）**可扩展性 / 高并发 / 高可用系统设计阅读清单：按主题分类收录大量论文与一线工程博客（数据库、缓存、消息队列、一致性、容错、微服务、运维、云、大数据等） | [`awesome-scalability/README.md`](awesome-scalability/README.md) |
+| [`cola/`](cola/README.md) | alibaba/COLA | 中/英 | **（第二批）**整洁面向对象分层架构 COLA（Clean Object-oriented and Layered Architecture）：架构约束（Adapter/App/Client/Domain/Infrastructure）、扩展点 Extension、StateMachine、CQRS、组件与 Archetype 说明 | [`cola/README.md`](cola/README.md)、[`cola-component-extension-starter`](cola/cola-components/cola-component-extension-starter/README.md)、[`cola-component-statemachine`](cola/cola-components/cola-component-statemachine/README.md) |
+| [`awesome-microservices/`](awesome-microservices/README.md) | mfornos/awesome-microservices | 英文 | **（第二批）**微服务资源清单：框架与平台、API 网关、服务注册发现、消息队列、可观测性、容器与编排、Serverless 等（以链接清单为主） | [`awesome-microservices/README.md`](awesome-microservices/README.md) |
+| [`ddia-notes/`](ddia-notes/README.md) | fuxuemingzhu/DDIA-Reading-Notes | 中文 | **（第二批）**《数据密集型应用系统设计》（DDIA）中文精华整理：可靠/可扩展/可维护 → 数据模型 → 存储与检索 → 编码与演化 → 复制 → 分区 → 事务 → 分布式挑战 → 一致性与共识 → 批处理 → 流处理（12 章全） | [`ddia-notes/README.md`](ddia-notes/README.md)、[第 5 章 数据复制](ddia-notes/chapter5.md)、[第 9 章 一致性与共识](ddia-notes/chapter9.md) |
+| [`mit6824-notes/`](mit6824-notes/README.md) | OneSizeFitsQuorum/MIT6.824-2021 | 中文 | **（第二批）**MIT 6.824 分布式系统课程（2021 版）Lab1~Lab4 设计/实现记录：MapReduce、Raft、KV 存储、ShardKV | [`mit6824-notes/README.md`](mit6824-notes/README.md)、[Lab1](mit6824-notes/docs/lab1.md)、[Lab2 Raft](mit6824-notes/docs/lab2.md)、[Lab3](mit6824-notes/docs/lab3.md)、[Lab4](mit6824-notes/docs/lab4.md) |
 | （链接登记） | apache/seata | 中/英 | 分布式事务框架 Seata 的 README 与发布变更记录，已由 `docs/06-middleware/seata/` 收录，本目录不重复拷贝 | [`../06-middleware/seata/README.md`](../06-middleware/seata/README.md) |
 
 ---
@@ -123,6 +128,44 @@ CAP/BASE、共识算法、一致性、哈希与最终一致性。
 | CS-Notes 分布式事务章节 | [`cs-notes/notes/分布式.md`](cs-notes/notes/%E5%88%86%E5%B8%83%E5%BC%8F.md) | 2PC、TCC、本地消息表等综述 |
 | Seata 官方资料 | [`../06-middleware/seata/README.md`](../06-middleware/seata/README.md) | 由 06-middleware 收录，本目录仅登记链接（Apache-2.0） |
 
+### 6. 第二批补充：DDIA 笔记 / MIT 6.824 / 可扩展性与微服务清单 / COLA 架构
+
+**DDIA 中文读书笔记（`ddia-notes/`，12 章全，450KB）**，入口 [`ddia-notes/README.md`](ddia-notes/README.md)：
+
+| 章 | 文件 | 主题 |
+|---|---|---|
+| 1 | [`chapter1.md`](ddia-notes/chapter1.md) | 可靠性、可扩展性、可维护性 |
+| 2 | [`chapter2.md`](ddia-notes/chapter2.md) | 数据模型与查询语言 |
+| 3 | [`chapter3.md`](ddia-notes/chapter3.md) | 存储与检索 |
+| 4 | [`chapter4.md`](ddia-notes/chapter4.md) | 数据编码与演化 |
+| 5 | [`chapter5.md`](ddia-notes/chapter5.md) | 数据复制 |
+| 6 | [`chapter6.md`](ddia-notes/chapter6.md) | 数据分区 |
+| 7 | [`chapter7.md`](ddia-notes/chapter7.md) | 事务 |
+| 8 | [`chapter8.md`](ddia-notes/chapter8.md) | 分布式系统的挑战（网络、时钟、一致性与共识的边界） |
+| 9 | [`chapter9.md`](ddia-notes/chapter9.md) | 一致性与共识（线性一致、可串行化、共识算法） |
+| 10 | [`chapter10.md`](ddia-notes/chapter10.md) | 批处理 |
+| 11 | [`chapter11.md`](ddia-notes/chapter11.md) | 流处理 |
+| 12 | [`chapter12.md`](ddia-notes/chapter12.md) | 数据系统的未来 |
+
+**MIT 6.824 分布式系统实验笔记（`mit6824-notes/`）**：入口 [`README.md`](mit6824-notes/README.md)，按实验顺序：
+
+| Lab | 文件 | 说明 |
+|---|---|---|
+| Lab1 | [`docs/lab1.md`](mit6824-notes/docs/lab1.md) | MapReduce（Coordinator / Worker、RPC 与并发控制） |
+| Lab2 | [`docs/lab2.md`](mit6824-notes/docs/lab2.md) | Raft（Leader 选举、日志复制、持久化、快照，约 29KB） |
+| Lab3 | [`docs/lab3.md`](mit6824-notes/docs/lab3.md) | 基于 Raft 的容错 KV 服务 |
+| Lab4 | [`docs/lab4.md`](mit6824-notes/docs/lab4.md) | ShardKV（分片迁移与配置变更，约 43KB） |
+
+**可扩展性 / 微服务阅读清单**：
+- [`awesome-scalability/README.md`](awesome-scalability/README.md)：按 0-1 数据基础、数据库、缓存、消息队列、一致性、容错、微服务、运维、数据中心、云、大数据等主题分类的论文 + 工程博客清单（英文，900+ 链接）
+- [`awesome-microservices/README.md`](awesome-microservices/README.md)：微服务框架、API 网关、服务注册发现、消息队列、可观测性、容器编排等资源清单（英文，以链接为主）
+- 配套一起看：[`system-design-resources/top-20-questions.md`](system-design-resources/top-20-questions.md)、[`system-design-interview/README.md`](system-design-interview/README.md)
+
+**COLA 分层架构规范（`cola/`，中文为主）**：
+- 总览：[`cola/README.md`](cola/README.md)（架构分层、模块划分、快速开始、与经典分层/DDD 的差别）
+- 组件文档：[`cola-component-dto`](cola/cola-components/cola-component-dto/README.md)、[`cola-component-exception`](cola/cola-components/cola-component-exception/README.md)、[`cola-component-extension-starter`](cola/cola-components/cola-component-extension-starter/README.md)（扩展点）、[`cola-component-ruleengine`](cola/cola-components/cola-component-ruleengine/README.md)、[`cola-component-statemachine`](cola/cola-components/cola-component-statemachine/README.md)（状态机）、[`cola-component-job`](cola/cola-components/cola-component-job/README.md)、[`cola-component-catchlog-starter`](cola/cola-components/cola-component-catchlog-starter/README.md)、[`cola-component-domain-starter`](cola/cola-components/cola-component-domain-starter/README.md)、[`cola-component-test-container`](cola/cola-components/cola-component-test-container/README.md)、[`cola-component-unittest`](cola/cola-components/cola-component-unittest/README.md)
+- 示例与脚手架：[`cola-samples/charge/README.md`](cola/cola-samples/charge/README.md)（充电宝示例）、[`cola-archetypes/.../README.md`](cola/cola-archetypes/cola-archetype-light/src/main/resources/archetype-resources/README.md)
+
 ---
 
 ## 三、学习顺序建议
@@ -148,11 +191,63 @@ CAP/BASE、共识算法、一致性、哈希与最终一致性。
 4. [`awesome-fenix/exploration/projects/`](awesome-fenix/exploration/projects/README.md) 对照五套架构落地方案；
 5. 回到 [`java-interview-advanced/docs/distributed-system/`](java-interview-advanced/docs/distributed-system/README.md) 看 Dubbo / Spring Cloud / 网关 / 注册中心的实现细节。
 
+**路线 D：理论精读与动手（第二批补充，3~4 周）**
+1. [`ddia-notes/README.md`](ddia-notes/README.md) 从第 1 章读到第 12 章（建议先读 5/6/7/8/9 章：复制、分区、事务、分布式挑战、一致性与共识）；
+2. 对照 [`awesome-fenix/distribution/consensus/README.md`](awesome-fenix/distribution/consensus/README.md) 与 [`javaguide/docs/distributed-system/protocol/`](javaguide/docs/distributed-system/protocol/README.md) 补齐 Paxos/Raft/ZAB 的工程视角；
+3. 动手做 [`mit6824-notes/`](mit6824-notes/README.md) 的 Lab2（Raft）→ Lab3（KV）→ Lab4（ShardKV）；
+4. 工程规范参考 [`cola/README.md`](cola/README.md) 的分层与扩展点设计；
+5. 按 [`awesome-scalability/README.md`](awesome-scalability/README.md) 的专题挑论文/博客深挖，微服务选型查 [`awesome-microservices/README.md`](awesome-microservices/README.md)。
+
 ---
 
-## 四、使用说明与限制
+## 四、目录结构与统计
 
-- **图片**：全部以固定 commit 的 `https://raw.githubusercontent.com/<owner>/<repo>/<sha>/<path>` 形式引用，需要联网；若某图 404，多为原仓库已删除该文件。
+```text
+docs/08-distributed-system/
+├── README.md                      # 本导航
+├── SOURCES.md                     # 来源清单（commit / license / 范围 / 文件数 / 大小）
+├── licenses/                      # 许可证文本与说明（13 个文件）
+├── javaguide/                     # Snailclimb/JavaGuide（91 md）
+├── cs-notes/                      # CyC2018/CS-Notes（9 md）
+├── system-design-primer/          # donnemartin/system-design-primer（19 md）
+├── system-design-101/             # ByteByteGoHq/system-design-101（417 md）
+├── system-design-interview/       # checkcheckzz/system-design-interview（1 md）
+├── awesome-fenix/                 # fenixsoft/awesome-fenix（《凤凰架构》，150 md）
+├── system-design-resources/       # InterviewReady/system-design-resources（5 md）
+├── java-interview-advanced/       # shishan100/Java-Interview-Advanced（120 md）
+├── awesome-scalability/           # [第二批] binhnguyennus/awesome-scalability（4 md）
+├── cola/                          # [第二批] alibaba/COLA（16 md）
+├── awesome-microservices/         # [第二批] mfornos/awesome-microservices（2 md）
+├── ddia-notes/                    # [第二批] fuxuemingzhu/DDIA-Reading-Notes（13 md）
+└── mit6824-notes/                 # [第二批] OneSizeFitsQuorum/MIT6.824-2021（5 md）
+```
+
+| 来源 | 文件数（md） | 大小（字节 / MiB） |
+|---|---:|---:|
+| Snailclimb/JavaGuide | 91 | 1,810,929 / 1.73 |
+| CyC2018/CS-Notes | 9 | 579,942 / 0.55 |
+| donnemartin/system-design-primer | 19 | 620,462 / 0.59 |
+| ByteByteGoHq/system-design-101 | 417 | 714,467 / 0.68 |
+| checkcheckzz/system-design-interview | 1 | 17,981 / 0.02 |
+| fenixsoft/awesome-fenix | 150 | 1,456,472 / 1.39 |
+| InterviewReady/system-design-resources | 5 | 26,409 / 0.03 |
+| shishan100/Java-Interview-Advanced | 120 | 471,090 / 0.45 |
+| binhnguyennus/awesome-scalability（第二批） | 4 | 129,544 / 0.12 |
+| alibaba/COLA（第二批） | 16 | 23,637 / 0.02 |
+| mfornos/awesome-microservices（第二批） | 2 | 20,772 / 0.02 |
+| fuxuemingzhu/DDIA-Reading-Notes（第二批） | 13 | 452,324 / 0.43 |
+| OneSizeFitsQuorum/MIT6.824-2021（第二批） | 5 | 101,060 / 0.10 |
+| **内容合计** | **852** | **6,425,089 / 6.13** |
+| `licenses/` | 13 | 106,539 / 0.10 |
+| 导航文件（`README.md`、`SOURCES.md`） | 2 | 50,880 / 0.05 |
+| **本目录总计** | **867** | **6,582,508 / 6.28** |
+
+---
+
+## 五、使用说明与限制
+
+- **图片**：全部以固定 commit 的 `https://raw.githubusercontent.com/<owner>/<repo>/<sha>/<path>` 形式引用，需要联网；若某图 404，多为原仓库已删除该文件。第二批中 `awesome-scalability` 的 `/logo.png` 已改写为 raw 链接；`ddia-notes` 与 `mit6824-notes` 的配图原本就是外部图床（腾讯云 COS / GitHub user-images），未改写。
 - **跨目录链接**：`javaguide/` 保留了原 `docs/` 层级，其中指向 JavaGuide 其他主题（Java/数据库/AI 等）的链接不在本目录范围内，会失效；`java-interview-advanced/` 中 `/docs/xx.md` 形式的站内链接同理。
-- **未收内容**：视频、图片、PDF/PPT、`.apkg` 记忆卡、`.drawio` 源文件、`.vuepress` 站点资源、仓库代码。
+- **未收内容**：视频、图片、PDF/PPT、`.apkg` 记忆卡、`.drawio` 源文件、`.vuepress` 站点资源、仓库代码（`COLA` 只收 md，其 Java 源码与 `pom.xml` 未收；`MIT6.824-2021` 只收文档，Go 实验代码未收）；`awesome-scalability` / `awesome-microservices` 仅文字清单，外链的博客/论文/视频未下载。
+- **时效性**：`awesome-scalability`、`awesome-microservices` 为清单型仓库，外链可能随时间失效；`ddia-notes` 为个人读书笔记（约原书 1/5 篇幅），**无许可证、仅供个人学习**；`mit6824-notes` 为个人实验记录（**无许可证**），与 MIT 课程官方材料版权分离。
 - 各来源的许可证与署名见 [`SOURCES.md`](SOURCES.md) 与 [`licenses/`](licenses/)；使用（尤其是商用/再分发）前请遵守各自许可条款。

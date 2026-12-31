@@ -1,0 +1,6 @@
+Wiki 仓库 https://github.com/alibaba/spring-cloud-alibaba.wiki.git 未单独附带 LICENSE 文件。
+
+所属主仓库 alibaba/spring-cloud-alibaba（https://github.com/alibaba/spring-cloud-alibaba）采用 Apache License 2.0，
+本项目已将其 LICENSE 复制为 licenses/alibaba__spring-cloud-alibaba-LICENSE；wiki 文档内容版权归原作者及阿里巴巴开源社区所有。
+
+仅供个人学习参考；如需转载或商用，请遵守 Apache-2.0 署名要求并联系原作者获得授权。

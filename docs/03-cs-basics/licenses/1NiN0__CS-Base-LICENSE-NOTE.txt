@@ -1,0 +1,7 @@
+1NiN0/CS-Base (https://github.com/1NiN0/CS-Base)
+
+原仓库未声明许可证（仓库内无 LICENSE 文件），仅供个人学习参考，版权归原作者所有。
+
+说明：本仓库是《小林 x 图解计算机基础》（小林coding，https://xiaolincoding.com/）系列文章的镜像仓库，
+收录《图解网络》《图解操作系统》等原创文章 Markdown 源文件。文章版权归原作者“小林coding”所有，
+官方声明内容为公众号原创，转载/商用需获得原作者授权。

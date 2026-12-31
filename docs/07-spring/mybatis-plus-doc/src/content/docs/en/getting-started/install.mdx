@@ -1,0 +1,137 @@
+---
+title: Installation
+sidebar:
+  order: 2
+---
+
+import LastedDependency from '@/components/LastedDependency.astro';
+
+Install MyBatis-Plus with Maven or Gradle. Spring Boot 4 and 3 require JDK 17+, while Spring Boot 2 requires JDK 8+.
+
+:::caution[Important Notes]
+Choose one starter for your Spring Boot version. Plugins such as pagination also require a SQL parser module. See the [Maven BOM](#maven-bom) examples below.
+:::
+
+## Release
+
+### Spring Boot 4 (Starting from 3.5.13)
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-spring-boot4-starter" />
+
+### Spring Boot 3
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-spring-boot3-starter" />
+
+### Spring Boot 2
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-boot-starter" />
+
+### Spring
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus" />
+
+### Solon
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-solon-plugin" />
+
+---
+
+:::caution[Important Notes]
+
+After introducing `MyBatis-Plus`, please do not reintroduce `MyBatis`, `mybatis-spring-boot-starter`, or `MyBatis-Spring` to avoid issues caused by version differences.
+
+For Spring projects without a MyBatis-Plus Spring Boot starter, add `mybatis-spring` as needed.
+
+:::
+
+## Snapshot
+
+Snapshot SNAPSHOT versions require adding the repository, and the version number is the snapshot version. [Click here to view the latest snapshot version number](https://central.sonatype.com/service/rest/repository/browse/maven-snapshots/com/baomidou/mybatis-plus/).
+
+Snapshots expire after 90 days.
+
+Maven:
+
+```xml
+<repository>
+    <id>snapshots</id>
+    <url>https://central.sonatype.com/repository/maven-snapshots/</url>
+</repository>
+```
+
+If you cannot download snapshots when using a proxy repository, please add `  !snapshots` to mirrorOf.
+
+```xml
+<mirror>
+  <id>aliyunmaven</id>
+  <mirrorOf>*,!snapshots</mirrorOf>
+  <name>Aliyun Public Repository</name>
+  <url>https://maven.aliyun.com/repository/public</url>
+</mirror>
+```
+
+Gradle:
+
+```groovy
+repositories {
+    maven { url 'https://central.sonatype.com/repository/maven-snapshots/' }
+}
+```
+
+## Choosing a JSqlParser module
+
+For plugins that parse SQL, such as pagination, add only one module from the table. On JDK 11 or later, we recommend `mybatis-plus-jsqlparser`, which follows the default JSqlParser version as you upgrade MyBatis-Plus. On JDK 8, use `mybatis-plus-jsqlparser-4.9`.
+
+In MyBatis-Plus 3.5.19, the module without a suffix pulls in `mybatis-plus-jsqlparser-5.4`. To keep the same JSqlParser version when upgrading MyBatis-Plus, choose a module with a version suffix. The suffix identifies the JSqlParser version. The module itself uses the MyBatis-Plus version.
+
+| Module | JSqlParser version | Minimum JDK |
+| --- | --- | --- |
+| `mybatis-plus-jsqlparser` | 5.4 | 11 |
+| `mybatis-plus-jsqlparser-5.4` | 5.4 | 11 |
+| `mybatis-plus-jsqlparser-5.2` | 5.2 | 11 |
+| `mybatis-plus-jsqlparser-5.0` | 5.0 | 11 |
+| `mybatis-plus-jsqlparser-4.9` | 4.9 | 8 |
+
+## Maven BOM
+
+Import `mybatis-plus-bom` to manage versions for all MyBatis-Plus modules. The examples use Spring Boot 4 and include the SQL parser module required by plugins such as pagination.
+
+- For Spring Boot 3, replace the starter with `mybatis-plus-spring-boot3-starter`.
+- For Spring Boot 2, replace the starter with `mybatis-plus-boot-starter`.
+
+### Maven
+
+```xml
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-bom</artifactId>
+            <version>3.5.19</version>
+            <type>pom</type>
+            <scope>import</scope>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
+
+<dependencies>
+    <dependency>
+        <groupId>com.baomidou</groupId>
+        <artifactId>mybatis-plus-spring-boot4-starter</artifactId>
+    </dependency>
+    <dependency>
+        <groupId>com.baomidou</groupId>
+        <artifactId>mybatis-plus-jsqlparser</artifactId>
+    </dependency>
+</dependencies>
+```
+
+### Gradle
+
+```groovy
+dependencies {
+    implementation(platform("com.baomidou:mybatis-plus-bom:3.5.19"))
+    implementation("com.baomidou:mybatis-plus-spring-boot4-starter")
+    implementation("com.baomidou:mybatis-plus-jsqlparser")
+}
+```

@@ -72,3 +72,66 @@
 
 - 各来源版权归原作者所有；其中 `progit2-zh`（CC BY-NC-SA 3.0）、`CS-Notes`（CC BY-NC-SA 4.0）、`missing-semester-cn`（CC BY-NC-SA 4.0）为**非商业性**许可，`linux-tutorial` 为 CC BY-SA 4.0，`Waking-Up` 为 GPL-3.0，`CS-Xmind-Note` 为 Apache-2.0，`linux-command` 为 MIT。
 - 本目录仅为个人学习整理之用，转载/引用请保留署名并遵守对应许可证；`CyC2018/CS-Notes` 原仓库无独立 LICENSE 文件，仅在 README 中声明许可，版权归原作者。
+
+---
+
+# 第二批补充来源（2027-01-01）
+
+本批次新增 4 个来源，仍只收纯文本（`.md` / `.txt`），不下载图片与二进制；收集时均以 `git clone --depth 1 --filter=blob:none --sparse` 克隆默认分支后筛选，未使用 `api.github.com`。
+
+## 新增汇总表
+
+| 仓库 | 链接 | 分支 | commit | License | 拷贝范围 | 文件数 | 大小 | 备注 |
+| --- | --- | --- | --- | --- | --- | ---: | ---: | --- |
+| `billie66/TLCL` | https://github.com/billie66/TLCL | `gh-pages` | `f4d81b3ce24b14b80ca5c689a8be58338d728bda` | 未声明许可证（无 LICENSE 文件） | 全部 `*.md`（39 篇：根 `README.md`、`book/chap01.md`~`chap37.md`、`tools/README.md`） | 39 | 1.4MB | 《快乐的 Linux 命令行》（The Linux Command Line）中英对照译本，共 37 章；`.html` 站点布局、`.css`、`.png`、`.rb` 工具脚本均未收录 |
+| `1NiN0/CS-Base` | https://github.com/1NiN0/CS-Base | `main` | `e8a871ed2f17d0cd5ca7af718ef3c4a1156c50d7` | 未声明许可证（无 LICENSE 文件；文章为原作者原创） | `README.md` + `network/`（41 篇）+ `os/`（33 篇）+ `cs_learn/`（4 篇） | 79 | 1.5MB | 小林coding《小林 x 图解计算机基础》镜像仓库，收录《图解网络》《图解操作系统》全文与学习路线；`mysql/`（22 篇）、`redis/`（13 篇）、`reader_nb/` 不在本主题范围未收 |
+| `riba2534/TCP-IP-NetworkNote` | https://github.com/riba2534/TCP-IP-NetworkNote | `master` | `62437b6886d0665df12813d92b0c023a53ba35fc` | README 徽章标注 MIT（仓库内无独立 LICENSE 文件） | 根 `README.md` + `ch01/`~`ch18/`、`ch24/` 各 `README.md`（共 19 篇章节笔记） | 20 | 552KB | 《TCP/IP 网络编程》（韩 · 尹圣雨）中文学习笔记；示例 C 源码（96 个 `.c`）、图片（110 个 `.png`）、`site/` 电子书站与 `.claude/`、`CLAUDE.md` 未收 |
+| `huihut/interview` | https://github.com/huihut/interview | `master` | `7a7166804a0ffc8f156e906bf4c1a94bb9f6a94b` | CC BY-NC-SA 4.0 | 全部 `*.md`（16 篇，含根 `README.md`、`README_en.md`、`docs/` 下 Docsify 副本、`STL/README.md`、`STL/STL.md`、`DesignPattern/**/README.md`、`Problems/**/README.md`）+ `LICENSE` | 17 | 758KB | C/C++ 校招基础知识总结，含操作系统、计算机网络、网络编程、数据库、数据结构与算法、链接装载库等章节；C/C++ 源码、`images/` 未收；作为可选的后端基础补充 |
+
+**第二批合计**：4 个来源，共 155 个文件、约 4.1MB；新增 4 份许可 / 许可说明文件。
+**全目录合计**（并入第一批）：11 个来源 + `licenses/`（11 份），共 1068 个文件、约 9.0MB 纯文本（`du -sh` 约 13MB，含文件系统块开销）。
+
+## 新增来源详细说明
+
+### 8. billie66/TLCL（第二批）
+- 分支：默认分支为 `master`（仅 `README.md` 一句说明），正文与章节全部在 `gh-pages` 分支，故按任务要求克隆 `gh-pages`。
+- 收录：`README.md`、`book/chap01.md`~`book/chap37.md`（共 37 章，中英对照段落，YAML front matter 中带 `title`）、`tools/README.md`（翻译辅助脚本说明，仅文字）。
+- 未收：`_layouts/*.html`、`*.css`、`images/*.png`（7 个，含书封面 / 徽标）、`.rb` 脚本、`.gitignore`。
+- 图片改写：`book/chap03/10/23.md` 中 5 处 `![](images/*.png)` 已改写为 `https://raw.githubusercontent.com/billie66/TLCL/f4d81b3ce24b14b80ca5c689a8be58338d728bda/book/images/*.png`（原仓库 `book/images/` 下存在同名图片）。
+- 许可证：原仓库无 LICENSE 文件、README 亦未声明许可；按“原仓库未声明许可证，仅供个人学习参考，版权归原作者”记录，见 `licenses/billie66__TLCL-LICENSE-NOTE.txt`。
+
+### 9. 1NiN0/CS-Base（第二批）
+- 背景：WebSearch 找到的《小林 x 图解计算机基础》(`xiaolincoding.com`) 镜像仓库；原账号 `xiaolincoding/CS-Base` 已不可访问（`git ls-remote` 报 Repository not found），故选用可验证存在的镜像 `1NiN0/CS-Base`（`main` 分支，最近提交 `e8a871ed`）。
+- 收录：根 `README.md`（官方文章目录索引，均外链 xiaolincoding.com）、`network/`（`README.md` + 1_base 3 篇 + 2_http 9 篇 + 3_tcp 23 篇 + 4_ip 3 篇 + 5_learn 2 篇）、`os/`（`README.md` + 1_hardware 7 篇 + 2_os_structure 1 篇 + 3_memory 5 篇 + 4_process 7 篇 + 5_schedule 1 篇 + 6_file_system 2 篇 + 7_device 1 篇 + 8_network_system 4 篇 + 9_linux_cmd 2 篇 + 10_learn 2 篇）、`cs_learn/`（学习路线 4 篇）。
+- 未收：`mysql/`（22 篇）、`redis/`（13 篇）、`reader_nb/`（9 篇）——属于数据库/中间件主题（见 `docs/05-database`、`06-middleware`），避免与本目录“网络 / 操作系统 / Linux / Git”主题重复；原始仓库无图片文件（文中图片均为 `cdn.xiaolincoding.com` 等绝对外链，未改写）。
+- 与已有来源的区别：`CS-Notes` / `CS-Xmind-Note` 为教材体系笔记，`Waking-Up` 为面试问答，本来源为专题讲解 + 大量原理图解文章（每篇独立 md），可作为“为什么”层面的加深。
+- 许可证：仓库无 LICENSE 文件；README 明确文章为作者“小林coding”公众号原创，转载/商用需授权，见 `licenses/1NiN0__CS-Base-LICENSE-NOTE.txt`。
+
+### 10. riba2534/TCP-IP-NetworkNote（第二批）
+- 收录：根 `README.md`（全书目录、在线阅读地址、本地编译示例代码说明）、`ch01`~`ch18` 与 `ch24` 共 19 章笔记 `README.md`。
+- 未收：`*.c`（96 个示例源码，按“只要文字”约束不收）、`images/`（110 个 `.png`）、`site/`（VitePress 电子书站源码）、`.claude/`、`CLAUDE.md`（仓库维护用 AI 配置）。
+- 图片改写：章节中 110 处 `![](images/*.png)` 原为相对章节目录的路径（原仓库图片实际位于根 `images/`，在 GitHub 上亦是坏链），已统一改写为 `https://raw.githubusercontent.com/riba2534/TCP-IP-NetworkNote/62437b68.../images/*.png`；根 `README.md` 中 110 处相对图片同步改写。共 220 处。
+- 许可证：README 顶部徽章标注 MIT 并链接仓库首页，但仓库内无 LICENSE 文件，未复制正文全文，见 `licenses/riba2534__TCP-IP-NetworkNote-LICENSE-NOTE.txt`。
+
+### 11. huihut/interview（第二批，可选）
+- 收录：根 `README.md`（中文主文档，约 152KB，含 C/C++、Effective、STL、数据结构、算法、Problems、操作系统、计算机网络、网络编程、数据库、设计模式、链接装载库等章节）、`README_en.md`（英文版）、`docs/README.md`、`docs/en.md`、`docs/_navbar.md`（Docsify 站点副本，与根 README 内容基本一致）、`STL/README.md`、`STL/STL.md`、`DesignPattern/README.md`、`DesignPattern/SingletonPattern/README.md`、`Problems/**/README.md`（7 篇）+ `LICENSE`。
+- 未收：C/C++ 源码（`.c`/`.cpp`/`.h`）、`images/`（20 个 `.png`）、`.exe` 等二进制。
+- 图片：原文使用 `https://gitee.com/huihut/interview/raw/master/images/...` 绝对外链，未改写。
+- 定位：主线为 C/C++ 校招知识总结，操作系统/网络/数据库为其中章节，故作为“后端基础补充”收录，不作为本目录网络/OS 主力资料。
+- 许可证：CC BY-NC-SA 4.0（**非商业**），`LICENSE` 已复制为 `licenses/huihut__interview-LICENSE`。
+
+## 第二批未收录候选与评估
+
+| 候选 | 评估与原因 |
+| --- | --- |
+| `xiaolincoding/CS-Base`（小林coding 原仓库） | `git ls-remote` 返回 Repository not found（原账号仓库已不可访问），改用可验证的镜像 `1NiN0/CS-Base` |
+| `huihut/interview` 的 C/C++ 源码与图片 | 按“只要文字”约束仅收 md 与 LICENSE；如需源码示例请查原仓库 |
+| `Bujiatong/TCP-IP-NetworkNote`、`WanQingGao/TCP-IP-NetworkNote` 等《TCP/IP 网络编程》笔记 | 与已收 `riba2534/TCP-IP-NetworkNote` 为同一本书的笔记，内容重复，未收 |
+| `Gaojie0621/Computer_Network`、`ZeirSor/OS_notes` 等 WebSearch 候选 | 星标与体系化程度不及 CS-Base / CS-Notes，且与已收内容重叠，未收 |
+| `CS-Base` 的 `mysql/`、`redis/`、`reader_nb/` | 属数据库 / 中间件主题，未收 |
+| 各书 PDF（TLCL PDF、xv6 中文版等） | 按约束不收录 PDF / 二进制 |
+
+## 第二批许可证与使用提醒
+
+- `huihut/interview` 为 CC BY-NC-SA 4.0（**非商业**）；`billie66/TLCL`、`1NiN0/CS-Base` 原仓库未声明许可证，`riba2534/TCP-IP-NetworkNote` 仅 README 标注 MIT 而无 LICENSE 文件，均仅限个人学习参考，版权归原作者，转载/商用请先联系原作者授权。
+- 新增许可说明文件：`licenses/billie66__TLCL-LICENSE-NOTE.txt`、`licenses/1NiN0__CS-Base-LICENSE-NOTE.txt`、`licenses/riba2534__TCP-IP-NetworkNote-LICENSE-NOTE.txt`、`licenses/huihut__interview-LICENSE`。

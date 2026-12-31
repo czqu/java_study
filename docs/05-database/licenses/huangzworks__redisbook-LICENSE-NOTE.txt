@@ -1,0 +1,17 @@
+huangzworks/redisbook —— 许可证说明（本目录未附 LICENSE 文本）
+=================================================================
+
+原仓库（https://github.com/huangzworks/redisbook ，commit 5fe4cc8e557004025d043a2d026e85bfd2f32040）
+**没有 LICENSE 文件**。仓库 README.rst 的“声明”一节写明：
+
+    “本书由 黄健宏 撰写，保留所有权利。”
+
+即《Redis 设计与实现》（第一版，网络版）书稿由作者黄健宏保留所有权利，并非
+MIT / Apache / CC 等开源许可。作者将书稿源码公开在 GitHub 与
+http://huangz.works/redisbook 供在线阅读。
+
+处理方式：
+- 本目录只在本地保留该书稿的 `.rst` 源文件供个人学习参考，**不要再分发或商用**；
+  版权归原作者黄健宏所有。
+- 仓库内 `der/` 目录是 Sphinx 主题样式（修改自 Sphinx 自带 pyramid 主题，BSD 协议），
+  不属于书稿正文，未收录。

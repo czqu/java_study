@@ -1,0 +1,7 @@
+dromara/hutool.wiki（https://github.com/dromara/hutool.wiki）
+commit: 3b66fb0f432701b4db0dde294d3e8c6331ff4f0e
+
+许可说明：
+GitHub Wiki 仓库本身未声明独立许可证（无 LICENSE 文件）。Hutool 主仓库（dromara/hutool）
+采用木兰宽松许可证第 2 版（MulanPSL-2.0），见 licenses/dromara__hutool-LICENSE。
+Wiki 无独立许可声明，仅供个人学习参考，版权归原作者。

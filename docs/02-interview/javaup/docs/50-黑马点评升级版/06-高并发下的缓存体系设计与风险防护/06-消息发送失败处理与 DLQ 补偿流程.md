@@ -1,0 +1,29 @@
+---
+slug: /hmdp-plus/cache-architecture/message-dlq-compensation
+title: "消息发送失败处理与 DLQ 补偿流程：死信队列、消息补偿、失败重试、Kafka发送失败详解"
+sidebar_label: "消息发送失败处理与 DLQ 补偿流程"
+pagination_label: "消息发送失败处理与 DLQ 补偿流程"
+description: "详细讲解MQ消息发送失败后的处理流程，包括死信队列设计、失败重试策略以及补偿机制的实现。内容进一步围绕DLQ、消息补偿、Kafka发送失败等关键主题展开。通过原理拆解、实现步骤与适用场景说明相关方案如何落地。同时补充常见问题、排查思路、项目实践建议与技术面试要点。帮助开发者建立完整知识体系，并将结论应用到系统设计与工…"
+keywords: ["死信队列", "DLQ", "消息补偿", "失败重试", "Kafka发送失败"]
+---
+
+import VipInline from '@site/src/components/VipInline';
+
+# 消息发送失败处理与 DLQ 补偿流程
+
+:::info plus 版本专属
+此章节是黑马点评 Plus 版本中专有的内容，而在整套文档中将普通版本和 Plus 版本都融合在了一起，让大家更方便的学习。
+:::
+
+**本章节是详细讲述当 MQ 消息队列发送失败后的处理流程，虽然是在广播发送清除优惠券缓存的业务上发送消息失败时处理的，但是此方案是比较通用的，也设计了死信队列的功能，所以也适用于其他业务，建议小伙伴好好理解，方便在以后工作或者面试上更好的应用。** 
+
+## 一、发送清除优惠券缓存消息失败的处理
+在上一章节讲解了使用消息发送到 Kafka 来通知消费者清除缓存，包括自己的本地缓存和 Redis 缓存，但是如果发送 Kafka 失败了呢？
+
+这里根据 MQ的发送组件，在发送失败的扩展里进行了详细的处理
+
+<img src="https://raw.githubusercontent.com/shining-stars-l/javaup/667016807930a32398ccaa67f2bba4451e4822c6/static/img/hmdp-plus/%E9%AB%98%E5%B9%B6%E5%8F%91%E4%B8%8B%E7%9A%84%E7%BC%93%E5%AD%98%E4%BD%93%E7%B3%BB%E8%AE%BE%E8%AE%A1%E4%B8%8E%E9%A3%8E%E9%99%A9/%E6%AD%BB%E4%BF%A1%E9%98%9F%E5%88%97%E6%B5%81%E7%A8%8B.png" alt="表关系" width="70%" />
+
+### 1.1 代码实现
+
+<VipInline />

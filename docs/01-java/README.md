@@ -6,7 +6,7 @@
 - 只收录 Markdown 文本（`.md`），不包含图片、PDF、视频、XMind、源码压缩包等二进制文件。
 - Markdown 中的相对图片链接已统一改写为原仓库固定 commit 的 `raw.githubusercontent.com` 链接，离线浏览时文字完整、图片需联网。
 - 所有来源均保留原仓库相对路径，并在 `SOURCES.md` 记录 commit、许可证、拷贝范围与体积。
-- 目录统计：**7 个来源**、**635 篇来源 Markdown**（加上本导航与来源清单共 637 个 md 文件）；整个目录 `du -sh` 约 **13MB**（Markdown 正文净大小约 11.3MB），远低于 40MB 上限。
+- 目录统计：**10 个来源**（第一批 7 个 + 第二批补充 3 个）、**715 篇来源 Markdown**（加上本导航与来源清单共 717 个 md 文件，另有许可证/说明文本 10 个，合计 727 个文件）；整个目录 `du -sh` 约 **14MB**（净大小约 11.8MB），远低于 60MB 上限。
 
 ---
 
@@ -21,6 +21,9 @@
 | [hollischuang/toBeTopJavaer](https://github.com/hollischuang/toBeTopJavaer)（README 声明 GPL） | 《Java 工程师成神之路》，知识条目式组织：Java 基础、面向对象、并发、JVM（类加载/内存模型/栈分配等）、设计模式，适合按知识点查漏补缺。 | [toBeTopJavaer/README.md](toBeTopJavaer/README.md) / [docs/menu.md](toBeTopJavaer/docs/menu.md) |
 | [itwanger/toBeBetterJavaer](https://github.com/itwanger/toBeBetterJavaer)（未声明许可证） | 《Java 程序员进阶之路》，本目录收 14 个 Java 核心目录：Java 概览、基础语法、基础补充（泛型/反射/注解/枚举等）、面向对象、字符串、数组、集合、异常、IO、NIO、Java 8、并发（35 篇）、JVM（29 篇）、Socket，讲解通俗、例子多。 | [toBeBetterJavaer/README.md](toBeBetterJavaer/README.md) |
 | [dunwu/javacore](https://github.com/dunwu/javacore)（CC BY-SA 4.0） | JavaCore 核心技术经验总结：基础、容器、IO、并发、JVM、面试六个分册，结构清晰、偏工程与面试问答。 | [javacore/README.md](javacore/README.md) / [JavaCore/README.md](javacore/docs/01.Java/JavaCore/README.md) |
+| [cunyu1943/JavaPark](https://github.com/cunyu1943/JavaPark)（CC BY 4.0，**第二批补充**） | 《JavaPark》Java 自学指南，本目录只收 Java 核心部分：`docs/src/javase/`（31 篇：入门、变量/运算符、流程控制、数组、面向对象、String、ArrayList、IO 流、反射、注解、static/final、抽象/接口/内部类，以及 JDBC、JUnit、Lombok、Fastjson、Mockito、Servlet 等工具入门）、`docs/src/in-action/`（4 个 Java 实战项目）、`docs/src/interview/` 中 4 篇 Java 核心面试笔记（基础/进阶/线程/异常）。偏零基础教学，与已有来源互补的是工具链与实战项目。 | [JavaPark/README.md](JavaPark/README.md) / [javase/index.md](JavaPark/docs/src/javase/index.md) |
+| [crossoverJie/JCSprout](https://github.com/crossoverJie/JCSprout)（MIT，**第二批补充**） | 《Java Core Sprout》Java 核心知识库，本目录收 `docs/` 下三个核心专题：`collections/`（ArrayList/LinkedList/HashMap/HashSet/LinkedHashMap 5 篇）、`thread/`（多线程常见问题、synchronized 原理、锁、ReentrantLock、ConcurrentHashMap、线程池、线程通信、阻塞队列、线程事故排查等 11 篇）、`jvm/`（内存划分、类加载、OOM 分析、垃圾回收、对象创建、volatile、OOM 实战、并发问题、CPU 100% 排查 9 篇）。篇幅短、偏生产排查实战。 | [JCSprout/README.md](JCSprout/README.md) |
+| [doocs/jvm](https://github.com/doocs/jvm)（CC BY-SA 4.0，**第二批补充**） | Doocs 社区《JVM 底层原理知识总结》，10 篇成体系的 JVM 专题笔记：内存结构、HotSpot 对象探秘、垃圾收集策略与算法、HotSpot 垃圾收集器、内存分配与回收策略、JVM 性能调优、类文件结构、类加载时机/过程/类加载器。适合作为 JVM 专题的精读提纲。 | [doocs-jvm/README.md](doocs-jvm/README.md) / [docs/index.md](doocs-jvm/docs/index.md) |
 
 完整来源信息（commit SHA、许可证、拷贝目录、文件数、大小、未收录候选）见 [SOURCES.md](SOURCES.md)，许可证文本见 `licenses/`。
 
@@ -38,6 +41,7 @@
 - **Java-Tutorial**：[面向对象基础](Java-Tutorial/docs/Java/basic/面向对象基础.md) · [继承、封装、多态的实现原理](Java-Tutorial/docs/Java/basic/继承、封装、多态的实现原理.md) · [Java基本数据类型](Java-Tutorial/docs/Java/basic/Java基本数据类型.md) · [string和包装类](Java-Tutorial/docs/Java/basic/string和包装类.md) · [反射](Java-Tutorial/docs/Java/basic/反射.md) · [泛型](Java-Tutorial/docs/Java/basic/泛型.md) · [Java注解和最佳实践](Java-Tutorial/docs/Java/basic/Java注解和最佳实践.md) · [Java异常](Java-Tutorial/docs/Java/basic/Java异常.md) · [枚举类](Java-Tutorial/docs/Java/basic/枚举类.md) · [深入理解内部类](Java-Tutorial/docs/Java/basic/深入理解内部类.md) · [序列化和反序列化](Java-Tutorial/docs/Java/basic/序列化和反序列化.md) · [Java中的Class类和Object类](Java-Tutorial/docs/Java/basic/Java中的Class类和Object类.md)
 - **toBeTopJavaer**：[Java 基础条目索引](toBeTopJavaer/docs/basics/java-basic/README.md)（内包含大量单点问答：注解/反射/代理/异常/枚举/序列化/SPI/装箱拆箱等） · [面向对象分册](toBeTopJavaer/docs/basics/object-oriented/object-oriented-vs-procedure-oriented.md)
 - **toBeBetterJavaer**：[Java 概览](toBeBetterJavaer/docs/src/overview/what-is-java.md) · [基础语法](toBeBetterJavaer/docs/src/basic-grammar/basic-data-type.md) · [基础补充（泛型/反射/注解/枚举/深浅拷贝等）](toBeBetterJavaer/docs/src/basic-extra-meal/annotation.md) · [面向对象](toBeBetterJavaer/docs/src/oo/encapsulation-inheritance-polymorphism.md) · [字符串](toBeBetterJavaer/docs/src/string/string-source.md) · [数组](toBeBetterJavaer/docs/src/array/array.md) · [异常处理](toBeBetterJavaer/docs/src/exception/gailan.md)
+- **JavaPark**（第二批）：[Java 基础目录](JavaPark/docs/src/javase/index.md) —— [变量与数据类型](JavaPark/docs/src/javase/20220704-variable-and-datatype.md) · [操作符](JavaPark/docs/src/javase/20220706-operator.md) · [控制流程](JavaPark/docs/src/javase/20220707-control-process.md) · [数组操作](JavaPark/docs/src/javase/20220708-how-to-operate-array.md) · [面向对象（1）](JavaPark/docs/src/javase/20220709-oop-1.md) · [类的相关知识](JavaPark/docs/src/javase/20220710-oop-2.md) · [包和 jar](JavaPark/docs/src/javase/20220711-oop-3.md) · [String 详解](JavaPark/docs/src/javase/20220713-string.md) · [反射机制](JavaPark/docs/src/javase/20220716-reflection.md) · [注解](JavaPark/docs/src/javase/20220721-annotations.md) · [static 与 final](JavaPark/docs/src/javase/20221203-oop-advance.md) · [抽象、接口和内部类](JavaPark/docs/src/javase/20221211-abstract.md)
 
 ### 2. 集合容器
 
@@ -47,6 +51,7 @@
 - **Java-Tutorial**：[Java集合类总结](Java-Tutorial/docs/Java/collection/Java集合类总结.md) · [HashMap和HashTable](Java-Tutorial/docs/Java/collection/Java集合详解：HashMap和HashTable.md) · [TreeMap和红黑树](Java-Tutorial/docs/Java/collection/Java集合详解：TreeMap和红黑树.md) · [ArrayList、Vector与Stack](Java-Tutorial/docs/Java/collection/Java集合详解：一文读懂ArrayList,Vector与Stack使用方法和实现原理.md) · [LinkedHashMap和LRU缓存](Java-Tutorial/docs/Java/collection/Java集合详解：深入理解LinkedHashMap和LRU缓存.md) · [HashSet、TreeSet与LinkedHashSet](Java-Tutorial/docs/Java/collection/Java集合详解：HashSet，TreeSet与LinkedHashSet.md) · [Queue和LinkedList](Java-Tutorial/docs/Java/collection/Java集合详解：Queue和LinkedList.md) · [Iterator、fail-fast机制与比较器](Java-Tutorial/docs/Java/collection/Java集合详解：Iterator，fail-fast机制与比较器.md) · [集合类细节精讲](Java-Tutorial/docs/Java/collection/Java集合详解：Java集合类细节精讲.md)
 - **toBeTopJavaer**：[Java 基础条目索引](toBeTopJavaer/docs/basics/java-basic/README.md)（含 `HashMap-HashTable-ConcurrentHashMap.md`、`arraylist-vs-linkedlist-vs-vector.md`、`CopyOnWriteArrayList.md`、`ConcurrentSkipListMap.md`、`fail-fast-vs-fail-safe.md` 等） · [集合专题（toBeBetterJavaer）](toBeBetterJavaer/docs/src/collection/gailan.md)
 - **toBeBetterJavaer**：`docs/src/collection/` 下 16 篇：[概览](toBeBetterJavaer/docs/src/collection/gailan.md) · [ArrayList](toBeBetterJavaer/docs/src/collection/arraylist.md) · [LinkedList](toBeBetterJavaer/docs/src/collection/linkedlist.md) · [HashMap](toBeBetterJavaer/docs/src/collection/hashmap.md) · [LinkedHashMap](toBeBetterJavaer/docs/src/collection/linkedhashmap.md) · [TreeMap](toBeBetterJavaer/docs/src/collection/treemap.md) · [WeakHashMap](toBeBetterJavaer/docs/src/collection/WeakHashMap.md) · [PriorityQueue](toBeBetterJavaer/docs/src/collection/PriorityQueue.md) · [ArrayDeque](toBeBetterJavaer/docs/src/collection/arraydeque.md) · [Stack](toBeBetterJavaer/docs/src/collection/stack.md) · [泛型](toBeBetterJavaer/docs/src/collection/generic.md) · [fail-fast](toBeBetterJavaer/docs/src/collection/fail-fast.md) · [迭代器](toBeBetterJavaer/docs/src/collection/iterator-iterable.md)
+- **JCSprout**（第二批）：[ArrayList/Vector](JCSprout/docs/collections/ArrayList.md) · [LinkedList](JCSprout/docs/collections/LinkedList.md) · [HashMap](JCSprout/docs/collections/HashMap.md) · [HashSet](JCSprout/docs/collections/HashSet.md) · [LinkedHashMap](JCSprout/docs/collections/LinkedHashMap.md)
 
 ### 3. IO / NIO / 网络
 
@@ -56,6 +61,7 @@
 - **Java-Tutorial**：[Java网络与NIO总结](Java-Tutorial/docs/Java/network/Java网络与NIO总结.md) · [IO模型与Java网络编程模型](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：IO模型与Java网络编程模型.md) · [JAVA中原生的socket通信机制](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：JAVA中原生的socket通信机制.md) · [Buffer、Channel和Selector](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：浅析NIO包中的Buffer、Channel和Selector.md) · [Java NIO一步步构建IO多路复用](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：JavaNIO一步步构建IO多路复用的请求模型.md) · [非阻塞IO和异步IO](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：Java非阻塞IO和异步IO.md) · [mmap和DirectBuffer](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：浅析mmap和DirectBuffer.md) · [Linux Epoll实现原理](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：LinuxEpoll实现原理详解.md) · [Linux中Selector的实现原理](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：浅谈Linux中Selector的实现原理.md) · [Netty 框架](Java-Tutorial/docs/Java/network/Java网络编程与NIO详解：基于NIO的网络编程框架Netty.md)
 - **toBeBetterJavaer**：`docs/src/io/`（[IO 概述](toBeBetterJavaer/docs/src/io/shangtou.md)、[字节流与字符流](toBeBetterJavaer/docs/src/io/char-byte.md)、[stream](toBeBetterJavaer/docs/src/io/stream.md)、[reader-writer](toBeBetterJavaer/docs/src/io/reader-writer.md)、[buffer](toBeBetterJavaer/docs/src/io/buffer.md)、[序列化](toBeBetterJavaer/docs/src/io/serialize.md)、[Serializable](toBeBetterJavaer/docs/src/io/Serializbale.md)、[transient](toBeBetterJavaer/docs/src/io/transient.md)、[文件与路径](toBeBetterJavaer/docs/src/io/file-path.md) 等 11 篇）；`docs/src/nio/`（[BIO/NIO/AIO](toBeBetterJavaer/docs/src/nio/BIONIOAIO.md)、[模型](toBeBetterJavaer/docs/src/nio/moxing.md)、[Buffer/Channel](toBeBetterJavaer/docs/src/nio/buffer-channel.md)、[NIO 网络编程](toBeBetterJavaer/docs/src/nio/network-connect.md)、[Paths/Files](toBeBetterJavaer/docs/src/nio/paths-files.md)、[NIO 为什么更好](toBeBetterJavaer/docs/src/nio/nio-better-io.md) 等 6 篇）；`docs/src/socket/`（[socket](toBeBetterJavaer/docs/src/socket/socket.md)、[http](toBeBetterJavaer/docs/src/socket/http.md)、[网络基础](toBeBetterJavaer/docs/src/socket/network-base.md)）
 - **toBeTopJavaer**：[Java 基础条目索引](toBeTopJavaer/docs/basics/java-basic/README.md) 中包含 `bio-vs-nio-vs-aio.md`、`block-vs-non-blocking.md`、`byte-stream-vs-character-stream.md`、`convert-bytestream-characterstream.md` 等 IO 单点条目
+- **JavaPark**（第二批）：[输入输出流](JavaPark/docs/src/javase/20220715-in-out-stream.md)（另有 [JDBC 入门](JavaPark/docs/src/javase/20220717-jdbc-introduction.md)、[Servlet](JavaPark/docs/src/javase/20200521-servlet.md) 等相邻内容）
 
 ### 4. 并发编程（线程、锁、JMM、CAS/AQS、线程池、并发容器、虚拟线程）
 
@@ -69,6 +75,7 @@
 - **Java-Tutorial**：[Java并发编程学习总结](Java-Tutorial/docs/Java/concurrency/Java并发编程学习总结.md) · [并发基础与Java多线程](Java-Tutorial/docs/Java/concurrency/Java并发指南：并发基础与Java多线程.md) · [并发三大问题与volatile/CAS](Java-Tutorial/docs/Java/concurrency/Java并发指南：并发三大问题与volatile关键字，CAS操作.md) · [JMM总结](Java-Tutorial/docs/Java/concurrency/Java并发指南：Java内存模型JMM总结.md) · [深入理解JMM](Java-Tutorial/docs/Java/concurrency/Java并发指南：深入理解Java内存模型JMM.md) · [Lock和synchronized](Java-Tutorial/docs/Java/concurrency/Java并发指南：Java中的锁Lock和synchronized.md) · [JUC核心类AQS详解](Java-Tutorial/docs/Java/concurrency/Java并发指南：JUC的核心类AQS详解.md) · [AQS共享模式与并发工具类](Java-Tutorial/docs/Java/concurrency/Java并发指南：AQS共享模式与并发工具类的实现.md) · [AQS公平锁与非公平锁、Condition](Java-Tutorial/docs/Java/concurrency/Java并发指南：AQS中的公平锁与非公平锁，Condtion.md) · [读写锁源码分析](Java-Tutorial/docs/Java/concurrency/Java并发指南：Java读写锁ReentrantReadWriteLock源码分析.md) · [线程池设计思想及源码](Java-Tutorial/docs/Java/concurrency/Java并发指南：深度解读Java线程池设计思想及源码实现.md) · [阻塞队列BlockingQueue](Java-Tutorial/docs/Java/concurrency/Java并发指南：解读Java阻塞队列BlockingQueue.md) · [ConcurrentHashMap全解析](Java-Tutorial/docs/Java/concurrency/Java并发指南：Java中的HashMap和ConcurrentHashMap全解析.md) · [ForkJoin与工作窃取](Java-Tutorial/docs/Java/concurrency/Java并发指南：ForkJoin并发框架与工作窃取算法剖析.md) · [Unsafe与LockSupport](Java-Tutorial/docs/Java/concurrency/Java并发指南：JUC中常用的Unsafe和Locksupport.md)
 - **toBeTopJavaer**：[并发编程分册](toBeTopJavaer/docs/basics/concurrent-coding/thread.md)（线程创建、状态、调度、优先级、守护线程、synchronized、volatile、线程安全、死锁、为什么不建议用 Executors 等 20 余篇）
 - **toBeBetterJavaer**：[并发专题 readme](toBeBetterJavaer/docs/src/thread/readme.md)（`docs/src/thread/` 共 35 篇：线程基础、ThreadLocal、synchronized、volatile、锁、ReentrantLock、AQS、CAS、原子类、线程池、阻塞队列、并发容器、ForkJoin、CompletableFuture、生产者消费者等）
+- **JCSprout**（第二批，`docs/thread/` 11 篇，偏原理与排查）：[多线程常见问题](JCSprout/docs/thread/Thread-common-problem.md) · [synchronized 原理](JCSprout/docs/thread/Synchronize.md) · [多线程三大核心](JCSprout/docs/thread/Threadcore.md) · [对锁的一些认知](JCSprout/docs/thread/Java-lock.md) · [ReentrantLock 原理](JCSprout/docs/thread/ReentrantLock.md) · [ConcurrentHashMap 原理](JCSprout/docs/thread/ConcurrentHashMap.md) · [线程池使用](JCSprout/docs/thread/ThreadPoolExecutor.md) · [线程通信](JCSprout/docs/thread/thread-communication.md) · [线程池细节](JCSprout/docs/thread/thread-gone2.md) · [阻塞队列](JCSprout/docs/thread/ArrayBlockingQueue.md)
 
 ### 5. JVM（内存区域、类加载、垃圾回收、字节码、JIT、调优工具与故障排查）
 
@@ -78,6 +85,8 @@
 - **Java-Tutorial**：[JVM总结](Java-Tutorial/docs/Java/JVM/JVM总结.md) · [JVM内存结构与消失的永久代](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：JVM内存的结构与消失的永久代.md) · [JVM垃圾回收基本原理和算法](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：JVM垃圾回收基本原理和算法.md) · [垃圾回收器详解](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：垃圾回收器详解.md) · [再谈四种引用及GC实践](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：再谈四种引用及GC实践.md) · [深入理解类加载机制](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：深入理解JVM类加载机制.md) · [JNDI、OSGI、Tomcat类加载器](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：JNDI，OSGI，Tomcat类加载器实现.md) · [字节码介绍与解析](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：Java字节码介绍与解析实践.md) · [虚拟机字节码执行引擎](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：虚拟机字节码执行引擎.md) · [编译期优化与运行期优化](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：Java的编译期优化与运行期优化.md) · [Java内存异常原理与实践](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：Java内存异常原理与实践.md) · [JVM常用参数及调优实践](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：JVM常用参数以及调优实践.md) · [GC调优思路与常用工具](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：GC调优思路与常用工具.md) · [JVM监控工具与诊断实践](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：JVM监控工具与诊断实践.md) · [VisualVM介绍与实战](Java-Tutorial/docs/Java/JVM/深入理解JVM虚拟机：JVM性能管理神器VisualVM介绍与实战.md)
 - **toBeTopJavaer**：[JVM 分册](toBeTopJavaer/docs/basement/jvm/runtime-area.md)（运行时内存区域、内存模型、父子委派类加载机制及打破方式、模块化、栈分配等 14 篇）
 - **toBeBetterJavaer**：[JVM 专题 readme](toBeBetterJavaer/docs/src/jvm/readme.md)（`docs/src/jvm/` 共 29 篇：JVM 是什么、内存结构、对象位置、栈帧、字节码、类文件结构、类加载、GC、垃圾回收器、JIT、编译、Arthas、HSDB、OOM、CPU 100%、线上问题工具等）
+- **JCSprout**（第二批，`docs/jvm/` 9 篇）：[运行时内存划分](JCSprout/docs/jvm/MemoryAllocation.md) · [类加载机制](JCSprout/docs/jvm/ClassLoad.md) · [OOM 分析](JCSprout/docs/jvm/OOM-analysis.md) · [垃圾回收](JCSprout/docs/jvm/GarbageCollection.md) · [对象的创建与内存分配](JCSprout/docs/jvm/newObject.md) · [volatile 关键字](JCSprout/docs/jvm/volatile.md) · [OOM 排查实战](JCSprout/docs/jvm/OOM-Disruptor.md) · [HashSet 并发问题](JCSprout/docs/jvm/JVM-concurrent-HashSet-problem.md) · [CPU 100% 排查](JCSprout/docs/jvm/cpu-percent-100.md)
+- **doocs/jvm**（第二批，10 篇体系化专题）：[JVM 内存结构](doocs-jvm/docs/01-jvm-memory-structure.md) · [HotSpot 虚拟机对象探秘](doocs-jvm/docs/02-hotspot-jvm-object.md) · [垃圾收集策略与算法](doocs-jvm/docs/03-gc-algorithms.md) · [HotSpot 垃圾收集器](doocs-jvm/docs/04-hotspot-gc.md) · [内存分配与回收策略](doocs-jvm/docs/05-memory-allocation-gc.md) · [JVM 性能调优](doocs-jvm/docs/06-jvm-performance-tuning.md) · [类文件结构](doocs-jvm/docs/07-class-structure.md) · [类加载的时机](doocs-jvm/docs/08-load-class-time.md) · [类加载的过程](doocs-jvm/docs/09-load-class-process.md) · [类加载器](doocs-jvm/docs/10-class-loader.md)
 
 ### 6. Java 新特性（Java 8 ~ Java 26）
 
@@ -93,6 +102,8 @@
 - **javacore**：[面试分册入口](javacore/docs/01.Java/JavaCore/面试/README.md)（基础一/二/三、容器一/二/三、并发一/二/三、虚拟机一/二，共 12 篇）
 - **toBeTopJavaer**：[menu.md](toBeTopJavaer/docs/menu.md) 为全书知识清单，可按条目自测
 - **toBeBetterJavaer**：[字符串常见问题](toBeBetterJavaer/docs/src/string/equals.md) 等各篇多为面试问答体裁
+- **JavaPark**（第二批）：[Java 基础面试知识点](JavaPark/docs/src/interview/20240201-java-basic.md) · [Java 进阶面试知识点（异常/集合/泛型等）](JavaPark/docs/src/interview/20240203-java-advanced.md) · [多线程面试](JavaPark/docs/src/interview/20210629-thread.md) · [异常面试](JavaPark/docs/src/interview/20210528-exception.md)
+- **JCSprout**（第二批）：以「生产问题排查 + 原理」为主，见上述 `docs/jvm/` 与 `docs/thread/` 各篇
 
 ---
 
@@ -122,7 +133,10 @@
 ├── Java-Tutorial/            # ReadMe.md + docs/Java/{basic,collection,concurrency,JVM,network,design-parttern}
 ├── toBeTopJavaer/            # README.md + docs/{basics,basement,advance,menu.md,_sidebar.md,...}
 ├── toBeBetterJavaer/         # README.md + docs/src/{overview,basic-grammar,...,thread,jvm}
-└── javacore/                 # README.md + docs/01.Java/JavaCore/{基础,容器,IO,并发,JVM,面试}
+├── javacore/                 # README.md + docs/01.Java/JavaCore/{基础,容器,IO,并发,JVM,面试}
+├── JavaPark/                 # 第二批：README.md + docs/src/{javase,in-action,interview}
+├── JCSprout/                 # 第二批：README.md + docs/{collections,thread,jvm}
+└── doocs-jvm/                # 第二批：README.md + docs/（10 篇 JVM 专题）
 ```
 
 ---
@@ -133,5 +147,6 @@
 - **未声明许可证**的来源（h2pl/Java-Tutorial、itwanger/toBeBetterJavaer，以及仅 README 声明 GPL 的 hollischuang/toBeTopJavaer）版权归原作者所有，**仅供个人学习参考**，不要用于商业用途或二次分发。
 - **CyC2018/CS-Notes** 采用 CC BY-NC-SA 4.0（署名-非商业性使用-相同方式共享），引用或演绎需署名并相同方式共享。
 - **Snailclimb/JavaGuide** 为 Apache-2.0，**RedSpider1/concurrent** 为 MIT，**dunwu/javacore** 为 CC BY-SA 4.0；使用/转载时请遵守相应许可并保留署名。
+- 第二批补充：**cunyu1943/JavaPark** 为 CC BY 4.0，**crossoverJie/JCSprout** 为 MIT，**doocs/jvm** 为 CC BY-SA 4.0（均已在 `licenses/` 保留许可证文本）。
 - 图片未下载到本仓库，Markdown 中的图片链接指向原仓库固定 commit 的 raw 地址；如遇图片无法访问，请以对应原仓库为准。
 - 部分来源的根 README 是仓库总目录，可能包含未收录主题（如数据库、Spring、分布式等）的链接，属正常现象；请在本目录内按主题导航阅读。

@@ -1,0 +1,7 @@
+riba2534/TCP-IP-NetworkNote (https://github.com/riba2534/TCP-IP-NetworkNote)
+
+原仓库未提供独立 LICENSE 文件；仓库 README 顶部徽章标注 license 为 MIT
+（https://github.com/riba2534/TCP-IP-NetworkNote），但仓库内未附 MIT 许可全文，
+故仅按 README 声明记录，仅供个人学习参考，版权归原作者所有。
+
+说明：内容为韩国尹圣雨《TCP/IP 网络编程》一书的中文学习笔记，转载转载请注明原作者（riba2534）。

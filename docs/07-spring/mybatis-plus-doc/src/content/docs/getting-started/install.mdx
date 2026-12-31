@@ -1,0 +1,138 @@
+---
+title: 安装
+description: MyBatis-Plus 安装指南，支持 Spring Boot 4、Spring Boot 3 和 Spring Boot 2。使用 Maven 或 Gradle 快速集成 MyBatis-Plus 到你的项目中。
+sidebar:
+  order: 2
+---
+
+import LastedDependency from '@/components/LastedDependency.astro';
+
+使用 Maven 或 Gradle 安装 MyBatis-Plus。Spring Boot 4 和 3 需要 JDK 17+，Spring Boot 2 需要 JDK 8+。
+
+:::caution[注意事项]
+请按项目使用的 Spring Boot 版本选择一个 Starter。分页等插件还需额外引入 SQL 解析模块，见下方 [Maven BOM](#maven-bom) 示例。
+:::
+
+## Release
+
+### Spring Boot 4 (自3.5.13开始)
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-spring-boot4-starter" />
+
+### Spring Boot 3
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-spring-boot3-starter" />
+
+### Spring Boot 2
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-boot-starter" />
+
+### Spring
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus" />
+
+### Solon
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-solon-plugin" />
+
+---
+
+:::caution[注意事项]
+
+引入 `MyBatis-Plus` 之后请不要再次引入 `MyBatis` 以及 `mybatis-spring-boot-starter`和`MyBatis-Spring`，以避免因版本差异导致的问题。
+
+在 Spring 项目中，如果未使用 MyBatis-Plus 的 Spring Boot Starter，请按需引入 `mybatis-spring`。
+
+:::
+
+## Snapshot
+
+快照 SNAPSHOT 版本需要添加仓库，且版本号为快照版本 [点击查看最新快照版本号](https://central.sonatype.com/service/rest/repository/browse/maven-snapshots/com/baomidou/mybatis-plus/)。
+
+快照版本的有效期为 90 天。
+
+Maven：
+
+```xml
+<repository>
+    <id>snapshots</id>
+    <url>https://central.sonatype.com/repository/maven-snapshots/</url>
+</repository>
+```
+
+当使用代理仓库无法下载快照时，请在 mirrorOf 中加上 `  !snapshots`。
+
+```xml
+<mirror>
+  <id>aliyunmaven</id>
+  <mirrorOf>*,!snapshots</mirrorOf>
+  <name>阿里云公共仓库</name>
+  <url>https://maven.aliyun.com/repository/public</url>
+</mirror>
+```
+
+Gradle：
+
+```groovy
+repositories {
+    maven { url 'https://central.sonatype.com/repository/maven-snapshots/' }
+}
+```
+
+## 选择 JSqlParser 模块
+
+使用分页等需要解析 SQL 的插件时，只需引入下表中的一个模块。JDK 11 及以上推荐使用 `mybatis-plus-jsqlparser`，它会随 MyBatis-Plus 升级跟进默认的 JSqlParser 版本。JDK 8 请使用 `mybatis-plus-jsqlparser-4.9`。
+
+以 MyBatis-Plus 3.5.19 为例，无后缀模块默认引入 `mybatis-plus-jsqlparser-5.4`。如果希望升级 MyBatis-Plus 时保持 JSqlParser 版本不变，请直接选择带版本后缀的模块。后缀表示 JSqlParser 版本，模块本身的版本号与 MyBatis-Plus 一致。
+
+| 模块 | JSqlParser 版本 | 最低 JDK |
+| --- | --- | --- |
+| `mybatis-plus-jsqlparser` | 5.4 | 11 |
+| `mybatis-plus-jsqlparser-5.4` | 5.4 | 11 |
+| `mybatis-plus-jsqlparser-5.2` | 5.2 | 11 |
+| `mybatis-plus-jsqlparser-5.0` | 5.0 | 11 |
+| `mybatis-plus-jsqlparser-4.9` | 4.9 | 8 |
+
+## Maven BOM
+
+导入 `mybatis-plus-bom` 后，无需为各个 MyBatis-Plus 模块单独指定版本。以下示例使用 Spring Boot 4，并引入分页等插件所需的 SQL 解析模块。
+
+- Spring Boot 3 项目将 Starter 替换为 `mybatis-plus-spring-boot3-starter`。
+- Spring Boot 2 项目将 Starter 替换为 `mybatis-plus-boot-starter`。
+
+### Maven
+
+```xml
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-bom</artifactId>
+            <version>3.5.19</version>
+            <type>pom</type>
+            <scope>import</scope>
+        </dependency>
+    </dependencies>
+</dependencyManagement>
+
+<dependencies>
+    <dependency>
+        <groupId>com.baomidou</groupId>
+        <artifactId>mybatis-plus-spring-boot4-starter</artifactId>
+    </dependency>
+    <dependency>
+        <groupId>com.baomidou</groupId>
+        <artifactId>mybatis-plus-jsqlparser</artifactId>
+    </dependency>
+</dependencies>
+```
+
+### Gradle
+
+```groovy
+dependencies {
+    implementation(platform("com.baomidou:mybatis-plus-bom:3.5.19"))
+    implementation("com.baomidou:mybatis-plus-spring-boot4-starter")
+    implementation("com.baomidou:mybatis-plus-jsqlparser")
+}
+```

@@ -1,0 +1,3 @@
+geekcompany/ResumeSample
+原仓库未提供 LICENSE / COPYING 文件；README 注明简历模板由「AI职业顾问 职小兔」提供，未声明开源许可证。
+仅作个人学习参考收录，版权归原作者所有，商用或再分发前请自行确认授权。

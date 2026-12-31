@@ -1,0 +1,39 @@
+[[delayed-message-exchange]]
+= Delayed Message Delivery
+
+== Native delivery time with RabbitMQ 4.4+
+
+Starting with RabbitMQ 4.4, quorum queues support producer-scheduled delayed delivery without an exchange plugin.
+Set `x-opt-delivery-time` to an absolute Unix timestamp in milliseconds.
+The broker routes and stores the message when it is published, but does not make it available to consumers until the specified time.
+
+The `MessageProperties` API accepts the delivery time as an `Instant` or epoch-millisecond value:
+
+[source, java]
+----
+rabbitTemplate.convertAndSend("orders", "payload", message -> {
+    message.getMessageProperties().setDeliveryTime(Instant.now().plus(Duration.ofMinutes(15)));
+    return message;
+});
+----
+
+You can also use `setDeliveryTime(long)` when the timestamp is already available in milliseconds.
+`RabbitTemplate` sends the value as the `x-opt-delivery-time` header over AMQP 0-9-1.
+xref:rabbitmq-amqp-client.adoc[`RabbitAmqpTemplate`] sends it as the `x-opt-delivery-time` message annotation over AMQP 1.0.
+Both templates encode the value as an AMQP `long`.
+When the broker includes the delivery time on a received message, you can read it with `getDeliveryTime()` or `getDeliveryTimeEpochMillis()`.
+Ensure that the message is routed to a quorum queue; this feature requires RabbitMQ 4.4 or later and does not apply to classic queues.
+For AMQP 1.0, the `x-opt-delivery-time` message annotation is defined by the https://docs.oasis-open.org/amqp/schdmsg/v1.0/schdmsg-v1.0.html[OASIS scheduling extension].
+
+== Legacy delayed-message-exchange plugin
+
+The delayed-message-exchange plugin uses a different mechanism: `x-delay` is a relative delay on an `x-delayed-message` exchange.
+This plugin is no longer maintained.
+Its `MessageProperties#setDelayLong`, `Exchange#isDelayed`, exchange builder `delayed()` and `@Exchange#delayed` APIs are deprecated for removal as of Spring AMQP 4.2.
+They remain available for existing applications, but do not provide native quorum-queue delayed delivery and are not converted automatically to `x-opt-delivery-time`.
+
+For RabbitMQ versions before 4.4 that still use this plugin, `setDelayLong(long)` continues to set the `x-delay` header.
+`getReceivedDelayLong()` reports the delay returned by the plugin.
+Do not use these APIs for native delayed messages.
+
+

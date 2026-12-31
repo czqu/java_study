@@ -1,0 +1,5 @@
+gouthampradhan/leetcode
+https://github.com/gouthampradhan/leetcode
+
+原仓库未声明许可证（仓库根目录无 LICENSE 文件，README 亦无许可声明）。
+仅供个人学习参考，版权归原作者所有，请勿用于商业用途或二次分发。

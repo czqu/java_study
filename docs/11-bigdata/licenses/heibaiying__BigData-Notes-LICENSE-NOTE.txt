@@ -1,0 +1,5 @@
+来源：https://github.com/heibaiying/BigData-Notes （commit: 3898939aca387c25b3eb4e51ef49dfccca8543ed）
+本目录收录其 README.md 与 notes/ 下全部 Markdown 笔记（共 101 篇）。
+
+许可情况：原仓库根目录未提供 LICENSE 文件，README 中也未声明开源许可证。
+原仓库未声明许可证，仅供个人学习参考，版权归原作者所有。

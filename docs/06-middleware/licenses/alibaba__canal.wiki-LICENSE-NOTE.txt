@@ -1,0 +1,4 @@
+来源：https://github.com/alibaba/canal.wiki.git（GitHub Wiki 仓库，commit eb5dc71079ab291dcc290e36d86d603c1aad45c4）
+说明：该 Wiki 仓库根目录未包含 LICENSE / NOTICE 等许可证文件，未单独声明内容许可。
+主代码仓库 alibaba/canal 采用 Apache License 2.0（见 licenses/alibaba__canal-LICENSE）。
+本目录收录的 Wiki 文字内容仅供个人学习参考，版权归原作者及 Canal 社区所有。

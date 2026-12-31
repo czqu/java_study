@@ -1,0 +1,2891 @@
+---
+title: Conditional Constructor
+sidebar:
+  order: 4
+---
+import Badge from "@/components/Badge.astro";
+import { Tabs, TabItem } from "@astrojs/starlight/components";
+
+MyBatis-Plus provides a powerful set of conditional constructors (Wrapper) for building complex database query conditions. The Wrapper classes allow developers to construct query conditions using a chainable method call approach, eliminating the need to write verbose SQL statements. This improves development efficiency and reduces the risk of SQL injection.
+
+In MyBatis-Plus, the Wrapper class is the core tool for building query and update conditions. Here are the main Wrapper classes and their functions:
+
+- **AbstractWrapper**: This is an abstract base class that provides methods and properties common to all Wrapper classes. It defines the basic logic for condition construction, including fields (column), values (value), operators (condition), and more. All QueryWrapper, UpdateWrapper, LambdaQueryWrapper, and LambdaUpdateWrapper classes inherit from AbstractWrapper.
+
+- **QueryWrapper**: Specifically designed for constructing query conditions, it supports basic operations like equals, not equals, greater than, less than, and various other common operations. It allows you to add multiple query conditions using a chainable approach and supports combining `and` and `or` logic.
+
+- **UpdateWrapper**: Used for constructing update conditions, allowing you to specify criteria when updating data. Similar to QueryWrapper, it also supports chainable calls and logical combinations. Using UpdateWrapper enables you to directly set update fields and conditions without creating an entity object.
+
+- **LambdaQueryWrapper**: This is a Lambda expression-based query condition constructor. It references entity class properties through Lambda expressions, thereby avoiding hard-coded field names. This approach improves code readability and maintainability, especially when field names might change.
+
+- **LambdaUpdateWrapper**: Similar to LambdaQueryWrapper, LambdaUpdateWrapper is a Lambda expression-based update condition constructor. It allows you to use Lambda expressions to specify update fields and conditions, similarly avoiding the issue of hard-coded field names.
+
+## Feature Details
+
+MyBatis-Plus's Wrapper class is a key tool for building complex query and update conditions. It allows you to construct SQL WHERE clauses using a chainable method call approach, providing great flexibility and convenience.
+
+The following are tips and considerations for using Wrapper features.
+
+:::note[Tips]
+
+**Conditional Logic**: Wrapper methods typically accept a `boolean` parameter that determines whether the condition is added to the final SQL. For example:
+
+```java
+queryWrapper.like(StringUtils.isNotBlank(name), Entity::getName, name)
+            .eq(age != null && age >= 0, Entity::getAge, age);
+```
+
+**Default Behavior**: If you don't explicitly provide a `boolean` parameter to a method, it defaults to `true`, meaning the condition is always added to the SQL.
+
+**Generic Parameters**: The Wrapper class is a generic class where `Param` typically refers to a Wrapper subclass instance, such as QueryWrapper, UpdateWrapper, etc.
+
+**Field References**: In LambdaWrapper, `R` represents a function that references an entity class property, such as `Entity::getId`. In regular Wrapper classes, `R` represents the database column name.
+
+**Field Name Considerations**: When the concrete type of `R` is `String`, it represents the database column name, not the entity class field name. If the column name is a database keyword, you need to wrap it with escape characters.
+
+**Collection Parameters**: If a method parameter is a `Map` or `List`, and it's empty, the corresponding SQL condition won't be added to the final SQL.
+
+**Learning Resources**: If you're unfamiliar with functional programming concepts, you can refer to [learning resources](https://www.jianshu.com/p/613a6118e2e0) for study.
+
+:::
+
+:::danger[Important Notes]
+
+**Wrapper in RPC Calls**: We do not support or recommend transmitting Wrapper objects in RPC calls. Wrapper objects typically contain substantial information and are not suitable as transport objects. The correct approach is to define a DTO (Data Transfer Object) for transmission, then have the called party perform operations based on the DTO.
+
+**Maintainability**: Avoid using Map to receive values in the Controller layer. While convenient during development, this practice makes subsequent maintenance difficult.
+
+**Issue Reporting**: We do not accept any issues or pull requests related to errors when transmitting Wrappers in RPC calls.
+
+**Security**: For the field section in `QueryWrapper` and `UpdateWrapper`, if you allow `frontend-passed SQL fragments`, this may lead to `SQL injection risks` that require validation. See more at [Preventing Security Vulnerabilities](https://baomidou.com/reference/about-cve/).
+
+:::
+
+:::caution[Wrapper Class Explanation]
+
+QueryWrapper (LambdaQueryWrapper) and UpdateWrapper (LambdaUpdateWrapper) parent class  
+Used to generate SQL WHERE conditions, the entity property is also used to generate SQL WHERE conditions  
+Note: The WHERE conditions generated by the entity and those generated using various APIs have **no correlation behavior**
+
+:::
+
+### allEq
+
+The `allEq` method is one of the methods in MyBatis-Plus used to build query conditions. It allows you to set equality conditions for multiple fields using a `Map`.
+
+#### Usage Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets equality conditions for all fields. If a field value is null, the null2IsNull parameter determines whether to set it as IS NULL.
+allEq(Map<String, Object> params)
+allEq(Map<String, Object> params, boolean null2IsNull)
+allEq(boolean condition, Map<String, Object> params, boolean null2IsNull)
+
+// Sets equality conditions for all fields. The filter predicate determines which fields should be included. If a field value is null, the null2IsNull parameter determines whether to set it as IS NULL.
+allEq(BiPredicate<String, Object> filter, Map<String, Object> params)
+allEq(BiPredicate<String, Object> filter, Map<String, Object> params, boolean null2IsNull)
+allEq(boolean condition, BiPredicate<String, Object> filter, Map<String, Object> params, boolean null2IsNull)
+```
+
+#### Parameter Description
+
+- `params`: A `Map` where the `key` is the database column name and the `value` is the corresponding field value.
+- `null2IsNull`: If set to `true`, when a `value` in the `Map` is `null`, the `isNull` method is called; if set to `false`, key-value pairs where the value is `null` are ignored.
+- `filter`: A `BiPredicate` used to filter which fields should be included in the query condition.
+- `condition`: A boolean value that controls whether to apply these conditions.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.allEq(Map.of("id", 1, "name", "老王", "age", null));
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.allEq(Map.of("id", 1, "name", "老王", "age", null));
+```
+
+**Regular Wrapper with Filter (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.allEq((field, value) -> field.contains("a"), Map.of("id", 1, "name", "老王", "age", null));
+```
+
+**Lambda Wrapper with Filter (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.allEq((field, value) -> field.contains("a"), Map.of("id", 1, "name", "老王", "age", null));
+```
+
+**Generated SQL**
+
+```sql
+-- Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE id = 1 AND name = '老王' AND age IS NULL
+
+-- Regular Wrapper with Filter and Lambda Wrapper with Filter generate the same SQL
+SELECT * FROM user WHERE name = '老王' AND age IS NULL
+```
+
+### eq
+
+The `eq` method is one of the fundamental methods in MyBatis-Plus for building query conditions. You use it to set an equality condition for a single field.
+
+#### Usage Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets an equality condition for the specified field
+eq(R column, Object val)
+
+// Sets an equality condition for the specified field based on a condition
+eq(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a `Lambda` expression.
+- `val`: The value corresponding to the field name.
+- `condition`: A boolean value that controls whether to apply this equality condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.eq("name", "老王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.eq(User::getName, "老王");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE name = '老王'
+```
+
+### ne
+
+The `ne` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It is used to set a not-equal condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets a not-equal condition for the specified column
+ne(R column, Object val)
+
+// Sets a not-equal condition for the specified column based on a condition
+ne(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value to compare against the column.
+- `condition`: A boolean value that controls whether to apply this not-equal condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.ne("name", "老王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.ne(User::getName, "老王");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE name <> '老王'
+```
+
+### gt
+
+The `gt` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It is used to set a "greater than" condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the greater than condition for the specified field
+gt(R column, Object val)
+
+// Sets the greater than condition for the specified field based on a condition
+gt(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value corresponding to the field name.
+- `condition`: A boolean value that controls whether to apply this greater than condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.gt("age", 18);
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.gt(User::getAge, 18);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE age > 18
+```
+
+:::note[Notes]
+
+- The `gt` method is suitable for numeric fields. Using `gt` with non-numeric fields like strings may lead to unexpected results or errors.
+- When using the `gt` method, ensure the type of the `val` parameter matches the field type to avoid type conversion errors.
+- If you need to dynamically add a greater than condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### ge
+
+The `ge` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It is used to set a greater-than-or-equal-to condition for a single field.
+
+#### Usage Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the greater-than-or-equal-to condition for the specified column
+ge(R column, Object val)
+
+// Sets the greater-than-or-equal-to condition for the specified column based on a condition
+ge(boolean condition, R column, Object val)
+```
+
+#### Parameters
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value corresponding to the column.
+- `condition`: A boolean value that controls whether to apply this greater-than-or-equal-to condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.ge("age", 18);
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.ge(User::getAge, 18);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE age >= 18
+```
+
+:::note[Notes]
+
+- The `ge` method is suitable for numeric fields. Using `ge` on non-numeric fields like strings may lead to unexpected results or errors.
+- When using the `ge` method, ensure the type of the `val` parameter matches the column type to avoid type conversion errors.
+- Use the overloaded method with the `condition` parameter if you need to dynamically add the greater-than-or-equal-to condition based on certain criteria.
+
+:::
+
+### lt
+
+The `lt` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It is used to set a "less than" condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets a "less than" condition for the specified column
+lt(R column, Object val)
+
+// Sets a "less than" condition for the specified column based on a condition
+lt(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value to compare against the column.
+- `condition`: A boolean value that controls whether to apply this "less than" condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.lt("age", 18);
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.lt(User::getAge, 18);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE age < 18
+```
+
+:::note[Notes]
+
+- The `lt` method is suitable for numeric fields. Using `lt` on non-numeric fields, such as strings, may lead to unexpected results or errors.
+- When using the `lt` method, ensure the type of the `val` parameter matches the field type to avoid type conversion errors.
+- Use the overloaded method with the `condition` parameter if you need to dynamically add the "less than" condition based on certain logic.
+
+:::
+
+### le
+
+The `le` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It is used to set a less-than-or-equal-to condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets a less-than-or-equal-to condition for the specified field
+le(R column, Object val)
+
+// Sets a less-than-or-equal-to condition for the specified field based on a condition
+le(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a `Lambda` expression.
+- `val`: The value corresponding to the field name.
+- `condition`: A boolean value that controls whether to apply this less-than-or-equal-to condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.le("age", 18);
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.le(User::getAge, 18);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user WHERE age <= 18
+```
+
+:::note[Notes]
+
+- The `le` method is suitable for numeric fields. Using `le` on non-numeric fields, such as strings, may lead to unexpected results or errors.
+- When using the `le` method, ensure the type of the `val` parameter matches the field type to avoid type conversion errors.
+- If you need to dynamically add a less-than-or-equal-to condition based on certain criteria, use the overloaded method that includes the `condition` parameter.
+
+:::
+
+### between
+
+The `between` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It is used to set a BETWEEN condition for a single field.
+
+#### Usage Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the BETWEEN condition for the specified field
+between(R column, Object val1, Object val2)
+
+// Sets the BETWEEN condition for the specified field based on a condition
+between(boolean condition, R column, Object val1, Object val2)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val1`: The first value corresponding to the field name, representing the start value of the BETWEEN condition.
+- `val2`: The second value corresponding to the field name, representing the end value of the BETWEEN condition.
+- `condition`: A boolean value that controls whether to apply this BETWEEN condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.between("age", 18, 30);
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.between(User::getAge, 18, 30);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE age BETWEEN 18 AND 30
+```
+
+:::note[Important Notes]
+
+- The `between` method is suitable for numeric fields. Using `between` with non-numeric fields like strings may lead to unexpected results or errors.
+- When using the `between` method, ensure the `val1` and `val2` parameter types match the field type to avoid type conversion errors.
+- If you need to dynamically add a BETWEEN condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### notBetween
+
+The `notBetween` method is another fundamental method in MyBatis-Plus for building query conditions. It sets a NOT BETWEEN condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets a NOT BETWEEN condition for the specified field
+notBetween(R column, Object val1, Object val2)
+
+// Sets a NOT BETWEEN condition for the specified field based on a condition
+notBetween(boolean condition, R column, Object val1, Object val2)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or field name using a Lambda expression.
+- `val1`: The first value corresponding to the field name, representing the start value of the NOT BETWEEN condition.
+- `val2`: The second value corresponding to the field name, representing the end value of the NOT BETWEEN condition.
+- `condition`: A boolean value that controls whether to apply this NOT BETWEEN condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notBetween("age", 18, 30);
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.notBetween(User::getAge, 18, 30);
+```
+
+**Generated SQL**
+
+```sql
+-- Both Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE age NOT BETWEEN 18 AND 30
+```
+
+:::note[Important Notes]
+
+- The `notBetween` method is also suitable for numeric fields. For non-numeric fields like strings, using `notBetween` may lead to unexpected results or errors.
+- When using the `notBetween` method, ensure that the `val1` and `val2` parameter types match the field type to avoid type conversion errors.
+- If you need to dynamically add NOT BETWEEN conditions based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### like
+
+The `like` method is one of the fundamental methods in MyBatis-Plus for building fuzzy query conditions. You use it to set a LIKE condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the LIKE condition for the specified column
+like(R column, Object val)
+
+// Sets the LIKE condition for the specified column based on a condition
+like(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value corresponding to the column name, representing the search value for the LIKE condition.
+- `condition`: A boolean value that controls whether to apply this LIKE condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.like("name", "王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.like(User::getName, "王");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE name LIKE '%王%'
+```
+
+:::note[Notes]
+
+- The `like` method is suitable for string-type fields and is used for fuzzy matching.
+- By default, the `like` method adds `%` to both the beginning and end of the search value, achieving a full fuzzy match. If you need a left or right fuzzy match, use the `likeRight` or `likeLeft` method instead.
+- When using the `like` method, ensure the `val` parameter is a string to avoid type conversion errors.
+- Use the overloaded method with the `condition` parameter to dynamically add the LIKE condition based on certain criteria.
+
+:::
+
+### notLike
+
+The `notLike` method is another fundamental method in MyBatis-Plus for building fuzzy query conditions. It sets a NOT LIKE condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets a NOT LIKE condition for the specified field
+notLike(R column, Object val)
+
+// Sets a NOT LIKE condition for the specified field based on a condition
+notLike(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or field name using a Lambda expression.
+- `val`: The value corresponding to the field name, representing the search value in the NOT LIKE condition.
+- `condition`: A boolean value that controls whether to apply this NOT LIKE condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notLike("name", "王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.notLike(User::getName, "王");
+```
+
+**Generated SQL**
+
+```sql
+-- Both regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE name NOT LIKE '%王%'
+```
+
+:::note[Important Notes]
+
+- The `notLike` method is suitable for string-type fields to exclude specific fuzzy matches.
+- By default, the `notLike` method adds `%` before and after the search value to achieve full fuzzy exclusion. If you need to exclude left-fuzzy or right-fuzzy matches, use the `notLikeRight` or `notLikeLeft` methods instead.
+- When using the `notLike` method, ensure the `val` parameter is a string type to avoid type conversion errors.
+- If you need to dynamically add NOT LIKE conditions based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### likeLeft
+
+The `likeLeft` method is one of the fundamental methods in MyBatis-Plus for building fuzzy query conditions. It is used to set a right fuzzy match condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the right fuzzy match condition for the specified column
+likeLeft(R column, Object val)
+
+// Sets the right fuzzy match condition for the specified column based on a condition
+likeLeft(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value corresponding to the column name, representing the search value for the right fuzzy match condition.
+- `condition`: A boolean value that controls whether to apply this right fuzzy match condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.likeLeft("name", "王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.likeLeft(User::getName, "王");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user WHERE name LIKE '%王'
+```
+
+:::note[Notes]
+
+- The `likeLeft` method is suitable for string-type fields and is used for right fuzzy matching, meaning it matches records that end with the specified string.
+- By default, the `likeLeft` method adds a `%` before the search value to achieve right fuzzy matching. If you need full fuzzy or left fuzzy matching, you can use the `like` or `likeRight` methods.
+- When using the `likeLeft` method, ensure the `val` parameter is a string type to avoid type conversion errors.
+- If you need to dynamically add a right fuzzy match condition based on certain criteria, you can use the overloaded method with the `condition` parameter.
+
+:::
+
+Through the above optimization, the documentation for the `likeLeft` method more clearly demonstrates its usage, parameter descriptions, examples, and notes, making it easier for developers to understand and correctly use this method.
+
+### likeRight
+
+The `likeRight` method is one of the fundamental methods in MyBatis-Plus for building fuzzy query conditions. It sets a left fuzzy match condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the left fuzzy match condition for the specified column
+likeRight(R column, Object val)
+
+// Sets the left fuzzy match condition for the specified column based on a condition
+likeRight(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value corresponding to the column name, representing the search value for the left fuzzy match condition.
+- `condition`: A boolean value that controls whether to apply this left fuzzy match condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.likeRight("name", "王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.likeRight(User::getName, "王");
+```
+
+**Generated SQL**
+
+```sql
+-- Both the regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE name LIKE '王%'
+```
+
+:::note[Notes]
+
+- The `likeRight` method is suitable for string-type fields and performs a left fuzzy match, meaning it matches records that end with the specified string.
+- By default, the `likeRight` method appends a `%` after the search value to implement the left fuzzy match. If you need a full fuzzy or right fuzzy match, you can use the `like` or `likeLeft` methods instead.
+- When using the `likeRight` method, ensure the `val` parameter is a string type to avoid type conversion errors.
+- If you need to dynamically add a left fuzzy match condition based on certain criteria, use the overloaded method that includes the `condition` parameter.
+
+:::
+
+### notLikeLeft
+
+The `notLikeLeft` method is another fundamental method in MyBatis-Plus for building fuzzy query conditions. It sets a non-right-fuzzy match condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the non-right-fuzzy match condition for the specified field
+notLikeLeft(R column, Object val)
+
+// Sets the non-right-fuzzy match condition for the specified field based on a condition
+notLikeLeft(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value corresponding to the field name, representing the search value in the non-right-fuzzy match condition.
+- `condition`: A boolean value that controls whether to apply this non-right-fuzzy match condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notLikeLeft("name", "王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.notLikeLeft(User::getName, "王");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user WHERE name NOT LIKE '%王'
+```
+
+:::note[Notes]
+
+- The `notLikeLeft` method is suitable for string-type fields and is used to exclude records that start with the specified string.
+- By default, the `notLikeLeft` method adds a `%` before the search value to implement the non-right-fuzzy match. If you need to exclude full-fuzzy or left-fuzzy matches, you can use the `notLike` or `notLikeRight` methods.
+- When using the `notLikeLeft` method, ensure the `val` parameter is a string type to avoid type conversion errors.
+- If you need to dynamically add the non-right-fuzzy match condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### notLikeRight
+
+The `notLikeRight` method is another fundamental method in MyBatis-Plus for building fuzzy query conditions. It sets a non-left fuzzy match condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets a non-left fuzzy match condition for the specified field
+notLikeRight(R column, Object val)
+
+// Sets a non-left fuzzy match condition for the specified field based on a condition
+notLikeRight(boolean condition, R column, Object val)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `val`: The value corresponding to the field name, representing the search value in the non-left fuzzy match condition.
+- `condition`: A boolean value that controls whether to apply this non-left fuzzy match condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notLikeRight("name", "王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.notLikeRight(User::getName, "王");
+```
+
+**Generated SQL**
+
+```sql
+-- Both Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE name NOT LIKE '王%'
+```
+
+:::note[Important Notes]
+
+- The `notLikeRight` method is suitable for string-type fields and is used to exclude records that end with the specified string.
+- By default, the `notLikeRight` method appends a `%` after the search value to implement the non-left fuzzy match. If you need to exclude full fuzzy or right fuzzy matches, you can use the `notLike` or `notLikeLeft` methods.
+- When using the `notLikeRight` method, ensure the `val` parameter is of string type to avoid type conversion errors.
+- If you need to dynamically add non-left fuzzy match conditions based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+Through the above optimization, the documentation for the `notLikeRight` method more clearly demonstrates its usage, parameter descriptions, examples, and important notes, making it easier for developers to understand and correctly use this method.
+
+### isNull
+
+The `isNull` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It sets an IS NULL condition for a single field.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the IS NULL condition for the specified field
+isNull(R column)
+
+// Sets the IS NULL condition for the specified field based on a condition
+isNull(boolean condition, R column)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `condition`: A boolean value that controls whether to apply this IS NULL condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.isNull("name");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.isNull(User::getName);
+```
+
+**Generated SQL**
+
+```sql
+-- Both Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE name IS NULL
+```
+
+:::note[Important Notes]
+
+- The `isNull` method works with all field types and is used to query records where the field value is NULL.
+- When using the `isNull` method, ensure the `column` parameter correctly points to the database column name or the field name using a Lambda expression.
+- If you need to dynamically add the IS NULL condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### in
+
+The `in` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It sets an IN condition for a single field, meaning the field's value must be within a given collection.
+
+#### Usage Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the IN condition for the specified column using a Collection
+in(R column, Collection<?> value)
+in(boolean condition, R column, Collection<?> value)
+
+// Sets the IN condition for the specified column using varargs
+in(R column, Object... values)
+in(boolean condition, R column, Object... values)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `value`: A collection containing the possible values for the field in the IN condition.
+- `values`: A variable arguments list containing the possible values for the field in the IN condition.
+- `condition`: A boolean value that controls whether to apply this IN condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.in("age", Arrays.asList(1, 2, 3));
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.in(User::getAge, Arrays.asList(1, 2, 3));
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE age IN (1, 2, 3)
+```
+
+:::note[Notes]
+
+- The `in` method works with all field types and is used to query records where the field value is in the specified collection.
+- When using the `in` method, ensure the `column` parameter correctly points to the database column name or the field name using a Lambda expression.
+- Use the overloaded method with the `condition` parameter to dynamically add the IN condition based on certain logic.
+
+:::
+
+### notIn
+
+The `notIn` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It sets a NOT IN condition for a single field, meaning the field's value is not in the given collection.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets a NOT IN condition for the specified field using a collection
+notIn(R column, Collection<?> value)
+notIn(boolean condition, R column, Collection<?> value)
+
+// Sets a NOT IN condition for the specified field using varargs
+notIn(R column, Object... values)
+notIn(boolean condition, R column, Object... values)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `value`: A collection containing the possible values for the field in the NOT IN condition.
+- `values`: A varargs list containing the possible values for the field in the NOT IN condition.
+- `condition`: A boolean value that controls whether to apply this NOT IN condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notIn("age", Arrays.asList(1, 2, 3));
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.notIn(User::getAge, Arrays.asList(1, 2, 3));
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE age NOT IN (1, 2, 3)
+```
+
+:::note[Notes]
+
+- The `notIn` method works with all field types and is used to query records where the field value is not in the specified collection.
+- When using the `notIn` method, ensure the `column` parameter correctly points to the database column name or the field name using a Lambda expression.
+- If you need to dynamically add the NOT IN condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### inSql
+
+The `inSql` method is one of the advanced methods in MyBatis-Plus for building query conditions. It sets an IN condition for a single field, but unlike the `in` method, `inSql` allows you to use a SQL statement directly to generate the set of values for the IN clause.
+
+#### Applicable Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the IN condition for the specified column using a SQL statement
+inSql(R column, String sqlValue)
+inSql(boolean condition, R column, String sqlValue)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `sqlValue`: A string containing the SQL statement used to generate the set of values for the IN clause.
+- `condition`: A boolean value that controls whether to apply this IN condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.inSql("age", "1,2,3,4,5,6");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.inSql(User::getAge, "1,2,3,4,5,6");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user WHERE age IN (1, 2, 3, 4, 5, 6)
+```
+
+**Example Using a Subquery**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.inSql("id", "select id from other_table where id < 3");
+```
+
+**Generated SQL**
+
+```sql
+SELECT * FROM user WHERE id IN (select id from other_table where id < 3)
+```
+
+:::note[Important Notes]
+
+- The `inSql` method allows you to use a SQL statement to generate the set of values for the IN clause, providing flexibility for complex query conditions.
+- When using the `inSql` method, ensure the `column` parameter correctly points to the database column name or the field name using a Lambda expression.
+- The `sqlValue` parameter should be a valid SQL statement, which will be directly embedded into the generated SQL. Therefore, you must ensure its safety and correctness. Avoid scenarios where SQL is dynamically passed from frontend parameters and directly referenced.
+- If you need to add the IN condition dynamically based on certain criteria, use the overloaded method that includes the `condition` parameter.
+
+:::
+
+### notInSql
+
+The `notInSql` method is one of the advanced methods in MyBatis-Plus for building query conditions. It sets a NOT IN condition for a single field. Unlike the `notIn` method, `notInSql` allows you to use a SQL statement directly to generate the set of values for the NOT IN clause.
+
+#### Applicable Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the NOT IN condition for the specified column using a SQL statement
+notInSql(R column, String sqlValue)
+notInSql(boolean condition, R column, String sqlValue)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or the field name using a Lambda expression.
+- `sqlValue`: A string containing the SQL statement used to generate the set of values for the NOT IN clause.
+- `condition`: A boolean value that controls whether to apply this NOT IN condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notInSql("age", "1,2,3,4,5,6");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.notInSql(User::getAge, "1,2,3,4,5,6");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user WHERE age NOT IN (1, 2, 3, 4, 5, 6)
+```
+
+**Example Using a Subquery**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notInSql("id", "select id from other_table where id < 3");
+```
+
+**Generated SQL**
+
+```sql
+SELECT * FROM user WHERE id NOT IN (select id from other_table where id < 3)
+```
+
+:::note[Important Notes]
+
+- The `notInSql` method allows you to use a SQL statement to generate the set of values for the NOT IN clause, providing flexibility for complex query conditions.
+- When using the `notInSql` method, ensure the `column` parameter correctly points to the database column name or the field name using a Lambda expression.
+- The `sqlValue` parameter should be a valid SQL statement. It will be directly embedded into the generated SQL, so you must ensure its safety and correctness. Avoid passing dynamic parameters directly from the frontend into this SQL.
+- If you need to add the NOT IN condition dynamically based on certain criteria, use the overloaded method that includes the `condition` parameter.
+
+:::
+
+### eqSql
+
+The `eqSql` method is one of the advanced methods in MyBatis-Plus for building query conditions. It allows you to set a field equal to (EQ) the result of an SQL statement. This method is particularly useful for scenarios where you need to compare a field value with the result of a subquery.
+
+#### Method Signature
+
+```java
+// Sets the specified column equal to the result of an SQL statement
+eqSql(R column, String inValue)
+
+// Sets the specified column equal to the result of an SQL statement when the condition is met
+eqSql(boolean condition, R column, String inValue)
+```
+
+#### Parameters
+
+- `column`: The database column name or field name using a `Lambda` expression.
+- `inValue`: A string containing the SQL statement used to generate the equal condition.
+- `condition`: A boolean value that controls whether to apply this equal condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.eqSql("id", "select MAX(id) from table");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.eqSql(User::getId, "select MAX(id) from table");
+```
+
+**Generated SQL**
+
+```sql
+-- Both Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE id = (select MAX(id) from table)
+```
+
+:::note[Important Notes]
+
+- The `eqSql` method allows you to compare a field value with the result of an SQL statement, providing flexibility for complex query conditions.
+- When using the `eqSql` method, ensure the `column` parameter correctly points to the database column name or field name using a `Lambda` expression.
+- The `inValue` parameter should be a valid SQL statement that will be directly embedded into the generated SQL. Ensure its safety and correctness, and avoid passing dynamic parameters directly from the frontend.
+- If you need to dynamically add the equal condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### gtSql
+
+The `gtSql` method is one of the advanced methods in MyBatis-Plus for building query conditions, allowing you to set a field as greater than (GT) the result of an SQL statement.
+
+#### Method Signature
+
+```java
+// Sets the specified column to be greater than the result of an SQL statement
+gtSql(R column, String inValue)
+
+// Sets the specified column to be greater than the result of an SQL statement if the condition is met
+gtSql(boolean condition, R column, String inValue)
+```
+
+#### Parameters
+
+- `column`: The database column name or the column name using a `Lambda` expression.
+- `inValue`: A string containing the SQL statement used to generate the greater-than condition.
+- `condition`: A boolean value that controls whether to apply this greater-than condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.gtSql("id", "select id from table where name = 'xx'");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.gtSql(User::getId, "select id from table where name = 'xx'");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the Regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE id > (select id from table where name = 'xx')
+```
+
+:::note[Notes]
+
+- The `gtSql` method allows you to compare a field value with the result of an SQL statement, providing flexibility for complex query conditions.
+- When using the `gtSql` method, ensure the `column` parameter correctly points to the database column name or the column name using a `Lambda` expression.
+- The `inValue` parameter should be a valid SQL statement that will be directly embedded into the generated SQL. Therefore, ensure its safety and correctness. Avoid passing dynamic parameters directly from the frontend into the SQL statement.
+- If you need to dynamically add the greater-than condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### geSql
+
+The `geSql` method is one of the advanced methods in MyBatis-Plus for building query conditions. It allows you to set a field to be greater than or equal to (GE) the result of an SQL statement.
+
+#### Method Signature
+
+```java
+// Sets the specified column to be greater than or equal to the result of an SQL statement
+geSql(R column, String inValue)
+
+// Sets the specified column to be greater than or equal to the result of an SQL statement when the condition is met
+geSql(boolean condition, R column, String inValue)
+```
+
+#### Parameters
+
+- `column`: The database column name or a field name using a `Lambda` expression.
+- `inValue`: A string containing the SQL statement used to generate the greater-than-or-equal condition.
+- `condition`: A boolean value that controls whether to apply this greater-than-or-equal condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.geSql("id", "select id from table where name = 'xx'");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.geSql(User::getId, "select id from table where name = 'xx'");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE id >= (select id from table where name = 'xx')
+```
+
+:::note[Notes]
+
+- The `geSql` method allows you to compare a field value with the result of an SQL statement, providing flexibility for complex query conditions.
+- When using the `geSql` method, ensure the `column` parameter correctly points to a database column name or a field name using a `Lambda` expression.
+- The `inValue` parameter should be a valid SQL statement. It will be directly embedded into the generated SQL, so you must ensure its safety and correctness. Avoid passing dynamic parameters directly from the frontend into this SQL statement.
+- Use the overloaded method with the `condition` parameter if you need to dynamically add the greater-than-or-equal condition based on certain criteria.
+
+:::
+
+### ltSql
+
+The `ltSql` method is one of the advanced methods in MyBatis-Plus for building query conditions. It allows you to set a field to be less than (LT) the result of an SQL statement.
+
+#### Method Signature
+
+```java
+// Sets the specified column to be less than the result of an SQL statement
+ltSql(R column, String inValue)
+
+// Sets the specified column to be less than the result of an SQL statement when the condition is met
+ltSql(boolean condition, R column, String inValue)
+```
+
+#### Parameters
+
+- `column`: The database column name or the field name using a `Lambda` expression.
+- `inValue`: A string containing the SQL statement used to generate the less-than condition.
+- `condition`: A boolean value that controls whether to apply this less-than condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.ltSql("id", "select id from table where name = 'xx'");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.ltSql(User::getId, "select id from table where name = 'xx'");
+```
+
+**Generated SQL**
+
+```sql
+-- Both Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE id < (select id from table where name = 'xx')
+```
+
+:::note[Notes]
+
+- The `ltSql` method allows you to compare a field value with the result of an SQL statement, providing flexibility for complex query conditions.
+- When using the `ltSql` method, ensure the `column` parameter correctly points to the database column name or the field name using a `Lambda` expression.
+- The `inValue` parameter should be a valid SQL statement. It will be directly embedded into the generated SQL, so you must ensure its safety and correctness. Avoid dynamically passing SQL directly from the frontend.
+- If you need to dynamically add the less-than condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### leSql
+
+The `leSql` method is one of the advanced query-building methods in MyBatis-Plus that allows you to specify that a field should be less than or equal to (LE) the result of an SQL statement.
+
+#### Method Signature
+
+```java
+// Sets the specified column to be less than or equal to the result of an SQL statement
+leSql(R column, String inValue)
+
+// Sets the specified column to be less than or equal to the result of an SQL statement when the condition is met
+leSql(boolean condition, R column, String inValue)
+```
+
+#### Parameters
+
+- `column`: The database column name or a field name using a `Lambda` expression.
+- `inValue`: A string containing the SQL statement used to generate the less-than-or-equal-to condition.
+- `condition`: A boolean value that controls whether to apply this less-than-or-equal-to condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.leSql("id", "select id from table where name = 'xx'");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.leSql(User::getId, "select id from table where name = 'xx'");
+```
+
+**Generated SQL**
+
+```sql
+-- Both Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE id <= (select id from table where name = 'xx')
+```
+
+:::note[Important Notes]
+
+- The `leSql` method allows you to compare a field value with the result of an SQL statement, providing flexibility for complex query conditions.
+- When using the `leSql` method, ensure the `column` parameter correctly points to a database column name or a field name using a `Lambda` expression.
+- The `inValue` parameter should be a valid SQL statement that will be directly embedded into the generated SQL. Ensure its safety and correctness, and avoid passing dynamic parameters directly from the frontend.
+- If you need to dynamically add the less-than-or-equal-to condition based on certain criteria, use the overloaded method with the `condition` parameter.
+
+:::
+
+### groupBy
+
+The `groupBy` method is one of the advanced methods in MyBatis-Plus for building query conditions. It is used to set grouping conditions for query results. By specifying one or more fields, the `groupBy` method generates the GROUP BY clause in the SQL statement.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets grouping conditions using column names
+groupBy(R... columns)
+groupBy(boolean condition, R... columns)
+```
+
+#### Parameter Description
+
+- `columns`: A variable argument list containing the column names used for grouping.
+- `condition`: A boolean value that controls whether to apply this grouping condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.groupBy("id", "name");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.groupBy(User::getId, User::getName);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user GROUP BY id, name
+```
+
+:::note[Notes]
+
+- The `groupBy` method is suitable for scenarios where you need to group query results.
+- When using the `groupBy` method, ensure the `columns` parameter correctly points to the database column names or the field names using Lambda expressions.
+- If you need to dynamically add grouping conditions based on certain criteria, you can use the overloaded method with the `condition` parameter.
+
+:::
+
+### orderByAsc
+
+The `orderByAsc` method is one of the advanced methods in MyBatis-Plus for building query conditions. It is used to set ascending order conditions for query results. By specifying one or more columns, the `orderByAsc` method generates the ORDER BY clause in the SQL statement, specifying ascending order.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets ascending order conditions using column names
+orderByAsc(R... columns)
+orderByAsc(boolean condition, R... columns)
+```
+
+#### Parameter Description
+
+- `columns`: A variable argument list containing the column names used for sorting.
+- `condition`: A boolean value that controls whether to apply this sorting condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.orderByAsc("id", "name");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.orderByAsc(User::getId, User::getName);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user ORDER BY id ASC, name ASC
+```
+
+:::note[Notes]
+
+- Use the `orderByAsc` method when you need to sort query results in ascending order.
+- When using the `orderByAsc` method, ensure the `columns` parameter correctly points to the database column names or the field names using Lambda expressions.
+- Use the overloaded method with the `condition` parameter if you need to dynamically add sorting conditions based on certain criteria.
+
+:::
+
+### orderByDesc
+
+The `orderByDesc` method is one of the advanced methods in MyBatis-Plus for building query conditions. It is used to set descending order criteria for query results. By specifying one or more columns, the `orderByDesc` method generates the ORDER BY clause in the SQL statement, specifying descending order.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets descending order conditions using column names
+orderByDesc(R... columns)
+orderByDesc(boolean condition, R... columns)
+```
+
+#### Parameter Description
+
+- `columns`: A variable argument list containing the column names used for sorting.
+- `condition`: A boolean value that controls whether to apply this sorting condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.orderByDesc("id", "name");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.orderByDesc(User::getId, User::getName);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user ORDER BY id DESC, name DESC
+```
+
+:::note[Notes]
+
+- The `orderByDesc` method is suitable for scenarios where you need to sort query results in descending order.
+- When using the `orderByDesc` method, ensure the `columns` parameter correctly points to the database column names or the field names using the Lambda expression.
+- If you need to dynamically add sorting conditions based on certain criteria, you can use the overloaded method with the `condition` parameter.
+
+:::
+
+### orderBy
+
+The `orderBy` method is one of the advanced methods in MyBatis-Plus for building query conditions. It is used to set the sorting criteria for query results. By specifying one or more fields along with the sort direction (ascending or descending), the `orderBy` method generates the ORDER BY clause in the SQL statement.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the sorting conditions using field names and sort direction
+orderBy(boolean condition, boolean isAsc, R... columns)
+```
+
+#### Parameter Description
+
+- `condition`: A boolean value that controls whether to apply this sorting condition.
+- `isAsc`: A boolean value indicating the sort direction. `true` means ascending (ASC), `false` means descending (DESC).
+- `columns`: A variable argument list containing the field names used for sorting.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.orderBy(true, true, "id", "name");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.orderBy(true, true, User::getId, User::getName);
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user ORDER BY id ASC, name ASC
+```
+
+:::note[Notes]
+
+- The `orderBy` method provides more flexible sorting configuration, allowing developers to specify the sort direction.
+- When using the `orderBy` method, ensure the `columns` parameter correctly references the database column names or the field names using Lambda expressions.
+- If you need to dynamically add sorting conditions based on certain criteria, you can use the overloaded method with the `condition` parameter.
+- Sorting can be applied for displaying query results and can also be used to optimize query performance, for example, by reducing the amount of data that needs to be scanned.
+
+:::
+
+### having
+
+The `having` method is one of the advanced methods in MyBatis-Plus for building query conditions. It is used to set the HAVING clause, typically used with GROUP BY to filter grouped data.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the HAVING clause using an SQL statement and parameters
+having(String sqlHaving, Object... params)
+having(boolean condition, String sqlHaving, Object... params)
+```
+
+#### Parameter Description
+
+- `sqlHaving`: A string containing the SQL statement used to generate the HAVING clause.
+- `params`: A variable argument list containing replacement values for placeholders in the SQL statement.
+- `condition`: A boolean value that controls whether to apply this HAVING condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.groupBy("age").having("sum(age) > 10");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.groupBy(User::getAge).having("sum(age) > {0}", 10);
+```
+
+**Generated SQL**
+
+```sql
+-- Both the regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user GROUP BY age HAVING sum(age) > 10
+```
+
+:::note[Important Notes]
+
+- The `having` method is typically used with the `groupBy` method to further filter data after grouping.
+- When using the `having` method, ensure the `sqlHaving` parameter is a valid SQL statement. It will be directly embedded into the generated SQL, so you must ensure its safety and correctness. Avoid passing dynamic parameters directly from the frontend into the SQL.
+- The `params` parameter is used to replace placeholders in `sqlHaving`. Ensure the provided parameter types and quantities match the placeholders.
+- Use the overloaded method with the `condition` parameter if you need to dynamically add HAVING conditions based on certain criteria.
+
+:::
+
+### func
+
+The `func` method is one of the advanced methods in MyBatis-Plus for building query conditions. It provides a mechanism to execute different query operations within a chain call based on conditions. By passing a `Consumer` functional interface, the `func` method allows you to execute different query-building logic based on conditions without breaking the chain call.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Executes different query-building logic based on conditions
+func(Consumer<Children> consumer)
+func(boolean condition, Consumer<Children> consumer)
+```
+
+#### Parameter Description
+
+- `consumer`: A `Consumer` functional interface that accepts a parameter of type `Children` and can call methods on the `Children` object to build query conditions.
+- `condition`: A boolean value that controls whether to apply this `Consumer` logic.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.func(i -> {
+    if (true) {
+        i.eq("id", 1);
+    } else {
+        i.ne("id", 1);
+    }
+});
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.func(i -> {
+    if (true) {
+        i.eq(User::getId, 1);
+    } else {
+        i.ne(User::getId, 1);
+    }
+});
+```
+
+**Generated SQL**
+
+```sql
+-- The generated SQL will differ based on the condition
+-- If the condition is true, the generated SQL is:
+SELECT * FROM user WHERE id = 1
+
+-- If the condition is false, the generated SQL is:
+SELECT * FROM user WHERE id != 1
+```
+
+:::note[Notes]
+
+- The `func` method provides a flexible way to dynamically build query conditions based on logic without interrupting the chain call.
+- When using the `func` method, ensure the logic within the `Consumer` functional interface correctly builds the required query conditions.
+- The `condition` parameter controls whether the `Consumer` logic is applied, allowing you to dynamically add query conditions based on certain criteria.
+- Because the `func` method allows for complex logic, pay special attention to code readability and maintainability when using it.
+
+:::
+
+### or
+
+The `or` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It is used to add OR logic to your query conditions. By calling the `or` method, you can change the connection method for subsequent query conditions from the default AND connection to an OR connection.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Changes the connection method for subsequent query conditions to OR
+or()
+or(boolean condition)
+
+// Adds OR nested conditions
+or(Consumer<Param> consumer)
+or(boolean condition, Consumer<Param> consumer)
+```
+
+#### Parameter Description
+
+- `condition`: A boolean value that controls whether to apply this OR logic.
+- `consumer`: A `Consumer` functional interface that accepts a parameter of type `Param` and can call methods on the `Param` object to build OR nested conditions.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.eq("id", 1).or().eq("name", "老王");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.eq(User::getId, 1).or().eq(User::getName, "老王");
+```
+
+**Generated SQL**
+
+```sql
+-- Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE id = 1 OR name = '老王'
+```
+
+**OR Nesting Example**:
+
+```java
+// Regular Wrapper
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.or(i -> i.and(j -> j.eq("name", "李白").eq("status", "alive"))
+                         .or(j -> j.eq("name", "杜甫").eq("status", "alive")));
+
+// Lambda Wrapper
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.or(i -> i.and(j -> j.eq(User::getName, "李白").eq(User::getStatus, "alive"))
+                              .or(j -> j.eq(User::getName, "杜甫").eq(User::getStatus, "alive")));
+```
+
+**Generated SQL**
+
+```sql
+-- Regular Wrapper and Lambda Wrapper generate the same SQL
+SELECT * FROM user WHERE (name = '李白' AND status = 'alive') OR (name = '杜甫' AND status = 'alive')
+```
+
+:::note[Important Notes]
+
+- Actively calling the `or` method indicates that the next query condition method will be connected using `or` instead of `and`.
+- If you don't call the `or` method, query conditions are connected using `and` by default.
+- The `or` method can be used in a nested fashion by passing a `Consumer` functional interface to build complex OR nested conditions.
+- When using the `or` method, ensure the `condition` parameter correctly controls the application of OR logic.
+- While nested use of the `or` method can build complex query logic, pay attention to code readability and maintainability.
+
+:::
+
+### and
+
+The `and` method is one of the fundamental methods in MyBatis-Plus for building query conditions. It adds AND logic to your query conditions. By calling the `and` method, you can create nested AND conditions, meaning you can group multiple query conditions within a single AND logic block.
+
+#### Usage Scope
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Add AND nested condition
+and(Consumer<Param> consumer)
+and(boolean condition, Consumer<Param> consumer)
+```
+
+#### Parameter Description
+
+- `consumer`: A `Consumer` functional interface that accepts a parameter of type `Param`. You can call methods on this `Param` object to build the nested AND conditions.
+- `condition`: A boolean value that controls whether to apply this AND nested logic.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.and(i -> i.and(j -> j.eq("name", "李白").eq("status", "alive"))
+                         .and(j -> j.eq("name", "杜甫").eq("status", "alive")));
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.and(i -> i.and(j -> j.eq(User::getName, "李白").eq(User::getStatus, "alive"))
+                              .and(j -> j.eq(User::getName, "杜甫").eq(User::getStatus, "alive")));
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user WHERE ((name = '李白' AND status = 'alive') AND (name = '杜甫' AND status = 'alive'))
+```
+
+:::note[Notes]
+
+- Using the `and` method for nesting allows you to build complex query logic, where an AND condition can contain multiple query conditions.
+- When using the nesting feature of the `and` method, ensure the logic within the `Consumer` functional interface correctly builds the desired query conditions.
+- The `condition` parameter controls whether the `Consumer` logic is applied, allowing you to dynamically add query conditions based on certain criteria.
+- Because nested use of the `and` method can implement complex logic, pay special attention to code readability and maintainability when using it.
+
+:::
+
+### nested
+
+The `nested` method is one of the advanced methods in MyBatis-Plus for building query conditions. It creates an independent query condition block without a default AND or OR logic. By calling the `nested` method, you can add a nested clause to your query conditions. This clause can contain multiple conditions and can be connected to the outer query conditions via AND or OR.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Adds an independent query condition block
+nested(Consumer<Param> consumer)
+nested(boolean condition, Consumer<Param> consumer)
+```
+
+#### Parameter Description
+
+- `consumer`: A `Consumer` functional interface that accepts a parameter of type `Param`. You can call methods on this `Param` object to build the nested query conditions.
+- `condition`: A boolean value that controls whether to apply this nested logic.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.nested(i -> i.eq("name", "李白").ne("status", "活着"));
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.nested(i -> i.eq(User::getName, "李白").ne(User::getStatus, "活着"));
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT * FROM user WHERE (name = '李白' AND status <> '活着')
+```
+
+:::note[Notes]
+
+- The query condition block created by the `nested` method is an independent clause that can be connected to the outer query conditions via AND or OR.
+- When using the `nested` method, ensure the logic within the `Consumer` functional interface correctly builds the desired query conditions.
+- The `condition` parameter controls whether the `Consumer` logic is applied, allowing you to dynamically add query conditions based on certain criteria.
+- Because the `nested` method can execute complex logic, pay special attention to code readability and maintainability when using it.
+
+:::
+
+### apply
+
+The `apply` method is one of the advanced methods in MyBatis-Plus for building query conditions, allowing you to directly concatenate SQL fragments into the query. This method is particularly useful for scenarios requiring database functions or other complex SQL constructs.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Concatenate SQL fragment
+apply(String applySql, Object... params)
+apply(boolean condition, String applySql, Object... params)
+```
+
+#### Parameter Description
+
+- `applySql`: A string containing the SQL fragment to be concatenated.
+- `params`: A variable argument list containing replacement values for the placeholders in the SQL fragment.
+- `condition`: A boolean value that controls whether to apply this SQL fragment.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.apply("id = 1");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.apply("date_format(dateColumn, '%Y-%m-%d') = '2008-08-08'");
+```
+
+**Example using parameter placeholders**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.apply("date_format(dateColumn, '%Y-%m-%d') = {0}", "2008-08-08");
+```
+
+**Generated SQL**
+
+```sql
+-- SQL generated by regular Wrapper
+SELECT * FROM user WHERE id = 1
+
+-- SQL generated by Lambda Wrapper
+SELECT * FROM user WHERE date_format(dateColumn, '%Y-%m-%d') = '2008-08-08'
+
+-- SQL generated using parameter placeholders
+SELECT * FROM user WHERE date_format(dateColumn, '%Y-%m-%d') = '2008-08-08'
+```
+
+:::warning[Important Notes]
+
+- The `apply` method can be used to concatenate SQL fragments containing database functions.
+- The dynamic input parameters in `params` correspond to the `{index}` parts inside the `applySql`, which eliminates SQL injection risk. If you directly concatenate parameters into the SQL, there is a risk of SQL injection. Therefore, you should avoid having SQL dynamically passed from frontend parameters and directly referenced.
+- When using the `apply` method, ensure the `applySql` parameter is a valid SQL fragment and that the `params` parameter correctly replaces the placeholders.
+- The `condition` parameter controls whether to apply this SQL fragment, allowing you to dynamically add query conditions based on certain criteria.
+
+:::
+
+### last
+
+The `last` method is one of the advanced methods in MyBatis-Plus for building query conditions. It allows you to directly append an SQL fragment to the end of a query, bypassing MyBatis-Plus's query optimization rules. Use this method with caution, as it may circumvent MyBatis-Plus's query optimization.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Appends an SQL fragment to the end of the query
+last(String lastSql)
+last(boolean condition, String lastSql)
+```
+
+#### Parameter Description
+
+- `lastSql`: A string containing the SQL fragment to append to the end of the query.
+- `condition`: A boolean value that controls whether to apply this SQL fragment.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.last("limit 1");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.last("limit 1");
+```
+
+**Generated SQL**
+
+```sql
+-- The generated SQL is the same for both the regular Wrapper and Lambda Wrapper
+SELECT * FROM user LIMIT 1
+```
+
+:::tip[Important Notes]
+
+- The `last` method can only be called once; multiple calls will use the last one.
+- Using the `last` method bypasses MyBatis-Plus's query optimization rules, which may reduce query efficiency.
+- Since the `lastSql` parameter is directly concatenated into the SQL, you must ensure the input SQL fragment is safe. The `lastSql` should be controlled by the backend, not passed dynamically from the frontend.
+- When using the `last` method, ensure the `lastSql` parameter is a safe SQL fragment and that the `condition` parameter correctly controls its application.
+
+:::
+
+### exists
+
+The `exists` method is one of the advanced methods in MyBatis-Plus for building query conditions. It is used to add an EXISTS subquery to your query. By calling the `exists` method, you can add a complete SQL subquery as an EXISTS condition to your main query.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Add an EXISTS subquery
+exists(String existsSql)
+exists(boolean condition, String existsSql)
+```
+
+#### Parameter Description
+
+- `existsSql`: A string containing the SQL subquery to be used as the EXISTS condition.
+- `condition`: A boolean value that controls whether to apply this EXISTS condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.exists("select id from table where age = 1");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.exists("select id from table where age = 1");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE EXISTS (select id from table where age = 1)
+```
+
+:::tip[Important Notes]
+
+- The `exists` method is used to add an EXISTS subquery, which is typically used to check if the subquery returns any rows.
+- When using the `exists` method, ensure the `existsSql` parameter is a valid SQL subquery. It will be directly embedded into the generated SQL, so you must ensure its safety and correctness. Avoid scenarios where SQL is dynamically passed from the frontend and directly referenced.
+- The `condition` parameter controls whether the EXISTS condition is applied, allowing you to dynamically add query conditions based on certain criteria.
+- Since the `exists` method allows for complex logic, pay special attention to code readability and maintainability when using it.
+
+:::
+
+### notExists
+
+The `notExists` method is one of the advanced methods in MyBatis-Plus for building query conditions. It adds a NOT EXISTS subquery to your query. By calling the `notExists` method, you can add a complete SQL subquery as a NOT EXISTS condition to the main query.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Add a NOT EXISTS subquery
+notExists(String notExistsSql)
+notExists(boolean condition, String notExistsSql)
+```
+
+#### Parameter Description
+
+- `notExistsSql`: A string containing the SQL subquery to be used as the NOT EXISTS condition.
+- `condition`: A boolean value that controls whether to apply this NOT EXISTS condition.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.notExists("select id from table where age = 1");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.notExists("select id from table where age = 1");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is identical
+SELECT * FROM user WHERE NOT EXISTS (select id from table where age = 1)
+```
+
+:::tip[Important Notes]
+
+- The `notExists` method adds a NOT EXISTS subquery, which is typically used to check if a subquery returns no rows.
+- When using the `notExists` method, ensure the `notExistsSql` parameter is a valid SQL subquery. It will be directly embedded into the generated SQL, so you must ensure its safety and correctness. Avoid passing SQL with dynamic parameters directly from the frontend.
+- The `condition` parameter controls whether the NOT EXISTS condition is applied, allowing you to dynamically add query conditions based on specific criteria.
+- Since the `notExists` method enables complex logic, pay special attention to code readability and maintainability when using it.
+
+:::
+
+### select
+
+The `select` method is one of the advanced methods in MyBatis-Plus for building query conditions, used to specify which fields to include in the query results. By calling the `select` method, you can define the specific columns to be returned, enabling field-level customization of your queries.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `LambdaQueryWrapper`
+
+#### Method Signature
+
+```java
+// Sets the query columns
+select(String... sqlSelect)
+
+// Filters query columns (excluding the primary key)
+select(Predicate<TableFieldInfo> predicate)
+select(Class<T> entityClass, Predicate<TableFieldInfo> predicate)
+```
+
+#### Parameter Description
+
+- `sqlSelect`: A string array containing the names of the columns to query.
+- `predicate`: A `Predicate` functional interface used to filter query columns. It accepts a parameter of type `TableFieldInfo` and returns a boolean value indicating whether to select the field.
+- `entityClass`: The type of the entity class, used to obtain field information.
+
+#### Examples
+
+**Regular Wrapper (`QueryWrapper`)**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.select("id", "name", "age");
+```
+
+**Lambda Wrapper (`LambdaQueryWrapper`)**:
+
+```java
+LambdaQueryWrapper<User> lambdaQueryWrapper = new LambdaQueryWrapper<>();
+lambdaQueryWrapper.select(User::getId, User::getName, User::getAge);
+```
+
+**Example using Predicate to filter fields**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.select(i -> i.getProperty().startsWith("test"));
+```
+
+**Generated SQL**
+
+```sql
+-- SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+SELECT id, name, age FROM user
+
+-- SQL generated using Predicate to filter fields
+SELECT testField1, testField2 FROM user
+```
+
+:::tip[Note]
+
+- The `select` method is divided into two types: the first type directly specifies the column names to query, and the second type filters columns using a `Predicate`.
+- The second type of method is used to filter query columns (excluding the primary key). If the input parameter does not include `entityClass`, you must ensure that the `entity` property within the wrapper has a value before calling it.
+- When these methods are called repeatedly, the last call takes precedence.
+- When using the `select` method, ensure that the specified column names or filter conditions are correct to avoid unexpected query results.
+
+:::
+
+### set
+
+The `set` method is one of the advanced methods in MyBatis-Plus for building update operations. It is used to specify the SET fields in an update statement. By calling the `set` method, you can define which fields to modify and their new values during an update operation.
+
+#### Scope of Use
+
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the SET fields in the update statement
+set(R column, Object val)
+set(R column, Object val, String mapping)
+set(boolean condition, R column, Object val)
+set(boolean condition, R column, Object val, String mapping)
+```
+
+#### Parameter Description
+
+- `column`: The database column name or a field name using a Lambda expression.
+- `condition`: A boolean value that controls whether to apply this SET field.
+- `val`: An object representing the new value to update the field to.
+- `mapping`: Additional specifications, for example: `javaType=int,jdbcType=NUMERIC,typeHandler=xxx.xxx.MyTypeHandler`
+
+#### Examples
+
+**Regular Wrapper (`UpdateWrapper`)**:
+
+```java
+UpdateWrapper<User> updateWrapper = new UpdateWrapper<>();
+updateWrapper.set("name", "Old Man Li");
+```
+
+**Lambda Wrapper (`LambdaUpdateWrapper`)**:
+
+```java
+LambdaUpdateWrapper<User> lambdaUpdateWrapper = new LambdaUpdateWrapper<>();
+lambdaUpdateWrapper.set(User::getName, "Old Man Li");
+```
+
+**Generated SQL**
+
+```sql
+-- The SQL generated by both the regular Wrapper and Lambda Wrapper is the same
+UPDATE user SET name = 'Old Man Li'
+```
+
+**Example using conditional control**:
+
+```java
+UpdateWrapper<User> updateWrapper = new UpdateWrapper<>();
+updateWrapper.set(true, "name", "");
+```
+
+**Generated SQL**
+
+```sql
+-- SQL using conditional control
+UPDATE user SET name = ''
+```
+
+:::tip[Important Notes]
+
+- The `set` method is used to specify the SET fields in an update statement, allowing you to define the fields to update and their new values.
+- When the `val` parameter is an empty string, the database field value will become an empty string.
+- When the `val` parameter is `null`, the database field value will become `null`.
+- The `condition` parameter controls whether to apply this SET field, enabling you to dynamically add update fields based on certain conditions.
+- When using the `set` method, ensure the `column` parameter is a valid field name and the `val` parameter is an appropriate new value.
+
+:::
+
+### setSql
+
+The `setSql` method is one of the advanced methods in MyBatis-Plus for building update operations. It allows you to directly set the SQL for the SET clause in the update statement. By calling the `setSql` method, you can add a custom SQL fragment as the SET clause to the update statement.
+
+#### Scope of Use
+
+- `UpdateWrapper`
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Sets the SQL for the SET clause in the update statement
+setSql(String setSql, Object... params)
+setSql(boolean condition, String setSql, Object... params)
+```
+
+#### Parameter Description
+
+- `setSql`: A string containing the SQL fragment to be used as the SET clause.
+- `condition`: A boolean value that controls whether to apply this SET field.
+- `params`: A variable argument list containing replacement values for placeholders in the SQL fragment.
+
+#### Examples
+
+```java
+setSql("name = '老李头'")
+setSql("dateColumn={0}", LocalDate.now())
+setSql("type={0,javaType=int,jdbcType=NUMERIC,typeHandler=xxx.xxx.MyTypeHandler}", "待处理字符串");
+```
+
+:::tip[Important Notes]
+
+- The `setSql` method is used to set the SQL for the SET clause in the update statement. This is typically used for scenarios requiring complex SQL constructs.
+- When using the `setSql` method, ensure the `sql` parameter is a valid SQL fragment. It will be directly embedded into the generated SQL, so you must ensure its safety and correctness. Avoid passing SQL directly from front-end dynamic parameters.
+- Since the `setSql` method allows for executing complex logic, pay special attention to code readability and maintainability when using it.
+
+:::
+
+### setIncrBy
+
+The `setIncrBy` method is one of the advanced update operations in MyBatis-Plus that allows you to specify a field and increment its value in the database by a specified amount. This method is particularly useful for scenarios where you need to perform incremental operations on numeric fields.
+
+#### Scope of Use
+
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Increment field by specified value
+setIncrBy(SFunction<T, ?> column, Number val)
+
+// Increment field by specified value when condition is met
+setIncrBy(boolean condition, SFunction<T, ?> column, Number val)
+```
+
+#### Parameter Description
+
+- `column`: An `SFunction` object representing the field to increment.
+- `val`: A `Number` object representing the value to add.
+- `condition` (optional): A boolean value indicating whether to perform the increment operation when the condition is met.
+
+#### Examples
+
+**Regular Wrapper (`UpdateWrapper`)**:
+
+```java
+UpdateWrapper<Product> updateWrapper = new UpdateWrapper<>();
+updateWrapper.setIncrBy(Product::getNum, 1);
+```
+
+**Lambda Wrapper (`LambdaUpdateWrapper`)**:
+
+```java
+LambdaUpdateWrapper<Product> lambdaUpdateWrapper = new LambdaUpdateWrapper<>();
+lambdaUpdateWrapper.setIncrBy(Product::getNum, 1);
+```
+
+**Generated SQL**
+
+```sql
+-- Both Regular Wrapper and Lambda Wrapper generate the same SQL
+UPDATE product SET num = num + 1
+```
+
+:::tip[Important Notes]
+
+- The `setIncrBy` method is used to increment specified fields, which is typically useful for scenarios requiring incremental updates to numeric fields.
+- When using the `setIncrBy` method, ensure the `column` parameter is a valid field expression and the `val` parameter is a valid numeric value.
+- If you provide the `condition` parameter, the increment operation will only execute when the condition evaluates to `true`.
+
+:::
+
+### setDecrBy
+
+The `setDecrBy` method is one of the advanced update operations in MyBatis-Plus that allows you to specify a field and decrease its value in the database by a specified amount. This method is particularly useful for scenarios where you need to perform decrement operations on numeric fields.
+
+#### Scope of Use
+
+- `LambdaUpdateWrapper`
+
+#### Method Signature
+
+```java
+// Decreases a field by the specified value
+setDecrBy(SFunction<T, ?> column, Number val)
+
+// Decreases a field by the specified value when the condition is met
+setDecrBy(boolean condition, SFunction<T, ?> column, Number val)
+```
+
+#### Parameter Description
+
+- `column`: An `SFunction` object representing the field to decrement.
+- `val`: A `Number` object representing the value to subtract.
+- `condition` (optional): A boolean value indicating whether to perform the decrement operation when the condition is met.
+
+#### Examples
+
+**Regular Wrapper (`UpdateWrapper`)**:
+
+```java
+UpdateWrapper<Product> updateWrapper = new UpdateWrapper<>();
+updateWrapper.setDecrBy("num", 1);
+```
+
+**Lambda Wrapper (`LambdaUpdateWrapper`)**:
+
+```java
+LambdaUpdateWrapper<Product> lambdaUpdateWrapper = new LambdaUpdateWrapper<>();
+lambdaUpdateWrapper.setDecrBy(Product::getNum, 1);
+```
+
+**Generated SQL**
+
+```sql
+-- Both regular Wrapper and Lambda Wrapper generate the same SQL
+UPDATE product SET num = num - 1
+```
+
+:::tip[Important Notes]
+
+- The `setDecrBy` method is used to decrement specified fields, which is typically needed for scenarios requiring numeric field decrement updates.
+- When using the `setDecrBy` method, ensure the `column` parameter is a valid field expression and the `val` parameter is a valid numeric value.
+- If you provide the `condition` parameter, the decrement operation will only execute when the condition evaluates to `true`.
+
+:::
+
+### lambda
+
+The `lambda` method is a convenient way to get the corresponding `LambdaQueryWrapper` or `LambdaUpdateWrapper` object from a `QueryWrapper` or `UpdateWrapper` object. This allows you to use Lambda expressions to build query or update conditions, making your code more concise and type-safe.
+
+#### Scope of Use
+
+- `QueryWrapper`
+- `UpdateWrapper`
+
+#### Method Signature
+
+```java
+// Get Lamdba Wrapper
+lambda();
+```
+
+#### Examples
+
+**Get LambdaQueryWrapper from QueryWrapper**:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+LambdaQueryWrapper<User> lambdaQueryWrapper = queryWrapper.lambda();
+// Use Lambda expressions to build query conditions
+lambdaQueryWrapper.eq(User::getName, "张三");
+```
+
+**Get LambdaUpdateWrapper from UpdateWrapper**:
+
+```java
+UpdateWrapper<User> updateWrapper = new UpdateWrapper<>();
+LambdaUpdateWrapper<User> lambdaUpdateWrapper = updateWrapper.lambda();
+// Use Lambda expressions to build update conditions
+lambdaUpdateWrapper.set(User::getName, "李四");
+```
+
+#### Explanation
+
+- The `lambda` method returns a `LambdaWrapper` object. The specific type depends on the type of `Wrapper` that calls it.
+- Calling the `lambda` method on a `QueryWrapper` returns a `LambdaQueryWrapper`.
+- Calling the `lambda` method on an `UpdateWrapper` returns a `LambdaUpdateWrapper`.
+- Using Lambda expressions helps you avoid using strings directly to specify field names, which reduces errors and improves code readability.
+
+:::tip[Note]
+
+- When using the `lambda` method, make sure you have properly initialized the `QueryWrapper` or `UpdateWrapper` object.
+- Once you have the `LambdaWrapper` object, you can use Lambda expressions to build query or update conditions, making your code more type-safe and easier to maintain.
+
+:::
+
+## Using TypeHandler
+
+> When using `typeHandler` in `wrapper`, special handling is required using the `formatSqlMaybeWithParam` method
+
+```java
+// Query
+queryWrapper.apply("type={0,typeHandler="+ MyTypeHandler.class.getCanonicalName()+ "}", "string to process");
+
+// Update
+updateWrapper.setSql("type={0,javaType=string,jdbcType=VARCHAR,typeHandler=xxx.xxx.MyTypeHandler}", "string to process");
+```
+
+## Usage Tips
+
+By using MyBatis-Plus's Wrapper condition builder, you can build complex database query conditions more efficiently while maintaining code simplicity and security. Here are some considerations and recommended practices:
+
+- When using Wrapper, prefer Lambda expressions to avoid hard-coding field names. This improves code readability and maintainability.
+- Wrapper supports chain calls, allowing you to combine multiple conditions using logical operators like `and` and `or`.
+- When using UpdateWrapper or LambdaUpdateWrapper for update operations, you can omit the entity object and set the update fields directly in the Wrapper.
+- Be aware of Wrapper's thread safety; typically, you should create a new Wrapper instance for each use.
+- When using MyBatis-Plus's Wrapper, avoid directly concatenating front-end dynamic parameters into SQL fragments to prevent SQL injection attacks. MyBatis-Plus provides safe parameter binding methods, such as `eq` and `apply`, which automatically handle parameter binding to mitigate SQL injection risks.
+
+### Wrappers
+
+MyBatis-Plus provides the `Wrappers` class, which is a static factory class for quickly creating instances of `QueryWrapper`, `UpdateWrapper`, `LambdaQueryWrapper`, and `LambdaUpdateWrapper`. Using `Wrappers` can reduce code volume and improve development efficiency.
+
+**Example**:
+
+```java
+// Create QueryWrapper
+QueryWrapper<User> queryWrapper = Wrappers.query();
+queryWrapper.eq("name", "张三");
+
+// Create LambdaQueryWrapper
+LambdaQueryWrapper<User> lambdaQueryWrapper = Wrappers.lambdaQuery();
+lambdaQueryWrapper.eq(User::getName, "张三");
+
+// Create UpdateWrapper
+UpdateWrapper<User> updateWrapper = Wrappers.update();
+updateWrapper.set("name", "李四");
+
+// Create LambdaUpdateWrapper
+LambdaUpdateWrapper<User> lambdaUpdateWrapper = Wrappers.lambdaUpdate();
+lambdaUpdateWrapper.set(User::getName, "李四");
+```
+
+:::tip[Important Notes]
+
+- When using `QueryWrapper` or `UpdateWrapper` for queries or setting `condition field parts`, you must ensure security to avoid SQL injection attacks.
+- You must `strictly filter` any `SQL fragments` passed from the `frontend`. For more information, see [Data Security Protection](/guides/security/) and [Preventing Security Vulnerabilities](/reference/about-cve/)
+
+:::
+
+### Thread Safety
+
+Wrapper instances are not thread-safe, so we recommend creating new Wrapper instances each time you use them. This helps avoid data races and potential errors in multi-threaded environments.
+
+**Example**:
+
+```java
+// Create new Wrapper instances in each method or request
+public List<User> getUsersByName(String name) {
+    QueryWrapper<User> queryWrapper = Wrappers.query();
+    queryWrapper.eq("name", name);
+    return userMapper.selectList(queryWrapper);
+}
+```
+
+By following these best practices, you can use MyBatis-Plus's Wrapper condition constructor more safely and efficiently, building database operation code that is both secure and easy to maintain.
+
+### Using Wrapper for Custom SQL
+
+Use `${ew.customSqlSegment}` in custom SQL to include conditions built with a Wrapper.
+
+#### Notes
+
+- **Parameter Naming**: When passing a Wrapper object as a parameter in custom SQL, the parameter name must be `ew`, or you must explicitly specify the parameter as a Wrapper object using the `@Param(Constants.WRAPPER)` annotation.
+- **Using `${ew.customSqlSegment}`**: In your SQL statement, use `${ew.customSqlSegment}` to reference the SQL fragment generated by the Wrapper object.
+- **Entity-based WHERE Clauses Not Supported**: When using custom SQL, the Wrapper object does not automatically generate WHERE clauses based on the entity class. You need to manually write the complete SQL statement.
+
+#### Example
+
+Here is an example of using Wrapper for custom SQL:
+
+```java
+import com.baomidou.mybatisplus.core.conditions.Wrapper;
+import com.baomidou.mybatisplus.core.toolkit.Constants;
+import org.apache.ibatis.annotations.Param;
+
+public interface UserMapper extends BaseMapper<User> {
+    @Select("SELECT * FROM user ${ew.customSqlSegment}")
+    List<User> selectByCustomSql(@Param(Constants.WRAPPER) Wrapper<User> wrapper);
+}
+```
+
+In the example above, we defined a `selectByCustomSql` method that uses a custom SQL statement and incorporates the SQL fragment generated by the Wrapper object via `${ew.customSqlSegment}`.
+
+#### Usage
+
+To use custom SQL, simply call the method above and pass in a Wrapper object:
+
+```java
+QueryWrapper<User> queryWrapper = new QueryWrapper<>();
+queryWrapper.eq("name", "张三");
+
+List<User> userList = userMapper.selectByCustomSql(queryWrapper);
+```
+
+In this example, the `selectByCustomSql` method executes a query with a WHERE condition generated by the passed `queryWrapper` object.
+
+This approach allows you to flexibly combine MyBatis-Plus's Wrapper functionality with custom SQL to meet various complex database operation requirements.
+
+## Kotlin Persistence Object Definition Best Practices
+
+When defining persistence objects in Kotlin, you should follow some best practices to ensure code clarity and maintainability. Here's an example using MyBatis-Plus that demonstrates how to define a persistence object:
+
+```kotlin
+@TableName("sys_user")
+class User {
+    @TableId(type = IdType.AUTO)
+    var id: Int? = null
+
+    @TableField("username")
+    var name: String? = null
+
+    var roleId: Int? = null
+}
+```
+
+**Note**: The `@TableId` and `@TableField` annotations in the code above are used to demonstrate MyBatis-Plus usage and are not mandatory. All member variables should be defined as nullable types with initial values of `null` to support scenarios like Java's `updateSelective` operations.
+
+Avoid using `data class` or full-parameter constructors, as they may require you to provide unnecessary `null` values when creating empty objects. If all properties are nullable `var`s with default values (as in the Quick Start tutorial), Kotlin generates a no-argument constructor and a `data class` works fine; this recommendation mainly targets full-parameter constructors without defaults.
+
+### Using Annotations for Queries
+
+```java
+@Select("select * from mysql_data ${ew.customSqlSegment}")
+List<MysqlData> getAll(@Param(Constants.WRAPPER) Wrapper wrapper);
+```
+
+### Using XML to Configure Queries
+
+```java
+List<MysqlData> getAll(Wrapper ew);
+```
+
+```xml
+<select id="getAll" resultType="MysqlData">
+    SELECT * FROM mysql_data ${ew.customSqlSegment}
+</select>
+```
+
+### Using Wrapper in Kotlin
+
+All Wrappers can be used in Kotlin:
+
+- `QueryWrapper` and `UpdateWrapper` (string column names) work in all versions.
+- `KtQueryWrapper` and `KtUpdateWrapper` are the Kotlin-specific Lambda-style Wrappers based on `KProperty` property references (such as `User::name`) and work in all versions.
+- Since `3.5.17`, `LambdaQueryWrapper` and `LambdaUpdateWrapper` also support Kotlin — both Kotlin property references (`User::name`) and Java getter method references resolve correctly. On earlier versions, use `KtQueryWrapper`/`KtUpdateWrapper` from Kotlin.
+
+`KtQueryWrapper`/`KtUpdateWrapper` reference example (all versions):
+
+```kotlin
+val queryWrapper = KtQueryWrapper(User()).eq(User::name, "sss").eq(User::roleId, "sss2")
+userMapper.selectList(queryWrapper)
+
+val updateConditionWrapper = KtUpdateWrapper(User()).eq(User::name, "sss").eq(User::roleId, "sss2")
+val updateRecord = User()
+updateRecord.name = "newName"
+userMapper.update(updateRecord, updateConditionWrapper)
+
+val newRecord = User()
+newRecord.id = 2
+newRecord.name = "haha"
+userMapper.updateById(newRecord)
+```
+
+`LambdaQueryWrapper`/`LambdaUpdateWrapper` reference example (`3.5.17`+):
+
+```kotlin
+val users = userMapper.selectList(LambdaQueryWrapper(User::class.java).eq(User::name, "sss"))
+
+userMapper.update(
+    null,
+    LambdaUpdateWrapper(User::class.java).set(User::name, "newName").eq(User::roleId, "sss2")
+)
+```
+
+:::note
+- On versions below `3.5.17`, using `LambdaQueryWrapper` and other Lambda-style Wrappers from Kotlin fails at runtime with an exception like `Error parsing property name 'xxx$lambda$0'. Didn't start with 'is', 'get' or 'set'.`
+- MyBatis-Plus `3.5.17` is compiled with Kotlin `2.4.0`; Kotlin projects need a Kotlin compiler of version `2.3` or above to read its Kotlin metadata.
+- In Kotlin code compiled with the `-Xsam-conversions=class` option, Java getter method references still cannot be resolved.
+:::
+
+See [mybatis-plus-sample-kotlin](https://github.com/baomidou/mybatis-plus-samples/tree/master/mybatis-plus-sample-kotlin) for a complete runnable example.
+
+### Chained Calls and Lambda Calls
+
+MyBatis-Plus provides two styles of chained calls: regular chained calls and lambda chained calls. Since `3.5.17`, lambda chained calls also support Kotlin; on earlier versions, `KtQueryChainWrapper` and `KtUpdateChainWrapper` can be used from Kotlin.
+
+<Tabs syncKey="code-lang">
+<TabItem label="Java">
+
+```java
+// Regular chained call
+UpdateChainWrapper<T> update();
+// Lambda chained call
+LambdaUpdateChainWrapper<T> lambdaUpdate();
+
+// Equivalent examples:
+query().eq("id", value).one();
+lambdaQuery().eq(Entity::getId, value).one();
+
+// Equivalent examples:
+update().eq("id", value).remove();
+lambdaUpdate().eq(Entity::getId, value).remove();
+```
+
+</TabItem>
+<TabItem label="Kotlin">
+
+```kotlin
+// Regular chained call
+QueryChainWrapper(userMapper).eq("name", "Jack").list()
+
+// Lambda chained call (3.5.17+)
+LambdaQueryChainWrapper(userMapper).eq(User::name, "Jack").one()
+LambdaUpdateChainWrapper(userMapper).set(User::name, "newName").eq(User::name, "Jack").update()
+
+// KProperty-style chained call (all versions)
+KtQueryChainWrapper(userMapper, User::class.java).eq(User::name, "Jack").one()
+```
+
+</TabItem>
+</Tabs>
+
+By following these best practices, you can ensure that your persistence object definitions in Kotlin are both clear and maintainable, while fully leveraging the capabilities provided by MyBatis-Plus.

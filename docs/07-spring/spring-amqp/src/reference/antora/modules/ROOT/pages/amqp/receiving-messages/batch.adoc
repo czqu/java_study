@@ -1,0 +1,115 @@
+[[receiving-batch]]
+= @RabbitListener with Batching
+
+When receiving xref:amqp/sending-messages.adoc#template-batching[a batch] of messages, the de-batching is normally performed by the container, and the listener is invoked with one message at time.
+Starting with version 2.2, you can configure the listener container factory and listener to receive the entire batch in one call, simply set the factory's `batchListener` property, and make the method payload parameter a `List` or `Collection`:
+
+[source, java]
+----
+@Bean
+public SimpleRabbitListenerContainerFactory rabbitListenerContainerFactory() {
+    SimpleRabbitListenerContainerFactory factory = new SimpleRabbitListenerContainerFactory();
+    factory.setConnectionFactory(connectionFactory());
+    factory.setBatchListener(true);
+    return factory;
+}
+
+@RabbitListener(queues = "batch.1")
+public void listen1(List<Thing> in) {
+    ...
+}
+
+// or
+
+@RabbitListener(queues = "batch.2")
+public void listen2(List<Message<Thing>> in) {
+    ...
+}
+----
+
+Setting the `batchListener` property to true automatically turns off the `deBatchingEnabled` container property in containers that the factory creates (unless `consumerBatchEnabled` is `true` - see below). Effectively, the debatching is moved from the container to the listener adapter and the adapter creates the list that is passed to the listener.
+
+A batch-enabled factory cannot be used with a xref:amqp/receiving-messages/async-annotation-driven/method-selection.adoc[multi-method listener].
+
+Also starting with version 2.2. when receiving batched messages one-at-a-time, the last message contains a boolean header set to `true`.
+This header can be obtained by adding the `@Header(AmqpHeaders.LAST_IN_BATCH)` boolean last` parameter to your listener method.
+The header is mapped from `MessageProperties.isLastInBatch()`.
+In addition, `AmqpHeaders.BATCH_SIZE` is populated with the size of the batch in every message fragment.
+
+In addition, a new property `consumerBatchEnabled` has been added to the `SimpleMessageListenerContainer`.
+When this is true, the container will create a batch of messages, up to `batchSize`; a partial batch is delivered if `receiveTimeout` elapses with no new messages arriving.
+If a producer-created batch is received, it is debatched and added to the consumer-side batch; therefore the actual number of messages delivered may exceed `batchSize`, which represents the number of messages received from the broker.
+`deBatchingEnabled` must be true when `consumerBatchEnabled` is true; the container factory will enforce this requirement.
+
+[source, java]
+----
+@Bean
+public SimpleRabbitListenerContainerFactory consumerBatchContainerFactory() {
+    SimpleRabbitListenerContainerFactory factory = new SimpleRabbitListenerContainerFactory();
+    factory.setConnectionFactory(rabbitConnectionFactory());
+    factory.setConsumerTagStrategy(consumerTagStrategy());
+    factory.setBatchListener(true); // configures a BatchMessageListenerAdapter
+    factory.setBatchSize(2);
+    factory.setConsumerBatchEnabled(true);
+    return factory;
+}
+----
+
+When using `consumerBatchEnabled` with `@RabbitListener`:
+
+[source, java]
+----
+@RabbitListener(queues = "batch.1", containerFactory = "consumerBatchContainerFactory")
+public void consumerBatch1(List<Message> amqpMessages) {
+    ...
+}
+
+@RabbitListener(queues = "batch.2", containerFactory = "consumerBatchContainerFactory")
+public void consumerBatch2(List<org.springframework.messaging.Message<Invoice>> messages) {
+    ...
+}
+
+@RabbitListener(queues = "batch.3", containerFactory = "consumerBatchContainerFactory")
+public void consumerBatch3(List<Invoice> strings) {
+    ...
+}
+----
+
+* the first is called with the raw, unconverted `org.springframework.amqp.core.Message` s received.
+* the second is called with the `org.springframework.messaging.Message<?>` s with converted payloads and mapped headers/properties.
+* the third is called with the converted payloads, with no access to headers/properties.
+
+You can also add a `Channel` parameter, often used when using `MANUAL` ack mode.
+This is not very useful with the third example because you don't have access to the `delivery_tag` property.
+
+Spring Boot provides a configuration property for `consumerBatchEnabled` and `batchSize`, but not for `batchListener`.
+Starting with version 3.0, setting `consumerBatchEnabled` to `true` on the container factory also sets `batchListener` to `true`.
+When `consumerBatchEnabled` is `true`, the listener **must** be a batch listener.
+
+Starting with version 3.0, listener methods can consume `Collection<?>` or `List<?>`.
+
+[[batch-annotation-overrides]]
+== Overriding Batch Properties Per Listener
+
+Starting with version 4.2, the `batchSize` and `batchReceiveTimeout` container factory properties can be overridden for an individual listener, using the `batchSize()` and `batchReceiveTimeout()` attributes of the `@RabbitListener` annotation.
+This allows a single container factory to be shared by listeners that need different batch sizes or gathering timeouts.
+Both attributes support SpEL `+#{...}+` expressions and property place holders `+${...}+`:
+
+[source, java]
+----
+@RabbitListener(queues = "batch.1", containerFactory = "consumerBatchContainerFactory",
+        batchSize = "10", batchReceiveTimeout = "${my.batch.timeout}")
+public void consumerBatch(List<Invoice> invoices) {
+    ...
+}
+----
+
+IMPORTANT: These attributes only *override values*; neither of them enables consumer side batching.
+That remains the `consumerBatchEnabled` container factory property, and `batch = "true"` does not imply it - the annotation attribute only selects a batch listener adapter.
+Without `consumerBatchEnabled`, `batchSize` keeps its other meanings for the `SimpleMessageListenerContainer` - the number of messages processed per transaction and the ack frequency - rather than the size of the list passed to the listener, while `batchReceiveTimeout` bounds the time spent gathering that batch in both modes.
+
+Container factories that have no such properties - for example, the `DirectRabbitListenerContainerFactory` - silently ignore both attributes.
+The `RabbitAmqpListenerContainerFactory` also honors them; there, a `batchSize` greater than 1 is what turns the listener into a batch listener.
+
+NOTE: The listener in batch mode does not support replies since there might not be a correlation between messages in the batch and single reply produced.
+The xref:amqp/receiving-messages/async-returns.adoc[asynchronous return types] are still supported with batch listeners.

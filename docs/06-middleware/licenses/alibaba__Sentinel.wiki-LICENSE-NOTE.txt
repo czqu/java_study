@@ -1,0 +1,4 @@
+来源：https://github.com/alibaba/Sentinel.wiki.git（GitHub Wiki 仓库，commit ba797612b5f2e55a703fe07c0f7fa3995e6975a6）
+说明：该 Wiki 仓库根目录未包含 LICENSE / NOTICE 等许可证文件，未单独声明内容许可。
+主代码仓库 alibaba/Sentinel 采用 Apache License 2.0（见 licenses/alibaba__Sentinel-LICENSE）。
+本目录收录的 Wiki 文字内容仅供个人学习参考，版权归原作者及 Sentinel 社区所有；如对外分发请先联系原作者。

@@ -1,0 +1,116 @@
+[[v6.2.0-M2]]
+== 6.2.0-M2
+
+*Date of Release:* ❓
+
+*Scope:* ❓
+
+For a complete list of all _closed_ issues and pull requests for this release, consult the
+link:{junit-framework-repo}+/milestone/123?closed=1+[6.2.0-M2] milestone page in the JUnit
+repository on GitHub.
+
+
+[[v6.2.0-M2-junit-platform]]
+=== JUnit Platform
+
+[[v6.2.0-M2-junit-platform-promoted-features]]
+==== Promoted Features
+
+* Promoted maintained Suite API annotations introduced before v5.13 to stable.
+* Promoted maintained Platform APIs introduced before v5.13 to stable.
+* Promoted maintained Test Kit APIs introduced before v5.13 to stable.
+
+[[v6.2.0-M2-junit-platform-bug-fixes]]
+==== Bug Fixes
+
+* ❓
+
+[[v6.2.0-M2-junit-platform-deprecations-and-breaking-changes]]
+==== Deprecations and Breaking Changes
+
+* The `--scan-classpath` option of the `ConsoleLauncher` now scans classpath root
+  directories in the order in which they are listed on the classpath.
+* The `<testcase>` elements in legacy XML reports are now written in the order of the
+  test plan.
+* The `Set` returned by `ConfigurationParameters.keySet()` for the configuration
+  parameters supplied by the `Launcher` is now unmodifiable.
+* The contract of `EngineExecutionListener.reportingEntryPublished(...)` and
+  `fileEntryPublished(...)` has been clarified: test engines may only publish report and
+  file entries for a test or container after its `executionStarted(...)` and before its
+  `executionFinished(...)` event, and not for skipped tests or containers.
+  `TestExecutionListener` implementations may rely on this.
+
+[[v6.2.0-M2-junit-platform-new-features-and-improvements]]
+==== New Features and Improvements
+
+* ❓
+
+
+[[v6.2.0-M2-junit-jupiter]]
+=== JUnit Jupiter
+
+[[v6.2.0-M2-junit-jupiter-promoted-features]]
+==== Promoted Features
+
+* Promoted maintained JUnit Jupiter APIs introduced before v5.13 to stable.
+
+[[v6.2.0-M2-junit-jupiter-bug-fixes]]
+==== Bug Fixes
+
+* `@DefaultLocale` now also restores the default locale of each `Locale.Category`.
+* Support all Kotlin inline value types in `@ParameterizedTest` and
+  `@ParameterizedClass`.
+* Report entries and files published via `TestReporter` or `ExtensionContext` before a
+  container or test has started – for example, from a test class constructor or an
+  `ExecutionCondition` – are now deferred and reported after it has been started rather
+  than before. Consequently, such entries may now be reported later than entries
+  published for an enclosing container in the meantime. If the container or test is
+  skipped, they are discarded and a warning is logged instead. The same applies to
+  entries and files published after the container or test has finished.
+* `@CsvSource` and `@CsvFileSource` now preserve unquoted fields containing only
+  whitespace instead of converting them to `null` when `ignoreLeadingAndTrailingWhitespace`
+  is set to `false`.
+* Restore support `null` parameters with `@BeforeParameterizedClassInvocation`
+and `@AfterParameterizedClassInvocation` methods.
+
+[[v6.2.0-M2-junit-jupiter-deprecations-and-breaking-changes]]
+==== Deprecations and Breaking Changes
+
+* The `Set` returned by `getExclusiveResources()` of Jupiter's test descriptors is now
+  unmodifiable.
+
+[[v6.2.0-M2-junit-jupiter-new-features-and-improvements]]
+==== New Features and Improvements
+
+* Test execution cancellation is now also checked between before callbacks and
+  lifecycle methods such as `@BeforeAll` and `@BeforeEach` methods.
+* New `testSourceUri()` method in `TestTemplateInvocationContext` for supplying a custom
+  test source `URI` for a `@TestTemplate` invocation.
+* Update error message to explain why `@EnabledForJreRange(min = JRE.JAVA_17)` has no
+  effect and why `@DisabledForJreRange(min = JRE.JAVA_17)` is always disabled.
+* New `TestInstance.Lifecycle.PER_CLASS_INVOCATION` mode for creating one test instance
+  per `@ClassTemplate` invocation, along with the
+  `junit.jupiter.testinstance.lifecycle.classtemplate.default` configuration parameter.
+  The new mode is only supported for class templates such as `@ParameterizedClass`; using
+  it on other test classes or via the `junit.jupiter.testinstance.lifecycle.default`
+  configuration parameter is reported as an error. Extension authors should note that
+  `ExtensionContext.getTestInstanceLifecycle()` may now return the new constant.
+
+
+[[v6.2.0-M2-junit-vintage]]
+=== JUnit Vintage
+
+[[v6.2.0-M2-junit-vintage-bug-fixes]]
+==== Bug Fixes
+
+* ❓
+
+[[v6.2.0-M2-junit-vintage-deprecations-and-breaking-changes]]
+==== Deprecations and Breaking Changes
+
+* ❓
+
+[[v6.2.0-M2-junit-vintage-new-features-and-improvements]]
+==== New Features and Improvements
+
+* ❓

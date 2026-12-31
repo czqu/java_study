@@ -1,0 +1,4 @@
+来源：https://github.com/dromara/hmily.wiki.git（GitHub Wiki 仓库，commit 560e04ce97ac39bb0b9c6e44bc5288411ca2b201）
+说明：该 Wiki 仓库根目录未包含 LICENSE / NOTICE 等许可证文件，未单独声明内容许可。
+主代码仓库 dromara/hmily 采用 Apache License 2.0（见 licenses/dromara__hmily-LICENSE）。
+本目录收录的 Wiki 文字内容仅供个人学习参考，版权归原作者及 Hmily 社区所有。

@@ -1,0 +1,3 @@
+来源：apache/pulsar.wiki（https://github.com/apache/pulsar.wiki）
+原 Wiki 仓库未单独声明许可证（无 LICENSE 文件），按其主仓库 apache/pulsar（Apache License 2.0）惯例发布。
+本目录内容仅供个人学习参考，版权归 Apache Pulsar 社区 / 原作者所有。

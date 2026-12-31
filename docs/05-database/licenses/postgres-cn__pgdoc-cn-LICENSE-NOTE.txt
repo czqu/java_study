@@ -1,0 +1,16 @@
+postgres-cn/pgdoc-cn —— 许可证说明（本目录未附 LICENSE 文本）
+================================================================
+
+原仓库（https://github.com/postgres-cn/pgdoc-cn ，commit 2207838afc8b7175698fe4f6812b0233bb780d6d）
+根目录**没有 LICENSE 文件**，只有 COPYRIGHT。
+
+处理方式：
+1. 该 COPYRIGHT 为 PostgreSQL 文档沿用的 PostgreSQL License（BSD/MIT 风格许可）：
+   “Permission to use, copy, modify, and distribute this software and its
+   documentation for any purpose, without fee ...”，版权归 PostgreSQL Global
+   Development Group 及 The Regents of the University of California。
+   已随内容拷贝到 `docs/05-database/pgdoc/COPYRIGHT`。
+2. 中文翻译由 PostgreSQL 中国用户会手册翻译小组（志愿者）完成，翻译文本的版权归
+   各译者/翻译小组所有；仓库未另行声明开源许可证。
+3. 因此本目录按“上游 PostgreSQL License + 中文翻译归社区志愿者，仅供个人学习参考”
+   处理，未单独复制 LICENSE。再利用（尤其商业用途）前请自行核对上游条款。

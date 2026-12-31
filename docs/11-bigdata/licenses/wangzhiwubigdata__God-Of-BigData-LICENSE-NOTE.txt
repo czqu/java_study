@@ -1,0 +1,5 @@
+来源：https://github.com/wangzhiwubigdata/God-Of-BigData （commit: 4b83d906ac7b74d3966f2c806bd41ae5215a4fc6）
+本目录仅收录与大数据相关的子目录中的 Markdown 笔记及根 README.md（共 90 篇）。
+
+许可情况：原仓库根目录未提供 LICENSE 文件，README 中也未声明开源许可证。
+原仓库未声明许可证，仅供个人学习参考，版权归原作者所有。

@@ -1,0 +1,89 @@
+= API Evolution
+:page-toclevels: 1
+
+One of the major goals of the JUnit Platform architecture is to improve maintainers'
+capabilities to evolve JUnit despite its being used in many projects. With JUnit 4 a lot
+of stuff that was originally added as an internal construct only got used by external
+extension writers and tool builders. That made changing JUnit 4 especially difficult and
+sometimes impossible.
+
+That's why JUnit now uses a defined lifecycle for all publicly available interfaces,
+classes, constants, and methods.
+
+[[version-and-status]]
+== API Version and Status
+
+Every published artifact has a version number `<major>.<minor>.<patch>`, and all publicly
+available interfaces, classes, constants, and methods are annotated with {API} from the
+{API_Guardian} project. The annotation's `status` attribute can be assigned one of the
+following values.
+
+[cols="20,80"]
+|===
+| Status           | Description
+
+| `INTERNAL`       | Must not be used by any code other than JUnit itself. Might be
+                     removed without prior notice.
+| `EXPERIMENTAL`   | Intended for new, experimental features where we are looking for
+                     feedback. +
+                     Use this element with caution; it might be promoted to `MAINTAINED`
+                     or `STABLE` in the future, but might also be removed without prior
+                     notice in the next minor release.
+| `MAINTAINED`     | Intended for features that will not be changed in a backwards-
+                     incompatible way for *at least* the next minor release of the
+                     current major version. It might be promoted to `STABLE` or scheduled
+                     for removal. If scheduled for removal, it will be deprecated first.
+| `STABLE`         | Intended for features that will not be changed in a backwards-
+                     incompatible way in the current major version (`6.*`). If scheduled
+                     for removal, it will be deprecated first.
+|===
+
+If the `@API` annotation is present on a type, it is considered to be applicable for all
+public members of that type as well. A member is allowed to declare a different `status`
+value of lower stability.
+
+Additionally, each element may also be annotated with `@Deprecated` to signal that it is
+deprecated and will be removed in the future.
+
+[[experimental-apis]]
+== Experimental APIs
+
+The following tables list which APIs are currently designated as _experimental_ via
+`@API(status = EXPERIMENTAL)`. Caution should be taken when relying on such APIs. They
+may be removed in an upcoming minor release without prior notice.
+
+include::partial$experimental-apis-table.adoc[]
+
+== Maintained APIs
+
+The following tables list which APIs are currently designated as _maintained_ via
+`@API(status = MAINTAINED)`. You should avoid using maintained APIs if you need long-term
+compatibility. Additionally, APIs with a deprecated version are deprecated. You should
+avoid using deprecated APIs whenever possible, since such APIs will likely be removed in
+an upcoming minor release.
+
+include::partial$maintained-apis-table.adoc[]
+
+[[deprecated-apis]]
+== Deprecated Stable APIs
+
+The following tables list which _stable_ APIs are currently designated as _deprecated_ via
+`@Deprecated`. You should avoid using deprecated APIs whenever possible, since such APIs
+will likely be removed in an upcoming major release.
+
+include::partial$stable-deprecated-apis-table.adoc[][[deprecated-apis]]
+
+[[semantic-versioning]]
+== Semantic Versioning
+
+Since version 6.2, JUnit uses {SemanticVersioning} in addition to the lifecycles defined
+above. For the purposes of Semantic Versioning the public API is defined as all publicly
+available `STABLE` interfaces, classes, constants, and methods.
+
+[[tooling]]
+== @API Tooling Support
+
+The {API_Guardian} project plans to provide tooling support for publishers and consumers
+of APIs annotated with {API}. For example, the tooling support will likely provide a
+means to check if JUnit APIs are being used in accordance with `@API` annotation
+declarations.

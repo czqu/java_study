@@ -1,0 +1,5 @@
+来源：https://github.com/JerryLead/SparkInternals （commit: 86e6a913f6eb763f0371a0e8ecfe9c7d4e8da428）
+本目录收录 Spark 内核剖析中文正文（markdown/*.md 8 篇 + 根目录 Introduction.md/readme.md/SUMMARY.md + EnglishVersion/*.md 3 篇，共 15 篇），未收录泰语/英文翻译目录与 PDF/图片。
+
+许可情况：原仓库根目录未提供 LICENSE 文件，README 中也未声明开源许可证。
+原仓库未声明许可，仅供个人学习参考，版权归原作者所有。

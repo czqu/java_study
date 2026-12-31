@@ -1,0 +1,284 @@
+---
+title: Quick Start
+sidebar:
+  order: 1
+---
+
+import { Tabs, TabItem } from '@astrojs/starlight/components';
+import LastedDependency from '@/components/LastedDependency.astro';
+
+We'll demonstrate the powerful features of MyBatis-Plus through a simple Demo. Before we begin, we assume you already have:
+
+- A Java development environment and corresponding IDE
+- Familiarity with Spring Boot
+- Familiarity with Maven or Gradle
+
+---
+
+Let's consider a `User` table with the following structure:
+
+| id | name   | age | email              |
+|----|--------|-----|--------------------|
+| 1  | Jone   | 18  | test1@baomidou.com |
+| 2  | Jack   | 20  | test2@baomidou.com |
+| 3  | Tom    | 28  | test3@baomidou.com |
+| 4  | Sandy  | 21  | test4@baomidou.com |
+| 5  | Billie | 24  | test5@baomidou.com |
+
+The corresponding database Schema script is as follows:
+
+```sql
+<!-- schema-h2.sql -->
+
+DROP TABLE IF EXISTS `user`;
+
+CREATE TABLE `user`
+(
+    id BIGINT NOT NULL COMMENT 'Primary Key ID',
+    name VARCHAR(30) NULL DEFAULT NULL COMMENT 'Name',
+    age INT NULL DEFAULT NULL COMMENT 'Age',
+    email VARCHAR(50) NULL DEFAULT NULL COMMENT 'Email',
+    PRIMARY KEY (id)
+);
+```
+
+The corresponding database Data script is as follows:
+
+```sql
+<!-- data-h2.sql -->
+
+DELETE FROM `user`;
+
+INSERT INTO `user` (id, name, age, email) VALUES
+(1, 'Jone', 18, 'test1@baomidou.com'),
+(2, 'Jack', 20, 'test2@baomidou.com'),
+(3, 'Tom', 28, 'test3@baomidou.com'),
+(4, 'Sandy', 21, 'test4@baomidou.com'),
+(5, 'Billie', 24, 'test5@baomidou.com');
+```
+
+---
+
+:::tip[Did you know?]
+What would we need to do to implement CRUD operations for this table using MyBatis-Plus from scratch?
+:::
+
+## Initialize Project
+
+Create an empty Spring Boot project and add the H2 database for integration testing.
+
+:::tip
+Click [Spring Initializer](https://start.spring.io/#!type=maven-project&language=java&platformVersion=3.1.8&packaging=jar&jvmVersion=17&groupId=com.example&artifactId=demo&name=demo&description=Demo%20project%20for%20Spring%20Boot&packageName=com.example.demo&dependencies=h2) to quickly initialize a Spring Boot project.
+:::
+
+## Add Dependencies
+
+Add the MyBatis-Plus Starter dependency.
+
+### Spring Boot2
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-boot-starter" />
+
+### Spring Boot3
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-spring-boot3-starter" />
+
+### Spring Boot4 (Since 3.5.13)
+
+<LastedDependency groupId="com.baomidou" artifactId="mybatis-plus-spring-boot4-starter" />
+
+## Configuration
+
+Add H2 database configuration in the `application.yml` configuration file:
+
+```yaml
+<!-- application.yml -->
+
+# DataSource Config
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    username: root
+    password: test
+  sql:
+    init:
+      schema-locations: classpath:db/schema-h2.sql
+      data-locations: classpath:db/data-h2.sql
+```
+
+The configuration above contains the standard database connection settings for any Spring Boot project. If you're using a different database like MySQL, modify the configuration accordingly.
+
+Add the `@MapperScan` annotation to the Spring Boot application class to scan the Mapper package:
+
+<Tabs syncKey="code-lang">
+<TabItem label="Java">
+
+```java {2}
+<!-- Application.java -->
+
+@SpringBootApplication
+@MapperScan("com.baomidou.mybatisplus.samples.quickstart.mapper")
+public class Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Application.class, args);
+    }
+
+}
+```
+
+</TabItem>
+<TabItem label="Kotlin">
+
+```kotlin {2}
+// Application.kt
+
+@SpringBootApplication
+@MapperScan("com.baomidou.mybatisplus.samples.quickstart.mapper")
+class Application
+
+fun main(args: Array<String>) {
+    runApplication<Application>(*args)
+}
+```
+
+</TabItem>
+</Tabs>
+
+## Coding
+
+Create the entity class `User.java`:
+
+<Tabs syncKey="code-lang">
+<TabItem label="Java">
+
+```java
+<!-- User.java -->
+
+@Data
+@TableName("`user`")
+public class User {
+    private Long id;
+    private String name;
+    private Integer age;
+    private String email;
+}
+```
+
+</TabItem>
+<TabItem label="Kotlin">
+
+```kotlin
+// User.kt
+
+@TableName("`user`")
+data class User(
+    var id: Long? = null,
+    var name: String,
+    var age: Int,
+    var email: String,
+)
+```
+
+</TabItem>
+</Tabs>
+
+:::note
+The Java version uses [Lombok](https://projectlombok.org/) for code generation. If you prefer not to use it, please generate the Getter/Setter methods manually. The Kotlin version uses a `data class`, so Lombok is not needed.
+:::
+
+Create the Mapper interface `UserMapper.java`:
+
+<Tabs syncKey="code-lang">
+<TabItem label="Java">
+
+```java
+public interface UserMapper extends BaseMapper<User> {
+
+}
+```
+
+</TabItem>
+<TabItem label="Kotlin">
+
+```kotlin
+interface UserMapper : BaseMapper<User>
+```
+
+</TabItem>
+</Tabs>
+
+## Start Using
+
+Add a test class for functionality testing:
+
+<Tabs syncKey="code-lang">
+<TabItem label="Java">
+
+```java
+@SpringBootTest
+public class SampleTest {
+
+    @Autowired
+    private UserMapper userMapper;
+
+    @Test
+    public void testSelect() {
+        System.out.println(("----- selectAll method test ------"));
+        List<User> userList = userMapper.selectList(null);
+        Assert.isTrue(5 == userList.size(), "");
+        userList.forEach(System.out::println);
+    }
+
+}
+```
+
+</TabItem>
+<TabItem label="Kotlin">
+
+```kotlin
+@SpringBootTest
+class SampleTest {
+
+    @Autowired
+    lateinit var userMapper: UserMapper
+
+    @Test
+    fun testSelect() {
+        println("----- selectAll method test ------")
+        val userList = userMapper.selectList(null)
+        Assert.isTrue(userList.size == 5, "")
+        userList.forEach { println(it) }
+    }
+
+}
+```
+
+</TabItem>
+</Tabs>
+
+:::tip
+The parameter for the `selectList()` method in UserMapper is MP's built-in conditional wrapper `Wrapper`, so passing `null` means no conditions are applied.
+:::
+
+Console output:
+
+```txt
+User(id=1, name=Jone, age=18, email=test1@baomidou.com)
+User(id=2, name=Jack, age=20, email=test2@baomidou.com)
+User(id=3, name=Tom, age=28, email=test3@baomidou.com)
+User(id=4, name=Sandy, age=21, email=test4@baomidou.com)
+User(id=5, name=Billie, age=24, email=test5@baomidou.com)
+```
+
+:::note
+For complete code examples, please visit: [Spring Boot Quick Start Example](https://github.com/baomidou/mybatis-plus-samples/tree/master/mybatis-plus-sample-quickstart) | [Spring MVC Quick Start Example](https://github.com/baomidou/mybatis-plus-samples/tree/master/mybatis-plus-sample-quickstart-springmvc)
+:::
+
+## Summary
+
+With just these simple steps, we've implemented CRUD functionality for the User table without even writing any XML files!
+
+From the steps above, you can see that integrating MyBatis-Plus is very straightforward—just add the starter dependency and do some basic configuration to start using it.
+
+But MyBatis-Plus is much more powerful than what we've shown here. Want to learn more about its powerful features? Continue reading!

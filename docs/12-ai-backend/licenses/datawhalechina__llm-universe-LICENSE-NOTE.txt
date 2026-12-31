@@ -1,0 +1,7 @@
+仓库：datawhalechina/llm-universe
+地址：https://github.com/datawhalechina/llm-universe
+commit：a1d24dd38f70521e0537a4aac1e91709d3795b1b
+
+原仓库未声明许可证（仓库根目录及 README 中均无 LICENSE 文件，也无许可证声明），
+仅供个人学习参考，版权归原作者（Datawhale 社区及贡献者）所有。
+如需商用或二次分发，请先联系原作者获得授权。

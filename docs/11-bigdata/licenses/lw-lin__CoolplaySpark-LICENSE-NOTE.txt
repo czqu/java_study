@@ -1,0 +1,5 @@
+来源：https://github.com/lw-lin/CoolplaySpark （commit: d4880cfb051d3e03ba8d8189eb3699000628ebdc）
+本目录收录仓库内全部 Markdown（共 22 篇，Spark Streaming / Structured Streaming 源码解析系列）。
+
+许可情况：原仓库根目录未提供 LICENSE 文件，README 中也未声明开源许可证。
+原仓库未声明许可证，仅供个人学习参考，版权归原作者所有。

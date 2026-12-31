@@ -1,0 +1,451 @@
+[[batch]]
+== Batching
+:example-dir-doc-batch: {core-project-dir}/src/test/java/org/hibernate/orm/test/batch
+:example-dir-bulkid: {core-project-dir}/src/test/java/org/hibernate/orm/test/bulkid
+:batch-extras-dir: extras
+
+Processing many rows involves separate choices about persistence semantics, JDBC execution,
+persistence-context memory, and transaction boundaries. Choose a processing model first,
+then measure the batching and resource-management controls appropriate to it.
+
+[[batch-processing-models]]
+=== Choosing a processing model
+
+[cols="1,3,2",options="header"]
+|===
+|Model |Behavior |Typical use
+|Stateful entity operations |Managed identity, dirty checking, cascades, and lifecycle callbacks
+  |Work requiring ordinary entity lifecycle semantics
+|Stateless commands |Explicit operations on detached objects without a persistent first-level cache
+  |Processing bounded groups with explicit inserts, updates, or deletes
+|Bulk mutations |Set-based changes without loading each matching entity into the application
+  |Applying a common change or predicate-based deletion to many entities
+|===
+
+_JDBC batching_ groups compatible SQL statement executions. It is an optimization of entity operations,
+not the same operation as an HQL bulk update or delete.
+It is also distinct from <<fetching-batch,association batch fetching>>, multiple-id loading,
+and JDBC _fetch size_, which concerns retrieving result rows.
+
+Three independent controls matter for a stateful workload:
+
+* JDBC batch size: how many compatible parameter sets are accumulated before executing a batch.
+* Flush/clear interval: how much managed state is retained before writing pending changes and detaching objects.
+* Transaction chunk size: how much work shares a commit or rollback boundary.
+
+These values need not be equal. A large JDBC batch does not limit persistence-context memory,
+and clearing the context does not commit a transaction.
+
+[[batch-jdbcbatch]]
+=== JDBC batching configuration and eligibility
+
+A JDBC batch applies several sets of bound values to a compatible `PreparedStatement`.
+It can reduce driver and network overhead, but the number of network round trips depends on the driver
+and database. A batch does not guarantee one server call.
+
+// suppress inspection "AsciiDocLinkResolve"
+The setting <<settings-hibernate.jdbc.batch_size,`hibernate.jdbc.batch_size`>> supplies the stateful-session default.
+When it is not set, Hibernate uses the dialect's default batch size with either the graph or legacy flush queue.
+Zero or a negative value disables batching. A size greater than one permits grouping
+multiple executions. The configured size is an upper bound, not a promise that every batch is full.
+Choose a starting size and measure representative workloads rather than assuming a universally optimal value.
+
+The examples below use a small factory batch size of two to make full and partial groups easy to verify:
+
+[source,xml]
+----
+<property name="hibernate.jdbc.batch_size" value="2"/>
+----
+
+A `Session` can override this default. `setJdbcBatchSize(null)` removes its override.
+When changing the size temporarily, flush the intended work while the override still applies,
+then restore the previous override:
+
+[[batch-session-jdbc-batch-size-example]]
+.Temporarily overriding the JDBC batch size
+====
+[source,java,indent=0]
+----
+include::{example-dir-doc-batch}/BatchingGuideTests.java[tags=batch-guide-override]
+----
+====
+
+
+[[batch-session-batch]]
+=== Stateful inserts and updates
+
+The following examples use a small model with assigned identifiers and an ordinary version attribute:
+
+[source,java,indent=0]
+----
+include::{example-dir-doc-batch}/BatchingGuideTests.java[tags=batch-guide-model]
+----
+
+[[batch-session-batch-example]]
+Persisting a very large number of entities in one context without clearing retains managed objects and
+persistence-context bookkeeping until they are detached or the context closes.
+This increases memory use and dirty-checking work and can eventually cause an `OutOfMemoryError`.
+The memory required depends on entity state, associations, and bookkeeping; an object count alone
+cannot establish a safe heap size.
+
+[[batch-session-batch-insert]]
+==== Inserting with regular flush and clear
+
+Use `flush()` to write pending changes and `clear()` to detach all managed entities.
+Flush before clearing when those changes must be preserved: clearing does not write pending changes.
+The flush interval below bounds context state independently of the JDBC batch size:
+
+[[batch-session-batch-insert-example]]
+.Inserting with regular flush and clear
+====
+[source,java,indent=0]
+----
+include::{example-dir-doc-batch}/BatchingGuideTests.java[tags=batch-guide-inserts]
+----
+====
+
+The final flush handles the incomplete group. Transaction commit also flushes pending state under the
+applicable flush mode. See <<flushing>> for flush behavior and <<pc>> for managed state and detachment.
+
+==== Transaction chunks
+
+Flushing does not commit. Clearing does not release transaction locks, return the transaction's connection,
+or reduce its rollback scope. Long transactions can hold locks and occupy connections for substantial periods.
+
+If the application permits partial completion, process bounded groups in separate transactions.
+This changes atomicity: a later failure does not undo earlier committed groups.
+Define how the application records progress and resumes or handles failed groups before choosing this approach.
+Do not confuse a flush/clear interval with a commit interval.
+
+[[batch-session-scroll]]
+==== Scrolling and updating
+
+A stateful update loop must actually change managed state, and periodically flush and clear it.
+The following Hibernate example uses a forward-only, typed result and closes it with try-with-resources:
+
+[[batch-session-scroll-example]]
+.Scrolling and updating with bounded context state
+====
+[source,java,indent=0]
+----
+include::{example-dir-doc-batch}/BatchingGuideTests.java[tags=batch-guide-scroll]
+----
+====
+
+Here the context is cleared after every two processed entities, and commit retains all five updates.
+The query's fetch size is a JDBC hint, not the JDBC write batch size or the flush interval.
+Forward-only scrolling does not by itself guarantee a server-side cursor or bounded driver buffering;
+those depend on the driver, database, connection settings, and transaction.
+See <<hql-api-incremental>> for scrolling and streaming resources.
+A result stream also requires context memory management when its results are managed entities.
+
+[[batch-stateless]]
+=== Stateless processing and explicit groups
+
+Jakarta Persistence 4 defines `EntityAgent` for explicit commands on detached entities.
+Hibernate implements it through `StatelessSession`.
+There is no persistent first-level cache, automatic dirty checking, or stateful transactional write-behind.
+Repeated loads of the same identifier need not return the same object, so account for data aliasing.
+
+Operations do not cascade to associated entities. Load required associations using a fetching plan
+or an explicit `fetch()` operation; see <<fetching>>.
+Current stateless operations invoke applicable lifecycle callbacks and Hibernate event listeners.
+They do not use the stateful action queue, and are not identical to stateful entity operations.
+See link:{doc-javadoc-url}org/hibernate/StatelessSession.html[`StatelessSession`] for operation-specific contracts.
+
+Explicit optimistic locking also has a different lifecycle: stateless requests obtain immediate database protection instead of scheduling stateful completion-time validation.
+Force-increment requests increment immediately.
+The protection required for stateless `OPTIMISTIC` must survive until transaction completion; a fresh version read or stable snapshot alone is insufficient.
+See <<locking-session-lifecycle,stateful and stateless locking timing>> and <<locking-concurrency-baseline,concurrency configuration>>.
+Stateless exceptions do not automatically mark the transaction rollback-only, but the database may still abort it and rollback does not restore detached object values.
+See <<locking-failures,locking failures>> before deciding whether a failed transaction can be reused.
+
+The standard multiple-operation methods submit a bounded group through one invocation:
+
+[[batch-stateless-session-example]]
+.Explicit groups using EntityAgent
+====
+[source,java,indent=0]
+----
+include::{example-dir-doc-batch}/BatchingGuideTests.java[tags=batch-guide-stateless]
+----
+====
+
+The two objects remain detached after the calls. Updates are explicit; merely changing their fields
+would not persist those changes. The same detached objects can be deleted using `deleteMultiple()`
+through another `EntityAgent` in a separate transaction:
+
+[source,java,indent=0]
+----
+include::{example-dir-doc-batch}/BatchingGuideTests.java[tags=batch-guide-stateless-delete]
+----
+
+`upsertMultiple()` is available for upsert workloads; its SQL and identifier requirements depend on the
+mapping and dialect. See link:{jpaJavadocUrlPrefix}EntityAgent.html[the standard EntityAgent API].
+Multiple-operation methods do not promise a single SQL statement or one network round trip.
+Hibernate's stateless session uses the second-level cache by default; see <<caching>> for cache modes and invalidation.
+
+[[batch-stateless-jdbc]]
+==== Explicit stateless JDBC batching
+
+`hibernate.jdbc.batch_size` has no effect on stateless sessions.
+Ordinary commands normally execute synchronously. Explicitly setting a stateless session's JDBC batch size
+can instead accumulate commands, delaying SQL execution until a batch fills or the transaction completes.
+This is distinct from submitting an explicit group with `insertMultiple()`, `updateMultiple()`, or `deleteMultiple()`.
+
+[source,java,indent=0]
+----
+include::{example-dir-doc-batch}/BatchingGuideTests.java[tags=batch-guide-stateless-jdbc]
+----
+
+The example runs in a transaction. An active transaction is required for this automatic batching path;
+do not assume the same buffering occurs outside it.
+Use explicit groups when their execution boundary better matches the application's processing model.
+
+[[batch-bulk-hql]]
+=== Bulk query execution
+
+Bulk mutation execution is distinct from JDBC batching of entity operations.
+To execute one mutation statement many times with different parameter values, see <<batch-statement>>.
+See <<query-mutations>> for affected counts, persistence-context synchronization, and multi-table mutation strategies.
+
+[[batch-statement]]
+=== Batching a mutation statement
+
+A bulk mutation applies one statement, once, to every row matching its restriction.
+Sometimes the need is instead to execute one HQL or criteria `insert`, `update`, or `delete` statement many times,
+each time with different parameter values, as when upserting a list of rows using `insert ... on conflict do update`.
+Executing a `MutationQuery` in a loop costs a round trip to the database for each execution.
+A `Batch` sends the executions to the database using JDBC batching.
+
+NOTE: `Batch` is an incubating API.
+
+[source,java,indent=0]
+----
+Batch batch = session.createBatch(
+        "insert into Item (id, name, quantity) values (:id, :name, :quantity)"
+                + " on conflict (id) do update set quantity = excluded.quantity",
+        new Batch.Size( 50 )
+);
+for ( Item item : items ) {
+    batch.add( row -> row.setParameter( "id", item.getId() )
+            .setParameter( "name", item.getName() )
+            .setParameter( "quantity", item.getQuantity() ) );
+}
+BatchResult result = batch.execute();
+----
+
+Each call to `add()` supplies the parameter values of one _row_, that is, of one execution of the statement.
+The same thing may be written as a single expression:
+
+[source,java,indent=0]
+----
+BatchResult result =
+        session.createBatch( hql, new Batch.Size( 50 ) )
+                .addAll( items, (row, item) -> row.setParameter( "id", item.getId() )
+                        .setParameter( "name", item.getName() )
+                        .setParameter( "quantity", item.getQuantity() ) )
+                .execute();
+----
+
+A batch may be created by a stateful session or by a stateless session, from HQL or from a `CriteriaStatement`.
+A parameter of a row is set by name or by position.
+For a criteria statement only, it may also be set by passing the `Parameter` object which was used to build the statement,
+which is the only way to set a criteria parameter with no name.
+Named and native statements are not currently supported.
+
+[[batch-statement-size]]
+==== Batch size
+
+The batch size is the maximum number of rows sent to the database in one round trip. It is the first of:
+
+. the size given by a `Batch.Size` option passed to `createBatch()`,
+. the JDBC batch size of the session, as set by `setJdbcBatchSize()`, and then
+. the value of `hibernate.jdbc.batch_size`.
+
+A size of one or less at any level means that no size is specified at that level.
+If no size is specified at any level, `createBatch()` throws `UndefinedBatchSizeException`.
+
+Rows are not held in memory.
+Each row is bound to the JDBC statement as it is added, and whenever the number of rows which have been added
+reaches the batch size, they are sent to the database immediately.
+So `add()` may execute SQL, and rows already sent are visible to later queries in the same transaction,
+whereas rows which have been added but not yet sent are not.
+Calling `execute()` sends any remaining rows.
+
+By default, any pending changes to entities which affect the tables of the statement are flushed before the first rows
+are sent, according to the flush mode of the session, just as they would be before the statement was executed as a query.
+
+[IMPORTANT]
+====
+By default, this flush happens once. A change made to an entity after the first rows were sent is not flushed before later rows are sent.
+If rows of the batch depend on entities which are persisted or modified while the rows are being added, for example
+through a foreign key, call `flush()` explicitly, make the changes before creating the batch, or pass `Batch.Flush.EVERY_CHUNK`.
+====
+
+The option `Batch.Flush.EVERY_CHUNK` flushes the session each time rows are about to be sent, regardless of the
+flush mode of the session, even `FlushMode.MANUAL`.
+Each such flush checks every entity associated with the session for changes, which is costly for a session holding many entities,
+so prefer an explicit `flush()` at the points where entities actually change.
+The option has no effect for a `StatelessSession`.
+
+Filters enabled for the session apply to the statement as they would if it were executed as a query,
+but they are applied when the batch is created.
+The values of the filter parameters in effect at that moment are used for every row,
+and enabling or disabling a filter while the batch is open has no effect on the batch.
+
+The option `Batch.ChunkTimeout` sets a timeout for sending rows, for example `new Batch.ChunkTimeout( Timeout.seconds( 30 ) )`.
+The timeout applies to each execution of a JDBC batch separately, not to the batch as a whole,
+and its precise effect depends on the JDBC driver.
+Without the option, the timeout of the session applies, if it has one.
+
+The result of `execute()` reports only totals for the whole batch.
+To learn how many rows of the database each individual row of the batch affected, for example to find the rows of
+an update which matched nothing, pass a `Batch.ChunkObserver`.
+Its function is called after each successful execution of a JDBC batch, with the position of the first row sent
+and a count for each row:
+
+[source,java]
+----
+var batch = session.createBatch(
+        "update Item set quantity = :quantity where id = :id",
+        new Batch.Size( 50 ),
+        new Batch.ChunkObserver( chunk -> {
+            for ( int i = 0; i < chunk.getRowCount(); i++ ) {
+                if ( chunk.getRowsAffected( i ).orElse( -1 ) == 0 ) {
+                    log.warn( "no item for row " + ( chunk.getFirstRow() + i ) );
+                }
+            }
+        } )
+);
+----
+
+The function may not add rows to the batch nor execute it.
+
+The count of a row is empty if the JDBC driver does not report one.
+The object passed to the function may not be used after the function returns, so nothing is retained for rows already sent.
+
+[[batch-statement-lifecycle]]
+==== Lifecycle and transactions
+
+A batch belongs to the transaction in which it was created, and may be used once:
+
+* `createBatch()` requires an active transaction.
+* `execute()` sends any remaining rows and ends the batch.
+  The `BatchResult` reports the number of rows executed and, if the JDBC driver reported a count for every row,
+  the total number of rows affected in the database.
+* `close()` ends the batch, discarding any rows which were not yet sent. Rows which were already sent are not undone.
+  `Batch` is `AutoCloseable`, and so may be used in a `try`-with-resources statement.
+* A batch which has ended may not be used again.
+* Committing the transaction while a batch is still open is an error: the commit fails and the transaction is rolled back.
+  This protects against silently losing rows which were added but never sent.
+* Rolling back the transaction ends any open batch.
+* Closing the session while a batch is still open ends the batch and abandons the work of the transaction,
+  including rows of the batch which were already sent: a resource-local transaction is rolled back, and a JTA
+  transaction is marked for rollback.
+
+[[batch-statement-typing]]
+==== Parameter types
+
+When a `MutationQuery` is executed, the type of a parameter may be inferred from the argument bound to it.
+The SQL of a batch is generated once, before any row is added, and so the type of every parameter must be
+determined by the statement alone: by its target in an `insert` or `set` clause, by the other operand of a comparison,
+and so on.
+If the type of a parameter cannot be determined, `createBatch()` throws `UnbatchableStatementException`.
+In HQL, the remedy is an explicit `cast()`. Here, nothing else determines the type of the first occurrence of `:minimum`:
+
+[source,hql]
+----
+delete from Item where id = :id and (cast(:minimum as Integer) is null or quantity < :minimum)
+----
+
+The argument of a parameter in a given row must be acceptable to the type of the parameter. It may always be `null`.
+A parameter may not be bound to a list of values.
+
+A parameter which gets its type from a `cast()` is the exception: as when a query is executed, its argument is bound
+according to the type of the argument itself, and the database performs the conversion.
+The target type of the cast is used only to bind a `null` argument.
+
+[[batch-statement-entity-arguments]]
+==== Entity arguments
+
+An entity may be passed as the argument of a parameter which is compared with an association.
+If the association references a unique key of the associated entity other than its primary key, the statement needs
+that unique key, and an uninitialized proxy holds only the primary key.
+By default, such a row is rejected by `add()`, the batch remains usable, and the row is accepted once the
+entity has been initialized.
+Alternatively, the `Batch.EntityArguments.POSSIBLY_UNINITIALIZED` option makes the statement look the unique key up in
+the database, using a subquery, for every row:
+
+[source,java,indent=0]
+----
+Batch batch = session.createBatch(
+        "delete from Entry where account = :account",
+        new Batch.Size( 50 ),
+        Batch.EntityArguments.POSSIBLY_UNINITIALIZED
+);
+----
+
+This option has no effect on an association which references the primary key.
+
+The validity of a row is checked when it is added.
+If a row is rejected, for example because a parameter was not set, an exception is thrown,
+the row is discarded, and the batch remains usable.
+
+[[batch-statement-failure]]
+==== Failure
+
+If the database rejects a row, `BatchExecutionException` is thrown by the call to `add()`, `addAll()`,
+or `execute()` which sent the row, the batch ends, and the transaction is marked for rollback.
+It is not possible to continue with the remaining rows, nor in general to determine reliably which rows were applied.
+The exception reports the number of rows sent successfully before the group of rows which failed, along with the
+update counts reported by the JDBC driver, if any.
+
+A statement with an `on conflict do nothing` clause which Hibernate must emulate by handling a constraint violation
+cannot be batched, for the same reason.
+
+[[batch-statement-limit]]
+==== Statements which translate to several JDBC statements
+
+Some HQL statements translate to more than one SQL statement.
+For example, deleting an entity with an element collection requires deletion from the collection table,
+and a `delete` whose target is a class with several unrelated entity subclasses is executed for each of them.
+By default, `createBatch()` rejects such a statement.
+The `Batch.JdbcStatementLimit` option allows it, up to the given number of JDBC statements:
+
+[source,java,indent=0]
+----
+Batch batch = session.createBatch(
+        "delete from Article where id = :id",
+        new Batch.Size( 50 ),
+        new Batch.JdbcStatementLimit( 3 )
+);
+----
+
+[WARNING]
+====
+Each JDBC statement has its own JDBC batch, and the JDBC batches are executed one after the other.
+So every row of a group is processed by the first JDBC statement before any row is processed by the second.
+This is not the same as executing the HQL statement once for each row, and the outcome may be different
+if the restriction of the statement depends on data which the statement itself changes.
+Only use this option when the rows of the batch do not affect one another.
+====
+
+A statement which must be executed using a <<query-mutations,multi-table mutation strategy>>, such as an `update` or
+`delete` of an entity with joined inheritance or a secondary table, cannot be batched at all, and neither can a statement for which the
+generated SQL depends on the values of its parameters.
+
+[[batch-verification]]
+=== Measuring and verifying batching
+
+SQL logging and affected-row counts alone do not prove JDBC batch execution.
+Several statements may be added to one batch while still producing a log entry for each set of parameters.
+Inspect batch additions, executions, and how fully batches are populated using suitable JDBC instrumentation.
+Actual network behavior still depends on the driver.
+
+Use <<statistics>> and SQL inspection as complementary evidence, and verify the final persisted values and versions.
+Keep setup and cleanup outside the measured interval. Use known initial cache and context state so that reads
+or cached data do not obscure the operations being measured.
+For this chapter's controlled five-row insert/update examples, batch size two and flush interval two produce
+five JDBC batch additions and three batch executions, including the final one-row group.
+Those counts describe the fixture, not every entity mapping, driver, or workload.
